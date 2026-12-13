@@ -1,0 +1,1805 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="en" xml:lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>SM9 identity-based cryptographic algorithm — Part 5: Parameter definition</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+</head><body lang="en" xml:lang="en">
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. Not a substitute for the official standard; in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考，不能替代官方标准。如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Status: superseded by GM/T 0044.5-2025 (this is a translation of the GM/T 0044.5-2016 edition).</p><p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/1bdf3233dae9e17f2e9b6447e7cbcb67">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0044.5-2016</a> · <a href="https://www.oscca.gov.cn/sca/xwdt/2026-01/05/content_1061311.shtml">publication announcement (发布公告)</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">Recommendation</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,R0lGODlhWAIxAcQQAH9/f7+/v0BAQBAQEO/v79/f3yAgIGBgYJ+fnzAwMM/Pz1BQUI+Pj6+vr3BwcAAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAABYAjEBAAX/ICSOZGmaRdAAbOu+cCzPdG3feK7vfO//rECgcCoaj0agctlDOp/QqHRKDTCvWBmVRGg4BI+weEwum8/otHrNbrvf8Lh8Tk8LAIGtvs7vywF6gYKDhFwDfoiJZ3oIC4qPkJGSk5SRAwd5hUeVnHADBJqhoqMjAJ2na1MEAIeorq+wsbJiBgikJLOyDre8vVIFrbmoUqzCxsfIyWu1vMqnRL7R0iUHzpVQAQbW29zdqAIKpN6SC9Pm0QrjkE4EDurv8PFyDKPyiZnn+aJg9nxICgn6CRzYbwEoTQTrCNDHsFCAhHOOKAgGsaJFZAmgEboYx1bDj1u0cWxjBAHFkShT/3IaEG6jymUgY0ZB8FJNkYc1c+pMxNLlTjOAZAotQkDkzzEnJh5dyrSNgYOBmo75NLQqCVNSH5ggcDKr16YJBn19ENTqUK5eTQQcy7bprqhjNZqNWS3t1bZ4mTaA+/XAXJkFxpJIl7fwTqpb2uL7y5CfXRGODUtW+ZZK24WMGeL8OoLm5M8q5UbBuzdzvrWcRRgFzdqiX8ttDZg+51kwhAatc18U/SQvvdnRiraFrLt4wsqj8SIGzgsrWwiBjUvvNwA23rLMR6EdzmC6d3mlk+flnZ2QO7wQUH9f3+21eLzuyxeKjpcA+/vdZEuR3FI+IUd54YbfgM6QZ4RkmPknyP9m1xHoIDLh9SbZYgpSEdllD2aYC3ZOTKZfhVTUltdqGpZ4SjnvFeYRiFKQaOKLMJqRoISSLceiE87FqOOOD4SVYmEc3khUVzwWqeF+nw1goJAjnGfkkyUi+Vl8TJZAH5RYOijlZ/1VSUJdWeZkgABklmnmmWimqeaabBIp3ZaTzeglBAyGydElCCxZlQKNfAfnZBRWeaGdEDGjIAEMuMjan5L5OKeAhFY0wIosFqMbo5JRyqSikdpjkJcAXfqjh1AJ2V2nCVHJJAEALjrqZEFWuB2qAsVaJZifYVpjqSDmSKs8qs6ZnqtQGBesfFf+Go+jwhoCmq6T6QkcrsrC02X/syNAKhm0CLJYZ7Xq2IrtoOi9Clqg2ZELLjc2YkvCt+UWKx2z5cG7LjfHujvstuaCpilznN5rzbX6jnCqYdx66J+IAndTXcEnJBsvjdKJO9esDXeDIsQmBPwYxca1m5mvGW9jsb7qpiavd8hlBkzJ40TIcSn8ruydtEJRC7M16HJM8nP9trYxY4Tt3E3PEP9sm83eIS1UykYf47S+SqsM8nRyWmVv1MhM7W7VH3d4379Decy1MF5jC3ZWCbf2oVUMn61M2s2uLVXbrZ2sj3Byb0O3sHY3hTdrIoMUeN+x/D3n4UsNzpre5mCMeDKKe8n4UY6zhvM0Ok8u9cwmXP5T/+ag5XuOxJ5/DvpdCActXeWkQJ26LLAzKfpOpIOWdT5bzz5L7ULerlPuoMl8mu/OAH+j8DkR/9nb+cSNPNqrs16Y85/9lg/f03ddPc2tMz1g4b4w370kylda89UDQh6K5Ofnkn6v64ut4eaaOBm/MfNXaP5L2CudOVC3P9p9TwT/U0kAQUOwW7SqgNQ7YAJTssDP7G4UvYOgK/qnoAmipIKf4eARZKfBU4hQPh4cCQgV1gvplRAWJyxPCjmywsmQTRNme2EnYpidGV6khru6hQ91OAceMmeIFQGiZNwnBfgR8RVGBA4SIaJEwyhpFPp7YuIOCIEpJqSKhjEdFQioRf9URHE2XiQIGA3TQD10roxm5GIaB7LGwlywCnCUnxzrh4QicZCEeZzEGU0zR4HUsTD02oK2AgnFPYaPfS+6YRRyyEj0OfJ6rnvQUwJxsEo2UoJ83ISRmFgCJ3qSE4McWSgPZCTyIaGQpzxDKhkDS3scUjJijFgstwjKR9rPSPgbwRt3SYlZ/qWW8rhlt6KQQWJGwphzQWY8lDmhKADSmYqAplmkCQ9qGiaRN8HmJ7/HzXd40zCSJAElxXmPS+blnIWB3glcyE5L9hKT4hvlEUxZz2e6c2K/hJIry8lObVqFoOOAp2FaNoKX9dOE/xxOJmNEnmE+FBIGrQpCvaFQwwz/TQRFuygqIwq0fEKJQtcUaR8yykV3dWpGzVQpIlja0mahakXrlCkfaFrTOaFKP/TUaTZ7SlRB0AoA3BOqIIvKVOtEagBZVKo/m0pVSEo1fjytaoWuqsOsatU/XH2hV79anrCWcKxkZY5ZNYjWtM5mrRBsq1szA9cCynWuf6nr/u6KV7PoFat9Jetfz8fXwA5lsN0rrGFlgtjpKXaxIGks8h4L2YZI1neUraw+Lju7zGr2HJxNnWc/O43Qem60pI2GaSeH2tT2YrWIa61rbwHbvsl2tvWo7dlui9tQ6Ha3vT3gb7nG2+D6ZLgwK65xjYrcnSl3uXtobnKhCzrpTpe6/xyzbsmei92Oavd13YXYdxvG3fBadbydKq95+4jedal3vaxsb7UeiwA22fe++M2vfvfL3/6yybvyZc1jNxo29gb4VwOGEoAPDKhjKniiDOZRgp+04AgXZsJGqrCF8YLhIml4w2zpMI8+DOKviHhHJC5xVk6soxSruCksjpGLX7yUGMNoxjT+iY1fhOMc62THJuqxj2sC5ChBeMgEKvKRjoxk/Cg5Q0JuMkqe/KAoS5kjVNYSk6/8nSwTyMpcroiXBwTmMCdkzPgps5kHgub7qHnN/Wgze94MZ3nIeT10rjM87uynLeu5NXz2Tp7/PI5AT2fQhD6agyns50Q3OJoPNv+po6dj6Dc1etIXJunSzotp3bx3CwTmBqI7TTlNWy2gpAbvPd956VSP5dNUCPU2Ru3qCJJzlUWoddNMXWBR6to4sJ6CrK1B61/z8ta+NLCxcxNsYuD6BMsuTrOjMGxnFDvacVw1QJWN7RDymm2t7vZOpg2Faivj2uKuBLmfYO5koDvdS9W2RCUN71d/+27hrrdK1o2jZ5tA39WUd0k5DXAY31tw+S44lg/OlHcrfKYMb1zCHy7miGNu4hQ/s8VHh/GMs3njuOu4x+MM8uGJfOR2LnnzTu6NnH4zj/x+pb9LoJfv3AHmKq+Jw90AgZTmRQHtPmnOAcjybtBpOn4J+pP/Yn4EpRtj5yTpechA4XQ/Dl2BRRc1dIwTlKpL+OoUzPqsRWDREYGvjExPwsxxIfGtM/vsWkx7Ebw+C6izwXoWxPsT5X4CusvC7qkYAT/b0iW/x4jvoVv7CBpOgk6GsQSGhxHiIa94ETBenZO5ot6JOPnNDxzVKyfBIq+TeDh2Hu7b9jXHS+Dzw/CqizgX+KZBr3MTxHQp2vO8WMH+QbET+wQPHIs8ERh7ZOOT4CrUJWnmXvzqRf4VgLdJEaIqlTs+30SnJ36yVR/yEwxex2o3Pe+TT++wM/8rH6W8+GV/am6b3AguR4merl+i7MN++/FdfRGCmhOGqh/t40dDvmdt/0jQehbhStoHgOzXa/nXfUZweyOhN/SnIfY3gZ0QfWnwBMGnE8NXegpofKxWfr2HBGSkEumEepwXgD80gOf2BNSnEuDUd823OhbICRiIBlDwfRdBNzXoIBVYeRBwef2mE3fkgXGnghZxg4swSToRTD2YZEiYRCzobjORE7mke2cVhVQ0hcgwBQYID5pXbjMIOk84CUpoBlMAgfZASvf3gc4HhEIIBRsoKa8nc+sHgqnXgO8XBSU4ECcog3f4hviXa20nBS84EB1oh25Ig3BYiFGgg/FQO2XoZFr4RVx4DHowiWNQhE03hjOjietwiU+nB/HHDcADiuvxg4MIbY4oBf/89w5XeH6LSIaNeHF6oB4CEUxGuHeVqEaiKAwLkhBs+H9HuIDgJoLkpwdfeAwIOISz+Im1qH9b0IfdkHug5ok+E40O6Eb9kIjUho1Jo417qAeQqAx/6IzFiIfzhnwCOAgTyIliGIiMuIr/1opbkFSFVgio2GW9SEe/mAua8IrIkH6ZCI4Fs4+JcIZlEAq4yA262InySIv0SHP2qAdqKAuxyG4GSTXiGHqFsIyn0IzOFpHQOJFsZ4vz4Q3DCJHPmI0muXgVGQhlNwubFAoISWn9aEj/WHeiUI6vcI4j2ZLh+JKWF5OB4HQxKAg3qWrq+Hnu55GagI/8QwpLCWw52Q//CkkGtyCQ3yBEG/k1HVl7pNCQs9BG7phHxlOSx0d7REcKFzkJGSlsebSSQgKSbcmOK3gLdokIYTgKVVkcBMkxpTiOTymWpECNnECXGglHD1M9iIlwyNiOtzCTlCCSRxlIp+d4eUiIKEkKPgkJ1uiXgRSXTEKWTsl9hCmaseCN+shID+ktubKTf+cLUtkJaSkKf2ksq7OXd8mWWOcLXKkI8EgIuWkcZjknmhmCeJmE0jCYdWBMxVkcCVCHc6IUsRmZeekLb1kHpFmQlRSYVUIAprmZrNiZvcCbbvCa1+hJ3ckc4tkaWYkU0xBSlOB/XnlKB0CdIFIA46mcvml+0kCZ/3xgma0ZSwlwnPLRAG5ClEFolKPgUJOgmLHmTEh1IwUwh9e5nFJoDnPEmqpJTFCFoH8RAALqn4XZm8GxoH0AlJoQnfhhAAfAAEIwozRaozZ6oziaozpaowCwACr6LLIZC/oQnHCQlM2Bcr+poVuYD86pBizlohQXn2KgGZAwnB+KpJL5nyOYD+g5Bup5lliajFoqpuZAn3zQnsQZpmSKmlB5DiWqBgR6pWq6pEpqiQwBoXUgoUp5FP1pbFIaBobTB3EqpzXRpXD2p1rxEZ9pBixKlUcBpUKFqDFBpGXgoeVzFKPXbZIaE006VpD6APahb5sKEtv5AFbaC5+6L/A2qv8g8YUiGg2pmpzRxqofYaZrgKa4iTmPmWq0+hFv+gBfmqsch6F+GqSwMBR4qgZ62qIXV6qE1qsfcTiDiqq2aKhcBq0NAYmhGa226Kx6hq0NIatjYKkcipLWKmXg2hBm06iwipLJWqzYyZxVkalicKrTkKqNJ27p2hApU1j4SgLEyqvGCn1mYS/gya3SCAHvOasD6wp/0TnBeqQJCwHWCa916otmITH2GRP/WgIVq2v7irBhMK33ap4j8LEF9KP4Fq8bahazsqz3uY0e26epcwCfynMNOwyMcSo1CWkTywUB6zn0cLNRx7J0OhfawK7n0LFGwAAqyzUHmoAmyqaGORdUDWCkMsG0RlAA52onA4AdRHt3OXsKsxGx7fqzN9G1UHIAohG2gWe0dvpZWusEARC06wJV5OG20ge3GCu3JvsEBcAANNspA7AA6aS3GTi2F5hanxoCADs=" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">People's Republic of China  Cryptography  Industry Standard</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0044.5—2016</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">SM9标识密码算法 第5部分：参数定义</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">SM9 identity-based cryptographic algorithm — Part 5: Parameter definition</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="en" xml:lang="en">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">Issuance Date: XXX</span>
+                          <span class="date-active">Implementation Date: XXX</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    State Administration Of Cryptography
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">Contents</a></h1><ul><li class="h1"><a href="#_a9c333a9-5e69-8767-330c-09c08922c202">      
+  
+  Foreword
+</a></li>
+<li class="h1"><a href="#_53a53498-db6a-9e27-90e0-7d1509613e78">      
+  
+  1　Scope
+</a></li>
+<li class="h1"><a href="#_20822494-ecc9-9169-859d-22944779a3e2">      2　Normative references</a></li>
+<li class="h1"><a href="#_c59024c5-f156-08f7-d8d8-580d4028d326">      
+  
+  3　Parameter definition
+</a></li>
+<li class="h2"><a href="#_27c67696-eab4-7a57-964d-5c2110c9ab5e">      
+  
+  3.1　System parameters
+</a></li>
+<li class="h2"><a href="#_00c22d1d-729d-7ca9-13ca-c838357f9d3d">      
+  
+  3.2　Representation of the elements of extension fields
+</a></li>
+<li class="h1"><a href="#_5e98a865-3dba-c64a-db5f-b07ccd22cfb0">      
+  
+  4　A.1 General requirements
+</a></li>
+<li class="h1"><a href="#_64eb53a2-09c3-394b-bd27-d5b90ee593d0">      
+  
+  5　Digital signature and verification
+</a></li>
+<li class="h1"><a href="#_254ce9ca-c589-7f56-29de-10ba676189c2">      
+  
+  6　B.1 General requirements
+</a></li>
+<li class="h1"><a href="#_bb3c0b3f-33cc-cc5e-580e-6e2fe5863031">      
+  
+  7　B.2 Key exchange
+</a></li>
+<li class="h1"><a href="#_56a7b9ab-0077-88c6-241a-34cdf3db6ba7">      
+  
+  8　C.1 General requirements
+</a></li>
+<li class="h1"><a href="#_e3a2d5fe-8d82-6874-2eb6-662062d09266">      
+  
+  9　C.2 Key encapsulation and decapsulation
+</a></li>
+<li class="h1"><a href="#_dbffab61-fee5-9985-63c0-ce2b5f3aa69c">      
+  
+  10　D.1 General requirements
+</a></li>
+<li class="h1"><a href="#_0abf1017-84dc-7e9f-aefe-572b79c18ee9">      
+  
+  11　D.2 Public key encryption and decryption
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_a9c333a9-5e69-8767-330c-09c08922c202"><h1 class="ForewordTitle" id="_2adb7617-6ce6-f697-be3c-11238e74dbf7"><a class="anchor" href="#_a9c333a9-5e69-8767-330c-09c08922c202"></a><a class="header" href="#_a9c333a9-5e69-8767-330c-09c08922c202">Foreword</a></h1><p id="_9a3a4dca-8983-d22f-4593-60eccd81645b">==</p><p id="_70e5c458-270c-bc96-b77e-223fb8a53f18">SM9 identity-based cryptographic algorithms</p><p id="_0fb9e2b0-2cff-fd19-d8f5-78255dc7281f">Part 5: Parameter definition</p></div><div id="_53a53498-db6a-9e27-90e0-7d1509613e78"><h1 id="_db82c8a5-bd5c-f7f6-0288-6ac1059c51c5"><a class="anchor" href="#_53a53498-db6a-9e27-90e0-7d1509613e78"></a><a class="header" href="#_53a53498-db6a-9e27-90e0-7d1509613e78">1　Scope</a></h1><p id="_b5b4f811-74ae-6ea8-3d9d-dda2b6c026c0">This part specifies the curve parameters for use with the SM9 identity-based cryptographic algorithms, and provides examples for the usage of the digital signature algorithm, the key exchange protocol, the key encapsulation mechanism, and the public key encryption algorithm.</p><p id="_8b3265e2-61a2-85b6-567b-f433bbc73ee1">This part applies to the verification of correctness in stepwise operations for the implementation of SM9 identity-based cryptographic algorithms.</p></div><div><h1 id="_20822494-ecc9-9169-859d-22944779a3e2">2　Normative references</h1>
+<p id="_363d8575-c7ea-b6ec-d857-0ed0f9e041c8">There are no normative references in this document.</p>
+<p id="_067cd736-5d65-f049-db42-96d7f7566ca6">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
+
+<p id="_859720da-79ed-035c-a20d-bb93c7e0bec1">GM/T 0004‒2012, SM3 cryptographic hash algorithm</p>
+
+<p id="_4267e638-5231-0241-d8a0-d6768e4c2eb0">GM/T 0002‒2012, SM4 block cipher algorithm</p>
+
+<p id="_a3c3b8b3-09fa-cc1d-8c94-c8d70f1dfb69">GM/T 0044.1‒2016, SM9 identity-based cryptographic algorithms — Part 1: General</p>
+
+<p id="_946fdd58-f651-50e2-f1d4-4af77e07841c">GM/T 0044.2‒2016, SM9 identity-based cryptographic algorithms — Part 2: Digital signature algorithm</p>
+
+<p id="_62e36fe1-a48e-5024-8c17-a46d0daeb72e">GM/T 0044.3‒2016, SM9 identity-based cryptographic algorithms — Part 3: Key exchange protocol</p>
+
+<p id="_6ba8a4ee-1f5e-6149-245d-c8f4925cb537">GM/T 0044.4‒2016, SM9 identity-based cryptographic algorithms — Part 4: Key encapsulation mechanism and public key encryption algorithm</p>
+</div><div id="_c59024c5-f156-08f7-d8d8-580d4028d326"><h1 id="_3772d4f1-82c7-eedb-20a6-41b29db15e56"><a class="anchor" href="#_c59024c5-f156-08f7-d8d8-580d4028d326"></a><a class="header" href="#_c59024c5-f156-08f7-d8d8-580d4028d326">3　Parameter definition</a></h1><div id="_27c67696-eab4-7a57-964d-5c2110c9ab5e"><h2 id="_8cdcde20-ced4-ff15-5c93-65684feca7ad"><a class="anchor" href="#_27c67696-eab4-7a57-964d-5c2110c9ab5e"></a><a class="header" href="#_27c67696-eab4-7a57-964d-5c2110c9ab5e">3.1　System parameters</a></h2>
+
+<p id="_3039ffe0-a0df-ebbf-bf13-b0141e1d7337">256-bit BN curves are used in this standard.</p>
+
+<p id="_42dd83e0-1981-3052-7c4a-5681ef71da3d">The elliptic curve equation is <tt>y^{2} = x^{3} + b</tt>.</p>
+
+<p id="_2632e6c0-7252-96c2-ff4d-d2a3089d2783">The elliptic curve parameters:</p>
+
+<p id="_7fc6aaf4-5c22-7434-b3eb-78af774007c6"><tt>t</tt>: 60000000 0058F98A</p>
+
+<p id="_9b006aab-fbec-df68-6686-e42796a4d5a0">trace <tt>tr(t) = 6t^{2} + 1</tt>: D8000000 019062ED 0000B98B 0CB27659</p>
+
+<p id="_56a1a09b-3fb5-e33f-afd2-7b87aa4211dc">the characteristic of the base field <tt>q(t) = 36t^{4} + \ 36t^{3} + \ 24t^{2} + \ 6t\  + \ 1</tt>:</p>
+
+<p id="_ac804e4c-e211-fa8e-6049-0c577cdabaf7">B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p>
+
+<p id="_d7281d67-ecf8-9924-11b8-6b58da790530">the equation parameter <tt>b</tt>: 05</p>
+
+<p id="_24e4e402-bfd9-c9e0-3e24-9ebd93b82529">the order of the group <tt>N(t)\  = 36t^{4} + \ 36t^{3} + \ 18t^{2} + \ 6t\  + \ 1</tt>:</p>
+
+<p id="_76874d1e-9efe-f728-ca08-49da20777933">B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p>
+
+<p id="_009f784b-62ff-653e-f50a-08c4c425e81c">the cofactor <tt>cf</tt>: 1</p>
+
+<p id="_d011ec74-b7bd-e1f7-bab1-d1a74da8c11d">the embedding degree <tt>k</tt>: 12</p>
+
+<p id="_9b0553db-c9fc-3ba4-1338-fe168f9917c0">the twisted curve parameter <tt>\beta</tt>: <tt>\sqrt{- 2}</tt></p>
+
+<p id="_ab133fa1-8bf2-bfbb-1940-157cad8f94f8">factors of <tt>k</tt>: <tt>d_{1} = 1,d_{2} = 2</tt></p>
+
+<p id="_36992820-4d0e-1b6d-ec73-a4e5da9f26f2">the curve identifier<tt>\ cid</tt>: 0×12</p>
+
+<p id="_aa0844d5-a12b-2543-b17d-58add06925d9">the generator <tt>P_{1} = (x_{P_{1}},\ y_{P_{1}})</tt> of <tt>\mathbb{G}_{1}</tt>:</p>
+
+<p id="_7da38bd5-a1ec-4843-0d87-a02f43524b52">the coordinate <tt>x_{P_{1}}</tt>: 93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p>
+
+<p id="_1e1d1904-0433-176d-547f-527fe022501b">the coordinate <tt>y_{P_{1}}</tt>: 21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p>
+
+<p id="_77a524a4-623a-cd64-8fc2-fef7b49b3f36">the generator <tt>P_{2} = (x_{P_{2}},\ y_{P_{2}})</tt> of <tt>\mathbb{G}_{2}</tt>:</p>
+
+<p id="_738bf082-60c7-c5cb-6afa-946f2b13e396">the coordinate <tt>x_{P_{2}}</tt>: (85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141, 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B)</p>
+
+<p id="_4ee876f9-036b-7c85-b10c-b580beb7bd50">the coordinate <tt>y_{P_{2}}</tt>: (17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96, A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7)</p>
+
+<p id="_8ecb6972-4527-502f-3ac7-367a26871467">the bilinear pairing identifier <tt>eid</tt>: 0x04</p>
+</div><div id="_00c22d1d-729d-7ca9-13ca-c838357f9d3d"><h2 id="_a6ec2738-ed68-b325-58a5-9d0c8324b8a7"><a class="anchor" href="#_00c22d1d-729d-7ca9-13ca-c838357f9d3d"></a><a class="header" href="#_00c22d1d-729d-7ca9-13ca-c838357f9d3d">3.2　Representation of the elements of extension fields</a></h2>
+
+<p id="_c3f68caa-bc6c-a33a-3960-c0101eeb8ef3">The tower extension 1-2-4-12 of <tt>F_{q^{12}}</tt>:</p>
+
+<p id="_e02f6e6f-c266-7199-2eb0-3967134d5864"><tt>(1)\ F_{q^{2}}\lbrack u\rbrack = F_{q}\lbrack u\rbrack/\left( u^{2} - \alpha \right),\ \alpha = - 2</tt>;</p>
+
+<p id="_291dec57-d87f-4a90-6fed-7fab8d4b41dc"><tt>(2)\ F_{q^{4}}\lbrack v\rbrack = F_{q^{2}}\lbrack v\rbrack/(v^{2} - \xi),\ \xi = u</tt>;</p>
+
+<p id="_8ae684c8-f9d5-224f-a3c8-8d8052b8c9d5"><tt>(3)\ F_{q^{12}}\lbrack w\rbrack = F_{q^{4}}\lbrack w\rbrack/\left( w^{3} - v \right),\ v^{2} = \xi</tt>;</p>
+
+<p id="_5e701353-5427-a4b8-1174-01bb9c536f04">where,<br /> the reduce polynomial for the quadratic extension of (1) is  <tt>x^{2} - \alpha,\ \alpha = - 2</tt>;<br /> the reduce polynomial for the quadratic extension of (2) is  <tt>x^{2} - u,\ u^{2} = \alpha,\ u = \sqrt{- 2}</tt>;<br /> the reduce polynomial for the cubic extension of (3) is  <tt>x^{3} - v,\ v^{2} = u,\ v = \sqrt{\sqrt{- 2}}</tt>;</p>
+
+<p id="_ef341235-77d7-f09c-580d-432eed109e70"><tt>u \in F_{q^{2}}</tt> is represented as <tt>(1,0)</tt>, where the left is dimension 1 (the higher dimension) and the right is dimension 0 (the lower dimension).</p>
+
+<p id="_faa4c270-ae6f-7199-2404-e5cc09067d1a"><tt>v \in F_{q^{4}}</tt> is represented as <tt>(0,1,0,0)</tt>, where <tt>(0,1)</tt> in the left is dimension 1 and <tt>(0,0)</tt> in the right is dimension 0.</p>
+
+<p id="_3198b8e1-86b8-35ce-8142-940db9cdd186">The elements in <tt>F_{q^{12}}</tt> has three representations:</p>
+
+<p id="_a6ee51fc-63eb-7194-ac93-ca7f5cfbfb32">(1) The element <tt>A \in F_{q^{12}}</tt> is represented via the elements in <tt>F_{q^{4}}</tt>:<br /></p>
+
+<figure id="_69d552f0-df41-77d7-c9f2-84e0542db7d4" class="figure"><pre id="_2601fc30-29f4-aa85-2f39-f7ecaaf45cc6">A = aw^{2} + bw + c = (a,b,c),</pre><figcaption>Figure 1</figcaption></figure>
+
+<p id="_865651a2-0396-6972-5cc8-4dc04fee589c"><tt>a,b,c</tt> are represented via the elements in <tt>F_{q^{2}}</tt>:<br /></p>
+
+<figure id="_efe20eac-c30f-fb9e-cdd6-b80ac266f51e" class="figure"><pre id="_d80a3188-f1d7-7b25-db86-536aa74d5cd4">{a = a_{1}v + a_{0} = \left( a_{1},a_{0} \right);
+}{b = b_{1}v + b_{0} = \left( b_{1},b_{0} \right);
+}{c = c_{1}v + c_{0} = \left( c_{1},c_{0} \right);
+}</pre><figcaption>Figure 2</figcaption></figure>
+
+<p id="_093cf2aa-d17b-0817-667e-64ed58ba0d83">where <tt>a_{1},a_{0},b_{1},b_{0},c_{1},c_{0} \in F_{q^{2}}</tt>.</p>
+
+<p id="_5d40d7c6-3021-cfcb-4fa5-f32a05119719">(2) The element <tt>A \in F_{q^{12}}</tt> is represented via the elements in <tt>F_{q^{2}}</tt>:<br /></p>
+
+<figure id="_7bb71786-1652-11b5-e236-6ad675c58b13" class="figure"><pre id="_ba67ee4b-4863-e345-1535-8b2ccdc6b485">A = \left( a_{1},a_{0},b_{1},b_{0},c_{1},c_{0} \right),</pre><figcaption>Figure 3</figcaption></figure>
+
+<p id="_e7f3743b-b3d3-3749-eb54-02d5110eb7ea"><tt>a_{1},a_{0},b_{1},b_{0},c_{1},c_{0}</tt> are represented via the elements in <tt>F_{q}</tt>:<br /></p>
+
+<figure id="_7bfc0a91-1974-c0b6-e69c-6b00a03b3561" class="figure"><pre id="_04954562-abeb-e45e-8f43-92b33a0eaed0">{a_{0} = a_{0,1}u + a_{0,0} = \left( a_{0,1},a_{0,0} \right);
+}{a_{1} = a_{1,1}u + a_{1,0} = \left( a_{1,1},a_{1,0} \right);
+}{b_{0} = b_{0,1}u + b_{0,0} = \left( b_{0,1},b_{0,0} \right);
+}{b_{1} = b_{1,1}u + b_{1,0} = \left( b_{1,1},b_{1,0} \right);
+}{c_{0} = c_{0,1}u + c_{0,0} = \left( c_{0,1},c_{0,0} \right);
+}{c_{1} = c_{1,1}u + c_{1,0} = \left( c_{1,1},c_{1,0} \right);
+}</pre><figcaption>Figure 4</figcaption></figure>
+
+<p id="_df7259d5-8c48-03e0-a321-31abca7546b4">where <tt>a_{0,1},a_{0,0},a_{1,1},a_{1,0},b_{0,1},b_{0,0},b_{1,1},b_{1,0},c_{0,1},c_{0,0},c_{1,1},c_{1,0} \in F_{q}</tt>.</p>
+
+<p id="_0c800411-3cae-ded9-4fe5-1f437bbc42ef">(3) The element <tt>A \in F_{q^{12}}</tt> is represented via the elements in <tt>F_{q}</tt>:<br /></p>
+
+<figure id="_296aa5ba-7011-0c20-5fb7-bcf28f199aea" class="figure"><pre id="_e4dc0946-7a11-9bc5-7322-e82366b6d1e5">A = \left( a_{1,1},a_{1,0},a_{0,1},a_{0,0},b_{1,1},b_{1,0},b_{0,1},b_{0,0},c_{1,1},c_{1,0},c_{0,1},c_{0,0} \right),</pre><figcaption>Figure 5</figcaption></figure>
+
+<p id="_0dd5a860-0bf2-f621-ffe0-4c4e6ce19d53">where <tt>a_{0,1},a_{0,0},a_{1,1},a_{1,0},b_{0,1},b_{0,0},b_{1,1},b_{1,0},c_{0,1},c_{0,0},c_{1,1},c_{1,0} \in F_{q}</tt>.</p>
+
+<p id="_2b5b649e-16b7-3299-3db8-344f4c3e11be">The identity element of <tt>F_{q^{2}}</tt> is <tt>(0,1)</tt>;</p>
+
+<p id="_394f6051-8f52-4a0f-8a6f-7bec4543d4c2">The identity element of <tt>F_{q^{4}}</tt> is <tt>(0,0,0,1)</tt>;</p>
+
+<p id="_d744b69a-09ae-080a-04cb-fe6c9ee1b654">The identity element of <tt>F_{q^{12}}</tt> is <tt>(0,0,0,0,0,0,0,0,0,0,0,1)</tt>;</p>
+
+<p id="_dda76e62-7599-2f48-e05b-0fd70e88cf70">Components in expansion domains represent the high-dimension on the left and the low-dimension on the right.</p>
+
+<p id="_a13f8f9a-70c6-6de0-830b-3a1e504d54e0">In the examples, elements of extension fields are all represented via elements of the base fields.</p>
+
+<p id="_46c4aef1-0a1d-d1c1-6744-806c86c101c9">##Annex A<br /> (informative)<br /> <br /> Example of digital signature algorithm</p>
+</div></div><div id="_5e98a865-3dba-c64a-db5f-b07ccd22cfb0"><h1 id="_7a8eacd3-2787-498f-6876-7a7b08034592"><a class="anchor" href="#_5e98a865-3dba-c64a-db5f-b07ccd22cfb0"></a><a class="header" href="#_5e98a865-3dba-c64a-db5f-b07ccd22cfb0">4　A.1 General requirements</a></h1><p id="_d9953a7c-9440-8f7b-a47d-156b3801dd0e">This annex adopts the cryptographic hash algorithm specified in GM/T 0004‒2012, where its input is a bit string of length less than <tt>2^{64}</tt>, and its output is a hash value of length 256 bits; this algorithm is denoted as <tt>H_{256}()</tt>.</p><p id="_49e384af-3eec-4a49-c29c-f5be94f265f0">In this annex, all numbers are represented in hexadecimal: the leftmost bit is the most significant bit, and the rightmost bit is the least significant bit.</p><p id="_19a140d1-4108-82fc-b3cb-c2a59908bdd6">In this annex, all messages adopt the ASCII encoding.</p></div><div id="_64eb53a2-09c3-394b-bd27-d5b90ee593d0"><h1 id="_1c04d437-4e56-0894-7379-449454f0c79d"><a class="anchor" href="#_64eb53a2-09c3-394b-bd27-d5b90ee593d0"></a><a class="header" href="#_64eb53a2-09c3-394b-bd27-d5b90ee593d0">5　Digital signature and verification</a></h1><p id="_86d741c4-9a13-f76c-af68-802238b56681">The elliptic curve equation: <tt>y^{2} = x^{3} + b</tt>;</p><p id="_44270f04-3868-046d-7cd1-0bc8fc0d19d1">The characteristic of the base field <tt>q</tt>: B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p><p id="_e54c361b-dac0-ec48-f5c2-eabc0ba9dc43">The equation parameter <tt>b</tt>: 05</p><p id="_129fb873-41fe-27eb-b02c-0b582e491968">The order <tt>N</tt> of <tt>\mathbb{G}_{1},\mathbb{G}_{2}</tt>: B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p><p id="_9b08a8ac-5d53-280a-c51a-7fe3f4e26211">The cofactor <tt>cf</tt>: 1</p><p id="_091f57bd-78ca-0ece-d0a5-0200eb609b7f">The embedding degree <tt>k</tt>: 12</p><p id="_948e5cbb-c48f-63c7-8ce1-10c207be3d8e">The twisted curve parameter <tt>\beta</tt>: <tt>\sqrt{- 2}</tt></p><p id="_ebd4ac06-9484-47e1-9843-feaa31d27f10">The generator <tt>P_{1} = (x_{P_{1}},\ y_{P_{1}})</tt> of <tt>\mathbb{G}_{1}</tt>:</p><p id="_8bc99bc9-48e3-bc89-0538-e6080f18fe4d"><tt>x_{P_{1}}</tt>: 93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p><p id="_4bb70a01-3473-23db-24ad-5b94c1691eda"><tt>y_{P_{1}}</tt>: 21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p><p id="_fe79c00e-04c8-d167-9fa6-8869ef7e63fe">The generator <tt>P_{2} = (x_{P_{2}},\ y_{P_{2}})</tt> of <tt>\mathbb{G}_{2}</tt>:</p><p id="_607cb136-fdca-791c-57e1-345076d9f8fc"><tt>x_{P_{2}}</tt>: (85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141, 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B)</p><p id="_d6af4d49-bf48-f4e2-dd6c-3a3b68fc31fd"><tt>y_{P_{2}}</tt>: (17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96, A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7)</p><p id="_bb351c56-d809-c2f7-5628-f4206a3542fc">The bilinear pairing identifier <tt>eid</tt>: <tt>0x04</tt></p><p id="_d213159d-2407-6c12-0eee-9bdc6e61c86c"><b>The related values in the generation of master signature key and the user’s signature private key:</b></p><p id="_3a7d2c3b-1b20-88d3-59c7-e487b259b2d9">The master signature private key <tt>ks</tt>: 0130E7 8459D785 45CB54C5 87E02CF4 80CE0B66 340F319F 348A1D5B 1F2DC5F4</p><p id="_51f42ebe-0448-e7ac-8f36-93ec4bc89fd8">The master signature public key <tt>P_{pub - s} = \lbrack ks\rbrack P_{2} = (x_{P_{pub - s}},y_{P_{pub - s}})</tt>:</p><p id="_62f55adb-79b8-bd62-9aa6-7efb489e2c55"><tt>x_{P_{pub - s}}</tt>: (9F64080B 3084F733 E48AFF4B 41B56501 1CE0711C 5E392CFB 0AB1B679 1B94C408, 29DBA116 152D1F78 6CE843ED 24A3B573 414D2177 386A92DD 8F14D656 96EA5E32)</p><p id="_e6fdbb6d-404d-39a0-ed60-aa212380b672"><tt>y_{P_{pub - s}}</tt>: (69850938 ABEA0112 B57329F4 47E3A0CB AD3E2FDB 1A77F335 E89E1408 D0EF1C25, 41E00A53 DDA532DA 1A7CE027 B7A46F74 1006E85F 5CDFF073 0E75C05F B4E3216D)</p><p id="_8b1742d1-c3ed-87eb-6b16-302d400b6674">The identifier of the generate function of the signature private key <tt>hid</tt>: 0x01</p><p id="_4aef8a88-78da-08a8-d0ba-383158d6ad90">The identity <tt>ID_{A}</tt> of the entity A: Alice</p><p id="_d57fe105-9a79-7d5b-89ee-d36ea91393d2">The hexadecimal representation of <tt>ID_{A}</tt>: 416C6963 65</p><p id="_50dabbec-444c-7ddf-fdfe-b138303c837c">Computing <tt>t_{1} = H_{1}(ID_{A} \parallel hid,N) + ks</tt> in <tt>F_{N}</tt>:</p><p id="_e0c3f795-27ff-4dfe-ed16-5bf8e4255e3d"><tt>ID_{A} \parallel hid</tt>: 416C6963 6501</p><p id="_8002a2ec-6d70-ae8f-7f01-dc44e58bb6ab"><tt>H_{1}(ID_{A} \parallel hid,N)</tt>: 2ACC468C 3926B0BD B2767E99 FF26E084 DE9CED8D BC7D5FBF 418027B6 67862FAB</p><p id="_c11413c6-f423-da40-0b90-73ee4889a5df"><tt>t_{1}</tt>: 2ACD7773 BD808842 F841D35F 87070D79 5F6AF8F3 F08C915E 760A4511 86B3F59F</p><p id="_7378a6d7-0353-cb32-c415-2e36e34f8091">Computing <tt>t_{2} = ks \cdot t_{1}^{- 1}</tt> in <tt>F_{N}</tt>:</p><p id="_52e99442-3b40-898f-802d-9bf5a38c0803"><tt>t_{2}</tt>: 291FE3CA C8F58AD2 DC462C8D 4D578A94 DAFD5624 DDC28E32 8D293668 8A86CF1A</p><p id="_e464203a-ebd5-6b54-dae7-d50f72f5935e">The signature private key <tt>ds_{A} = \left\lbrack t_{2} \right\rbrack P_{1} = \left( x_{ds_{A}},y_{ds_{A}} \right):</tt></p><p id="_f902739a-a6f5-9752-f30c-d6cbe7fb08b6"><tt>x_{ds_{A}}</tt>: A5702F05 CF131530 5E2D6EB6 4B0DEB92 3DB1A0BC F0CAFF90 523AC875 4AA69820</p><p id="_a5e6ce78-0978-08ee-77e8-dfb65e6f1db8"><tt>y_{ds_{A}}</tt>: 78559A84 4411F982 5C109F5E E3F52D72 0DD01785 392A727B B1556952 B2B013D3</p><p id="_6bc1b40a-4d9c-75ba-4095-098dbfd3953e"><b>The related values in the process of signature:</b></p><p id="_5800cdfc-ae06-b140-e172-4d46dec10f97">The message <tt>M</tt> to be signed: Chinese IBS standard</p><p id="_12fe0913-b5bd-8b8f-b351-a68ebc5c482b">The hexadecimal representation of <tt>M</tt>: 4368696E 65736520 49425320 7374616E 64617264</p><p id="_0756f0f7-5387-a4de-fb23-3030dbbedde5">Computing the element <tt>g = e(P_{1},P_{pub - s})</tt> in <tt>\mathbb{G}_{T}</tt>:</p><p id="_66769b3b-96ab-48b7-7056-59698b031db4">(4E378FB5 561CD066 8F906B73 1AC58FEE 25738EDF 09CADC7A 29C0ABC0 177AEA6D, 28B3404A 61908F5D 6198815C 99AF1990 C8AF3865 5930058C 28C21BB5 39CE0000, 38BFFE40 A22D529A 0C66124B 2C308DAC 92299126 56F62B4F ACFCED40 8E02380F, A01F2C8B EE817696 09462C69 C96AA923 FD863E20 9D3CE26D D889B55E 2E3873DB, 67E0E0C2 EED7A699 3DCE28FE 9AA2EF56 83430786 0839677F 96685F2B 44D0911F, 5A1AE172 102EFD95 DF7338DB C577C66D 8D6C15E0 A0158C75 07228EFB 078F42A6, 1604A3FC FA9783E6 67CE9FCB 1062C2A5 C6685C31 6DDA62DE 0548BAA6 BA30038B, 93634F44 FA13AF76 169F3CC8 FBEA880A DAFF8475 D5FD28A7 5DEB83C4 4362B439, B3129A75 D31D1719 4675A1BC 56947920 898FBF39 0A5BF5D9 31CE6CBB 3340F66D, 4C744E69 C4A2E1C8 ED72F796 D151A17C E2325B94 3260FC46 0B9F73CB 57C9014B, 84B87422 330D7936 EABA1109 FA5A7A71 81EE16F2 438B0AEB 2F38FD5F 7554E57A, AAB9F06A 4EEBA432 3A7833DB 202E4E35 639D93FA 3305AF73 F0F071D7 D284FCFB)</p><p id="_89e749f1-e128-5f88-8219-683ef808013e">Generating random number <tt>r</tt>: 033C86 16B06704 813203DF D0096502 2ED15975 C662337A ED648835 DC4B1CBE</p><p id="_96eeeb6e-780f-f213-e4ca-2ab651afc26f">Computing the element <tt>w = g^{r}</tt> in <tt>\mathbb{G}_{T}</tt>:</p><p id="_f2678aff-dcfd-0518-a7ed-43e85582b022">(81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C 4099608F 8612C607 8ACD7563, 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8 BCA1680F, 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E, 8EAF5D17 9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58, A543D256 09AE9439 20679194 ED30328B B33FD156 60BDE485 C6B79A7B 32B01398, 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8 4F7AB1FF 33679BCA 575D6765, 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED E5440DDF, 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897, 44643CEA D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5, 898D6084 8026B7EF B8FCC1B2 442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD, 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92 CAD7D150 1BAE30F7 50B3A9BD, 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53 C8F68E42)</p><p id="_474ad165-94c3-5522-d118-5dc6cb57ca33">Computing <tt>{h = H}_{2}(M \parallel w,N)</tt>:</p><p id="_1469c95a-9927-6be2-bd92-8fadb7f817c1"><tt>M \parallel w</tt>:</p><p id="_45bc28d2-f43e-be59-2f31-3281d9d22acc">4368696E 65736520 49425320 7374616E 64617264 81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C 4099608F 8612C607 8ACD7563 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8 BCA1680F 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E 8EAF5D17 9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58 A543D256 09AE9439 20679194 ED30328B B33FD156 60BDE485 C6B79A7B 32B01398 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8 4F7AB1FF 33679BCA 575D6765 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED E5440DDF 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897 44643CEA D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5 898D6084 8026B7EF B8FCC1B2 442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92 CAD7D150 1BAE30F7 50B3A9BD 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53 C8F68E42</p><p id="_b541a013-cb3d-f4b1-42d3-7d4fe848cdc4"><tt>h</tt>: 823C4B21 E4BD2DFE 1ED92C60 6653E996 66856315 2FC33F55 D7BFBB9B D9705ADB</p><p id="_6e09fb2a-96e3-9175-b45e-0852426124ed">Computing <tt>l = (r - h)\ \text{mod}\ N</tt>: 3406F164 3496DFF8 385C82CF 5F4442B0 123E89AB AF898013 FB13AE36 D9799108</p><p id="_29676bf6-e296-1e46-b54c-f280962c24bc">Computing the element <tt>S = \lbrack l\rbrack ds_{A} = (x_{S},y_{S})</tt> in <tt>\mathbb{G}_{1}</tt>:</p><p id="_7a343105-4f96-5650-272c-e0f976976857"><tt>x_{S}</tt>: 73BF9692 3CE58B6A D0E13E96 43A406D8 EB98417C 50EF1B29 CEF9ADB4 8B6D598C</p><p id="_b416d6bc-5c90-a62e-e24b-c6ab14b4a474"><tt>y_{S}</tt>: 856712F1 C2E0968A B7769F42 A99586AE D139D5B8 B3E15891 827CC2AC ED9BAA05</p><p id="_ccdc479b-14d6-7ec9-c3e7-4a862a0db3ef">The signature <tt>(h,S)</tt> of the message <tt>M</tt>:</p><p id="_63f597e8-27bb-ab81-e02b-426570d77807"><tt>h</tt>: 823C4B21 E4BD2DFE 1ED92C60 6653E996 66856315 2FC33F55 D7BFBB9B D9705ADB</p><p id="_7f1ac927-4d86-1871-3b8a-2542b1595e8a"><tt>S</tt>: 04 73BF9692 3CE58B6A D0E13E96 43A406D8 EB98417C 50EF1B29 CEF9ADB4 8B6D598C 856712F1 C2E0968A B7769F42 A99586AE D139D5B8 B3E15891 827CC2AC ED9BAA05</p><p id="_3bf38077-9e74-225b-0827-91a99f6b6feb"><b>The related values in the process of verification</b>:</p><p id="_53a62af1-5e73-4731-9b76-e02dbf96ddc1">Computing the element <tt>g = e(P_{1},P_{pub - s})</tt> of <tt>\mathbb{G}_{T}</tt>:</p><p id="_fcb13e12-29fa-3f72-3ce5-e7fbeae35d9a">(4E378FB5 561CD066 8F906B73 1AC58FEE 25738EDF 09CADC7A 29C0ABC0 177AEA6D, 28B3404A 61908F5D 6198815C 99AF1990 C8AF3865 5930058C 28C21BB5 39CE0000, 38BFFE40 A22D529A 0C66124B 2C308DAC 92299126 56F62B4F ACFCED40 8E02380F, A01F2C8B EE817696 09462C69 C96AA923 FD863E20 9D3CE26D D889B55E 2E3873DB, 67E0E0C2 EED7A699 3DCE28FE 9AA2EF56 83430786 0839677F 96685F2B 44D0911F, 5A1AE172 102EFD95 DF7338DB C577C66D 8D6C15E0 A0158C75 07228EFB 078F42A6, 1604A3FC FA9783E6 67CE9FCB 1062C2A5 C6685C31 6DDA62DE 0548BAA6 BA30038B, 93634F44 FA13AF76 169F3CC8 FBEA880A DAFF8475 D5FD28A7 5DEB83C4 4362B439, B3129A75 D31D1719 4675A1BC 56947920 898FBF39 0A5BF5D9 31CE6CBB 3340F66D, 4C744E69 C4A2E1C8 ED72F796 D151A17C E2325B94 3260FC46 0B9F73CB 57C9014B, 84B87422 330D7936 EABA1109 FA5A7A71 81EE16F2 438B0AEB 2F38FD5F 7554E57A, AAB9F06A 4EEBA432 3A7833DB 202E4E35 639D93FA 3305AF73 F0F071D7 D284FCFB)</p><p id="_343781ff-80d9-f4ab-4cb4-9dc7c0a75c19">Computing the element <tt>t = g^{h'}</tt> of <tt>\mathbb{G}_{T}</tt>:</p><p id="_fc469ca5-8a2e-b842-1dbc-abac6699e050">(B59486D6 F3AE4649 ADF387C5 A22790E4 2B98051A 339B3403 B17B1F2B 38259EFE, 1632C30A A86001F5 2EEFED51 7AA672D7 0F03AF3E E9197017 EDA43143 6CFBDACE, 2F635B5B 0243F6F4 876A1D91 49EAFAB7 1060EA43 52DE6D4A 83B5F8F3 DF73EFF0, 3A27F33E 024339B8 3F16E58A E524A5FA A3E7FD00 9568A9FF 23752BC8 DD85B704, 08208E26 734BC667 31AEE530 692B3AE2 77EA70D6 BBAF8F48 5295D067 E67B3B4F, 1DBDDD78 126E962E 950CEBB3 85C3F7A3 E0A5597F 9C3B9FB3 F5DAC3DA A85FD016, 189E64A3 C0A0D876 11A83AEC 8F3A3688 C0ABF2F6 4860CF33 1463ACB3 A4AABB04, 6E3FA26F 762D1A23 71601BE0 0DA702B1 A726273C E843D991 CE5C2EAB AB2EAC6F, A5BCFFD5 40EE56B5 A26CCDA5 66FD8ABC 3615CB7D EA8F240E 0BF46158 16C2B23E, A074A0AA 62A26C28 3F11543C ECDEA524 2113FE2E 982CCBDA 2D495EF6 C05550A6, 2E3F160C 96C16059 5A1034B5 15692066 8A7BEE5E 82E0B8BE 06963FDD BDEB5AAE, 0DCF9EA2 8617B596 5313B917 D556DA0D 3A557C41 12CE1C4A 06B327D7 DC18273D)</p><p id="_be8f4ad1-62fa-d074-c22a-f7d81f39d447">Computing <tt>{h_{1} = H}_{1}(ID_{A} \parallel hid,N)</tt>:</p><p id="_82defd60-34fb-4fe0-f3a5-edc0323fb1b6"><tt>ID_{A} \parallel hid</tt>: 416C6963 6501</p><p id="_718975e5-0839-ed18-2644-150da77989a3"><tt>h_{1}</tt>: 2ACC468C 3926B0BD B2767E99 FF26E084 DE9CED8D BC7D5FBF 418027B6 67862FAB</p><p id="_db75f900-6734-d4a7-dbab-4ae88d7c8ddb">Computing the element <tt>P = \left\lbrack h_{1} \right\rbrack P_{2} + P_{pub - s} = (x_{P},y_{P})</tt> of <tt>\mathbb{G}_{2}</tt>:</p><p id="_8939ba4a-881f-9c08-72fb-8c33b59b43af"><tt>x_{P}</tt>: (511F2C82 3C7484DD FC16BBC5 3AAD33B7 8D2429AF CF7F8AD8 B72261B4 E1FFCF79, 7B234E1D 623A172A AA89164A F3E828B4 D0E49CE6 EC5C7FE9 2E657272 250CBAF6)</p><p id="_08e5fb90-8be1-05f5-028d-2f8e4621fefa"><tt>y_{P}</tt>: (4831DD31 3EC39FDA 59F3E14F EBCFF784 8D11875D 805662D2 6969CF70 5D46ED70, 73B542A6 9058F460 1AC19F23 72036863 68FEC436 C13C2B07 61F9F9B6 E14A36E4)</p><p id="_5e5b62dd-b37a-589f-197b-d4918842c033">Computing the element <tt>u = e(S',P)</tt> of <tt>\mathbb{G}_{T}</tt>:</p><p id="_d8d9144f-d392-6bd1-9283-5af01a642b27">(A97A1713 04A0316F C8BA21B9 11289C43 71E73B7D 2163AC5B 44F3B525 88EB69A1, 1838972B F0CA86E1 7147468A 869A3261 FCC27993 AA50E367 27918ED5 ABD71C0C, 291663C4 9DF9B4A8 2B122412 B749BF14 4341F2E2 25645061 45E0B771 73496F50, ABB3B115 E006FAE8 EC3CB133 F411DF05 B32CFA15 7716082D EEDF7BDB 188966DF, 5FCC7DBD FC714FC8 989E0331 83814227 5EAE6B63 09BAD1DE FE28263A D66E6780, 48697F5C 62EE4342 325A9EF0 3775A52F 1C0B9D5F B08D99E8 D65A436B 8A9AF05E, 5C53DC7E 4D8A0B75 57920B21 FA5F2E75 B38C4445 F0CF9153 AC412724 0530F5D5, 01BBD7B3 4565F80C CB452809 3CE9FAFD F6AD84FD 620F3B5B C324DA19 BB665151, 4AE8D623 18D2BA35 F9494189 100BCD82 F1B1399B 0B148677 00D3D7A2 43D02D3A, 701409A6 6ED452DE C4586735 CF363137 9501DC75 6466F6F1 8E3BC002 722531AE, 7B9A10CE B34F1195 6A04E306 4663D87B 844B452C 3D81C91A 8223938D 1A9ABBC4, 753A274B 8E9E35AF 503B7C2E 39ABB32B C8674FC8 EC012D8B EBDFFF2F E0985F85)</p><p id="_32bfbb16-0703-3b28-8e20-6bdce8becb2c">Computing the element <tt>w' = u \cdot t</tt> of <tt>\mathbb{G}_{T}</tt>:</p><p id="_c8546321-2f6c-0748-604b-3f5bdd4286af">(81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C 4099608F 8612C607 8ACD7563, 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8 BCA1680F, 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E, 8EAF5D17 9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58, A543D256 09AE9439 20679194 ED30328B B33FD156 60BDE485 C6B79A7B 32B01398, 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8 4F7AB1FF 33679BCA 575D6765, 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED E5440DDF, 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897, 44643CEA D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5, 898D6084 8026B7EF B8FCC1B2 442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD, 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92 CAD7D150 1BAE30F7 50B3A9BD, 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53 C8F68E42)</p><p id="_c8b9fc18-a674-6063-ff81-e40ee01f7c57">Computing <tt>h_{2} = H_{2}(M' \parallel w',\ N)</tt>:</p><p id="_e8c8b2e7-aa3d-564b-6096-7179e4c692e6"><tt>M' \parallel w'</tt>:</p><p id="_748b4b17-07be-1d06-9834-23ee13732ed1">4368696E 65736520 49425320 7374616E 64617264 81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C 4099608F 8612C607 8ACD7563 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8 BCA1680F 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E 8EAF5D17 9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58 A543D256 09AE9439 20679194 ED30328B B33FD156 60BDE485 C6B79A7B 32B01398 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8 4F7AB1FF 33679BCA 575D6765 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED E5440DDF 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897 44643CEA D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5 898D6084 8026B7EF B8FCC1B2 442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92 CAD7D150 1BAE30F7 50B3A9BD 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53 C8F68E42</p><p id="_11ccf013-2fd6-6474-07f0-444334f08dcf"><tt>h_{2}</tt>: 823C4B21 E4BD2DFE 1ED92C60 6653E996 66856315 2FC33F55 D7BFBB9B D9705ADB</p><p id="_e3e13df9-1a0a-1d2c-f30f-282c7a9248cb"><tt>h_{2} = h</tt>, hence verification is successful.</p><p id="_68386832-b053-eca9-56a8-a47a0fc9d7c7">##Annex B<br /> (informative)<br /> <br /> Example of key exchange protocol</p></div><div id="_254ce9ca-c589-7f56-29de-10ba676189c2"><h1 id="_36456abc-e30c-4785-98f1-dc55e7635c7b"><a class="anchor" href="#_254ce9ca-c589-7f56-29de-10ba676189c2"></a><a class="header" href="#_254ce9ca-c589-7f56-29de-10ba676189c2">6　B.1 General requirements</a></h1><p id="_10a62d63-1336-e689-1fa0-314c13b730d0">This annex adopts the cryptographic hash algorithm specified in GM/T 0004‒2012, where its input is a bit string of length less than <tt>2^{64}</tt>, and its output is hash value of length 256 bits; this algorithm is denoted as <tt>H_{256}()</tt>.</p><p id="_97bd4d43-bea7-bcd4-b9c7-cff5b34b189a">In this annex, all numbers are represented in hexadecimal, the leftmost bit is the most significant bit, and the rightmost bit is the least significant bit.</p></div><div id="_bb3c0b3f-33cc-cc5e-580e-6e2fe5863031"><h1 id="_0871b4ef-3998-5c23-32ca-396408d91e6b"><a class="anchor" href="#_bb3c0b3f-33cc-cc5e-580e-6e2fe5863031"></a><a class="header" href="#_bb3c0b3f-33cc-cc5e-580e-6e2fe5863031">7　B.2 Key exchange</a></h1><p id="_9df70fc5-e257-ab92-a4de-eb4ad28764a4">The elliptic curve equation: <tt>y^{2} = x^{3} + b</tt>;</p><p id="_f53b2053-03f8-5862-3b37-d1e7c229171a">The characteristic of the base field <tt>q</tt>: B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p><p id="_5ec2aa07-cf60-9202-bfdb-dc3a19e25197">The equation parameter <tt>b</tt>: 05</p><p id="_5335f164-6a05-d946-64ee-d28e3db2a2ab">The order <tt>N</tt> of <tt>\mathbb{G}_{1},\mathbb{G}_{2}</tt>: B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p><p id="_7aedfb7b-7dcf-c388-6aac-38e6a2fa8111">The cofactor <tt>cf</tt>: 1</p><p id="_a4665f50-0b57-bd29-111f-68c96cd4c9ae">The embedding degree <tt>k</tt>: 12</p><p id="_886d7738-e06f-4bc7-5e20-fa1ac5e92b05">The twisted curve parameter <tt>\beta</tt>: <tt>\sqrt{- 2}</tt></p><p id="_302005c7-4933-8d03-d05a-4f13cfb5384f">The generator <tt>P_{1} = (x_{P_{1}},\ y_{P_{1}})</tt> of <tt>\mathbb{G}_{1}</tt>:</p><p id="_ca8fb42d-fde2-22b0-eb2a-375af9d5807d"><tt>x_{P_{1}}</tt>: 93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p><p id="_e8790559-3d1d-1ac3-f71b-8315192e767a"><tt>y_{P_{1}}</tt>: 21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p><p id="_b1bce87a-de43-7509-2901-52ad118a5b08">The generator <tt>P_{2} = (x_{P_{2}},\ y_{P_{2}})</tt> of <tt>\mathbb{G}_{2}</tt>:</p><p id="_c386ccf7-37d3-df43-9852-7b65076c44d9"><tt>x_{P_{2}}</tt>: (85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141, 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B)</p><p id="_c1d06028-8666-5aee-c34d-2075b8e44981"><tt>y_{P_{2}}</tt>: (17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96, A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7)</p><p id="_1dccf715-7276-b7d4-394d-4a93afdec658">The bilinear pairing identifier <tt>eid</tt>: 0x04</p><p id="_f5317d52-26c7-de3f-8cbb-67c1bc370bdf"><b>The related values in the generation of master encryption key and the user’s encryption private key:</b></p><p id="_290953d5-a72c-ccba-90b6-b3d3599d8c02">The master encryption private key <tt>ke</tt>: 02E65B 0762D042 F51F0D23 542B13ED 8CFA2E9A 0E720636 1E013A28 3905E31F</p><p id="_23eed731-f129-31f0-786d-734be809484d">The master encryption public key <tt>P_{pub - e} = \lbrack ke\rbrack P_{1} = (x_{P_{pub - e}},y_{P_{pub - e}})</tt>:</p><p id="_a5eed597-e998-2965-aa54-7eabc1b36256"><tt>x_{P_{pub - e}}</tt>: 91745426 68E8F14A B273C094 5C3690C6 6E5DD096 78B86F73 4C435056 7ED06283</p><p id="_f11705f5-6775-309b-4f7a-f4b13135671e"><tt>y_{P_{pub - e}}</tt>: 54E598C6 BF749A3D ACC9FFFE DD9DB686 6C50457C FC7AA2A4 AD65C316 8FF74210</p><p id="_7c9ca34e-61f9-342c-2fe6-1ded1920de44">The identifier of the generate function of the encryption private key <tt>hid</tt>: <tt>0x03</tt></p><p id="_724a5385-9381-5dd8-f98d-aa5f4f355dcb">The identity <tt>ID_{A}</tt> of the entity A: Alice</p><p id="_47bcff08-f84d-d40a-6ba9-040fad70f770">The hexadecimal representation of <tt>ID_{A}</tt>: 416C6963 65</p><p id="_2a5e7e5a-11dd-3b22-96ef-e60c41e18d55">Computing <tt>t_{1} = H_{1}(ID_{A}||hid,\ N) + ke</tt> in <tt>F_{N}</tt>:</p><p id="_aa6e12ce-7b09-0f5e-baa5-13bb1424c763"><tt>ID_{A} \parallel hid</tt>: 416C6963 6503</p><p id="_e70dc786-2b1c-89e4-e51e-0cf738a8112b"><tt>H_{1}(ID_{A}||hid,\ N)</tt>: 32DEE8AA D2DF2DB7 2C087F89 AA5FDA45 1B94D31A BD03F8E3 6A057FE2 CD160014</p><p id="_c947be6f-094e-cafb-d9d6-d139c7754a73"><tt>t_{1}</tt>: 32E1CF05 DA41FDFA 21278CAC FE8AEE32 A88F01B4 CB75FF19 8806BA0B 061BE333</p><p id="_2927c1b4-f512-bcc8-a567-b7e5608ed534">Computing <tt>t_{2} = ke \cdot t_{1}^{- 1}</tt> in <tt>F_{N}</tt>:</p><p id="_341d435b-bac6-03c7-46be-4aadf09a2670"><tt>t_{2}</tt>: 8C6C41DE ECB6FDDA 9E304420 13EF97E8 1FC55EEC 23ECDD47 500B3E30 156438EB</p><p id="_a354df3b-697c-a456-46be-1d5d2851a928">Computing <tt>de_{A} = \left\lbrack t_{2} \right\rbrack P_{2} = \left( x_{de_{A}},y_{de_{A}} \right):</tt></p><p id="_00a7e32f-9053-2141-44bb-f844c41ecd5b"><tt>x_{de_{A}}</tt>: (4C5EC9C8 CA8DEBA2 38CC3E50 0458F514 7911F225 1A4BD0AA 903BB5F8 D5FD23B4, 0360DBBD D69A0573 0775BB3F 8AD799CC 571DCB88 3D417B8D 239302BD 90097C6B)</p><p id="_2f60e575-63a7-d4a4-c3bc-e1ef7712e8d5"><tt>y_{de_{A}}</tt>: (21F05A64 F6592874 00F2D202 72329F2A 80EB6076 7C9FF9D2 3CE8046A F5C950D0, 68AFFFD5 03C768A7 65731F62 FC3CB7B7 705456D4 0830E868 CC17A7F9 51855678)</p><p id="_8cf82df9-b040-7cd2-078f-ad59c7652993">The identity <tt>ID_{B}</tt> of the entity B: Bob</p><p id="_0412f7aa-5b1c-0df5-e9a5-de4e0989df17">The hexadecimal representation of <tt>ID_{B}</tt>: 426F62</p><p id="_d827fd6b-53ee-a245-1865-3112f0252d15">Computing <tt>t_{3} = H_{1}(ID_{B}||hid,\ N) + ke</tt> in <tt>F_{N}</tt>:</p><p id="_0d2bc242-77cc-aeed-93fa-a5c50809a875"><tt>ID_{B} \parallel hid</tt>: 426F6203</p><p id="_0d30bda3-3393-0d1c-d3fe-87c8f4d9e5d3"><tt>H_{1}(ID_{B}||hid,\ N)</tt>: 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p><p id="_9efe4984-0220-1f15-d947-3912e4245933"><tt>t_{3}</tt>: 9CB4DC83 9443B553 38ED7F57 99AE13B0 8EDAD6AC B667F836 69868EA2 5DBE0A35</p><p id="_1d3a6bbd-7b37-c53a-6dbf-b5665f2abca7">Computing <tt>t_{4} = ke \cdot t_{3}^{- 1}</tt> in <tt>F_{N}</tt>:</p><p id="_cc0ff9ef-4958-298e-2f82-57ba44801f3d"><tt>t_{4}</tt>: 965F05D0 1B5E3284 145DAB2C AC0C9EF0 362FF06A 82A0ECEE A92CA016 C294946F</p><p id="_94d83cde-c10b-1070-6979-92a93419e6f1">Computing <tt>de_{B} = \left\lbrack t_{4} \right\rbrack P_{2} = \left( x_{de_{B}},y_{de_{B}} \right):</tt></p><p id="_5d389ba9-00ee-1b19-09d8-1b6bf57a7939"><tt>x_{de_{B}}</tt>: (713E27FB 1C09A61A 08626545 78D4A645 0E1493EF EC23DB0F 7C428B99 DDFDDDE8, 0D9C3B42 2AEBB8AB FC847D8A AB1348B6 F96F103D CEDCD7A5 DC907103 6706AF22)</p><p id="_ac238a84-5178-3792-a2b4-cebb0cc4e3b9"><tt>y_{de_{B}}</tt>: (83F7CED7 74B11E44 D56FD481 37E97AC7 51BDF497 E442DCFE AD941199 8293A4D9, 011D5E96 6FEDB249 E02F1A53 9E362C42 CD9E70D0 CE83F33D E494583F 6DD04276)</p><p id="_aae2facd-7557-7aa9-4f4f-56c5f044862a">The length <tt>klen</tt> of the exchanged key: 0×80</p><p id="_6f4c2bed-eb71-0e01-7a87-8d9a7bf6436b"><b>The related values in the steps A1—A4 in the process of key exchange</b>:</p><p id="_f1946bcf-5a0c-065d-213d-34adaf509f59">Computing <tt>Q_{B} = \lbrack H_{1}\left( ID_{B} | |hid,\ N) \right\rbrack P_{1} + P_{pub - e} = (x_{Q_{B}},y_{Q_{B}})</tt>:</p><p id="_d5e3e82e-9acd-b179-508f-5362556790c1"><tt>ID_{B} \parallel hid</tt>: 426F6202</p><p id="_c666d3d6-0e76-ae89-708b-92118c582e9d"><tt>H_{1}(ID_{B} \parallel hid,\ N)</tt>: 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p><p id="_c2392c2c-4b0e-ec12-fe08-ca07084fa359"><tt>x_{Q_{B}}</tt>: 6D57AED3 264CA6E0 A1E35C94 369142B4 94504FAE E3C2C146 6B1A046D CE67FE22</p><p id="_3f553bcb-3596-1469-6842-2d8874c56093"><tt>y_{Q_{B}}</tt>: 2336CA2B 93CDB461 5BC395AC 9D0F158B 0160F636 C3DD3862 364A15C5 C5218B9B</p><p id="_0874f967-1739-7d59-ba5f-bded645b49ac"><tt>r_{A}</tt>: 5879 DD1D51E1 75946F23 B1B41E93 BA31C584 AE59A426 EC1046A4 D03B06C8</p><p id="_f095e4e3-963b-fc1d-8d01-68da6d39caa0">Computing <tt>R_{A} = \left\lbrack r_{A} \right\rbrack Q_{B} = (x_{R_{A}},y_{R_{A}})</tt>:</p><p id="_f5c0f7fc-3beb-322c-f231-51b6e250a172"><tt>x_{R_{A}}</tt>: 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC</p><p id="_2b4957b5-5c6c-bfec-3056-c2cd7837e199"><tt>y_{R_{A}}</tt>: 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726</p><p id="_e3e2bef9-812c-7e30-f813-d8639190f9c7"><b>The related values in the steps B1—B7 in the process of key exchange</b>:</p><p id="_f37cbf94-570c-b54b-f542-e0a7299a2b0e">Computing <tt>Q_{A} = \lbrack H_{1}\left( ID_{A} | |hid,\ N) \right\rbrack P_{1} + P_{pub - e} = (x_{Q_{A}},y_{Q_{A}})</tt>:</p><p id="_6e58b949-8edd-f63c-5c19-5b61e9ec38e7"><tt>ID_{A} \parallel hid</tt>: 416C6963 6502</p><p id="_04d8275e-5ba8-7e7f-c227-3553e2059c89"><tt>H_{1}(ID_{A} \parallel hid,\ N)</tt>: 32DEE8AA D2DF2DB7 2C087F89 AA5FDA45 1B94D31A BD03F8E3 6A057FE2 CD160014</p><p id="_4282802a-172f-f7ad-4b4a-b501f818af0a"><tt>x_{Q_{A}}</tt>: 1CF00974 AB8AE009 7EAFFDDC B2425184 16DF388A 7DEBAF8B D1C2AE23 DA028C26</p><p id="_a7331c33-31df-2d02-31a4-e78f5c1c6d84"><tt>y_{Q_{A}}</tt>: 97D25B78 504195C4 19600AAB B38E7D2B BACFC13D B28DC48D 371A2651 BB1820DA</p><p id="_b42c32f0-26a0-5513-4425-1f9c0fbed6f7"><tt>r_{B}</tt>: 018B98 C44BEF9F 8537FB7D 071B2C92 8B3BC65B D3D69E1E EE213564 905634FE</p><p id="_73cbeb62-474b-bb12-f64f-685e144e0975">Computing <tt>R_{B} = \left\lbrack r_{B} \right\rbrack Q_{A} = (x_{R_{B}},y_{R_{B}})</tt>:</p><p id="_b8beea11-f776-cdcb-2c6b-d6c67959da42"><tt>x_{R_{B}}</tt>: 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828</p><p id="_d79170ee-aa82-b961-428c-717f3bdc414a"><tt>y_{R_{B}}</tt>: 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p><p id="_2f025cc8-dfcf-4d33-3b5a-f5aa7d7d4f41">Computing <tt>g_{1} = e(R_{A},de_{B})</tt>:</p><p id="_974be461-7bca-d61f-7f0e-17d75fb8031d">(28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134, 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1, A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E, 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40, 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1, 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB, 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05, 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D, 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC, 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93, 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765, 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437)</p><p id="_67b967e3-2fc7-b9cc-3325-6243789cb2d3">Computing <tt>g_{2} = e\left( P_{pub - e},P_{2} \right)^{r_{B}}</tt>:</p><p id="_9d001408-e7d9-52d5-3153-f6173a5c7028">(1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492, 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7, 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612, 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38, 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D, 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D, 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5, 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857, 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E, 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859, 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79, 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6)</p><p id="_947ab636-39d0-04fe-773e-26b7f3c44181">Computing <tt>g_{3} = g_{1}^{r_{B}}</tt>:</p><p id="_422ae998-ca6b-ff8b-1370-bb82f2a742a8">(A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7, 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2, 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204, 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2, ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01, B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795, 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851, 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827, 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F, 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133, 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D, 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148)</p><p id="_eea425c5-3288-c59f-3d1f-2bcdae46d3d1">Computing <tt>SK_{B} = KDF(ID_{A} \parallel R_{A} \parallel R_{B} \parallel g_{1} \parallel g_{2} \parallel g_{3},klen)</tt>:</p><p id="_6160fc64-3c41-03b2-c9ea-e4f51ffa1ec6"><tt>ID_{A} \parallel R_{A} \parallel R_{B} \parallel g_{1} \parallel g_{2} \parallel g_{3}</tt>:</p><p id="_6a53ec61-1b91-d6e5-c71e-675224d112b7">416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE 28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1 A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437 1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148</p><p id="_c54d0284-7c3a-374c-cd69-c71fde720569"><tt>SK_{B}</tt>: 68B20D30 77EA6E2B 82531583 6FDBC633</p><p id="_d1f32512-6771-6b23-b4c4-69359ec54f03">Computing <tt>S_{B} = H_{256}(0x82 \parallel g_{1} \parallel H_{256}(g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B}))</tt>:</p><p id="_80c2d6f4-b197-06f5-4407-b4d188a7c0b2"><tt>g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B}</tt>:</p><p id="_43a0f79c-a487-a674-cbc5-d1991905b775">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148 416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p><p id="_924f089e-c78f-b1bd-5971-98ae95dff17d"><tt>H_{256}(g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B})</tt>: B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p><p id="_778a3dd1-76c4-1873-a869-a74e746a3c25"><tt>0x82 \parallel g_{1} \parallel H_{256}(g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B})</tt>:</p><p id="_0cc36fe5-c34d-c082-64d0-d44edec94c75">8228542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p><p id="_c4f29796-9eff-1219-85d5-752a1bf4ac69"><tt>S_{B}</tt>: E122B3BF A8965562 AA0A4A92 B671A193 352F2832 8A129BFF 45C4DD26 2EBCB9EE</p><p id="_5fe29b50-14ca-0ae9-290b-ef93705b0c38"><b>The related values in the steps A5—A8 in the process of key exchange</b>:</p><p id="_a8d7cc29-7f33-ef16-7a9a-760be0633d91">Computing <tt>g_{1}' = e\left( P_{pub - e},P_{2} \right)^{r_{A}}</tt>:</p><p id="_b0ded6cc-572a-3586-4266-e7b458adc6e0">(28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134, 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1, A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E, 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40, 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1, 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB, 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05, 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D, 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC, 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93, 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765, 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437)</p><p id="_996b58d1-7c11-a270-d8e2-bdf54bcc56e3">Computing <tt>g_{2}' = e\left( R_{B},de_{A} \right)</tt>:</p><p id="_9155ee71-8095-dc6d-2297-a7fd431a0a5b">(1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492, 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7, 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612, 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38, 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D, 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D, 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5, 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857, 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E, 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859, 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79, 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6)</p><p id="_02badc35-c590-80a0-0f37-68eb538686b5">Computing <tt>g_{3}' = \left( g_{2}' \right)^{r_{A}}</tt>:</p><p id="_492fb341-42cd-0da0-6b45-81d77eab556c">(A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7, 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2, 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204, 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2, ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01, B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795, 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851, 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827, 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F, 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133, 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D, 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148)</p><p id="_b632726f-8156-034b-e6d9-fd24b9a93bdf">Computing <tt>S_{1} = H_{256}(0x82 \parallel g_{1}' \parallel H_{256}(g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B}))</tt>:</p><p id="_2d685f27-764a-306e-d510-98c70db5d9d7"><tt>g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B}</tt>:</p><p id="_7b480cf3-0d1a-549b-179e-8110fe294d57">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148 416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p><p id="_4a314a17-fec2-d2ed-c6fc-deef1297d9ed"><tt>H_{256}(g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B})</tt>: B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p><p id="_3d598889-1b84-24a1-0482-c33341e17a3d"><tt>0x82 \parallel g_{1}' \parallel H_{256}(g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B})</tt>:</p><p id="_f19704bc-eb3a-130e-6753-22c6ce58f1fd">8228542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p><p id="_8b5206eb-91e8-5c96-5fb5-9ad7474eca7b"><tt>S_{1}</tt>: E122B3BF A8965562 AA0A4A92 B671A193 352F2832 8A129BFF 45C4DD26 2EBCB9EE</p><p id="_884cebe0-a260-ba44-4052-1708754812de">Computing <tt>SK_{A} = KDF(ID_{A} \parallel {ID_{B} \parallel R}_{A} \parallel R_{B} \parallel g_{1}' \parallel g_{2}' \parallel g_{3}',klen)</tt>:</p><p id="_86afd17b-b016-8241-2142-efe39d0cda37"><tt>ID_{A} \parallel {ID_{B} \parallel R}_{A} \parallel R_{B} \parallel g_{1}' \parallel g_{2}' \parallel g_{3}'</tt>:</p><p id="_3478f2aa-de96-86f0-3567-fdd286e259e5">416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE 28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1 A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437 1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148</p><p id="_4e029e50-588a-60d7-2120-265638e39a17"><tt>SK_{A}</tt>: 68B20D30 77EA6E2B 82531583 6FDBC633</p><p id="_6f3f72c2-bad6-a763-e3d9-76529c671326">Computing <tt>S_{A} = H_{256}(0x83 \parallel g_{1}' \parallel H_{256}(g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B}))</tt>:</p><p id="_7dbaec3c-e3e2-83f3-6994-5d84de35fb61"><tt>g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B}</tt>:</p><p id="_570e3ef0-d2f6-043b-9744-af277dd8d3f6">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 8228542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F187A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p><p id="_a8066592-f8d1-1a32-6731-d95484f03ce0"><tt>H_{256}(g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B})</tt>: B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p><p id="_15a187f6-13e6-eeb4-a1c9-9693d5769e28"><tt>0x83 \parallel g_{1}' \parallel H_{256}(g_{2}' \parallel g_{3}' \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B})</tt>:</p><p id="_cb1edf51-a1a2-214c-a890-b75f05288ff4">8328542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p><p id="_13046cf9-83f2-60b7-51d8-a72c08a46eac"><tt>S_{A}</tt>: 6CD52312 17E73D80 548A1A65 DED17849 3F4282E6 E471FE3E F62271EA 758470E6</p><p id="_b98b4cd9-14d1-6cc7-5828-4e6a93317d4d"><b>The related values in the step B8 in the process of key exchange</b>:</p><p id="_59f1aff7-42e6-808c-f4b7-269100c245e2">Computing <tt>S_{2} = H_{256}\left( 0x83 \parallel g_{1} \parallel H_{256}\left( g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B} \right) \right)</tt>:</p><p id="_cc7c3df3-6e58-07c7-5099-bb3bb627a7cf"><tt>g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B}</tt>:</p><p id="_29284741-1ea7-a135-80f2-e2e5f8cc4fc3">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148 416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p><p id="_3e056f11-8212-1565-f654-67cbfbfb4347"><tt>H_{256}\left( g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B} \right)</tt>: B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p><p id="_9f63ed06-4326-6f42-3d4c-dee41e184d49"><tt>0x83 \parallel g_{1} \parallel H_{256}\left( g_{2} \parallel g_{3} \parallel {ID}_{A} \parallel {ID}_{B} \parallel R_{A} \parallel R_{B} \right)</tt>:</p><p id="_17e68fa0-4947-98b4-0fcd-5b45ba839a9d">8328542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p><p id="_d6464c50-a382-e555-0bd2-bbc978a863b1"><tt>S_{2}</tt>: 6CD52312 17E73D80 548A1A65 DED17849 3F4282E6 E471FE3E F62271EA 758470E6</p><p id="_854e3895-8356-5a1c-c1cf-cebafe3c950b">If <tt>S_{2} = S_{A}</tt>, key confirmation from A to B is successful.</p><p id="_db96798c-d5c7-c7ea-6bab-b3a06898f05f">##Annex C<br /> (informative)<br /> <br /> Example of key encapsulation mechanism</p></div><div id="_56a7b9ab-0077-88c6-241a-34cdf3db6ba7"><h1 id="_956dcf7e-1639-d687-4a79-aba54197bded"><a class="anchor" href="#_56a7b9ab-0077-88c6-241a-34cdf3db6ba7"></a><a class="header" href="#_56a7b9ab-0077-88c6-241a-34cdf3db6ba7">8　C.1 General requirements</a></h1><p id="_f92d4bf5-b754-76a6-09f5-e1dda252a54b">This annex adopts the cryptographic hash algorithm specified in GM/T 0004‒2012, where its input is a bit string of length less than <tt>2^{64}</tt>, and its output is a hash value of length 256 bits; this algorithm is denoted as <tt>H_{256}()</tt>.</p><p id="_fe6142ee-288e-e4b7-0219-41e0e9f666f4">In this annex, all numbers are represented in hexadecimal, the leftmost bit is the most significant bit, and the rightmost bit is the least significant bit.</p><p id="_37ca6ea9-b33b-ed91-e3a4-89b178f9b480">In this annex, all messages are encoded in ASCII.</p></div><div id="_e3a2d5fe-8d82-6874-2eb6-662062d09266"><h1 id="_eb8ca59a-bef9-ab90-4d31-62d88762ca08"><a class="anchor" href="#_e3a2d5fe-8d82-6874-2eb6-662062d09266"></a><a class="header" href="#_e3a2d5fe-8d82-6874-2eb6-662062d09266">9　C.2 Key encapsulation and decapsulation</a></h1><p id="_bb5a6a6b-96a4-f883-a121-2cf3c4571817">The elliptic curve equation: <tt>y^{2} = x^{3} + b</tt>;</p><p id="_a05d82ed-2e50-7002-a457-afbd9f6a3ffd">The characteristic of the base field <tt>q</tt>: B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p><p id="_c13f307f-83bb-60e7-046b-a2bd436711bc">The equation parameter <tt>b</tt>: 05</p><p id="_46d19b8c-9d75-de12-e243-c7c489b86ea4">The order <tt>N</tt> of <tt>\mathbb{G}_{1},\mathbb{G}_{2}</tt>: B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p><p id="_b31a36a5-a9fa-e381-1f4a-ccf64e8257ef">The cofactor <tt>cf</tt>: 1</p><p id="_b29f91e8-aab3-13e5-4979-205450a6efb7">The embedding degree <tt>k</tt>: 12</p><p id="_fb9976b5-dd81-75cd-7701-8ee6364aafcd">The twisted curve parameter <tt>\beta</tt>: <tt>\sqrt{- 2}</tt></p><p id="_cb1edc31-d3f5-1963-b9aa-15bc60cbc7f9">The generator <tt>P_{1} = (x_{P_{1}},\ y_{P_{1}})</tt> of <tt>\mathbb{G}_{1}</tt>:</p><p id="_9128f983-366d-48b7-632f-8737b61f39ce"><tt>x_{P_{1}}</tt>: 93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p><p id="_015e9c10-5796-67dd-a2e5-0a44c069bd01"><tt>y_{P_{1}}</tt>: 21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p><p id="_7c6cc88b-1a0f-e66f-7c99-102a83127173">The generator <tt>P_{2} = (x_{P_{2}},\ y_{P_{2}})</tt> of <tt>\mathbb{G}_{2}</tt>:</p><p id="_d4b6fdfb-74aa-dd2d-c296-8277b39acc47"><tt>x_{P_{2}}</tt>: (85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141, 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B)</p><p id="_b8b5eb49-59cc-f553-3fb0-21f49a2ce6cd"><tt>y_{P_{2}}</tt>: (17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96, A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7)</p><p id="_2f8307ca-fb33-fb23-60ff-ea0ce7a8f18c">The bilinear pairing identifier <tt>eid</tt>: 0x04</p><p id="_ca25bc73-b0f0-4b19-dc7b-8b81a7a99bc2"><b>The related values in the generation of master encryption key and the user’s encryption private key:</b></p><p id="_3a839956-488c-f4f4-9d43-4a2809e4caba">The master encryption private key <tt>ke</tt>: 01EDEE 3778F441 F8DEA3D9 FA0ACC4E 07EE36C9 3F9A0861 8AF4AD85 CEDE1C22</p><p id="_4bdff9de-68b0-876e-5f4c-0ec4929c017f">The master encryption public key <tt>P_{pub - e} = \lbrack ke\rbrack P_{1} = (x_{P_{pub - e}},y_{P_{pub - e}})</tt>:</p><p id="_9d1b4964-c86a-c7ff-eaa7-07746d372b3b"><tt>x_{P_{pub - e}}</tt>: 787ED7B8 A51F3AB8 4E0A6600 3F32DA5C 720B17EC A7137D39 ABC66E3C 80A892FF</p><p id="_0bb8ea64-7e12-87e0-b15f-598ba0acc7b7"><tt>y_{P_{pub - e}}</tt>: 769DE617 91E5ADC4 B9FF85A3 1354900B 20287127 9A8C49DC 3F220F64 4C57A7B1</p><p id="_8d50d7d2-7cb1-9f19-e4b8-0b780c205b20">The identifier of the generate function of the encryption private key <tt>hid</tt>: <tt>0x03</tt></p><p id="_6e415555-ccaa-254c-cfb0-40332fdfccb3">The identity <tt>ID_{B}</tt> of the entity B: Bob</p><p id="_1081f3ea-2316-1ab7-56e4-c371dc300249">The hexadecimal representation of <tt>ID_{B}</tt>: 426F62</p><p id="_ba4891b0-0aef-6a28-1e5f-6538c2758e8e">Computing <tt>t_{1} = H_{1}(ID_{B}||hid,\ N) + ke</tt> in <tt>F_{N}</tt>:</p><p id="_78d33c75-3128-9a76-c0ae-54007d7c72d4"><tt>ID_{B} \parallel hid</tt>: 426F6203</p><p id="_a2c40889-4482-4fbe-44b1-9eecf26da921"><tt>H_{1}(ID_{B}||hid,\ N)</tt>: 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p><p id="_3c7131b1-f433-ce58-7066-71f5b849a699"><tt>t_{1}</tt>: 9CB3E416 C459D952 3CAD160E 3F8DCC11 09CEDEDB E78FFA61 D67A01FF F3964338</p><p id="_eb40e4d6-2930-35be-61ab-c12a56e14e75">Computing <tt>t_{2} = ke \cdot t_{1}^{- 1}</tt> in <tt>F_{N}</tt>:</p><p id="_8d5d9eb5-27fa-f64c-1495-b98d050d4aa1"><tt>t_{2}</tt>: 864E4D83 91948B37 535ECFA4 4C3F8D4E 545ADA50 2FF8229C 7C32F529 AF406E06</p><p id="_3de39d11-34bd-d0a6-e3c0-01b55df62d82">Computing <tt>de_{B} = \left\lbrack t_{2} \right\rbrack P_{2} = \left( x_{de_{B}},y_{de_{B}} \right):</tt></p><p id="_379b92d3-1aa4-b2c1-2bf1-94d72b99c440"><tt>x_{de_{B}}</tt>: (94736ACD 2C8C8796 CC4785E9 38301A13 9A059D35 37B64141 40B2D31E ECF41683, 115BAE85 F5D8BC6C 3DBD9E53 42979ACC CF3C2F4F 28420B1C B4F8C0B5 9A19B158)</p><p id="_51623f0a-10b2-51e2-fe6b-b0ff9f6707e2"><tt>y_{de_{B}}</tt>: (7AA5E475 70DA7600 CD760A0C F7BEAF71 C447F384 4753FE74 FA7BA92C A7D3B55F, 27538A62 E7F7BFB5 1DCE0870 4796D94C 9D56734F 119EA447 32B50E31 CDEB75C1)</p><p id="_18828bfe-044b-f88f-b70f-886ca314720c">The length of encapsulated key: 0100</p><p id="_2ceb0c1c-bdfe-c763-7cd3-60493453cf76"><b>The related values in the steps A1—A7 in the process of key encapsulation</b>:</p><p id="_8d60323f-9469-e367-5e39-6c6bbf4021b6">Computing <tt>Q_{B} = \lbrack H_{1}\left( ID_{B} \parallel hid,N \right)\rbrack P_{1} + P_{pub - e} = (x_{Q_{B}},y_{Q_{B}})</tt>:</p><p id="_f8d4f768-93e5-e7aa-ce82-ea9fbaf295c6"><tt>ID_{B} \parallel hid</tt>: 426F6203</p><p id="_1b8b1c67-4a07-5d14-ecb8-a84bfd6beabd"><tt>H_{1}(ID_{B} \parallel hid,N)</tt>: 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p><p id="_94ebcd3d-b0d6-ffdc-7ee1-f4f59db02527"><tt>x_{Q_{B}}</tt>: 709D1658 08B0A43E 2574E203 FA885ABC BAB16A24 0C4C1916 552E7C43 D09763B8</p><p id="_e6986436-0623-8c3a-4b51-e414a201eed7"><tt>y_{Q_{B}}</tt>: 693269A6 BE2456F4 33337582 74786B60 51FF87B7 F198DA4B A1A2C6E3 36F51FCC</p><p id="_8e003a8d-1e9f-d26a-bc1c-4ed20cf26838">the random number <tt>r</tt>: 7401 5F8489C0 1EF42704 56F9E647 5BFB602B DE7F33FD 482AB4E3 684A6722</p><p id="_ede9295b-a03c-27aa-1177-d688e9a6e384">Computing <tt>C = \lbrack r\rbrack Q_{B} = (x_{C},y_{C})</tt>:</p><p id="_e2d45e20-2c7c-8fc1-ab90-3dd7371d0c91"><tt>x_{C}</tt>: 1EDEE2C3 F4659144 91DE44CE FB2CB434 AB02C308 D9DC5E20 67B4FED5 AAAC8A0F</p><p id="_d21fb29d-ade0-5820-e1ae-7d846da6fd45"><tt>y_{C}</tt>: 1C9B4C43 5ECA35AB 83BB7341 74C0F78F DE81A533 74AFF3B3 602BBC5E 37BE9A4C</p><p id="_0f5d3f86-0926-ebf7-2fa3-2301bc4c76ff">Computing <tt>g = e(P_{pub - e},P_{2})</tt>:</p><p id="_ceec8fb4-6c50-8b8f-b994-37c5a6e3312f">(9746FC5B 231CEDF3 6F835C47 893D63C6 FF652BCB 92375CE3 C2AB256D 1FD56413, 232A2F80 CFBAE061 F196BB99 213D5030 6648AC33 CDC78E8F 8A1563FF BF3BD3EB, 68E8A16C 0AC905F6 92904ABC C004B1AC F12106BD 0A15B6E7 08D76E72 B9288EF2, 9436A60C 403F4F8B AC4DD3E3 93E25419 E634FC2B 3DAF247F 6092A802 F60D5C58, A140EAEF 3893D574 CB83C01D 951A53F5 1975760B E57F3BBD 89817498 D2158352, 95A2BCCE 25359D03 3FC654BD 6A9E462E 5BD0686F F6DDD745 5F71FFF1 5AFFD3F0, B0432019 0B1E90CE DF6AC570 147A23AE 6F0EAE45 034E6C62 124DD6E8 978F78AD, A504E3B4 3C1DD367 94217FA1 B05AC046 C4131854 C3D3E3A5 B5967A64 A861F0A2, 897F7B35 D1C0E21D 84D75CFF AC08C73E 744A16A4 7EE76E28 A0B03849 888D10FF, 24443BB4 24B12C41 EAF6D34D 92520590 1F5CBA59 CFEBA352 24660DB3 848B0BF5, 0825403F B3F681AB 2B036DBB A25483D5 CB98BD56 F3DF95F0 A7A705A2 F6FD804B, 9CE7BC68 062182CF 5D9F4A98 C5A4ED1F 3B4CE4EA 817D19ED 7EF2CE98 E6F5864D)</p><p id="_987d7651-6deb-4aad-5141-2fb182d441fd">Computing <tt>w = g^{r}</tt>:</p><p id="_208b8095-87a7-a4c2-7a4c-068261006c64">(8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D, 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674, 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0, 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861, 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798, 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C, AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696, A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203, 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D, 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7, A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0, 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242)</p><p id="_3eb061c3-7959-e51c-63a2-16023a3e0300">Computing <tt>K = KDF(C \parallel w \parallel ID_{B},klen)</tt>:</p><p id="_de0af98c-182c-48b4-033d-86ce129637fe"><tt>C \parallel w \parallel ID_{B}</tt>:</p><p id="_642d270e-fb03-8a4f-2ae8-296123e246c8">1EDEE2C3 F4659144 91DE44CE FB2CB434 AB02C308 D9DC5E20 67B4FED5 AAAC8A0F 1C9B4C43 5ECA35AB 83BB7341 74C0F78F DE81A533 74AFF3B3 602BBC5E 37BE9A4C 8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696 A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7 A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242 426F62</p><p id="_24aebb7b-712b-d41f-f2b8-3d08487ef4d7"><tt>K</tt>: 4FF5CF86 D2AD40C8 F4BAC98D 76ABDBDE 0C0E2F0A 829D3F91 1EF5B2BC E0695480</p><p id="_9c37cc8e-deb6-7e46-14d5-dd6b19a80f3f"><b>The related values in the steps B1—B4 in the process of key decapsulation</b>:</p><p id="_39f55b55-d0b7-88b8-807f-f79f7d646d48">Computing <tt>w' = e(C',de_{B})</tt>:</p><p id="_802ce224-7f78-f67b-624c-e791db600460">(8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D, 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674, 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0, 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861, 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798, 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C, AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696, A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203, 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D, 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7, A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0, 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242)</p><p id="_a638bc45-db1a-c3eb-c70e-eed095fdfb90">Computing <tt>K' = KDF(C' \parallel w' \parallel ID_{B},klen)</tt>:</p><p id="_fa74cab7-9810-f4f7-e37e-e31566e4b4bf"><tt>C' \parallel w' \parallel ID_{B}</tt>:</p><p id="_b4c1169b-1b2e-a6ca-aaf6-88e67878e0b9">1EDEE2C3 F4659144 91DE44CE FB2CB434 AB02C308 D9DC5E20 67B4FED5 AAAC8A0F 1C9B4C43 5ECA35AB 83BB7341 74C0F78F DE81A533 74AFF3B3 602BBC5E 37BE9A4C 8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696 A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7 A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242 426F62</p><p id="_9c1532a5-f67a-ae06-fe55-c3c0cb80e65e"><tt>K'</tt>: 4FF5CF86 D2AD40C8 F4BAC98D 76ABDBDE 0C0E2F0A 829D3F91 1EF5B2BC E0695480</p><p id="_58045e83-56a3-903d-fb94-1a66d8b1c04e">##Annex D<br /> (informative)<br /> <br /> Example of public key encryption</p></div><div id="_dbffab61-fee5-9985-63c0-ce2b5f3aa69c"><h1 id="_1f38558a-1461-39b4-2336-4bf12a18c63e"><a class="anchor" href="#_dbffab61-fee5-9985-63c0-ce2b5f3aa69c"></a><a class="header" href="#_dbffab61-fee5-9985-63c0-ce2b5f3aa69c">10　D.1 General requirements</a></h1><p id="_72921798-d42a-e08f-52b5-6dc48c0474b5">This annex adopts the cryptographic hash algorithm specified in GM/T 0004‒2012, where its input is a bit string of length less than <tt>2^{64}</tt>, and its output is a hash value of length 256 bits; this algorithm is denoted as <tt>H_{256}()</tt>.</p><p id="_5251540d-40f3-142b-5545-e7a51383ffa9">This annex adopts the block cipher algorithms specified in GM/T 0002‒2012 as the block cipher algorithm for encryption. In this example, the block size is 128 bits; the padding method is in accordance with PKCS#7; the working mode is CBC with IV= 00000000 00000000 00000000 00000000.</p><p id="_447154e4-2d47-d365-51d2-b08407878230">In this annex, all numbers are represented in hexadecimal, the leftmost bit is the most significant bit, and the rightmost bit is the least significant bit.</p><p id="_a93e3467-1cc3-7490-4473-9c91e66c26e7">In this annex, all messages are encoded in ASCII.</p></div><div id="_0abf1017-84dc-7e9f-aefe-572b79c18ee9"><h1 id="_b6b32b85-6271-1cd7-aff9-ad42cad2da65"><a class="anchor" href="#_0abf1017-84dc-7e9f-aefe-572b79c18ee9"></a><a class="header" href="#_0abf1017-84dc-7e9f-aefe-572b79c18ee9">11　D.2 Public key encryption and decryption</a></h1><p id="_69538959-482c-d414-d638-82560142f71d">The elliptic curve equation: <tt>y^{2} = x^{3} + b</tt>;</p><p id="_8163a190-2e8f-cc3f-2a8a-d66df16ff504">The characteristic of the base field <tt>q</tt>: B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p><p id="_2f71d9d3-dcd7-63ab-e564-186970ed1210">The equation parameter <tt>b</tt>: 05</p><p id="_c05e2706-c243-5acf-0279-55e3da07a9bd">The order <tt>N</tt> of <tt>\mathbb{G}_{1},\mathbb{G}_{2}</tt>: B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p><p id="_b83c0dcc-b74b-940c-8949-7c9c8afac6b4">The cofactor <tt>cf</tt>: 1</p><p id="_2c1e0b84-ace6-e9bc-dfa8-fd376964a678">The embedding degree <tt>k</tt>: 12</p><p id="_63312c9f-cec0-289b-b319-4ee9a402658f">The twisted curve parameter <tt>\beta</tt>: <tt>\sqrt{- 2}</tt></p><p id="_bb8b45a9-ac6d-9063-b0b8-5a8703057df6">The generator <tt>P_{1} = (x_{P_{1}},\ y_{P_{1}})</tt> of <tt>\mathbb{G}_{1}</tt>:</p><p id="_e6ddc831-0483-67c4-ae1a-0fc3be3df872"><tt>x_{P_{1}}</tt>: 93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p><p id="_d9275493-6f13-978f-0667-d5014aade736"><tt>y_{P_{1}}</tt>: 21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p><p id="_f93aaaea-f754-3d32-88b2-3370d23727a5">The generator <tt>P_{2} = (x_{P_{2}},\ y_{P_{2}})</tt> of <tt>\mathbb{G}_{2}</tt>:</p><p id="_bc28cfef-5540-e7d3-add3-32a25506e881"><tt>x_{P_{2}}</tt>: (85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141, 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B)</p><p id="_a14d6b2a-3b34-24c6-e7bc-2948ce71888d"><tt>y_{P_{2}}</tt>: (17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96, A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7)</p><p id="_d32328b2-abf9-ec37-4eb5-cd3754182759">The bilinear pairing identifier <tt>eid</tt>: <tt>0x04</tt></p><p id="_8a0ea47a-d731-b6fc-fb36-f75dd4c35f7a"><b>The related values in the generation of master encryption key and the user’s encryption private key:</b></p><p id="_35139bf5-5b48-4151-ccef-bcb816d611bc">The master encryption private key <tt>ke</tt>: 01EDEE 3778F441 F8DEA3D9 FA0ACC4E 07EE36C9 3F9A0861 8AF4AD85 CEDE1C22</p><p id="_fa962fc8-917c-d3c1-0125-6b8a686f5516">The master encryption public key <tt>P_{pub - e} = \lbrack ke\rbrack P_{1} = (x_{P_{pub - e}},y_{P_{pub - e}})</tt>:</p><p id="_770349f2-fc09-1eab-47ce-4a37d56757f1"><tt>x_{P_{pub - e}}</tt>: 787ED7B8 A51F3AB8 4E0A6600 3F32DA5C 720B17EC A7137D39 ABC66E3C 80A892FF</p><p id="_4be51e1b-4292-f4fe-3bba-9558e647f2dd"><tt>y_{P_{pub - e}}</tt>: 769DE617 91E5ADC4 B9FF85A3 1354900B 20287127 9A8C49DC 3F220F64 4C57A7B1</p><p id="_fb285b56-9643-229f-0ebe-9516ad13bcc4">The identifier of the generate function of the encryption private key <tt>hid</tt>: <tt>0x03</tt></p><p id="_6eafd431-6884-a1b5-63ce-5eaa8927bc51">The identity <tt>ID_{B}</tt> of the entity B: Bob</p><p id="_06bdb8ea-0258-7908-053b-55c0cc6446ec">The hexadecimal representation of <tt>ID_{B}</tt>: 426F62</p><p id="_8980806d-45c4-3f51-c5c3-631b9a6cfc8b">Computing <tt>t_{1} = H_{1}(ID_{B}||hid,\ N) + ke</tt> in <tt>F_{N}</tt>:</p><p id="_ac623f51-0313-be26-528a-4ee0420b6db6"><tt>ID_{B} \parallel hid</tt>: 426F6203</p><p id="_13e6a47c-580e-2fcd-a84b-34937dd9747c"><tt>H_{1}(ID_{B}||hid,\ N)</tt>: 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p><p id="_4c813526-d85b-9a03-9dba-22b763958a8f"><tt>t_{1}</tt>: 9CB3E416 C459D952 3CAD160E 3F8DCC11 09CEDEDB E78FFA61 D67A01FF F3964338</p><p id="_166a4429-0c55-ec37-9c19-41cd77ed88e7">Computing <tt>t_{2} = ke \cdot t_{1}^{- 1}</tt> in <tt>F_{N}</tt>:</p><p id="_e9794d4f-88c3-2d84-61f0-0c9764f39ebf"><tt>t_{2}</tt>: 864E4D83 91948B37 535ECFA4 4C3F8D4E 545ADA50 2FF8229C 7C32F529 AF406E06</p><p id="_de00490b-3dd1-0b1d-4730-fd1b0b6112f3">Computing <tt>de_{B} = \left\lbrack t_{2} \right\rbrack P_{2} = \left( x_{de_{B}},y_{de_{B}} \right):</tt></p><p id="_bceeaf68-239f-df82-7610-f4e49e47ec52"><tt>x_{de_{B}}</tt>: (94736ACD 2C8C8796 CC4785E9 38301A13 9A059D35 37B64141 40B2D31E ECF41683, 115BAE85 F5D8BC6C 3DBD9E53 42979ACC CF3C2F4F 28420B1C B4F8C0B5 9A19B158)</p><p id="_97cfd173-b3c4-0fd4-b303-80e856197c81"><tt>y_{de_{B}}</tt>: (7AA5E475 70DA7600 CD760A0C F7BEAF71 C447F384 4753FE74 FA7BA92C A7D3B55F, 27538A62 E7F7BFB5 1DCE0870 4796D94C 9D56734F 119EA447 32B50E31 CDEB75C1)</p><p id="_fa9d886f-4de3-dcd5-9a72-15c2f4ccd35a">The message <tt>M</tt> to be encrypted: Chinese IBE standard</p><p id="_6645b6f7-1fe8-ee16-c53d-39d5ab6f7d10">The hexadecimal representation of <tt>M</tt>: 4368696E 65736520 49424520 7374616E 64617264</p><p id="_a520892b-90cb-d2a7-bc86-9038e02b5db1">The length <tt>mlen</tt> of the message: 0xA0</p><p id="_e5e62d70-1446-c8ae-7443-0d18e9f20784"><tt>K_{1}\_ len</tt>: 0×80</p><p id="_1ea38124-755e-ccb4-0864-cacb7e7d7916"><tt>K_{2}\_ len</tt>: 0x0100</p><p id="_933e32d8-538d-233c-1cc0-66cc7d318829"><b>The related values in the steps A1—A8 in the process of encryption</b>:</p><p id="_9c9c5ae4-996e-00d5-c759-e30b4346ad3f">Computing <tt>Q_{B} = \lbrack H_{1}\left( ID_{B} \parallel hid,N \right)\rbrack P_{1} + P_{pub - e} = (x_{Q_{B}},y_{Q_{B}})</tt>:</p><p id="_9769e3b7-5ec2-9828-18f7-db50a5c6e3e9"><tt>ID_{B} \parallel hid</tt>: 426F6203</p><p id="_a4453f50-266d-4365-e13a-086e0758c759"><tt>H_{1}(ID_{B} \parallel hid,N)</tt>: 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p><p id="_ce742711-c287-697b-453f-e0f5fb385348"><tt>x_{Q_{B}}</tt>: 709D1658 08B0A43E 2574E203 FA885ABC BAB16A24 0C4C1916 552E7C43 D09763B8</p><p id="_4a2b8e0b-d943-1821-828c-339f58f1d303"><tt>y_{Q_{B}}</tt>: 693269A6 BE2456F4 33337582 74786B60 51FF87B7 F198DA4B A1A2C6E3 36F51FCC</p><p id="_443905f1-b773-c86a-dd94-c3d3f2bc5e2b">the random number <tt>r</tt>: AAC0 541779C8 FC45E3E2 CB25C12B 5D2576B2 129AE8BB 5EE2CBE5 EC9E785C</p><p id="_5fbe28c8-2a2e-f6d5-822f-8718e7c7499b">Computing <tt>C_{1} = \lbrack r\rbrack Q_{B} = (x_{C_{1}},y_{C_{1}})</tt>:</p><p id="_3ad3e03f-e0e0-b0e1-4d6c-483b9986e9a9"><tt>x_{C_{1}}</tt>: 24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF</p><p id="_d5ef9410-c0df-f177-0a12-c79062a091c3"><tt>y_{C_{1}}</tt>: 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0</p><p id="_ed76d83c-a0f2-bf92-ff8c-99f23adbb81f">Computing <tt>g = e(P_{pub - e},P_{2})</tt>:</p><p id="_fb8314a0-4e78-7e65-2877-d8618799bcd0">(9746FC5B 231CEDF3 6F835C47 893D63C6 FF652BCB 92375CE3 C2AB256D 1FD56413, 232A2F80 CFBAE061 F196BB99 213D5030 6648AC33 CDC78E8F 8A1563FF BF3BD3EB, 68E8A16C 0AC905F6 92904ABC C004B1AC F12106BD 0A15B6E7 08D76E72 B9288EF2, 9436A60C 403F4F8B AC4DD3E3 93E25419 E634FC2B 3DAF247F 6092A802 F60D5C58, A140EAEF 3893D574 CB83C01D 951A53F5 1975760B E57F3BBD 89817498 D2158352, 95A2BCCE 25359D03 3FC654BD 6A9E462E 5BD0686F F6DDD745 5F71FFF1 5AFFD3F0, B0432019 0B1E90CE DF6AC570 147A23AE 6F0EAE45 034E6C62 124DD6E8 978F78AD, A504E3B4 3C1DD367 94217FA1 B05AC046 C4131854 C3D3E3A5 B5967A64 A861F0A2, 897F7B35 D1C0E21D 84D75CFF AC08C73E 744A16A4 7EE76E28 A0B03849 888D10FF, 24443BB4 24B12C41 EAF6D34D 92520590 1F5CBA59 CFEBA352 24660DB3 848B0BF5, 0825403F B3F681AB 2B036DBB A25483D5 CB98BD56 F3DF95F0 A7A705A2 F6FD804B, 9CE7BC68 062182CF 5D9F4A98 C5A4ED1F 3B4CE4EA 817D19ED 7EF2CE98 E6F5864D)</p><p id="_0e2e5be3-8b46-222d-846c-0af6aee8cb72">Computing <tt>w = g^{r}</tt>:</p><p id="_78192250-752c-9ed0-b59b-9250a70411c8">(63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D, 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904, B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3, 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4, A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25, A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA, B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E, AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5, 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA, 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176, 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF, 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED)</p><p id="_993d1176-7f12-201f-dab9-3671f3ae3873">Computing according the encryption methods:</p><p id="_07f01176-bbfc-c20e-0b70-507d02bd64a3">a) The encryption is based on the KDF stream cipher:</p><p id="_58547b70-a6a9-a7e8-bd34-7d1a098d9828">Computing <tt>klen = mlen + K_{2}\_ len</tt>: 01A0</p><p id="_0354c397-b9b4-bf07-6a44-15d26353b822">Computing <tt>K = KDF\left( C_{1} \parallel w \parallel ID_{B},\ klen \right) = K_{1} \parallel K_{2}</tt>:</p><p id="_6210b26f-5f01-eb17-4e1c-3c6b400cf0e0"><tt>C_{1} \parallel w \parallel ID_{B}</tt>:</p><p id="_ec62a183-3b35-6dbc-f3c6-cef8472fd062">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p><p id="_75c29119-44d7-a46c-1177-467f2a3c9577"><tt>K = K_{1} \parallel K_{2}</tt>: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p><p id="_edf1058c-8890-0f7f-c923-7ebc4f7a324e">Computing <tt>C_{2} = M\bigoplus K_{1}</tt>:</p><p id="_28f6ef8b-be1e-073b-9482-2915579db1fb"><tt>K_{1}</tt>: 58373260 F067EC48 667C21C1 44F8BC33 CD304978</p><p id="_ecfd33ef-fbfc-872e-e02e-794b3cc5c024"><tt>C_{2}</tt>: 1B5F5B0E 95148968 2F3E64E1 378CDD5D A9513B1C</p><p id="_819fe7ed-05c9-cb05-f9b9-53707530e403">Computing <tt>C_{3} = MAC(K_{2},C_{2})</tt>:</p><p id="_42634d9c-e31b-f595-9788-e5fa2739c1f8"><tt>K_{2}</tt>: 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p><p id="_cb363184-eb72-c9d8-a0a5-29680c430300"><tt>C_{3}</tt>: BA672387 BCD6DE50 16A158A5 2BB2E7FC 429197BC AB70B25A FEE37A2B 9DB9F367</p><p id="_d4fe2560-6228-bb29-3ea9-5ec48fa393a1">Computing <tt>C = C_{1} \parallel C_{3} \parallel C_{2}</tt>:</p><p id="_e548ad39-5bee-279d-1471-428f7b62d238">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 BA672387 BCD6DE50 16A158A5 2BB2E7FC 429197BC AB70B25A FEE37A2B 9DB9F367 1B5F5B0E 95148968 2F3E64E1 378CDD5D A9513B1C</p><p id="_aaec34c2-cbfc-cee3-4378-7c23cb2f1e7e">b) The encryption is based on the block cipher:</p><p id="_d6284050-c021-a688-b003-44b519f2b4bd">Computing <tt>klen = K_{1}\_ len + K_{2}\_ len</tt>: 0180</p><p id="_19961108-ade0-3d53-af1c-0aa2666bf110">Computing <tt>K = KDF\left( C_{1} \parallel w \parallel ID_{B},\ klen \right) = K_{1} \parallel K_{2}</tt>:</p><p id="_e0b4cbcc-ec41-c8eb-a91e-d2fa5057c41c"><tt>C_{1} \parallel w \parallel ID_{B}</tt>:</p><p id="_4c59d00b-acfb-1df1-ef57-7a6065022c50">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p><p id="_039b8172-a1f0-050b-6e6f-914a64abd8df"><tt>K = K_{1} \parallel K_{2}</tt>: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p><p id="_58ef3043-5c69-a324-6a28-12bfb60c1e90">Computing <tt>C_{2} = Enc(K_{1},M)</tt>:</p><p id="_e9f3fd39-eeb8-c3aa-3fd8-db16874b0b34"><tt>K_{1}</tt>: 58373260 F067EC48 667C21C1 44F8BC33</p><p id="_e2d75b1c-b66b-ad27-f1bc-95421602df6f"><tt>M</tt> with padding: 4368696E 65736520 49424520 7374616E 64617264 0C0C0C0C 0C0C0C0C 0C0C0C0C</p><p id="_a89796ad-cace-f4c4-f25d-28cc52c88fa4"><tt>C_{2}</tt>: E05B6FAC 6F11B965 268C994F 00DBA7A8 132C9574 5B2CACB3 82FBFD90 6D9BA86A</p><p id="_fc976a47-4eb4-5480-3ce1-80cb5d03c865">Computing <tt>C_{3} = MAC(K_{2},C_{2})</tt>:</p><p id="_2b8981eb-e094-ff86-c0e6-a8929cecdf6c"><tt>K_{2}</tt>: CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p><p id="_1df1fec4-f004-459e-bb3e-61d8dfa55483"><tt>C_{3}</tt>: 12AF121D E3795AA5 14D0C6E7 949CE479 807E8B03 140DCA09 D18DD075 E47EB03C</p><p id="_21e8ada2-f66b-35d3-eeb8-084c3ecbf358">Computing <tt>C = C_{1} \parallel C_{3} \parallel C_{2}</tt>:</p><p id="_cd81f765-a362-b4c6-ce49-34ab523bcd0e">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 12AF121D E3795AA5 14D0C6E7 949CE479 807E8B03 140DCA09 D18DD075 E47EB03C E05B6FAC 6F11B965 268C994F 00DBA7A8 132C9574 5B2CACB3 82FBFD90 6D9BA86A</p><p id="_2c74c10c-0a27-8e93-352d-212602a1dd14"><b>The related values in the steps B1—B5 in the process of decryption</b>:</p><p id="_4534e97a-bd7d-ade7-eca4-026dda39ab08">Computing <tt>w' = e(C_{1}',de_{B})</tt>:</p><p id="_861f9436-7e50-199d-eaef-aa5962eeffb9">(63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D, 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904, B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3, 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4, A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25, A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA, B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E, AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5, 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA, 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176, 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF, 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED)</p><p id="_a54aa8b6-fdf9-da22-8b09-4f0861ba355a">Computing according the encryption methods:</p><p id="_01fe3337-3068-239e-daf0-12f1cf86b944">a) The encryption is based on the KDF stream cipher:</p><p id="_acdeb918-0b4c-2227-4d5e-2e598097e2ad">Computing <tt>klen = mlen + K_{2}\_ len</tt>: 01A0</p><p id="_69a1e680-31e6-44f8-d625-850c6ee1878d">Computing <tt>K' = KDF\left( C_{1}' \parallel w' \parallel ID_{B},\ klen \right) = K_{1}' \parallel K_{2}'</tt>:</p><p id="_efe62063-bef3-68c6-00d2-35a5ec81a55b"><tt>C_{1}' \parallel w' \parallel ID_{B}</tt>:</p><p id="_da92378f-4531-f0e0-0583-7194517f1105">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p><p id="_c06a8d15-58c6-4da4-6091-1167ccce6f6f"><tt>{K' = K}_{1}' \parallel K_{2}'</tt>: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p><p id="_6e17b9fb-8782-356c-3b9c-e798a5d2e598">Computing <tt>M' = C_{2}'\bigoplus K_{1}'</tt>:</p><p id="_35f6139a-4cfd-d01c-661f-6dce3a26faff"><tt>K_{1}'</tt>: 58373260 F067EC48 667C21C1 44F8BC33 CD304978</p><p id="_62abc677-97a3-5437-db5b-6ef3e4c5208a"><tt>M'</tt>: 4368696E 65736520 49424520 7374616E 64617264</p><p id="_00a120bb-4fb1-eae7-ae5e-cad3bdb3ece2">Computing <tt>u = MAC(K_{2}',C_{2}')</tt>:</p><p id="_79af5303-d949-cf4d-4279-28ba920ea5b0"><tt>K_{2}'</tt>: 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p><p id="_50b402e7-57b2-901c-45df-44dbe7609ed7"><tt>u</tt>: BA672387 BCD6DE50 16A158A5 2BB2E7FC 429197BC AB70B25A FEE37A2B 9DB9F367</p><p id="_2c75ac80-3bd1-22e1-505f-b05076eb9124"><tt>u = C_{3}'</tt>, the message is: Chinese IBE standard</p><p id="_c47b0459-5fa3-bcda-9a4c-bd425da1c5e7">b) The encryption is based on the block cipher:</p><p id="_bf9465bf-255e-888a-2f19-f1a96131770d">Computing <tt>klen = K_{1}\_ len + K_{2}\_ len</tt>: 0180</p><p id="_a2c29407-4c7c-a514-6254-8ba9e5c35637">Computing <tt>K' = KDF\left( C_{1}' \parallel w' \parallel ID_{B},\ klen \right) = K_{1}' \parallel K_{2}'</tt>:</p><p id="_af320e1c-8a25-523d-3cff-00353ca897e0"><tt>C_{1}' \parallel w' \parallel ID_{B}</tt>:</p><p id="_098b5b8e-e5eb-4d08-65c2-5a69f96ab745">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p><p id="_e281a9f1-f3fa-0a23-7937-275950eb03eb"><tt>K' = K_{1}' \parallel K_{2}'</tt>: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p><p id="_8e39904b-41b1-088b-54cf-96c69939685b">Computing <tt>M' = Dec(K_{1}',C_{2}')</tt>:</p><p id="_71a9e204-a342-688e-da83-ed1698c1ebde"><tt>K_{1}'</tt>: 58373260 F067EC48 667C21C1 44F8BC33</p><p id="_076f3e4b-3a11-146e-65d9-d83392b79672"><tt>M'</tt>: 4368696E 65736520 49424520 7374616E 64617264 0C0C0C0C 0C0C0C0C 0C0C0C0C</p><p id="_a03baeff-4a0e-b00b-8304-9f92a47eea7f">Computing <tt>u = MAC(K_{2}',C_{2}')</tt>:</p><p id="_d90b60a6-30ed-824b-61b6-e4eabe437fbd"><tt>K_{2}'</tt>: CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p><p id="_2f019015-1f64-33cf-feda-132a53b15163"><tt>u</tt>: 12AF121D E3795AA5 14D0C6E7 949CE479 807E8B03 140DCA09 D18DD075 E47EB03C</p><p id="_df443072-fcb3-795c-09e9-09f5fa3e1558"><tt>u = C_{3}'</tt>, the message is: Chinese IBE standard</p></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
