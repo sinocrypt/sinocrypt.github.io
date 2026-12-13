@@ -1,0 +1,2016 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="en" xml:lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>SM9 identity-based cryptographic algorithm — Part 4: Key encapsulation mechanism and public key encryption algorithm</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+</head><body lang="en" xml:lang="en">
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. Not a substitute for the official standard; in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考，不能替代官方标准。如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Status: superseded by GM/T 0044.4-2025 (this is a translation of the GM/T 0044.4-2016 edition).</p><p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/71250fb75e575275b9ce06aff2237a47">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0044.4-2016</a> · <a href="https://www.oscca.gov.cn/sca/xwdt/2026-01/05/content_1061311.shtml">publication announcement (发布公告)</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">Recommendation</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">People's Republic of China  Cryptography  Industry Standard</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0044.4—2016</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">SM9标识密码算法 第4部分：密钥封装机制和公钥加密算法</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">SM9 identity-based cryptographic algorithm — Part 4: Key encapsulation mechanism and public key encryption algorithm</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="en" xml:lang="en">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">Issuance Date: XXX</span>
+                          <span class="date-active">Implementation Date: XXX</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    State Administration Of Cryptography
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">Contents</a></h1><ul><li class="h1"><a href="#_dc2be2a0-351a-9a6a-0383-d87f6b061070">      
+  
+  Foreword
+</a></li>
+<li class="h1"><a href="#_2710fd9c-2417-a5f6-0e55-a6e2c6781c0b">      
+  
+  1　Scope
+</a></li>
+<li class="h1"><a href="#_20822494-ecc9-9169-859d-22944779a3e2">      2　Normative references</a></li>
+<li class="h1"><a href="#_2a212e66-05d7-5bc2-0713-88e1c54d6368">      
+  
+  3　Terms and definitions
+</a></li>
+<li class="h1"><a href="#_6a11a408-e38c-ad7a-8ea8-c4d511babd4b">      
+  
+  4　Symbols
+</a></li>
+<li class="h1"><a href="#_c8c5635e-cfde-c79e-c7b4-e422b2061e94">      
+  
+  5　Algorithm parameters and auxiliary functions
+</a></li>
+<li class="h2"><a href="#_da00408f-2ab2-7566-57df-4647464dc8c5">      
+  
+  5.1　Overview
+</a></li>
+<li class="h2"><a href="#_11699bd2-1d3c-b365-1061-ed94eae25a31">      
+  
+  5.2　System parameters
+</a></li>
+<li class="h2"><a href="#_c2ee3978-67b1-6840-8c67-1372065d358d">      
+  
+  5.3　Generation of the encryption master key and the user’s encryption private key
+</a></li>
+<li class="h2"><a href="#_4e8cad00-d0fc-fed0-72ff-e8d3e82b907b">      
+  
+  5.4　Auxiliary functions
+</a></li>
+<li class="h1"><a href="#_ebf11c4d-df65-fb15-af23-62b7d21b792e">      
+  
+  6　Key encapsulation mechanism and its process
+</a></li>
+<li class="h2"><a href="#_272311d4-f545-9500-7622-b77b23960e3d">      
+  
+  6.1　Key encapsulation algorithm and its process
+</a></li>
+<li class="h2"><a href="#_0d248ae1-3d9d-17a6-60a3-8f6b23e328f9">      
+  
+  6.2　Key decapsulation algorithm and its process
+</a></li>
+<li class="h1"><a href="#_8186aeb6-a505-5b30-c7f5-c109a52a16c1">      
+  
+  7　Public key encryption algorithm and its process
+</a></li>
+<li class="h2"><a href="#_8bf2766e-ae9c-cc4c-61b8-3b495a898001">      
+  
+  7.1　Encryption algorithm and its process
+</a></li>
+<li class="h2"><a href="#_7f453ea7-f6d0-2708-d5bb-20cabdb207db">      
+  
+  7.2　Decryption algorithm and its process
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_dc2be2a0-351a-9a6a-0383-d87f6b061070"><h1 class="ForewordTitle" id="_2adb7617-6ce6-f697-be3c-11238e74dbf7"><a class="anchor" href="#_dc2be2a0-351a-9a6a-0383-d87f6b061070"></a><a class="header" href="#_dc2be2a0-351a-9a6a-0383-d87f6b061070">Foreword</a></h1><p id="_ba4ad4ae-f438-b0a9-1451-4cb6592ceef2">SM9 identity-based cryptographic algorithms</p><p id="_13d3f958-7b99-b53f-1435-07c265086a9a">Part 4: Key encapsulation mechanism and public key encryption algorithm</p></div><div id="_2710fd9c-2417-a5f6-0e55-a6e2c6781c0b"><h1 id="_db82c8a5-bd5c-f7f6-0288-6ac1059c51c5"><a class="anchor" href="#_2710fd9c-2417-a5f6-0e55-a6e2c6781c0b"></a><a class="header" href="#_2710fd9c-2417-a5f6-0e55-a6e2c6781c0b">1　Scope</a></h1><p id="_ee22699c-b509-761d-ad5a-112daa5d6ed3">This part specifies an identity-based key encapsulation mechanism and a public key encryption and decryption algorithm built upon pairings on elliptic curves and specifies the corresponding processes. The key encapsulation mechanism can be used to encapsulate a secret key to a specific entity. The public key encryption and decryption algorithms are identity-based asymmetric cryptographic algorithms, which allow the sender to encrypt the message using the identity of a receiver, and only the receiver can decrypt the encrypted message using its corresponding private key.</p><p id="_1672b45d-e6c5-7b30-c390-d3a26ba088dd">This part applies to the key encapsulation and the encryption and decryption of a message.</p></div><div><h1 id="_20822494-ecc9-9169-859d-22944779a3e2">2　Normative references</h1>
+<p id="_363d8575-c7ea-b6ec-d857-0ed0f9e041c8">There are no normative references in this document.</p>
+<p id="_067cd736-5d65-f049-db42-96d7f7566ca6">The following documents are referred to in the text in such a way that some or all of their content constitutes requirements of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments) applies.</p>
+
+<p id="_859720da-79ed-035c-a20d-bb93c7e0bec1">GM/T 0004‒2012, SM3 cryptographic hash algorithm</p>
+
+<p id="_4267e638-5231-0241-d8a0-d6768e4c2eb0">GM/T 0002‒2012, SM4 block cipher algorithm</p>
+
+<p id="_a3c3b8b3-09fa-cc1d-8c94-c8d70f1dfb69">GM/T 0044.1‒2016, SM9 identity-based cryptographic algorithms — Part 1: General</p>
+
+<p id="_b36c999d-2053-751c-0eeb-86700927ad9e">GM/T 0044.3‒2016, SM9 identity-based cryptographic algorithms — Part 3: Key exchange protocol</p>
+</div><div id="_2a212e66-05d7-5bc2-0713-88e1c54d6368"><h1 id="_b245d6c3-5746-a9e5-1c03-8385b0a435ec"><a class="anchor" href="#_2a212e66-05d7-5bc2-0713-88e1c54d6368"></a><a class="header" href="#_2a212e66-05d7-5bc2-0713-88e1c54d6368">3　Terms and definitions</a></h1>
+<p id="_dcc01114-4d03-3550-1347-4ba901bda94c">For the purposes of this document, the following terms and definitions apply.</p>
+<p id="_44019f7c-608e-0020-3363-715be497391e">For the purposes of this document, the following terms and definitions apply.</p>
+
+<div id="term-secret-key"><h2 class="TermNum" id="_76b402f5-7b1a-ec85-1062-6b02a5a335b4"><a class="anchor" href="#term-secret-key"></a><a class="header" href="#term-secret-key">3.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>secret key</dfn></b></p>
+<p id="_db2cc851-e5b2-ec8b-b193-dabc63449a89">key shared by both the sender and the receiver in a cryptographic system, unknown to any third party</p>
+
+
+<div id="term-message"><h2 class="TermNum" id="_2b0eee9c-1f82-0e4a-9e1b-f19bc9631d06"><a class="anchor" href="#term-message"></a><a class="header" href="#term-message">3.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>message</dfn></b></p>
+<p id="_09681c46-1b63-7f59-08d4-20ec0c68293b">bit string of finite length</p>
+
+
+<div id="term-plaintext"><h2 class="TermNum" id="_5af4c5a5-6b30-6388-6b7a-54fe8fffb058"><a class="anchor" href="#term-plaintext"></a><a class="header" href="#term-plaintext">3.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>plaintext</dfn></b></p>
+<p id="_1d43a4de-9455-abc0-baf4-227a1cd20370">unencrypted information</p>
+
+
+<div id="term-ciphertext"><h2 class="TermNum" id="_01be5ba6-373f-a7d3-ce13-65afa66d315e"><a class="anchor" href="#term-ciphertext"></a><a class="header" href="#term-ciphertext">3.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>ciphertext</dfn></b></p>
+<p id="_2082edae-c9a6-28a0-194e-cebee4527980">data which has been transformed to hide its information content</p>
+
+
+<div id="term-encryption"><h2 class="TermNum" id="_6f266d26-2cff-0db4-7fbc-a1295f7e3dfb"><a class="anchor" href="#term-encryption"></a><a class="header" href="#term-encryption">3.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>encryption</dfn></b></p>
+<p id="_7097cba6-0bae-9362-2286-5b173e08d80e">(invertible) transformation of data by a cryptographic algorithm to generate ciphertext, i.e. to hide the information content of the data</p>
+
+
+<div id="term-decryption"><h2 class="TermNum" id="_c8d57bae-b4fc-733f-25b0-8a1f4a070d70"><a class="anchor" href="#term-decryption"></a><a class="header" href="#term-decryption">3.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>decryption</dfn></b></p>
+<p id="_a8eef261-e675-caac-dd0e-a0840632dcf9">the inverse process of the corresponding encryption</p>
+
+
+<div id="term-key-derivation-function"><h2 class="TermNum" id="_3204b1ee-e612-7f87-3e01-42412176ba38"><a class="anchor" href="#term-key-derivation-function"></a><a class="header" href="#term-key-derivation-function">3.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key derivation function</dfn></b></p>
+<p id="_323a82eb-d8ec-97ec-27b5-4bf2d0d687ca">function that generates one or more shared private keys from shared secrets and other parameters known to both entities</p>
+
+
+<div id="term-message-authentication-code-_MAC_"><h2 class="TermNum" id="_bdf5f623-8950-2db9-dd28-238308f8e1a3"><a class="anchor" href="#term-message-authentication-code-_MAC_"></a><a class="header" href="#term-message-authentication-code-_MAC_">3.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>()</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>message authentication code (MAC)</dfn></b></p>
+<p id="_991be03e-0bc6-c483-2528-e1ae81c960c4">authentication algorithm which is used to identify the source and check the integrity of the data by generating a section of code from a specific key and the message, where the function used to obtain the message authentication code is called the message authentication code function</p>
+
+
+<div id="term-encryption-master-key"><h2 class="TermNum" id="_ce8005a7-5cc9-eb48-2eb5-1ec35795e759"><a class="anchor" href="#term-encryption-master-key"></a><a class="header" href="#term-encryption-master-key">3.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>encryption master key</dfn></b></p>
+<p id="_604dc07b-c266-0906-a9a4-c423f6e43f03">topmost key in the key hierarchy of an identity–based cryptographic system, composed of the encryption master private key and the encryption master public key. The encryption master public key is publicly available while the encryption master private key is kept secret by the KGC. The KGC generates the user’s encryption private key by using the encryption master private key and the user’s identity. In an identity–based cryptographic system, the encryption master private key is usually generated by the KGC using random number generator while the encryption master public key is generated with the encryption master private key and the system parameters</p>
+
+
+<div id="term-identity"><h2 class="TermNum" id="_3a7e16d5-a001-e2e2-bd8b-85bf87cb1e2e"><a class="anchor" href="#term-identity"></a><a class="header" href="#term-identity">3.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identity</dfn></b></p>
+<p id="_e37c7044-5824-3107-1fd1-4acafe8333ba">information that can be used to confirm the identity of an entity, composed of non-repudiable information about the entity, such as its distinguished name, email address, identity card number, and telephone number.</p>
+
+
+<div id="term-key-generation-center-_KGC_"><h2 class="TermNum" id="_7e922dc5-4b21-c1d2-651b-5f30c6747009"><a class="anchor" href="#term-key-generation-center-_KGC_"></a><a class="header" href="#term-key-generation-center-_KGC_">3.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>()</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key generation center (KGC)</dfn></b></p>
+<p id="_c167fb4e-ee8a-ee52-d20c-d00a86398d0e">trusted authority responsible for the selection of system parameters, generation of the encryption master keys, and generation of users’ encryption private keys (in this part)</p>
+
+</div><div id="_6a11a408-e38c-ad7a-8ea8-c4d511babd4b" class="Symbols"><h1 id="_a7fa8990-eccd-39b5-1c36-db4e24d8afe7"><a class="anchor" href="#_6a11a408-e38c-ad7a-8ea8-c4d511babd4b"></a><a class="header" href="#_6a11a408-e38c-ad7a-8ea8-c4d511babd4b">4　Symbols</a></h1><p id="_68bca6a6-9259-d165-de18-5665f2583517">The following symbols apply to this part.</p><p id="_4e7c40ee-fa6f-fe84-e23e-94f1693dbfc5">A, B: two users A and B using the identity-based cryptographic system</p><p id="_e3ce4ae0-fda3-994c-5296-2e3e48885b7f"><tt>cf</tt>: the cofactor of the order of an elliptic curve relative to <tt>N</tt></p><p id="_48eef2f8-bd43-8cb4-854e-cea5ee81d0d6"><tt>cid</tt>: curve identifier that indicates the type of elliptic curve, denoted by one byte, where 0×10 represents an ordinary curve (the non-supersingular curve) over <tt>F_{p}</tt> (the prime number <tt>p &#x3e; 2^{191}</tt>), 0×11 represents a supersingular curve over <tt>F_{p}</tt> , and 0×12 represents an ordinary curve and its twisted curve over <tt>F_{p}</tt></p><p id="_1181e89a-976a-291a-0992-4487abd46274"><tt>Dec()</tt>: block cipher decryption algorithm</p><p id="_faea881f-adb5-afcf-f596-a7d066c528dc"><tt>de_{B}</tt>: encryption private key of the user B</p><p id="_da803950-30d9-4031-f5d1-12dc4e179470"><tt>Enc()</tt>: block cipher encryption algorithm</p><p id="_5ba49a35-31ff-4d6b-7788-2e1eda6fc943"><tt>e</tt>: a bilinear pairing from <tt>\mathbb{G}_{1} \times \mathbb{G}_{2}</tt> to <tt>\mathbb{G}_{T}</tt></p><p id="_f7efc0d3-400f-88c1-818c-41b0dd0a11fa"><tt>eid</tt>: bilinear pairing identifier to distinguish the type of the bilinear pairing <tt>e</tt>, denoted by one byte, where 0x01 represents the Tate pairing, 0x02 represents the Weil pairing, 0x03 represents the Ate pairing, and 0x04`\ represents\`the R-Ate pairing</p><p id="_163a689c-bee3-7fad-29f5-a5b75bf69170"><tt>\mathbb{G}_{T}</tt>: a multiplicative cyclic group of prime order <tt>N</tt></p><p id="_03e1f46d-73ca-3e5a-9ab5-8d4f61de88ae"><tt>\mathbb{G}_{1}</tt>: an additive cyclic group of prime order<tt>\ N</tt></p><p id="_eca0d080-29eb-558a-6d3a-3f9445cd05e0"><tt>\mathbb{G}_{2}</tt>: an additive cyclic group of prime order <tt>N</tt></p><p id="_3e0d2b32-14a2-0a1b-6d19-fe90fabf9b95"><tt>g^{u}</tt>: <tt>g</tt> to the power of <tt>u</tt>, where <tt>g</tt> is an element in the multiplicative group <tt>\mathbb{G}_{T}</tt> and <tt>u</tt> is a positive integer, that is <tt>g^{u} = \underset{u\ g's}{\overset{g \cdot g \cdot \cdots \cdot g}{︸}}</tt></p><p id="_283e7b79-6284-6fdb-11b9-416e8ead46af"><tt>H_{v}()</tt>: a cryptographic hash function</p><p id="_a49c5b4e-7e03-d0ad-fb17-04cede98fdf3"><tt>H_{1}()</tt>, <tt>H_{2}()</tt>: cryptographic functions derived from the cryptographic hash function</p><p id="_362f6271-79b2-fe73-4ee8-f810cb56cef3"><tt>hid</tt>: identifier of the encryption private key generating function, denoted by one byte, selected and made public by the KGC</p><p id="_6696551d-5034-517a-bf7a-f70a422f4fd8"><tt>ID_{B}</tt>: the identity of user B that uniquely determines the public key of B</p><p id="_ecda6279-5b71-3a5d-38c2-b346123f05f5"><tt>KDF()</tt>:the key derivation function</p><p id="_b9ab9491-fced-a607-7d27-1854109c076b"><tt>M</tt>: the message to be encrypted</p><p id="_be84ccce-ade3-0099-f99a-65f316bb131e"><tt>M'</tt>: the message obtained by decryption</p><p id="_b1fc89ef-26ea-d7d4-9ee7-050250a76a07"><tt>MAC()</tt>: the message authentication code function</p><p id="_75dded98-ce33-c630-602c-81e83331c4a2"><tt>N</tt>: the order of the cyclic groups <tt>\mathbb{G}_{1}</tt>, <tt>\mathbb{G}_{2}</tt> and <tt>\mathbb{G}_{T}</tt>, which is a prime number greater than <tt>2^{191}</tt></p><p id="_2a356bf5-3be7-7f0d-ef6f-7f95228634a6"><tt>P_{pub - e}</tt>: the encryption master public key</p><p id="_414c69eb-05b7-8a87-1100-d4eec013de7e"><tt>P_{1}</tt>: a generator of <tt>\mathbb{G}_{1}</tt></p><p id="_d24ec408-578a-1e79-f4b0-ac3cdfa70a9c"><tt>P_{2}</tt>: a generator of <tt>\mathbb{G}_{2}</tt></p><p id="_e16db3ed-6b14-5d9d-70be-dd281c88b75c"><tt>ke</tt>: the encryption master private key</p><p id="_895397c5-e321-05f3-5f7e-6bff6ee60970"><tt>\langle P\rangle</tt>: the cyclic group generated by the element <tt>P</tt></p><p id="_6ea52dc0-30a5-bf66-cd70-08af5174ad17"><tt>\lbrack u\rbrack P</tt> : the <tt>u</tt> multiple of the element <tt>P</tt> in the additive groups <tt>\mathbb{G}_{1}</tt> or <tt>\mathbb{G}_{2}</tt></p><p id="_0401f676-8386-c9c5-11f0-e8901834bfd2"><tt>x||y</tt>: the concatenation of <tt>x</tt> and <tt>y</tt>, where <tt>x</tt> and <tt>y</tt> are bit strings or byte strings</p><p id="_9869a63e-3fb4-fab0-aeec-14ea91d3d543"><tt>\lbrack x,y\rbrack</tt>: the set of integers which are not less than <tt>x</tt> and not greater than <tt>y</tt></p><p id="_1af7ba58-e9ea-4860-8ab5-cb647f97267a"><tt>\bigoplus</tt>: the bitwise XOR operator that operates on two bit strings of the same length</p><p id="_eb9728b2-ef1e-667b-afb0-fad7d21dc223"><tt>\beta</tt>: the twisted curve parameter</p></div><div id="_c8c5635e-cfde-c79e-c7b4-e422b2061e94"><h1 id="_93005705-2566-7f2b-8bb8-a364adda168e"><a class="anchor" href="#_c8c5635e-cfde-c79e-c7b4-e422b2061e94"></a><a class="header" href="#_c8c5635e-cfde-c79e-c7b4-e422b2061e94">5　Algorithm parameters and auxiliary functions</a></h1><div id="_da00408f-2ab2-7566-57df-4647464dc8c5"><h2 id="_81f57e11-6f87-2ab8-51e7-87199612193d"><a class="anchor" href="#_da00408f-2ab2-7566-57df-4647464dc8c5"></a><a class="header" href="#_da00408f-2ab2-7566-57df-4647464dc8c5">5.1　Overview</a></h2>
+
+<p id="_16795184-9351-6e2d-f662-2d3845caf75a">The key is a crucial parameter in the control of cryptographic transformations in modern cryptography, and the security of cryptographic output greatly depends on the security of the key. The key encapsulation mechanism enables a user to generate and encrypt a secret key to a target user, such as only the target user can decrypt the secret key, which can be used further as a basis for session keys.</p>
+
+<p id="_1d8290b0-78ad-39d5-9f22-58a4272b175b">This part specifies an identity-based key encapsulation mechanism realized with elliptic curve pairings. The decapsulating user holds an identity and the corresponding private key, which is generated by the KGC using the master private key and the user’s identity. The encapsulating user generates a secret key and uses the decapsulating user’s identity to encrypt the secret key to the decapsulating user, and the decapsulating user obtains the secret key by the decapsulation process with the private key.</p>
+
+<p id="_6e667c55-1895-1854-103e-433f489c2cf0">This part also describes an identity-based public key encryption algorithm built upon pairings on elliptic curves. The public key encryption algorithm is constructed from the combination of the key encapsulation mechanism described above together with a data encapsulation mechanism to provide data confidentiality. There are two types of data encapsulation mechanisms: stream ciphers based on a key derivation function, and block ciphers combined with a key derivation function. For the identity-based encryption algorithm, the decrypting entity holds an identity and the corresponding private key, which is generated by the KGC using the master private key and the identity of decrypting entity. The encrypting entity encrypts data with the decrypting entity’s identity, and the decrypting entity decrypts the data with its private key.</p>
+</div><div id="_11699bd2-1d3c-b365-1061-ed94eae25a31"><h2 id="_e098c0df-22c0-742e-109c-2592512889cd"><a class="anchor" href="#_11699bd2-1d3c-b365-1061-ed94eae25a31"></a><a class="header" href="#_11699bd2-1d3c-b365-1061-ed94eae25a31">5.2　System parameters</a></h2>
+
+<p id="_c6c15f73-6883-fce3-816f-5c69d232c43a">The system parameters include: the curve identifier <tt>cid</tt>, the parameters of the elliptic curve base field <tt>F_{q}</tt>, the parameters of the elliptic curve equation <tt>a</tt> and <tt>b</tt>, the twisted curve parameter <tt>\beta</tt> (if the least significant 4 bits of `cid\`is 2), the prime factor `N` of the order of the curve and the cofactor `cf` relative to `N`, the embedding degree `k\`of the curve <tt>E(F_{q})</tt> relative to <tt>N</tt>, a generator <tt>P_{1}</tt> of the cyclic subgroup <tt>\mathbb{G}_{1}</tt> of <tt>E(F_{q^{d_{1}}})</tt> of order <tt>N</tt> (where <tt>d_{1}</tt>divides <tt>k</tt>), a generator <tt>P_{2}</tt> of the cyclic subgroup of <tt>E(F_{q^{d_{2}}})</tt> of order <tt>N</tt> (where <tt>d_{2}</tt> divides <tt>k</tt>), the bilinear pairing identifier <tt>eid</tt> of <tt>e</tt>, and optionally the homomorphism <tt>\Psi</tt> from <tt>\mathbb{G}_{2}</tt> to <tt>\mathbb{G}_{1}</tt>.</p>
+
+<p id="_87dd6ec7-6a61-5bab-6f0e-c157da4f02aa">The range of the bilinear pairing <tt>e</tt> is the multiplicative cyclic group <tt>\mathbb{G}_{T}</tt> of order <tt>N</tt>.</p>
+
+<p id="_ce4a9f5f-6526-e645-33a2-54ee41b6908f">For detailed descriptions of the system parameters as well as their verification, please refer to Clause 7 of GM/T 0044.1‒2016.</p>
+</div><div id="_c2ee3978-67b1-6840-8c67-1372065d358d"><h2 id="_a4e4e2c1-3997-8f19-6434-8d502c59bf2a"><a class="anchor" href="#_c2ee3978-67b1-6840-8c67-1372065d358d"></a><a class="header" href="#_c2ee3978-67b1-6840-8c67-1372065d358d">5.3　Generation of the encryption master key and the user’s encryption private key</a></h2>
+
+<p id="_ab111fa5-da9a-8f14-a516-ad0c8c7fd9ff">The KGC generates a random number <tt>ke \in \lbrack 1,N - 1\rbrack</tt> as the encryption master private key, computes the element <tt>P_{pub - e} = \lbrack ke\rbrack P_{1}</tt> in <tt>\mathbb{G}_{1}</tt> as the encryption master public key, and then the encryption master key pair is <tt>\left( ke,P_{pub - e} \right)</tt>. The KGC keeps <tt>ke</tt> secret and makes <tt>P_{pub - e}</tt> public.</p>
+
+<p id="_4e5b42ae-829f-6540-0b58-11df2b7100fe">The KGC selects a one-byte encryption private key generating function identified by the identifier <tt>hid</tt>, and makes it public.</p>
+
+<p id="_76719e62-f9e9-1ff4-2747-7bfb729a79b5">Let <tt>ID_{B}</tt> denote the identity of user B. To generate the encryption private key <tt>de_{B}</tt> of B, the KGC first computes <tt>t_{1} = H_{1}(\ ID_{B}||hid,N) + ke</tt> over the finite field <tt>F_{N}</tt>. If <tt>t_{1} = 0</tt>, it regenerates the encryption master private key, computes the encryption master public key and makes it public, and updates the existing encryption private keys of users. Otherwise, it computes <tt>t_{2} = ke \bullet t_{1}^{- 1}</tt>, and then computes <tt>d_{eB} = \lbrack t_{2}\rbrack P_{2}</tt>.</p>
+</div><div id="_4e8cad00-d0fc-fed0-72ff-e8d3e82b907b"><h2 id="_c52d7b9b-b77f-c27c-a16e-6b8c180ea303"><a class="anchor" href="#_4e8cad00-d0fc-fed0-72ff-e8d3e82b907b"></a><a class="header" href="#_4e8cad00-d0fc-fed0-72ff-e8d3e82b907b">5.4　Auxiliary functions</a></h2>
+
+<div id="_684ae938-61e4-23a2-d552-5a7c2607dd57"><h3><a class="anchor" href="#_684ae938-61e4-23a2-d552-5a7c2607dd57"></a><a class="header" href="#_684ae938-61e4-23a2-d552-5a7c2607dd57">5.4.1　Overview</a></h3>
+
+<p id="_b4647912-a426-0a77-7e8d-d1072a3597f7">Five types of auxiliary functions are used in the identity-based key encapsulation mechanism and the public key encryption algorithm specified in this part: cryptographic hash functions, key derivation functions, message authentication code functions, random number generators and block cipher algorithms. The security of the key encapsulation mechanism and the public key encryption algorithm is directly impacted by these auxiliary functions.</p>
+</div>
+
+<div id="_5c2c4f4d-1ef1-4016-66af-c8e07747df1e"><h3><a class="anchor" href="#_5c2c4f4d-1ef1-4016-66af-c8e07747df1e"></a><a class="header" href="#_5c2c4f4d-1ef1-4016-66af-c8e07747df1e">5.4.2　Cryptographic hash functions</a></h3>
+
+<div id="_d1bbb1ed-0263-f088-d97d-f47da8f736ed"><h4><a class="anchor" href="#_d1bbb1ed-0263-f088-d97d-f47da8f736ed"></a><a class="header" href="#_d1bbb1ed-0263-f088-d97d-f47da8f736ed">5.4.2.1　Cryptographic hash function <tt>\mathbf{H}_{\mathbf{v}}\mathbf{()}</tt></a></h4>
+
+<p id="_4bc7fcce-e2ca-3350-4969-cdbc11ad5c4d">The output of the cryptographic hash function <tt>H_{v}()</tt> is a <tt>v</tt>-bit hash value. This part adopts the cryptographic hash functions approved by the State Cryptography Administration such as the <tt>SM3</tt> cryptographic hash algorithm.</p>
+</div>
+
+<div id="_c1c3c451-0060-0c8a-a09b-79ce84678ba0"><h4><a class="anchor" href="#_c1c3c451-0060-0c8a-a09b-79ce84678ba0"></a><a class="header" href="#_c1c3c451-0060-0c8a-a09b-79ce84678ba0">5.4.2.2　Cryptographic function <tt>\mathbf{H}_{\mathbf{1}}\mathbf{()}</tt></a></h4>
+
+<p id="_234423c8-25f3-98eb-0a16-f9283b362d9e">The input of the cryptographic function <tt>H_{1}(Z,n)</tt> is a bit string <tt>Z</tt> and an integer<tt>\ n</tt>, and its output is an integer <tt>h_{1} \in \lbrack 1,n - 1\rbrack</tt> . <tt>H_{1}(Z,n)</tt> invokes the cryptographic hash function <tt>H_{v}()\</tt> internally. `H_{v}()` is specified in 5.4.2.1.</p>
+
+<p id="_5b92c213-a708-640c-28e6-b1a1f3331282"><b>Cryptographic function</b><tt>\mathbf{\ H}_{\mathbf{1}}\mathbf{(Z,n)}</tt><b>:</b></p>
+
+<p id="_0260551e-9064-27ce-707e-d5befae91e94"><b>Input:</b> a bit string<tt>\ Z</tt> and an integer<tt>\ n</tt>.</p>
+
+<p id="_c0eeb669-571c-0ab4-72d4-97d0ae6b165e"><b>Output:</b> an integer <tt>h_{1} \in \lbrack 1,n - 1\rbrack</tt>.</p>
+
+<p id="_61092d7d-6af4-2bf1-9e6d-880662686856">Step 1: Initialize a 32-bit counter<tt>\ ct = 0x00000001</tt>;</p>
+
+<p id="_7fc4f221-4069-6221-d5ca-60418c2753ed">Step 2: Compute<tt>\ hlen = 8 \times \left\lceil (5 \times (\log_{2}n))/32 \right\rceil</tt>;</p>
+
+<p id="_2925acb6-ba72-90fe-212c-c0da722ab25f">Step 3: For <tt>\ i = 1\</tt> to `\left\lceil hlen/v \right\rceil`:</p>
+
+<div class="Quote" id="_fa9f257f-ce66-dbaf-a6e3-c3ce725d0b58"><p id="_9b1d220b-4de3-b66e-4895-69a3f1fd87ef">Step 3.1: Compute<tt>\ Ha_{i} = H_{v}(0x01||Z||ct)</tt>;</p>
+
+<p id="_edd6060e-79ce-3448-d1bb-9c81139dfa1b">Step 3.2: <tt>ct</tt>++;</p>
+</div>
+
+<p id="_37216b7e-0baa-eef7-95ef-8ced23cb3975">Step 4: If <tt>hlen/v</tt> is an integer, set <tt>{Ha!}_{\left\lceil hlen/v \right\rceil} = Ha_{\left\lceil hlen/v \right\rceil}</tt>. Otherwise, set <tt>\ H{a!}_{\left\lceil hlen/v \right\rceil}</tt> to be the leftmost <tt>\ (hlen - \left( v \times \left\lfloor hlen/v \right\rfloor \right))</tt> bits of <tt>\ Ha_{\left\lceil hlen/v \right\rceil}</tt>.</p>
+
+<p id="_0512347c-6202-2cd1-d4b0-472579e28165">Step 5: Set<tt>\ \ Ha = Ha_{1}|\left| Ha_{2} \right||\cdots||\ {Ha}_{\left\lceil hlen/v \right\rceil - 1}\ ||H{a!}_{\left\lceil hlen/v \right\rceil}</tt>. Convert the data type of <tt>Ha</tt> to integer as specified in Clauses 6.2.4 and 6.2.3 of GM/T 0044.1‒2016.</p>
+
+<p id="_ec261b35-9a0c-a4c7-1c51-f9d0b592d3b1">Step 6: Compute <tt>\ h_{1} = (Ha\ mod\ (n - 1)) + 1</tt>.</p>
+</div>
+
+<div id="_63002b16-3700-dca7-84cd-42456914b593"><h4><a class="anchor" href="#_63002b16-3700-dca7-84cd-42456914b593"></a><a class="header" href="#_63002b16-3700-dca7-84cd-42456914b593">5.4.2.3　Cryptographic function <tt>\mathbf{H}_{\mathbf{2}}\mathbf{()}</tt></a></h4>
+
+<p id="_aa928dce-3ea1-e266-135c-07626b5f5064">The input of the cryptographic function <tt>H_{2}(Z,n)</tt> is a bit string <tt>Z</tt> and an integer <tt>n</tt>, and its output is an integer <tt>h_{2} \in \lbrack 1,n - 1\rbrack</tt>. <tt>H_{2}(Z,n)</tt> invokes the cryptographic hash function <tt>H_{v}()</tt> internally. <tt>H_{v}()</tt> is specified in 5.4.2.1.</p>
+
+<p id="_6333f590-ee57-ef05-04da-e4c7e6f63a81"><b>Cryptographic function</b> <tt>\mathbf{H}_{\mathbf{2}}\mathbf{(Z,n)}</tt><b>:</b></p>
+
+<p id="_8db88e86-fb66-b7a7-1913-e574d52b4a76"><b>Input:</b> a bit string <tt>Z</tt>, an integer <tt>n</tt>.</p>
+
+<p id="_97a9058e-d4c0-513c-0b01-047effa52117"><b>Output:</b> an integer <tt>h_{2} \in \lbrack 1,n - 1\rbrack</tt>.</p>
+
+<p id="_50597ad9-8047-1c70-bd89-9b856d4d3bd7">Step 1: Initialize a 32-bit counter <tt>\ ct = 0x00000001</tt>;</p>
+
+<p id="_23e1178f-5bb7-338c-26fb-1ec0e2d3632f">Step 2: Compute<tt>\ hlen = 8 \times \left\lceil (5 \times (\log_{2}n))/32 \right\rceil</tt>;</p>
+
+<p id="_0d20b175-2972-231d-06dd-0cea02f23cf8">Step 3: For <tt>i = 1</tt> to <tt>\left\lceil hlen/v \right\rceil</tt>:</p>
+
+<div class="Quote" id="_9e68efb2-c708-d474-7653-fdcee0c2bfe5"><p id="_bfc5411f-fbb0-d99e-ff0d-29225019c23e">Step 3.1: Compute <tt>Ha_{i} = H_{v}(0x02||Z||ct)</tt>;</p>
+
+<p id="_b83baa33-1456-9ce8-04ac-617c73864942">Step 3.2: <tt>ct</tt>++;</p>
+</div>
+
+<p id="_5c8386c2-614c-502e-7255-2e1533d4edd6">Step 4: If <tt>hlen/v</tt> is an integer, set <tt>H{a!}_{\left\lceil hlen/v \right\rceil} = Ha_{\left\lceil hlen/v \right\rceil}</tt>. Otherwise, set <tt>\ H{a!}_{\left\lceil hlen/v \right\rceil}</tt> to be the leftmost <tt>\ (hlen - \left( v \times \left\lfloor hlen/v \right\rfloor \right))</tt> bits of <tt>\ Ha_{\left\lceil hlen/v \right\rceil}</tt>.</p>
+
+<p id="_72ebd38c-931b-0171-831a-37a0f98a50f4">Step 5: Set <tt>Ha = Ha_{1}|\left| Ha_{2} \right||\cdots||</tt> <tt>Ha_{\left\lceil hlen/v \right\rceil - 1}</tt> <tt>||H{a!}_{\left\lceil hlen/v \right\rceil}</tt> . Convert the data type of <tt>Ha</tt> to integer as specified in Clauses 6.2.4 and 6.2.3 of GM/T 0044.1‒2016.</p>
+
+<p id="_2e941534-972d-bb48-5290-9a59baa6af72">Step 6: Compute <tt>\ h_{2} = (Ha\ mod\ (n - 1)) + 1</tt>.</p>
+</div>
+</div>
+
+<div id="_79feee1f-8d6a-0a45-d3f9-7d96424053fa"><h3><a class="anchor" href="#_79feee1f-8d6a-0a45-d3f9-7d96424053fa"></a><a class="header" href="#_79feee1f-8d6a-0a45-d3f9-7d96424053fa">5.4.3　Key derivation functions</a></h3>
+
+<p id="_4e70895e-8bc6-25c2-e1f3-89fc6b3788e2">The key derivation functions adopted in this part are specified in Clause 5.4.3 of GM/T 0044.3‒2016.</p>
+</div>
+
+<div id="_ea719f0a-18c5-b7b4-c57b-320a80ee2518"><h3><a class="anchor" href="#_ea719f0a-18c5-b7b4-c57b-320a80ee2518"></a><a class="header" href="#_ea719f0a-18c5-b7b4-c57b-320a80ee2518">5.4.4　Block cipher algorithms</a></h3>
+
+<p id="_a9acc241-a551-2ce0-1021-f825e108098d">A block cipher algorithm is comprised of an encryption algorithm <tt>Enc(K_{1},m)</tt> and a decryption algorithm <tt>Dec(K_{1},c)</tt>. <tt>Enc(K_{1},m)</tt> uses the secret key <tt>K_{1}</tt> to encrypt the plaintext <tt>m</tt> and outputs the ciphertext <tt>c</tt>. `Dec\left( K_{1},c \right)\`uses the secret key `K_{1}` to decrypt the ciphertext `c` and outputs the plaintext `m` or reports an error. The bit length of `K_{1}` is denoted by `K_{1}\_ len\`.</p>
+
+<p id="_be1a3692-3c8b-0244-8d21-d8d4a01aece2">This part adopts the block cipher algorithms approved by the State Cryptography Administration, e.g., the SM4 block cipher algorithm.</p>
+</div>
+
+<div id="_8351b116-7c47-7bf6-b971-b4ffd3e1c69f"><h3><a class="anchor" href="#_8351b116-7c47-7bf6-b971-b4ffd3e1c69f"></a><a class="header" href="#_8351b116-7c47-7bf6-b971-b4ffd3e1c69f">5.4.5　Message authentication code functions</a></h3>
+
+<p id="_b23b6a70-e29b-cc8e-e9ae-05b4c567fae0">The aim of the message authentication code function <tt>MAC\left( K_{2},\ Z \right)</tt> is to protect the message <tt>Z</tt> from unauthorized modifications. The message authentication code of message <tt>Z</tt> is generated under the control of <tt>K_{2}</tt>. The bit length of<tt>{\ K}_{2}</tt> is denoted by <tt>K_{2}\_ len</tt>. For the identity-based encryption algorithm in this part, the message authentication code function uses the key generated by the key derivation function to obtain the message authentication code of the ciphertext, allowing the decrypting entity to identify the message source and verify integrity of the message.</p>
+
+<p id="_f5b43300-4fca-fe2a-af09-47a1916de1fe">The message authentication code functions invoke the cryptographic hash functions.</p>
+
+<p id="_b331422e-6e7e-051e-1514-528e1b4be3a5">Let <tt>H_{v}(\ )</tt> be a cryptographic hash function and its output is a hash value of length <tt>v</tt> bits long.</p>
+
+<p id="_a9c16b78-ed24-973e-5cbe-0b2259047e2a"><b>Message authentication code function</b> <tt>\mathbf{MAC}\left( \mathbf{K}_{\mathbf{2}}\mathbf{,\ Z} \right)</tt>:</p>
+
+<p id="_74504889-c57b-5cff-431f-b437d66b1f25"><b>Input</b>: a bit string <tt>K_{2}</tt> (a key of length <tt>K_{2}\_ len</tt> bits) and a bit string <tt>Z</tt> (the message to be processed to obtain MAC).</p>
+
+<p id="_67ed8c82-d40e-11c6-bf09-58fff113f237"><b>Output</b>: a bit string <tt>K</tt> of length <tt>v</tt> (the MAC of the message <tt>Z</tt>).</p>
+
+<p id="_6e719c14-6a82-aa85-699d-486e9fbaf033">Step 1: <tt>K = H_{v}(Z||K_{2})</tt>.</p>
+</div>
+
+<div id="_0b255969-988f-4404-11d2-04446c016dc6"><h3><a class="anchor" href="#_0b255969-988f-4404-11d2-04446c016dc6"></a><a class="header" href="#_0b255969-988f-4404-11d2-04446c016dc6">5.4.6　Random number generators</a></h3>
+
+<p id="_b34ded46-ded2-8b23-abca-f1039ab6ecd1">This part adopts the random number generators approved by the State Cryptography Administration.</p>
+</div>
+</div></div><div id="_ebf11c4d-df65-fb15-af23-62b7d21b792e"><h1 id="_e1c9dcbc-617e-b87f-d4c2-f8f962f17422"><a class="anchor" href="#_ebf11c4d-df65-fb15-af23-62b7d21b792e"></a><a class="header" href="#_ebf11c4d-df65-fb15-af23-62b7d21b792e">6　Key encapsulation mechanism and its process</a></h1><div id="_272311d4-f545-9500-7622-b77b23960e3d"><h2 id="_89b49a94-edff-8dc7-0a84-2b97ccbe038f"><a class="anchor" href="#_272311d4-f545-9500-7622-b77b23960e3d"></a><a class="header" href="#_272311d4-f545-9500-7622-b77b23960e3d">6.1　Key encapsulation algorithm and its process</a></h2>
+
+<div id="_e38075c4-cade-5101-95fe-eca378f45b82"><h3><a class="anchor" href="#_e38075c4-cade-5101-95fe-eca378f45b82"></a><a class="header" href="#_e38075c4-cade-5101-95fe-eca378f45b82">6.1.1　Key encapsulation algorithm</a></h3>
+
+<p id="_12537c0c-e70e-d582-0bb4-7dce2f3fcaeb">In order to encapsulate a key of length <tt>klen</tt> to user B, the encapsulating entity user A shall perform the following steps.</p>
+
+<p id="_9d80e1dc-0bce-035b-67d5-b114d13e71ad">A1: Compute <tt>Q_{B} = \lbrack H_{1}(ID_{B}||hid,\ N)\rbrack P_{1} + P_{pub - e} \in \mathbb{G}_{1}</tt>.</p>
+
+<p id="_08dac400-9dc2-671a-db11-f1fc16b7887b">A2: Generate a random integer <tt>r \in \lbrack 1,N - 1\rbrack</tt>.</p>
+
+<p id="_549a469a-1b87-be58-b71e-cd9ceb6fa967">A3: Compute <tt>C = \lbrack r\rbrack Q_{B}</tt> of <tt>\mathbb{G}_{1}</tt>, and convert the data type of <tt>C</tt> to bit string as specified in Clauses 6.2.8 and 6.2.5 of GM/T 0044.1‒2016.</p>
+
+<p id="_4c2ff7f4-5937-94d6-e0ad-28081e00e772">A4: Compute <tt>g = e(P_{pub - e},\ P_{2})</tt> of <tt>\mathbb{G}_{T}</tt>.</p>
+
+<p id="_a53bc563-e0ab-9655-826d-71c076772082">A5: Compute <tt>w = g^{r}</tt> of <tt>\mathbb{G}_{T}</tt>, and convert the data type of <tt>w</tt> to bit string as specified in Clauses 6.2.6 and 6.2.5 of GM/T 0044.1‒2016.</p>
+
+<p id="_5e8c32a9-4f5d-f36b-9738-b4654605014d">A6: Compute <tt>K = KDF(C||w||ID_{B},\ klen)</tt>, if <tt>K = 0</tt>, go to A2.</p>
+
+<p id="_08effac8-d7c8-5081-6853-97a5c5a4ecc8">A7: Output <tt>(K,C)</tt>, where <tt>K</tt> is the encapsulated key, <tt>C</tt> is the encapsulated ciphertext.</p>
+</div>
+
+<div id="_e9e69f50-528f-277d-49bc-3aebc6fa2123"><h3><a class="anchor" href="#_e9e69f50-528f-277d-49bc-3aebc6fa2123"></a><a class="header" href="#_e9e69f50-528f-277d-49bc-3aebc6fa2123">6.1.2　Key encapsulation process</a></h3>
+
+<p id="_68895757-801c-a746-00c2-44e656354d13">The key encapsulation process is shown in Figure 1.</p>
+
+<p id="_179ec17a-1370-27fc-3cb8-8a8eebef24c9">Figure 1: Key encapsulation process</p>
+</div>
+</div><div id="_0d248ae1-3d9d-17a6-60a3-8f6b23e328f9"><h2 id="_76bcbda8-48f4-0338-c4aa-b53355d378d3"><a class="anchor" href="#_0d248ae1-3d9d-17a6-60a3-8f6b23e328f9"></a><a class="header" href="#_0d248ae1-3d9d-17a6-60a3-8f6b23e328f9">6.2　Key decapsulation algorithm and its process</a></h2>
+
+<div id="_51d5718a-e02c-c31d-60c9-c849b0b96642"><h3><a class="anchor" href="#_51d5718a-e02c-c31d-60c9-c849b0b96642"></a><a class="header" href="#_51d5718a-e02c-c31d-60c9-c849b0b96642">6.2.1　Decapsulation algorithm</a></h3>
+
+<p id="_3904eb04-2968-592e-eb1f-b301242eaafc">After user B receives the ciphertext <tt>C</tt>, in order to decapsulate <tt>K</tt>, B shall perform the following steps.</p>
+
+<p id="_33fbedc8-f3b6-6d52-eba1-dc09b5c67e0b">B1: Verify that <tt>C \in G_{1}</tt> as specified in Clause 4.5 of GM/T 0044.1‒2016. If not, report an error and exit.</p>
+
+<p id="_eca35654-675a-4ee0-73c0-b329c825211c">B2: Compute <tt>\ w’ = e(C,\ de_{B})</tt> of <tt>\mathbb{G}_{T}</tt>, and convert the data type of <tt>\ w’</tt> to bit string as specified in Clauses 6.2.6 and 6.2.5 of GM/T 0044.1‒2016.</p>
+
+<p id="_a72ffc2c-ff31-4bbf-e4b8-d454fa6dee09">B3: Convert the data type of <tt>\ C</tt> to bit string as specified in Clauses 6.2.6 and 6.2.5 of GM/T 0044.1‒2016, and compute <tt>K' = KDF(C||w'||ID_{B},\ klen)</tt>. If <tt>K' = 0</tt>, report an error and exit.</p>
+
+<p id="_f9b92928-b211-a9d7-1965-2011edbdec94">B4: Output <tt>K'</tt>.</p>
+</div>
+
+<div id="_dc6e9d9c-98bf-ef90-70a5-024db588de14"><h3><a class="anchor" href="#_dc6e9d9c-98bf-ef90-70a5-024db588de14"></a><a class="header" href="#_dc6e9d9c-98bf-ef90-70a5-024db588de14">6.2.2　Key decapsulation process</a></h3>
+
+<p id="_b06f8927-a129-bb4f-3c9e-d17865507fa6">The key decapsulation process is shown in Figure 2.</p>
+
+<p id="_32fed74c-b2e6-8c91-26ad-61d603b6ca42">Figure 2: Key decapsulation process</p>
+</div>
+</div></div><div id="_8186aeb6-a505-5b30-c7f5-c109a52a16c1"><h1 id="_9cd7b654-4ce9-6860-a921-b58691b68186"><a class="anchor" href="#_8186aeb6-a505-5b30-c7f5-c109a52a16c1"></a><a class="header" href="#_8186aeb6-a505-5b30-c7f5-c109a52a16c1">7　Public key encryption algorithm and its process</a></h1><div id="_8bf2766e-ae9c-cc4c-61b8-3b495a898001"><h2 id="_c8df1f8d-ef53-e1e1-513a-aa1a77b0e23b"><a class="anchor" href="#_8bf2766e-ae9c-cc4c-61b8-3b495a898001"></a><a class="header" href="#_8bf2766e-ae9c-cc4c-61b8-3b495a898001">7.1　Encryption algorithm and its process</a></h2>
+
+<div id="_d9969c9c-e048-5f45-815c-298412726b0c"><h3><a class="anchor" href="#_d9969c9c-e048-5f45-815c-298412726b0c"></a><a class="header" href="#_d9969c9c-e048-5f45-815c-298412726b0c">7.1.1　Encryption algorithm</a></h3>
+
+<p id="_906f4d2d-ba32-839c-03f5-d7509649dbef">Let <tt>M</tt> be the message to be sent, <tt>mlen</tt> the bit length of <tt>M</tt>. <tt>K_{1}\_ len</tt> is the bit length of the key <tt>K_{1}</tt> used with the block cipher. <tt>K_{2}\_ len</tt> the bit length of the key <tt>K_{2}</tt> for <tt>MAC\left( K_{2},\ Z \right)</tt>.</p>
+
+<p id="_07bcb8ae-396c-a891-5d20-721896fdcd82">In order to encrypt a message <tt>M</tt> to user B, user A shall perform the following steps.</p>
+
+<p id="_6264fc67-f257-89a8-4851-87fd903f9d42">A1: Compute <tt>Q_{B} = \lbrack H_{1}(ID_{B}||hid,\ N)\rbrack P_{1} + P_{pub - e} \in \mathbb{G}_{1}</tt>.</p>
+
+<p id="_eee7ac04-8ea4-1443-9ccd-dcfda3087d8c">A2: Generate a random integer <tt>r \in \lbrack 1,N - 1\rbrack</tt>.</p>
+
+<p id="_982ac552-c594-79d4-415c-58da0f9cd336">A3: Compute <tt>C_{1} = \lbrack r\rbrack Q_{B}</tt> of <tt>\mathbb{G}_{1}</tt>, and convert the data type of <tt>C_{1}</tt> to bit string as specified in Clauses 6.2.8 and 6.2.5 of GM/T 0044.1‒2016.</p>
+
+<p id="_40dbb41b-7c73-9659-e3d4-92656d57729c">A4: Compute <tt>g = e(P_{pub - e},\ P_{2})</tt> of <tt>\mathbb{G}_{T}</tt>.</p>
+
+<p id="_3305b548-3843-ce54-88ad-751b201e8e1e">A5: Compute <tt>w = g^{r}</tt> of <tt>\mathbb{G}_{T}</tt>, and convert the data type of <tt>w</tt> to bit string as specified in Clauses 6.2.6 and 6.2.5 of GM/T 0044.1‒2016.</p>
+
+<p id="_faf542bf-55d6-e829-97ac-4bc5bd67b666">A6: Compute according to the type of encryption algorithm:</p>
+
+<div class="ol_wrap"><ol type="a" id="_472d2748-2dd5-f56f-d2b3-441e0a58d9ad"><li id="_f6a808fb-41e2-4cb7-29df-aadd15c13527"><p id="_5604f3b3-af18-c34a-79f8-d51be1a4d93c">Stream cipher based on the key derivation function</p>
+</li>
+</ol></div>
+
+<div class="ol_wrap"><ol type="1" id="_6ad5e2db-ee86-adb6-db91-d7c03c58deab"><li id="_25f04ccd-1c29-38d8-729b-8c5c6888cf39"><p id="_336ae599-2074-231c-f038-15bafa88becc">Compute <tt>klen = mlen + K_{2}\_ len</tt>, <tt>K = KDF(C_{1}||w||ID_{B},\ klen)</tt>. Let <tt>K_{1}</tt> be the leftmost <tt>mlen</tt> bits of <tt>K</tt>, and <tt>K_{2}</tt> be the remaining <tt>K_{2}\_ len</tt> bits. If <tt>K_{1} = 0</tt>, go to A2.</p>
+</li>
+<li id="_be3d578e-0f5e-7ded-769e-da06cbc1f567"><p id="_4bf65523-6d2c-049a-6c7a-c5a9277acdce">Compute <tt>C_{2} = M \oplus K_{1}</tt>.</p>
+</li>
+</ol></div>
+
+<div class="ol_wrap"><ol type="a" start="2" id="_79044202-8035-e610-0f4e-e01f584f9c32"><li id="_167b78d2-fd46-ab6f-3c8e-3891a4e7535c"><p id="_8559257e-c065-27d6-02fd-0baeef5eeffd">Block cipher combined with the key derivation function</p>
+</li>
+</ol></div>
+
+<div class="ol_wrap"><ol type="1" id="_3554142c-e333-0ba7-5e54-e9d5f211e8f7"><li id="_1043d5e9-65da-e0eb-2aba-179bb0e680a9"><p id="_57512c37-78fc-0778-59a1-a41b42ede4ec">Compute <tt>klen = K_{1}\_ len + K_{2}\_ len</tt>, <tt>K = KDF(C_{1}||w||ID_{B},\ klen)</tt>. Let <tt>K_{1}</tt> be the leftmost <tt>K_{1}\_ len</tt> bits of <tt>K</tt>, and <tt>K_{2}</tt> be the remaining <tt>K_{2}\_ len</tt> bits. If <tt>K_{1} = 0</tt>, go to A2.</p>
+</li>
+<li id="_ae2430c9-27ad-11f7-2920-f1311b491d6f"><p id="_79943597-c05f-c750-861b-93dbd2ecae54">Compute <tt>C_{2} = Enc(K_{1},M)</tt>.</p>
+</li>
+</ol></div>
+
+<p id="_1fde6e28-7ba8-70f7-161d-df06a5329dbd">A7: Compute <tt>C_{3} = MAC\left( K_{2},\ C_{2} \right)</tt>.</p>
+
+<p id="_dddcb997-8554-139f-153b-386bd99f5d6b">A8: Output ciphertext <tt>C = C_{1}|\left| C_{3} \right||C_{2}</tt>.</p>
+</div>
+
+<div id="_c22a47bb-408c-9362-49b2-356f18323044"><h3><a class="anchor" href="#_c22a47bb-408c-9362-49b2-356f18323044"></a><a class="header" href="#_c22a47bb-408c-9362-49b2-356f18323044">7.1.2　Encryption process</a></h3>
+
+<p id="_4d1ca452-8219-80a3-87a8-25eb422d2073">The encryption process is shown in Figure 3.</p>
+
+<p id="_e016a289-32c3-b712-0e0e-9ad37f25d35f">Figure 3: Encryption process</p>
+</div>
+</div><div id="_7f453ea7-f6d0-2708-d5bb-20cabdb207db"><h2 id="_601c53b3-3e56-fc39-5c52-11abb5e7bf44"><a class="anchor" href="#_7f453ea7-f6d0-2708-d5bb-20cabdb207db"></a><a class="header" href="#_7f453ea7-f6d0-2708-d5bb-20cabdb207db">7.2　Decryption algorithm and its process</a></h2>
+
+<div id="_f8d148c6-d9c0-ae8e-c26b-96c171105402"><h3><a class="anchor" href="#_f8d148c6-d9c0-ae8e-c26b-96c171105402"></a><a class="header" href="#_f8d148c6-d9c0-ae8e-c26b-96c171105402">7.2.1　Decryption algorithm</a></h3>
+
+<p id="_a390d711-71a7-a10d-6048-4afe53090f1d">Let <tt>mlen</tt> be the bit length of <tt>C_{2}</tt> of ciphertext <tt>C = C_{1}|\left| C_{3} \right||C_{2}</tt>. <tt>K_{1}\_ len</tt> is the bit length of the key <tt>K_{1}</tt> used with the block cipher. <tt>K_{2}\_ len</tt> is the bit length of the key <tt>K_{2}</tt> for <tt>MAC\left( K_{2},\ Z \right)</tt>.</p>
+
+<p id="_97a9e149-0145-c1f7-480a-823695240e36">In order to decrypt <tt>C</tt>, user B needs to perform the following steps.</p>
+
+<p id="_6e5a44c4-e7f4-da20-105b-6307a1793ad8">B1: Extract bit string <tt>C_{1}</tt> from <tt>C</tt>. Convert the data type of <tt>\ C_{1}</tt> to a point on elliptic curve as specified in Clauses 6.2.4 and 6.2.9 of GM/T 0044.1‒2016. Verify <tt>C_{1} \in \mathbb{G}_{1}</tt> as specified in Clause 4.5 of GM/T 0044.;1‒2016; if not, report an error and exit.</p>
+
+<p id="_a66d3419-d8a8-ee9e-5f96-0e20b0fdf684">B2: Compute <tt>\ w’ = e(C_{1},\ de_{B})</tt> of <tt>\mathbb{G}_{T}</tt>, and convert the data type of <tt>\ w’</tt> to bit string as specified in Clauses 6.2.6 and 6.2.5 of GM/T 0044.1‒2016.</p>
+
+<p id="_dc315555-aaee-4089-dd3f-82c8d4aee282">B3: Compute according to the type of encryption algorithm:</p>
+
+<div class="ol_wrap"><ol type="a" id="_ce83f4d2-05d0-aa02-eb52-d70a70f8d036"><li id="_1af29e30-a110-1e2e-d6ab-7640bfa2f41b"><p id="_b223143c-7367-2e0b-acaf-f5688c84afbc">Stream cipher based on the key derivation function</p>
+</li>
+</ol></div>
+
+<div class="ol_wrap"><ol type="1" id="_2acc704a-bf46-e07a-58a8-abd8be4b88c6"><li id="_aa8f3304-9d25-3f4a-3638-dd4e34afa1a0"><p id="_bbc35ab0-12ea-1b0f-32e2-c1c7784d7b06">Compute <tt>klen = mlen + K_{2}\_ len</tt>, <tt>K' = KDF(C_{1}||w'||ID_{B},\ klen)</tt>. Let <tt>K_{1}'</tt> be the leftmost <tt>mlen</tt> bits of <tt>K'</tt>, and <tt>K_{2}'</tt> be the remaining <tt>K_{2}\_ len</tt> bits. If <tt>K_{1}' = 0</tt>, report an error and exit;</p>
+</li>
+<li id="_ec4adf0e-60fb-4f4c-6fc2-5045f0686294"><p id="_86f3f9d5-bcfd-5817-8ce7-3ba13c45643d">Compute <tt>M' = C_{2} \oplus K_{1}'</tt>.</p>
+</li>
+</ol></div>
+
+<div class="ol_wrap"><ol type="a" start="2" id="_634f1d48-f363-600c-8883-0e8a4e4c5a17"><li id="_9f84e620-c740-9501-7f57-43a5df3058ac"><p id="_da3b04f3-06c2-57a4-ae6d-5488ba0ad8c7">Block cipher combined with the key derivation function</p>
+</li>
+</ol></div>
+
+<div class="ol_wrap"><ol type="1" id="_f7b51edb-fe50-adbd-b715-3844523d9397"><li id="_50a1fcc7-24ff-7ae0-9c65-6fe76d6e2e37"><p id="_e6e66103-a26b-58c7-0fa9-f5d5002360c0">Compute <tt>klen = K_{1}\_ len + K_{2}\_ len</tt>, <tt>K' = KDF(C_{1}||w'||ID_{B},\ klen)</tt>. Let <tt>K_{1}'</tt> be the leftmost <tt>K_{1}\_ len</tt> bits of <tt>K'</tt>, and <tt>K_{2}'</tt> be the remaining <tt>K_{2}\_ len</tt> bits. If <tt>K_{1}' = 0</tt>, report an error and exit;</p>
+</li>
+<li id="_1adfd5c6-4921-d787-37e6-3e1bf6ebb5c1"><p id="_c091ac14-b0df-d93e-f58b-ac2cd364bf75">Compute <tt>M' = Dec(K_{1}',C_{2})</tt>.</p>
+</li>
+</ol></div>
+
+<p id="_231a422a-df30-f084-c04c-4730e84efa30">B4: Compute <tt>u = MAC\left( K_{2}',\ C_{2} \right)</tt>. Extract bit string <tt>C_{3}</tt> from <tt>C</tt>; if <tt>u \neq C_{3}</tt>, report an error and exit;</p>
+
+<p id="_922a9e28-b8a3-c338-c84b-2c1d7b913222">B5: Output plaintext <tt>M'</tt>.</p>
+</div>
+
+<div id="_ea6517cb-1417-f0ff-2ccd-886597797a12"><h3><a class="anchor" href="#_ea6517cb-1417-f0ff-2ccd-886597797a12"></a><a class="header" href="#_ea6517cb-1417-f0ff-2ccd-886597797a12">7.2.2　Decryption process</a></h3>
+
+<p id="_7745e071-140f-b427-fbbf-4a3a00b5ed5b">The decryption process is shown in Figure 4.</p>
+
+<p id="_3845116e-7ec3-00b2-e70c-5783779f9930">Figure 4: Decryption process</p>
+</div>
+</div></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
