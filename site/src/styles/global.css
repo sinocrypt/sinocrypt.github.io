@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans SC", "Noto Sans CJK SC", system-ui, -apple-system, sans-serif;
+  --color-ink: #101828;
+  --color-paper: #f7f7f5;
+  --color-accent: #b45309;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}

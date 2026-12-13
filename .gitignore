@@ -4,3 +4,7 @@ tmp
 artifacts
 dist
       
+# Astro hub site
+site/node_modules/
+site/dist/
+site/.astro/
