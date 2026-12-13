@@ -1,0 +1,53 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "Unofficial bilingual (Chinese/English) reference publications of Chinese commercial cryptography standards." } = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div id="sinocrypt-disclaimer" role="alert" class="bg-amber-100 border-b-2 border-amber-500 text-amber-950 text-center text-sm py-2.5 px-4 leading-relaxed">
+      <p class="font-semibold">⚠ Unofficial translation — unofficially published for reference purposes only. Not a substitute for the official standard; in case of doubt the official Chinese text prevails.</p>
+      <p class="font-semibold">⚠ 非官方翻译，非官方发布，仅供参考，不能替代官方标准。如有疑义，以中文正式标准文本为准。</p>
+    </div>
+
+    <header class="bg-ink text-white">
+      <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between flex-wrap gap-4">
+        <a href="/" class="text-xl font-bold tracking-tight hover:text-amber-300 transition-colors">
+          SinoCrypt <span class="text-amber-400 font-normal">中文密码标准 · Chinese Cryptography Standards</span>
+        </a>
+        <nav class="flex gap-6 text-sm">
+          <a href="/standards" class="hover:text-amber-300 transition-colors">Standards 标准</a>
+          <a href="/docs/" class="hover:text-amber-300 transition-colors">Documents 文档</a>
+          <a href="https://github.com/sinocrypt" class="hover:text-amber-300 transition-colors">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="border-t border-neutral-200 mt-16">
+      <div class="max-w-6xl mx-auto px-6 py-8 text-xs text-neutral-500 flex flex-wrap gap-x-8 gap-y-2 justify-between">
+        <p>Unofficial bilingual reference publications · 非官方双语参考文献出版物</p>
+        <p>
+          Sources on <a href="https://github.com/sinocrypt/docs" class="underline hover:text-ink">GitHub</a>
+          · Built with <a href="https://www.metanorma.org" class="underline hover:text-ink">Metanorma</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
