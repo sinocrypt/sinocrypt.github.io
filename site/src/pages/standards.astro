@@ -77,9 +77,9 @@ const groups = familyOrder
                       <td class="py-3 pr-4 font-medium whitespace-nowrap">
                         {s.prefix} {s.number}—{s.year}
                         <div class="mt-1 flex flex-wrap gap-x-3 text-xs">
-                          {bi && <a href={`/docs/documents/${s.id}/${bi}`} class="text-amber-700 font-semibold hover:underline">中文/EN</a>}
-                          {zh && <a href={`/docs/documents/${s.id}/${zh}`} class="text-blue-700 hover:underline" lang="zh-Hans">中文</a>}
-                          {en && <a href={`/docs/documents/${s.id}/${en}`} class="text-blue-700 hover:underline">EN</a>}
+                          {bi && <a href={`/documents/${s.id}/${bi}`} class="text-amber-700 font-semibold hover:underline">中文/EN</a>}
+                          {zh && <a href={`/documents/${s.id}/${zh}`} class="text-blue-700 hover:underline" lang="zh-Hans">中文</a>}
+                          {en && <a href={`/documents/${s.id}/${en}`} class="text-blue-700 hover:underline">EN</a>}
                         </div>
                       </td>
                       <td class="py-3 pr-4" lang="zh-Hans">{s["title-zh"] || "—"}</td>
