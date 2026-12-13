@@ -1,3 +1,63 @@
 {
-  "documents": []
+  "gmt-0002-2012": [
+    "gmt-0002-2012-en.html"
+  ],
+  "gmt-0003-1-2012": [
+    "gmt-0003-1-2012-en.html"
+  ],
+  "gmt-0003-2-2012": [
+    "gmt-0003-2-2012-en.html"
+  ],
+  "gmt-0003-3-2012": [
+    "gmt-0003-3-2012-en.html"
+  ],
+  "gmt-0003-4-2012": [
+    "gmt-0003-4-2012-en.html"
+  ],
+  "gmt-0003-5-2012": [
+    "gmt-0003-5-2012-en.html"
+  ],
+  "gmt-0004-2012": [
+    "gmt-0004-2012-en.html"
+  ],
+  "gmt-0009-2012": [
+    "gmt-0009-2012-bilingual.html",
+    "gmt-0009-2012-en.html",
+    "gmt-0009-2012-zh.html"
+  ],
+  "gmt-0010-2012": [
+    "gmt-0010-2012-bilingual.html",
+    "gmt-0010-2012-en.html",
+    "gmt-0010-2012-zh.html"
+  ],
+  "gmt-0015-2012": [
+    "gmt-0015-2012-bilingual.html",
+    "gmt-0015-2012-en.html",
+    "gmt-0015-2012-zh.html"
+  ],
+  "gmt-0044-1-2016": [
+    "gmt-0044-1-2016-bilingual.html",
+    "gmt-0044-1-2016-en.html",
+    "gmt-0044-1-2016-zh.html"
+  ],
+  "gmt-0044-2-2016": [
+    "gmt-0044-2-2016-bilingual.html",
+    "gmt-0044-2-2016-en.html",
+    "gmt-0044-2-2016-zh.html"
+  ],
+  "gmt-0044-3-2016": [
+    "gmt-0044-3-2016-bilingual.html",
+    "gmt-0044-3-2016-en.html",
+    "gmt-0044-3-2016-zh.html"
+  ],
+  "gmt-0044-4-2016": [
+    "gmt-0044-4-2016-bilingual.html",
+    "gmt-0044-4-2016-en.html",
+    "gmt-0044-4-2016-zh.html"
+  ],
+  "gmt-0044-5-2016": [
+    "gmt-0044-5-2016-bilingual.html",
+    "gmt-0044-5-2016-en.html",
+    "gmt-0044-5-2016-zh.html"
+  ]
 }
