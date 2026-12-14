@@ -91,3 +91,9 @@ about-label-un = 黄色——非官方翻译或转录。由本项目制作，仅
 about-how-h = 文档如何制作
 about-how = 文档源自官方 PDF 转录，以 AsciiDoc 编写，使用 Metanorma 的 GB flavor 渲染，并以中文、英文及中英对照视图发布。每一条目均链接至官方政府出版物。已替代版本与新版并列出版，以供参考。
 about-src = 文档源文件位于 sinocrypt/docs，欢迎通过 Pull Request 提交修订。
+
+about-community-h = 社区支持
+about-community-lead = SinoCrypt 是一个由社区支持的独立项目。
+about-community-openssl = OpenSSL — 贡献并合入 SM2/SM3/SM4 实现（2018 年）
+about-community-botan = Botan — SM4 与 SM2 支持（见 community 新闻档案）
+about-community-openpgp = OpenPGP — SM 算法的 SCA 扩展（Internet-Draft）

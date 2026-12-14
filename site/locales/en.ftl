@@ -91,3 +91,9 @@ about-label-un = Yellow — unofficial translation or transcription. Produced by
 about-how-h = How documents are made
 about-how = Sources are transcribed from the official PDFs, authored in AsciiDoc, rendered with Metanorma's GB flavor, and published as Chinese, English and side-by-side bilingual views. Every record links to the official government publication. Superseded editions remain published for reference next to their replacements.
 about-src = The document sources live in sinocrypt/docs; corrections are welcome as pull requests.
+
+about-community-h = Community supported
+about-community-lead = SinoCrypt is an independent, community-supported project.
+about-community-openssl = OpenSSL — SM2/SM3/SM4 implementations contributed and merged (2018)
+about-community-botan = Botan — SM4 and SM2 support (see news archive)
+about-community-openpgp = OpenPGP — SCA extensions for SM algorithms (Internet-Draft)
