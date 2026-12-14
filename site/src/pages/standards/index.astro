@@ -1,0 +1,104 @@
+---
+import Base from "../../layouts/Base.astro";
+import { standards, hasDocs, filesFor, familyOrder, code } from "../../lib/catalog";
+
+const published = standards.filter(hasDocs);
+const placeholders = standards.filter((s) => s.placeholder && !hasDocs(s));
+
+const groups = familyOrder
+  .map((f) => ({ family: f, items: published.filter((s) => s.family === f) }))
+  .filter((g) => g.items.length > 0);
+
+const quickLinks = (id: string) => {
+  const files = filesFor(id);
+  return {
+    bi: files.find((f) => f.endsWith("-bilingual.html")),
+    zh: files.find((f) => f.endsWith("-zh.html")),
+    en: files.find((f) => f.endsWith("-en.html")),
+  };
+};
+---
+
+<Base title="Standards 标准 — SinoCrypt" active="standards" page="standards">
+  <section class="max-w-6xl mx-auto px-6 pt-12 pb-4">
+    <h1 class="font-display t-title rise" data-l10n-id="std-title">Standards</h1>
+    <p class="mt-2 max-w-3xl text-sm rise rise-1" style="color: var(--text-2)" data-l10n-id="std-lead">Chinese commercial cryptography standards, published bilingually. Green marks the committee's official English text; yellow marks an unofficial translation. Superseded editions stay published for reference alongside their replacements.</p>
+  </section>
+
+  {
+    groups.map((group) => (
+      <section class="max-w-6xl mx-auto px-6 pt-8">
+        <h2 class="font-display t-subtitle mb-3 pb-2 border-b" style="border-color: var(--stroke-strong)" data-l10n-id={`family-${group.family}`}>
+          {group.family}
+        </h2>
+        <div class="surface overflow-hidden">
+          <table class="fluent-table">
+            <thead>
+              <tr>
+                <th data-l10n-id="std-th-code">Standard</th>
+                <th data-l10n-id="std-th-zh">中文标题</th>
+                <th data-l10n-id="std-th-en">English title</th>
+                <th data-l10n-id="std-th-status">Status</th>
+                <th data-l10n-id="std-th-read">Read</th>
+              </tr>
+            </thead>
+            <tbody>
+              {group.items.map((s) => {
+                const q = quickLinks(s.id);
+                return (
+                  <tr>
+                    <td class="whitespace-nowrap">
+                      <a href={`/standards/${s.id}/`} class="font-medium mono hover:text-[var(--accent)]">{code(s)}</a>
+                    </td>
+                    <td lang="zh-Hans">{s["title-zh"] || "—"}</td>
+                    <td>{s["title-en"] || "—"}</td>
+                    <td class="text-xs">
+                      <span class:list={["badge", s.status === "current" ? "badge-current" : "badge-superseded"]} data-l10n-id={`status-${s.status}`}>
+                        {s.status}
+                      </span>
+                      {s["superseded-by"] && <div class="mt-1 t-caption">→ {s["superseded-by"]}</div>}
+                    </td>
+                    <td class="text-xs whitespace-nowrap">
+                      {q.bi && <a href={`/standards/${s.id}/${q.bi}`} class="font-semibold mr-2" style="color: var(--accent)">中/EN</a>}
+                      {q.zh && <a href={`/standards/${s.id}/${q.zh}`} class="mr-2" style="color: var(--fluent)">中文</a>}
+                      {q.en && <a href={`/standards/${s.id}/${q.en}`} style="color: var(--fluent)">EN</a>}
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ))
+  }
+
+  {
+    placeholders.length > 0 && (
+      <section class="max-w-6xl mx-auto px-6 pt-12 pb-6">
+        <h2 class="font-display t-subtitle mb-3" data-l10n-id="std-new-h">New editions — text not yet published here</h2>
+        <p class="text-sm mb-4" style="color: var(--text-2)" data-l10n-id="std-new-lead">Announced by the National Cryptography Administration (公告第54号), effective 2026-07-01 unless noted. We will publish bilingual texts as soon as the official documents are available.</p>
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {placeholders.map((s) => (
+            <div class="surface surface-hover p-4">
+              <div class="flex items-start justify-between gap-2">
+                <p class="mono font-medium">{code(s)}</p>
+                <span class="badge badge-new" data-l10n-id="std-new-badge">New</span>
+              </div>
+              <p class="mt-1 text-sm" lang="zh-Hans">{s["title-zh"]}</p>
+              {s.supersedes && <p class="mt-1 t-caption">→ {s.supersedes}</p>}
+              <div class="mt-3 flex gap-3 text-xs">
+                {s.official?.announcement && <a href={s.official.announcement} class="underline" style="color: var(--fluent)" data-l10n-id="std-new-ann">Announcement</a>}
+                <a href={`/standards/${s.id}/`} class="underline" style="color: var(--fluent)" data-l10n-id="std-new-details">Details</a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="max-w-6xl mx-auto px-6 pt-8 pb-6">
+    <p class="t-caption" data-l10n-id="std-status-note">Status reflects the Chinese government platforms at the time of the last catalog update.</p>
+  </section>
+</Base>
