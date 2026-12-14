@@ -1,0 +1,95 @@
+---
+import Base from "../../layouts/Base.astro";
+import Notice from "../../components/Notice.astro";
+import { standards, filesFor, code, officialEn } from "../../lib/catalog";
+
+export function getStaticPaths() {
+  return standards.map((s) => ({ params: { id: s.id }, props: { s } }));
+}
+
+const { s } = Astro.props;
+const files = filesFor(s.id);
+const zh = files.find((f) => f.endsWith("-zh.html"));
+const en = files.find((f) => f.endsWith("-en.html"));
+const bi = files.find((f) => f.endsWith("-bilingual.html"));
+const official = officialEn(s);
+const isPlaceholder = s.placeholder && files.length === 0;
+const hasOfficialEn = Boolean(official && (en || bi));
+const hasUnofficial = Boolean(zh) || (Boolean(en) && !official) || (Boolean(bi) && !official);
+---
+
+<Base title={`${code(s)} — ${s["title-en"] ?? s["title-zh"] ?? s.id}`} active="standards" page="standards">
+  <section class="max-w-4xl mx-auto px-6 pt-12">
+    <a href="/standards/" class="t-caption hover:text-[var(--accent)]">← <span data-l10n-id="doc-all">All standards</span></a>
+
+    <div class="mt-4 flex flex-wrap items-center gap-3">
+      <h1 class="font-display t-title mono">{code(s)}</h1>
+      <span class:list={["badge", s.status === "current" ? "badge-current" : "badge-superseded"]} data-l10n-id={`status-${s.status}`}>{s.status}</span>
+      {s.placeholder && <span class="badge badge-new" data-l10n-id="doc-pending-badge">Text pending</span>}
+    </div>
+
+    <p class="font-display mt-3 text-2xl" lang="zh-Hans">{s["title-zh"]}</p>
+    {s["title-en"] && <p class="mt-1 text-lg" style="color: var(--text-2)">{s["title-en"]}</p>}
+
+    <div class="mt-6 grid gap-6 md:grid-cols-[1fr_260px]">
+      <div class="space-y-4">
+        {isPlaceholder && (
+          <div class="notice" style="background: var(--layer-2); border-color: var(--stroke-strong)">
+            <p data-l10n-id="doc-pending-note">Not yet published here. This edition has been announced but its text is not yet available to us. We will publish bilingual documents as soon as the official text is obtainable.</p>
+          </div>
+        )}
+        {!isPlaceholder && hasOfficialEn && <Notice kind="official" bilingual={Boolean(bi && zh)} link={official} />}
+        {!isPlaceholder && hasUnofficial && <Notice kind="caution" />}
+
+        {!isPlaceholder && (
+          <div class="surface p-5">
+            <h2 class="t-caption font-semibold uppercase tracking-wide mb-3" data-l10n-id="doc-h">Documents</h2>
+            <ul class="space-y-2 text-sm">
+              {bi && (
+                <li>
+                  <a href={`/standards/${s.id}/${bi}`} class="font-semibold hover:underline" style="color: var(--accent)" data-l10n-id="doc-bi">中文 / EN — bilingual view</a>
+                  <span class="t-caption"> · <span data-l10n-id="doc-bi-hint">side-by-side, switchable</span></span>
+                </li>
+              )}
+              {zh && (
+                <li>
+                  <a href={`/standards/${s.id}/${zh}`} class="hover:underline" style="color: var(--fluent)" data-l10n-id="doc-zh">中文（简体）</a>
+                  <span class="t-caption"> · <span data-l10n-id="doc-zh-hint">machine transcription, unofficial</span></span>
+                </li>
+              )}
+              {en && (
+                <li>
+                  <a href={`/standards/${s.id}/${en}`} class="hover:underline" style="color: var(--fluent)" data-l10n-id="doc-en">English</a>
+                  <span class="t-caption"> · <span data-l10n-id={official ? "doc-en-official" : "doc-en-unofficial"}>{official ? "official committee translation" : "unofficial"}</span></span>
+                </li>
+              )}
+            </ul>
+          </div>
+        )}
+      </div>
+
+      <aside class="surface p-5 h-fit text-sm">
+        <h2 class="t-caption font-semibold uppercase tracking-wide mb-3" data-l10n-id="rec-h">Record</h2>
+        <dl class="space-y-2">
+          <div class="flex justify-between gap-3"><dt class="t-caption" data-l10n-id="rec-family">Family</dt><dd lang="zh-Hans">{s.family}</dd></div>
+          <div class="flex justify-between gap-3"><dt class="t-caption" data-l10n-id="rec-published">Published</dt><dd class="mono">{s["published-date"] ?? "—"}</dd></div>
+          <div class="flex justify-between gap-3"><dt class="t-caption" data-l10n-id="rec-implemented">Implemented</dt><dd class="mono">{s["implemented-date"] ?? (s.placeholder ? "2026-07-01" : "—")}</dd></div>
+          {s.supersedes && <div class="flex justify-between gap-3"><dt class="t-caption" data-l10n-id="rec-replaces">Replaces</dt><dd class="mono">{s.supersedes}</dd></div>}
+          {s["superseded-by"] && <div class="flex justify-between gap-3"><dt class="t-caption" data-l10n-id="rec-replaced">Replaced by</dt><dd class="mono">{s["superseded-by"]}</dd></div>}
+        </dl>
+        <h2 class="t-caption font-semibold uppercase tracking-wide mt-5 mb-2" data-l10n-id="off-h">Official source</h2>
+        <ul class="space-y-1.5">
+          {s.official?.record && (
+            <li>
+              <a href={s.official.record} class="underline" style="color: var(--fluent)" data-l10n-id="off-record">Government record</a><br />
+              <span class="t-caption">{s.official.platform}</span>
+            </li>
+          )}
+          {s.official?.announcement && <li><a href={s.official.announcement} class="underline" style="color: var(--fluent)" data-l10n-id="off-ann">Publication announcement 公告</a></li>}
+          {official && <li><a href={official} class="underline" style="color: var(--official)" data-l10n-id="off-en">Official English text (密标委)</a></li>}
+          {!s.official?.record && !s.official?.announcement && !official && <li class="t-caption" data-l10n-id="off-tbd">To be verified</li>}
+        </ul>
+      </aside>
+    </div>
+  </section>
+</Base>

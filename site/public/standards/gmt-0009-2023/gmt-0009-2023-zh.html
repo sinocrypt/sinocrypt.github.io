@@ -1,0 +1,2065 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>SM2密码算法使用规范</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/22a394db18c231fa90c6bdb364f0e264a80038cbe5e666e3942905d649d34a62">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0009-2023</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0009—2023</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">SM2密码算法使用规范</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">gmt-0009-2023</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_0b7e1bce-ca31-51ae-2128-bea4c321464f">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_e2d5a926-6880-a15b-507b-cebdd7b2e9a0">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_6f71909a-07ea-993d-24cf-ef0646e2ad3a">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_ce008e63-5e9c-a3db-9214-b93f3141bb5a">      
+  
+  5　术语和定义
+</a></li>
+<li class="h1"><a href="#_025cd1ce-6faf-6dfc-e2e1-6ca2ab214087">      
+  
+  6　缩略语
+</a></li>
+<li class="h1"><a href="#_a9461a53-c8c7-7b5c-1727-d7cc049fc15f">      
+  
+  7　SM2 密钥对
+</a></li>
+<li class="h2"><a href="#_55eb567b-4d60-b2d0-a474-ec12aade5e50">      
+  
+  7.1　SM2 私钥
+</a></li>
+<li class="h2"><a href="#_6d7b4776-ee01-4b73-0972-6fbecdaea96e">      
+  
+  7.2　SM2 公钥
+</a></li>
+<li class="h1"><a href="#_0fa42bdc-4fcb-3b8a-7863-c001e2cac73c">      
+  
+  8　数据转换
+</a></li>
+<li class="h2"><a href="#_c29ec004-59a8-3fb6-9374-8c84f33623db">      
+  
+  8.1　位串到 8 位字节串的转换
+</a></li>
+<li class="h2"><a href="#_029abb3a-3a42-2d48-b722-de2c874a8324">      
+  
+  8.2　8 位字节串到位串的转换
+</a></li>
+<li class="h2"><a href="#_8081a70d-a9d0-9ed9-5760-de2bdd018d92">      
+  
+  8.3　整数到 8 位字节串的转换
+</a></li>
+<li class="h2"><a href="#_d8ac62ce-e938-8658-8a7b-a27143b83e90">      
+  
+  8.4　8 位字节串到整数的转换
+</a></li>
+<li class="h1"><a href="#_96e848b2-5064-6ac8-d4ac-e6101ceaf488">      
+  
+  9　数据格式
+</a></li>
+<li class="h2"><a href="#_f629c117-86d1-c12d-d034-bb5413c26371">      
+  
+  9.1　密钥数据格式
+</a></li>
+<li class="h2"><a href="#_d70971f5-036c-8dfb-0ec0-219d1731fe9b">      
+  
+  9.2　加密数据格式
+</a></li>
+<li class="h2"><a href="#_5a021adb-989e-89fb-8061-07d4fabb1291">      
+  
+  9.3　签名数据格式
+</a></li>
+<li class="h2"><a href="#_598d2163-d199-d3a1-d79e-46a6b618db51">      
+  
+  9.4　密钥对保护数据格式
+</a></li>
+<li class="h1"><a href="#_c045cb3d-e83f-8cdf-1119-231af5853a90">      
+  
+  10　预处理
+</a></li>
+<li class="h2"><a href="#_58e1c3c0-651c-52ca-e412-ea3d5ebfc7c7">      
+  
+  10.1　预处理 1
+</a></li>
+<li class="h2"><a href="#_3ff6c6cf-6ff7-cb0c-65b7-212d1ce7a7a4">      
+  
+  10.2　预处理 2
+</a></li>
+<li class="h1"><a href="#_fe560573-4aeb-22bb-32d9-b11c7bba08ce">      
+  
+  11　计算过程
+</a></li>
+<li class="h2"><a href="#_e035c66c-c3f1-491b-d771-a122c62ff341">      
+  
+  11.1　生成密钥
+</a></li>
+<li class="h2"><a href="#_a23ce0b8-3009-ae38-5723-620d42057967">      
+  
+  11.2　加密
+</a></li>
+<li class="h2"><a href="#_35b4dbb6-5bdb-33e1-bf88-0ad4728cb208">      
+  
+  11.3　解密
+</a></li>
+<li class="h2"><a href="#_f36e084a-a6b2-0059-cc94-865010cb4cb7">      
+  
+  11.4　数字签名
+</a></li>
+<li class="h2"><a href="#_c34a3b27-4ae5-59b5-6060-cb648ec433ba">      
+  
+  11.5　签名验证
+</a></li>
+<li class="h2"><a href="#_7c948df9-377c-72ec-a5f8-b6d886d38c1a">      
+  
+  11.6　密钥协商
+</a></li>
+<li class="h1"><a href="#_cbb7aa49-622c-3345-d2c2-4eebe9a068d3">      
+  
+  12　用户身份标识 ID 的默认值
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_0b7e1bce-ca31-51ae-2128-bea4c321464f"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_0b7e1bce-ca31-51ae-2128-bea4c321464f"></a><a class="header" href="#_0b7e1bce-ca31-51ae-2128-bea4c321464f">1　范　围</a></h1><p id="_cfcfcb8b-2a59-b9b2-8015-ce1f575fec07">本文件定义了 SM2 密码算法的使用方法，也定义了相关的数据格式。</p><p id="_09d64ec8-a846-f7cf-67db-b08f228851f9">本文件适用于 SM2 密码算法的使用，也适用于支持 SM2 密码算法的设备和系统的研发和检测。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
+<p id="_f34bee45-11cd-b6d3-ce0c-3678a28d1457">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_347f22db-e5ee-90a5-ea0f-27b5ab5cc94c">GB/T 32905—2016　信息安全技术　SM3 密码杂凑算法</p>
+
+<p id="_20715a5c-922e-3203-7410-993cb504a26e">GB/T 32918.1—2016　信息安全技术　SM2 椭圆曲线公钥密码算法　第1部分：总则</p>
+
+<p id="_f50bf044-6a39-47a4-85d5-ea1c8b733a87">GB/T 32918.2—2016　信息安全技术　SM2 椭圆曲线公钥密码算法　第2部分：数字签名算法</p>
+
+<p id="_01c882c1-9949-9594-9828-1f518e0a3ed3">GB/T 32918.3—2016　信息安全技术　SM2 椭圆曲线公钥密码算法　第3部分：密钥交换协议</p>
+
+<p id="_ad8ddc8c-1369-285b-1cbf-7b1b2df7ef42">GB/T 32918.4—2016　信息安全技术　SM2 椭圆曲线公钥密码算法　第4部分：公钥加密算法</p>
+
+<p id="_85a93f8e-6a8f-84d7-9f41-1083d8043f7d">GB/T 32918.5—2017　信息安全技术　SM2 椭圆曲线公钥密码算法　第5部分：参数定义</p>
+
+<p id="_6f0d6ae5-2fbd-1850-4c88-cc63f6312b12">GM/T 0006　密码应用标识规范</p>
+
+<p id="_237c3ea1-f941-8e81-9128-a1eeb210e13f">GM/Z 4001　密码术语</p>
+</div><div id="_e2d5a926-6880-a15b-507b-cebdd7b2e9a0"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_e2d5a926-6880-a15b-507b-cebdd7b2e9a0"></a><a class="header" href="#_e2d5a926-6880-a15b-507b-cebdd7b2e9a0">3　目　次</a></h1></div><div id="_6f71909a-07ea-993d-24cf-ef0646e2ad3a"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_6f71909a-07ea-993d-24cf-ef0646e2ad3a"></a><a class="header" href="#_6f71909a-07ea-993d-24cf-ef0646e2ad3a">4　前　言</a></h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_a161b0aa-1c08-35ed-c994-d5e3f75896d9">本文件代替 GM/T 0009—2012《SM2 密码算法使用规范》，与 GM/T 0009—2012 相比，除结构调整和编辑性改动外，主要技术变化如下：</p><p id="_23019157-432b-5542-41fb-5e04672b8202">a) 更改了 SM2 私钥（见 5.1，2012 年版的 3.1）；</p><p id="_0c2e6025-b094-e50e-2b55-5129ba432f25">b) 更改了 SM2 公钥（见 5.2，2012 年版的 5.2）；</p><p id="_8287ce69-1248-2577-b2d3-0fc8bf4f29c8">c) 更改了 SM2 公钥格式（见 7.1，2012 年版的 7.1）；</p><p id="_69fee8c7-0a45-3bf8-8298-04e8c3b4b0ef">d) 更改了密钥对保护数据格式（见 7.4，2012 年版的 7.4）；</p><p id="_a0131acd-fc24-35cf-9fab-d6d7dff6fc24">e) 更改了预处理 1（见 8.1，2012 年版的 8.1）。</p><p id="_60239ba3-a678-c540-019f-4a5269d137f0">注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_6ddf5dc4-ed29-4a8d-63e6-089fd38ac665">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_06b96e19-78ec-5961-46bc-095da1bb394e">本文件起草单位：北京江南泰安科技有限公司、北京海泰方圆科技股份有限公司、北京安证通信息科技股份有限公司、北京小雷科技有限公司、电信网络安全科技有限公司、北京国脉科技技术有限公司、无锡江南信息安全工程技术中心、兴唐通信科技有限公司、山东得安信息技术有限公司、格尔软件股份有限公司、山东大学。</p><p id="_74e6e684-1395-7df7-7e07-d55b7e90f12f">本文件主要起草人：刘平、蒋红宇、柳增寿、曾宇波、袁峰、李元正、徐强、谭武征、孔凡玉、王妮娜、汪宗斌、安晓江、罗俊、徐明翼、郑强、马洪富。</p><p id="_dc9d1412-33b0-421b-67c2-2f9a52c5f8cf">本文件及其所代替文件的历次版本发布情况为：</p><p id="_4ea85cd1-c677-a284-73a7-e0fc1d8b1ff8">——2012 年首次发布为 GM/T 0009—2012；</p><p id="_9720221c-f0d4-50c5-c4f2-129572d5cc74">——本次为第一次修订。</p></div><div id="_ce008e63-5e9c-a3db-9214-b93f3141bb5a"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_ce008e63-5e9c-a3db-9214-b93f3141bb5a"></a><a class="header" href="#_ce008e63-5e9c-a3db-9214-b93f3141bb5a">5　术语和定义</a></h1>
+<p id="_bfb598b0-3706-39f5-541d-10d5ce1da914">本文件不提供术语和定义。</p>
+<p id="_004affe7-9249-ac51-0f92-f339a21a308a">GM/Z 4001 界定的术语和定义适用于本文件。</p>
+</div><div id="_025cd1ce-6faf-6dfc-e2e1-6ca2ab214087"><h1 id="_c05ba96f-ed2f-7e97-149a-11fd85bdc712"><a class="anchor" href="#_025cd1ce-6faf-6dfc-e2e1-6ca2ab214087"></a><a class="header" href="#_025cd1ce-6faf-6dfc-e2e1-6ca2ab214087">6　缩略语</a></h1><p id="_e7a42a70-f672-0593-6e7b-751b117c8390">下列缩略语适用于本文件。</p><table id="_99b32a34-bbb7-8052-91bb-c96512862d85" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;"><caption>表1</caption><colgroup><col style="width: 25%;" /><col style="width: 75%;" /></colgroup><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">ECB</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">电码本模式（Electronic Codebook）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ECC</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">椭圆曲线密码算法（Elliptic Curve Cryptography）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">ID</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">用户身份标识（Identity）</td></tr></tbody></table></div><div id="_a9461a53-c8c7-7b5c-1727-d7cc049fc15f"><h1 id="_415f1f33-e8d0-9f3c-3bf8-0db146232bb0"><a class="anchor" href="#_a9461a53-c8c7-7b5c-1727-d7cc049fc15f"></a><a class="header" href="#_a9461a53-c8c7-7b5c-1727-d7cc049fc15f">7　SM2 密钥对</a></h1><div id="_55eb567b-4d60-b2d0-a474-ec12aade5e50"><h2 id="_481781ae-68cd-7d1b-d23d-11a2f01268ad"><a class="anchor" href="#_55eb567b-4d60-b2d0-a474-ec12aade5e50"></a><a class="header" href="#_55eb567b-4d60-b2d0-a474-ec12aade5e50">7.1　SM2 私钥</a></h2>
+
+<p id="_a9047f1f-c7f9-74df-e411-8a13f869c8cc">SM2 私钥是大于或等于 1 且小于 n−1 的整数（n 为 SM2 算法的阶，其值见 GB/T 32918.5—2017），简记为 d。</p>
+</div><div id="_6d7b4776-ee01-4b73-0972-6fbecdaea96e"><h2 id="_70893e0e-653b-9fa0-bd2d-ffc84016bb22"><a class="anchor" href="#_6d7b4776-ee01-4b73-0972-6fbecdaea96e"></a><a class="header" href="#_6d7b4776-ee01-4b73-0972-6fbecdaea96e">7.2　SM2 公钥</a></h2>
+
+<p id="_01625fa6-97ab-d402-525c-41ca7c182bb7">SM2 公钥是 SM2 曲线上的一个点，由横坐标和纵坐标两个分量来表示，记为（x，y），简记为 Q。公钥值由其对应的私钥 d 与 G 进行点乘计算得到（G 为 SM2 椭圆曲线的基点，G 的取值见 GB/T 32918.5—2017）。</p>
+</div></div><div id="_0fa42bdc-4fcb-3b8a-7863-c001e2cac73c"><h1 id="_b2c5981d-d5cb-c59a-0fd7-578d6354f67a"><a class="anchor" href="#_0fa42bdc-4fcb-3b8a-7863-c001e2cac73c"></a><a class="header" href="#_0fa42bdc-4fcb-3b8a-7863-c001e2cac73c">8　数据转换</a></h1><div id="_c29ec004-59a8-3fb6-9374-8c84f33623db"><h2 id="_8392c97c-3770-c0f1-fa57-6d527f439f17"><a class="anchor" href="#_c29ec004-59a8-3fb6-9374-8c84f33623db"></a><a class="header" href="#_c29ec004-59a8-3fb6-9374-8c84f33623db">8.1　位串到 8 位字节串的转换</a></h2>
+
+<p id="_c9e3d523-7fdd-1147-1263-86236b95e655">位串长度若不是 8 的整数倍，应先在它的左边补 0，以保证它的长度为 8 的倍数，然后构造 8 位字节串。转换过程如下：</p>
+
+<p id="_da2170a1-5572-4446-5970-65e91921fa95">输入：一个长度为 blen 的位串 B。</p>
+
+<p id="_cdcb9b16-cf30-c06a-eb27-bad05917651d">输出：一个长度为 mlen 的字节串 M，其中 mlen 的取值为（blen+7）/8 的整数部分。</p>
+
+<p id="_a8c1e28a-5c4e-8818-6669-782d95bc3c79">动作：将位串 B=B_0 B_1 …B_blen-1 转换到 8 位字节串 M=M_0 M_1 …M_mlen-1 采用如下方法：</p>
+
+<p id="_2e895e75-2238-2ce2-155a-eb14fee269cb">从 0≤i≤mlen-1，设置：M_i = B_(blen-8-8(mlen-1-i)) B_(blen-7-8(mlen-1-i)) …B_(blen-1-8(mlen-1-i))。</p>
+
+<p id="_b6c9311e-e016-9561-7bd4-8743c50caaed">对于 M_0，最左边 8−blen%8 位设置为 0，右边设置为 B_0 B_1 …B_(7+blen-8mlen)，其中%表示模运算。</p>
+
+<p id="_499ab76f-8d6d-4483-62b1-196ee09c0bea">输出 M。</p>
+</div><div id="_029abb3a-3a42-2d48-b722-de2c874a8324"><h2 id="_ffba0534-de0f-520c-002f-c76266e7ea81"><a class="anchor" href="#_029abb3a-3a42-2d48-b722-de2c874a8324"></a><a class="header" href="#_029abb3a-3a42-2d48-b722-de2c874a8324">8.2　8 位字节串到位串的转换</a></h2>
+
+<p id="_e1b68c97-68c9-b18b-d0b6-7fcc2f9a43df">8 位字节串到位串转换过程如下：</p>
+
+<p id="_5752dbda-23e0-7d9b-1a06-2807f266bdd1">输入：一个长度为 mlen 的 8 位字节串 M。</p>
+
+<p id="_1c3ce240-0573-50e3-94d7-77cf159936de">输出：一个长度为 blen=（8 * mlen）的位串 B。</p>
+
+<p id="_e4b691f6-7fd9-ed9d-d091-12f972619078">动作：将 8 位字节串 M=M_0 M_1 …M_mlen-1 转换到位串 B=B_0 B_1 …B_blen-1 采用如下方法：</p>
+
+<p id="_c6bb4209-fe3e-f177-7ec7-e1528a06bdc7">从 0≤i≤mlen-1，设置：B_8i B_(8i+1) …B_(8i+7) = M_i。</p>
+
+<p id="_4913ceb4-bd8c-33f3-7189-c94d9b5e9bc7">输出 B。</p>
+</div><div id="_8081a70d-a9d0-9ed9-5760-de2bdd018d92"><h2 id="_6846c14c-28d2-1508-069b-c6bd5c8b1783"><a class="anchor" href="#_8081a70d-a9d0-9ed9-5760-de2bdd018d92"></a><a class="header" href="#_8081a70d-a9d0-9ed9-5760-de2bdd018d92">8.3　整数到 8 位字节串的转换</a></h2>
+
+<p id="_b8897f94-daa0-96cd-0049-c6cbb1f27908">一个整数转换为 8 位字节串，基本方法是将其先使用二进制表达，然后把结果位串再转换为 8 位字节串。以下是转换流程：</p>
+
+<p id="_9836d7f8-a399-3170-e2a5-59b7bf97fe71">输入：一个非负整数 x，期望的 8 位字节串长度 mlen。基本限制为：2^(8(mlen)) &#x3e; x。</p>
+
+<p id="_68707a81-2f29-0d55-2f5d-179f8ff5538a">输出：一个长度为 mlen 的 8 位字节串 M。</p>
+
+<p id="_7969ba14-269f-4b16-9722-fc46f839b033">动作：将基于 2^8=256 的 x 值 x=x_mlen-1 2^(8(mlen-1)) + x_mlen-2 2^(8(mlen-2)) … x_1 2^8 + x_0 转换为一个 8 位字节串 M=M_0 M_1 …M_mlen-1 采用如下方法：</p>
+
+<p id="_0191a3b4-f693-fa6d-dcfd-ab25bdf8fa15">从 0≤i≤mlen-1，设置：M_i = x_mlen-1-i。</p>
+
+<p id="_746bee2a-0dc5-9d9e-ee60-26683a1ba4c5">输出 M。</p>
+</div><div id="_d8ac62ce-e938-8658-8a7b-a27143b83e90"><h2 id="_d3faa0b0-ac58-a5ab-375f-fae075eb57ee"><a class="anchor" href="#_d8ac62ce-e938-8658-8a7b-a27143b83e90"></a><a class="header" href="#_d8ac62ce-e938-8658-8a7b-a27143b83e90">8.4　8 位字节串到整数的转换</a></h2>
+
+<p id="_c546af51-36ff-4470-ebf1-03a88a47005b">可把 8 位字节串看成以 256 为基表示的整数，转换过程如下：</p>
+
+<p id="_ffd2f48c-367b-c10b-3b81-42271f857277">输入：一个长度 mlen 的 8 位字节串 M。</p>
+
+<p id="_36b19f2a-c5e8-9f3d-e75b-5dbe6506a8ff">输出：一个整数 x。</p>
+
+<p id="_2e2c2c9e-c034-2c3e-f940-08a7acee326c">动作：将一个 8 位字节串 M=M_0 M_1 …M_mlen-1 转换为整数 x 方法如下：</p>
+
+<p id="_15003a9e-6575-c5b1-edc7-6d77f1de1237">将 M_i 看作[0～255]中的一个整数，则：x = Σ_(i=0)^(mlen-1) 2^(8(mlen-1-i)) M_i。</p>
+
+<p id="_d2ca765f-c62c-388d-803b-f37bbafe40bc">输出 x。</p>
+</div></div><div id="_96e848b2-5064-6ac8-d4ac-e6101ceaf488"><h1 id="_40f17540-673e-a32c-2cf2-25d837ab9d2f"><a class="anchor" href="#_96e848b2-5064-6ac8-d4ac-e6101ceaf488"></a><a class="header" href="#_96e848b2-5064-6ac8-d4ac-e6101ceaf488">9　数据格式</a></h1><div id="_f629c117-86d1-c12d-d034-bb5413c26371"><h2 id="_62da2dca-d6be-0c85-7b9e-d8abea9cac3c"><a class="anchor" href="#_f629c117-86d1-c12d-d034-bb5413c26371"></a><a class="header" href="#_f629c117-86d1-c12d-d034-bb5413c26371">9.1　密钥数据格式</a></h2>
+
+<p id="_bafdf775-d9b4-f767-c57e-7c41a9c70b18">SM2 算法私钥数据格式的 ASN.1 定义为：</p>
+
+<figure id="_113f5d89-7178-f024-1596-b52768a27734" class="sourcecode" spellcheck="false" translation="no"><pre>SM2PrivateKey ::= INTEGER</pre><figcaption class="SourceTitle">图1</figcaption></figure>
+
+
+<p id="_e9710ce3-522a-28c9-4ba4-80f7cf55decb">SM2 算法公钥数据格式的 ASN.1 定义为：</p>
+
+<figure id="_5bca71f3-1d41-f3f0-9fed-356791b7951b" class="sourcecode" spellcheck="false" translation="no"><pre>SM2PublicKey ::= BIT STRING</pre><figcaption class="SourceTitle">图2</figcaption></figure>
+
+
+<p id="_08f934f6-e5cb-40d7-8158-2d30292a9176">SM2PublicKey 为 BIT STRING 类型，内容为 04 ‖ X ‖ Y，02 ‖ X 或者 03 ‖ X，其中 X 和 Y 均为 256 位，分别为公钥的 x 分量和 y 分量。</p>
+
+<p id="_4906e357-f83a-a4c8-8d77-d69c77926b87">04 ‖ X ‖ Y 为 SM2 算法公钥数据非压缩格式，02 ‖ X 和 03 ‖ X 均为 SM2 算法公钥数据压缩格式。当该公钥的 y 分量的最低位为 0 时，该公钥压缩格式为 02 ‖ X。当该公钥的 y 分量的最低位为 1 时，该公钥压缩格式为 03 ‖ X。SM2 公钥格式应符合 GB/T 32918.1—2016 中 A.5 的规定。</p>
+</div><div id="_d70971f5-036c-8dfb-0ec0-219d1731fe9b"><h2 id="_ff2bd6e2-0746-3414-aff3-2ffc45de025d"><a class="anchor" href="#_d70971f5-036c-8dfb-0ec0-219d1731fe9b"></a><a class="header" href="#_d70971f5-036c-8dfb-0ec0-219d1731fe9b">9.2　加密数据格式</a></h2>
+
+<p id="_d5af30f5-04cc-51e2-e5ed-1a675a1f2081">SM2 算法加密后的数据格式的 ASN.1 定义为：</p>
+
+<figure id="_5a2fbc2f-ad76-3282-03f9-f2d6f7a24280" class="sourcecode" spellcheck="false" translation="no"><pre>SM2Cipher ::= SEQUENCE {<br />  xCoordinate        INTEGER,              -- x 分量<br />  yCoordinate        INTEGER,              -- y 分量<br />  hash               OCTET STRING SIZE(32), -- 杂凑值<br />  cipherText         OCTET STRING          -- 密文<br />}</pre><figcaption class="SourceTitle">图3</figcaption></figure>
+
+</div><div id="_5a021adb-989e-89fb-8061-07d4fabb1291"><h2 id="_8ed9e28b-419a-c3f2-9354-5739e4f09936"><a class="anchor" href="#_5a021adb-989e-89fb-8061-07d4fabb1291"></a><a class="header" href="#_5a021adb-989e-89fb-8061-07d4fabb1291">9.3　签名数据格式</a></h2>
+
+<p id="_2d2ae2d3-8b93-4196-1735-60e02e254f86">SM2 算法签名数据格式的 ASN.1 定义为：</p>
+
+<figure id="_cb61b620-312d-701e-4cd7-0c2dba33f6bd" class="sourcecode" spellcheck="false" translation="no"><pre>SM2Signature ::= SEQUENCE {<br />  r                  INTEGER,              -- 签名值的第 1 部分<br />  s                  INTEGER               -- 签名值的第 2 部分<br />}</pre><figcaption class="SourceTitle">图4</figcaption></figure>
+
+</div><div id="_598d2163-d199-d3a1-d79e-46a6b618db51"><h2 id="_188a7fe2-0260-ba4b-1e04-39616193ade9"><a class="anchor" href="#_598d2163-d199-d3a1-d79e-46a6b618db51"></a><a class="header" href="#_598d2163-d199-d3a1-d79e-46a6b618db51">9.4　密钥对保护数据格式</a></h2>
+
+<p id="_60be9e79-9d9b-9ec9-b9c3-e690d88f5cc5">在 SM2 密钥对传递时，应对 SM2 密钥对进行加密保护。具体的保护方法如下。</p>
+
+<p id="_5d9b6892-22be-1712-2141-8e61b341cbbc">a）产生一个对称密钥。</p>
+
+<p id="_86f3e0ef-7053-8f54-f830-aaf8d3dd602c">b）按对称密码算法标识的算法对 SM2 私钥明文进行加密，得到私钥的密文。私钥明文为高字节在前的 8 位字节串，其长度固定为 32 字节，由私钥整数的二进制形式进行高比特补 0 至 256 比特后转换得到。若对称算法为分组算法，则其运算模式为 ECB。</p>
+
+<p id="_dcac2e5c-8d53-68b4-c241-c23a2248e881">c）使用外部 SM2 公钥加密对称密钥得到对称密钥密文。</p>
+
+<p id="_61bee5fe-d0df-ffa3-d866-5f58a17be0c6">d）将私钥密文、对称密钥密文封装到密钥对保护数据中。</p>
+
+<p id="_1000f4a6-bcfd-a129-b4cd-6071f732c71d">SM2 密钥对的保护数据格式的 ASN.1 定义为：</p>
+
+<figure id="_16167209-dce7-cd7c-310a-298715970271" class="sourcecode" spellcheck="false" translation="no"><pre>SM2EnvelopedKey ::= SEQUENCE {<br />  symAlgID          AlgorithmIdentifier,  -- 对称密码算法标识<br />  symEncryptedKey   SM2Cipher,            -- 对称密钥密文<br />  sm2PublicKey      SM2PublicKey,         -- SM2 公钥<br />  sm2EncryptedPrivateKey   BIT STRING     -- SM2 私钥密文<br />}</pre><figcaption class="SourceTitle">图5</figcaption></figure>
+
+
+<p id="_c5a0355a-a358-ecbd-bb5b-6dcc772bda24">其中对称密码算法标识为 SGD_SM4_ECB，应符合 GM/T 0006 中的规定。</p>
+</div></div><div id="_c045cb3d-e83f-8cdf-1119-231af5853a90"><h1 id="_2b6533f6-ca5f-e5c8-9102-5a9838c4f5cf"><a class="anchor" href="#_c045cb3d-e83f-8cdf-1119-231af5853a90"></a><a class="header" href="#_c045cb3d-e83f-8cdf-1119-231af5853a90">10　预处理</a></h1><div id="_58e1c3c0-651c-52ca-e412-ea3d5ebfc7c7"><h2 id="_fc14db3e-75c4-2de7-e4c5-d41caf351b68"><a class="anchor" href="#_58e1c3c0-651c-52ca-e412-ea3d5ebfc7c7"></a><a class="header" href="#_58e1c3c0-651c-52ca-e412-ea3d5ebfc7c7">10.1　预处理 1</a></h2>
+
+<p id="_a804e636-2710-9f9a-826f-85ce66b1ea24">预处理 1 是指使用签名方的用户身份标识和签名方公钥，通过运算得到 Z 值的过程。Z 值用于预处理 2，也用于 SM2 密钥协商协议。</p>
+
+<p id="_968236f4-b0c7-db5f-9463-9c84adcbf6cf">输入：ID　　字节串　　用户身份标识</p>
+
+<p id="_b7a540d1-2b07-d67a-7ed7-30f3a6a0c11f">　　　Q　　SM2PublicKey　　用户的公钥</p>
+
+<p id="_2f7310ef-4026-ec10-da63-1107623977c5">输出：Z　　字节串　　预处理 1 的输出</p>
+
+<p id="_d476bc2b-cdb1-f020-df5d-97b4d0665591">计算公式为：</p>
+
+<p id="_886d9da9-4481-e4d0-c4ef-a64457b25383">Z = SM3(L ‖ s_ID ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_A ‖ y_A)</p>
+
+<p id="_ca65c6ab-7d9e-a561-3e21-d1415bbe8d84">式中：</p>
+
+<p id="_9cf36f4a-c8c6-5e4d-603a-afa4dd39a66a">Z ——预处理 1 的输出；</p>
+
+<p id="_9de89fe4-a811-576f-b293-4e7a3992ccc4">L ——用户身份标识的长度（比特）；</p>
+
+<p id="_a67095bc-9a7d-f849-6976-450008875177">s_ID ——用户身份标识；</p>
+
+<p id="_8fd36528-1aa8-4671-fd22-a9202fb29a88">a ——SM2 椭圆曲线参数；</p>
+
+<p id="_1316632e-7fc2-ae6d-09b5-2561cecac452">b ——SM2 椭圆曲线参数；</p>
+
+<p id="_6e96277d-3bcc-3912-b293-bc3a59cd37a9">x_G ——基点的横坐标；</p>
+
+<p id="_cccfd4d7-2177-f9ae-68f3-0658e770b8c3">y_G ——基点的纵坐标；</p>
+
+<p id="_26e31b2f-e6bd-5333-5f4e-bfc9e4e52191">x_A ——用户公钥的横坐标；</p>
+
+<p id="_c65946e8-996d-9f5a-e9a5-895356bc30c7">y_A ——用户公钥的纵坐标。</p>
+
+<p id="_360f2e5b-9dc1-1ef1-4f3d-0139216004fe">L 由其整数值的二进制形式进行高比特补 0 至 16 比特后转换得到。a、b、x_G、y_G、x_A 和 y_A 分别由其整数值的二进制形式进行高比特补 0 至 256 比特后转换得到。</p>
+
+<p id="_d6f1721d-84e9-5c72-6021-fcd8a9819fec">详细的计算过程应符合 GB/T 32918.2—2016 中 5.5 和 GB/T 32905—2016 中第 5 章的规定。</p>
+</div><div id="_3ff6c6cf-6ff7-cb0c-65b7-212d1ce7a7a4"><h2 id="_4f372ac7-5d82-a8ce-6ce0-9df421e44bf7"><a class="anchor" href="#_3ff6c6cf-6ff7-cb0c-65b7-212d1ce7a7a4"></a><a class="header" href="#_3ff6c6cf-6ff7-cb0c-65b7-212d1ce7a7a4">10.2　预处理 2</a></h2>
+
+<p id="_8c04f3ab-2033-7798-8a5a-f8db692c76d5">预处理 2 是指使用 Z 值和待签名消息，通过 SM3 运算得到杂凑值 H 的过程。杂凑值 H 用于 SM2 数字签名。</p>
+
+<p id="_05e2f61a-983e-992c-1932-c385eafb27ed">输入：Z　　字节串　　预处理 1 的输出</p>
+
+<p id="_949ca083-c920-8808-867c-5fdd1e6cf0b3">　　　M　　字节串　　待签名消息</p>
+
+<p id="_e2f65abc-61e6-b5e0-e65e-ad4ed6db2d0b">输出：H　　字节串　　杂凑值</p>
+
+<p id="_6734eb83-53c4-abdc-7608-3d9ed57fbbfe">计算公式为：</p>
+
+<p id="_b61564a4-5949-d2ab-e5ce-bb3dae860b77">H = SM3(Z ‖ M)</p>
+
+<p id="_a7bee7ca-dd41-d662-fa05-d8c60399a183">式中：</p>
+
+<p id="_6cfaf664-bda5-4731-ed6c-3152caad98ed">H ——杂凑值；</p>
+
+<p id="_53a1dd08-07b9-5fa4-ee3a-5977faf04bda">Z ——预处理 1 的输出；</p>
+
+<p id="_c4267eaf-9d76-7475-238d-d28ea05dbf83">M ——待签名的消息。</p>
+
+<p id="_b7ff480e-acaf-609a-ff24-a180ebaddac6">详细的计算过程应符合 GB/T 32918.2—2016 中 5.5 和 GB/T 32905—2016 中第 5 章的规定。</p>
+</div></div><div id="_fe560573-4aeb-22bb-32d9-b11c7bba08ce"><h1 id="_c1e7a82f-66da-feae-6442-7a60af5f18c0"><a class="anchor" href="#_fe560573-4aeb-22bb-32d9-b11c7bba08ce"></a><a class="header" href="#_fe560573-4aeb-22bb-32d9-b11c7bba08ce">11　计算过程</a></h1><div id="_e035c66c-c3f1-491b-d771-a122c62ff341"><h2 id="_4281a099-35e4-b804-bfe8-fae843231881"><a class="anchor" href="#_e035c66c-c3f1-491b-d771-a122c62ff341"></a><a class="header" href="#_e035c66c-c3f1-491b-d771-a122c62ff341">11.1　生成密钥</a></h2>
+
+<p id="_f3c46a33-6a3d-1261-b21c-dbe01b74d988">SM2 密钥生成是指生成 SM2 算法的密钥对的过程，该密钥对包括私钥和与之对应的公钥。其表示方法见 7.1。</p>
+
+<p id="_11f2bd90-1496-abfd-2b65-0cc55e6f7915">输入：无</p>
+
+<p id="_be9e35fd-0800-8927-b309-6938ec4472d8">输出：k　　SM2PrivateKey　　SM2 私钥</p>
+
+<p id="_909119e8-2c8b-55ee-01b0-a1fe4ddd0754">　　　Q　　SM2PublicKey　　SM2 公钥</p>
+
+<p id="_f010259b-a6c8-b573-e27d-90f0dffae335">详细的计算过程应符合 GB/T 32918.1—2016 中第 6 章的规定。</p>
+</div><div id="_a23ce0b8-3009-ae38-5723-620d42057967"><h2 id="_81c1075a-2e17-7c5c-4544-f796ea4c9a4d"><a class="anchor" href="#_a23ce0b8-3009-ae38-5723-620d42057967"></a><a class="header" href="#_a23ce0b8-3009-ae38-5723-620d42057967">11.2　加密</a></h2>
+
+<p id="_4abdc4e7-4278-b25e-351f-43f091ff7c8f">SM2 加密是指使用指定公开密钥对明文进行特定的加密计算，生成相应密文的过程。该密文只能由该指定公开密钥对应的私钥解密。</p>
+
+<p id="_c1fc8830-de67-3db2-d58f-b589c3f2a047">输入：Q　　SM2PublicKey　　SM2 公钥</p>
+
+<p id="_fd2310cc-2895-c81a-4212-a75ecf86cbf9">　　　m　　字节串　　待加密的明文数据</p>
+
+<p id="_2cfa3434-f171-41c2-946b-a56d0a78a6c8">输出：c　　SM2Cipher　　密文</p>
+
+<p id="_27fc9cee-4bb1-b26d-7592-2299064a7787">其中：</p>
+
+<p id="_07d275c3-a6c8-cdea-9408-c19451974b5f">输出参数 c 的格式应符合 7.2 中定义；</p>
+
+<p id="_66ddbed1-0d9e-2d53-45d9-f4c518d486d8">输出参数 c 的 xCoordinate、yCoordinate 为随机产生的公钥的 x 分量和 y 分量；</p>
+
+<p id="_b4a42816-a120-a2a8-4380-251f868ba46c">输出参数 c 中的 HASH 的计算公式为：</p>
+
+<p id="_03662727-286b-3354-4479-54608f7ecfe7">HASH = SM3(Q_x ‖ m ‖ Q_y)</p>
+
+<p id="_e07a9e8a-a23c-f5be-2c3e-206fbf05d3a5">其中，Q_x、Q_y 分别为 Q 的 x 分量和 y 分量的长度为 32 字节的 8 位字节串表示；</p>
+
+<p id="_4e58066f-bf92-79c2-a72d-756bc222a408">输出参数 c 中 cipherText 为加密密文，其长度等于明文的长度。</p>
+
+<p id="_7be31bff-54bf-a851-f638-f7a9a12215dd">详细的计算过程应符合 GB/T 32918.4—2016 中第 6 章的规定。</p>
+</div><div id="_35b4dbb6-5bdb-33e1-bf88-0ad4728cb208"><h2 id="_e62d8302-d2dc-d023-40b8-c487dbc80b4b"><a class="anchor" href="#_35b4dbb6-5bdb-33e1-bf88-0ad4728cb208"></a><a class="header" href="#_35b4dbb6-5bdb-33e1-bf88-0ad4728cb208">11.3　解密</a></h2>
+
+<p id="_78991a35-4805-b722-5738-dedd3e5f2ef3">SM2 解密是指使用指定私钥对密文进行解密计算，还原对应明文的过程。</p>
+
+<p id="_128c9b57-eb2d-8a46-253e-3515d2521375">输入：d　　SM2PrivateKey　　SM2 私钥</p>
+
+<p id="_81788799-af19-4971-e40a-bbc108aced22">　　　c　　SM2Cipher　　密文</p>
+
+<p id="_68500161-f1b2-0e13-6b72-243be1c19df6">输出：m　　字节串　　与密文对应的明文</p>
+
+<p id="_552a6506-1295-713f-299a-42e0fce51417">m 为 SM2Cipher 经过解密运算得到的明文，该明文的长度与输入参数 c 中 CipherText 的长度相同。</p>
+
+<p id="_e8d27efb-9848-8c72-933d-e3ce4f53e597">详细的计算过程应符合 GB/T 32918.4—2016 中第 7 章的规定。</p>
+</div><div id="_f36e084a-a6b2-0059-cc94-865010cb4cb7"><h2 id="_7cfb1652-12af-72de-860d-6ef14e9bf1e2"><a class="anchor" href="#_f36e084a-a6b2-0059-cc94-865010cb4cb7"></a><a class="header" href="#_f36e084a-a6b2-0059-cc94-865010cb4cb7">11.4　数字签名</a></h2>
+
+<p id="_21782012-5917-7f2f-33d8-c026d6fa6a3a">SM2 签名是指使用预处理 2 的结果和签名者私钥，通过签名计算得到签名结果的过程。</p>
+
+<p id="_1fbe44fc-a0c9-7b1d-8488-d63c8d2fd417">输入：d　　SM2PrivateKey　　签名者私钥</p>
+
+<p id="_0d85893c-a928-6a6b-5a85-25b7ecd9fe4f">　　　H　　字节串　　预处理 2 的结果</p>
+
+<p id="_bd9ac005-7385-68ad-e6fd-fecc3d86d7aa">输出：sign　SM2Signature　　签名值</p>
+
+<p id="_b9712682-c21b-3422-3d1d-6ddc1e858ff5">详细的计算过程应符合 GB/T 32918.2—2016 中第 6 章的规定。</p>
+</div><div id="_c34a3b27-4ae5-59b5-6060-cb648ec433ba"><h2 id="_8d13c366-a8d9-628c-476a-044d5b2ed322"><a class="anchor" href="#_c34a3b27-4ae5-59b5-6060-cb648ec433ba"></a><a class="header" href="#_c34a3b27-4ae5-59b5-6060-cb648ec433ba">11.5　签名验证</a></h2>
+
+<p id="_d3d18c5c-d066-ac5b-cb23-132e8b322028">SM2 签名验证是指使用预处理 2 的结果、签名值和签名者的公钥，通过验签计算确定签名是否通过验证的过程。</p>
+
+<p id="_828f6eba-bd4f-2b53-099d-190d63b7139e">输入：H　　字节串　　预处理 2 的结果</p>
+
+<p id="_81d9dfcb-d7ff-8215-1854-c17ce5dc1aec">　　　sign　SM2Signature　　签名值</p>
+
+<p id="_dd258055-a8c4-6633-7326-9279d03be941">　　　Q　　PublicKey　　签名者的公钥</p>
+
+<p id="_fde5bd62-487a-2e17-cb68-5ec0c8aa4e99">输出：为“真”表示“验证通过”，为“假”表示“验证不通过”。</p>
+
+<p id="_40cd613c-c426-b4b4-481b-d1eba1661431">详细的计算过程应符合 GB/T 32918.2—2016 中第 7 章的规定。</p>
+</div><div id="_7c948df9-377c-72ec-a5f8-b6d886d38c1a"><h2 id="_e77fecbd-ad39-2935-78a5-35013297cfcf"><a class="anchor" href="#_7c948df9-377c-72ec-a5f8-b6d886d38c1a"></a><a class="header" href="#_7c948df9-377c-72ec-a5f8-b6d886d38c1a">11.6　密钥协商</a></h2>
+
+<p id="_63d62a44-91fd-c512-9c2b-b32df40126ea">密钥协商是在两个用户之间建立一个共享秘密密钥的协商过程，通过这种方式能够确定一个共享秘密密钥的值。</p>
+
+<p id="_d1ea7d26-128c-4c5d-6ae4-8c1937465786">设密钥协商双方为 A、B，其密钥对分别为（d_A，Q_A）和（d_B，Q_B），双方应获得的密钥数据的比特长度为 klen。密钥协商协议分两个阶段。</p>
+
+<p id="_c25c92bb-f5f9-8f9d-a7ce-3e8257b55904">第一阶段：产生临时密钥对</p>
+
+<p id="_670595e7-2f9c-1927-01eb-b853133e953d">用户 A：</p>
+
+<p id="_3bd6b1c9-8327-5763-91e7-71c9515cf8bf">调用生成密钥算法产生临时密钥对（r_A，R_A），将 R_A 和用户 A 的用户身份标识 ID_A 发送给用户 B。</p>
+
+<p id="_355270d4-aaa6-4707-765d-43af21eb6da5">用户 B：</p>
+
+<p id="_9cbf8d57-fb85-6875-0b44-85bc0798b6d2">调用生成密钥算法产生临时密钥对（r_B，R_B），将 R_B 和用户 B 的用户身份标识 ID_B 发送给用户 A。</p>
+
+<p id="_63cbe539-8b74-6ebc-fe4a-02c42e0e5e2e">第二阶段：计算共享秘密密钥</p>
+
+<p id="_1518726e-f675-364e-9102-fd248ae93586">用户 A：</p>
+
+<p id="_f5317686-e1e5-e828-8317-c5d8aebb62cf">输入参数：</p>
+
+<table id="_3d395f50-4982-e164-3d92-6380f99aef39" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;"><caption>表2</caption><colgroup><col style="width: 16.6666%;" /><col style="width: 33.3333%;" /><col style="width: 50.0001%;" /></colgroup><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">参数</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">类型</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Q_A</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">用户 A 的公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q_B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 B 的公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">R_A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 A 的临时公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ID_B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OCTET STRING</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 B 的用户身份标识</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">R_B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 B 的临时公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ID_A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OCTET STRING</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 A 的用户身份标识</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">d_A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PrivateKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 A 的私钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">r_A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PrivateKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 A 的临时私钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">klen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">INTEGER</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">需要输出的密钥数据的比特长度（比特）</td></tr></tbody></table>
+
+<p id="_4df85b4e-71ad-27c5-b405-bef99d674abd">输出参数：</p>
+
+<table id="_86286859-df22-f0e6-9155-979f24a6ef18" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;"><caption>表3</caption><colgroup><col style="width: 16.6666%;" /><col style="width: 33.3333%;" /><col style="width: 50.0001%;" /></colgroup><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">参数</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">类型</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">K</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">OCTET STRING</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">位长为 klen 的密钥数据</td></tr></tbody></table>
+
+<p id="_857cdf9c-ae10-9417-a52b-6f9f37a3462e">步骤：</p>
+
+<p id="_bbb1a8f9-ed6f-ac7f-9070-183cc934110a">a）用 ID_A 和 Q_A 作为输入参数，调用预处理 1 得到 Z_A；</p>
+
+<p id="_432aeab2-3358-0f63-6fc0-92a373e9e8fc">b）用 ID_B 和 Q_B 作为输入参数，调用预处理 1 得到 Z_B；</p>
+
+<p id="_1c1568c6-5783-b9ee-f6c3-13ec17c7af3d">c）以 klen、Z_A、Z_B、d_A、r_A、R_A、Q_B、R_B 为输入参数，进行运算得到 K。</p>
+
+<p id="_9c91acdd-c891-4a23-77b3-d00ade65f974">用户 B：</p>
+
+<p id="_8ee194ae-c2cd-96b3-a389-eabd2f2ad233">输入参数：</p>
+
+<table id="_e06788de-5d10-3005-ed10-c3ce0ae3887d" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;"><caption>表4</caption><colgroup><col style="width: 16.6666%;" /><col style="width: 33.3333%;" /><col style="width: 50.0001%;" /></colgroup><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">参数</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">类型</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Q_B</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">用户 B 的公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q_A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 A 的公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">R_B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 B 的临时公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ID_B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OCTET STRING</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 B 的用户身份标识</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">R_A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PublicKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 A 的临时公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ID_A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OCTET STRING</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 A 的用户身份标识</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">d_B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PrivateKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 B 的私钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">r_B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2PrivateKey</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户 B 的临时私钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">klen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">INTEGER</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">需要输出的密钥数据的长度（比特）</td></tr></tbody></table>
+
+<p id="_f07fa359-2920-374a-f2b3-005c0d5c5249">输出参数：</p>
+
+<table id="_432a654e-3fba-d76f-a9bb-e64309cbdf1c" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;"><caption>表5</caption><colgroup><col style="width: 16.6666%;" /><col style="width: 33.3333%;" /><col style="width: 50.0001%;" /></colgroup><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">参数</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">类型</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">K</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">OCTET STRING</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">位长为 klen 的密钥数据</td></tr></tbody></table>
+
+<p id="_f1fb8e8e-d59d-8006-a9e6-14e7d15e0a4d">步骤：</p>
+
+<p id="_9f918092-0be4-389e-fba1-e25d36a52b33">a）用 ID_B 和 Q_B 作为输入参数，调用预处理 1 得到 Z_B；</p>
+
+<p id="_7ba55ae5-a58b-2b9a-cc15-b93cbe1cdd31">b）用 ID_A 和 Q_A 作为输入参数，调用预处理 1 得到 Z_A；</p>
+
+<p id="_d52f5897-b50d-871b-7cea-829c184e2e82">c）以 klen、Z_A、Z_B、d_B、r_B、R_B、Q_A、R_A 为输入参数，进行运算得到 K。</p>
+
+<p id="_7ac163cd-8e3e-0a9a-f30e-4ea85289d422">详细的计算过程应符合 GB/T 32918.3—2016 中第 6 章的规定。</p>
+</div></div><div id="_cbb7aa49-622c-3345-d2c2-4eebe9a068d3"><h1 id="_30f4ab47-4283-d787-9d36-4c4f4aef5b00"><a class="anchor" href="#_cbb7aa49-622c-3345-d2c2-4eebe9a068d3"></a><a class="header" href="#_cbb7aa49-622c-3345-d2c2-4eebe9a068d3">12　用户身份标识 ID 的默认值</a></h1><p id="_b7a2c4b8-7e72-96da-fabe-a43ab445d8c7">无特殊约定的情况下，用户身份标识 ID 为字节串，其长度为 16 字节，其默认值从左至右依次为 0×31、0×32、0×33、0×34、0×35、0×36、0×37、0×38、0×31、0×32、0×33、0×34、0×35、0×36、0×37、0×38。</p></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>

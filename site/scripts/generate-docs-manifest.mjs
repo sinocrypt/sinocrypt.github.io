@@ -2,7 +2,7 @@ import { readdirSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const docsDir = join(dirname(fileURLToPath(import.meta.url)), "..", "public", "documents");
+const docsDir = join(dirname(fileURLToPath(import.meta.url)), "..", "public", "standards");
 const out = join(dirname(fileURLToPath(import.meta.url)), "..", "src", "data", "docs-manifest.json");
 
 const manifest = {};
