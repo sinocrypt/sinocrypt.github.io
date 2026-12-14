@@ -91,3 +91,9 @@ about-label-un = Yellow — unofficial translation or transcription. Produced by
 about-how-h = How documents are made
 about-how = Sources are transcribed from the official PDFs, authored in AsciiDoc, rendered with Metanorma's GB flavor, and published as Chinese, English and side-by-side bilingual views. Every record links to the official government publication. Superseded editions remain published for reference next to their replacements.
 about-src = The document sources live in sinocrypt/docs; corrections are welcome as pull requests.
+
+about-ribose-h = Supported by Ribose
+about-ribose-lead = SinoCrypt is supported by Ribose, whose engineers contributed implementations of the Chinese national cryptographic algorithms to the international open-source ecosystem:
+about-ribose-openssl = OpenSSL — SM2/SM3/SM4 implementations contributed and merged (2018)
+about-ribose-botan = Botan — SM4 and SM2 support (see Ribose news archive)
+about-ribose-openpgp = OpenPGP — SCA extensions for SM algorithms (Internet-Draft)
