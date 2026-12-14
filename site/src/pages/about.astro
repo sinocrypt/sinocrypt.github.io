@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="About 关于 — SinoCrypt" active="about" page="about">
+  <section class="max-w-3xl mx-auto px-6 pt-12">
+    <h1 class="font-display t-title rise" data-l10n-id="about-title">About SinoCrypt</h1>
+
+    <div class="notice notice-caution mt-6 rise rise-1">
+      <p data-l10n-id="about-notice">Notice of non-association. SinoCrypt is an independent, unofficial project. It is not associated with, endorsed by, or connected to the State Cryptography Administration (OSCCA, 国家密码管理局), the Standardization Administration of China (SAC, 国家标准化管理委员会), the Cryptography Industry Standardization Technical Committee (密标委), or any other government body. This site is informational only. We assume no responsibility for any inaccuracies, and nothing on this site is a substitute for the official standards.</p>
+    </div>
+
+    <div class="prose-sc mt-8 rise rise-2">
+      <h3 data-l10n-id="about-why-h">Why this exists</h3>
+      <p data-l10n-id="about-why-1">China's commercial cryptography standards — the SM2, SM3, SM4 and SM9 algorithm families, ZUC, and their application specifications — govern cryptographic software sold into the Chinese market. For most of the world they were readable only in Chinese. SinoCrypt publishes them bilingually so that international developers, auditors and standards professionals can understand, implement and interoperate with Chinese cryptography on equal terms.</p>
+      <p data-l10n-id="about-why-2">Open standards are also a matter of trade fairness. Under the WTO Agreement on Technical Barriers to Trade, standards that cannot be read become technical barriers. Faithful, clearly labelled translation lowers them.</p>
+
+      <h3 data-l10n-id="about-labels-h">What the labels mean</h3>
+      <ul>
+        <li><strong style="color: var(--official)" data-l10n-id="about-label-off">Green — official English text. The translation published by the Cryptography Industry Standardization Technical Committee. We host it for convenience; we are not the authoritative site.</strong></li>
+        <li><strong style="color: var(--caution)" data-l10n-id="about-label-un">Yellow — unofficial translation or transcription. Produced by this project, for reference only. We take no responsibility for inaccuracies.</strong></li>
+      </ul>
+
+      <h3 data-l10n-id="about-how-h">How documents are made</h3>
+      <p data-l10n-id="about-how">Sources are transcribed from the official PDFs, authored in AsciiDoc, rendered with Metanorma's GB flavor, and published as Chinese, English and side-by-side bilingual views. Every record links to the official government publication. Superseded editions remain published for reference next to their replacements.</p>
+      <p data-l10n-id="about-src">The document sources live in sinocrypt/docs; corrections are welcome as pull requests.</p>
+      <p><a href="https://github.com/sinocrypt/docs" class="underline" style="color: var(--fluent)">github.com/sinocrypt/docs →</a></p>
+    </div>
+  </section>
+</Base>
