@@ -91,3 +91,9 @@ about-label-un = 黃色——非官方翻譯或轉錄。由本項目製作，僅
 about-how-h = 文檔如何製作
 about-how = 文檔源自官方 PDF 轉錄，以 AsciiDoc 編寫，使用 Metanorma 的 GB flavor 渲染，並以中文、英文及中英對照視圖發布。每一條目均連結至官方政府出版物。已替代版本與新版並列出版，以供參考。
 about-src = 文檔原始檔位於 sinocrypt/docs，歡迎透過 Pull Request 提交修訂。
+
+about-ribose-h = Ribose 支援
+about-ribose-lead = SinoCrypt 由 Ribose 支援，其工程師向國際開源生態貢獻了中國國家密碼演算法的實現：
+about-ribose-openssl = OpenSSL — 貢獻並合入 SM2/SM3/SM4 實現（2018 年）
+about-ribose-botan = Botan — SM4 與 SM2 支援（見 Ribose 新聞檔案）
+about-ribose-openpgp = OpenPGP — SM 演算法的 SCA 擴展（Internet-Draft）
