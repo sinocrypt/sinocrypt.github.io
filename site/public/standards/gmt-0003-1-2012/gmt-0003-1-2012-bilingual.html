@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-zh">
@@ -2337,7 +2341,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0003.1—2012</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0003.1—2012</div>
   
   <span class="header-doc-title" id="header-doc-title">SM2 Public Key Cryptographic Algorithms Based on Elliptic...</span>
   <div class="header-actions">
@@ -2693,21 +2697,21 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="en-#_606f5057-3b86-8816-9947-51426ce9ffcd" class="toc-link" data-target="en-_606f5057-3b86-8816-9947-51426ce9ffcd">Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_606f5057-3b86-8816-9947-51426ce9ffcd" class="toc-link" data-target="en-_606f5057-3b86-8816-9947-51426ce9ffcd">Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_e6deec0f-1ad5-a47f-5548-dc61b334a38b" class="toc-link" data-target="en-_e6deec0f-1ad5-a47f-5548-dc61b334a38b">1 Contents</a></li>
+<li class="toc-level-1"><a href="#en-_e6deec0f-1ad5-a47f-5548-dc61b334a38b" class="toc-link" data-target="en-_e6deec0f-1ad5-a47f-5548-dc61b334a38b">1 Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_dab073f7-f920-41d0-69c1-4724309d0b65" class="toc-link" data-target="en-_dab073f7-f920-41d0-69c1-4724309d0b65">2 Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_dab073f7-f920-41d0-69c1-4724309d0b65" class="toc-link" data-target="en-_dab073f7-f920-41d0-69c1-4724309d0b65">2 Foreword</a></li>
 
-<li class="toc-level-2"><a href="en-#_837c6791-f079-340b-f365-5b2f2f13f8bc" class="toc-link" data-target="en-_837c6791-f079-340b-f365-5b2f2f13f8bc">2.1 Elliptic curves over finite fields</a></li>
+<li class="toc-level-2"><a href="#en-_837c6791-f079-340b-f365-5b2f2f13f8bc" class="toc-link" data-target="en-_837c6791-f079-340b-f365-5b2f2f13f8bc">2.1 Elliptic curves over finite fields</a></li>
 
-<li class="toc-level-3"><a href="en-#_943d7b26-7ff2-0264-b162-104c402055f1" class="toc-link" data-target="en-_943d7b26-7ff2-0264-b162-104c402055f1">2.1.1 Field element</a></li>
+<li class="toc-level-3"><a href="#en-_943d7b26-7ff2-0264-b162-104c402055f1" class="toc-link" data-target="en-_943d7b26-7ff2-0264-b162-104c402055f1">2.1.1 Field element</a></li>
 
-<li class="toc-level-3"><a href="en-#_1624eb22-39ba-8413-9a72-d3d29e9a1cae" class="toc-link" data-target="en-_1624eb22-39ba-8413-9a72-d3d29e9a1cae">2.1.2 Conversion of an integer to a byte string</a></li>
+<li class="toc-level-3"><a href="#en-_1624eb22-39ba-8413-9a72-d3d29e9a1cae" class="toc-link" data-target="en-_1624eb22-39ba-8413-9a72-d3d29e9a1cae">2.1.2 Conversion of an integer to a byte string</a></li>
 
-<li class="toc-level-1"><a href="en-#_11bcc5ea-395b-85d0-e994-2c4a1ecffac8" class="toc-link" data-target="en-_11bcc5ea-395b-85d0-e994-2c4a1ecffac8">Index</a></li>
+<li class="toc-level-1"><a href="#en-_11bcc5ea-395b-85d0-e994-2c4a1ecffac8" class="toc-link" data-target="en-_11bcc5ea-395b-85d0-e994-2c4a1ecffac8">Index</a></li>
 
 
 
@@ -2726,7 +2730,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -6912,7 +6915,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });

@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-both">
@@ -2337,7 +2341,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0009—2023</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0009—2023</div>
   
   <span class="header-doc-title" id="header-doc-title">gmt-0009-2023</span>
   <div class="header-actions">
@@ -2503,36 +2507,36 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <li class="toc-list-header" data-list="figures"><button class="toc-list-toggle" aria-expanded="false"><svg width="14" height="14" viewbox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="2" width="14" height="12" rx="1"></rect><circle cx="5" cy="6.5" r="1.5"></circle><path d="M1 12l4-4 2 2 3-3 5 5"></path></svg> Figures <span class="toc-list-count">(8)</span></button></li>
 
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_92b84f77-8d16-0e38-5735-4398645d8ead" class="toc-link" data-target="en-_92b84f77-8d16-0e38-5735-4398645d8ead">Figure 1</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_92b84f77-8d16-0e38-5735-4398645d8ead" class="toc-link" data-target="en-_92b84f77-8d16-0e38-5735-4398645d8ead">Figure 1</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_7950d38b-6636-4b0c-92d1-66ec8af10d7b" class="toc-link" data-target="en-_7950d38b-6636-4b0c-92d1-66ec8af10d7b">Figure 2</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_7950d38b-6636-4b0c-92d1-66ec8af10d7b" class="toc-link" data-target="en-_7950d38b-6636-4b0c-92d1-66ec8af10d7b">Figure 2</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_603d5f62-561d-ecdc-d1bd-4761dbbaa1c4" class="toc-link" data-target="en-_603d5f62-561d-ecdc-d1bd-4761dbbaa1c4">Figure 3</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_603d5f62-561d-ecdc-d1bd-4761dbbaa1c4" class="toc-link" data-target="en-_603d5f62-561d-ecdc-d1bd-4761dbbaa1c4">Figure 3</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_94e2d65c-61fd-7053-6011-19686bbc32ba" class="toc-link" data-target="en-_94e2d65c-61fd-7053-6011-19686bbc32ba">Figure 4</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_94e2d65c-61fd-7053-6011-19686bbc32ba" class="toc-link" data-target="en-_94e2d65c-61fd-7053-6011-19686bbc32ba">Figure 4</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_6f6d0781-d2dc-5c85-8b8e-fa7905188cab" class="toc-link" data-target="en-_6f6d0781-d2dc-5c85-8b8e-fa7905188cab">Figure 5</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_6f6d0781-d2dc-5c85-8b8e-fa7905188cab" class="toc-link" data-target="en-_6f6d0781-d2dc-5c85-8b8e-fa7905188cab">Figure 5</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_ea99bb74-44e7-1916-10ef-06b71abf79a1" class="toc-link" data-target="en-_ea99bb74-44e7-1916-10ef-06b71abf79a1">Figure 6</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_ea99bb74-44e7-1916-10ef-06b71abf79a1" class="toc-link" data-target="en-_ea99bb74-44e7-1916-10ef-06b71abf79a1">Figure 6</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_7857e7a3-f186-b5ec-17fd-abeb7dfe2174" class="toc-link" data-target="en-_7857e7a3-f186-b5ec-17fd-abeb7dfe2174">Figure 7</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_7857e7a3-f186-b5ec-17fd-abeb7dfe2174" class="toc-link" data-target="en-_7857e7a3-f186-b5ec-17fd-abeb7dfe2174">Figure 7</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="en-#_3104b82a-3b29-4a82-ed58-bf4cdc43fd57" class="toc-link" data-target="en-_3104b82a-3b29-4a82-ed58-bf4cdc43fd57">Figure 8</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#en-_3104b82a-3b29-4a82-ed58-bf4cdc43fd57" class="toc-link" data-target="en-_3104b82a-3b29-4a82-ed58-bf4cdc43fd57">Figure 8</a></li>
 
 
 
 <li class="toc-list-header" data-list="tables"><button class="toc-list-toggle" aria-expanded="false"><svg width="14" height="14" viewbox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="2" width="14" height="12" rx="1"></rect><line x1="1" y1="6" x2="15" y2="6"></line><line x1="1" y1="10" x2="15" y2="10"></line><line x1="7" y1="2" x2="7" y2="14"></line></svg> Tables <span class="toc-list-count">(5)</span></button></li>
 
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#_bbcdcd89-81d3-9a9e-cb68-983a69e5e8db" class="toc-link" data-target="en-_bbcdcd89-81d3-9a9e-cb68-983a69e5e8db">Table 1</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-_bbcdcd89-81d3-9a9e-cb68-983a69e5e8db" class="toc-link" data-target="en-_bbcdcd89-81d3-9a9e-cb68-983a69e5e8db">Table 1</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#_1d6f5368-9391-3d57-63b1-0ed9b993551a" class="toc-link" data-target="en-_1d6f5368-9391-3d57-63b1-0ed9b993551a">Table 2</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-_1d6f5368-9391-3d57-63b1-0ed9b993551a" class="toc-link" data-target="en-_1d6f5368-9391-3d57-63b1-0ed9b993551a">Table 2</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#_757e2bbb-4601-e710-ba52-efe29dc76185" class="toc-link" data-target="en-_757e2bbb-4601-e710-ba52-efe29dc76185">Table 3</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-_757e2bbb-4601-e710-ba52-efe29dc76185" class="toc-link" data-target="en-_757e2bbb-4601-e710-ba52-efe29dc76185">Table 3</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#_26580117-681a-b250-4571-1fbf8e3c5ce4" class="toc-link" data-target="en-_26580117-681a-b250-4571-1fbf8e3c5ce4">Table 4</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-_26580117-681a-b250-4571-1fbf8e3c5ce4" class="toc-link" data-target="en-_26580117-681a-b250-4571-1fbf8e3c5ce4">Table 4</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#_682008e8-9021-cf78-cc5d-510fd14531e3" class="toc-link" data-target="en-_682008e8-9021-cf78-cc5d-510fd14531e3">Table 5</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-_682008e8-9021-cf78-cc5d-510fd14531e3" class="toc-link" data-target="en-_682008e8-9021-cf78-cc5d-510fd14531e3">Table 5</a></li>
 
 
 
@@ -2542,67 +2546,67 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 </li>
-<li class="toc-level-1"><a href="en-#_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a" class="toc-link" data-target="en-_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a" class="toc-link" data-target="en-_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_36fd12ab-4ac7-4f69-c8a3-51758164d191" class="toc-link" data-target="en-_36fd12ab-4ac7-4f69-c8a3-51758164d191">1 Scope</a></li>
+<li class="toc-level-1"><a href="#en-_36fd12ab-4ac7-4f69-c8a3-51758164d191" class="toc-link" data-target="en-_36fd12ab-4ac7-4f69-c8a3-51758164d191">1 Scope</a></li>
 
-<li class="toc-level-1"><a href="en-#_45a3308b-bc75-22b2-f953-07d4c2ce89e6" class="toc-link" data-target="en-_45a3308b-bc75-22b2-f953-07d4c2ce89e6">2 Normative references</a></li>
+<li class="toc-level-1"><a href="#en-_45a3308b-bc75-22b2-f953-07d4c2ce89e6" class="toc-link" data-target="en-_45a3308b-bc75-22b2-f953-07d4c2ce89e6">2 Normative references</a></li>
 
-<li class="toc-level-1"><a href="en-#_73d0d569-c064-159c-d4bc-34827173ad20" class="toc-link" data-target="en-_73d0d569-c064-159c-d4bc-34827173ad20">3 Table of contents</a></li>
+<li class="toc-level-1"><a href="#en-_73d0d569-c064-159c-d4bc-34827173ad20" class="toc-link" data-target="en-_73d0d569-c064-159c-d4bc-34827173ad20">3 Table of contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_10edb2b1-ac0c-5f52-64e7-3d3d497b4ca0" class="toc-link" data-target="en-_10edb2b1-ac0c-5f52-64e7-3d3d497b4ca0">4 Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_10edb2b1-ac0c-5f52-64e7-3d3d497b4ca0" class="toc-link" data-target="en-_10edb2b1-ac0c-5f52-64e7-3d3d497b4ca0">4 Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_b41d455d-d483-c738-8b06-b821d1519dc2" class="toc-link" data-target="en-_b41d455d-d483-c738-8b06-b821d1519dc2">5 Terms and definitions</a></li>
+<li class="toc-level-1"><a href="#en-_b41d455d-d483-c738-8b06-b821d1519dc2" class="toc-link" data-target="en-_b41d455d-d483-c738-8b06-b821d1519dc2">5 Terms and definitions</a></li>
 
-<li class="toc-level-1"><a href="en-#_bceef22a-e8fa-bb74-5c82-ed615c52dfe7" class="toc-link" data-target="en-_bceef22a-e8fa-bb74-5c82-ed615c52dfe7">6 Abbreviated terms</a></li>
+<li class="toc-level-1"><a href="#en-_bceef22a-e8fa-bb74-5c82-ed615c52dfe7" class="toc-link" data-target="en-_bceef22a-e8fa-bb74-5c82-ed615c52dfe7">6 Abbreviated terms</a></li>
 
-<li class="toc-level-1"><a href="en-#_9c5e401e-aa37-a820-8e75-313c9def053e" class="toc-link" data-target="en-_9c5e401e-aa37-a820-8e75-313c9def053e">7 SM2 key pair</a></li>
+<li class="toc-level-1"><a href="#en-_9c5e401e-aa37-a820-8e75-313c9def053e" class="toc-link" data-target="en-_9c5e401e-aa37-a820-8e75-313c9def053e">7 SM2 key pair</a></li>
 
-<li class="toc-level-2"><a href="en-#_ee5dea8d-42e6-c7d0-13d2-96486062b8d2" class="toc-link" data-target="en-_ee5dea8d-42e6-c7d0-13d2-96486062b8d2">7.1 SM2 private key</a></li>
+<li class="toc-level-2"><a href="#en-_ee5dea8d-42e6-c7d0-13d2-96486062b8d2" class="toc-link" data-target="en-_ee5dea8d-42e6-c7d0-13d2-96486062b8d2">7.1 SM2 private key</a></li>
 
-<li class="toc-level-2"><a href="en-#_19b24d67-2442-a665-836f-bbb5edb93b24" class="toc-link" data-target="en-_19b24d67-2442-a665-836f-bbb5edb93b24">7.2 SM2 public key</a></li>
+<li class="toc-level-2"><a href="#en-_19b24d67-2442-a665-836f-bbb5edb93b24" class="toc-link" data-target="en-_19b24d67-2442-a665-836f-bbb5edb93b24">7.2 SM2 public key</a></li>
 
-<li class="toc-level-1"><a href="en-#_dab27bf6-e311-eb11-6a83-c2a7e52bc41e" class="toc-link" data-target="en-_dab27bf6-e311-eb11-6a83-c2a7e52bc41e">8 Data conversion</a></li>
+<li class="toc-level-1"><a href="#en-_dab27bf6-e311-eb11-6a83-c2a7e52bc41e" class="toc-link" data-target="en-_dab27bf6-e311-eb11-6a83-c2a7e52bc41e">8 Data conversion</a></li>
 
-<li class="toc-level-2"><a href="en-#_df7d1759-4cec-fd61-3c42-bfc631907bfb" class="toc-link" data-target="en-_df7d1759-4cec-fd61-3c42-bfc631907bfb">8.1 Conversion from a bit string to an octet string</a></li>
+<li class="toc-level-2"><a href="#en-_df7d1759-4cec-fd61-3c42-bfc631907bfb" class="toc-link" data-target="en-_df7d1759-4cec-fd61-3c42-bfc631907bfb">8.1 Conversion from a bit string to an octet string</a></li>
 
-<li class="toc-level-2"><a href="en-#_3b3f1531-f25d-ce6a-418f-1c7604ce24f4" class="toc-link" data-target="en-_3b3f1531-f25d-ce6a-418f-1c7604ce24f4">8.2 Conversion from an octet string to a bit string</a></li>
+<li class="toc-level-2"><a href="#en-_3b3f1531-f25d-ce6a-418f-1c7604ce24f4" class="toc-link" data-target="en-_3b3f1531-f25d-ce6a-418f-1c7604ce24f4">8.2 Conversion from an octet string to a bit string</a></li>
 
-<li class="toc-level-2"><a href="en-#_ef2ed1c5-faa9-e350-179c-3ad53ab396a8" class="toc-link" data-target="en-_ef2ed1c5-faa9-e350-179c-3ad53ab396a8">8.3 Conversion from an integer to an octet string</a></li>
+<li class="toc-level-2"><a href="#en-_ef2ed1c5-faa9-e350-179c-3ad53ab396a8" class="toc-link" data-target="en-_ef2ed1c5-faa9-e350-179c-3ad53ab396a8">8.3 Conversion from an integer to an octet string</a></li>
 
-<li class="toc-level-2"><a href="en-#_dba844e6-fe7a-3940-7c03-6f5992819d73" class="toc-link" data-target="en-_dba844e6-fe7a-3940-7c03-6f5992819d73">8.4 Conversion from an octet string to an integer</a></li>
+<li class="toc-level-2"><a href="#en-_dba844e6-fe7a-3940-7c03-6f5992819d73" class="toc-link" data-target="en-_dba844e6-fe7a-3940-7c03-6f5992819d73">8.4 Conversion from an octet string to an integer</a></li>
 
-<li class="toc-level-1"><a href="en-#_ca956801-4da4-56b7-39ec-2194d9b652e4" class="toc-link" data-target="en-_ca956801-4da4-56b7-39ec-2194d9b652e4">9 Data formats</a></li>
+<li class="toc-level-1"><a href="#en-_ca956801-4da4-56b7-39ec-2194d9b652e4" class="toc-link" data-target="en-_ca956801-4da4-56b7-39ec-2194d9b652e4">9 Data formats</a></li>
 
-<li class="toc-level-2"><a href="en-#_83040255-2bbf-0145-35f0-61286c16c90c" class="toc-link" data-target="en-_83040255-2bbf-0145-35f0-61286c16c90c">9.1 Key data formats</a></li>
+<li class="toc-level-2"><a href="#en-_83040255-2bbf-0145-35f0-61286c16c90c" class="toc-link" data-target="en-_83040255-2bbf-0145-35f0-61286c16c90c">9.1 Key data formats</a></li>
 
-<li class="toc-level-2"><a href="en-#_f03ca4da-4884-4a91-6d19-932e08c9cb27" class="toc-link" data-target="en-_f03ca4da-4884-4a91-6d19-932e08c9cb27">9.2 Encrypted data format</a></li>
+<li class="toc-level-2"><a href="#en-_f03ca4da-4884-4a91-6d19-932e08c9cb27" class="toc-link" data-target="en-_f03ca4da-4884-4a91-6d19-932e08c9cb27">9.2 Encrypted data format</a></li>
 
-<li class="toc-level-2"><a href="en-#_36838271-ad5f-fdfd-ba55-fe9695600daa" class="toc-link" data-target="en-_36838271-ad5f-fdfd-ba55-fe9695600daa">9.3 Signature data format</a></li>
+<li class="toc-level-2"><a href="#en-_36838271-ad5f-fdfd-ba55-fe9695600daa" class="toc-link" data-target="en-_36838271-ad5f-fdfd-ba55-fe9695600daa">9.3 Signature data format</a></li>
 
-<li class="toc-level-2"><a href="en-#_45371c72-ff05-4c4f-bafa-aa25751a6ffd" class="toc-link" data-target="en-_45371c72-ff05-4c4f-bafa-aa25751a6ffd">9.4 Key pair protection data format</a></li>
+<li class="toc-level-2"><a href="#en-_45371c72-ff05-4c4f-bafa-aa25751a6ffd" class="toc-link" data-target="en-_45371c72-ff05-4c4f-bafa-aa25751a6ffd">9.4 Key pair protection data format</a></li>
 
-<li class="toc-level-1"><a href="en-#_8008cf13-7b96-790f-031e-c95e5601a220" class="toc-link" data-target="en-_8008cf13-7b96-790f-031e-c95e5601a220">10 Pre-processing</a></li>
+<li class="toc-level-1"><a href="#en-_8008cf13-7b96-790f-031e-c95e5601a220" class="toc-link" data-target="en-_8008cf13-7b96-790f-031e-c95e5601a220">10 Pre-processing</a></li>
 
-<li class="toc-level-2"><a href="en-#_d2deebde-a063-d5a0-c317-ffce45a3c58c" class="toc-link" data-target="en-_d2deebde-a063-d5a0-c317-ffce45a3c58c">10.1 Pre-processing 1</a></li>
+<li class="toc-level-2"><a href="#en-_d2deebde-a063-d5a0-c317-ffce45a3c58c" class="toc-link" data-target="en-_d2deebde-a063-d5a0-c317-ffce45a3c58c">10.1 Pre-processing 1</a></li>
 
-<li class="toc-level-2"><a href="en-#_9e199952-256e-563b-811e-fc2b57827fe6" class="toc-link" data-target="en-_9e199952-256e-563b-811e-fc2b57827fe6">10.2 Pre-processing 2</a></li>
+<li class="toc-level-2"><a href="#en-_9e199952-256e-563b-811e-fc2b57827fe6" class="toc-link" data-target="en-_9e199952-256e-563b-811e-fc2b57827fe6">10.2 Pre-processing 2</a></li>
 
-<li class="toc-level-1"><a href="en-#_323062fe-1a09-0d1d-9adf-185166f061ab" class="toc-link" data-target="en-_323062fe-1a09-0d1d-9adf-185166f061ab">11 Computational processes</a></li>
+<li class="toc-level-1"><a href="#en-_323062fe-1a09-0d1d-9adf-185166f061ab" class="toc-link" data-target="en-_323062fe-1a09-0d1d-9adf-185166f061ab">11 Computational processes</a></li>
 
-<li class="toc-level-2"><a href="en-#_88eff4b6-8364-89a1-0f3f-fea2a8e44448" class="toc-link" data-target="en-_88eff4b6-8364-89a1-0f3f-fea2a8e44448">11.1 Key generation</a></li>
+<li class="toc-level-2"><a href="#en-_88eff4b6-8364-89a1-0f3f-fea2a8e44448" class="toc-link" data-target="en-_88eff4b6-8364-89a1-0f3f-fea2a8e44448">11.1 Key generation</a></li>
 
-<li class="toc-level-2"><a href="en-#_249642f9-80bf-beda-c700-02c2b1c2d84f" class="toc-link" data-target="en-_249642f9-80bf-beda-c700-02c2b1c2d84f">11.2 Encryption</a></li>
+<li class="toc-level-2"><a href="#en-_249642f9-80bf-beda-c700-02c2b1c2d84f" class="toc-link" data-target="en-_249642f9-80bf-beda-c700-02c2b1c2d84f">11.2 Encryption</a></li>
 
-<li class="toc-level-2"><a href="en-#_4fb580e1-5ccb-245a-cd18-6c36ae6ff2c3" class="toc-link" data-target="en-_4fb580e1-5ccb-245a-cd18-6c36ae6ff2c3">11.3 Decryption</a></li>
+<li class="toc-level-2"><a href="#en-_4fb580e1-5ccb-245a-cd18-6c36ae6ff2c3" class="toc-link" data-target="en-_4fb580e1-5ccb-245a-cd18-6c36ae6ff2c3">11.3 Decryption</a></li>
 
-<li class="toc-level-2"><a href="en-#_fac1f080-b5a1-18ac-731e-42eda18d3632" class="toc-link" data-target="en-_fac1f080-b5a1-18ac-731e-42eda18d3632">11.4 Digital signature</a></li>
+<li class="toc-level-2"><a href="#en-_fac1f080-b5a1-18ac-731e-42eda18d3632" class="toc-link" data-target="en-_fac1f080-b5a1-18ac-731e-42eda18d3632">11.4 Digital signature</a></li>
 
-<li class="toc-level-2"><a href="en-#_30840785-aa2c-256e-7f05-0bfa9ee1a1dc" class="toc-link" data-target="en-_30840785-aa2c-256e-7f05-0bfa9ee1a1dc">11.5 Signature verification</a></li>
+<li class="toc-level-2"><a href="#en-_30840785-aa2c-256e-7f05-0bfa9ee1a1dc" class="toc-link" data-target="en-_30840785-aa2c-256e-7f05-0bfa9ee1a1dc">11.5 Signature verification</a></li>
 
-<li class="toc-level-2"><a href="en-#_aab174ef-358e-b173-dbd5-1d8a4909ebd7" class="toc-link" data-target="en-_aab174ef-358e-b173-dbd5-1d8a4909ebd7">11.6 Key agreement</a></li>
+<li class="toc-level-2"><a href="#en-_aab174ef-358e-b173-dbd5-1d8a4909ebd7" class="toc-link" data-target="en-_aab174ef-358e-b173-dbd5-1d8a4909ebd7">11.6 Key agreement</a></li>
 
-<li class="toc-level-1"><a href="en-#_935814e1-6a81-745a-7975-975116ce3140" class="toc-link" data-target="en-_935814e1-6a81-745a-7975-975116ce3140">12 Default value of the user identity ID</a></li>
+<li class="toc-level-1"><a href="#en-_935814e1-6a81-745a-7975-975116ce3140" class="toc-link" data-target="en-_935814e1-6a81-745a-7975-975116ce3140">12 Default value of the user identity ID</a></li>
 
 
 
@@ -2621,7 +2625,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -5113,7 +5116,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });

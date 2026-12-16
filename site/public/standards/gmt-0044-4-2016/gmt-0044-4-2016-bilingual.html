@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-zh">
@@ -2338,7 +2342,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0044.4—2016</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0044.4—2016</div>
   
   <span class="header-doc-title" id="header-doc-title">SM9 identity-based cryptographic algorithm</span>
   <div class="header-actions">
@@ -2438,75 +2442,75 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="en-#_f5092b47-6a40-cdd1-1bfc-9f3f52698662" class="toc-link" data-target="en-_f5092b47-6a40-cdd1-1bfc-9f3f52698662">Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_f5092b47-6a40-cdd1-1bfc-9f3f52698662" class="toc-link" data-target="en-_f5092b47-6a40-cdd1-1bfc-9f3f52698662">Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_8624b481-2a95-c3c2-1054-baaad87a4064" class="toc-link" data-target="en-_8624b481-2a95-c3c2-1054-baaad87a4064">1 Scope</a></li>
+<li class="toc-level-1"><a href="#en-_8624b481-2a95-c3c2-1054-baaad87a4064" class="toc-link" data-target="en-_8624b481-2a95-c3c2-1054-baaad87a4064">1 Scope</a></li>
 
-<li class="toc-level-1"><a href="en-#_ea500cde-cdae-79af-549d-a75cdb6c0bc3" class="toc-link" data-target="en-_ea500cde-cdae-79af-549d-a75cdb6c0bc3">2 Normative references</a></li>
+<li class="toc-level-1"><a href="#en-_ea500cde-cdae-79af-549d-a75cdb6c0bc3" class="toc-link" data-target="en-_ea500cde-cdae-79af-549d-a75cdb6c0bc3">2 Normative references</a></li>
 
-<li class="toc-level-1"><a href="en-#_eac81f4e-cd1b-28b7-948e-64f4e1a76685" class="toc-link" data-target="en-_eac81f4e-cd1b-28b7-948e-64f4e1a76685">3 Contents</a></li>
+<li class="toc-level-1"><a href="#en-_eac81f4e-cd1b-28b7-948e-64f4e1a76685" class="toc-link" data-target="en-_eac81f4e-cd1b-28b7-948e-64f4e1a76685">3 Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_f31ba92c-48c2-3513-c1aa-5217b13ded36" class="toc-link" data-target="en-_f31ba92c-48c2-3513-c1aa-5217b13ded36">4 Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_f31ba92c-48c2-3513-c1aa-5217b13ded36" class="toc-link" data-target="en-_f31ba92c-48c2-3513-c1aa-5217b13ded36">4 Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_b5697edc-fa01-85f6-a59c-0314084a1189" class="toc-link" data-target="en-_b5697edc-fa01-85f6-a59c-0314084a1189">5 Terms and definitions</a></li>
+<li class="toc-level-1"><a href="#en-_b5697edc-fa01-85f6-a59c-0314084a1189" class="toc-link" data-target="en-_b5697edc-fa01-85f6-a59c-0314084a1189">5 Terms and definitions</a></li>
 
-<li class="toc-level-1"><a href="en-#_4520c97d-9de8-64d6-ddbd-0d403b486f6c" class="toc-link" data-target="en-_4520c97d-9de8-64d6-ddbd-0d403b486f6c">6 Symbols</a></li>
+<li class="toc-level-1"><a href="#en-_4520c97d-9de8-64d6-ddbd-0d403b486f6c" class="toc-link" data-target="en-_4520c97d-9de8-64d6-ddbd-0d403b486f6c">6 Symbols</a></li>
 
-<li class="toc-level-1"><a href="en-#_260a1538-86f6-298a-bea7-2107fd900ddc" class="toc-link" data-target="en-_260a1538-86f6-298a-bea7-2107fd900ddc">7 Algorithm parameters and auxiliary functions</a></li>
+<li class="toc-level-1"><a href="#en-_260a1538-86f6-298a-bea7-2107fd900ddc" class="toc-link" data-target="en-_260a1538-86f6-298a-bea7-2107fd900ddc">7 Algorithm parameters and auxiliary functions</a></li>
 
-<li class="toc-level-2"><a href="en-#_7316aa4e-f189-937f-8bd1-e6255fb406ed" class="toc-link" data-target="en-_7316aa4e-f189-937f-8bd1-e6255fb406ed">7.1 Overview</a></li>
+<li class="toc-level-2"><a href="#en-_7316aa4e-f189-937f-8bd1-e6255fb406ed" class="toc-link" data-target="en-_7316aa4e-f189-937f-8bd1-e6255fb406ed">7.1 Overview</a></li>
 
-<li class="toc-level-2"><a href="en-#_a9938e30-de72-dce5-b196-711545dfe181" class="toc-link" data-target="en-_a9938e30-de72-dce5-b196-711545dfe181">7.2 System parameters</a></li>
+<li class="toc-level-2"><a href="#en-_a9938e30-de72-dce5-b196-711545dfe181" class="toc-link" data-target="en-_a9938e30-de72-dce5-b196-711545dfe181">7.2 System parameters</a></li>
 
-<li class="toc-level-2"><a href="en-#_e29f4a50-f633-8de8-5d24-b6035e8f8878" class="toc-link" data-target="en-_e29f4a50-f633-8de8-5d24-b6035e8f8878">7.3 Auxiliary functions</a></li>
+<li class="toc-level-2"><a href="#en-_e29f4a50-f633-8de8-5d24-b6035e8f8878" class="toc-link" data-target="en-_e29f4a50-f633-8de8-5d24-b6035e8f8878">7.3 Auxiliary functions</a></li>
 
-<li class="toc-level-3"><a href="en-#_d789383e-1a16-0370-2667-312c181ba5dc" class="toc-link" data-target="en-_d789383e-1a16-0370-2667-312c181ba5dc">7.3.1 Overview</a></li>
+<li class="toc-level-3"><a href="#en-_d789383e-1a16-0370-2667-312c181ba5dc" class="toc-link" data-target="en-_d789383e-1a16-0370-2667-312c181ba5dc">7.3.1 Overview</a></li>
 
-<li class="toc-level-3"><a href="en-#_a76de53a-b380-38f6-399f-dbabaca6c98f" class="toc-link" data-target="en-_a76de53a-b380-38f6-399f-dbabaca6c98f">7.3.2 Cryptographic hash functions</a></li>
+<li class="toc-level-3"><a href="#en-_a76de53a-b380-38f6-399f-dbabaca6c98f" class="toc-link" data-target="en-_a76de53a-b380-38f6-399f-dbabaca6c98f">7.3.2 Cryptographic hash functions</a></li>
 
-<li class="toc-level-3"><a href="en-#_5c472e8c-952e-8836-7c78-1ae14ee600f8" class="toc-link" data-target="en-_5c472e8c-952e-8836-7c78-1ae14ee600f8">7.3.3 Key derivation functions</a></li>
+<li class="toc-level-3"><a href="#en-_5c472e8c-952e-8836-7c78-1ae14ee600f8" class="toc-link" data-target="en-_5c472e8c-952e-8836-7c78-1ae14ee600f8">7.3.3 Key derivation functions</a></li>
 
-<li class="toc-level-3"><a href="en-#_3c2e4857-a732-0bbe-e633-90c41c1f0680" class="toc-link" data-target="en-_3c2e4857-a732-0bbe-e633-90c41c1f0680">7.3.4 Block cipher algorithms</a></li>
+<li class="toc-level-3"><a href="#en-_3c2e4857-a732-0bbe-e633-90c41c1f0680" class="toc-link" data-target="en-_3c2e4857-a732-0bbe-e633-90c41c1f0680">7.3.4 Block cipher algorithms</a></li>
 
-<li class="toc-level-3"><a href="en-#_2f40c5e3-56ea-fa7a-b2fe-2d39fc48926e" class="toc-link" data-target="en-_2f40c5e3-56ea-fa7a-b2fe-2d39fc48926e">7.3.5 Message authentication code functions</a></li>
+<li class="toc-level-3"><a href="#en-_2f40c5e3-56ea-fa7a-b2fe-2d39fc48926e" class="toc-link" data-target="en-_2f40c5e3-56ea-fa7a-b2fe-2d39fc48926e">7.3.5 Message authentication code functions</a></li>
 
-<li class="toc-level-3"><a href="en-#_c4718b7d-8160-d129-b227-da7ce7695cfc" class="toc-link" data-target="en-_c4718b7d-8160-d129-b227-da7ce7695cfc">7.3.6 Random number generators</a></li>
+<li class="toc-level-3"><a href="#en-_c4718b7d-8160-d129-b227-da7ce7695cfc" class="toc-link" data-target="en-_c4718b7d-8160-d129-b227-da7ce7695cfc">7.3.6 Random number generators</a></li>
 
-<li class="toc-level-1"><a href="en-#_7541a3bd-fe54-50cc-8745-2e5df1b380bb" class="toc-link" data-target="en-_7541a3bd-fe54-50cc-8745-2e5df1b380bb">8 Key encapsulation mechanism and its process</a></li>
+<li class="toc-level-1"><a href="#en-_7541a3bd-fe54-50cc-8745-2e5df1b380bb" class="toc-link" data-target="en-_7541a3bd-fe54-50cc-8745-2e5df1b380bb">8 Key encapsulation mechanism and its process</a></li>
 
-<li class="toc-level-2"><a href="en-#_392f9a74-d1bc-ac51-9980-a69bfa6d9379" class="toc-link" data-target="en-_392f9a74-d1bc-ac51-9980-a69bfa6d9379">8.1 Key encapsulation algorithm and its process</a></li>
+<li class="toc-level-2"><a href="#en-_392f9a74-d1bc-ac51-9980-a69bfa6d9379" class="toc-link" data-target="en-_392f9a74-d1bc-ac51-9980-a69bfa6d9379">8.1 Key encapsulation algorithm and its process</a></li>
 
-<li class="toc-level-3"><a href="en-#_bf81b2cb-f756-af75-e4ac-cb9ac6d07933" class="toc-link" data-target="en-_bf81b2cb-f756-af75-e4ac-cb9ac6d07933">8.1.1 Key encapsulation algorithm</a></li>
+<li class="toc-level-3"><a href="#en-_bf81b2cb-f756-af75-e4ac-cb9ac6d07933" class="toc-link" data-target="en-_bf81b2cb-f756-af75-e4ac-cb9ac6d07933">8.1.1 Key encapsulation algorithm</a></li>
 
-<li class="toc-level-3"><a href="en-#_7ae337d2-1f5d-0b89-794f-bfa07b21e1f5" class="toc-link" data-target="en-_7ae337d2-1f5d-0b89-794f-bfa07b21e1f5">8.1.2 of GM/T 0044.1‒2016.</a></li>
+<li class="toc-level-3"><a href="#en-_7ae337d2-1f5d-0b89-794f-bfa07b21e1f5" class="toc-link" data-target="en-_7ae337d2-1f5d-0b89-794f-bfa07b21e1f5">8.1.2 of GM/T 0044.1‒2016.</a></li>
 
-<li class="toc-level-3"><a href="en-#_898bd3f4-0ee4-3291-3782-4ba19abc0605" class="toc-link" data-target="en-_898bd3f4-0ee4-3291-3782-4ba19abc0605">8.1.3 Key encapsulation process</a></li>
+<li class="toc-level-3"><a href="#en-_898bd3f4-0ee4-3291-3782-4ba19abc0605" class="toc-link" data-target="en-_898bd3f4-0ee4-3291-3782-4ba19abc0605">8.1.3 Key encapsulation process</a></li>
 
-<li class="toc-level-2"><a href="en-#_072a867f-d639-691a-6b7d-cf45ebb53834" class="toc-link" data-target="en-_072a867f-d639-691a-6b7d-cf45ebb53834">8.2 Key decapsulation algorithm and its process</a></li>
+<li class="toc-level-2"><a href="#en-_072a867f-d639-691a-6b7d-cf45ebb53834" class="toc-link" data-target="en-_072a867f-d639-691a-6b7d-cf45ebb53834">8.2 Key decapsulation algorithm and its process</a></li>
 
-<li class="toc-level-3"><a href="en-#_d1842789-c01d-2d1e-e3c3-fd58753de90b" class="toc-link" data-target="en-_d1842789-c01d-2d1e-e3c3-fd58753de90b">8.2.1 Decapsulation algorithm</a></li>
+<li class="toc-level-3"><a href="#en-_d1842789-c01d-2d1e-e3c3-fd58753de90b" class="toc-link" data-target="en-_d1842789-c01d-2d1e-e3c3-fd58753de90b">8.2.1 Decapsulation algorithm</a></li>
 
-<li class="toc-level-3"><a href="en-#_27094338-b2d3-f99c-c4ff-6154624cf4f1" class="toc-link" data-target="en-_27094338-b2d3-f99c-c4ff-6154624cf4f1">8.2.2 and 6.2.5 of GM/T 0044.1‒2016.</a></li>
+<li class="toc-level-3"><a href="#en-_27094338-b2d3-f99c-c4ff-6154624cf4f1" class="toc-link" data-target="en-_27094338-b2d3-f99c-c4ff-6154624cf4f1">8.2.2 and 6.2.5 of GM/T 0044.1‒2016.</a></li>
 
-<li class="toc-level-3"><a href="en-#_d5206797-1bb3-fa09-3b2b-c1c75a68dab7" class="toc-link" data-target="en-_d5206797-1bb3-fa09-3b2b-c1c75a68dab7">8.2.3 Key decapsulation process</a></li>
+<li class="toc-level-3"><a href="#en-_d5206797-1bb3-fa09-3b2b-c1c75a68dab7" class="toc-link" data-target="en-_d5206797-1bb3-fa09-3b2b-c1c75a68dab7">8.2.3 Key decapsulation process</a></li>
 
-<li class="toc-level-2"><a href="en-#_1cab3b2f-ad8d-492a-5f17-d3a9c53f558e" class="toc-link" data-target="en-_1cab3b2f-ad8d-492a-5f17-d3a9c53f558e">8.3 Encryption algorithm and its process</a></li>
+<li class="toc-level-2"><a href="#en-_1cab3b2f-ad8d-492a-5f17-d3a9c53f558e" class="toc-link" data-target="en-_1cab3b2f-ad8d-492a-5f17-d3a9c53f558e">8.3 Encryption algorithm and its process</a></li>
 
-<li class="toc-level-3"><a href="en-#_8475c012-1a94-43e1-fd48-ef3cd05cc9d6" class="toc-link" data-target="en-_8475c012-1a94-43e1-fd48-ef3cd05cc9d6">8.3.1 Encryption algorithm</a></li>
+<li class="toc-level-3"><a href="#en-_8475c012-1a94-43e1-fd48-ef3cd05cc9d6" class="toc-link" data-target="en-_8475c012-1a94-43e1-fd48-ef3cd05cc9d6">8.3.1 Encryption algorithm</a></li>
 
-<li class="toc-level-3"><a href="en-#_85d92b82-6e6f-0e86-84f4-553d1b789c90" class="toc-link" data-target="en-_85d92b82-6e6f-0e86-84f4-553d1b789c90">8.3.2 of GM/T 0044.1‒2016.</a></li>
+<li class="toc-level-3"><a href="#en-_85d92b82-6e6f-0e86-84f4-553d1b789c90" class="toc-link" data-target="en-_85d92b82-6e6f-0e86-84f4-553d1b789c90">8.3.2 of GM/T 0044.1‒2016.</a></li>
 
-<li class="toc-level-3"><a href="en-#_dbfd0d70-6ced-cb2f-1ed2-16b395846c24" class="toc-link" data-target="en-_dbfd0d70-6ced-cb2f-1ed2-16b395846c24">8.3.3 Encryption process</a></li>
+<li class="toc-level-3"><a href="#en-_dbfd0d70-6ced-cb2f-1ed2-16b395846c24" class="toc-link" data-target="en-_dbfd0d70-6ced-cb2f-1ed2-16b395846c24">8.3.3 Encryption process</a></li>
 
-<li class="toc-level-2"><a href="en-#_cc161f6a-b862-b2e8-a133-0a23ebb3f7bf" class="toc-link" data-target="en-_cc161f6a-b862-b2e8-a133-0a23ebb3f7bf">8.4 Decryption algorithm and its process</a></li>
+<li class="toc-level-2"><a href="#en-_cc161f6a-b862-b2e8-a133-0a23ebb3f7bf" class="toc-link" data-target="en-_cc161f6a-b862-b2e8-a133-0a23ebb3f7bf">8.4 Decryption algorithm and its process</a></li>
 
-<li class="toc-level-3"><a href="en-#_9800fd2b-0cb5-7cc3-7b16-57e2dc169124" class="toc-link" data-target="en-_9800fd2b-0cb5-7cc3-7b16-57e2dc169124">8.4.1 Decryption algorithm</a></li>
+<li class="toc-level-3"><a href="#en-_9800fd2b-0cb5-7cc3-7b16-57e2dc169124" class="toc-link" data-target="en-_9800fd2b-0cb5-7cc3-7b16-57e2dc169124">8.4.1 Decryption algorithm</a></li>
 
-<li class="toc-level-3"><a href="en-#_d6e9b0c9-ecd3-caa7-af61-073b71b6366b" class="toc-link" data-target="en-_d6e9b0c9-ecd3-caa7-af61-073b71b6366b">8.4.2 and 6.2.5 of GM/T 0044.1‒2016.</a></li>
+<li class="toc-level-3"><a href="#en-_d6e9b0c9-ecd3-caa7-af61-073b71b6366b" class="toc-link" data-target="en-_d6e9b0c9-ecd3-caa7-af61-073b71b6366b">8.4.2 and 6.2.5 of GM/T 0044.1‒2016.</a></li>
 
-<li class="toc-level-3"><a href="en-#_7495dd1a-9f8e-54d5-ac34-7e06d26a3a42" class="toc-link" data-target="en-_7495dd1a-9f8e-54d5-ac34-7e06d26a3a42">8.4.3 Decryption process</a></li>
+<li class="toc-level-3"><a href="#en-_7495dd1a-9f8e-54d5-ac34-7e06d26a3a42" class="toc-link" data-target="en-_7495dd1a-9f8e-54d5-ac34-7e06d26a3a42">8.4.3 Decryption process</a></li>
 
 
 
@@ -2525,7 +2529,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -4142,7 +4145,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });
