@@ -89,7 +89,7 @@ about-labels-h = What the labels mean
 about-label-off = Green — official English text. The translation published by the Cryptography Industry Standardization Technical Committee. We host it for convenience; we are not the authoritative site.
 about-label-un = Yellow — unofficial translation or transcription. Produced by this project, for reference only. We take no responsibility for inaccuracies.
 about-how-h = How documents are made
-about-how = Sources are transcribed from the official PDFs, authored in AsciiDoc, rendered with Metanorma's GB flavor, and published as Chinese, English and side-by-side bilingual views. Every record links to the official government publication. Superseded editions remain published for reference next to their replacements.
+about-how = Sources are transcribed from the official PDFs, authored in AsciiDoc, and published as Chinese, English and side-by-side bilingual views. Every record links to the official government publication. Superseded editions remain published for reference next to their replacements.
 about-src = The document sources live in sinocrypt/docs; corrections are welcome as pull requests.
 
 about-community-h = Community supported
