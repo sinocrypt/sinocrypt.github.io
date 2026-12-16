@@ -92,8 +92,5 @@ about-how-h = 文檔如何製作
 about-how = 文檔源自官方 PDF 轉錄，以 AsciiDoc 編寫，使用 Metanorma 的 GB flavor 渲染，並以中文、英文及中英對照視圖發布。每一條目均連結至官方政府出版物。已替代版本與新版並列出版，以供參考。
 about-src = 文檔原始檔位於 sinocrypt/docs，歡迎透過 Pull Request 提交修訂。
 
-about-community-h = community 支援
-about-community-lead = SinoCrypt 由 community 支援，其工程師向國際開源生態貢獻了中國國家密碼演算法的實現：
-about-community-openssl = OpenSSL — 貢獻並合入 SM2/SM3/SM4 實現（2018 年）
-about-community-botan = Botan — SM4 與 SM2 支援（見 community 新聞檔案）
-about-community-openpgp = OpenPGP — SM 演算法的 SCA 擴展（Internet-Draft）
+about-community-h = 社群支持
+about-community-lead = SinoCrypt 是一個由社群支持的獨立專案，由志願者維護，致力於讓中國的商用密碼標準公開可讀、人人可用。

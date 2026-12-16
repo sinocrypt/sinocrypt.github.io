@@ -93,7 +93,4 @@ about-how = Sources are transcribed from the official PDFs, authored in AsciiDoc
 about-src = The document sources live in sinocrypt/docs; corrections are welcome as pull requests.
 
 about-community-h = Community supported
-about-community-lead = SinoCrypt is an independent, community-supported project.
-about-community-openssl = OpenSSL — SM2/SM3/SM4 implementations contributed and merged (2018)
-about-community-botan = Botan — SM4 and SM2 support (see news archive)
-about-community-openpgp = OpenPGP — SCA extensions for SM algorithms (Internet-Draft)
+about-community-lead = SinoCrypt is an independent, community-supported project, maintained by volunteers who believe that Chinese commercial cryptography standards should be openly readable and accessible to everyone.

@@ -93,7 +93,4 @@ about-how = 文档源自官方 PDF 转录，以 AsciiDoc 编写，使用 Metanor
 about-src = 文档源文件位于 sinocrypt/docs，欢迎通过 Pull Request 提交修订。
 
 about-community-h = 社区支持
-about-community-lead = SinoCrypt 是一个由社区支持的独立项目。
-about-community-openssl = OpenSSL — 贡献并合入 SM2/SM3/SM4 实现（2018 年）
-about-community-botan = Botan — SM4 与 SM2 支持（见 community 新闻档案）
-about-community-openpgp = OpenPGP — SM 算法的 SCA 扩展（Internet-Draft）
+about-community-lead = SinoCrypt 是一个由社区支持的独立项目，由志愿者维护，致力于让中国的商用密码标准公开可读、人人可用。
