@@ -1,0 +1,2482 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>人工确权型数字签名密码应用技术要求</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0100-2020/" title="Standard record page">GM/T 0100—2020</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/c32c8844bcf45d8fee4858cf91547c62359cba60e02e56979acca5576b3f94d0">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0100-2020</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0100—2020</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">人工确权型数字签名密码应用技术要求</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Cryptographic application technical requirements for manually confirmed signing</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_ad2a87c9-0bc6-c55e-06c9-276d4d9c26a5">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_d941f08f-010d-937c-f9eb-fdc9282f0f18">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_d67f7b59-1eb8-6fba-feb5-000755a9f6b1">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_7a67aa68-b3c3-1091-9580-ddd3123931a9">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_2186f9ed-d4ce-01e7-8249-7adcf746c595">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_2c445c93-5ff1-1038-6589-bc7b6f910459">      
+  
+  7　缩略语
+</a></li>
+<li class="h1"><a href="#_9acc504f-7d20-3f56-e927-d056cccfdec5">      
+  
+  8　总体要求
+</a></li>
+<li class="h2"><a href="#_3452ddc8-8a5a-7106-0651-050d8fb0a80e">      
+  
+  8.1　过程
+</a></li>
+<li class="h2"><a href="#_b06b3684-47f5-1d2b-4b31-fcd4f1b5413a">      
+  
+  8.2　触发条件
+</a></li>
+<li class="h2"><a href="#_e1fc9a5c-d340-aea0-7525-3571ad8068f9">      
+  
+  8.3　验证数字签名
+</a></li>
+<li class="h2"><a href="#_a866fdd9-0580-8556-a9d7-8b0f4ccf8b7d">      
+  
+  8.4　安全要求
+</a></li>
+<li class="h2"><a href="#_3b536c8f-5cc1-d2d4-ace5-0f6887e6aeae">      
+  
+  8.5　人工确权型数字签名设备
+</a></li>
+<li class="h1"><a href="#_05e142ec-b2b0-56c1-3805-f377afdda090">      
+  
+  9　人工确权型数字签名密码应用接口
+</a></li>
+<li class="h2"><a href="#_fbe99f7b-9098-5068-5e4a-de0943a8f99a">      
+  
+  9.1　生成数字签名
+</a></li>
+<li class="h2"><a href="#_eef1568e-4c80-f08d-6bcf-1e04b6f3961a">      
+  
+  9.2　验证数字签名
+</a></li>
+<li class="h2"><a href="#_a4405de8-1fb8-9c8d-e2ca-7fd4fbd1dedb">      
+  
+  9.3　其他密码应用接口
+</a></li>
+<li class="h1"><a href="#_a6fefde4-1259-d8d1-0b46-07af4097acdf">      
+  
+  10　使用专用签名密钥对的人工确权型数字签名
+</a></li>
+<li class="h2"><a href="#_ec44e1fa-2dcf-e88d-920f-bb0fda0634ce">      
+  
+  10.1　概述
+</a></li>
+<li class="h2"><a href="#_62b368a1-1aef-8535-6710-49265cfd0e94">      
+  
+  10.2　人工确权型数字签名应用流程
+</a></li>
+<li class="h2"><a href="#_a161aa75-ece6-e5ab-ef25-e1822c4d4062">      
+  
+  10.3　密钥注册
+</a></li>
+<li class="h2"><a href="#_1001fed9-a0f6-abda-0f88-92ce7588ee14">      
+  
+  10.4　人工确权型数字签名设备
+</a></li>
+<li class="h1"><a href="#_dfad7d84-501c-e362-9ef3-c7f51f1646c9">      
+  
+  11　附录A（资料性） 典型的人工确权型数字签名应用
+</a></li>
+<li class="h2"><a href="#_72a3ca55-a933-e249-0063-dde3c3197b0c">      
+  
+  11.1　A.1 人工确权型数字签名的典型应用场景
+</a></li>
+<li class="h2"><a href="#_ddd1b52a-aa98-f1ea-695a-1ce07d969fd8">      
+  
+  11.2　A.2 典型的人工确权型数字签名设备
+</a></li>
+<li class="h1"><a href="#_34483cf5-df89-d90c-c224-dff8d3114ba9">      
+  
+  12　附录B（资料性） 人工确权型数字签名方案设计指南
+</a></li>
+<li class="h2"><a href="#_cefec564-f77c-0fa8-5b75-7095b2e49efe">      
+  
+  12.1　B.1 概述
+</a></li>
+<li class="h2"><a href="#_21bf7d78-0cb4-469a-23ff-b889def29b09">      
+  
+  12.2　B.2 人工确权型数字签名报文格式规则示例
+</a></li>
+<li class="h2"><a href="#_4d6b51ee-952f-fff8-70aa-dafb6b327e1c">      
+  
+  12.3　B.3 人工确权型数字签名的安全性分析方法
+</a></li>
+<li class="h1"><a href="#_8e95b26e-0871-9789-16bd-17782e278a5c">      
+  
+  13　附录C（资料性） 使用专用签名密钥对的复核型数字签名系统方案
+</a></li>
+<li class="h2"><a href="#_2b69a311-f119-ddb4-755c-641e336dc617">      
+  
+  13.1　C.1 系统架构
+</a></li>
+<li class="h2"><a href="#_20945584-bec0-9f76-2ec7-c0b88151d328">      
+  
+  13.2　C.2 专用签名密钥对注册
+</a></li>
+<li class="h2"><a href="#_4f2c2342-3ccc-1691-4eaf-4de3fe5c700f">      
+  
+  13.3　C.3 生成数字签名
+</a></li>
+<li class="h2"><a href="#_259c9f0c-a0ac-594c-8cd6-ee36fbd64f65">      
+  
+  13.4　C.4 验证数字签名
+</a></li>
+<li class="h2"><a href="#_e7b1556c-5a70-6a8d-19c2-531002bdb212">      
+  
+  13.5　C.5 人工确权型数字签名设备标识
+</a></li>
+<li class="h1"><a href="#_e1020909-0cac-30b9-511b-6819b7ce37c0">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_ad2a87c9-0bc6-c55e-06c9-276d4d9c26a5"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_ad2a87c9-0bc6-c55e-06c9-276d4d9c26a5"></a><a class="header" href="#_ad2a87c9-0bc6-c55e-06c9-276d4d9c26a5">1　范　围</a></h1><p id="_1107cac7-3b1a-26d1-7066-7c62f32f3556">本文件规定了人工确权型数字签名的总体要求、应用接口以及使用专用签名密钥对的人工确权型数字签名相关要求。</p><p id="_02de3ce5-a7dc-02b3-56b0-3f5a3229c34c">本文件适用于人工确权型数字签名应用、人工确权型数字签名系统以及人工确权型数字签名设备的设计和开发，也可用于指导上述应用、系统及设备的测试。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_0093d3f9-6c9f-f629-02c8-a44ad11b18ce">GB/T 20518—2018　信息安全技术　公钥基础设施　数字证书格式</p>
+
+<p id="_75c07302-5093-358b-5848-c13e4c55d381">GB/T 25056—2018　信息安全技术　证书认证系统密码及其相关安全技术规范</p>
+
+<p id="_bf7470b2-8cdc-e050-df5d-606e3ad046f7">GB/T 33560　信息安全技术　密码应用标识规范</p>
+
+<p id="_6cd87042-361b-056e-d920-0d0f08b1ce07">GB/T 35275—2017　信息安全技术　SM2 密码算法加密签名消息语法规范</p>
+
+<p id="_3ef338a9-9b04-3af7-6234-38a21fb87976">GB/T 35291—2017　信息安全技术　智能密码钥匙密码应用接口规范</p>
+
+<p id="_25b1d4e7-aa68-0eb2-e932-3af790cc7baf">GB/T 37092　信息安全技术　密码模块安全技术要求</p>
+
+<p id="_b229798f-8386-71f7-971d-6ecf2d137a4b">GM/T 0008　安全芯片密码检测准则</p>
+
+<p id="_7b016c7b-fa89-8e25-c7bd-25e2fe39b625">GM/T 0014—2012　数字证书认证系统密码协议规范</p>
+
+<p id="_3824de4a-ade6-1a48-e044-c9a698d66a8b">GM/T 0017—2012　智能密码钥匙密码应用接口数据格式规范</p>
+
+<p id="_898686c3-e2e3-00ba-c7cd-5040dcf7fc48">GM/T 0074—2019　网上银行密码应用技术要求</p>
+
+<p id="_f5d1ee9b-143f-f576-59b6-37b103bea0d3">GM/Z 4001—2013　密码术语</p>
+</div><div id="_d941f08f-010d-937c-f9eb-fdc9282f0f18"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_d941f08f-010d-937c-f9eb-fdc9282f0f18"></a><a class="header" href="#_d941f08f-010d-937c-f9eb-fdc9282f0f18">3　目　次</a></h1><p id="_af502799-814e-02c2-a011-e6748ccaf6f7">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 2 5 总体要求 …… 3 5.1 过程 …… 3 5.2 触发条件 …… 3 5.3 验证数字签名 …… 3 5.4 安全要求 …… 3 5.5 人工确权型数字签名设备 …… 4 6 人工确权型数字签名密码应用接口 …… 4 6.1 生成数字签名 …… 4 6.2 验证数字签名 …… 5 6.3 其他密码应用接口 …… 5 7 使用专用签名密钥对的人工确权型数字签名 …… 5 7.1 概述 …… 5 7.2 人工确权型数字签名应用流程 …… 5 7.2.1 生成数字签名 …… 5 7.2.2 验证数字签名 …… 6 7.3 密钥注册 …… 6 7.3.1 概述 …… 6 7.3.2 基于数字证书的密钥注册 …… 6 7.3.3 基于公钥的密钥注册 …… 7 7.4 人工确权型数字签名设备 …… 7 7.4.1 逻辑结构 …… 7 7.4.2 生成专用签名密钥对命令 …… 7 7.4.3 其他密码应用命令 …… 8 附录 A（资料性） 典型的人工确权型数字签名应用 …… 9 附录 B（资料性） 人工确权型数字签名方案设计指南 …… 12 附录 C（资料性） 使用专用签名密钥对的复核型数字签名系统方案 …… 19 参考文献 …… 24</p></div><div id="_d67f7b59-1eb8-6fba-feb5-000755a9f6b1"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_d67f7b59-1eb8-6fba-feb5-000755a9f6b1"></a><a class="header" href="#_d67f7b59-1eb8-6fba-feb5-000755a9f6b1">4　前　言</a></h1><p id="_4de4b485-eb14-33c2-b1d7-9b38ee12c184">本文件按照GB/T 1.1—2020《标准化工作导则　第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_435cdde6-6cd1-ecdd-ef8d-eecf2417351f">本文件起草单位：飞天诚信科技股份有限公司、北京宏思电子技术有限责任公司、福建省数字安全证书管理有限公司、北京数字认证股份有限公司、数安时代科技股份有限公司、天地融科技股份有限公司、大唐微电子技术有限公司、中国科学院信息工程研究所、北京握奇智能科技有限公司、深圳市文鼎创数据科技有限公司、福建金密网络安全测评技术有限公司。</p><p id="_46a13a4d-f7e3-aa62-9c69-1b083bc2d135">本文件主要起草人：朱鹏飞、张永强、刘雅静、张文婧、邓福彪、林雪焰、刘磊、牟宁波、龙萌萌、林璟锵、张渊、刘伟丰、贾世杰、李勃、申新波、吴玲玲、于华章、陈国。</p></div><div id="_7a67aa68-b3c3-1091-9580-ddd3123931a9"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_7a67aa68-b3c3-1091-9580-ddd3123931a9"></a><a class="header" href="#_7a67aa68-b3c3-1091-9580-ddd3123931a9">5　引　言</a></h1><p id="_81b12002-595f-bc2a-3c93-5dda0c46c14f">人工确权型数字签名是一种与密码设备紧密结合的密码应用，有助于防止攻击者通过远程控制签名密钥载体的方式生成合法的数字签名。人工确权型数字签名与一般的数字签名生成过程有所区别，在符合约定的触发条件时与签名者进行交互，待签名者确认后方才生成数字签名。在金融行业标准JR/T 0068—2020、JR/T 0114—2015 等发布实施的推动下，人工确权型数字签名在网上银行、手机银行等领域得到广泛应用。为规范人工确权型数字签名中的密码技术应用，制定本标准。</p></div><div id="_2186f9ed-d4ce-01e7-8249-7adcf746c595"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_2186f9ed-d4ce-01e7-8249-7adcf746c595"></a><a class="header" href="#_2186f9ed-d4ce-01e7-8249-7adcf746c595">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_a0c1bc03-f64c-7f38-ae2a-a7a3aa3447fd">GM/Z 4001—2013 界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-数字签名-digital-signature"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-数字签名-digital-signature"></a><a class="header" href="#term-数字签名-digital-signature">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>数字签名</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>digital signature</dfn></b></p>
+<p id="_95a6d8e2-1e91-0ea3-c0d2-d1e0ebdccf95">签名者使用私钥对待签名数据的杂凑值做密码运算得到的结果，该结果只能用签名者的公钥进行验证，用于确认待签名数据的完整性、签名者身份的真实性和签名行为的抗抵赖性。</p>
+
+
+<div id="term-人工确权型数字签名-manually-confirmed-signing"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-人工确权型数字签名-manually-confirmed-signing"></a><a class="header" href="#term-人工确权型数字签名-manually-confirmed-signing">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>人工确权型数字签名</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>manually confirmed signing</dfn></b></p>
+<p id="_a2e52437-906f-a217-6e46-cf75b25f2861">识别待签名数据，符合触发条件时与签名者交互，待签名者确认后生成数字签名的行为。</p>
+
+
+<div id="term-复核型数字签名-review-signing"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-复核型数字签名-review-signing"></a><a class="header" href="#term-复核型数字签名-review-signing">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>复核型数字签名-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>review-signing</dfn></b></p>
+<p id="_56a02e8b-bfff-a462-9dfc-52a9d6a965b3">识别待签名数据，符合触发条件时从待签名数据提取特定内容输出供签名者确认，待签名者确认后生成数字签名的行为。复核型数字签名是人工确权型数字签名的形式之一。</p>
+
+
+<div id="term-一般数字签名-generic-signing"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-一般数字签名-generic-signing"></a><a class="header" href="#term-一般数字签名-generic-signing">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>一般数字签名</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>generic signing</dfn></b></p>
+<p id="_027c247f-eeff-fd20-971c-fa35fc7041f8">未与签名者交互生成数字签名的行为。</p>
+
+
+<div id="term-触发条件-trigger-condition"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-触发条件-trigger-condition"></a><a class="header" href="#term-触发条件-trigger-condition">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>触发条件</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>trigger condition</dfn></b></p>
+<p id="_8a68fea2-94c5-1483-ad2c-2512c5213bb1">触发交互型签名的前置条件。</p>
+
+
+<div id="term-触发特征-trigger-character"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-触发特征-trigger-character"></a><a class="header" href="#term-触发特征-trigger-character">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>触发特征-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>trigger-character</dfn></b></p>
+<p id="_7e334392-2e99-03e7-9906-46706dd8aca1">触发条件中待签名数据所具备的特征。</p>
+
+
+<div id="term-复核信息-message-to-view"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-复核信息-message-to-view"></a><a class="header" href="#term-复核信息-message-to-view">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>复核信息⸺</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>message-to-view</dfn></b></p>
+<p id="_fcdd942b-c37e-ff7a-598b-b04410778f5a">从待签名数据提取的供签名者复核的内容。</p>
+
+
+<div id="term-人工确权型数字签名设备-manually-confirmed-signing-device"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-人工确权型数字签名设备-manually-confirmed-signing-device"></a><a class="header" href="#term-人工确权型数字签名设备-manually-confirmed-signing-device">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>人工确权型数字签名设备</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>manually confirmed signing device</dfn></b></p>
+<p id="_2675152f-ad77-34ca-42d8-b34c0b9b575a">识别待签名数据，符合触发条件时与签名者交互，待签名者确认后使用私钥生成数字签名的设备。</p>
+
+
+<div id="term-签名者-signer"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-签名者-signer"></a><a class="header" href="#term-签名者-signer">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名者</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signer</dfn></b></p>
+<p id="_dbbf9917-e81b-d9d6-f679-1ac3f0e1c37f">人工确权型数字签名设备的使用者。</p>
+
+
+<div id="term-交互特征-interaction-character"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-交互特征-interaction-character"></a><a class="header" href="#term-交互特征-interaction-character">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>交互特征-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>interaction-character</dfn></b></p>
+<p id="_350c3998-c33e-1ff2-3f59-a422707d31f4">人工确权型数字签名生成的数字签名区别于一般数字签名生成的数字签名的特征。</p>
+
+
+<div id="term-注册方-registration-party"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-注册方-registration-party"></a><a class="header" href="#term-注册方-registration-party">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>注册方</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>registration party</dfn></b></p>
+<p id="_b5f4ae31-c370-676a-7f23-05f972f05676">使用专用签名密钥对的人工确权型数字签名中，公示和维护签名者与专用签名密钥对公钥的关联的服务方。</p>
+
+
+<div id="term-容器-container"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-容器-container"></a><a class="header" href="#term-容器-container">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>容器</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>container</dfn></b></p>
+<p id="_ca484567-bcf6-4db3-b149-e6cc3700e45c">密码设备中用于保存密钥所划分的唯一性存储空间。</p>
+
+
+<div id="term-命令-command"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-命令-command"></a><a class="header" href="#term-命令-command">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>命令</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>command</dfn></b></p>
+<p id="_14dce88d-d68a-0b3f-0d3c-2ffba396f0aa">应用接口向设备发出的一条信息，该信息启动一个操作或请求一个应答。</p>
+
+
+<div id="term-待签名数据-data-to-be-signed"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-待签名数据-data-to-be-signed"></a><a class="header" href="#term-待签名数据-data-to-be-signed">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>待签名数据⸺-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>data-to-be-signed</dfn></b></p>
+<p id="_1a640f54-de9c-f8bf-8a64-70931050113e">生成数字签名过程中的签名对象。见 3.1。</p>
+
+
+<div id="term-含签名数据-signed-data"><h2 class="TermNum" id="_5893a3cd-98a9-2c7f-f364-c28d5ed2292c"><a class="anchor" href="#term-含签名数据-signed-data"></a><a class="header" href="#term-含签名数据-signed-data">6.15</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>含签名数据</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signed data</dfn></b></p>
+<p id="_8430ac72-5cf1-9e05-bbd6-9538e1b1556b">带有数字签名的数据，通常包括待签名数据、签名算法信息以及数字签名。</p>
+
+</div><div id="_2c445c93-5ff1-1038-6589-bc7b6f910459"><h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566"><a class="anchor" href="#_2c445c93-5ff1-1038-6589-bc7b6f910459"></a><a class="header" href="#_2c445c93-5ff1-1038-6589-bc7b6f910459">7　缩略语</a></h1><p id="_1826ab40-8d89-fe71-5c9b-eeed30ee270d">下列缩略语适用于本文件。</p><p id="_1ddc36dc-113b-4054-54d3-af3f74dc79df">PIN：个人识别码（Personal Identification Number）</p></div><div id="_9acc504f-7d20-3f56-e927-d056cccfdec5"><h1 id="_a04e51fe-b381-b293-6085-2a6236ee6f67"><a class="anchor" href="#_9acc504f-7d20-3f56-e927-d056cccfdec5"></a><a class="header" href="#_9acc504f-7d20-3f56-e927-d056cccfdec5">8　总体要求</a></h1><div id="_3452ddc8-8a5a-7106-0651-050d8fb0a80e"><h2 id="_23c37c70-7b35-f098-aa56-e6aedcfa8de6"><a class="anchor" href="#_3452ddc8-8a5a-7106-0651-050d8fb0a80e"></a><a class="header" href="#_3452ddc8-8a5a-7106-0651-050d8fb0a80e">8.1　过程</a></h2>
+
+<p id="_4477c330-4671-843a-3e94-0d1955b18b9e">人工确权型数字签名是一种与密码设备紧密结合的密码应用，有助于防止攻击者通过远程控制签名密钥载体的方式生成合法的数字签名。人工确权型数字签名的典型应用见附录 A。</p>
+
+<p id="_a532c9f4-cf89-f31f-69ab-83fb0e6297c5">人工确权型数字签名包括以下过程：</p>
+
+<p id="_594143b8-d41b-ea08-8379-84a9edb5e515">a) 触发：接收到待签名数据时，人工确权型数字签名设备进行检查，如果满足触发条件，进入交互过程。</p>
+
+<p id="_8b7e18b2-dcae-e245-2d3d-ab990ab91532">b) 交互：人工确权型数字签名设备与签名者进行交互（例如等待签名者确认）。在预定的超时时间内，当签名者给出确认信号（例如按下人工确权型数字签名设备的确认键）时，进入生成过程；否则（例如签名者在预定的超时时间内给出的不是确认信号或未在预定的超时时间内给出信号），结束。</p>
+
+<p id="_cd71711c-aa96-ce65-942a-38ef998f62ab">c) 生成：人工确权型数字签名设备生成数字签名。</p>
+
+<p id="_dd12302b-25cc-847a-689b-bfc8161d7261">在触发过程中，如果由于待签名数据导致不满足触发条件（例如待签名数据不具备触发特征或人工确权型数字签名设备无法判断待签名数据是否具备触发特征），可按一般数字签名处理。</p>
+
+<p id="_a486254b-3c0b-b209-e23a-4798418e2362">在复核型数字签名的交互过程中，人工确权型数字签名设备还从待签名数据提取信息并输出，提示签名者复核。复核型数字签名的超时时间宜不小于 1 min。</p>
+</div><div id="_b06b3684-47f5-1d2b-4b31-fcd4f1b5413a"><h2 id="_8e1d0ef4-0df7-ab55-cb25-534573255dfb"><a class="anchor" href="#_b06b3684-47f5-1d2b-4b31-fcd4f1b5413a"></a><a class="header" href="#_b06b3684-47f5-1d2b-4b31-fcd4f1b5413a">8.2　触发条件</a></h2>
+
+<p id="_863e9a46-b91d-cc23-5d61-b70a29b1f1b1">触发条件包括但不限于：</p>
+
+<p id="_4d3445f9-7009-52ae-b906-00e01de2e006">——满足生成数字签名所需的条件（例如所使用的算法、算法参数、密钥标识等）；</p>
+
+<p id="_03522b16-7e95-719e-e627-7226955d462c">——符合生成数字签名所需的权限要求（例如验 PIN 通过）；</p>
+
+<p id="_3001a697-85b1-4b1d-e0b4-0f4f9f594c4f">——待签名数据具备触发特征。</p>
+
+<p id="_140566ad-5cfd-afdd-f03d-2479a2224103">可根据具体应用情况约定触发特征的判断规则，包括但不限于待签名数据的格式。触发特征的判断规则不得具有二义性。复核型数字签名可根据具体应用情况约定从待签名数据中提取供确认信息的规则，示例见附录 B。</p>
+</div><div id="_e1fc9a5c-d340-aea0-7525-3571ad8068f9"><h2 id="_074bdde2-087e-4a93-3a6b-63171b87033a"><a class="anchor" href="#_e1fc9a5c-d340-aea0-7525-3571ad8068f9"></a><a class="header" href="#_e1fc9a5c-d340-aea0-7525-3571ad8068f9">8.3　验证数字签名</a></h2>
+
+<p id="_983bbf12-e362-88f0-1a16-e5961744f3ac">待验证的含签名数据应符合 GB/T 35275—2017 中第 8 章的要求。验证含签名数据中的待签名数据、签名公钥和数字签名时，如果验证通过，应进一步检查待签名数据是否具备触发特征以及数字签名是否具备交互特征。如果符合以下情况之一，验证通过；否则验证不通过：</p>
+
+<p id="_fe312571-4e95-5b74-c25d-fb2faf06d32d">——待签名数据具备触发特征，且数字签名具备交互特征；</p>
+
+<p id="_efd00438-85ce-7728-1c7f-e6760f08f6eb">——待签名数据不具备触发特征，且数字签名不具备交互特征。</p>
+</div><div id="_a866fdd9-0580-8556-a9d7-8b0f4ccf8b7d"><h2 id="_ba43cfda-1d97-ff93-22e1-034176a70f09"><a class="anchor" href="#_a866fdd9-0580-8556-a9d7-8b0f4ccf8b7d"></a><a class="header" href="#_a866fdd9-0580-8556-a9d7-8b0f4ccf8b7d">8.4　安全要求</a></h2>
+
+<p id="_cdf90c48-9722-6893-5943-225464f0b7a5">人工确权型数字签名使用的密码算法应符合国家密码管理部门的规定。</p>
+
+<p id="_5ae31dd3-d1e9-ad4e-20c8-d17a72fce887">应采取可靠的措施（包括但不限于技术措施）防止交互特征被伪造，包括但不限于：</p>
+
+<p id="_2be3c0f2-4020-f52b-8bc2-8e0f156101a0">——防止人工确权型数字签名生成的数字签名被误认为一般数字签名生成的数字签名；</p>
+
+<p id="_7b1810a0-e524-cac6-f425-3ce9886c8d24">——防止一般数字签名生成的数字签名被误认为人工确权型数字签名生成的数字签名。</p>
+
+<p id="_98c09c7a-c0ec-bf01-50ea-8a22c04705ee">应采取可靠的技术措施防止人工确权型数字签名被误触发，包括但不限于：</p>
+
+<p id="_61d359ac-610d-e834-908b-57af37ba5f28">——人工确权型数字签名设备不得在不满足触发条件时进行人工确权型数字签名；</p>
+
+<p id="_adcc20f6-2835-accd-aa14-4a1b73d6284e">——人工确权型数字签名设备不得在满足触发条件时不进行人工确权型数字签名。</p>
+
+<p id="_5bcf4d87-3635-2a50-a6d1-8f5815996352">人工确权型数字签名设备应具备唯一标识（例如序列号）。应采取可靠的技术措施防止人工确权型数字签名设备标识被篡改或窃取、盗用等非授权使用。</p>
+</div><div id="_3b536c8f-5cc1-d2d4-ace5-0f6887e6aeae"><h2 id="_377e8679-67ee-b1f9-3e9e-4119a1aaf2b9"><a class="anchor" href="#_3b536c8f-5cc1-d2d4-ace5-0f6887e6aeae"></a><a class="header" href="#_3b536c8f-5cc1-d2d4-ace5-0f6887e6aeae">8.5　人工确权型数字签名设备</a></h2>
+
+<p id="_223bdc00-f43a-b2e2-78eb-6d6147b718f2">人工确权型数字签名设备应包含与签名者交互所需的部件（包括但不限于按键）。支持复核签名的人工确权型数字签名设备还应包含供签名者查看复核信息所需的部件（包括但不限于显示屏）。典型的人工确权型数字签名设备见附录 A。</p>
+
+<p id="_f63899d2-faf6-fab2-5475-0f2a9c539f0a">人工确权型数字签名设备应支持识别待签名数据是否具备触发特征的功能。支持复核签名的人工确权型数字签名设备还支持应从待签名数据提取供签名者确认所需信息并输出的功能，且应采取可靠的技术措施防止外部对提取和输出复核信息的干扰（例如伪造或篡改复核信息）。</p>
+
+<p id="_afabb72c-421c-2b3c-e0f9-383cb73a31a3">人工确权型数字签名设备应符合 GB/T 37092 规定的密码模块安全要求，等级应不低于二级。人工确权型数字签名设备应使用经国家密码管理部门核准的密码芯片提供密码服务。密码芯片的安全等级应不低于 GM/T 0008 规定的安全等级 2。</p>
+
+<p id="_d6a9693f-fc71-6be4-57f0-8e4d7a568fe7">人工确权型数字签名设备的应用结构应符合 GB/T 35291—2017 中 5.2 的要求。人工确权型数字签名设备支持的命令应符合 GM/T 0017—2012 的要求。人工确权型数字签名设备应采取可靠的技术措施防止外部对判断人工确权型数字签名触发条件的干扰，包括但不限于：</p>
+
+<p id="_f2d0a8bf-d8eb-9cb7-6a03-7d5f512b162e">——不得支持启动交互过程的命令；</p>
+
+<p id="_b246d55e-f7e1-6c49-9239-57f0a0ba181d">——不得支持取消或中止交互过程的命令。</p>
+
+<p id="_9a36ecde-1309-c162-ee5a-f9872efe27b9">用于网上银行的人工确权型数字签名设备还应符合 GM/T 0074—2019 中 7.5.3.3.2 的要求。</p>
+</div></div><div id="_05e142ec-b2b0-56c1-3805-f377afdda090"><h1 id="_9a8c35a7-14f1-e263-87e9-0ca7edcb5e63"><a class="anchor" href="#_05e142ec-b2b0-56c1-3805-f377afdda090"></a><a class="header" href="#_05e142ec-b2b0-56c1-3805-f377afdda090">9　人工确权型数字签名密码应用接口</a></h1><div id="_fbe99f7b-9098-5068-5e4a-de0943a8f99a"><h2 id="_23f7cc1e-b83b-8c79-6221-91d87b2e3c35"><a class="anchor" href="#_fbe99f7b-9098-5068-5e4a-de0943a8f99a"></a><a class="header" href="#_fbe99f7b-9098-5068-5e4a-de0943a8f99a">9.1　生成数字签名</a></h2>
+
+<p id="_7adbf149-7b7a-3b23-a011-bcd1ded13963">生成数字签名接口定义如表 1 所示。</p>
+
+<table id="_b95ee9ca-2ba3-190f-f160-3c2c512c26f8" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 1　生成数字签名接口</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">原型</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">ULONG DEVAPI SKF_SignData(ULONG idAlg, HCONTAINER hContainer, BYTE * pbData, ULONG ulDataLen, BYTE * pbSignature, ULONG * pulSignLen)</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">ULONG DEVAPI SKF_SignData(ULONG idAlg, HCONTAINER hContainer, BYTE * pbData, ULONG ulDataLen, BYTE * pbSignature, ULONG * pulSignLen)</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能描述</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">使用 hContainer 指定容器的签名私钥，依据 idAlg 指定的算法，对指定数据 pbData 生成数字签名。数字签名存放到 pbSignature 缓冲区，设置 pulSignLen 为数字签名的长度</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">使用 hContainer 指定容器的签名私钥，依据 idAlg 指定的算法，对指定数据 pbData 生成数字签名。数字签名存放到 pbSignature 缓冲区，设置 pulSignLen 为数字签名的长度</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">idAlg</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[IN] 签名算法标识，定义见 GB/T 33560</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">hContainer</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[IN] 容器句柄</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">pbData</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[IN] 待签名数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ulDataLen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[IN] 待签名数据的长度</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">pbSignature</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[OUT] 数字签名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">pulSignLen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[IN/OUT] 数字签名缓冲区的长度/数字签名的长度</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">返回值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SAR_OK:成功。其他:错误码</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SAR_OK:成功。其他:错误码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">备注</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">权限要求:用户权限。如果 hContainer 对应的容器内置的签名私钥与 idAlg 不匹配，应返回错误码 SAR_INVALIDPARAMERR</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">权限要求:用户权限。如果 hContainer 对应的容器内置的签名私钥与 idAlg 不匹配，应返回错误码 SAR_INVALIDPARAMERR</td></tr></tbody></table>
+</div><div id="_eef1568e-4c80-f08d-6bcf-1e04b6f3961a"><h2 id="_87e14dcc-4e53-3670-e7a9-040237443a1a"><a class="anchor" href="#_eef1568e-4c80-f08d-6bcf-1e04b6f3961a"></a><a class="header" href="#_eef1568e-4c80-f08d-6bcf-1e04b6f3961a">9.2　验证数字签名</a></h2>
+
+<p id="_bb647e6b-aadc-3a58-cb14-e9d0134821ca">验证数字签名接口定义如表 2 所示。</p>
+
+<table id="_b2239fd8-c5d0-7e34-96f3-592f40ab2975" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 2　数字签名验签接口</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">原型</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">int SAF_VerifySignedData(unsigned char * pucSignedData, unsigned long ulSignedDataLen, BOOL * pbIsInteractive)</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">int SAF_VerifySignedData(unsigned char * pucSignedData, unsigned long ulSignedDataLen, BOOL * pbIsInteractive)</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能描述</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">基于 pucSignedData 中的含签名数据（包括待签名数据、签名算法标识和签名公钥/数字证书）验证数字签名，并判断数字签名是否为人工确权型数字签名生成</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">基于 pucSignedData 中的含签名数据（包括待签名数据、签名算法标识和签名公钥/数字证书）验证数字签名，并判断数字签名是否为人工确权型数字签名生成</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">pucSignedData</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[IN] 含签名数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ulSignedDataLen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[IN] 含签名数据的长度</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">参数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">pbIsInteractive</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[OUT] 存放“数字签名是否具备交互特征”判断值的标志位指针。TRUE 表示数字签名具备交互特征，FALSE 表示数字签名不具备交互特征。该标志位仅在验签通过的情况下有效</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">返回值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SAR_OK:成功。其他:错误码</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SAR_OK:成功。其他:错误码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">备注</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">权限要求:用户权限。如果 hContainer 对应的容器内置的签名私钥与 idAlg 不匹配，应返回错误码 SAR_INVALIDPARAMERR。基于人工确权型数字签名的应用应判断验签通过的数字签名是否为人工确权型数字签名生成以及是否与预期相符</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">权限要求:用户权限。如果 hContainer 对应的容器内置的签名私钥与 idAlg 不匹配，应返回错误码 SAR_INVALIDPARAMERR。基于人工确权型数字签名的应用应判断验签通过的数字签名是否为人工确权型数字签名生成以及是否与预期相符</td></tr></tbody></table>
+</div><div id="_a4405de8-1fb8-9c8d-e2ca-7fd4fbd1dedb"><h2 id="_789caf62-7e6b-06c8-6b20-2bda73c3063b"><a class="anchor" href="#_a4405de8-1fb8-9c8d-e2ca-7fd4fbd1dedb"></a><a class="header" href="#_a4405de8-1fb8-9c8d-e2ca-7fd4fbd1dedb">9.3　其他密码应用接口</a></h2>
+
+<p id="_94016d1a-08a1-7c8f-1d10-31eaae373067">其他密码应用接口应符合 GB/T 35291—2017 的要求。</p>
+</div></div><div id="_a6fefde4-1259-d8d1-0b46-07af4097acdf"><h1 id="_f44589a2-7c72-1fbb-5ff3-0cb3fc9bc15b"><a class="anchor" href="#_a6fefde4-1259-d8d1-0b46-07af4097acdf"></a><a class="header" href="#_a6fefde4-1259-d8d1-0b46-07af4097acdf">10　使用专用签名密钥对的人工确权型数字签名</a></h1><div id="_ec44e1fa-2dcf-e88d-920f-bb0fda0634ce"><h2 id="_bbd61fe6-df90-6ec6-a1af-c9d819e60388"><a class="anchor" href="#_ec44e1fa-2dcf-e88d-920f-bb0fda0634ce"></a><a class="header" href="#_ec44e1fa-2dcf-e88d-920f-bb0fda0634ce">10.1　概述</a></h2>
+
+<p id="_ac6f2f77-6410-56e1-f087-e4a339611c5e">使用专用签名密钥对的人工确权型数字签名以签名公钥作为交互特征。使用至少两对签名密钥对，其中一对为专用签名密钥对，用于人工确权型数字签名；其他的签名密钥对用于一般数字签名。进入人工确权型数字签名生成阶段时，使用专用签名密钥对生成数字签名；按一般数字签名处理时，使用其他的签名密钥对生成数字签名。相应地，如果待验证的含签名数据使用专用签名密钥对的公钥验证通过，则含签名数据中的数字签名是由人工确权型数字签名生成的；如果待验证的含签名数据使用其他签名密钥对的公钥验证通过，则含签名数据中的数字签名是由一般数字签名生成的。</p>
+
+<p id="_4e0ef32b-4223-244d-4d62-548505a31e29">使用专用签名密钥对的人工确权型数字签名方案见附录 C。</p>
+</div><div id="_62b368a1-1aef-8535-6710-49265cfd0e94"><h2 id="_a7c46dc1-3a75-6c6e-5389-91f1c7420ff5"><a class="anchor" href="#_62b368a1-1aef-8535-6710-49265cfd0e94"></a><a class="header" href="#_62b368a1-1aef-8535-6710-49265cfd0e94">10.2　人工确权型数字签名应用流程</a></h2>
+
+<div id="_a1e6ea55-1506-6c9e-171e-23186eea2187"><h3><a class="anchor" href="#_a1e6ea55-1506-6c9e-171e-23186eea2187"></a><a class="header" href="#_a1e6ea55-1506-6c9e-171e-23186eea2187">10.2.1　生成数字签名</a></h3>
+
+<p id="_8d223f7c-9e30-2479-6557-23786fb3393b">生成数字签名流程如下：</p>
+
+<p id="_8f9b23d9-b75c-3f41-f927-cfdd9dcfde4a">a) 签名者将待签名数据发给人工确权型数字签名设备，并指定所使用的容器。人工确权型数字签名设备检查除不涉及待签名数据的触发条件是否满足，如果是，继续；否则返回错误代码（见附录 C）。</p>
+
+<p id="_1cfb7fe7-210f-20c2-3078-a1424ae0a48c">b) 人工确权型数字签名设备检查待签名数据是否具备触发特征。如果是，转到 c)；否则按照一般数字签名处理，转到 e)。</p>
+
+<p id="_0612ec6b-4aac-cc41-06a1-78f82cb67ecf">c) 人工确权型数字签名设备检查容器中的签名密钥对是否用于人工确权型数字签名。如果是，转到 d)；否则返回错误代码。</p>
+
+<p id="_d293a008-08db-0634-0360-2d1d04d6c80f">d) 人工确权型数字签名设备与签名者交互（例如等待签名者确认）。在预定的超时时间内，当签名者给出确认信号（例如按下人工确权型数字签名设备的确认键）时，使用容器中的签名密钥对生成数字签名；否则（例如签名者在预定的超时时间内给出的不是确认信号或未在预定的超时时间内给出信号），返回错误代码。</p>
+
+<p id="_8a0eb994-ce99-2408-9f83-6f5d853ac373">e) 人工确权型数字签名设备检查容器中的签名密钥对是否用于人工确权型数字签名。如果是，返回错误代码；否则，使用容器中的签名密钥对生成数字签名。</p>
+</div>
+
+<div id="_69917efb-05f2-9a4d-9654-22376f4b2d01"><h3><a class="anchor" href="#_69917efb-05f2-9a4d-9654-22376f4b2d01"></a><a class="header" href="#_69917efb-05f2-9a4d-9654-22376f4b2d01">10.2.2　验证数字签名</a></h3>
+
+<p id="_a869553b-a08b-1d14-2128-9b8d7206a5f5">待验证的含签名数据应符合 5.3 的要求。</p>
+
+<p id="_708e9ae0-b8ce-59f6-c751-e198c871ab97">验证数字签名流程如下：</p>
+
+<p id="_97f48da1-ac17-f2ba-cdc0-33928dbc22e3">a) 验证含签名数据中的待签名数据、签名公钥和数字签名。如果验证不通过，结束；否则，进行 b)。</p>
+
+<p id="_d3663a96-fb02-4a06-42cf-90bbbba8ba1a">b) 检查含签名数据中的待签名数据是否具备触发特征。如果是，进行 c)；否则，进行 d)。</p>
+
+<p id="_f89d5c79-90e3-3981-8cbf-de48796db0fe">c) 检查含签名数据中的签名公钥是否用于人工确权型数字签名（例如检查含签名数据中的证书链是否包含专设子 CA 的数字证书，见附录 C）。如果是，验证通过；否则，验证不通过。</p>
+
+<p id="_e52d4cbf-29fa-ef53-142e-0e88d34bded1">d) 检查含签名数据中的签名公钥是否用于一般数字签名。如果是，验证通过；否则，验证不通过。</p>
+</div>
+</div><div id="_a161aa75-ece6-e5ab-ef25-e1822c4d4062"><h2 id="_6f8e96af-fb87-8aa6-1cdf-90d30c83e644"><a class="anchor" href="#_a161aa75-ece6-e5ab-ef25-e1822c4d4062"></a><a class="header" href="#_a161aa75-ece6-e5ab-ef25-e1822c4d4062">10.3　密钥注册</a></h2>
+
+<div id="_053aff97-fd03-4bc2-64a8-551fec0f4746"><h3><a class="anchor" href="#_053aff97-fd03-4bc2-64a8-551fec0f4746"></a><a class="header" href="#_053aff97-fd03-4bc2-64a8-551fec0f4746">10.3.1　概述</a></h3>
+
+<p id="_0daa57d8-8336-204f-e7ec-271b9a71c978">密钥注册是签名者公示人工确权型数字签名专用公钥的过程。签名者对包含人工确权型数字签名专用公钥的密钥注册消息进行一般数字签名，提交给注册方进行公示；验证方基于注册方公示的信息确定含签名数据中的公钥与签名者的对应关系。</p>
+</div>
+
+<div id="_0f6be2d9-29d5-e6f5-4ca7-3eda21556fa8"><h3><a class="anchor" href="#_0f6be2d9-29d5-e6f5-4ca7-3eda21556fa8"></a><a class="header" href="#_0f6be2d9-29d5-e6f5-4ca7-3eda21556fa8">10.3.2　基于数字证书的密钥注册</a></h3>
+
+<p id="_8546a952-c736-8c9f-fd32-ebe449604dcf">签名者使用人工确权型数字签名设备为人工确权型数字签名专用密钥对申请数字证书，完成密钥注册。验证方基于数字证书确定签名者与人工确权型数字签名专用公钥的对应关系。申请数字证书的流程应符合 GB/T 25056—2018 中第 12 章的要求。</p>
+
+<p id="_188611bb-5ea1-83c3-d892-a8e8932b28d9">注册流程如下：</p>
+
+<p id="_73098645-033e-df43-d680-acacc29faeb1">a) 签名者生成申请注册消息，使用一般数字签名密钥对申请注册消息签名，发送给注册方。申请注册消息应符合 GM/T 0014—2012 中 B.4 规定的证书申请消息格式，SubjectPublicKeyInfo 字段包含人工确权型数字签名专用密钥对公钥，extraCerts 字段包含对注册消息签名所用签名密钥对的数字证书。</p>
+
+<p id="_f27f391f-3b25-da53-40f8-f148c67049bb">b) 注册方使用申请注册消息中的数字证书验证申请注册消息中的数字签名的有效性，并验证申请注册消息中的数字证书的有效性。如果验证通过，注册方为申请注册消息中 SubjectPublicKeyInfo 字段中的公钥签发签名数字证书，并保存包含对注册消息签名所用签名密钥对的数字证书，生成注册记录；否则，驳回注册。</p>
+
+<p id="_7c25450b-0b94-27e5-17b1-03eccd799c18">数字证书的格式应符合 GB/T 20518—2018 中 5.2 的要求。</p>
+</div>
+
+<div id="_62f09e20-2462-c6ac-f698-e5075b1e5b09"><h3><a class="anchor" href="#_62f09e20-2462-c6ac-f698-e5075b1e5b09"></a><a class="header" href="#_62f09e20-2462-c6ac-f698-e5075b1e5b09">10.3.3　基于公钥的密钥注册</a></h3>
+
+<p id="_fc928afd-eb14-397f-9b4a-bbede75dd151">签名者使用人工确权型数字签名设备生成包含人工确权型数字签名专用公钥的密钥标识，对包含密钥标识的申请注册消息进行一般数字签名，申请注册消息中包含一般数字签名所用签名密钥对的数字证书。验证方通过数字证书确定人工确权型数字签名专用公钥与签名者的对应关系。</p>
+
+<p id="_e60c01a2-773c-5b6e-d39b-34c278ba5b9f">密钥标识包含的信息包括但不限于：</p>
+
+<p id="_147d08e0-b5b4-0937-707d-9fda2ec1db45">——专用签名密钥对的公钥；</p>
+
+<p id="_98c27901-488e-54a0-c8d4-7dbfbb714e6f">——专用签名密钥对适用的算法标识；</p>
+
+<p id="_1b469db8-2efb-77ca-cd86-2e24cba3639a">——专用签名密钥对所在的容器 ID 以及应用 ID。</p>
+
+<p id="_879a8a81-adb5-44a6-176e-dc0887276bb4">密钥标识不得包含人工确权型数字签名密钥对私钥。</p>
+
+<p id="_3c5b4f9f-a433-8b2b-9b28-83f93b3bef74">注册流程如下：</p>
+
+<p id="_2d194239-bd15-19d9-a049-3edbf333807c">a) 签名者生成包含密钥标识的申请注册消息，申请注册消息进行一般数字签名，发送给注册方。申请注册消息中包含一般数字签名所使用的签名密钥对的数字证书。</p>
+
+<p id="_18c1eb43-a89c-b273-62a8-cec6d40fc837">b) 注册方使用申请注册消息中的数字证书验证申请注册消息的完整性，并验证数字证书的有效性。如果验证通过，注册方保存申请注册消息中的密钥标识和数字证书，生成注册记录；否则，驳回注册。</p>
+</div>
+</div><div id="_1001fed9-a0f6-abda-0f88-92ce7588ee14"><h2 id="_eaaf57e7-11d6-92ad-9693-dd1a29e39df7"><a class="anchor" href="#_1001fed9-a0f6-abda-0f88-92ce7588ee14"></a><a class="header" href="#_1001fed9-a0f6-abda-0f88-92ce7588ee14">10.4　人工确权型数字签名设备</a></h2>
+
+<div id="_81b38a80-b9f3-58a2-e35d-d5a017cc5891"><h3><a class="anchor" href="#_81b38a80-b9f3-58a2-e35d-d5a017cc5891"></a><a class="header" href="#_81b38a80-b9f3-58a2-e35d-d5a017cc5891">10.4.1　逻辑结构</a></h3>
+
+<p id="_a160eee6-9c79-0f4c-96ba-16b61e096f72">人工确权型数字签名设备应至少包含 2 个容器（如图 1 所示），其中一个用于存储专用签名密钥对。存储专用签名密钥对的容器不得包含其他密钥。可使用约定的容器标识（例如容器 ID 或容器名称）作为专用签名密钥对的标识。</p>
+
+<p id="_d79173ed-94f0-c495-3b8a-4231e006f026">[FIGURE] 图 1 使用专用签名密钥对的人工确权型数字签名设备逻辑结构</p>
+</div>
+
+<div id="_a7ca26fd-524d-dc4f-86ba-c30349eea579"><h3><a class="anchor" href="#_a7ca26fd-524d-dc4f-86ba-c30349eea579"></a><a class="header" href="#_a7ca26fd-524d-dc4f-86ba-c30349eea579">10.4.2　生成专用签名密钥对命令</a></h3>
+
+<p id="_0879288c-5e6d-69de-b244-d94b0469db5a">该命令用于生成专用签名密钥对。如表 3 所示。</p>
+
+<table id="_aa14ea37-bd8f-c10d-6bc2-0f2076cbe780" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 3　生成专用签名密钥对命令</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">字段</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">长度</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">值</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">备注</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CLA</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 字节</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×80</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">INS</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 字节</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0xC6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">P1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 字节</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x00</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">P2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 字节</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x00</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Lc</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 字节</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Data 字段长度</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Data</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Lc</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">应用 ID（2 字节）+容器 ID（2 字节）+算法标识（4 字节）+参数（可选）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">算法标识应符合 GB/T 33560 的要求</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Le</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">1 字节</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0x00</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td></tr></tbody></table>
+
+<p id="_0e3ae054-ddf6-141b-2a54-73d3fcd9677f">响应为公钥数据。RSA 算法的情况下，响应数据应符合 GM/T 0017—2012 中 9.6.4.5 的要求。SM2 算法的情况下，响应数据应符合 GM/T 0017—2012 中 9.6.12.5 的要求。</p>
+</div>
+
+<div id="_db10bc6b-8ba0-3f50-ec6d-ee3057e78781"><h3><a class="anchor" href="#_db10bc6b-8ba0-3f50-ec6d-ee3057e78781"></a><a class="header" href="#_db10bc6b-8ba0-3f50-ec6d-ee3057e78781">10.4.3　其他密码应用命令</a></h3>
+
+<p id="_e51278b0-a20a-ae8e-40fd-6b758e587bd3">其他密码应用命令应符合 GM/T 0017—2012 的要求。</p>
+</div>
+</div></div><div id="_dfad7d84-501c-e362-9ef3-c7f51f1646c9"><h1 id="_8e4acb99-f2b0-8982-7e6e-f161d135c188"><a class="anchor" href="#_dfad7d84-501c-e362-9ef3-c7f51f1646c9"></a><a class="header" href="#_dfad7d84-501c-e362-9ef3-c7f51f1646c9">11　附录A（资料性） 典型的人工确权型数字签名应用</a></h1><div id="_72a3ca55-a933-e249-0063-dde3c3197b0c"><h2 id="_38f60abe-be3a-cb22-250f-7914e139ab86"><a class="anchor" href="#_72a3ca55-a933-e249-0063-dde3c3197b0c"></a><a class="header" href="#_72a3ca55-a933-e249-0063-dde3c3197b0c">11.1　A.1 人工确权型数字签名的典型应用场景</a></h2>
+
+<div id="_d2c50193-2e86-ed54-a0d1-81bd1b6645c3"><h3><a class="anchor" href="#_d2c50193-2e86-ed54-a0d1-81bd1b6645c3"></a><a class="header" href="#_d2c50193-2e86-ed54-a0d1-81bd1b6645c3">11.1.1　A.1.1 网上银行</a></h3>
+
+<p id="_8a17b9c6-61dd-c9de-8520-5ebdff0479ca">根据金融行业标准 JR/T 0068—2012 的定义，网上银行系统是商业银行等金融机构通过互联网、移动通信网络、其他开放性公众网络或专用网络基础设施向其客户提供各种金融服务的服务信息系统。网上银行系统将传统的银行业务同互联网等资源和技术进行融合，将传统的柜台通过互联网、移动通信网络、其他开放性公众网络或专用网络向客户进行延伸，是商业银行等金融机构在网络经济的环境下，开拓新业务、方便客户操作、改善服务质量、推动生产关系变革等的重要举措，提高了商业银行等金融机构的社会效益和经济效益。网上银行系统主要由客户端、增强安全机制、通信网络和服务器端组成，并通过不同类型的通信网络连接到外部系统，开展各类业务。该标准所指网上银行系统，不仅包括传统方式的网上银行系统，还包括通过手机、平板电脑、智能电视等方式访问网上银行系统。</p>
+
+<p id="_8406a05d-5496-d48c-b62f-8f9d2e5df323">JR/T 0068—2012 中，涉及人工确权型数字签名的要求包括：</p>
+
+<p id="_8da11ef2-d635-e336-1edb-cba718f2684a">——资金类交易中，应具有防范客户端数据被篡改的机制，应由客户确认资金类交易关键数据（至少包含转入账号和交易金额），并采取有效确认方式以保证待确认的信息不被篡改，例如，通过发送包含确认信息的短信验证码，在 USB Key（即智能密码钥匙）内完成确认等（见 JR/T 0068—2012 中 6.3.2.2）。</p>
+
+<p id="_ac68a7c6-e885-5552-41c4-5212c2bcffc9">——USB Key 应能够防远程劫持，具有屏幕显示或语音提示以及按键确认等确认功能，可对交易指令完整性进行校验，对交易指令合法性进行鉴别，对关键交易数据进行输入、确认和保护（见 JR/T 0068—2012 中 6.1.2.1）。</p>
+
+<p id="_d8d50ee2-2cd7-73b1-1fc9-54a3cff2bbc8">——USB Key 应能够自动识别待签名数据的格式，识别后在屏幕上显示或语音提示交易数据，保证屏幕显示或语音提示的内容与 USB Key 签名的数据一致（见 JR/T 0068—2012 中 6.1.2.1）。</p>
+
+<p id="_a1a8fd90-e7aa-0467-a8ad-b76e823fa83d">——应采取有效措施防止签名数据在客户最终确认前被替换（见 JR/T 0068—2012 中 6.1.2.1）。</p>
+
+<p id="_9f42a03c-980b-cdd3-3b3b-61768b5c41b1">——未经按键确认，USB Key 不得签名和输出，在等待一段时间后，可自动清除数据，并复位状态（见 JR/T 0068—2012 中 6.1.2.1）。</p>
+
+<p id="_3e611774-831f-c97d-49b6-1308d8f9575d">随着 JR/T 0068—2012 的发布实施，人工确权型数字签名形式之一的复核型数字签名在网上银行系统中得到普及应用。</p>
+</div>
+
+<div id="_bfbab0eb-60bd-ffdd-8868-130d7ec0dbf9"><h3><a class="anchor" href="#_bfbab0eb-60bd-ffdd-8868-130d7ec0dbf9"></a><a class="header" href="#_bfbab0eb-60bd-ffdd-8868-130d7ec0dbf9">11.1.2　A.1.2 互联网服务登录</a></h3>
+
+<p id="_768ee911-afad-0b3b-c603-63c074b4725a">WebAuthn（Web Authentication 的简写）是由国际标准化组织 W3C 于 2019 年 3 月正式发布的一项规范。WebAuthn 定义了一套 JavaScript API，支持互联网服务使用 FIDO（Fast IDentity Online，线上快速身份验证）联盟所定义的基于数字签名的身份鉴别协议。目前，WebAuthn 已经得到了 Google Chrome、Mozilla Firefox、Microsoft Edge 以及 Apple Safari 等浏览器的支持。FIDO 联盟成立于 2012 年，致力于安全强度更高、使用更方便且更易于部署的身份鉴别协议（simpler stronger authentication）。在 FIDO 联盟发起的 FIDO2 项目中，基于 CTAP（Client to Authenticator Protocol，客户端到鉴别器协议）规范将 FIDO 规范中的鉴别器（authenticator）与 WebAuthn API 对接，从而实现了 FIDO 与 WebAuthn 的互通。目前，FIDO2 已经受到了 Windows 10 以及 Android 7.0 以上操作系统的支持。</p>
+
+<p id="_a93f3858-5abc-7446-d4e1-662d79643948">FIDO 协议包括注册和登录两个阶段。在注册阶段，进行以下操作：</p>
+
+<p id="_c5e80be4-0ce9-0682-561a-67a51163c361">——系统提示用户选择符合互联网服务策略的可用的 FIDO 鉴别器（用于生成密钥对和计算数字签名的密码模块）。</p>
+
+<p id="_71216360-99b6-718b-1c8e-73fc06c56e17">——用户使用指纹传感器、第二因子设备上的按钮、安全输入的 PIN 或其他方法解锁 FIDO 鉴别器。</p>
+
+<p id="_7225b60c-7eab-875d-3632-49f35d0846c0">——用户设备（内置鉴别器的设备）创建一对针对用户设备、互联网服务和用户账户的独有的全新公/私钥对。</p>
+
+<p id="_420aa2fa-1924-e3a4-1536-18466164e9f2">——系统将公钥发送给互联网服务，并将其与用户的账户关联。私钥和本地身份鉴别方法相关信息（例如生物特征识别数据）不会离开用户设备。</p>
+
+<p id="_a0fb1e22-300f-fc47-63a1-886fd5441196">在登录阶段，进行以下操作：</p>
+
+<p id="_1cf5c0e4-17ac-cfdc-5e29-8f7f15b3326e">——互联网服务要求用户使用之前注册过的并与服务策略相符的设备登录；</p>
+
+<p id="_d99c47e2-a9de-f812-b73d-aca3d4bb09cc">——用户使用与注册时相同的方法解锁 FIDO 鉴别器；</p>
+
+<p id="_af6fd148-09b1-cf85-97ed-22ff64a210e4">——设备使用由服务器提供的用户的账户标识来选择正确的密钥并对服务器发出的挑战生成数字签名；</p>
+
+<p id="_8833a3b6-6ec7-ed8a-eb0f-9bf7769ae0b8">——设备将挑战值连带数字签名发送回服务器，由其使用存储的公钥进行验证，然后即可允许用户登录。</p>
+
+<p id="_5a710b6e-3d15-d688-d7ad-b8edf5d0f70f">在 FIDO 协议中，生成数字签名前，用户使用设备上的按钮解锁。因此 FIDO 协议中生成数字签名的过程属于人工确权型数字签名。</p>
+</div>
+</div><div id="_ddd1b52a-aa98-f1ea-695a-1ce07d969fd8"><h2 id="_4023c254-9f6c-01e2-c7f4-7f281a563604"><a class="anchor" href="#_ddd1b52a-aa98-f1ea-695a-1ce07d969fd8"></a><a class="header" href="#_ddd1b52a-aa98-f1ea-695a-1ce07d969fd8">11.2　A.2 典型的人工确权型数字签名设备</a></h2>
+
+<div id="_97be38b8-dc7c-83a8-8661-5b5336892806"><h3><a class="anchor" href="#_97be38b8-dc7c-83a8-8661-5b5336892806"></a><a class="header" href="#_97be38b8-dc7c-83a8-8661-5b5336892806">11.2.1　A.2.1 可视按键型智能密码钥匙</a></h3>
+
+<p id="_a5af7d06-a131-bcf7-6bee-3e0a6474cf80">可视按键型智能密码钥匙在智能密码钥匙的基础上增设显示屏和按键。应用于网上银行的可视按键型智能密码钥匙通常包括确定、取消、上翻和下翻四个按键，内置交易报文解析引擎，能够解析交易报文，提取并显示账号、户名等交易要素，等候用户复核确认。用户复核完毕按键确认之后，再生成数字签名。除了 USB 接口之外，可视按键型智能密码钥匙还可支持蓝牙等接口。外观样式如图 A.1 所示。</p>
+
+<p id="_9c73bd0f-cdcc-ba64-633c-9a8010c27479">[FIGURE] 图 A.1 可视按键型智能密码钥匙示意图</p>
+</div>
+
+<div id="_86752df0-1ac5-6992-afcd-1cf2ccd73520"><h3><a class="anchor" href="#_86752df0-1ac5-6992-afcd-1cf2ccd73520"></a><a class="header" href="#_86752df0-1ac5-6992-afcd-1cf2ccd73520">11.2.2　A.2.2 集成外设 IC 卡</a></h3>
+
+<p id="_ae024136-26f7-5cf2-ef5b-a05d89eb45ac">集成外设 IC 卡是将若干类型的设备（包括但不限于电池、显示屏、传感器、按键/键盘等）集成于 IC 卡形成的新型 IC 卡。ISO/IEC 18328-2 规定了集成外设 IC 卡的通用物理特性及测试方法。由于集成了可与使用者交互的设备，集成外设 IC 卡无需依赖读卡机具就能够独立与使用者进行交互，可作为人工确权型数字签名设备使用。目前较为成熟的集成外设 IC 卡包括集成电池、显示屏和按键的可视卡（如图 A.2 所示）以及集成指纹传感器的指纹卡（如图 A.3 所示）等。</p>
+
+<p id="_f697ef7b-3a08-8511-2b38-84a8ce5da1cb">[FIGURE] 图 A.2 可视卡示意图</p>
+
+<p id="_f5a3be97-9139-d8f9-3249-0b76db481c25">[FIGURE] 图 A.3 指纹卡示意图</p>
+</div>
+</div></div><div id="_34483cf5-df89-d90c-c224-dff8d3114ba9"><h1 id="_fa4bb95b-7cdb-a300-1141-68b62943d190"><a class="anchor" href="#_34483cf5-df89-d90c-c224-dff8d3114ba9"></a><a class="header" href="#_34483cf5-df89-d90c-c224-dff8d3114ba9">12　附录B（资料性） 人工确权型数字签名方案设计指南</a></h1><div id="_cefec564-f77c-0fa8-5b75-7095b2e49efe"><h2 id="_2105ebbe-b220-00d3-486b-6104ef268f70"><a class="anchor" href="#_cefec564-f77c-0fa8-5b75-7095b2e49efe"></a><a class="header" href="#_cefec564-f77c-0fa8-5b75-7095b2e49efe">12.1　B.1 概述</a></h2>
+
+<p id="_7b2b05aa-72a4-75b7-168d-2bf80f976e69">人工确权型数字签名特有的安全威胁称作“骗签”，即 5.4 中的“一般数字签名生成的数字签名被误认为人工确权型数字签名生成的数字签名”以及“人工确权型数字签名生成的数字签名被误认为一般数字签名生成的数字签名”。为了尽量降低骗签风险，人工确权型数字签名方案的设计和实现应关注以下要点：</p>
+
+<p id="_c570def1-ff19-835a-6b65-5d15b3f75118">——设计逻辑完备的报文格式规则定义（例如 B.2）并实现，避免出现二义性或者逻辑漏洞，防止在判断是否触发人工确权型数字签名时出现误判；</p>
+
+<p id="_a08b4f87-b64f-38e4-7f2f-92533b453936">——人工确权型数字签名和一般数字签名应具备区别特征（例如第 7 章使用专用签名密钥对的人工确权型数字签名方案），即使在判断是否触发人工确权型数字签名时出现误判，在验证签名阶段也能够准确无误地判断出数字签名是否经人工确权型数字签名生成，进一步降低安全风险。</p>
+</div><div id="_21bf7d78-0cb4-469a-23ff-b889def29b09"><h2 id="_425564e8-e5e5-3ed4-c8b6-d505ee02b2c5"><a class="anchor" href="#_21bf7d78-0cb4-469a-23ff-b889def29b09"></a><a class="header" href="#_21bf7d78-0cb4-469a-23ff-b889def29b09">12.2　B.2 人工确权型数字签名报文格式规则示例</a></h2>
+
+<div id="_f3e78f25-5ca9-7bc0-fe27-b2f6744f8a11"><h3><a class="anchor" href="#_f3e78f25-5ca9-7bc0-fe27-b2f6744f8a11"></a><a class="header" href="#_f3e78f25-5ca9-7bc0-fe27-b2f6744f8a11">12.2.1　B.2.1 概述</a></h3>
+
+<p id="_5da3e841-c0af-eef0-ad04-259cbebf7730">本报文格式规则适用于网上银行系统的交易类业务。报文基于 XML 格式，采用 UTF-8 编码。XML 元素标签采用单英文字母大写形式，元素属性采用单英文字母小写形式。交易报文中不包括换行、空格缩进。</p>
+
+<p id="_796d14b3-7770-6c12-db7f-8aeb07e1b80f">触发特征可描述为：</p>
+
+<p id="_44dbc87a-b1c4-ef8e-7b5c-db11249a36b3">——XML 格式；</p>
+
+<p id="_9d7460f6-da62-4b25-1293-7ef0e944a33e">——根元素为〈R〉，包含最多一个子元素〈S〉或至少一个子元素〈E〉；</p>
+
+<p id="_4f2490b8-6770-fb53-d619-6bbce8cda96d">——元素〈S〉或〈E〉中包含至少一个子元素〈V〉；</p>
+
+<p id="_bfcfef86-020c-4471-ef3f-d9825679231c">——元素〈V〉中包含最多一个子元素〈D〉，或元素〈V〉中包含至少一个子元素〈T〉。</p>
+</div>
+
+<div id="_232c8d19-0879-3a2c-76ff-ba815d07d169"><h3><a class="anchor" href="#_232c8d19-0879-3a2c-76ff-ba815d07d169"></a><a class="header" href="#_232c8d19-0879-3a2c-76ff-ba815d07d169">12.2.2　B.2.2 交易报文元素</a></h3>
+
+<p id="_beb02c89-03e2-25be-5e3a-e0f95c2a18d0">交易报文元素包括：</p>
+
+<p id="_20dbee36-f912-c6c0-3cc9-adb02897ff92">——〈R〉：根元素。交易报文中有且仅有一个。可以有语言标识属性 xml:lang。</p>
+
+<p id="_3411ad37-5289-e59f-865c-274a2bec37bb">——〈S〉：〈R〉的子元素，标识批量签名的交易信息总计部分。交易报文中最多有一个。如果〈S〉元素存在，则应位于所有〈E〉元素之前，并且〈S〉后的〈E〉元素只参与签名，不参与显示。</p>
+
+<p id="_f1ebacfd-fb4f-5d27-6a4d-2c029ac0b974">——〈E〉：〈R〉的子元素，标识一笔交易。交易报文中有一个或多个。如果没有〈S〉元素，则所有〈E〉元素都参与显示。</p>
+
+<p id="_9c1f8f87-f49a-daf7-9c0d-39b78b6f3157">——〈V〉：〈S〉和〈E〉的子元素，标识交易中显示的一个条目。交易报文中有任意个，其中〈S〉中至少有一个。可以有键值属性 k 和类别属性 t。</p>
+
+<p id="_acc0bd92-e654-cf85-02e7-a6a9df05e1f9">——〈I〉：〈S〉和〈E〉的子元素，标识交易中不参与显示的一个条目。交易报文中有任意个。可以有键值属性 k。</p>
+
+<p id="_3062b09b-9ddc-eb13-fe0c-5551f4a5c0bb">——〈D〉：〈V〉和〈I〉的子元素，标识条目中数据。〈V〉中最多有一个，〈I〉中有一个。</p>
+
+<p id="_04680bd6-ca0c-bede-4a0d-4e412ba5e214">——〈T〉：〈V〉的子元素，标识条目中显示的文本片段，交易报文中有任意个。</p>
+</div>
+
+<div id="_74590021-8153-1f8c-fdff-16c7260ddb62"><h3><a class="anchor" href="#_74590021-8153-1f8c-fdff-16c7260ddb62"></a><a class="header" href="#_74590021-8153-1f8c-fdff-16c7260ddb62">12.2.3　B.2.3 交易报文元素属性</a></h3>
+
+<p id="_5e122d87-b824-b953-d57f-56f1e5c2fb60">交易报文元素的基本键值属性列表如表 B.1 所示：</p>
+
+<table id="_01cc22c5-67e0-3dae-2804-1c64a450cf85" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4　表 B.1　基本键值属性列表</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">属性名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">属性标识</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交易序号</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">transId</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">付款账号</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">outAccountId</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">收款账号</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">inAccountId</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交易金额</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">amount</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">付款日期</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">payDate</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交易笔数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">count</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">交易总金额</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">sum</td></tr></tbody></table>
+
+<p id="_be772c36-ee03-0302-b86f-dc60431a66b3">交易报文元素的属性包括：</p>
+
+<p id="_bbb5f762-3a0c-00ff-56b5-653ab4ce9674">——xml:lang：说明 xml 文本的自然语言属性，用于提示显示的语言，仅在根元素有效。需要符合 xml 和 RFC1766 规范，例如：en、en-US、zh-CN，缺省为 zh。</p>
+
+<p id="_5239c8e0-0067-84bb-e006-f6c8138b3f3c">——k：〈V〉和〈I〉的属性，标识条目的键值，在〈E〉中应唯一。</p>
+
+<p id="_4b791515-e8fb-c625-12fa-81318b20b67d">——t：〈V〉和〈I〉的属性，标识条目中数据的类型，用于提示显示数据的方式。t 的有效值如下，缺省为 s。</p>
+
+<p id="_473bed8f-0c6c-0861-0640-723a2a3e7c64">——s：字符串类型，内容可能已经根据语言做本地化处理。</p>
+
+<p id="_a716a10c-3c55-502e-6b62-b2d941cae1a0">——d：十进制数值类型，内容可能已经根据语言做本地化处理，例如金额在中文、英文下显示为 1,234,567.56，在德文下显示为 1.234.567,56。可有“+”、“-”号。</p>
+
+<p id="_122b5159-133e-cf08-4d3d-acc54a3a3128">——t：日期、时间类型，内容可能已经根据语言做本地化处理，内容可以只有日期、只有时间或两者都有。日期格式为年月日顺序，时间格式为 24 小时制，毫秒可选。如：2010-09-18、2010/09/18 00:00:00、2010/09/18 21:30:45.500、14:30:15、23:59:59.999。</p>
+
+<p id="_697b5f74-e39f-9bbb-0a5d-b26fe36a4369">——b：布尔类型，值为大小写不敏感的“true”“false”或者“1”（对应“true”）、“0”（对应“false”）。</p>
+</div>
+
+<div id="_5b6ddf6d-bd54-1153-7ea2-face4fc201c6"><h3><a class="anchor" href="#_5b6ddf6d-bd54-1153-7ea2-face4fc201c6"></a><a class="header" href="#_5b6ddf6d-bd54-1153-7ea2-face4fc201c6">12.2.4　B.2.4 报文样例</a></h3>
+
+<p id="_2af7d83b-3bec-63a1-381e-b38ace7f9f3f">无总计报文样例：</p>
+
+<figure id="_2cf9af5e-c835-7462-c652-92b968390c92" class="sourcecode" spellcheck="false" translation="no"><pre>〈? xml version = "1.0" encoding = "UTF-8"?〉〈R xml:lang = "zh"〉〈E〉〈I k = "transId"〉〈D〉111111〈/D〉〈/I〉〈V k = "outAccountId"〉〈T〉付款账号：〈/T〉〈D〉1234567890123456〈/D〉〈/V〉〈V k = "amount" t = "d"〉〈T〉付款金额：〈/T〉〈D〉1234.23〈/D〉〈T〉元〈/T〉〈/V〉〈V k = "payDate" t = "t"〉〈T〉付款日期：〈/T〉〈D〉2014-10-21〈/D〉〈/V〉〈V k = "inAccountId"〉〈T〉收款账号：〈/T〉〈D〉100000067782〈/D〉〈/V〉〈/E〉〈/R〉</pre><figcaption class="SourceTitle">图1</figcaption></figure>
+
+
+<p id="_5a855b84-4d3c-7f76-a5ef-5f0675f0173f">上述报文对应的显示内容如下所示：</p>
+
+<p id="_b683fae0-e14f-7f65-a960-ee66258fd78a">付款账号：1234567890123456</p>
+
+<p id="_52813117-85eb-19e4-d760-49fb33d42cab">付款金额：1234.23 元</p>
+
+<p id="_d45354da-7c8b-abe6-57bf-9b2e4a6bac15">付款日期：2014-10-21</p>
+
+<p id="_d91f3833-f155-287e-9f34-9f4c2ca77cb5">收款账号：100000067782</p>
+
+<p id="_6dd5a7e4-9787-abed-6d66-03dda7fb570f">有总计报文样例：</p>
+
+<figure id="_23f652f6-a399-95a2-c797-2b427cdd5f14" class="sourcecode" spellcheck="false" translation="no"><pre>〈? xml version="1.0" encoding="UTF-8"?〉〈R xml:lang="zh"〉〈S〉〈V k="count" t="d"〉〈T〉交易笔数：〈/T〉〈D〉2〈/D〉〈/V〉〈V k="sum" t="d"〉〈T〉总金额：〈/T〉〈D〉3000〈/D〉〈T〉元〈/T〉〈/V〉〈/S〉〈E〉〈I k="transId"〉〈D〉111111〈/D〉〈/I〉〈I k="outAccountId"〉〈D〉1234567890123456〈/D〉〈/I〉〈I k="amount"〉〈D〉1,000〈/D〉〈/I〉〈I k="payDate"〉〈D〉2010-09-10〈/D〉〈/I〉〈V k="inAccountId"〉〈T〉收款账号：〈/T〉〈D〉100000067782〈/D〉〈/V〉〈/E〉〈E〉〈I k="transId"〉〈D〉111112〈/D〉〈/I〉〈I k="outAccountId"〉〈D〉1234567890123456〈/D〉〈/I〉〈I k="amount"〉〈D〉2,000〈/D〉〈/I〉〈I k="payDate"〉〈D〉2010-09-10〈/D〉〈/I〉〈V k="inAccountId"〉〈D〉100000067783〈/D〉〈/V〉〈/E〉〈/R〉</pre><figcaption class="SourceTitle">图2</figcaption></figure>
+
+
+<p id="_eab67afb-4183-4878-4b88-21bcad9792a5">上述报文对应的显示内容如下所示：</p>
+
+<p id="_34a3be45-c3cd-32ff-17fe-727ff792c9ad">交易笔数：2</p>
+
+<p id="_beac38ef-999f-7d06-212e-ca12c4a0af6b">总金额：3 000 元</p>
+</div>
+
+<div id="_f62fa7d8-a07d-26a8-d2f8-1ecaf064b551"><h3><a class="anchor" href="#_f62fa7d8-a07d-26a8-d2f8-1ecaf064b551"></a><a class="header" href="#_f62fa7d8-a07d-26a8-d2f8-1ecaf064b551">12.2.5　B.2.5 基于 JSON 的等效格式</a></h3>
+
+<p id="_fb0e5a0b-b941-f34e-5e85-2095a45786f7">B.2.4 中的 XML 报文可转换成等效的 JSON 报文，因此本报文格式规则也可基于 JSON 格式。无总计报文样例如下：</p>
+
+<figure id="_703c5169-c669-a205-0722-3c060a4d91da" class="sourcecode" spellcheck="false" translation="no"><pre>{<br />  "R": {<br />    "-xml:lang": "zh",<br />    "E": {<br />      "I": {<br />        "-k": "transId",<br />        "D": "111111"<br />      },<br />      "V": [<br />        {<br />          "-k": "outAccountId",<br />          "T": "付款账号：",<br />          "D": "1234567890123456"<br />        },<br />        {<br />          "-k": "amount",<br />          "-t": "d",<br />          "T": [<br />            "付款金额：",<br />            "元"<br />          ],<br />          "D": "1234.23"<br />        },<br />        {<br />          "-k": "payDate",<br />          "-t": "t",<br />          "T": "付款日期：",<br />          "D": "2014-10-21"<br />        },<br />        {<br />          "-k": "inAccountId",<br />          "T": "收款账号：",<br />          "D": "100000067782"<br />        }<br />      ]<br />    }<br />  }<br />}</pre><figcaption class="SourceTitle">图3</figcaption></figure>
+
+
+<p id="_610fb68a-57f7-9536-8a59-3e4b711aa687">有总计报文样例：</p>
+
+<figure id="_c61f0365-e3ad-10cc-2894-88307da58eb6" class="sourcecode" spellcheck="false" translation="no"><pre>{<br />  "R": {<br />    "-xml:lang": "zh",<br />    "S": {<br />      "V": [<br />        {<br />          "-k": "count",<br />          "-t": "d",<br />          "T": "交易笔数：",<br />          "D": "2"<br />        },<br />        {<br />          "-k": "sum",<br />          "-t": "d",<br />          "T": [<br />            "总金额：",<br />            "元"<br />          ],<br />          "D": "3000"<br />        }<br />      ]<br />    },<br />    "E": [<br />      {<br />        "I": [<br />          {<br />            "-k": "transId",<br />            "D": "111111"<br />          },<br />          {<br />            "-k": "outAccountId",<br />            "D": "1234567890123456"<br />          },<br />          {<br />            "-k": "amount",<br />            "D": "1,000"<br />          },<br />          {<br />            "-k": "payDate",<br />            "D": "2010-09-10"<br />          }<br />        ],<br />        "V": {<br />          "-k": "inAccountId",<br />          "T": "收款账号：",<br />          "D": "100000067782"<br />        }<br />      },<br />      {<br />        "I": [<br />          {<br />            "-k": "transId",<br />            "D": "111112"<br />          },<br />          {<br />            "-k": "outAccountId",<br />            "D": "1234567890123456"<br />          },<br />          {<br />            "-k": "amount",<br />            "D": "2,000"<br />          },<br />          {<br />            "-k": "payDate",<br />            "D": "2010-09-10"<br />          }<br />        ],<br />        "V": {<br />          "-k": "inAccountId",<br />          "D": "100000067783"<br />        }<br />      }<br />    ]<br />  }<br />}</pre><figcaption class="SourceTitle">图4</figcaption></figure>
+
+</div>
+</div><div id="_4d6b51ee-952f-fff8-70aa-dafb6b327e1c"><h2 id="_4d84c3a8-5351-5ae8-7535-4cae2b19df81"><a class="anchor" href="#_4d6b51ee-952f-fff8-70aa-dafb6b327e1c"></a><a class="header" href="#_4d6b51ee-952f-fff8-70aa-dafb6b327e1c">12.3　B.3 人工确权型数字签名的安全性分析方法</a></h2>
+
+<div id="_dc9c34b2-7163-d50e-cea3-c5d399bdf58f"><h3><a class="anchor" href="#_dc9c34b2-7163-d50e-cea3-c5d399bdf58f"></a><a class="header" href="#_dc9c34b2-7163-d50e-cea3-c5d399bdf58f">12.3.1　B.3.1 人工确权型数字签名及骗签的形式化描述</a></h3>
+
+<p id="_654034e9-9828-eb99-8a69-aa6a62596a88">数字签名的生成过程是一个从待签名数据到数字签名的映射，包含预处理和密码运算两个子映射。将待签名数据记作 m，数字签名记作 s，密钥记作 k，预处理记作 h，密码运算记作 c，则数字签名的生成过程可以形式化地表述为 s = c(h(m), k)。实际的数字签名设备可以支持多种预处理方式、多种密码运算方式（算法）或多个（种）密钥。因此，实际的数字签名设备可以表示为三元组（C, H, K）。其中 C 是密码运算方式（算法）的集合，H 是预处理映射的集合，K 是密钥的集合。</p>
+
+<p id="_04558950-a127-56eb-78e7-dc2a03152b54">对待签名数据 m 生成的数字签名的可能值是一个集合，表达为</p>
+
+<div id="_87eccd06-95a7-f368-8c74-37646adf0488"><div class="formula">　</div></div>
+
+<p id="_6b5af3ba-263e-e119-ef6e-c384611e10a9">将 m 的可能值构成的集合记作 M，数字签名设备生成的数字签名集合可形式化地表达为</p>
+
+<div id="_b07e6162-518a-8e31-1044-5f5d7e5fa0cf"><div class="formula">　</div></div>
+
+<p id="_122e7c49-4066-c99b-c0ea-b86ac0faccbe">将含签名数据中的待签名数据记作 m，含签名数据中的数字签名记作 s，则数字签名的验证过程是从二元组 (m, s) 到集合 {0,1} 的映射，可以形式化地表达为</p>
+
+<div id="_bded8536-d56b-ee2f-ff0d-b546720d21a3"><div class="formula">　</div></div>
+
+<p id="_3165c502-2560-b88a-9720-c557a880fa4b">1 表示被验证方接受，0 表示不被接受。</p>
+
+<p id="_94f8da55-72d5-0e62-a771-2c4d9cda6484">人工确权型数字签名在生成数字签名的过程中增加触发和交互过程，签名算法、待签名数据、签名密钥等参数的变化与交互过程相独立，而人工确权型数字签名的验签过程与触发、交互过程无关。因此，人工确权型数字签名也适用于上述形式化描述。</p>
+
+<p id="_35534058-b20f-f561-ab29-13ac329aa3dd">对于人工确权型数字签名，待签名数据可分为“需要进行人工确权型数字签名”（触发交互）和“不需要进行人工确权型数字签名”两类。相应地，待签名数据集合 M 可表示为</p>
+
+<div id="_1eb901b0-63ef-b02c-6ab3-4c93f47a8c18"><div class="formula">　</div></div>
+
+<p id="_484f6abe-a348-7a5a-bd77-f92e41d9e8a4">其中 M₀ 是能够触发交互的消息集合，M₁ 是其补集。在形式化视角下，“骗签”描述为：</p>
+
+<p id="_7527c8b1-3c2a-9625-975e-f66736c81910">若 m₀ ∈ M₀，∈ M₁ 且 m₀ ≠ m₁ 满足 ∃s₁ ∈ S(m₁) 使得 V(m₀, s₁) = 1，则存在骗签隐患；若对特定的 m₀ ∈ M₀，∃m₁ ∈ M 且 m₀ ≠ m₁ 满足 ∃s₁ ∈ S(m₁) 使得 V(m₀, s₁) = 1，则存在骗签漏洞。</p>
+
+<p id="_d2f21962-7852-925d-60b8-6315a5236786">更具体地，若 m₁ ∈ M₁，对应着利用一般数字签名仿冒人工确权型数字签名的情况；若 m₁ ∈ M₀，m₁ ∈ M₀ 对于复核型数字签名意味着可能存在签名结果相同而复核信息不同的情况（即“所见非所签”）。</p>
+</div>
+
+<div id="_dbb4ac32-6681-c97e-1b4a-50a0e2ac12ec"><h3><a class="anchor" href="#_dbb4ac32-6681-c97e-1b4a-50a0e2ac12ec"></a><a class="header" href="#_dbb4ac32-6681-c97e-1b4a-50a0e2ac12ec">12.3.2　B.3.2 对一种存在骗签隐患的人工确权型数字签名方案的分析</a></h3>
+
+<p id="_feb63411-c1a6-a890-ffac-b1f95d13151e">根据 GB/T 35276—2017 的规定，SM2 签名的预处理过程表示为 H = SM3(Z ∥ M)。其中 H 为预处理结果，SM3() 表示 SM3 杂凑运算，“∥”表示拼接，M 为待签名数据，Z 为对使用签名方的用户身份标识和签名方公钥依序拼接后经 SM3 杂凑运算得到的值（在签名方密钥对等参数不变的前提下，可以将 Z 按固定值处理）。以此为基础设计一种复核型数字签名方案，生成数字签名流程如下：</p>
+
+<p id="_b2bd69c7-36a3-6c7b-dff7-190a9369dd43">a) 签名者将待签名数据发给人工确权型数字签名设备。</p>
+
+<p id="_3e6af2c1-a002-0c82-9d7d-19225a023b92">b) 人工确权型数字签名设备检查待签名数据是否具备触发特征。如果是，转到 c)，否则，转到 d)。</p>
+
+<p id="_2a17f7c6-14be-fec4-b351-75ae7a4642ff">c) 人工确权型数字签名设备从待签名数据中提取复核信息，等待与签名者交互（通过显示屏显示复核信息，等待交互者按下人工确权型数字签名设备上的确认键）。如果签名者确认，将复核信息与待签名数据拼接，对拼接后的数据生成数字签名；否则返回错误码。</p>
+
+<p id="_b037b4a4-3068-c16f-def4-f0273be17875">d) 人工确权型数字签名设备对待签名数据生成数字签名。</p>
+
+<p id="_08e80ed5-58c0-fdbf-5548-440886811fc6">对上述方案进行分析：将待签名数据 m 中可能存在的复核信息记为 m_a。不难理解，若 m ∈ M₁，则 m_a = Φ。上述复核签名方案的预处理过程可以形式化地表示为</p>
+
+<div id="_0a8d7918-18e0-2f41-1c41-389a9d081924"><div class="formula">　</div></div>
+
+<p id="_53c197b3-5b33-8ce8-99f5-1e91b2b5db52">将 m_a 的可能取值集合记作 M_a，显然 M_a ⊆ M。构造集合</p>
+
+<div id="_15d2febc-deb0-966c-e1e6-288e0bce8946"><div class="formula">　</div></div>
+
+<p id="_97414c4b-51b2-6b39-ca7d-f6fd683e04dd">则有</p>
+
+<div id="_d5fab9e2-4df6-c65c-8ed1-2d7a667344a2"><div class="formula">　</div></div>
+
+<p id="_319f8ba9-9b09-e831-16ce-4abd573e3ecd">若 ∃m₀ ∈ M₀ 能够构造 m₃ = m₀ ∥ m_a 满足</p>
+
+<p id="_ab2e3d7d-5d54-37ea-7f07-0a13aac28582">m₂ ∈ M₂ 且 m₃ ∉ m_a</p>
+
+<p id="_5e82eca2-aa4f-ed8b-08e5-279322f93859">则</p>
+
+<p id="_d55127a1-c6b6-b5f0-a4d2-f66c5c9e874d">m₃ ≠ m₀，S(m₂)IS(m₀) ≠ φ 即 ∃s₁ ∈ S(m₂) 使得 V(m₀, S₁) = 1。</p>
+
+<p id="_812569ec-6ccb-e32a-d38d-7e48d2486b1a">由上述分析可知，在该方案中，一旦对触发复核签名的消息范围定义（例如报文格式规则）的设计或实现存在漏洞，有可能在不触发人工确权型数字签名的前提下得到人工确权型数字签名结果。因此，该方案存在骗签隐患。</p>
+</div>
+</div></div><div id="_8e95b26e-0871-9789-16bd-17782e278a5c"><h1 id="_034425bb-b009-286b-096e-04b3a016eaef"><a class="anchor" href="#_8e95b26e-0871-9789-16bd-17782e278a5c"></a><a class="header" href="#_8e95b26e-0871-9789-16bd-17782e278a5c">13　附录C（资料性） 使用专用签名密钥对的复核型数字签名系统方案</a></h1><div id="_2b69a311-f119-ddb4-755c-641e336dc617"><h2 id="_e98ffd4b-727e-d8be-d540-2e27afe4de89"><a class="anchor" href="#_2b69a311-f119-ddb4-755c-641e336dc617"></a><a class="header" href="#_2b69a311-f119-ddb4-755c-641e336dc617">13.1　C.1 系统架构</a></h2>
+
+<p id="_7355cd8e-d637-0e4f-8018-db22d241c364">系统包括客户端主机、注册方系统和应用方系统。系统架构如图 C.1 所示。</p>
+
+<p id="_f73ee6c0-52ed-2443-37ad-f5befd9241e0">[FIGURE] 图 C.1 系统架构</p>
+
+<p id="_56682357-2f99-fbd2-b43a-a3a0e79d30b1">使用可视按键型智能密码钥匙作为人工确权型数字签名设备。客户端主机与人工确权型数字签名设备连接，运行人工确权型数字签名应用客户端，按照 7.2.1 的要求生成数字签名。典型的客户端主机包括 PC、智能手机等等。客户端主机还可运行符合 GM/T 0024—2014 要求的 SSL VPN 客户端，与符合 GM/T 0025—2014 要求的 SSL VPN 网关建立加密信道。</p>
+
+<p id="_9bda105d-2aa8-6936-cf06-ae4000d75858">注册方由数字证书认证系统和注册前置机组成。其中，注册前置机审核申请注册消息，基于通过审核的注册消息向数字证书认证系统申请签发签名数字证书，实现 7.3.2 规定的密钥注册功能。数字证书认证系统符合 GB/T 25056—2018 的要求。为了区分人工确权型数字签名证书和一般签名密钥数字证书，数字证书认证系统增设证书策略，例如对注册前置机的证书签发申请使用专设的子 CA。</p>
+
+<p id="_d34614ad-3c7e-e550-1ac2-d703caf4c6ed">应用方由人工确权型数字签名应用服务器、验签前置机和验签服务器组成。其中，验签服务器符合 GM/T 0029—2014 的要求，验签前置机基于验签服务器实现 7.2.2 规定的数字签名验签功能，人工确权型数字签名应用服务器按照 7.2.2 的要求。</p>
+</div><div id="_20945584-bec0-9f76-2ec7-c0b88151d328"><h2 id="_7238220c-d977-6755-f7b2-d2570022b047"><a class="anchor" href="#_20945584-bec0-9f76-2ec7-c0b88151d328"></a><a class="header" href="#_20945584-bec0-9f76-2ec7-c0b88151d328">13.2　C.2 专用签名密钥对注册</a></h2>
+
+<div id="_d9e6f9fa-d0d7-47a7-837d-b5e6d062271d"><h3><a class="anchor" href="#_d9e6f9fa-d0d7-47a7-837d-b5e6d062271d"></a><a class="header" href="#_d9e6f9fa-d0d7-47a7-837d-b5e6d062271d">13.2.1　C.2.1 注册之前</a></h3>
+
+<p id="_c3eb66d2-92d3-1102-e943-4e052010f974">注册专用签名密钥对之前，人工确权型数字签名设备内置一般数字签名证书，由注册方按照 GB/T 25056—2018 的要求签发。以预定的容器名称作为专用签名密钥对的标识，生成专用签名密钥对的过程如下：</p>
+
+<p id="_8c32574a-2e03-cebe-8f01-abba47a3a328">a) 人工确权型数字签名应用客户端调用 GB/T 35291—2017 中 7.5.2 规定的创建容器接口，使用预定的容器名称创建容器；</p>
+
+<p id="_d0189e60-114d-467e-c945-dff4ce7e8b33">b) 人工确权型数字签名应用客户端调用 GB/T 35291—2017 中 7.6.11 规定的生成签名密钥对接口，人工确权型数字签名应用接口向人工确权型数字签名设备发送 7.4.2 规定的生成专用签名密钥对指令，人工确权型数字签名设备生成专用签名密钥对。</p>
+</div>
+
+<div id="_84a99ba2-cb11-59a4-abbc-28d1222ebca8"><h3><a class="anchor" href="#_84a99ba2-cb11-59a4-abbc-28d1222ebca8"></a><a class="header" href="#_84a99ba2-cb11-59a4-abbc-28d1222ebca8">13.2.2　C.2.2 客户端到注册前置机</a></h3>
+
+<p id="_28152a80-4d7c-befa-5653-a22f6798a2f6">从客户端发给注册前置机的注册消息符合 PKCS#10 规定的 CertificationRequest。</p>
+
+<figure id="_c9b1a4ea-c2e1-1991-6e29-4f8c3a8bed6a" class="sourcecode" spellcheck="false" translation="no"><pre>CertificationRequest ::= SEQUENCE {<br />    certificationRequestInfo CertificationRequestInfo,<br />    signatureAlgorithm AlgorithmIdentifier{{ SignatureAlgorithms }},<br />    signature            BIT STRING<br />}</pre><figcaption class="SourceTitle">图5</figcaption></figure>
+
+
+<p id="_3e7db44f-3880-7f10-ff0b-bc0e6a95883f">其中，signature 由人工确权型数字签名设备的一般数字签名密钥对生成。</p>
+
+<figure id="_1495fd45-1d69-9b68-2a3d-d0d591f0e0f2" class="sourcecode" spellcheck="false" translation="no"><pre>CertificationRequestInfo ::= SEQUENCE {<br />    version       INTEGER { v1(0) } (v1,...),<br />    subject       Name,<br />    subjectPKInfo SubjectPublicKeyInfo{{ PKInfoAlgorithms }},<br />    attributes    [0] Attributes{{ CRIAttributes }}<br />}</pre><figcaption class="SourceTitle">图6</figcaption></figure>
+
+
+<p id="_812a64a2-d34f-51ea-2bf8-22346f83c647">其中，Name 包括人工确权型数字签名设备的序列号。</p>
+
+<figure id="_4f595c33-4257-3808-30c5-77943b7fb7e9" class="sourcecode" spellcheck="false" translation="no"><pre>SubjectPublicKeyInfo { ALGORITHM : IOSet} ::= SEQUENCE {<br />    algorithm        AlgorithmIdentifier {{IOSet}},<br />    subjectPublicKey BIT STRING<br />}</pre><figcaption class="SourceTitle">图7</figcaption></figure>
+
+
+<p id="_dd05561a-9805-bfff-2cfe-cd4bfb324e38">其中，subjectPublicKey 包括人工确权型数字签名设备的专用签名密钥对公钥。</p>
+
+<figure id="_55030c7e-ac64-98d2-1edd-231e92bf7640" class="sourcecode" spellcheck="false" translation="no"><pre>AlgorithmIdentifier {ALGORITHM:IOSet } ::= SEQUENCE {<br />    algorithm  ALGORITHM.&#x26;id({IOSet}),<br />    parameters ALGORITHM.&#x26;Type({IOSet}{@algorithm}) OPTIONAL<br />}</pre><figcaption class="SourceTitle">图8</figcaption></figure>
+
+
+<p id="_0a5b30ef-43c0-9d43-5a01-01b5c4af2d75">从客户端发给注册前置机的注册消息也可符合 GM/T 0014—2012 中 B.3 规定的 PKIMessage 要求。</p>
+</div>
+
+<div id="_186571ce-598d-56de-e5e6-45374504605d"><h3><a class="anchor" href="#_186571ce-598d-56de-e5e6-45374504605d"></a><a class="header" href="#_186571ce-598d-56de-e5e6-45374504605d">13.2.3　C.2.3 注册前置机到 CA</a></h3>
+
+<p id="_fe43e6aa-612e-754a-c1ae-83b24d82a307">注册前置机从注册消息提取序列号，根据序列号检索获得用户信息和公钥，使用公钥验证注册消息的完整性。如果验证通过且用户信息符合证书策略，基于用户信息和注册消息中的公钥生成证书签发请求消息，向 CA 申请签发数字证书。</p>
+
+<p id="_32d305f5-3f18-15a6-667b-7d0c923f9fa7">注册前置机向 CA 申请签发证书的协议符合 GM/T 0014—2012 中 B.4 的要求。</p>
+
+<p id="_807ab38a-f6e2-a6a9-20a2-779d5591201e">CA 基于用户信息及其专用签名密钥对公钥签发证书，完成专用签名密钥对注册。</p>
+</div>
+
+<div id="_72940afe-f521-698d-c9d2-28dd9a670663"><h3><a class="anchor" href="#_72940afe-f521-698d-c9d2-28dd9a670663"></a><a class="header" href="#_72940afe-f521-698d-c9d2-28dd9a670663">13.2.4　C.2.4 专用签名密钥对注销</a></h3>
+
+<p id="_544a352f-c19f-be16-6dc7-aeb6f0e254fe">通过撤销 CA 为用户及其专用签名密钥对签发的数字证书完成专用签名密钥对注销。撤销证书协议符合 GM/T 0014—2012 中 B.5 的要求。注册方可根据预设策略主动撤销专用签名密钥对数字证书。</p>
+</div>
+</div><div id="_4f2c2342-3ccc-1691-4eaf-4de3fe5c700f"><h2 id="_0826b15f-2b80-e3c6-360a-2f9c4ad52f04"><a class="anchor" href="#_4f2c2342-3ccc-1691-4eaf-4de3fe5c700f"></a><a class="header" href="#_4f2c2342-3ccc-1691-4eaf-4de3fe5c700f">13.3　C.3 生成数字签名</a></h2>
+
+<p id="_811cc300-185b-65d3-6fa6-d8884fa51641">下列描述中，涉及的状态码的具体含义见 GM/T 0017—2012 附录 A，错误代码的具体含义见 GB/T 35291—2017 附录 C。</p>
+
+<p id="_9488cacf-ce6f-1391-ee6b-49bd1a9c762a">生成数字签名流程如下：</p>
+
+<p id="_4c4c79b0-570c-a145-979e-deec29a574f6">a) 人工确权型数字签名应用客户端调用 6.1 中的生成数字签名接口，指定要使用的容器，将待签名数据传给人工确权型数字签名设备。人工确权型数字签名设备检查是否处于用户认证通过状态。如果是，继续；否则，人工确权型数字签名设备回送状态码“6982”，相应地，生成数字签名接口返回错误代码 SAR_USER_NOT_LOGGED_IN。</p>
+
+<p id="_9f75c39a-f591-2b0b-5336-6e52841f6b35">b) 人工确权型数字签名设备检查待签名数据是否具备触发特征。如果是，从待签名数据中提取复核信息，转到 c)；否则，转到 e)。</p>
+
+<p id="_27d130e6-02eb-260b-15bd-6faa4d84a911">c) 人工确权型数字签名设备检查指定容器中的签名密钥对是否为专用签名密钥对。如果是，转到 d)；否则，人工确权型数字签名设备回送状态码“6986”，相应地，生成数字签名接口返回错误代码 SAR_KEYUSAGEERR。</p>
+
+<p id="_f240d75e-d79a-a806-9b7a-dfab2df1b16d">d) 人工确权型数字签名设备显示复核信息，等待签名者按下确认键。在预定的超时时间内，当确认键被按下时，人工确权型数字签名设备使用所指定容器中的签名密钥对生成数字签名，将数字签名回送给生成数字签名接口；否则（例如在超时时间内取消键被按下，或在超时时间内未按键），人工确权型数字签名设备回送状态码“6986”，相应地，生成数字签名接口返回错误代码 SAR_TIMEOUTERR。</p>
+
+<p id="_8a34ba7d-8c69-fe45-30a7-6b90977149db">e) 人工确权型数字签名设备检查容器中的签名密钥对是否为一般签名密钥对（是否不为专用签名密钥对）。如果是，人工确权型数字签名设备使用所指定容器中的签名密钥对生成数字签名，将数字签名回送给生成数字签名接口；否则，人工确权型数字签名设备回送状态码“6986”，相应地，生成数字签名接口返回错误代码 SAR_KEYUSAGEERR。</p>
+
+<p id="_adecdb89-3e67-c139-550a-575163187d56">得到数字签名后，人工确权型数字签名应用客户端从所指定容器中读取签名数字证书，将待签名数据、签名数字证书和数字签名打包组成含签名数据。含签名数据的数据格式符合 GB/T 35275—2017 第 8 章规定的 SignedData。其中，contentInfo 字段包含待签名数据，certificates 字段包含签名证书链。签名证书链可根据签名数字证书从数字证书认证系统检索获得。</p>
+
+<figure id="_c954bc18-8228-fe54-8132-615557812203" class="sourcecode" spellcheck="false" translation="no"><pre>SignedData ::= SEQUENCE {<br />    version Version,<br />    digestAlgorithms DigestAlgorithmIdentifiers,<br />    contentInfo ContentInfo,<br />    certificates[0] IMPLICIT ExtendedCertificatesAndCertificates OPTIONAL,<br />    crls[1] IMPLICIT CertificateRevocationLists OPTIONAL,<br />    signerInfos SignerInfos<br />}</pre><figcaption class="SourceTitle">图9</figcaption></figure>
+
+
+<p id="_df225ab5-ef80-3236-8359-f065ce5e37c9">需要注意的是，如果 contentInfo 字段包含的是待签名数据的杂凑值（或预处理结果）而数字签名具有交互特征，由于无法确定待签名数据是否具备触发特征，验证数字签名将不通过。</p>
+
+<p id="_2fff5b41-f391-82b3-56a7-43a5a0f29ef4">如果使用 SM2 签名而待签名数据的长度超出了相关限制（例如超出了 GM/T 0017—2012 中 9.6.14 规定的 ECCSign 指令定义的数据长度限制），在 6.1 中的生成数字签名接口中按以下流程执行：</p>
+
+<p id="_3d2b8e0b-d5d0-27d3-f4ce-6416a15f66c6">a) 发送 GM/T 0017—2012 中 9.6.35 定义的 DigestInit 指令，摘要算法标识为 SM3，DATA 域包含签名密钥对公钥和用户 ID。人工确权型数字签名设备根据签名密钥对公钥在当前应用检索确定要使用的签名密钥对所在的容器 ID。</p>
+
+<p id="_c6dcdfc8-5e9a-21ce-a049-14a0b60b8647">b) 发送 GM/T 0017—2012 中 9.6.37 定义的 DigestUpdate 指令（一条或多条），将待签名数据传输给人工确权型数字签名设备。人工确权型数字签名设备按照 GB/T 35276—2017 第 8 章的要求对待签名数据进行预处理，并根据待签名数据确定是否触发人工确权型数字签名。</p>
+
+<p id="_3b2ec20c-7d4d-73ca-4cb9-700ae6ea2e5a">c) 待签名数据传输完毕时，发送 GM/T 0017—2012 中 9.6.37 定义的 DigestFinal 指令。人工确权型数字签名设备保存当前预处理结果。</p>
+
+<p id="_32c88dd0-af67-7ec5-90c4-eac22bdeb4cf">d) 发送 GM/T 0017—2012 中 9.6.14 定义的 ECCSignData 指令，数据域不存在。人工确权型数字签名设备对当前预处理结果生成数字签名（一般数字签名或人工确权型数字签名），清除当前保存的预处理结果。</p>
+
+<p id="_46e98084-e686-a9c2-3ee4-6c9da6365a4e">在上述过程中，人工确权型数字签名设备采取的控制措施包括但不限于：</p>
+
+<p id="_d038d03f-efd0-0d84-d798-4146fd3c9c73">——如果根据签名密钥对公钥检索得到的容器 ID 不存在，回送状态码“6A91”；如果容器 ID 不止一个，回送状态码“6A94”；</p>
+
+<p id="_962936ab-02d6-9e5a-548c-b18f43558644">——如果接收到的 ECCSignData 指令包含数据域，但数据域中的用户 ID 或签名密钥对公钥与 DigestInit 指令中的数据不符，或容器 ID 与人工确权型数字签名设备检索确定的容器 ID 不符，回送状态码“6A80”；</p>
+
+<p id="_1db662db-0076-439d-4f61-4a8c0a4f02df">——在接收上述指令序列的过程中，如果接收到 GM/T 0017—2012 中定义的其他密码服务指令，不执行相应的密码服务，回送状态码“6985”；如果接收到使生成数字签名过程中断的其他指令（例如关闭应用、验证 PIN 等），执行相应指令，清除当前保存的计算结果、容器 ID 等。</p>
+</div><div id="_259c9f0c-a0ac-594c-8cd6-ee36fbd64f65"><h2 id="_3a32b3dd-dbe5-f0e0-d974-b3181da0ae64"><a class="anchor" href="#_259c9f0c-a0ac-594c-8cd6-ee36fbd64f65"></a><a class="header" href="#_259c9f0c-a0ac-594c-8cd6-ee36fbd64f65">13.4　C.4 验证数字签名</a></h2>
+
+<p id="_caceab38-e657-1efb-6129-634cf3c53ff5">下列描述中，涉及的错误代码的具体含义见 GM/T 0019—2012 附录 A，响应码的具体含义见 GM/T 0029—2014 附录 C。</p>
+
+<p id="_85c4b67c-3996-ea0f-d51b-b4dfa9cf1a14">验证数字签名流程如下：</p>
+
+<p id="_0038760c-e19e-b57b-3d0c-3766dc49c215">a) 人工确权型数字签名应用服务器调用 6.2 规定的验证数字签名接口，将含签名数据发给验签前置机。</p>
+
+<p id="_be6d0180-0cc7-c601-3190-903a29fe94c6">b) 验签前置机向验签服务器发送 GM/T 0029—2014 中附录 A.5.13 规定的单包验证消息签名请求，将含签名数据发给验签服务器。如果验签服务器返回的响应码为 GM_SUCCESS，转到 c)；否则，验证数字签名接口返回 SAR_CertVerifyErr，结束。</p>
+
+<p id="_c167212f-3455-2fd3-ea06-63de4adfb3da">c) 验签前置机从含签名数据中提取待签名数据，检查待签名数据是否具备触发特征。如果是，转到 d)；否则，转到 e)。</p>
+
+<p id="_46f8000a-6e58-96bc-ecb7-e19f2ef2d46f">d) 验签前置机从含签名数据中提取证书链，检查证书链中是否包含专设子 CA 的数字证书且证书链中的所有证书均有效。如果是，验证数字签名接口返回 SAR_OK，且标志位为 TRUE；否则，验证数字签名接口返回 SAR_KeyUsageErr。</p>
+
+<p id="_44e18c43-dd61-24f8-f48e-e775d06a3e5d">e) 验签前置机从含签名数据中提取证书链，检查证书链中是否不包含专设子 CA 的数字证书且证书链中的所有证书均有效。如果是，验证数字签名接口返回 SAR_OK，且标志位为 FALSE；否则，验证数字签名接口返回 SAR_KeyUsageErr。</p>
+</div><div id="_e7b1556c-5a70-6a8d-19c2-531002bdb212"><h2 id="_ab6eb473-8ba8-a97a-999e-f29fe440b299"><a class="anchor" href="#_e7b1556c-5a70-6a8d-19c2-531002bdb212"></a><a class="header" href="#_e7b1556c-5a70-6a8d-19c2-531002bdb212">13.5　C.5 人工确权型数字签名设备标识</a></h2>
+
+<p id="_21c9eaef-c1a4-f8f9-38d3-b0060d8387c9">根据 GM/T 0017—2012 中 9.1.3 的规定，GetDevInfo 指令的响应中包含 cosDEVINFO 数据结构，其中的 DeviceType 字段表示设备类型，可用于区分人工确权型数字签名设备与一般的智能密码钥匙。例如，根据 GM/T 0017—2012 的规定，DeviceType 为 2，表示普通 USBKey，即仅支持一般数字签名的智能密码钥匙；DeviceType 为 3，表示显示按键 key，可对应带屏幕和按键的人工确权型数字签名设备；DeviceType 为 5，表示指纹 key，可对应支持指纹识别的人工确权型数字签名设备。</p>
+
+<p id="_d9b07fb8-79b6-81f6-954e-5f8a09e3bfb2">除此之外，cosDEVINFO 数据结构还包含序列号，可作为人工确权型数字签名设备标识。为符合 5.4 的要求，在专用签名密钥对存在于人工确权型数字签名设备的情况下，当接收到 GM/T 0017—2012 中 9.1.3 规定的 GetDevInfo 命令时，人工确权型数字签名设备的响应报文中不仅包括 cosDEVINFO 数据，还包括对使用一般数字签名密钥对 cosDEVINFO 数据生成的数字签名，以此防止人工确权型数字签名设备标识被篡改。</p>
+</div></div><br /><div><h1 class="Section3" id="_e1020909-0cac-30b9-511b-6819b7ce37c0">参考文献</h1>
+
+<p id="_33d406c8-f812-f3d8-66b6-966dc306dfdb">[1]　GB/T 35276—2017　信息安全技术　SM2 密码算法使用规范</p>
+
+<p id="_46e35286-d315-1f81-f83a-a1137facb1af">[2]　GM/T 0024—2014　SSL VPN 技术规范</p>
+
+<p id="_8509e6e5-8aa2-ccaa-83d5-63dd482e63b9">[3]　GM/T 0025—2014　SSL VPN 网关产品规范</p>
+
+<p id="_a22aa1cc-2067-adae-b42f-27d7ee4331c2">[4]　GM/T 0029—2014　签名验签服务器技术规范</p>
+
+<p id="_ea5e97eb-8a10-a338-841a-1876c5913660">[5]　JR/T 0068—2012　网上银行系统信息安全通用规范</p>
+
+<p id="_fe968540-d170-ca8e-b1e1-3c55fb68f208">[6]　JR/T 0114—2015　网银系统 USBKey 规范　安全技术与测评要求</p>
+
+<p id="_492192c4-aef0-d90f-c07f-f1f8d798c918">[7]　W3C. Web Authentication: An API for accessing Public Key Credentials Level 1[EB/OL]. <a href="https://www.w3.org/TR/webauthn/">https://www.w3.org/TR/webauthn/</a>. 2019-03-04</p>
+
+<p id="_4c38577a-2b1a-918c-5400-83c7766767e9">[8]　FIDO Alliance. FIDO2 Project[EB/OL]. <a href="https://fidoalliance.org/fido2/">https://fidoalliance.org/fido2/</a>. 2018-02-27</p>
+
+<p id="_421fa8b4-0094-5f2d-4f4c-e0f794d83f1c">[9]　FIDO Alliance. Client to Authenticator Protocol (CTAP)[EB/OL]. <a href="https://fidoalliance.org/specs/fido-v2.0-id-20180227/fido-client-to-authenticator-protocol-v2.0-id-20180227.html#ctap2-canonical-cbor-encoding-form">https://fidoalliance.org/specs/fido-v2.0-id-20180227/fido-client-to-authenticator-protocol-v2.0-id-20180227.html#ctap2-canonical-cbor-encoding-form</a>. 2018-02-27</p>
+
+<p id="_640aad31-1b5e-b60e-3487-0e4137e31bef">[10]　ISO/IEC 18328-2:2015.Identification cards—ICC-managed devices—Part 2: Physical characteristics and test methods for cards with devices</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>

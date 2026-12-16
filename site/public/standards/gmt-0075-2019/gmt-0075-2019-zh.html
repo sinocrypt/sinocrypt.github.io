@@ -1,0 +1,2906 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>银行信贷信息系统密码应用技术要求</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0075-2019/" title="Standard record page">GM/T 0075—2019</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/bfc7d539f9dc3884602e26fad674a49f7d9e050cee986b8b2bad00737b873859">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0075-2019</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,R0lGODlhWAIxAcQQAH9/f7+/v0BAQBAQEO/v79/f3yAgIGBgYJ+fnzAwMM/Pz1BQUI+Pj6+vr3BwcAAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAABYAjEBAAX/ICSOZGmaRdAAbOu+cCzPdG3feK7vfO//rECgcCoaj0agctlDOp/QqHRKDTCvWBmVRGg4BI+weEwum8/otHrNbrvf8Lh8Tk8LAIGtvs7vywF6gYKDhFwDfoiJZ3oIC4qPkJGSk5SRAwd5hUeVnHADBJqhoqMjAJ2na1MEAIeorq+wsbJiBgikJLOyDre8vVIFrbmoUqzCxsfIyWu1vMqnRL7R0iUHzpVQAQbW29zdqAIKpN6SC9Pm0QrjkE4EDurv8PFyDKPyiZnn+aJg9nxICgn6CRzYbwEoTQTrCNDHsFCAhHOOKAgGsaJFZAmgEboYx1bDj1u0cWxjBAHFkShT/3IaEG6jymUgY0ZB8FJNkYc1c+pMxNLlTjOAZAotQkDkzzEnJh5dyrSNgYOBmo75NLQqCVNSH5ggcDKr16YJBn19ENTqUK5eTQQcy7bprqhjNZqNWS3t1bZ4mTaA+/XAXJkFxpJIl7fwTqpb2uL7y5CfXRGODUtW+ZZK24WMGeL8OoLm5M8q5UbBuzdzvrWcRRgFzdqiX8ttDZg+51kwhAatc18U/SQvvdnRiraFrLt4wsqj8SIGzgsrWwiBjUvvNwA23rLMR6EdzmC6d3mlk+flnZ2QO7wQUH9f3+21eLzuyxeKjpcA+/vdZEuR3FI+IUd54YbfgM6QZ4RkmPknyP9m1xHoIDLh9SbZYgpSEdllD2aYC3ZOTKZfhVTUltdqGpZ4SjnvFeYRiFKQaOKLMJqRoISSLceiE87FqOOOD4SVYmEc3khUVzwWqeF+nw1goJAjnGfkkyUi+Vl8TJZAH5RYOijlZ/1VSUJdWeZkgABklmnmmWimqeaabBIp3ZaTzeglBAyGydElCCxZlQKNfAfnZBRWeaGdEDGjIAEMuMjan5L5OKeAhFY0wIosFqMbo5JRyqSikdpjkJcAXfqjh1AJ2V2nCVHJJAEALjrqZEFWuB2qAsVaJZifYVpjqSDmSKs8qs6ZnqtQGBesfFf+Go+jwhoCmq6T6QkcrsrC02X/syNAKhm0CLJYZ7Xq2IrtoOi9Clqg2ZELLjc2YkvCt+UWKx2z5cG7LjfHujvstuaCpilznN5rzbX6jnCqYdx66J+IAndTXcEnJBsvjdKJO9esDXeDIsQmBPwYxca1m5mvGW9jsb7qpiavd8hlBkzJ40TIcSn8ruydtEJRC7M16HJM8nP9trYxY4Tt3E3PEP9sm83eIS1UykYf47S+SqsM8nRyWmVv1MhM7W7VH3d4379Decy1MF5jC3ZWCbf2oVUMn61M2s2uLVXbrZ2sj3Byb0O3sHY3hTdrIoMUeN+x/D3n4UsNzpre5mCMeDKKe8n4UY6zhvM0Ok8u9cwmXP5T/+ag5XuOxJ5/DvpdCActXeWkQJ26LLAzKfpOpIOWdT5bzz5L7ULerlPuoMl8mu/OAH+j8DkR/9nb+cSNPNqrs16Y85/9lg/f03ddPc2tMz1g4b4w370kylda89UDQh6K5Ofnkn6v64ut4eaaOBm/MfNXaP5L2CudOVC3P9p9TwT/U0kAQUOwW7SqgNQ7YAJTssDP7G4UvYOgK/qnoAmipIKf4eARZKfBU4hQPh4cCQgV1gvplRAWJyxPCjmywsmQTRNme2EnYpidGV6khru6hQ91OAceMmeIFQGiZNwnBfgR8RVGBA4SIaJEwyhpFPp7YuIOCIEpJqSKhjEdFQioRf9URHE2XiQIGA3TQD10roxm5GIaB7LGwlywCnCUnxzrh4QicZCEeZzEGU0zR4HUsTD02oK2AgnFPYaPfS+6YRRyyEj0OfJ6rnvQUwJxsEo2UoJ83ISRmFgCJ3qSE4McWSgPZCTyIaGQpzxDKhkDS3scUjJijFgstwjKR9rPSPgbwRt3SYlZ/qWW8rhlt6KQQWJGwphzQWY8lDmhKADSmYqAplmkCQ9qGiaRN8HmJ7/HzXd40zCSJAElxXmPS+blnIWB3glcyE5L9hKT4hvlEUxZz2e6c2K/hJIry8lObVqFoOOAp2FaNoKX9dOE/xxOJmNEnmE+FBIGrQpCvaFQwwz/TQRFuygqIwq0fEKJQtcUaR8yykV3dWpGzVQpIlja0mahakXrlCkfaFrTOaFKP/TUaTZ7SlRB0AoA3BOqIIvKVOtEagBZVKo/m0pVSEo1fjytaoWuqsOsatU/XH2hV79anrCWcKxkZY5ZNYjWtM5mrRBsq1szA9cCynWuf6nr/u6KV7PoFat9Jetfz8fXwA5lsN0rrGFlgtjpKXaxIGks8h4L2YZI1neUraw+Lju7zGr2HJxNnWc/O43Qem60pI2GaSeH2tT2YrWIa61rbwHbvsl2tvWo7dlui9tQ6Ha3vT3gb7nG2+D6ZLgwK65xjYrcnSl3uXtobnKhCzrpTpe6/xyzbsmei92Oavd13YXYdxvG3fBadbydKq95+4jedal3vaxsb7UeiwA22fe++M2vfvfL3/6yybvyZc1jNxo29gb4VwOGEoAPDKhjKniiDOZRgp+04AgXZsJGqrCF8YLhIml4w2zpMI8+DOKviHhHJC5xVk6soxSruCksjpGLX7yUGMNoxjT+iY1fhOMc62THJuqxj2sC5ChBeMgEKvKRjoxk/Cg5Q0JuMkqe/KAoS5kjVNYSk6/8nSwTyMpcroiXBwTmMCdkzPgps5kHgub7qHnN/Wgze94MZ3nIeT10rjM87uynLeu5NXz2Tp7/PI5AT2fQhD6agyns50Q3OJoPNv+po6dj6Dc1etIXJunSzotp3bx3CwTmBqI7TTlNWy2gpAbvPd956VSP5dNUCPU2Ru3qCJJzlUWoddNMXWBR6to4sJ6CrK1B61/z8ta+NLCxcxNsYuD6BMsuTrOjMGxnFDvacVw1QJWN7RDymm2t7vZOpg2Faivj2uKuBLmfYO5koDvdS9W2RCUN71d/+27hrrdK1o2jZ5tA39WUd0k5DXAY31tw+S44lg/OlHcrfKYMb1zCHy7miGNu4hQ/s8VHh/GMs3njuOu4x+MM8uGJfOR2LnnzTu6NnH4zj/x+pb9LoJfv3AHmKq+Jw90AgZTmRQHtPmnOAcjybtBpOn4J+pP/Yn4EpRtj5yTpechA4XQ/Dl2BRRc1dIwTlKpL+OoUzPqsRWDREYGvjExPwsxxIfGtM/vsWkx7Ebw+C6izwXoWxPsT5X4CusvC7qkYAT/b0iW/x4jvoVv7CBpOgk6GsQSGhxHiIa94ETBenZO5ot6JOPnNDxzVKyfBIq+TeDh2Hu7b9jXHS+Dzw/CqizgX+KZBr3MTxHQp2vO8WMH+QbET+wQPHIs8ERh7ZOOT4CrUJWnmXvzqRf4VgLdJEaIqlTs+30SnJ36yVR/yEwxex2o3Pe+TT++wM/8rH6W8+GV/am6b3AguR4merl+i7MN++/FdfRGCmhOGqh/t40dDvmdt/0jQehbhStoHgOzXa/nXfUZweyOhN/SnIfY3gZ0QfWnwBMGnE8NXegpofKxWfr2HBGSkEumEepwXgD80gOf2BNSnEuDUd823OhbICRiIBlDwfRdBNzXoIBVYeRBwef2mE3fkgXGnghZxg4swSToRTD2YZEiYRCzobjORE7mke2cVhVQ0hcgwBQYID5pXbjMIOk84CUpoBlMAgfZASvf3gc4HhEIIBRsoKa8nc+sHgqnXgO8XBSU4ECcog3f4hviXa20nBS84EB1oh25Ig3BYiFGgg/FQO2XoZFr4RVx4DHowiWNQhE03hjOjietwiU+nB/HHDcADiuvxg4MIbY4oBf/89w5XeH6LSIaNeHF6oB4CEUxGuHeVqEaiKAwLkhBs+H9HuIDgJoLkpwdfeAwIOISz+Im1qH9b0IfdkHug5ok+E40O6Eb9kIjUho1Jo417qAeQqAx/6IzFiIfzhnwCOAgTyIliGIiMuIr/1opbkFSFVgio2GW9SEe/mAua8IrIkH6ZCI4Fs4+JcIZlEAq4yA262InySIv0SHP2qAdqKAuxyG4GSTXiGHqFsIyn0IzOFpHQOJFsZ4vz4Q3DCJHPmI0muXgVGQhlNwubFAoISWn9aEj/WHeiUI6vcI4j2ZLh+JKWF5OB4HQxKAg3qWrq+Hnu55GagI/8QwpLCWw52Q//CkkGtyCQ3yBEG/k1HVl7pNCQs9BG7phHxlOSx0d7REcKFzkJGSlsebSSQgKSbcmOK3gLdokIYTgKVVkcBMkxpTiOTymWpECNnECXGglHD1M9iIlwyNiOtzCTlCCSRxlIp+d4eUiIKEkKPgkJ1uiXgRSXTEKWTsl9hCmaseCN+shID+ktubKTf+cLUtkJaSkKf2ksq7OXd8mWWOcLXKkI8EgIuWkcZjknmhmCeJmE0jCYdWBMxVkcCVCHc6IUsRmZeekLb1kHpFmQlRSYVUIAprmZrNiZvcCbbvCa1+hJ3ckc4tkaWYkU0xBSlOB/XnlKB0CdIFIA46mcvml+0kCZ/3xgma0ZSwlwnPLRAG5ClEFolKPgUJOgmLHmTEh1IwUwh9e5nFJoDnPEmqpJTFCFoH8RAALqn4XZm8GxoH0AlJoQnfhhAAfAAEIwozRaozZ6oziaozpaowCwACr6LLIZC/oQnHCQlM2Bcr+poVuYD86pBizlohQXn2KgGZAwnB+KpJL5nyOYD+g5Bup5lliajFoqpuZAn3zQnsQZpmSKmlB5DiWqBgR6pWq6pEpqiQwBoXUgoUp5FP1pbFIaBobTB3EqpzXRpXD2p1rxEZ9pBixKlUcBpUKFqDFBpGXgoeVzFKPXbZIaE006VpD6APahb5sKEtv5AFbaC5+6L/A2qv8g8YUiGg2pmpzRxqofYaZrgKa4iTmPmWq0+hFv+gBfmqsch6F+GqSwMBR4qgZ62qIXV6qE1qsfcTiDiqq2aKhcBq0NAYmhGa226Kx6hq0NIatjYKkcipLWKmXg2hBm06iwipLJWqzYyZxVkalicKrTkKqNJ27p2hApU1j4SgLEyqvGCn1mYS/gya3SCAHvOasD6wp/0TnBeqQJCwHWCa916otmITH2GRP/WgIVq2v7irBhMK33ap4j8LEF9KP4Fq8bahazsqz3uY0e26epcwCfynMNOwyMcSo1CWkTywUB6zn0cLNRx7J0OhfawK7n0LFGwAAqyzUHmoAmyqaGORdUDWCkMsG0RlAA52onA4AdRHt3OXsKsxGx7fqzN9G1UHIAohG2gWe0dvpZWusEARC06wJV5OG20ge3GCu3JvsEBcAANNspA7AA6aS3GTi2F5hanxoCADs=" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0075—2019</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">银行信贷信息系统密码应用技术要求</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Cryptography technical requirements for credit banking information systems</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_2746c227-292b-a9dd-a640-cf8e58a12ec2">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_78395a47-0e37-8a93-0077-5c6feffe8ec1">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_32081aec-5c19-ce30-c53a-2079bc21f152">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_70515449-dd47-e75d-c875-79d7aa164449">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_ea923e2f-b9c1-9658-ecbb-7e66698dc218">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_29fb603c-8f4e-8efc-18d5-8b78f4fb350a">      
+  
+  7　缩略语
+</a></li>
+<li class="h1"><a href="#_c21cd957-6e33-4610-d976-9fa0e3fee3ac">      
+  
+  8　银行信贷信息系统模型
+</a></li>
+<li class="h1"><a href="#_5a51283c-2bda-a79d-24a0-6b5e4f640036">      
+  
+  9　密码应用基本要求和密码应用功能要求
+</a></li>
+<li class="h1"><a href="#_60c0e294-7585-cf27-2a82-212adff45ce7">      
+  
+  10　银行信贷信息系统密码技术安全保护二级要求
+</a></li>
+<li class="h2"><a href="#_597e7062-5ca0-b382-b81f-aaee26997f9d">      
+  
+  10.1　基本要求
+</a></li>
+<li class="h2"><a href="#_c3fa322f-7ed5-68e3-a9f5-aae69604848e">      
+  
+  10.2　密码技术安全要求
+</a></li>
+<li class="h2"><a href="#_6a3b0198-9608-a5c1-e3ae-8590d342f8c3">      
+  
+  10.3　密钥安全与管理要求
+</a></li>
+<li class="h2"><a href="#_38eb12d9-9bbc-8d76-bb53-f3d8dd1b1b36">      
+  
+  10.4　安全管理要求
+</a></li>
+<li class="h1"><a href="#_a62d467a-b33b-5f01-a4da-dcab2112feba">      
+  
+  11　银行信贷信息系统密码技术安全保护三级要求
+</a></li>
+<li class="h2"><a href="#_37643a57-5eb7-3a36-f101-9ca86aa6134d">      
+  
+  11.1　基本要求
+</a></li>
+<li class="h2"><a href="#_602ed1d5-4fb3-48b7-2bd7-3b3b9a3e7322">      
+  
+  11.2　密码技术安全要求
+</a></li>
+<li class="h2"><a href="#_290a3256-d8f3-54f2-1a89-24e2c4601d99">      
+  
+  11.3　密钥安全与管理要求
+</a></li>
+<li class="h2"><a href="#_7cde3039-d8d1-bace-0eac-980453985e0a">      
+  
+  11.4　安全管理要求
+</a></li>
+<li class="h1"><a href="#_66d0bd38-4538-fb36-a810-cc9a5e083aca">      
+  
+  12　附录A（规范性附录） 安全要求对照表
+</a></li>
+<li class="h1"><a href="#_f1444b18-84a3-c46a-7cfe-29ca469310d2">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_2746c227-292b-a9dd-a640-cf8e58a12ec2"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_2746c227-292b-a9dd-a640-cf8e58a12ec2"></a><a class="header" href="#_2746c227-292b-a9dd-a640-cf8e58a12ec2">1　范　围</a></h1><p id="_b9cfa0a3-ebf8-32f6-761c-a2fc90bdb9e3">本标准在 GM/T 0054—2018、JR/T 007—2012 等标准基础上，结合银行信贷系统的特点及该类信息系统等级保护安全建设工作中密码技术的应用需要，从密码安全技术要求、密钥安全与管理要求、安全管理要求三方面，对不同安全保护等级的信贷信息系统中密码应用提出具体的要求。</p><p id="_f184f6e8-beab-5e16-7774-b6eef807f998">本标准适用于指导、规范和评估信贷信息系统中的商用密码应用。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_3657160b-116d-3a1f-b58d-1d6897793cfb">下列文件对于本文件的应用是必不可少的。凡是注日期的引用文件，仅注日期的版本适用于本文件。凡是不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_dc07cc3c-20cf-7fce-7a1a-cbb32b5c1873">GB/T 20547.2—2006 银行业务 安全加密设备（零售） 第 2 部分：金融交易中设备安全符合性检测清单</p>
+
+<p id="_e611e229-3760-dd99-575f-45d7aac4a113">GB/T 21078.1—2007 银行业务 个人识别码的管理与安全 第 1 部分：ATM 和 POS 系统中联机 PIN 处理的基本原则和要求</p>
+
+<p id="_c15af1af-7a3c-854c-36db-5dbf5a22e676">GB/T 21079.1 银行业务 安全加密设备（零售） 第 1 部分：概念、要求和评估方法</p>
+
+<p id="_6fe0a481-8e99-bc4c-860b-637bebfe4588">GM/T 0024 SSL VPN 技术规范</p>
+
+<p id="_b0794b6f-b5c9-cda6-77e3-c3d448b1dfa5">GM/T 0028—2014 密码模块安全要求</p>
+
+<p id="_b3f83c9a-21ed-8f50-baf2-454adf5afd2c">GM/T 0036—2014 采用非接触卡的门禁系统密码应用指南</p>
+
+<p id="_820dbc29-5f31-a78e-f43e-1ec1e795d76c">GM/T 0054—2018 信息系统密码应用基本要求</p>
+
+<p id="_4b3365e3-9d7a-999e-4071-b530071e6162">GM/Z 4001—2013 密码术语</p>
+</div><div id="_78395a47-0e37-8a93-0077-5c6feffe8ec1"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_78395a47-0e37-8a93-0077-5c6feffe8ec1"></a><a class="header" href="#_78395a47-0e37-8a93-0077-5c6feffe8ec1">3　目　次</a></h1><p id="_3346b12a-7f19-b621-f1b6-508d48e79a26">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 3 5 银行信贷信息系统模型 …… 3 6 密码应用基本要求和密码应用功能要求 …… 3 7 银行信贷信息系统密码技术安全保护二级要求 …… 3 7.1 基本要求 …… 3 7.2 密码技术安全要求 …… 4 7.2.1 物理和环境安全 …… 4 7.2.2 网络和通信安全 …… 5 7.2.3 设备和计算安全 …… 5 7.2.4 应用和数据安全 …… 6 7.2.5 密码配用策略要求 …… 7 7.3 密钥安全与管理要求 …… 7 7.3.1 总则 …… 7 7.3.2 密钥安全 …… 7 7.3.3 密钥管理 …… 8 7.4 安全管理要求 …… 10 7.4.1 概述 …… 10 7.4.2 安全管理制度 …… 10 7.4.3 人员管理要求 …… 11 7.4.4 密码设备管理 …… 11 7.4.5 使用密码的业务终端要求 …… 11 8 银行信贷信息系统密码技术安全保护三级要求 …… 12 8.1 基本要求 …… 12 8.2 密码技术安全要求 …… 12 8.2.1 物理和环境安全 …… 12 8.2.2 网络和通信安全 …… 12 8.2.3 设备和计算安全 …… 14 8.2.4 应用和数据安全 …… 15 8.2.5 密码配用策略要求 …… 16 8.3 密钥安全与管理要求 …… 17 8.3.1 总则 …… 17 8.3.2 密钥安全 …… 17 8.3.3 密钥管理 …… 18 8.4 安全管理要求 …… 20 8.4.1 概述 …… 20 8.4.2 安全管理制度 …… 21 8.4.3 人员管理要求 …… 21 8.4.4 密码设备的安全管理 …… 21 附录 A（规范性附录） 安全要求对照表 …… 23 参考文献 …… 25</p></div><div id="_32081aec-5c19-ce30-c53a-2079bc21f152"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_32081aec-5c19-ce30-c53a-2079bc21f152"></a><a class="header" href="#_32081aec-5c19-ce30-c53a-2079bc21f152">4　前　言</a></h1><p id="_ed495b49-9e8d-816f-0c49-04035c3e15f8">本标准是信息安全等级保护银行业金融机构密码技术应用要求相关系列标准之一。与本标准相关的系列标准包括：</p><p id="_85ca5f47-23bf-a950-a804-08e619fe4f68">——GM/T 0073—2019《手机银行信息系统密码应用技术要求》</p><p id="_8c713a2c-9727-3d0f-b6db-6f03236c59c0">——GM/T 0076—2019《银行卡信息系统密码应用技术要求》</p><p id="_ca122843-6765-bc57-4f21-2924d08dad09">——GM/T 0077—2019《银行核心信息系统密码应用技术要求》</p><p id="_72547110-ccc3-27ce-a848-ba437c6f204d">本标准按照GB/T 1.1—2009给出的规则起草。</p><p id="_5769fc10-ef73-4fea-b89c-3241f553d575">本标准由密码行业标准化技术委员会提出并归口。</p><p id="_aaa60cf5-c5af-6cb8-b55b-5a297cef3734">本标准起草单位：国家密码管理局商用密码检测中心、中金金融认证中心有限公司、中国银行股份有限公司、中国民生银行股份有限公司。</p><p id="_85c0e285-f123-7b7f-5312-b8503f4c70e1">本标准主要起草人：邓开勇、谢宗晓、张大健、马瑶瑶、介磊、郭晶莹、张众、杨辰。</p></div><div id="_70515449-dd47-e75d-c875-79d7aa164449"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_70515449-dd47-e75d-c875-79d7aa164449"></a><a class="header" href="#_70515449-dd47-e75d-c875-79d7aa164449">5　引　言</a></h1><p id="_1488ae8b-2923-d22b-d41e-a0756240d63f">本标准与GM/T 0054—2018《信息系统密码应用基本要求》、GM/T 0073—2019《手机银行信息系统密码应用技术要求》、GM/T 0077—2019《银行核心信息系统密码应用技术要求》、GM/T 0076—2019《银行卡信息系统密码应用技术要求》共同构成了信息系统安全等级保护密码技术应用要求的相关配套标准。其中GM/T 0054—2018《信息系统密码应用基本要求》是基础性标准，本标准、GM/T 0073—2019、GM/T 0077—2019及GM/T 0076—2019是在GM/T 0054—2018基础上的进一步细化和扩展。</p><p id="_ce059e9f-7e31-5d24-4f7c-975563d2e022">本标准在GM/T 0054—2018《信息系统密码应用基本要求》、GB/T 22239—2008《信息安全技术 信息系统安全等级保护基本要求》、JR/T 007—2012《金融行业信息系统信息安全等级保护实施指引》等技术标准的基础上，根据现有技术的发展水平，提出和规定了不同安全保护等级的信贷系统保护要求，包括安全技术要求和安全管理要求。本标准适用于指导不同安全保护等级的银行业金融机构信贷系统中密码技术的安全建设、安全使用与监督管理。</p><p id="_366c2156-f7ef-c8d6-1b41-65a8120952bf">银行业金融机构应依据信息安全等级保护有关技术标准与国家、行业主管部门要求，对信贷系统开展包括系统定级在内的信息安全等级保护工作。目前银行业信贷系统安全等级为二级、三级，暂不存在安全级别为一级、四级和五级系统，故本标准暂不对第一级信息系统、四级信息系统和五级信息系统提出具体的密码技术要求。</p><p id="_c3ab094e-21ca-0af8-6251-fd57253f9379">银行信贷信息系统应依据GB/T 22240—2008《信息安全技术 信息系统安全等级保护定级指南》、以及国家主管部门有关要求，进行定级。等级确定后，依据本标准选择相应级别的密码技术保护措施。</p><p id="_1631c706-2a30-38b2-9c8b-5a32d78c3968">在本标准文本的各类安全要求中，“可”表示可以、允许；“宜”表示推荐、建议；“应”表示应该。</p></div><div id="_ea923e2f-b9c1-9658-ecbb-7e66698dc218"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_ea923e2f-b9c1-9658-ecbb-7e66698dc218"></a><a class="header" href="#_ea923e2f-b9c1-9658-ecbb-7e66698dc218">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_a0c1bc03-f64c-7f38-ae2a-a7a3aa3447fd">GM/Z 4001—2013 界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-事件-event"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-事件-event"></a><a class="header" href="#term-事件-event">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>事件</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>event</dfn></b></p>
+<p id="_581d8688-3545-814d-cf89-22420519d2b5">与信息系统安全策略相冲突的进程。</p>
+
+
+<div id="term-密钥加密密钥-key-encryption-key_-KEK"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-密钥加密密钥-key-encryption-key_-KEK"></a><a class="header" href="#term-密钥加密密钥-key-encryption-key_-KEK">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥加密密钥；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key encryption key; KEK</dfn></b></p>
+<p id="_186e9cf1-51ba-f654-02b1-8db1ceb70b94">用于对密钥进行加密或解密的密钥。</p>
+
+
+<div id="term-明文-plaintext"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-明文-plaintext"></a><a class="header" href="#term-明文-plaintext">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>明文</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>plaintext</dfn></b></p>
+<p id="_f852a029-c026-80d8-3e44-ccf73f50afe1">未加密的数据或解密还原后的数据。</p>
+
+
+<div id="term-密码协议-cryptographic-protocol"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-密码协议-cryptographic-protocol"></a><a class="header" href="#term-密码协议-cryptographic-protocol">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密码协议</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>cryptographic protocol</dfn></b></p>
+<p id="_cb474a9f-0aa9-33ee-7f60-085ad182e35e">两个或两个以上参与者使用密码算法，按照约定的规则，为达到某种特定目的而采取的一系列步骤。</p>
+
+
+<div id="term-密钥管理-key-management"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-密钥管理-key-management"></a><a class="header" href="#term-密钥管理-key-management">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥管理</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key management</dfn></b></p>
+<p id="_b2ba6273-ef70-bfec-ad68-f58fb9eb06ae">根据安全策略，对密钥的产生、分发、存储、更新、归档、撤销、备份、恢复和销毁等密钥全生命周期的管理。</p>
+
+
+<div id="term-密钥生命周期-key-lifetime"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-密钥生命周期-key-lifetime"></a><a class="header" href="#term-密钥生命周期-key-lifetime">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥生命周期</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key lifetime</dfn></b></p>
+<p id="_ed06d72c-9d4f-dac1-17f0-8700b23aee79">密钥的产生、登记、认证、注销、分发、安装、存储、归档、撤销、衍生和销毁的一系列完整事件周期。</p>
+
+
+<div id="term-密钥生成-key-generation"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-密钥生成-key-generation"></a><a class="header" href="#term-密钥生成-key-generation">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥生成</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key generation</dfn></b></p>
+<p id="_626da397-ad5c-5878-1669-19eb2865eb12">按特定规则生成密钥的过程。</p>
+
+
+<div id="term-密钥存储-key-storage"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-密钥存储-key-storage"></a><a class="header" href="#term-密钥存储-key-storage">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥存储</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key storage</dfn></b></p>
+<p id="_9dd9d62e-b738-3d3c-2546-99200c0201cd">将密钥保存在指定受控空间的过程。</p>
+
+
+<div id="term-密钥分发-key-distribution"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-密钥分发-key-distribution"></a><a class="header" href="#term-密钥分发-key-distribution">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥分发</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key distribution</dfn></b></p>
+<p id="_41e541d2-cffc-7303-22aa-293c52bfdb5b">按照安全协议将密钥分配给对应实体的过程。</p>
+
+
+<div id="term-密钥备份-key-backup"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-密钥备份-key-backup"></a><a class="header" href="#term-密钥备份-key-backup">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥备份</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key backup</dfn></b></p>
+<p id="_e631644d-6b69-5f6d-5e8a-88c2c0910365">从密码设备中将密钥安全复制到存储载体的过程，备份的密钥用于密钥恢复。</p>
+
+
+<div id="term-密钥恢复-key-recovery"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-密钥恢复-key-recovery"></a><a class="header" href="#term-密钥恢复-key-recovery">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥恢复</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key recovery</dfn></b></p>
+<p id="_505ab17c-7d0d-88d1-49a6-e1a47c6f491c">将归档或备份的密钥恢复到可用状态的过程。</p>
+
+
+<div id="term-密钥归档-key-archive"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-密钥归档-key-archive"></a><a class="header" href="#term-密钥归档-key-archive">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥归档</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key archive</dfn></b></p>
+<p id="_414f3ccd-be46-aa21-9852-8d6b5016c715">将已分发且不再使用的密钥分类记录并安全保存的管理过程。</p>
+
+
+<div id="term-密钥销毁-key-destruction"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-密钥销毁-key-destruction"></a><a class="header" href="#term-密钥销毁-key-destruction">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥销毁</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key destruction</dfn></b></p>
+<p id="_d5766629-aa0b-2672-d53b-ba71444a0685">将密钥通过物理或逻辑的方式消除，使其无法再恢复。</p>
+
+
+<div id="term-密钥信封-key-mailer"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-密钥信封-key-mailer"></a><a class="header" href="#term-密钥信封-key-mailer">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥信封</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key mailer</dfn></b></p>
+<p id="_9d12c6dd-b389-aac2-8622-2a9aa09de9da">用于向已授权人员传送密钥组件的“防篡改”信封。</p>
+
+
+<div id="term-信贷系统-credit-system"><h2 class="TermNum" id="_5893a3cd-98a9-2c7f-f364-c28d5ed2292c"><a class="anchor" href="#term-信贷系统-credit-system"></a><a class="header" href="#term-信贷系统-credit-system">6.15</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>信贷系统</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>credit system</dfn></b></p>
+<p id="_a7627bea-f15b-0962-8f44-0ea6e99f61a0">运行、管理和处理信贷业务的信息系统。</p>
+
+
+<div id="term-访问控制-access-control"><h2 class="TermNum" id="_ac022e5d-2e20-dc09-cf0a-86d533e58d0a"><a class="anchor" href="#term-访问控制-access-control"></a><a class="header" href="#term-访问控制-access-control">6.16</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>访问控制</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>access control</dfn></b></p>
+<p id="_4920c2ab-3e7e-e798-4163-c3270fea18b1">按照特定策略，允许或拒绝用户对资源访问的一种机制。</p>
+
+
+<div id="term-生物识别-biometric-authentication"><h2 class="TermNum" id="_9a1874b8-47fc-2e4e-49da-70a70765bbf1"><a class="anchor" href="#term-生物识别-biometric-authentication"></a><a class="header" href="#term-生物识别-biometric-authentication">6.17</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>生物识别</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>biometric authentication</dfn></b></p>
+<p id="_e7a9ccd9-3be7-51dc-2208-65b6e5eb1d48">利用人体固有的生理特性（如指纹、虹膜）与行为特征来进行个人身份的鉴定，是使用密码技术进行身份认证的辅助认证措施。</p>
+
+</div><div id="_29fb603c-8f4e-8efc-18d5-8b78f4fb350a"><h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566"><a class="anchor" href="#_29fb603c-8f4e-8efc-18d5-8b78f4fb350a"></a><a class="header" href="#_29fb603c-8f4e-8efc-18d5-8b78f4fb350a">7　缩略语</a></h1><p id="_1826ab40-8d89-fe71-5c9b-eeed30ee270d">下列缩略语适用于本文件。</p><p id="_7e6352d2-9446-c265-2ea2-4c20f1db9bdd">MAC 消息鉴别码（Message Authentication Code）</p><p id="_783b8090-ce79-9d43-790e-dec22014445f">OTP 一次性口令（One-Time Password）</p><p id="_0bd14153-452b-c1ae-2d10-2959a56858bc">PIN 个人标识码（Personal Identification Number）</p><p id="_83459b19-08a2-2737-2645-5c074f3b3655">SSL 安全套接层（Secure Sockets Layer）</p><p id="_f7609490-c029-c010-e93b-488b809f0ec5">TCM 可信密码模块（Trusted Cryptography Module）</p><p id="_182fb56d-37e0-3a59-58e2-ef6e5e71fea1">TLS 安全传输层协议（Transport Layer Security）</p><p id="_28ee4c87-c031-c857-f904-f525b8dc900f">VPN 虚拟专用网络（Virtual Private Network）</p></div><div id="_c21cd957-6e33-4610-d976-9fa0e3fee3ac"><h1 id="_31151351-6514-46bd-a192-053b725ad2d1"><a class="anchor" href="#_c21cd957-6e33-4610-d976-9fa0e3fee3ac"></a><a class="header" href="#_c21cd957-6e33-4610-d976-9fa0e3fee3ac">8　银行信贷信息系统模型</a></h1><p id="_fe94040e-4f92-3f9c-13ff-d5ed6e27077e">典型的银行信贷信息系统由信贷系统操作终端及信贷业务处理服务端组成，如图 1 所示。</p><p id="_6a0840ee-d774-e51a-2f49-1fa0ced4549a">[FIGURE] 图 1 典型银行信贷信息系统的基本架构</p><p id="_6844a787-fc56-54f7-5777-ae6d465df613">用户：具有对信贷系统操作终端进行操作行为的主体。</p><p id="_4704bd3b-1252-758b-cfdf-3bf3a78539a9">信贷系统操作终端：指在银行信贷信息系统中用户可触碰到的、能够为用户提供信贷业务服务的软硬件实体。</p><p id="_e6b1cc17-5e60-61e1-57ed-d32c5020013d">信贷业务处理服务端：指在银行信贷信息系统中用户不可直接触碰到、处理信贷业务流程的软硬件实体。</p><p id="_90ac270e-165e-e88f-9b00-810f872f8331">边界：指主体之间互联互通的界限，包括交互边界、网络边界、物理边界等。</p></div><div id="_5a51283c-2bda-a79d-24a0-6b5e4f640036"><h1 id="_4eff1ee5-5fc5-a452-0ff1-27f76256e7bb"><a class="anchor" href="#_5a51283c-2bda-a79d-24a0-6b5e4f640036"></a><a class="header" href="#_5a51283c-2bda-a79d-24a0-6b5e4f640036">9　密码应用基本要求和密码应用功能要求</a></h1><p id="_aeca194b-e32d-6316-db6e-c30acd4fe81b">银行信贷信息系统密码应用基本要求和密码应用功能要求遵照 GM/T 0054—2018 第 5 章、第 6 章的要求。</p></div><div id="_60c0e294-7585-cf27-2a82-212adff45ce7"><h1 id="_d64c422c-eea4-a6c9-7db7-62b4a354df8c"><a class="anchor" href="#_60c0e294-7585-cf27-2a82-212adff45ce7"></a><a class="header" href="#_60c0e294-7585-cf27-2a82-212adff45ce7">10　银行信贷信息系统密码技术安全保护二级要求</a></h1><div id="_597e7062-5ca0-b382-b81f-aaee26997f9d"><h2 id="_c7f6969f-e65a-e35b-de9d-328cd93752f4"><a class="anchor" href="#_597e7062-5ca0-b382-b81f-aaee26997f9d"></a><a class="header" href="#_597e7062-5ca0-b382-b81f-aaee26997f9d">10.1　基本要求</a></h2>
+
+<p id="_b05c365d-f218-5e28-75c4-eab87c261bc3">应满足 GM/T 0054—2018 中第二级指标要求。</p>
+
+<p id="_1e44ab4e-9150-8a04-416f-4a6c85cb5e3d">1）该级别的全部安全要求与其他级别的对比请参照附录 A 安全要求对照表，下同。</p>
+</div><div id="_c3fa322f-7ed5-68e3-a9f5-aae69604848e"><h2 id="_7aa1af83-ae74-242e-41b5-486d209f940b"><a class="anchor" href="#_c3fa322f-7ed5-68e3-a9f5-aae69604848e"></a><a class="header" href="#_c3fa322f-7ed5-68e3-a9f5-aae69604848e">10.2　密码技术安全要求</a></h2>
+
+<div id="_ca2a7643-d5ce-6c89-52ef-9b7a8a15a97d"><h3><a class="anchor" href="#_ca2a7643-d5ce-6c89-52ef-9b7a8a15a97d"></a><a class="header" href="#_ca2a7643-d5ce-6c89-52ef-9b7a8a15a97d">10.2.1　物理和环境安全</a></h3>
+
+<div id="_d4e1ab1c-d50f-cb6b-b8be-3fb34ee2c88c"><h4><a class="anchor" href="#_d4e1ab1c-d50f-cb6b-b8be-3fb34ee2c88c"></a><a class="header" href="#_d4e1ab1c-d50f-cb6b-b8be-3fb34ee2c88c">10.2.1.1　7.2.1.1 总则</a></h4>
+
+<p id="_f541ac9d-5246-c123-ede8-072bc07d34a1">参照 GM/T 0054—2018 中物理和环境安全密码应用总则。</p>
+</div>
+
+<div id="_3f4f2ff4-ca91-4f1e-15a7-38a1f17a4ec9"><h4><a class="anchor" href="#_3f4f2ff4-ca91-4f1e-15a7-38a1f17a4ec9"></a><a class="header" href="#_3f4f2ff4-ca91-4f1e-15a7-38a1f17a4ec9">10.2.1.2　7.2.1.2 密码硬件安全</a></h4>
+
+<p id="_e3f8fdf0-0ed5-a625-6e94-936b0c2273a0">“密码硬件安全”“物理和环境安全”和“电子门禁系统”是银行信贷信息系统“物理和环境安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“物理和环境安全-密码硬件安全”指标做如下要求：</p>
+
+<p id="_d362d656-df08-eb13-d43d-abb50ff44776">a) 系统的专用硬件或固件以及密码设备应具有有效的物理安全保护措施；</p>
+
+<p id="_b7e0dcc8-dc7b-c8e7-0845-25e35e680241">注：本标准中“有效措施”是指能满足“保证项”要求的手段或能实现系统设定的安全目标的方法。以下注释同</p>
+
+<p id="_c342b868-e75d-07c1-2c7d-db6423410a01">b) 系统的专用硬件或固件以及密码设备应满足运行环境可靠性要求。</p>
+</div>
+
+<div id="_baf4fd0e-3360-7c7d-ff1b-9f7a629bc23a"><h4><a class="anchor" href="#_baf4fd0e-3360-7c7d-ff1b-9f7a629bc23a"></a><a class="header" href="#_baf4fd0e-3360-7c7d-ff1b-9f7a629bc23a">10.2.1.3　7.2.1.3 物理环境安全</a></h4>
+
+<p id="_a5d88a1f-5932-bbf6-feec-f0bb386a0a61">“密码硬件安全”“物理和环境安全”和“电子门禁系统”是银行信贷信息系统“物理和环境安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“物理和环境安全-物理环境安全”指标做如下要求：</p>
+
+<p id="_e7061ff0-46a7-8e11-1b2c-aff129ced661">宜使用密码技术的真实性功能来保护物理访问控制身份鉴别信息，保证重要区域进入人员身份的真实性。</p>
+</div>
+
+<div id="_c1c5e73b-1087-6038-2dfe-6e63e20a7f21"><h4><a class="anchor" href="#_c1c5e73b-1087-6038-2dfe-6e63e20a7f21"></a><a class="header" href="#_c1c5e73b-1087-6038-2dfe-6e63e20a7f21">10.2.1.4　7.2.1.4 电子门禁系统</a></h4>
+
+<p id="_6c2c5399-335b-342c-daca-7c89aa54c9d3">“密码硬件安全”“物理和环境安全”和“电子门禁系统”是银行信贷信息系统“物理和环境安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“物理和环境安全-电子门禁系统”指标做如下要求：</p>
+
+<p id="_cc338e48-8113-e8b5-afe4-1306462075bb">a) 宜使用密码技术的完整性功能来保证电子门禁系统进出记录的完整性；</p>
+
+<p id="_ef707a4e-79ee-a708-ef63-b34a70a0c5c1">b) 采用的门禁系统资质、架构、部署应符合 GM/T 0036—2014 技术规范；</p>
+
+<p id="_1dbc74cb-450b-59e7-cac9-450afd8f0a31">c) 宜制定相应规章制度以确保门禁系统使用的合规性、正确性、有效性。</p>
+</div>
+</div>
+
+<div id="_ed5afae8-6423-e0eb-a246-13cbbae97d76"><h3><a class="anchor" href="#_ed5afae8-6423-e0eb-a246-13cbbae97d76"></a><a class="header" href="#_ed5afae8-6423-e0eb-a246-13cbbae97d76">10.2.2　网络和通信安全</a></h3>
+
+<div id="_6f59519f-8145-acc2-619d-34355a4e5088"><h4><a class="anchor" href="#_6f59519f-8145-acc2-619d-34355a4e5088"></a><a class="header" href="#_6f59519f-8145-acc2-619d-34355a4e5088">10.2.2.1　7.2.2.1 总则</a></h4>
+
+<p id="_deb8a2f4-ed96-a13c-baf2-f4b52fbf1ff3">参照 GM/T 0054—2018 中网络和通信安全密码应用总则。</p>
+</div>
+
+<div id="_e028a989-e6d3-7ba8-39bd-6122c2ba5b06"><h4><a class="anchor" href="#_e028a989-e6d3-7ba8-39bd-6122c2ba5b06"></a><a class="header" href="#_e028a989-e6d3-7ba8-39bd-6122c2ba5b06">10.2.2.2　7.2.2.2 通信安全</a></h4>
+
+<p id="_702bc6a2-dae8-ca8c-1d54-edcdb66e2f4a">“通信安全”和“身份鉴别”是银行信贷信息系统“网络和通信安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“网络和通信安全-通信安全”指标做如下要求：</p>
+
+<p id="_078e04e0-7081-4d69-eb95-c0de9aeafbf9">a) 为防止访问通讯数据被篡改、截获、假冒和重用，宜使用密码技术的完整性服务、机密性服务和真实性服务对网络边界、系统资源访问控制信息进行保护；</p>
+
+<p id="_9e622f5b-3e72-6167-fecc-7eccdec7ae50">b) 在进行数据传输时，宜使用数字证书、加密解密等密码技术，建立安全的传输层会话通道。</p>
+</div>
+
+<div id="_f56e6db5-5c20-1e62-4968-658a08f06568"><h4><a class="anchor" href="#_f56e6db5-5c20-1e62-4968-658a08f06568"></a><a class="header" href="#_f56e6db5-5c20-1e62-4968-658a08f06568">10.2.2.3　7.2.2.3 身份鉴别</a></h4>
+
+<p id="_98f4da48-2778-955a-bd37-ebef5e9e1efe">“通信安全”和“身份鉴别”是银行信贷信息系统“网络和通信安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“网络和通信安全-身份鉴别”指标做如下要求：</p>
+
+<p id="_86ac30cf-92cb-6a9d-911e-d9adce08e74b">a) 在对登录网络设备的用户进行身份鉴别时，为防止鉴别信息被重用和假冒，宜使用密码技术的真实性服务对鉴别信息进行防重用和防假冒保护，其密码功能应确保正确、有效；</p>
+
+<p id="_788d1714-ea63-e047-7a59-2676fdfbe27c">b) 网络设备系统管理用户身份标识应具有不易被冒用的特点，关键网络设备的静态密码应在 6 位以上，由字母、数字、符号等混合组成并定期更换；</p>
+
+<p id="_1f93ea8d-5ee5-b1ba-f70c-e4ded3dcfc07">c) 在执行网络远程管理时，为防止鉴别信息在传输过程中被泄露，宜使用密码技术的机密性服务对鉴别信息进行机密性保护，其密码功能应确保正确、有效；</p>
+
+<p id="_15aff87c-b37c-2706-2904-8eeb20fed22a">d) 信息系统对通过身份认证后的实体，应使用密码技术生成唯一的随机的标识符，并确保该功能正确、有效。</p>
+</div>
+</div>
+
+<div id="_d79fc3c6-7188-bbfd-1857-a11068366beb"><h3><a class="anchor" href="#_d79fc3c6-7188-bbfd-1857-a11068366beb"></a><a class="header" href="#_d79fc3c6-7188-bbfd-1857-a11068366beb">10.2.3　设备和计算安全</a></h3>
+
+<div id="_2e3f6ba3-567f-53f3-4d31-f6d3f90d0bbe"><h4><a class="anchor" href="#_2e3f6ba3-567f-53f3-4d31-f6d3f90d0bbe"></a><a class="header" href="#_2e3f6ba3-567f-53f3-4d31-f6d3f90d0bbe">10.2.3.1　7.2.3.1 总则</a></h4>
+
+<p id="_4a91d6d5-702b-ab7b-b9b2-fbce38afa441">参照 GM/T 0054—2018 中设备和计算安全密码应用总则。</p>
+</div>
+
+<div id="_10d4a8b3-478c-1060-3005-5af75cca145d"><h4><a class="anchor" href="#_10d4a8b3-478c-1060-3005-5af75cca145d"></a><a class="header" href="#_10d4a8b3-478c-1060-3005-5af75cca145d">10.2.3.2　7.2.3.2 审计记录</a></h4>
+
+<p id="_c325c483-9fcb-d07d-1c0a-9e42792e972d">“审计记录”“访问控制”“身份鉴别”“验证码与动态口令”和“密码模块”是银行信贷信息系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“设备和计算安全-审计记录”指标做如下要求：</p>
+
+<p id="_8b6f992d-163b-04eb-589e-a297526ca295">为防止审计记录被非法修改，宜使用密码技术的完整性服务对审计记录进行完整性保护，其密码功能应确保正确、有效。</p>
+</div>
+
+<div id="_e2045c91-56ee-f1d9-d6f8-ac301df2d1d2"><h4><a class="anchor" href="#_e2045c91-56ee-f1d9-d6f8-ac301df2d1d2"></a><a class="header" href="#_e2045c91-56ee-f1d9-d6f8-ac301df2d1d2">10.2.3.3　7.2.3.3 访问控制</a></h4>
+
+<p id="_1840a7e6-7d61-bf02-d0d9-955b3e8c0e8a">“审计记录”“访问控制”“身份鉴别”“验证码与动态口令”和“密码模块”是银行信贷信息系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“设备和计算安全-访问控制”指标做如下要求：</p>
+
+<p id="_f05d0d1f-3127-33e3-d569-870dbf682289">a) 在访问控制机制方面，为防止系统资源访问控制信息被篡改，宜使用密码技术的完整性服务对系统资源访问控制信息进行完整性保护，其密码功能应确保正确、有效；</p>
+
+<p id="_18006fa9-f5fc-fbef-0114-609785ab4a22">b) 宜使用密码技术的完整性功能来保证重要信息资源敏感标记的完整性。</p>
+</div>
+
+<div id="_1d851515-34b4-b7d2-09c6-6b16328dd4d5"><h4><a class="anchor" href="#_1d851515-34b4-b7d2-09c6-6b16328dd4d5"></a><a class="header" href="#_1d851515-34b4-b7d2-09c6-6b16328dd4d5">10.2.3.4　7.2.3.4 身份鉴别</a></h4>
+
+<p id="_9a0738b3-4fec-d09d-6b72-2770423f7d52">“审计记录”“访问控制”“身份鉴别”“验证码与动态口令”和“密码模块”是银行信贷信息系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“设备和计算安全-身份鉴别”指标做如下要求：</p>
+
+<p id="_cf87f1df-b631-6271-d726-b5c20ec0add7">a) 在身份鉴别机制中，为防止鉴别信息被假冒和重用，宜使用密码技术的真实性服务对鉴别信息进行防假冒和重用保护，其密码功能应确保正确、有效；</p>
+
+<p id="_a110f810-3cdc-4d90-8c6d-4d4e790f26b1">b) 宜使用安全散列函数对用户的口令进行处理，然后再进入身份鉴别模块，散列函数应确保正确、有效；</p>
+
+<p id="_42caa5a4-e62f-0143-5967-eafef5612bd6">c) 在进行关键业务流程，如转账、交易、修改资料时，宜使用多种密码技术保证用户身份的真实性、有效性；</p>
+
+<p id="_efed37ce-55b6-123a-c592-cb70ce98f0b9">d) 操作系统和数据库系统管理用户身份标识应具有不易被冒用的特点，关键系统的静态口令应在 6 位以上，由字母、数字、符号等混合组成并定期更换。</p>
+</div>
+
+<div id="_2c0f42cb-a354-5769-a568-d09d4409f636"><h4><a class="anchor" href="#_2c0f42cb-a354-5769-a568-d09d4409f636"></a><a class="header" href="#_2c0f42cb-a354-5769-a568-d09d4409f636">10.2.3.5　7.2.3.5 验证码与动态口令</a></h4>
+
+<p id="_3fdcd717-3d74-e4f7-4bd2-8b8ea6af2e38">“审计记录”“访问控制”“身份鉴别”“验证码与动态口令”和“密码模块”是银行信贷信息系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“设备和计算安全-验证码与动态口令”指标做如下要求：</p>
+
+<p id="_f7c7a54e-e12e-d46c-590c-aeda740b35c4">a) 使用手机短信或其他渠道发送验证码时，应使用正确的密码技术，确保发送的动态口令完全随机，不可预测；</p>
+
+<p id="_45511ed6-957f-47d2-70e4-e257601527e9">b) 使用手机短信或其他渠道发送验证码时，应确保不会泄露验证码的内容；</p>
+
+<p id="_8df6af28-9917-6109-4e90-753a510e47f0">c) 如果使用 OTP 令牌进行身份校验，应使用正确的密码技术，确保 OTP 完全随机，不可预测。</p>
+</div>
+
+<div id="_b08eceee-e64a-c8c6-e7f5-c36b189857a3"><h4><a class="anchor" href="#_b08eceee-e64a-c8c6-e7f5-c36b189857a3"></a><a class="header" href="#_b08eceee-e64a-c8c6-e7f5-c36b189857a3">10.2.3.6　7.2.3.6 密码模块</a></h4>
+
+<p id="_2fc18db7-0146-b22e-99f7-fb9be3fced76">“审计记录”“访问控制”“身份鉴别”“验证码与动态口令”和“密码模块”是银行信贷信息系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“设备和计算安全-密码模块”指标做如下要求：</p>
+
+<p id="_d9667cb7-e0c6-5a2c-5551-32e699579aee">应使用符合 GM/T 0028—2014 的二级及以上密码模块或通过国家密码管理部门核准的硬件密码产品实现密码运算和密钥管理；</p>
+
+<p id="_e06ddbe4-21e9-6d4e-06ab-24281a88e395">a) 系统的专用硬件或固件以及密码设备应实现授权控制、非授权访问的检测、运行状态指示等安全功能，保证密码模块能够在核准的工作模式下正确运行；</p>
+
+<p id="_98351f16-7c20-dc3d-7111-7aaa96a520ed">b) 系统的专用硬件或固件以及密码设备应能够防止非授权地泄露模块的内容或关键安全参数；</p>
+
+<p id="_29cc422d-fb10-7709-99f4-16114140ed8e">c) 系统的专用硬件或固件以及密码设备应能够防止对密码模块和密码算法进行非授权或检测不到的修改。</p>
+</div>
+</div>
+
+<div id="_7f861f3d-f02c-6a93-2975-d183813adb23"><h3><a class="anchor" href="#_7f861f3d-f02c-6a93-2975-d183813adb23"></a><a class="header" href="#_7f861f3d-f02c-6a93-2975-d183813adb23">10.2.4　应用和数据安全</a></h3>
+
+<div id="_749a1453-2331-b803-a31a-bc0f7b4373cb"><h4><a class="anchor" href="#_749a1453-2331-b803-a31a-bc0f7b4373cb"></a><a class="header" href="#_749a1453-2331-b803-a31a-bc0f7b4373cb">10.2.4.1　7.2.4.1 总则</a></h4>
+
+<p id="_32721af8-03c8-9034-5569-5b9b97f59308">参照 GM/T 0054—2018 中应用和数据安全密码应用总则。</p>
+</div>
+
+<div id="_7ef42b05-65ed-2568-829c-f59160241a33"><h4><a class="anchor" href="#_7ef42b05-65ed-2568-829c-f59160241a33"></a><a class="header" href="#_7ef42b05-65ed-2568-829c-f59160241a33">10.2.4.2　7.2.4.2 数据传输</a></h4>
+
+<p id="_5899c797-289a-d5aa-db5c-5995c232d7ba">“数据传输”“数据存储”和“终端应用”是银行信贷信息系统“应用和数据安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“应用和数据安全-数据传输”指标做如下要求：</p>
+
+<p id="_0c7257dc-df40-c978-5dba-da9514f602a6">a) 在数据传输安全方面，宜使用密码技术的完整性服务实现对重要用户数据在传输过程中的完整性校验，其密码功能应确保正确、有效；</p>
+
+<p id="_ba1588c6-f78f-535c-b522-7bcdcf38a267">b) 通过客户端发送的报文的关键要素宜利用密码技术进行数字签名，以确保支付内容的真实性和不可抵赖性；</p>
+
+<p id="_707f302d-0ab3-16d8-cc19-1cc62ed2bae8">c) 对于通过互联网对外提供服务的系统，在通信过程中的整个报文或会话过程，应通过专用的通信协议或加密的方式保证通信过程的机密性；</p>
+
+<p id="_052eff5b-8e25-f7c6-5d2a-c884900f1e74">d) 应使用交易信息的安全通道传输协议（SSL/TLS，且应符合 GM/T 0024 要求）进行加密传输。</p>
+</div>
+
+<div id="_24908a65-393f-56fc-e12c-1d0a1492813b"><h4><a class="anchor" href="#_24908a65-393f-56fc-e12c-1d0a1492813b"></a><a class="header" href="#_24908a65-393f-56fc-e12c-1d0a1492813b">10.2.4.3　7.2.4.3 数据存储</a></h4>
+
+<p id="_648d0400-5a5a-744c-b25f-d270bf7b2e28">“数据传输”“数据存储”和“终端应用”是银行信贷信息系统“应用和数据安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“应用和数据安全-数据存储”指标做如下要求：</p>
+
+<p id="_63bbbc26-b778-822e-49d1-16926e8d7b7b">在数据存储安全方面，可使用密码技术的完整性服务来实现对系统管理数据、鉴别信息、关键配置信息和重要业务数据在存储过程中完整性检测，其密码功能应确保正确、有效。</p>
+</div>
+
+<div id="_bd35db78-d234-7c4a-386c-9128eea32c85"><h4><a class="anchor" href="#_bd35db78-d234-7c4a-386c-9128eea32c85"></a><a class="header" href="#_bd35db78-d234-7c4a-386c-9128eea32c85">10.2.4.4　7.2.4.4 终端应用</a></h4>
+
+<p id="_be9925d9-e373-36c5-e7cb-d46bcd50993a">“数据传输”“数据存储”和“终端应用”是银行信贷信息系统“应用和数据安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“应用和数据安全-终端应用”指标做如下要求：</p>
+
+<p id="_65793ac8-b5cf-1c98-2898-612b100af729">a) 宜使用密码技术的完整性服务来实现重要程序完整性校验，其密码功能应确保正确、有效；</p>
+
+<p id="_1afda000-7aa6-68ad-7ce1-0535d76b0cd1">b) 终端应用不应明文或编码存储用户的口令、支付密码等敏感信息；</p>
+
+<p id="_2f48e0b2-d73e-a11c-5433-2426bf399fe1">c) 终端应用在处理用户输入的敏感数据时，如口令、支付密码等，宜采取安全措施，保证敏感数据的机密性，确保不被非授权获取。</p>
+</div>
+</div>
+
+<div id="_c55329b3-afdd-be59-95ff-2b97f9affc27"><h3><a class="anchor" href="#_c55329b3-afdd-be59-95ff-2b97f9affc27"></a><a class="header" href="#_c55329b3-afdd-be59-95ff-2b97f9affc27">10.2.5　密码配用策略要求</a></h3>
+
+<div id="_63f9098e-4f15-6ffc-3ec9-1e11b2e6fc3e"><h4><a class="anchor" href="#_63f9098e-4f15-6ffc-3ec9-1e11b2e6fc3e"></a><a class="header" href="#_63f9098e-4f15-6ffc-3ec9-1e11b2e6fc3e">10.2.5.1　7.2.5.1 密码算法配用</a></h4>
+
+<p id="_ac075d65-293e-f614-b36e-0fe3585bb34d">“密码算法配用”“密码协议使用”和“密码设备使用”是银行信贷信息系统“密码配用策略要求”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密码配用策略要求-密码算法配用”指标做如下要求：</p>
+
+<p id="_d2866ba7-ba62-9a19-3faf-edd90b7e73d3">宜采用国家密码管理主管部门批准使用的算法。</p>
+</div>
+
+<div id="_f843299a-759f-85da-3dcd-19dad0f8c939"><h4><a class="anchor" href="#_f843299a-759f-85da-3dcd-19dad0f8c939"></a><a class="header" href="#_f843299a-759f-85da-3dcd-19dad0f8c939">10.2.5.2　7.2.5.2 密码协议使用</a></h4>
+
+<p id="_751a046d-0210-a80c-7446-08a4c72151c3">“密码算法配用”“密码协议使用”和“密码设备使用”是银行信贷信息系统“密码配用策略要求”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密码配用策略要求-密码协议使用”指标做如下要求：</p>
+
+<p id="_40756bb7-96c4-ac54-1e0a-c7a17871cc9a">宜采用通过国家密码管理主管部门安全性评审的密码协议实现密码功能。</p>
+</div>
+
+<div id="_3211cc77-5334-5fc9-0684-b4b2c30b849a"><h4><a class="anchor" href="#_3211cc77-5334-5fc9-0684-b4b2c30b849a"></a><a class="header" href="#_3211cc77-5334-5fc9-0684-b4b2c30b849a">10.2.5.3　7.2.5.3 密码设备使用</a></h4>
+
+<p id="_c4bb138c-70f9-b983-2e1f-20fd2b9f44af">“密码算法配用”“密码协议使用”和“密码设备使用”是银行信贷信息系统“密码配用策略要求”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密码配用策略要求-密码设备使用”指标做如下要求：</p>
+
+<p id="_7711c79e-723e-863d-9fb0-d29426eb7255">a) 宜选用国家密码管理主管部门批准的密码设备；</p>
+
+<p id="_90bfc36c-3c22-bbc4-3dff-420e50ff51fe">b) 信源加密、完整性校验、身份鉴别应选用可信密码模块 TCM、智能密码钥匙、智能 IC 卡、密码卡、密码设备等密码设备；</p>
+
+<p id="_d8f16b57-0582-760a-21d8-1a86681a4e52">c) 信道加密应选用链路密码设备、网络密码设备、VPN 密码设备、VPN 安全网关等密码设备；</p>
+
+<p id="_da550cc6-5b55-4b7a-b1cb-fa02e7054a30">d) 应采用符合 GM/T 0028—2014 的二级及以上密码模块或通过国家密码管理部门核准的硬件密码产品实现密码运算和密钥管理。</p>
+</div>
+</div>
+</div><div id="_6a3b0198-9608-a5c1-e3ae-8590d342f8c3"><h2 id="_d796da0e-7c78-366b-b4fd-c452fdadcf2b"><a class="anchor" href="#_6a3b0198-9608-a5c1-e3ae-8590d342f8c3"></a><a class="header" href="#_6a3b0198-9608-a5c1-e3ae-8590d342f8c3">10.3　密钥安全与管理要求</a></h2>
+
+<div id="_62feaf6e-9383-ebf8-2400-6d6fcb2b60f9"><h3><a class="anchor" href="#_62feaf6e-9383-ebf8-2400-6d6fcb2b60f9"></a><a class="header" href="#_62feaf6e-9383-ebf8-2400-6d6fcb2b60f9">10.3.1　总则</a></h3>
+
+<p id="_57d2f921-bcd4-1d4a-62d3-351b690ea50c">参照 GM/T 0054—2018 中密钥管理总则。</p>
+</div>
+
+<div id="_90bbd7be-5dea-ff2d-7d83-7e6fdc290f50"><h3><a class="anchor" href="#_90bbd7be-5dea-ff2d-7d83-7e6fdc290f50"></a><a class="header" href="#_90bbd7be-5dea-ff2d-7d83-7e6fdc290f50">10.3.2　密钥安全</a></h3>
+
+<div id="_6967cfab-483b-d5ec-4c73-08649fd002c2"><h4><a class="anchor" href="#_6967cfab-483b-d5ec-4c73-08649fd002c2"></a><a class="header" href="#_6967cfab-483b-d5ec-4c73-08649fd002c2">10.3.2.1　7.3.2.1 密钥生成</a></h4>
+
+<p id="_b673a295-4dfd-deee-2a64-776304ee80e6">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥安全-密钥生成”指标做如下要求：</p>
+
+<p id="_1be0324c-7677-214e-54a1-b6d6c9c81f22">a) 应使用符合国家标准的随机数发生器产生密钥；</p>
+
+<p id="_c5ed04e8-c208-aa6e-2ce0-cc4943455874">b) 应使用国家密码管理主管部门批准的硬件物理噪声源产生随机数；</p>
+
+<p id="_867b9e81-3fa3-1564-03d0-30b4dd60bc7d">c) 密钥应在密码设备内部产生，不得以明文方式出现在密码设备之外；</p>
+
+<p id="_a37ab0c6-61f7-8b5b-a3f7-091f79bb2237">d) 应具备检查和剔除弱密钥的能力；</p>
+
+<p id="_42356c3a-b204-73d8-88a8-f8a4dbbbde21">e) 密钥对生成应由密钥对的所有者或其代理方完成；</p>
+
+<p id="_bcfa4722-b204-2917-9c35-97cb3d5df778">f) 非对称密钥对的生成方式应保证私钥的机密性以及公钥的完整性。对于用于不可否认服务的非对称密钥对的生成，应可以向第三方来证明公钥的完整性。</p>
+</div>
+
+<div id="_2c6a8888-7087-4d60-4561-34ddaecc462a"><h4><a class="anchor" href="#_2c6a8888-7087-4d60-4561-34ddaecc462a"></a><a class="header" href="#_2c6a8888-7087-4d60-4561-34ddaecc462a">10.3.2.2　7.3.2.2 密钥存储</a></h4>
+
+<p id="_6f90d7fe-8a33-5b82-69f0-d76f60b0117c">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥安全-密钥存储”指标做如下要求：</p>
+
+<p id="_8f6972a6-fa91-9274-329d-9cfc57975ce8">a) 密钥应加密存储，并采取严格的安全防护措施，防止密钥被非法获取；</p>
+
+<p id="_46b5ad32-4eb5-eb27-3229-1cc22103e61c">b) 密钥加密密钥应存储在专用硬件中；</p>
+
+<p id="_32e1beee-673b-5054-e9f8-686bc0d788bf">c) 应通过口令保护系统中存储的密钥或其组件。</p>
+</div>
+
+<div id="_59d8173d-45c3-5eb7-bb72-069a41525fcc"><h4><a class="anchor" href="#_59d8173d-45c3-5eb7-bb72-069a41525fcc"></a><a class="header" href="#_59d8173d-45c3-5eb7-bb72-069a41525fcc">10.3.2.3　7.3.2.3 密钥分发</a></h4>
+
+<p id="_f20d78bc-74ef-ed1a-1c1d-f9f4b47fbeff">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥安全-密钥分发”指标做如下要求：</p>
+
+<p id="_90f2af7e-27ba-8934-dfb8-ef5d76315e67">密钥分发应采取身份鉴别、数据完整性、数据机密性等安全措施，应能够抗截取、假冒、篡改、重放等攻击，保证密钥的安全性。</p>
+</div>
+
+<div id="_dc16485e-2202-91c0-fc62-3828aeede67f"><h4><a class="anchor" href="#_dc16485e-2202-91c0-fc62-3828aeede67f"></a><a class="header" href="#_dc16485e-2202-91c0-fc62-3828aeede67f">10.3.2.4　7.3.2.4 密钥使用</a></h4>
+
+<p id="_b01e3fcf-0036-5127-e880-6343b313778d">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥安全-密钥使用”指标做如下要求：</p>
+
+<p id="_efddf6fa-fe01-b772-f2dc-a2c8001ada70">a) 对于公钥密码体制，在使用公钥之前应对其进行验证。</p>
+
+<p id="_1937b8bb-96f6-44b7-777d-afc1877b8bc9">b) 在非对称密码系统中，密钥对中的每个密钥都用于单独的功能。除另有说明，密钥对的两个密钥应满足下述要求：</p>
+
+<p id="_d277d681-0fce-fd7c-cbfe-9859fe7d1b0f">——严格禁止私钥的非授权使用；</p>
+
+<p id="_3aa85970-e5d8-ecf6-7e55-f022ddfc95ec">——公钥只有在其真实性与完整性通过验证后才可使用；</p>
+
+<p id="_14d4fb55-0d8f-ec54-ec71-cb32b8b75802">——应防止继续使用被怀疑泄露的密钥。</p>
+
+<p id="_1af2550e-833b-d0f9-4d22-6d605a63f217">c) 在对称密码系统中，应满足下述要求：</p>
+
+<p id="_829d13e2-7d64-ecd3-247e-37cfd5beeef1">——一个密钥最多只应被两个通信方使用；</p>
+
+<p id="_cb1cc13f-3685-e47c-cfd3-8e5950477ff6">——应防止继续使用被怀疑泄露的密钥。</p>
+</div>
+</div>
+
+<div id="_03fb02c0-0de2-7a92-4a67-064634c1d99c"><h3><a class="anchor" href="#_03fb02c0-0de2-7a92-4a67-064634c1d99c"></a><a class="header" href="#_03fb02c0-0de2-7a92-4a67-064634c1d99c">10.3.3　密钥管理</a></h3>
+
+<div id="_c35aa335-0cee-c2e7-2ac8-e798b60ba01f"><h4><a class="anchor" href="#_c35aa335-0cee-c2e7-2ac8-e798b60ba01f"></a><a class="header" href="#_c35aa335-0cee-c2e7-2ac8-e798b60ba01f">10.3.3.1　7.3.3.1 密钥的导入与导出</a></h4>
+
+<p id="_54bdab62-e9f2-9db7-072d-db18a99879db">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥管理-密钥的导入与导出”指标做如下要求：</p>
+
+<p id="_2ecc8a2d-5e83-8aab-99c1-9166edb8701b">a) 应在密钥管理员、密码设备操作员在场的情况下进行密钥导入与导出，安全审计员也宜在场，并记录操作备忘录，提交安全审计日志、安全审计文档等。</p>
+
+<p id="_a49d49f3-2ee4-0387-ed27-ed365a29c87f">b) 密钥的传输、导入与导出过程应按照双重控制、密钥分割的原则进行。如需使用密钥组件，则所需的密钥组件应由密钥组件持有者分别导入。</p>
+
+<p id="_458016e0-d18e-4e28-406a-a7799d973b6d">c) 在传输和导入密钥时，应确认：</p>
+
+<p id="_b431913e-0eba-88cb-8f4a-0ec5eec25337">——只有当密码设备至少鉴别了两位以上的被授权人身份时，如通过口令的方式，才可以传输密钥。对于人工方式分发的密钥，应使用管理流程，如纸质授权的方式，对被授权人的身份进行鉴别。</p>
+
+<p id="_36886147-3847-b15b-e2ef-eb9c4075a463">——只有确信密码设备在使用前没有受到任何可能导致密钥或敏感数据泄露的篡改时，才可以将私钥导入到密码设备中。</p>
+
+<p id="_b120c0cc-a50d-4556-eeba-2785f983a307">——只有确信密码设备接口处没有安装可能导致传输密钥的任何元素泄露的窃听装置时，才可以在密码设备之间进行私钥的传输。</p>
+
+<p id="_99b08c5b-939b-111a-b7fb-5feb1a85d0bb">——应使用密码设备在生成密钥和使用密钥的设备间传输私钥。</p>
+
+<p id="_3b8abd48-7950-a9a2-8fd6-3b14d6e08b15">——在将密钥导入到目标设备后，密钥传送设备不应保留任何可能泄露该密钥的信息。</p>
+
+<p id="_ea9355e1-4323-c21e-df58-0b67c550941a">——当使用密钥传送设备时，密钥（如果使用显式密钥标识符，还包括密钥标识符）应从产生密钥的密码设备传输到密钥传送设备，这一设备应被物理运输到实际使用密钥的密码设备所在地。</p>
+
+<p id="_726e6f77-a82a-8363-c9fc-f8a6a3e89f27">d) 在使用密钥组件时，应确认：</p>
+
+<p id="_ccc93fc0-5468-5ef8-975a-19f66ace1cd6">——构成密钥的密钥组件应通过手工或密钥传输设备导入或导出到设备中，密钥组件的传输过程不应向任何非授权的个人泄露密钥组件的任何部分。</p>
+
+<p id="_29b6e481-63de-9523-244e-4fb74e0da6a7">——当密钥组件以可读的形式分发时，每一个密钥组件都应通过在开启前不会泄露密钥组件值的密钥信封进行分发。</p>
+
+<p id="_d814c201-bccb-c302-fe23-40773bdf49a6">——在输入密钥组件之前，应检查密钥信封或密钥设备有无被篡改的迹象。如果组件之一被篡改，这一套密钥组件就不应被使用，且应遵循 GB/T 21078.1 中说明的程序将其销毁。</p>
+
+<p id="_ccbc45a2-052a-ca5b-e4c7-f8c0c88de7d4">——密钥组件应由密钥组件的每一个持有者单独输入并验证密钥组件的输入是否正确。</p>
+
+<p id="_99817da7-e9f0-83fa-3274-467f99e87074">e) 密钥管理员应负责检查密钥导入与导出时所生成校验值的一致性。</p>
+
+<p id="_e99e5d82-685a-70b4-03d6-9ad202d15d16">f) 当密钥组件输入密码设备后，密钥信封应加以销毁或密封在另一个防篡改的密钥信封内，以备将来可能的使用。</p>
+
+<p id="_4e951753-eb4f-676d-9dd2-c924a35c828a">g) 密钥注入后，将存储备份密钥的介质保存至密钥信封中，由专人监督确认后，锁入保险柜中。</p>
+</div>
+
+<div id="_2ed2a67a-299e-4d23-2a33-0e3021f1ce31"><h4><a class="anchor" href="#_2ed2a67a-299e-4d23-2a33-0e3021f1ce31"></a><a class="header" href="#_2ed2a67a-299e-4d23-2a33-0e3021f1ce31">10.3.3.2　7.3.3.2 密钥的存储与保管</a></h4>
+
+<p id="_f183664a-a438-0459-2f67-a7f2f643bc49">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥管理-密钥的存储与保管”指标做如下要求：</p>
+
+<p id="_87eb8b24-b630-53f7-f1a9-b936a01914c6">a) 应制定密钥存储与保管的文档化规定；</p>
+
+<p id="_71567086-b563-3576-4295-9585de6ffc1c">b) 密钥资料须保存在保险柜内，保险柜钥匙由密钥管理员负责，保证只有指定的密钥管理人员能打开保管的设备；</p>
+
+<p id="_377c45a0-6d59-473e-afae-75a407eee053">c) 密码只能存储在符合 GB/T 20547.2 规定的密码设备中；</p>
+
+<p id="_1bfa0c24-eff0-bfdf-747f-413a02c82954">d) 若使用密钥组件，应确保密钥组件通过特定的密钥信封或密钥传输设备传送给被授权人。密钥信封的印刷，应保证信封在开启后才能看到密钥组件。信封应只显示将密钥信封递交给授权人所必需的最少信息。密钥信封的结构应使得意外的或欺骗性的开启易于被接收方发现，如果出现这种情况，密钥组件就不应再被使用。</p>
+</div>
+
+<div id="_1a862a26-f182-6b9d-6c0b-1e8626dfb848"><h4><a class="anchor" href="#_1a862a26-f182-6b9d-6c0b-1e8626dfb848"></a><a class="header" href="#_1a862a26-f182-6b9d-6c0b-1e8626dfb848">10.3.3.3　7.3.3.3 密钥的使用与更换</a></h4>
+
+<p id="_be0bb860-e7d1-cb4d-608e-f1b880d1360c">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥管理-密钥的使用与更换”指标做如下要求：</p>
+
+<p id="_c6d76524-498f-2b6e-72af-8d044cb0fe96">a) 密钥应明确用途，并按用途正确使用；</p>
+
+<p id="_30bf9020-aba1-fc07-c494-3f54588744bd">b) 应对密钥使用各环节建立跟踪与核查制度；</p>
+
+<p id="_99189ce1-e581-f369-30eb-6c071c4945d9">c) 在密钥使用过程中，应有安全措施防止密钥的泄露和替换；</p>
+
+<p id="_a11d35cb-43ff-73f1-1cf9-6b950ad8cd1a">d) 在密钥使用过程中，应按照密钥更换周期要求更换密钥，密钥更换允许中断系统运行；</p>
+
+<p id="_7ebe4181-4986-0569-4e3d-2e4dbc1523ce">e) 密钥泄露时，应立即停止使用，并启动相应的应急处理和响应措施；</p>
+
+<p id="_969b811d-08a4-83f3-bf1b-1428df754a6d">f) 对密码设备、密码管理设备的系统管理员密码、用户密码、用户权限进行管理，一旦发生泄漏或者权限失控应启动核查跟踪程序，根据权限失控的情况进行事件等级评估，并适时更新相关密钥。</p>
+</div>
+
+<div id="_fa24fbe9-1a3f-0d00-011b-26e588e429fe"><h4><a class="anchor" href="#_fa24fbe9-1a3f-0d00-011b-26e588e429fe"></a><a class="header" href="#_fa24fbe9-1a3f-0d00-011b-26e588e429fe">10.3.3.4　7.3.3.4 密钥的备份与恢复</a></h4>
+
+<p id="_a3dcdcf0-fc92-0329-47cb-10541b4ae2fa">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“密钥管理-密钥的备份与恢复”指标做如下要求：</p>
+
+<p id="_11ce3c7d-0c8d-d2a1-f00e-40eb5e06300a">a) 应建立密钥恢复与修正工作流程，明确密钥替换、修正的触发情况，规定密钥替换、修正的标准作业流程，并保留密钥替换、修正作业记录。</p>
+
+<p id="_f8722da6-1d83-5f67-8f75-2b49e7c9fc39">b) 如怀疑密钥泄露或设备的安全性受到威胁，则应将密钥撤回或更换（例如销毁或废止）。</p>
+
+<p id="_118e24a0-7375-e929-f431-6cb8d17231cb">c) 应制定明确的密钥备份策略，采用安全可靠的密钥备份恢复机制，对密钥进行备份或恢复。</p>
+
+<p id="_2075ee50-e056-c220-46b3-012560334cd3">d) 密钥备份或恢复应进行记录，并生成审计信息；审计信息包括备份或恢复的主体、备份或恢复的时间等。</p>
+
+<p id="_90d35e70-5170-5296-f255-18c80cf2b310">e) 应有安全措施防止密钥的泄露和替换。</p>
+
+<p id="_13f1b3bf-ade9-d74a-82c5-16f8894ee81b">f) 应确保密钥储存位置和形式的安全，限制密钥的访问权限。</p>
+
+<p id="_427c348b-0a99-6db3-a93b-d09494f9a278">g) 如果根据攻击者已经获得的信息，可以确认已经发生了未经授权的密钥替换，则应遵循下列步骤进行密钥更换：</p>
+
+<p id="_de094a08-91f3-57c2-27f7-b9d6cf39a8a0">——擦除任何已经确认被替代的存储密钥的加密版本，确认现存的所有加密的密钥是否合法。如果有不合法的密钥，则应被删除。</p>
+
+<p id="_4a06fb62-b7e5-f721-17e0-e8dff283d564">——由某个新的密钥加密密钥对合法存储的加密的密钥重新加密。</p>
+
+<p id="_6d3c4fcb-6c2b-e36b-e555-f3dd346c3622">——将旧的密钥加密密钥从所有运行位置上删除。</p>
+</div>
+</div>
+</div><div id="_38eb12d9-9bbc-8d76-bb53-f3d8dd1b1b36"><h2 id="_7f92cc86-8216-e2e2-fe6b-9f7e75871c6a"><a class="anchor" href="#_38eb12d9-9bbc-8d76-bb53-f3d8dd1b1b36"></a><a class="header" href="#_38eb12d9-9bbc-8d76-bb53-f3d8dd1b1b36">10.4　安全管理要求</a></h2>
+
+<div id="_c229aff2-dad0-f9a5-095b-80180424e545"><h3><a class="anchor" href="#_c229aff2-dad0-f9a5-095b-80180424e545"></a><a class="header" href="#_c229aff2-dad0-f9a5-095b-80180424e545">10.4.1　概述</a></h3>
+
+<p id="_b4701fb6-016a-8023-8d0e-2af6c776c322">应根据国家相关密码管理政策，遵循金融业数据安全保密的国家标准，结合组织实际情况，设立密钥管理人员、安全审计人员、密码设备操作人员岗位。</p>
+</div>
+
+<div id="_909c3cbe-d83c-f328-ffbe-217c855a8bb1"><h3><a class="anchor" href="#_909c3cbe-d83c-f328-ffbe-217c855a8bb1"></a><a class="header" href="#_909c3cbe-d83c-f328-ffbe-217c855a8bb1">10.4.2　安全管理制度</a></h3>
+
+<p id="_543dc90c-fd1a-5c84-4323-9d026bca79e4">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“安全管理要求-安全管理制度”指标做如下要求：</p>
+
+<p id="_1bc478ab-5602-0e59-f828-5b667d840550">a) 应对所有密钥的生成、存储、注入、使用、分发、备份、恢复、归档、销毁等方面建立管理制度。</p>
+
+<p id="_7d33c1e5-5b1c-a498-5cc7-9b7bde40fd4f">b) 应建立密码设备、密码系统的标准作业规程，明确各步骤的操作标准流程，各阶段操作应生成作业表格，并归档留存。</p>
+
+<p id="_3451dcd8-d7fa-ac68-82a1-169edb622d64">c) 定期检查密码设备与密钥系统的安全管理状况，依据密钥安全管理制度要求，填报有关表格和报告。</p>
+
+<p id="_214f1a13-3146-fcb3-3eb9-529a57897aa9">d) 宜制定密码安全管理制度及操作规范、安全操作规范。密码安全管理制度应包括密码建设、运维、人员、设备、密钥等密码管理相关内容。</p>
+
+<p id="_d9cb85fe-abb7-98f2-0de9-9a57d9dc0a59">e) 宜定期对密码安全管理制度的合理性和适用性进行论证和审定，对存在不足或需要改进的安全管理制度进行修订。</p>
+
+<p id="_e0585ea5-2b57-26a5-a228-d2d74612dd23">f) 宜明确相关管理制度发布流程。</p>
+</div>
+
+<div id="_17424c97-9307-dd27-3eb6-d62e456c995b"><h3><a class="anchor" href="#_17424c97-9307-dd27-3eb6-d62e456c995b"></a><a class="header" href="#_17424c97-9307-dd27-3eb6-d62e456c995b">10.4.3　人员管理要求</a></h3>
+
+<p id="_8f16dbcc-dc77-3bda-331f-4b48d92e818a">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“安全管理要求-人员管理要求”指标做如下要求：</p>
+
+<p id="_85699e7e-dbb5-6503-888a-7cc0718a79e1">a) 应了解并遵守密码相关法律法规；</p>
+
+<p id="_a664d0f7-fd21-b373-2baa-5646913f492e">b) 应能够正确使用密码产品；</p>
+
+<p id="_803d29ac-848b-635a-3739-c8e74acffd48">c) 应建立人员培训制度，对于涉及密码的操作和管理以及密钥管理人员进行专门培训；</p>
+
+<p id="_63cfe541-343c-3d97-1a56-dc8f6bbcfde4">d) 依据主管部门要求与组织实际情况，应配备一定数量的密钥管理人员、安全审计人员、密码设备操作人员等岗位人员，上述岗位人员不可互相兼任；</p>
+
+<p id="_aee83db4-f9d2-bb88-405c-0d8a08b6c56a">e) 应配备专职密钥管理人员，该岗位人员不可由其他岗位人员兼任；</p>
+
+<p id="_15badced-6cdc-f612-9913-56f01b2c83da">f) 应建立岗位责任制度，明确相关人员在密码设备管理与密钥管理系统中的职责和权限，密码管理有关的设备与系统的管理以及使用账号不得多人共用；</p>
+
+<p id="_7a8e3316-e8d1-09e8-d509-f1d122900721">g) 密钥管理人员应是本机构在编的正式员工，并逐级进行备案，规范密钥管理；</p>
+
+<p id="_0e556cc2-3fdf-63bb-2e37-0e5847e2b8ed">h) 应对密码管理、密码设备操作建立人员选拔制度和审查制度，确定专职人员承担相关工作，对相关人员实施必要的审查；</p>
+
+<div class="ol_wrap"><ol type="a" id="_f76a8fa2-b7b1-7430-7515-27808237ec0c"><li id="_d2932170-3388-1e52-7eba-ebbdb5db55fd"><p id="_8d942917-8afc-4399-9bba-6f93c344b54f">应建立人员考核制度，定期进行岗位人员考核；</p>
+</li>
+</ol></div>
+
+<p id="_717f5a50-0501-b490-782a-dd90221ea0ca">j) 应建立关键岗位人员保密制度和调离制度，签订保密合同，承担保密义务。</p>
+</div>
+
+<div id="_1d947f9b-f3d6-a5aa-363c-95621feffd97"><h3><a class="anchor" href="#_1d947f9b-f3d6-a5aa-363c-95621feffd97"></a><a class="header" href="#_1d947f9b-f3d6-a5aa-363c-95621feffd97">10.4.4　密码设备管理</a></h3>
+
+<p id="_2bf08284-0be7-e8bf-9a3b-a943d75d4087">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“安全管理要求-密码设备管理”指标做如下要求：</p>
+
+<p id="_682ce967-1c98-e9b4-920d-5dc84755c4c9">a) 系统应建立密码设备安全管理制度；</p>
+
+<p id="_d0d36faf-b6c7-9f1d-7497-64f31d8423f3">b) 系统应采用经国家密码管理主管部门认证的密码产品；</p>
+
+<p id="_edd66cb9-d5cc-437d-b2d2-5e41f802b1a6">c) 密码设备操作人员应经过专业培训和考核；</p>
+
+<p id="_20f60feb-b8f4-bc0e-3ff0-877d42bcd4ee">d) 系统应配备密码设备维护人员和管理人员。</p>
+</div>
+
+<div id="_044c7616-0786-8109-2c09-2478515d14e4"><h3><a class="anchor" href="#_044c7616-0786-8109-2c09-2478515d14e4"></a><a class="header" href="#_044c7616-0786-8109-2c09-2478515d14e4">10.4.5　使用密码的业务终端要求</a></h3>
+
+<p id="_668c35b8-32ee-f924-5fba-39485fc27e98">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护二级要求中，对“安全管理要求-使用密码的业务终端要求”指标做如下要求：</p>
+
+<p id="_5ae50ad3-100d-7a62-4641-fe46e4f133c0">a) 终端设备密码模块应符合国家密码管理主管部门与行业主管部门相关规定和标准；</p>
+
+<p id="_74cc159c-edc1-af2c-8ef5-4b8c4a44f1b5">b) 终端设备应通过测试满足密码运算的基本功能和性能要求；</p>
+
+<p id="_e35449c0-bdb9-8a3a-0982-ba7dfd3fe901">c) 终端设备密钥与密码的操作应依据操作手册和操作规程进行；</p>
+
+<p id="_c6b2ae22-10d5-9107-7de8-ddbffd525139">d) 终端设备报废时应将存储在该设备中的密钥删除和销毁，销毁终端密码应用相关软件。</p>
+</div>
+</div></div><div id="_a62d467a-b33b-5f01-a4da-dcab2112feba"><h1 id="_84b0aead-e8b3-5f2d-6066-0d428fe1196a"><a class="anchor" href="#_a62d467a-b33b-5f01-a4da-dcab2112feba"></a><a class="header" href="#_a62d467a-b33b-5f01-a4da-dcab2112feba">11　银行信贷信息系统密码技术安全保护三级要求</a></h1><div id="_37643a57-5eb7-3a36-f101-9ca86aa6134d"><h2 id="_d37e6128-a7d7-9791-c685-d1e752ad7a66"><a class="anchor" href="#_37643a57-5eb7-3a36-f101-9ca86aa6134d"></a><a class="header" href="#_37643a57-5eb7-3a36-f101-9ca86aa6134d">11.1　基本要求</a></h2>
+
+<p id="_b24a8a48-f9c9-0d26-9ef7-c882cef2c0b5">应满足 GM/T 0054—2018 中第三级指标要求。</p>
+</div><div id="_602ed1d5-4fb3-48b7-2bd7-3b3b9a3e7322"><h2 id="_14115f95-757b-ca2d-526b-edfcbb08c089"><a class="anchor" href="#_602ed1d5-4fb3-48b7-2bd7-3b3b9a3e7322"></a><a class="header" href="#_602ed1d5-4fb3-48b7-2bd7-3b3b9a3e7322">11.2　密码技术安全要求</a></h2>
+
+<div id="_cd42810c-58d8-43d5-398d-31eb1acc37cc"><h3><a class="anchor" href="#_cd42810c-58d8-43d5-398d-31eb1acc37cc"></a><a class="header" href="#_cd42810c-58d8-43d5-398d-31eb1acc37cc">11.2.1　物理和环境安全</a></h3>
+
+<div id="_385d625e-6ef1-ed37-89ee-96d45cf01dca"><h4><a class="anchor" href="#_385d625e-6ef1-ed37-89ee-96d45cf01dca"></a><a class="header" href="#_385d625e-6ef1-ed37-89ee-96d45cf01dca">11.2.1.1　8.2.1.1 总则</a></h4>
+
+<p id="_f86094ab-4f00-287b-9431-1b6cdb993e54">参照 GM/T 0054—2018 中物理和环境安全密码应用总则。</p>
+</div>
+
+<div id="_0ac7e420-dc10-1468-c207-1e80480d26c3"><h4><a class="anchor" href="#_0ac7e420-dc10-1468-c207-1e80480d26c3"></a><a class="header" href="#_0ac7e420-dc10-1468-c207-1e80480d26c3">11.2.1.2　8.2.1.2 密码硬件安全</a></h4>
+
+<p id="_3557e564-a1f1-b9bd-b6bf-ac67ab48e80a">“密码硬件安全”“物理和环境安全”和“电子门禁系统”是银行信贷信息系统“物理和环境安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“物理和环境安全-密码硬件安全”指标做如下要求：</p>
+
+<p id="_8f893bee-b6d6-6700-cae5-b35adf4a2a56">a) 系统的专用硬件或固件以及密码设备应具有有效的物理安全保护措施；</p>
+
+<p id="_5a663aab-81ba-4e72-bb66-9d4faab960d7">注：本标准中“有效措施”是指能满足“保证项”要求的手段或能实现系统设定的安全目标的方法，以下注释同。</p>
+
+<p id="_8f31e99d-a5d9-4658-9ebd-7f151175412e">b) 系统的专用硬件或固件以及密码设备应满足运行环境可靠性要求。</p>
+</div>
+
+<div id="_c3ace361-bb7f-55c7-0c4c-c9c59a6a0ca2"><h4><a class="anchor" href="#_c3ace361-bb7f-55c7-0c4c-c9c59a6a0ca2"></a><a class="header" href="#_c3ace361-bb7f-55c7-0c4c-c9c59a6a0ca2">11.2.1.3　8.2.1.3 物理环境安全</a></h4>
+
+<p id="_e2d7474d-add2-ada6-a201-cf06a257896c">“密码硬件安全”“物理和环境安全”和“电子门禁系统”是银行信贷信息系统“物理和环境安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“物理和环境安全-物理环境安全”指标做如下要求：</p>
+
+<p id="_7204f703-effe-e4e6-2328-2392a7416f87">应使用密码技术的真实性功能来保护物理访问控制身份鉴别信息，保证重要区域进入人员身份的真实性。</p>
+</div>
+
+<div id="_4ec5de82-99a6-8492-a2aa-3eb1c52c261a"><h4><a class="anchor" href="#_4ec5de82-99a6-8492-a2aa-3eb1c52c261a"></a><a class="header" href="#_4ec5de82-99a6-8492-a2aa-3eb1c52c261a">11.2.1.4　8.2.1.4 电子门禁系统</a></h4>
+
+<p id="_474d8b43-e4c3-a65d-4b35-8f741f61ca95">“密码硬件安全”“物理和环境安全”和“电子门禁系统”是银行信贷信息系统“物理和环境安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“物理和环境安全-电子门禁系统”指标做如下要求：</p>
+
+<p id="_3ab311af-5cb8-451e-4c7d-315b2aa50fe0">a) 在电子门禁系统中，应使用密码技术的完整性服务保证电子门禁系统进出记录的完整性，其密码功能应确保正确、有效；</p>
+
+<p id="_54d756ce-ca20-c118-df91-9a85203f3afa">b) 门禁系统要求读卡方式宜使用非接触读卡方式，避免使用磁条卡；</p>
+
+<p id="_f2bd5e85-8b69-e47f-5789-ff18d6e01c2a">c) 当门禁系统检测到无法识别的卡片尝试非法进入时，宜提供警告信息并能对非法尝试的卡片进行定位；</p>
+
+<p id="_5bbdc10e-452c-eeb6-879b-6c8b309bbbdb">d) 采用的门禁系统资质、架构、部署应符合 GM/T 0036—2014 标准要求的技术规范；</p>
+
+<p id="_e9b45fda-8453-71df-afcc-e4a2d442b12a">e) 应制定相应规章制度以确保门禁系统使用的合规性、正确性、有效性。</p>
+</div>
+</div>
+
+<div id="_ad72a327-4e69-2bc6-ffca-fa7698f6dd5b"><h3><a class="anchor" href="#_ad72a327-4e69-2bc6-ffca-fa7698f6dd5b"></a><a class="header" href="#_ad72a327-4e69-2bc6-ffca-fa7698f6dd5b">11.2.2　网络和通信安全</a></h3>
+
+<div id="_e139c6e8-6076-fbb1-d1d6-5cec29caa832"><h4><a class="anchor" href="#_e139c6e8-6076-fbb1-d1d6-5cec29caa832"></a><a class="header" href="#_e139c6e8-6076-fbb1-d1d6-5cec29caa832">11.2.2.1　8.2.2.1 总则</a></h4>
+
+<p id="_d5a773da-4a3a-f0ca-a72c-cfbebfc4fe7c">参照 GM/T 0054—2018 中网络和通信安全密码应用总则。</p>
+</div>
+
+<div id="_8938f0e7-fedb-cabd-19f4-901963e5ffd6"><h4><a class="anchor" href="#_8938f0e7-fedb-cabd-19f4-901963e5ffd6"></a><a class="header" href="#_8938f0e7-fedb-cabd-19f4-901963e5ffd6">11.2.2.2　8.2.2.2 通信安全</a></h4>
+
+<p id="_50f41cf4-e207-1bf4-dace-5d1edb387d62">“通信安全”“身份鉴别”“安全访问路径”和“审计记录”是银行核心系统“网络和通信安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“网络和通信安全-通信安全”指标做如下要求：</p>
+
+<p id="_eb621aeb-ffa9-7629-7a60-07f6ee157846">a) 为防止访问通讯数据被篡改、截获、假冒和重用，应使用密码技术的完整性服务、机密性服务和真实性服务对网络边界、系统资源访问控制信息进行保护，其密码功能应确保正确、有效；</p>
+
+<p id="_4fe1b757-3f8e-4c8f-81ac-f3b5a78b64d2">b) 在进行数据传输时，应使用数字证书、加密解密等密码技术，建立安全的传输层会话通道。传输数据的主体应对客体的身份信息进行鉴别，保障数据的机密性。</p>
+
+<p id="_1c9289db-fbc2-25ff-635a-2efe2d4688a8">c) 应使用密码技术的真实性服务来实现通信双方会话初始化验证，其密码功能应确保正确、有效。</p>
+
+<p id="_8b535269-4394-8cb4-705e-d9c6080cf781">d) 宜使用密码技术的抗抵赖服务来提供数据原发证据和数据接收证据，实现数据原发行为的抗抵赖和数据接收行为的抗抵赖，其密码功能应确保正确、有效。</p>
+</div>
+
+<div id="_b1ed3c80-5276-e3a9-5bce-ae921a93453a"><h4><a class="anchor" href="#_b1ed3c80-5276-e3a9-5bce-ae921a93453a"></a><a class="header" href="#_b1ed3c80-5276-e3a9-5bce-ae921a93453a">11.2.2.3　8.2.2.3 身份鉴别</a></h4>
+
+<p id="_5dfb7477-8148-e811-a61d-ed720a067860">“通信安全”“身份鉴别”“安全访问路径”和“审计记录”是银行核心系统“网络和通信安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“网络和通信安全-身份鉴别”指标做如下要求：</p>
+
+<p id="_621f558d-7ba5-3183-85a5-4952c6a73743">a) 在对登录网络设备的用户进行身份鉴别时，为防止鉴别信息被重用和假冒，应使用密码技术的真实性服务对鉴别信息进行防重用和防假冒保护，其密码功能应确保正确、有效；</p>
+
+<p id="_f91838a6-2e51-d3b5-be7d-bb5d9e8b3c38">b) 在执行网络远程管理时，为防止鉴别信息在传输过程中被泄露，应使用密码技术的机密性服务对鉴别信息进行机密性保护，其密码功能应确保正确、有效；</p>
+
+<p id="_429c214c-f7ab-171e-b27d-e17114c380fa">c) 网络设备系统管理用户身份标识应具有不易被冒用的特点，关键网络设备的静态密码应在 8 位以上并由字母、数字、符号等混合组成并定期更换；</p>
+
+<p id="_318571f2-eaec-a6c4-53ee-eb06daa3ebb2">d) 信息系统对通过身份认证后的实体，应使用密码技术生成唯一的随机的标识符，并确保该功能正确、有效；</p>
+
+<p id="_803f46c9-f0c4-0e12-7edb-376cb2f6094e">e) 应设置鉴别警示信息，当出现越权访问或尝试非法访问时，系统会自动提示未授权访问；</p>
+
+<p id="_b10ce93b-515b-5fd2-8389-2e453d320832">f) 宜采用两种或两种以上组合的鉴别技术对管理用户进行身份鉴别，并且身份鉴别信息至少有一种是不可伪造的，例如以密钥证书、动态口令卡、生物特征等作为身份鉴别信息；</p>
+
+<p id="_12d41f3b-284f-ba22-5bd6-f42f80f7c9ea">g) 若使用短信验证码或 OTP 进行身份认证，应确保验证功能正确、有效，不可通过其他方式绕过验证码或 OTP 的校验。</p>
+</div>
+
+<div id="_dd0f2d04-8420-5cb6-9c82-0975b523c79e"><h4><a class="anchor" href="#_dd0f2d04-8420-5cb6-9c82-0975b523c79e"></a><a class="header" href="#_dd0f2d04-8420-5cb6-9c82-0975b523c79e">11.2.2.4　8.2.2.4 安全访问路径</a></h4>
+
+<p id="_76b19f75-07c0-7907-2a1d-0d68f2e9be49">“通信安全”“身份鉴别”“安全访问路径”和“审计记录”是银行核心系统“安全访问路径”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“网络和通信安全-安全访问路径”指标做如下要求：</p>
+
+<p id="_996e35a6-a503-4bd3-1707-03023194332f">a) 在建立安全访问路径的过程中，应使用密码技术的真实性服务保证通信主体身份鉴别信息的可靠与真实性，其密码功能应确保正确、有效；</p>
+
+<p id="_e99b3da0-6c2b-0571-fbd9-4094ec21e9d4">b) 在建立安全访问路径的过程中，应使用密码技术的完整性服务保证安全访问路径中路由控制信息的完整性，其密码功能应确保正确、有效。</p>
+</div>
+
+<div id="_a3c1456c-0d49-8e4c-81ca-2d62af089c41"><h4><a class="anchor" href="#_a3c1456c-0d49-8e4c-81ca-2d62af089c41"></a><a class="header" href="#_a3c1456c-0d49-8e4c-81ca-2d62af089c41">11.2.2.5　8.2.2.5 审计记录</a></h4>
+
+<p id="_0240edeb-19de-9a9f-c04c-a373d814c1db">“通信安全”“身份鉴别”“安全访问路径”和“审计记录”是银行核心系统“安全访问路径”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“网络和通信安全-审计记录”指标做如下要求：</p>
+
+<p id="_9f19906c-88e2-bd1e-0f8a-ce9fb753e07e">应使用密码技术的完整性服务对审计记录进行完整性保护，其密码功能应确保正确、有效。</p>
+</div>
+</div>
+
+<div id="_6be9ee4c-bd74-f7a9-bc9f-e2db01e7c8b6"><h3><a class="anchor" href="#_6be9ee4c-bd74-f7a9-bc9f-e2db01e7c8b6"></a><a class="header" href="#_6be9ee4c-bd74-f7a9-bc9f-e2db01e7c8b6">11.2.3　设备和计算安全</a></h3>
+
+<div id="_d1b041ae-6906-c2cd-8261-e6f4e1ffad81"><h4><a class="anchor" href="#_d1b041ae-6906-c2cd-8261-e6f4e1ffad81"></a><a class="header" href="#_d1b041ae-6906-c2cd-8261-e6f4e1ffad81">11.2.3.1　8.2.3.1 总则</a></h4>
+
+<p id="_ca0cdcf4-6829-176b-1efc-5a44231a8a83">参照 GM/T 0054—2018 中设备和计算安全密码应用总则。</p>
+</div>
+
+<div id="_f11d1e74-2820-0c25-2b48-04e3be0bad68"><h4><a class="anchor" href="#_f11d1e74-2820-0c25-2b48-04e3be0bad68"></a><a class="header" href="#_f11d1e74-2820-0c25-2b48-04e3be0bad68">11.2.3.2　8.2.3.2 审计记录</a></h4>
+
+<p id="_dc7b8c06-17d3-214b-bbdb-a64ebb2b43cd">“审计记录”“身份鉴别”“访问控制”“验证码与动态口令”和“密码模块”是银行核心系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“设备和计算安全-审计记录”指标做如下要求：</p>
+
+<p id="_9de61b13-b2f6-1818-7765-e13f8a0b6a5b">为防止审计记录被非法修改，应使用密码技术的完整性服务对审计记录进行完整性保护，其密码功能应确保正确、有效。</p>
+</div>
+
+<div id="_a73fb648-c0bc-a970-0b41-b7d4bf341380"><h4><a class="anchor" href="#_a73fb648-c0bc-a970-0b41-b7d4bf341380"></a><a class="header" href="#_a73fb648-c0bc-a970-0b41-b7d4bf341380">11.2.3.3　8.2.3.3 身份鉴别</a></h4>
+
+<p id="_da12a80b-7fcd-f1b6-df5f-95776443d1cd">“审计记录”“身份鉴别”“访问控制”“验证码与动态口令”和“密码模块”是银行核心系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“设备和计算安全-身份鉴别”指标做如下要求：</p>
+
+<p id="_40f3cc6f-c7e7-67d2-3532-3cc59e31954c">a) 在进行身份鉴别时，为防止鉴别信息被假冒、重用，应使用密码技术的真实性服务对鉴别信息进行防假冒和防重用保护，其密码功能应确保正确、有效；</p>
+
+<p id="_e9bce507-b9e3-82ee-d2b5-796b10adaff4">b) 在进行身份鉴别时，为防止鉴别信息在传输过程中被泄露，应使用密码技术的机密性服务对鉴别信息进行机密性保护，其密码功能应确保正确、有效；</p>
+
+<p id="_5a16ded8-9636-7319-ff12-4b86f5fd851a">c) 操作系统和数据库系统管理用户身份标识应具有不易被冒用的特点，关键系统的静态口令应在 8 位以上并由字母、数字、符号等混合组成并定期更换；</p>
+
+<p id="_1782402c-f17d-56d3-2191-a2054bd12ea6">d) 主机系统应对与之相连的服务器或终端设备进行身份标识和鉴别，当网络对服务器进行远程管理时，宜采取加密措施，防止鉴别信息在网络传输过程中被窃听；</p>
+
+<p id="_fdc5f64d-bc21-5971-04b6-7013e6e122bd">e) 关键性交易，需要用户对交易内容进行身份信息确认（如使用二代 USB Key 等），确认后对交易数据做数字签名，达到交易信息的不可否认性；</p>
+
+<p id="_46c4023a-6d3b-9220-0580-9ae92941b076">f) 应设置鉴别警示信息，当出现越权访问或尝试非法访问时，系统会自动提示未授权访问；</p>
+
+<p id="_3b0eb73a-7b22-b9a4-2191-57ab8fdf3ae7">g) 应采用两种或两种以上组合的鉴别技术对管理用户或关键信息系统用户进行身份鉴别，并且身份鉴别信息至少有一种是不可伪造的，例如以密钥证书、动态口令卡、生物特征等作为身份鉴别信息。</p>
+</div>
+
+<div id="_bace2208-44dc-18b2-857c-850dba2ae377"><h4><a class="anchor" href="#_bace2208-44dc-18b2-857c-850dba2ae377"></a><a class="header" href="#_bace2208-44dc-18b2-857c-850dba2ae377">11.2.3.4　8.2.3.4 访问控制</a></h4>
+
+<p id="_b88a20df-17ea-b160-d057-63ec42e73965">“审计记录”“身份鉴别”“访问控制”“验证码与动态口令”和“密码模块”是银行核心系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“设备和计算安全-访问控制”指标做如下要求：</p>
+
+<p id="_77037292-7a13-cd28-c9af-5a6d00cdeab5">a) 在访问控制机制方面，为防止系统资源访问控制信息被篡改，宜使用密码技术的完整性服务对系统资源访问控制信息进行完整性保护，其密码功能应确保正确、有效；</p>
+
+<p id="_17b4b722-15c2-a090-3c8c-60b3ed57d350">b) 宜使用密码技术的完整性功能来保证重要信息资源敏感标记的完整性；</p>
+
+<p id="_52cbca2c-ea9e-c59e-b5e4-6195c68e95b6">c) 应使用密码技术的完整性服务保证文件、数据库表访问控制信息和重要信息资源敏感标记的完整性，其密码功能应确保正确、有效；</p>
+
+<p id="_a446c7ef-4e19-4e30-d36c-f34d7be9634d">d) 信贷系统应建立关键账户与权限的关系表。</p>
+</div>
+
+<div id="_c4aa8882-e9b3-4e08-1e4f-62469464e634"><h4><a class="anchor" href="#_c4aa8882-e9b3-4e08-1e4f-62469464e634"></a><a class="header" href="#_c4aa8882-e9b3-4e08-1e4f-62469464e634">11.2.3.5　8.2.3.5 验证码与动态口令</a></h4>
+
+<p id="_8f45c6cb-482f-72e4-1fd5-29dc9bfe4b85">“审计记录”“身份鉴别”“访问控制”“验证码与动态口令”和“密码模块”是银行核心系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“设备和计算安全-验证码与动态口令”指标做如下要求：</p>
+
+<p id="_cc6b3587-bf54-6efa-b135-b4b6dceffb50">a) 使用手机短信或其他渠道发送验证码时，应使用正确的密码技术，确保发送的动态口令完全随机，不可预测；</p>
+
+<p id="_0272ddff-0627-4fb8-5c8e-d42c19982e09">b) 使用手机短信或其他渠道发送验证码时，应确保不会泄露验证码的内容；</p>
+
+<p id="_524f3be3-18ac-cf30-8972-490aff993620">c) 如果使用 OTP 令牌进行身份校验，应使用正确的密码技术，确保 OTP 完全随机，不可预测；</p>
+
+<p id="_fa894df3-bcbe-4c8b-d6f5-1420176a8276">d) 使用手机短信或其他渠道发送验证码时，应确保每个验证码只能在有限的时间内使用一次；</p>
+
+<p id="_0f2f3cbf-d75a-9e43-7f5b-d006b1d194a7">e) 如果使用 OTP 令牌进行身份校验，应确保每个 OTP 只能在有限的时间内使用一次。</p>
+</div>
+
+<div id="_e7b15bd6-c60b-45cb-dc6d-fa0dd13a54db"><h4><a class="anchor" href="#_e7b15bd6-c60b-45cb-dc6d-fa0dd13a54db"></a><a class="header" href="#_e7b15bd6-c60b-45cb-dc6d-fa0dd13a54db">11.2.3.6　8.2.3.6 密码模块</a></h4>
+
+<p id="_744185fc-8fee-c8ba-3cf8-321ce0531997">“审计记录”“身份鉴别”“访问控制”“验证码与动态口令”和“密码模块”是银行核心系统“设备和计算安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“设备和计算安全-密码模块”指标做如下要求：</p>
+
+<p id="_1a7031d3-76f3-232e-a5a6-e57b3fc49071">宜使用符合 GM/T 0028—2014 的三级及以上密码模块或通过国家密码管理部门核准的硬件密码产品实现密码运算和密钥管理；</p>
+
+<p id="_9f9f45d5-839a-d6fe-a45d-ab23915e2174">a) 系统的专用硬件或固件以及密码设备应实现授权控制、非授权访问的检测、运行状态指示等安全功能，保证密码模块能够在核准的工作模式下正确运行；</p>
+
+<p id="_af0f841d-32c4-e17c-19e2-608c7089ac58">b) 系统的专用硬件或固件以及密码设备应能够防止非授权地泄露模块的内容或关键安全参数；</p>
+
+<p id="_ca14022c-8cf4-8663-613d-a5663fe44522">c) 系统的专用硬件或固件以及密码设备应能够防止对密码模块和密码算法进行非授权或检测不到的修改；</p>
+
+<p id="_77f013af-4754-7b50-aeb3-c33d379f7a35">d) 系统的专用硬件或固件以及密码设备应能检测出密码模块运行中的错误，并防止这些错误非授权地公开、修改或使用关键安全参数。</p>
+</div>
+</div>
+
+<div id="_7b6d2744-cf9f-39a4-3910-c793b39030ed"><h3><a class="anchor" href="#_7b6d2744-cf9f-39a4-3910-c793b39030ed"></a><a class="header" href="#_7b6d2744-cf9f-39a4-3910-c793b39030ed">11.2.4　应用和数据安全</a></h3>
+
+<div id="_f4110537-9b76-ba76-db84-0478687f0927"><h4><a class="anchor" href="#_f4110537-9b76-ba76-db84-0478687f0927"></a><a class="header" href="#_f4110537-9b76-ba76-db84-0478687f0927">11.2.4.1　8.2.4.1 总则</a></h4>
+
+<p id="_54a9ff77-2b59-68bb-87b1-dc38507ec772">参照 GM/T 0054—2018 中应用和数据安全密码应用总则。</p>
+</div>
+
+<div id="_4e51a1db-527d-68ca-a306-4e2ec7312a47"><h4><a class="anchor" href="#_4e51a1db-527d-68ca-a306-4e2ec7312a47"></a><a class="header" href="#_4e51a1db-527d-68ca-a306-4e2ec7312a47">11.2.4.2　8.2.4.2 数据传输</a></h4>
+
+<p id="_a1e967bf-f92b-dc21-7fb8-d199b188793c">“数据传输”“数据存储”和“终端应用”是银行信贷信息系统“应用和数据安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“应用和数据安全-数据传输”指标做如下要求：</p>
+
+<p id="_deab4c09-caee-b4ee-63d2-8802462dc315">a) 应使用密码技术的完整性服务对重要用户数据和系统管理数据、鉴别信息等重要业务数据来实现在传输过程中完整性的检测，其密码功能应确保正确、有效；</p>
+
+<p id="_ca7538d5-4095-1f37-2142-d1c377feff41">b) 应使用交易信息的安全通道传输协议（SSL/TLS，且应符合 GM/T 0024 要求）进行加密传输；</p>
+
+<p id="_f371e148-e12f-d0b8-21ba-b84ea806a21a">c) 对于银行卡主账号、磁道（含芯片等效磁道信息）信息、卡验证码（CVN、CVN2）、个人身份识别码（PIN）、卡片有效期等敏感账户信息，以及用户证件号码、手机号码等关键字段，应使用密码技术进行机密性保护；</p>
+
+<p id="_6bf5327b-7e00-501a-04d5-e3472b882988">d) 对于通过互联网对外提供服务的系统，在通信过程中的整个报文或会话过程，应通过专用的通信协议或加密的方式保证通信过程的机密性；</p>
+
+<p id="_5461dbbf-bb02-3529-d2dc-d9aea072f06e">e) 应使用密码技术的机密性服务来实现系统管理数据、鉴别信息和重要业务数据的传输机密性保护，其密码功能应确保正确、有效。</p>
+</div>
+
+<div id="_9da53040-e337-889f-301b-5e98d4fd473c"><h4><a class="anchor" href="#_9da53040-e337-889f-301b-5e98d4fd473c"></a><a class="header" href="#_9da53040-e337-889f-301b-5e98d4fd473c">11.2.4.3　8.2.4.3 数据存储</a></h4>
+
+<p id="_e5ecdd50-7279-03a5-420b-3ba6adb930a5">“数据传输”“数据存储”和“终端应用”是银行信贷信息系统“应用和数据安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“应用和数据安全-数据存储”指标做如下要求：</p>
+
+<p id="_ed5cad3a-03ae-c6e1-b812-ad16c0f9609a">a) 宜使用密码技术的完整性服务来实现对系统管理数据、鉴别信息和重要业务数据在存储过程中完整性的检测，其密码功能应确保正确、有效；</p>
+
+<p id="_8a4a92c3-d97b-b6af-c1dc-00b44ae1bf4f">b) 宜使用密码技术的机密性服务来实现系统管理数据、鉴别信息和重要业务数据的存储机密性保护，其密码功能应确保正确、有效。</p>
+</div>
+
+<div id="_92da25dd-862e-8232-c06e-7fdf68d24d11"><h4><a class="anchor" href="#_92da25dd-862e-8232-c06e-7fdf68d24d11"></a><a class="header" href="#_92da25dd-862e-8232-c06e-7fdf68d24d11">11.2.4.4　8.2.4.4 终端应用</a></h4>
+
+<p id="_68f7390b-9ef8-08f0-a2f3-25bfafca9d27">“数据传输”“数据存储”和“终端应用”是银行信贷信息系统“应用和数据安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“应用和数据安全-终端应用”指标做如下要求：</p>
+
+<p id="_8f74cec3-d266-7fc8-066f-5268f20fb818">a) 应使用密码技术的完整性服务来实现重要程序完整性校验，其密码功能应确保正确、有效；</p>
+
+<p id="_6a47a98c-b060-a397-0e35-3318ebd08719">b) 终端应用不应明文或编码存储用户的口令、支付密码等敏感信息；</p>
+
+<p id="_241376db-eda3-175c-2585-8f77f0c31275">c) 终端应用应对密码等敏感数据进行脱敏处理；</p>
+
+<p id="_fd7e5015-7275-b575-a3b5-7a5db2f78863">d) 终端应用在处理用户输入的敏感数据时，如口令、支付密码等，宜采取安全措施，保证敏感数据的机密性，确保不被非授权获取；</p>
+
+<p id="_5bbf6b07-395e-10b1-d59e-5d2a3dd8b348">e) 终端应用不应将用户的口令、个人信息等敏感数据泄露给其他实体，如本地其他进程、其他数据服务器等。</p>
+</div>
+</div>
+
+<div id="_562668c2-8cf9-3f0e-d23c-a3f7bdd3622f"><h3><a class="anchor" href="#_562668c2-8cf9-3f0e-d23c-a3f7bdd3622f"></a><a class="header" href="#_562668c2-8cf9-3f0e-d23c-a3f7bdd3622f">11.2.5　密码配用策略要求</a></h3>
+
+<div id="_f9bd9f2e-0498-13ec-9425-332be6d29c8c"><h4><a class="anchor" href="#_f9bd9f2e-0498-13ec-9425-332be6d29c8c"></a><a class="header" href="#_f9bd9f2e-0498-13ec-9425-332be6d29c8c">11.2.5.1　8.2.5.1 密码算法配用</a></h4>
+
+<p id="_13013ff7-d390-55b9-488e-b7248a710f7e">“密码算法配用”“密码协议使用”和“密码设备使用”是银行信贷信息系统“密码配用策略要求”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密码配用策略要求-密码算法配用”指标做如下要求：</p>
+
+<p id="_3100614d-6d44-1555-d6f0-81d512b00c09">应采用国家密码管理主管部门批准使用的算法。</p>
+</div>
+
+<div id="_d956377b-ce75-3a6c-9d1a-104891904f01"><h4><a class="anchor" href="#_d956377b-ce75-3a6c-9d1a-104891904f01"></a><a class="header" href="#_d956377b-ce75-3a6c-9d1a-104891904f01">11.2.5.2　8.2.5.2 密码协议使用</a></h4>
+
+<p id="_cc189e72-88a9-a20b-fcd8-48e3915e58b0">“密码算法配用”“密码协议使用”和“密码设备使用”是银行信贷信息系统“密码配用策略要求”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密码配用策略要求-密码协议使用”指标做如下要求：</p>
+
+<p id="_2232e66a-e8c8-42e5-b603-7c87e49db7f0">应采用通过国家密码管理主管部门安全性评审的密码协议实现密码功能。</p>
+</div>
+
+<div id="_19674c5e-b07e-df9f-7fac-a4d0835555ed"><h4><a class="anchor" href="#_19674c5e-b07e-df9f-7fac-a4d0835555ed"></a><a class="header" href="#_19674c5e-b07e-df9f-7fac-a4d0835555ed">11.2.5.3　8.2.5.3 密码设备使用</a></h4>
+
+<p id="_a6a6f6f4-58ff-f8d5-80f5-01338f010aed">“密码算法配用”“密码协议使用”和“密码设备使用”是银行信贷信息系统“密码配用策略要求”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密码配用策略要求-密码设备使用”指标做如下要求：</p>
+
+<p id="_ee94e74e-beb7-51ea-b520-97337aa76818">a) 应选用国家密码管理主管部门批准的密码设备。</p>
+
+<p id="_47ee8996-f6f5-6624-ead9-8ab87a4f58a2">b) 信源加密、完整性校验、身份鉴别、抗抵赖应选用可信密码模块 TCM、智能密码钥匙、智能 IC 卡、密码卡、密码设备、VPN 安全网关等密码设备。</p>
+
+<p id="_816aac08-352b-3932-ed7e-c45d0082572e">c) 信道加密应选用链路密码设备、网络密码设备、VPN 密码设备等密码设备。</p>
+
+<p id="_af545f84-4e97-7df9-235c-d982540ca6ea">d) 需要配用独立的密钥管理系统或使用数字证书认证系统提供的密钥管理服务。采用国家密码管理主管部门批准使用的算法。</p>
+
+<p id="_2cf2ff41-acb4-f947-7162-23421450fc10">e) 应采用符合 GM/T 0028 的三级及以上密码模块或通过国家密码管理部门核准的硬件密码产品实现密码运算和密钥管理。</p>
+</div>
+</div>
+</div><div id="_290a3256-d8f3-54f2-1a89-24e2c4601d99"><h2 id="_bfc3184d-52bf-4a7f-0c6d-9436ed2914aa"><a class="anchor" href="#_290a3256-d8f3-54f2-1a89-24e2c4601d99"></a><a class="header" href="#_290a3256-d8f3-54f2-1a89-24e2c4601d99">11.3　密钥安全与管理要求</a></h2>
+
+<div id="_7a0d3e59-f600-c8ea-7e15-d80631565096"><h3><a class="anchor" href="#_7a0d3e59-f600-c8ea-7e15-d80631565096"></a><a class="header" href="#_7a0d3e59-f600-c8ea-7e15-d80631565096">11.3.1　总则</a></h3>
+
+<p id="_5c812dbb-2d52-106c-a90b-c515ac4f8d9d">参照 GM/T 0054—2018 中密钥管理总则。</p>
+</div>
+
+<div id="_5dad600c-806e-f4da-0f2d-540f9c0ffb88"><h3><a class="anchor" href="#_5dad600c-806e-f4da-0f2d-540f9c0ffb88"></a><a class="header" href="#_5dad600c-806e-f4da-0f2d-540f9c0ffb88">11.3.2　密钥安全</a></h3>
+
+<div id="_f186d9aa-ed76-5151-6d04-58bac77d98ef"><h4><a class="anchor" href="#_f186d9aa-ed76-5151-6d04-58bac77d98ef"></a><a class="header" href="#_f186d9aa-ed76-5151-6d04-58bac77d98ef">11.3.2.1　8.3.2.1 密钥生成</a></h4>
+
+<p id="_a483508e-17ed-da8f-fbd8-3988ce93347a">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥安全-密钥生成”指标做如下要求：</p>
+
+<p id="_41ef52ea-5f81-d047-1a8d-7b70b0a8d7e6">a) 应使用国家密码管理主管部门批准的硬件物理噪声源产生随机数；</p>
+
+<p id="_5944d909-540c-7497-6509-5633fa96ed63">b) 密钥应在密码设备内部产生，不得以明文方式出现在密码设备之外；</p>
+
+<p id="_f34b785f-1e38-6f59-d412-406b7955e173">c) 应具备检查和剔除弱密钥的能力；</p>
+
+<p id="_ec1f3895-27fd-6d58-0508-005835c18666">d) 密钥对生成应由密钥对的所有者或其代理方完成；</p>
+
+<p id="_e8ba6aec-e641-6272-8d63-df62760fa406">e) 非对称密钥对的生成方式应保证私钥的机密性以及公钥的完整性，并能够向第三方证明；</p>
+
+<p id="_07fd3c9e-2930-a0fa-3d29-60cd8335c027">f) 密钥生成使用的随机数应符合 GM/T 0005 要求，密钥应在符合 GM/T 0028 的密码模块中产生；</p>
+
+<p id="_112f6ea9-c774-f125-0e23-6445a1b76f10">g) 若加密密钥与被加密的密钥形成上下级密钥关系，那么在密钥分级结构中，上级密钥与它们所保护的密钥相比，安全级别应相等或更高；</p>
+
+<p id="_ed9c5a48-1ac9-a681-b2fc-09a481557b05">h) 如果密钥对由不使用该密钥对的系统生成，则：</p>
+
+<p id="_2d85ba51-7051-0e56-b68e-5c3e3f409fab">——在确认传输已经完成后，密钥对和所有相关的机密种子元素应被立即擦除；</p>
+
+<p id="_50c3d8b2-af3d-76c9-34b8-2d79a2a2c52a">——应确保私钥的完整性。</p>
+</div>
+
+<div id="_cc2204cb-0119-1e85-92b4-82ce8dc7e69a"><h4><a class="anchor" href="#_cc2204cb-0119-1e85-92b4-82ce8dc7e69a"></a><a class="header" href="#_cc2204cb-0119-1e85-92b4-82ce8dc7e69a">11.3.2.2　8.3.2.2 密钥存储</a></h4>
+
+<p id="_fb10caf2-4e6d-5460-af30-0d90603f7561">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥安全-密钥存储”指标做如下要求：</p>
+
+<p id="_1964f80f-ac4e-4301-8cc7-65c3d89fa123">a) 密钥应加密存储，并采取严格的安全防护措施，防止密钥被非法获取；</p>
+
+<p id="_c3c83ccc-9b12-ac82-ae2f-e35fa6a7c3a6">b) 密钥加密密钥应存储在符合 GM/T 0028 的三级及以上密码模块中；</p>
+
+<p id="_3088d07f-ca65-4167-c764-008ba9ee49ea">c) 密钥加密密钥应存储在专用硬件中；</p>
+
+<p id="_a6e67448-422e-09d9-5f75-51407999b519">d) 应通过口令保护存储在密钥传输设备里的密钥组件；</p>
+
+<p id="_5aa6dd99-ee45-a8e2-7bb1-601d2e6f132d">e) 应采用两种或两种以上组合的鉴别技术，保护存储在密钥传输设备里的密钥组件，例如以密钥证书、动态口令卡、生物特征等作为身份鉴别信息。</p>
+</div>
+
+<div id="_be0fbd6b-b329-e2d7-e797-9e5e008b9123"><h4><a class="anchor" href="#_be0fbd6b-b329-e2d7-e797-9e5e008b9123"></a><a class="header" href="#_be0fbd6b-b329-e2d7-e797-9e5e008b9123">11.3.2.3　8.3.2.3 密钥分发</a></h4>
+
+<p id="_4bd55b81-d2c3-9b5f-91fe-fa8f768c46ee">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥安全-密钥分发”指标做如下要求：</p>
+
+<p id="_9091dc5e-c52e-a1ab-2c4a-b90f820e1ed7">密钥分发应采取身份鉴别、数据完整性、数据机密性等安全措施，应能够抗截取、假冒、篡改、重放等攻击，保证密钥的安全性。</p>
+</div>
+
+<div id="_82c674c9-26ff-ada6-45e5-30e0d93861ed"><h4><a class="anchor" href="#_82c674c9-26ff-ada6-45e5-30e0d93861ed"></a><a class="header" href="#_82c674c9-26ff-ada6-45e5-30e0d93861ed">11.3.2.4　8.3.2.4 密钥使用</a></h4>
+
+<p id="_62bbd856-cc64-96e1-602c-0ff13c22ebbc">“密钥生成”“密钥存储”“密钥分发”和“密钥使用”是银行信贷信息系统“密钥安全”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥安全-密钥使用”指标做如下要求：</p>
+
+<p id="_15bbf196-cf89-c155-4a0b-af37164f4b52">a) 对于公钥密码体制，在使用公钥之前应对其进行验证；</p>
+
+<p id="_f221ee30-dd37-3312-ae83-e39b97c5f2cd">b) 在非对称密码系统中，密钥对中的每个密钥都用于单独的功能。除非另有说明，密钥对的两个密钥应满足下述要求：</p>
+
+<p id="_f954a234-1670-fcab-cc42-4acdbed3764b">——严格禁止私钥的非授权使用；</p>
+
+<p id="_3b654d3f-9dc1-f66a-f0f3-e05b5ed7ab40">——公钥只有在其真实性与完整性经过验证并且正确时才可以使用；</p>
+
+<p id="_cdf2d8b5-74e7-1451-5b2b-2be745a817c4">——应防止继续使用被怀疑泄露的密钥；</p>
+
+<p id="_21589b5b-ed2b-ddcc-9d4a-df1a469d0faa">c) 在对称密码系统中，应满足下述要求：</p>
+
+<p id="_80e31365-6973-a527-29fb-0b1683e2d35e">——一个密钥最多只应被两个通信方使用；</p>
+
+<p id="_2da49c94-3f1b-0dc4-9111-f83b5d08f098">——应防止继续使用被怀疑泄露的密钥。</p>
+</div>
+</div>
+
+<div id="_530b99f6-1dca-38d4-ccf9-5a8a37bec834"><h3><a class="anchor" href="#_530b99f6-1dca-38d4-ccf9-5a8a37bec834"></a><a class="header" href="#_530b99f6-1dca-38d4-ccf9-5a8a37bec834">11.3.3　密钥管理</a></h3>
+
+<div id="_a9cfedee-a1fa-d4fc-069d-752987db205f"><h4><a class="anchor" href="#_a9cfedee-a1fa-d4fc-069d-752987db205f"></a><a class="header" href="#_a9cfedee-a1fa-d4fc-069d-752987db205f">11.3.3.1　8.3.3.1 密钥的导入与导出</a></h4>
+
+<p id="_13b16445-80ce-d0a8-a869-4a1dd2519801">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”和“密钥的归档与销毁”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥管理-密钥的导入与导出”指标做如下要求：</p>
+
+<p id="_99d6eaf6-904d-6596-5280-9eb9435f4921">a) 应在密钥管理员、安全审计员、密码设备操作员在场的情况下进行密钥注入，安全审计员也宜在场，并记录操作备忘录，提交安全审计日志、安全审计文档等。</p>
+
+<p id="_f5a56902-db3c-3a38-c1ae-39732d111f35">b) 密钥的传输、导入与导出过程应按照双重控制、密钥分割的原则进行。如需使用密钥组件，则所需的密钥组件应由密钥组件持有者分别导入。</p>
+
+<p id="_65197178-12d6-046a-5e99-ad62d18b090f">c) 在传输和导入密钥时，应确认：</p>
+
+<p id="_c73122b0-bb45-8c17-4985-730977bfbbe0">——只有当密码设备至少鉴别了两位以上的被授权人身份时，如通过口令的方式，才可以传输私钥。对于人工方式分发的密钥，应使用管理流程，如纸质授权的方式，对被授权人的身份进行鉴别。</p>
+
+<p id="_027af298-7fe0-6bd7-f759-5988ab83ef24">——只有确信密码设备在使用前没有受到任何可能导致密钥或敏感数据泄露的篡改时，才可以将私钥导入到密码设备中。</p>
+
+<p id="_0ba29ef6-476c-638e-90b0-21cc6017447d">——只有确信密码设备接口处没有安装可能导致传输密钥的任何元素泄露的窃听装置时，才可以在密码设备之间进行私钥的传输。</p>
+
+<p id="_9ddfba43-8210-42ea-7375-914c0dce37f2">——在生成密钥和使用密钥的设备间传输私钥时所使用的设备应是密码设备。</p>
+
+<p id="_311e57d5-6b0f-0e5f-c341-95ead7dac90f">——在将密钥导入到目标设备后，密钥传送设备不应保留任何可能泄露该密钥的信息。</p>
+
+<p id="_a86991d8-8133-4104-c2d0-8cb0988e7fb6">——当使用密钥传送设备时，密钥（如果使用显式密钥标识符，还包括密钥标识符）应从产生密钥的密码设备传输到密钥传送设备，这一设备应被物理运输到实际使用密钥的密码设备所在地。</p>
+
+<p id="_5d4b054f-6cda-b005-d356-02166885927c">d) 在使用密钥组件时，应确认：</p>
+
+<p id="_8f2a4dde-5836-fe69-0781-3ecd75ad51dc">——构成密钥的密钥组件应通过手工或密钥传输设备导入到设备中，密钥组件的传输过程不应向任何非授权的个人泄露密钥组件的任何部分；</p>
+
+<p id="_5f776b97-e955-6253-86a2-fbb1b4752d98">——当密钥组件以可读的形式分发时，每一个密钥组件都应通过在开启前不会泄露密钥组件值的密钥信封进行分发；</p>
+
+<p id="_78ec5a45-543a-aa2c-d9b7-0e9b7591e227">——在输入密钥组件之前，应检查密钥信封或密码设备有无被篡改的迹象。如果组件之一被篡改，这一套密钥组件就不应被使用，且应遵循 8.3.3.5 说明的程序将其销毁；</p>
+
+<p id="_f83088e9-619f-8a20-96f7-e6ad83b9f763">——密钥组件应由密钥组件的每一个持有者单独输入并验证密钥组件的输入是否正确。</p>
+
+<p id="_d110369b-7a00-313e-b521-b086639e2346">e) 密钥管理员应负责检查密钥注入时所生成校验值的一致性。</p>
+
+<p id="_4c210751-f8f1-f75f-1e56-c419982a71b0">f) 当密钥组件输入密码设备后，密钥信封应加以销毁或密封在另一个防篡改的密钥信封内，以备将来可能的使用。</p>
+
+<p id="_f8171389-fd33-029a-5a47-6bf2e5207631">g) 密钥导入或导出后，将存储备份密钥的介质保存至密钥信封中，由安全审计员监督确认后，锁入保险柜中。</p>
+
+<p id="_8409fa91-c091-a8ab-d9ee-3f8c8f0ad35b">h) 密钥在导入或导出时应确定导入或导出的设备或者程序没有被非正常监控。</p>
+</div>
+
+<div id="_f4710834-6df1-d4fd-3e63-82cf0ee9f247"><h4><a class="anchor" href="#_f4710834-6df1-d4fd-3e63-82cf0ee9f247"></a><a class="header" href="#_f4710834-6df1-d4fd-3e63-82cf0ee9f247">11.3.3.2　8.3.3.2 密钥的存储与保管</a></h4>
+
+<p id="_7a63912b-abad-aaf4-4a2f-801e81948066">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”和“密钥的归档与销毁”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥管理-密钥的存储与保管”指标做如下要求：</p>
+
+<p id="_17b26f47-d167-af6c-ce7f-29ecddb772e0">a) 应制定密钥存储与保管的文档化规定。</p>
+
+<p id="_fb9368c1-5d41-52d4-9add-2e0992b9e780">b) 密钥资料须保存在保险柜内，保险柜钥匙由密钥管理员负责，保证只有指定的密钥管理人员能打开保管的设备，并将该规定落实在岗位责任制中，定期对该规定的落实情况进行检查。</p>
+
+<p id="_3480bbb1-f7d6-6491-5d07-8e7c6fb09401">c) 密码只能存储在符合 GB/T 20547.2 规定的密码设备中。</p>
+
+<p id="_9524b507-73d4-7947-4575-993ed247d4cd">d) 若使用密钥组件，应确保密钥组件通过特定的密钥信封或密钥传输设备传送给被授权人。密钥信封的印刷，应保证信封在开启后才能看到密钥组件。信封应只显示将密钥信封递交给授权人所必需的最少信息。密钥信封的结构应使得意外的或欺骗性的开启易于被接收方发现，如果出现这种情况，密钥组件就不应再被使用。</p>
+
+<p id="_db05167e-02dd-fb98-4153-54fda43526fc">e) 应具有密钥可能泄露时的应急处理和响应措施。</p>
+
+<p id="_f7f1af04-e733-2e37-9bde-fe99471ccdab">f) 应制定密钥存储与保管的文档化规定，对密钥的存储位置、传输方式、传输介质、导入与导出流程，以及存储于保管岗位人员与责任提出要求，定期对该规定的落实情况进行检查。</p>
+
+<p id="_5dc606d5-8a21-076a-e7cf-248c93a524c9">g) 明文密钥只能存储在符合 GB/T 21079.1 和 GB/T 20547.2 中规定的密码设备中。</p>
+</div>
+
+<div id="_4fbe74e7-64f3-fc17-a8b5-3f0effceae05"><h4><a class="anchor" href="#_4fbe74e7-64f3-fc17-a8b5-3f0effceae05"></a><a class="header" href="#_4fbe74e7-64f3-fc17-a8b5-3f0effceae05">11.3.3.3　8.3.3.3 密钥的使用与更换</a></h4>
+
+<p id="_b7be8039-d1f7-18e8-be85-66f138bde5ae">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”和“密钥的归档与销毁”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥管理-密钥的使用与更换”指标做如下要求：</p>
+
+<p id="_746445dd-88ca-ed37-b365-f8f050eb29d0">a) 密钥应明确用途，并按用途正确使用；</p>
+
+<p id="_c25bfc6a-3374-0e44-4533-7680d5740c3f">b) 应对密钥使用各环节建立跟踪与核查制度；</p>
+
+<p id="_8eef9e2c-ff0f-306e-3b85-f380324452f6">c) 在密钥使用过程中，应有安全措施防止密钥的泄露和替换；</p>
+
+<p id="_125095cb-4dd9-1f29-4190-ff7825dde538">d) 在密钥使用过程中，应按照密钥更换周期要求更换密钥，密钥更换允许中断系统运行；</p>
+
+<p id="_88ef6413-d680-6e3e-6f0b-170662334d37">e) 密钥泄露时，应立即停止使用，并启动相应的应急处理和响应措施；</p>
+
+<p id="_11d12062-88c2-8bd7-280d-f1b450101095">f) 对密码设备、密码管理设备的系统管理员密码、用户密码、用户权限进行管理，一旦发生泄漏或者权限失控应启动核查跟踪程序，根据权限失控的情况进行事件等级评估，并适时更新密钥，必要时应立即更换密钥；</p>
+
+<p id="_dac4cad1-32e0-3917-78d3-eb5632a9dd8c">g) 应对密钥使用各环节建立跟踪与核查制度，并在日常工作中定期进行密钥状态审查。</p>
+</div>
+
+<div id="_028fd92a-4c45-4711-b21b-11f4c756fc38"><h4><a class="anchor" href="#_028fd92a-4c45-4711-b21b-11f4c756fc38"></a><a class="header" href="#_028fd92a-4c45-4711-b21b-11f4c756fc38">11.3.3.4　8.3.3.4 密钥的备份与恢复</a></h4>
+
+<p id="_530a5b2f-d49c-3ec8-02a1-cd6f8b4f2899">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”和“密钥的归档与销毁”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥管理-密钥的备份与恢复”指标做如下要求：</p>
+
+<p id="_48c98604-5e15-53da-26cf-c6404bb0828f">a) 应建立密钥恢复与修正工作流程，明确密钥备份与恢复的触发情况，规定密钥恢复、修正的标准作业流程，对关键节点建立授权审批制度，并保留授权审批文件以及密钥备份、恢复作业记录。</p>
+
+<p id="_8f48864d-b64b-4308-0375-0a8af9484f26">b) 如怀疑密钥泄露或设备的安全性受到威胁，则应将密钥撤回或更换（例如销毁或废止）。</p>
+
+<p id="_9d18684c-36bc-c9fa-ae51-99f12693997a">c) 应制定明确的密钥备份策略，采用安全可靠的密钥备份恢复机制，对密钥进行备份或恢复。</p>
+
+<p id="_83e6954c-1836-b6af-dfa3-ceebf14fe5d9">d) 密钥备份或恢复应进行记录，并生成审计信息；审计信息包括备份或恢复的主体、备份或恢复的时间等。</p>
+
+<p id="_9b4e2df1-f6cd-76f1-8bd1-ecfcc8fb3865">e) 应有安全措施防止密钥的泄露和替换。</p>
+
+<p id="_4257297a-b962-81d2-6483-5c7450ce1311">f) 应确保密钥储存位置和形式的安全，限制密钥的访问权限。</p>
+
+<p id="_5fedaf31-6a47-1354-4c33-6c4e63539dad">g) 如果根据攻击者已经获得的信息，可以确认已经发生了未经授权的密钥替换，则应遵循下列步骤进行密钥更换：</p>
+
+<p id="_ea579704-c43e-ead3-6358-682d1828a773">——擦除任何已经确认被替代的存储密钥的加密版本，确认现存的所有加密的密钥是否合法。如果有不合法的密钥，则应被删除。</p>
+
+<p id="_34e42592-0667-0685-8abc-bcb094cba8ab">——由某个新的密钥加密密钥对合法存储的加密的密钥重新加密。</p>
+
+<p id="_08b5e420-e904-08bf-9041-177388411255">——将旧的密钥加密密钥从所有运行位置上删除。</p>
+
+<p id="_94198b39-97ad-dbb5-43d9-463f528766b1">h) 密钥备份或恢复应进行记录，并生成审计信息；审计信息包括备份或恢复的主体、备份或恢复的时间等。</p>
+</div>
+
+<div id="_df8cff59-7d0b-32a4-449d-7e4a6b281efd"><h4><a class="anchor" href="#_df8cff59-7d0b-32a4-449d-7e4a6b281efd"></a><a class="header" href="#_df8cff59-7d0b-32a4-449d-7e4a6b281efd">11.3.3.5　8.3.3.5 密钥的归档与销毁</a></h4>
+
+<p id="_20a84ce3-e7f5-97a9-da9f-c63c2f3747bb">“密钥的导入与导出”“密钥的存储与保管”“密钥的使用与更换”“密钥的备份与恢复”和“密钥的归档与销毁”是银行信贷信息系统“密钥管理”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“密钥管理-密钥的归档与销毁”指标做如下要求：</p>
+
+<p id="_9a4bf37c-1c62-7da1-4f0b-2a1f49da037e">a) 应采取有效的安全措施，保证归档密钥的安全性和正确性；</p>
+
+<p id="_b3a56176-2766-83a4-e055-8ced95ecfe6a">b) 归档密钥只能用于解密该密钥加密的历史信息或验证该密钥签名的历史信息；</p>
+
+<p id="_5067c43b-eb66-1d12-166c-194d00a98404">c) 密钥归档应进行记录，并生成审计信息；审计信息包括归档的密钥、归档的时间等；</p>
+
+<p id="_e4d02674-e28f-23cd-122b-adc2580e80d5">d) 归档密钥应进行数据备份，并采用有效的安全保护措施；</p>
+
+<p id="_d9c6a53a-6ba9-5fbb-2fc1-cf54893c8f59">e) 应具有紧急情况下销毁密钥的措施；</p>
+
+<p id="_0c2a13af-afa5-250c-4277-ca046a11cae5">f) 当密码设备从服务中永久删除时，设备中存储的全部私钥都应被销毁；</p>
+
+<p id="_f26a8d57-8abf-1432-3034-660b45e4dfef">g) 私钥的销毁可通过使用新密钥值或使用非机密值完全覆盖原密钥值实现，这样关于被擦除密钥的信息不会再保留；</p>
+
+<p id="_5e506bd0-0b55-8954-c30a-77a008376b60">h) 密钥销毁的操作要求不可逆，即不可从删除结果中恢复原密钥；</p>
+
+<div class="ol_wrap"><ol type="a" id="_a6b2fd40-0f92-0bdf-0388-0863bfe71e15"><li id="_f39ebad9-6f85-444e-eb0c-6b9bf1cdd61b"><p id="_d46e2f60-b194-f4d8-1887-4bbefbc95e67">密钥的销毁应在密钥管理员、安全审计员的监督下进行，并应对终止过程与结果进行记录，并归档保存；</p>
+</li>
+</ol></div>
+
+<p id="_97fbb756-2599-2f26-9319-07e73ccce96a">j) 硬件密码设备应具有密钥自动销毁功能，当密码设备送检、维修或者运输时应启动自动销毁功能，保证硬件密码设备中的所有密钥被彻底删除，在执行该类操作时，应在密钥管理员、安全审计员的监督下进行，确保密钥被销毁，并应对终止过程与结果进行记录，并归档保存；</p>
+
+<p id="_9648d568-34f5-e8ee-a438-d858274824de">k) 对于业务系统终端中的密钥，应通过在某一运行位置擦除所有形式的密钥来实现，必要时宜采用物理销毁的方法删除密钥，并对终止过程与结果进行记录，并归档保存。</p>
+</div>
+</div>
+</div><div id="_7cde3039-d8d1-bace-0eac-980453985e0a"><h2 id="_9f827ec5-52e7-e7d2-f443-d36eb16d67c1"><a class="anchor" href="#_7cde3039-d8d1-bace-0eac-980453985e0a"></a><a class="header" href="#_7cde3039-d8d1-bace-0eac-980453985e0a">11.4　安全管理要求</a></h2>
+
+<div id="_43d9fd53-07e0-6595-afec-c0c81108501b"><h3><a class="anchor" href="#_43d9fd53-07e0-6595-afec-c0c81108501b"></a><a class="header" href="#_43d9fd53-07e0-6595-afec-c0c81108501b">11.4.1　概述</a></h3>
+
+<p id="_834d5770-4765-4ccd-df8f-8db625e0bce0">应根据国家相关密码管理政策，遵循金融业数据安全保密的国家标准，结合组织实际情况，成立密钥管理小组，制定并落实密钥管理小组岗位责任制；密钥管理小组应至少包含由密钥管理人员、安全审计人员、密码设备操作人员，上述岗位人员不可互相兼任。</p>
+</div>
+
+<div id="_f22dc1db-2ed0-2ef4-ceb7-2ba69aa8ba9c"><h3><a class="anchor" href="#_f22dc1db-2ed0-2ef4-ceb7-2ba69aa8ba9c"></a><a class="header" href="#_f22dc1db-2ed0-2ef4-ceb7-2ba69aa8ba9c">11.4.2　安全管理制度</a></h3>
+
+<p id="_3deb9990-835e-dc6a-7f65-d7775eb9f77e">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“安全管理要求-安全管理制度”指标做如下要求：</p>
+
+<p id="_da4af77e-4f7b-f5f0-23f7-28f698329e71">a) 应对所有密钥的生成、存储、注入、使用、分发、备份、恢复、归档、销毁等方面建立管理制度；</p>
+
+<p id="_4a1a8e89-1552-fd7a-ac37-62eb023a8e0e">b) 应建立密码设备、密码系统的标准作业规程，明确各步骤的操作标准流程，各阶段操作应生成作业表格，并归档留存；</p>
+
+<p id="_4b9a67d3-494f-61cc-7a63-1d4bc2d1d621">c) 对密码管理与密钥管理工作中的重要业务终端，应建立严格的终端访问与使用要求；</p>
+
+<p id="_f8f05550-acdb-f49e-7bf7-cc34ee7abc88">d) 根据密钥系统特性妥善保管密码卡、密码应用软件、源代码；</p>
+
+<p id="_be9245d9-de25-b6e3-61f3-5c487454b1de">e) 定期检查密码设备与密钥系统的安全管理状况，依据密钥安全管理制度要求，填报有关表格和报告，检查间隔不得大于 3 个月。</p>
+</div>
+
+<div id="_d5b0d9bb-8940-ac9a-3097-0375337714b9"><h3><a class="anchor" href="#_d5b0d9bb-8940-ac9a-3097-0375337714b9"></a><a class="header" href="#_d5b0d9bb-8940-ac9a-3097-0375337714b9">11.4.3　人员管理要求</a></h3>
+
+<p id="_a25b5ce4-c3e8-7bf8-0d97-fb6f67e742b3">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“安全管理要求-人员管理要求”指标做如下要求：</p>
+
+<p id="_fc26b7f2-9c18-377d-59ce-551221af97a5">a) 依据主管部门要求与组织实际情况，应配备一定数量的密钥管理人员、安全审计人员、密码设备操作人员等岗位人员；</p>
+
+<p id="_271bd7c2-8279-1d81-bbc7-ba464ea15006">b) 应配备专职密钥管理人员，实行 A、B 岗制度，不可兼任；</p>
+
+<p id="_f59b90f6-c2ba-4585-75b7-b396cd5ec21e">c) 应建立岗位责任制度，明确相关人员在密码设备管理与密钥管理系统中的职责和权限，密钥管理、安全审计、密码设备操作岗位人员职责不得交叉，相关设备与系统的管理和使用账号不得多人共用；</p>
+
+<p id="_4cc6425b-07d7-96a4-46a2-119618d25452">d) 信息技术重要岗位上的信息技术人员应定期进行轮换；</p>
+
+<p id="_8f3d1490-d0e7-0d4e-e2ea-4501f661fec3">e) 密钥管理人员应是本机构在编的正式员工，并逐级进行备案，规范密钥管理；</p>
+
+<p id="_dccc3931-3ae6-8b4a-b15f-c121e30535d7">f) 应对密码管理、密码设备操作建立人员选拔制度和审查制度，确定专职人员承担相关工作，对相关人员实施必要的审查；</p>
+
+<p id="_363db27e-caba-e39c-1dee-760022daf39c">g) 应建立人员考核制度，定期进行岗位人员考核；</p>
+
+<p id="_605db0ce-bc6a-a751-a426-3433ca42890f">h) 应建立关键岗位人员保密制度和调离制度，签订保密合同，承担保密义务；</p>
+
+<div class="ol_wrap"><ol type="a" id="_bdd2f96e-c4f0-779b-f09b-b472b8711157"><li id="_a05ab025-75d6-8062-6260-b0c9a73b5179"><p id="_b92ef63d-a0b6-a8c9-ce8d-deff13a8a22b">信息技术重要岗位上的信息技术人员应定期进行轮换。</p>
+</li>
+</ol></div>
+</div>
+
+<div id="_0093cca2-7314-6a87-9857-04471d0ca85e"><h3><a class="anchor" href="#_0093cca2-7314-6a87-9857-04471d0ca85e"></a><a class="header" href="#_0093cca2-7314-6a87-9857-04471d0ca85e">11.4.4　密码设备的安全管理</a></h3>
+
+<div id="_fd85c22d-bd83-822d-f300-f015f655c308"><h4><a class="anchor" href="#_fd85c22d-bd83-822d-f300-f015f655c308"></a><a class="header" href="#_fd85c22d-bd83-822d-f300-f015f655c308">11.4.4.1　8.4.4.1 密码设备管理</a></h4>
+
+<p id="_07d14a97-4f36-a1f9-6b09-2faa7f05b99c">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“安全管理要求-密码设备管理”指标做如下要求：</p>
+
+<p id="_5977dbc5-f7b6-0cb2-b72a-92a6908f5179">a) 系统应建立有效的密码设备安全管理制度；</p>
+
+<p id="_45b9df7f-e337-675f-f43f-1588eca24f61">b) 系统应采用经国家密码管理主管部门认证的密码产品；</p>
+
+<p id="_e2c248ad-98f5-9b8a-3619-1a7e3d539825">c) 密码设备操作人员应经过专业培训和考核；</p>
+
+<p id="_bbad5da4-411c-91bf-3fd6-26cca0f23b2c">d) 系统应配备专门的密码设备维护人员和管理人员。</p>
+</div>
+
+<div id="_b52a1f89-2466-12e2-915f-36b469919770"><h4><a class="anchor" href="#_b52a1f89-2466-12e2-915f-36b469919770"></a><a class="header" href="#_b52a1f89-2466-12e2-915f-36b469919770">11.4.4.2　8.4.4.2 使用密码的业务终端要求</a></h4>
+
+<p id="_86028008-2ce7-03ad-c7b3-bae97da7690d">“安全管理制度”“人员管理要求”“密码设备管理”和“使用密码的业务终端要求”是银行信贷信息系统“安全管理要求”的组成部分。在银行信贷信息系统密码技术安全保护三级要求中，对“安全管理要求-使用密码的业务终端要求”指标做如下要求：</p>
+
+<p id="_812ea24b-c1e1-9189-210c-770ed817982b">a) 终端设备密码模块应符合国家密码管理主管部门与行业主管部门相关规定和标准；</p>
+
+<p id="_2df3819f-c174-e325-a20f-e0b6a67250bb">b) 终端设备应通过测试满足密码运算的基本功能和性能要求；</p>
+
+<p id="_e54eaaaf-ae92-f189-fea8-a3decc307547">c) 终端设备密钥与密码的操作应依据操作手册和操作规程进行；</p>
+
+<p id="_fbfe3074-8bdd-9868-a27e-3375a34a3981">d) 终端设备报废时应依据密码终端设备报废规程，将存储在该设备中的密钥删除和销毁，销毁终端密码应用相关软件，并留存销毁记录。</p>
+</div>
+</div>
+</div></div><div id="_66d0bd38-4538-fb36-a810-cc9a5e083aca"><h1 id="_526d11e3-9596-c274-46a5-3ff76fb1c8ac"><a class="anchor" href="#_66d0bd38-4538-fb36-a810-cc9a5e083aca"></a><a class="header" href="#_66d0bd38-4538-fb36-a810-cc9a5e083aca">12　附录A（规范性附录） 安全要求对照表</a></h1><p id="_56049d43-47f3-3e37-e980-5200b53270a8">本标准结合信贷信息系统的特点及该类信息系统等级保护安全建设工作中对密码技术的应用需要，从密码安全技术要求、密钥安全与管理要求、安全管理要求三方面，提出了具体要求。信贷信息系统应按照“安全要求对照表”相应要求项进行排查和实施，如表 A.1 所示。</p><table id="_b32e2b25-10b5-c36f-0514-e52ac3b3bd9f" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 A.1　安全要求对照表</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">指标要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">指标要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">指标要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">第二级</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">第三级</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">物理和环境安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码硬件安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">物理和环境安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">物理环境安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">物理和环境安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">电子门禁系统</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">网络和通信安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">通信安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">网络和通信安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">网络和通信安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全访问路径</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">—</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">网络和通信安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">审计记录</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">—</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备和计算安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">审计记录</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备和计算安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备和计算安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">访问控制</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备和计算安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">验证码与动态口令</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备和计算安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码模块</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">应用和数据安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据传输</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">应用和数据安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据存储</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">应用和数据安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">终端应用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码配用策略要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码算法配用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码配用策略要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码协议使用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码安全技术要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码配用策略要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码设备使用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥生成</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥存储</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥分发</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥使用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥的导入与导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥的存储与保管</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥的使用与更换</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥的备份与恢复</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密钥安全与管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密钥的归档与销毁</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">—</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td></tr></tbody></table><table id="_75ba2b7b-72ba-f030-09ad-9b8d0d5e614b" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 A.1（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">指标要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">指标要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">指标要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">第二级</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">第三级</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全管理制度</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全管理制度</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">人员管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">人员管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码设备的安全管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码设备管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">安全管理要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密码设备的安全管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">使用密码的业务终端要求</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td></tr></tbody></table><p id="_8718a776-0244-cbc6-462d-6dc0e41b8299">注：“—”表示该项不做要求；“√”表示具有该项要求。</p></div><br /><div><h1 class="Section3" id="_f1444b18-84a3-c46a-7cfe-29ca469310d2">参考文献</h1>
+
+<p id="_38663e00-da2b-b706-24d1-151d2990c077">[1]　中华人民共和国标准化法（2017 年修订版）</p>
+
+<p id="_f1059e90-48e4-483d-3b9b-4f90d7cf6170">[2]　GB/T 1.1—2009　标准化工作导则　第 1 部分：标准的结构和起草规则</p>
+
+<p id="_773e7352-c2c8-5594-ecfd-07a34cc08e4f">[3]　GB/T 10112—1999　术语工作　原则与方法</p>
+
+<p id="_405df40c-6bc8-3a84-ff10-a9132ee1709c">[4]　GB/T 16785—2012　术语工作　概念与术语的协调</p>
+
+<p id="_e247a8f3-44ca-c094-a764-f52111904699">[5]　GB/T 20001.1—2001　标准编写规则　第 1 部分：术语</p>
+
+<p id="_bab738a1-aed2-791f-9ac2-c46c213dd2a5">[6]　GB/T 21078.2—2011　银行业务　个人识别码的管理与安全　第 2 部分：ATM 和 POS 系统中脱机 PIN 处理的要求</p>
+
+<p id="_0b40220d-b721-1cdb-9262-46876915bf66">[7]　GB/T 21078.3—2011　银行业务　个人识别码的管理与安全　第 3 部分：开放网络中 PIN 处理指南</p>
+
+<p id="_6c424eeb-f316-4130-53de-0348ba6fd457">[8]　GB/T 22239—2008　信息安全技术　信息系统安全等级保护基本要求</p>
+
+<p id="_ff41a953-87ba-56ae-fcae-8ac5de71b66c">[9]　GB/T 22240—2008　信息安全技术　信息系统安全等级保护定级指南</p>
+
+<p id="_c548295c-7d40-91a2-1431-bf9ae30d5ffc">[10]　GB/T 25070—2010　信息安全技术　信息系统等级保护安全设计技术要求</p>
+
+<p id="_e4b8b709-fbfd-8d51-aad8-8b80dd2a1a23">[11]　GB/T 5271.8　信息技术　词汇　第 8 部分：安全</p>
+
+<p id="_ff00a044-a39e-a2ed-907d-bbcb30ac61f0">[12]　GM/T 0021—2012　动态口令密码应用技术规范</p>
+
+<p id="_98945c40-76f7-a7c5-d4d9-bf44c72b5a78">[13]　JR/T 0092—2012　中国金融移动支付　客户端技术规范</p>
+
+<p id="_3456c4d0-6de3-7b62-42fd-6095337ed8aa">[14]　JR/T 0093.5—2012　中国金融移动支付　远程支付应用　第 5 部分：短信支付技术规范</p>
+
+<p id="_47842c56-f04c-0d31-c381-1c1dfbd3b48e">[15]　JR/T 0093.6—2012　中国金融移动支付　远程支付应用　第 6 部分：基于安全单元（SE）的安全服务技术规范</p>
+
+<p id="_62600bb2-fcba-ef50-d393-e4a692e88bc9">[16]　JR/T 0096.6—2012　中国金融移动支付　联网联合　第 6 部分：安全规范</p>
+
+<p id="_dd5226d7-115d-daaa-139b-71ce35fa4dfa">[17]　JR/T 0097—2012　中国金融移动支付　可信服务管理技术规范</p>
+
+<p id="_61121334-2eeb-cf8d-097d-c0780c52eeef">[18]　JR/T 0098.1—2012　中国金融移动支付　安全单元　第 1 部分：通用技术要求</p>
+
+<p id="_5419e781-014a-701c-b8f7-23d670336baf">[19]　JR/T 0098.2—2012　中国金融移动支付　安全单元　第 2 部分：多应用管理规范</p>
+
+<p id="_a1acc06e-9aed-fb8e-fa41-f09cc3f293e2">[20]　JR/T 0071—2012　金融行业信息系统信息安全等级保护实施指引</p>
+
+<p id="_d201cfe4-e041-b70f-ce49-5895d92b56d9">[21]　JR/T 0091—2012　中国金融移动支付　受理终端技术要求</p>
+
+<p id="_b5871df3-59a4-c488-c439-2fa06bbc2e9f">[22]　信息安全等级保护商用密码技术实施要求</p>
+
+<p id="_bf80420a-e45d-dfdd-27af-070879dae8d5">[23]　中国金融集成电路（IC）卡密钥体系管理规范（征求意见稿）</p>
+
+<p id="_5d5c96cd-a554-d78f-e26a-ea421fadd808">[24]　银联卡支付应用软件安全检测标准</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
