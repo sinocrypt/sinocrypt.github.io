@@ -1,0 +1,2822 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>基于SM2算法的无证书及隐式证书公钥机制</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0130-2023/" title="Standard record page">GM/T 0130—2023</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/22a394db18c231fa90c6bdb364f0e2647bed336db3e3baf64de6a6b91ce1f22f">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0130-2023</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,R0lGODlhWAIxAcQQAH9/f7+/v0BAQBAQEO/v79/f3yAgIGBgYJ+fnzAwMM/Pz1BQUI+Pj6+vr3BwcAAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAABYAjEBAAX/ICSOZGmaRdAAbOu+cCzPdG3feK7vfO//rECgcCoaj0agctlDOp/QqHRKDTCvWBmVRGg4BI+weEwum8/otHrNbrvf8Lh8Tk8LAIGtvs7vywF6gYKDhFwDfoiJZ3oIC4qPkJGSk5SRAwd5hUeVnHADBJqhoqMjAJ2na1MEAIeorq+wsbJiBgikJLOyDre8vVIFrbmoUqzCxsfIyWu1vMqnRL7R0iUHzpVQAQbW29zdqAIKpN6SC9Pm0QrjkE4EDurv8PFyDKPyiZnn+aJg9nxICgn6CRzYbwEoTQTrCNDHsFCAhHOOKAgGsaJFZAmgEboYx1bDj1u0cWxjBAHFkShT/3IaEG6jymUgY0ZB8FJNkYc1c+pMxNLlTjOAZAotQkDkzzEnJh5dyrSNgYOBmo75NLQqCVNSH5ggcDKr16YJBn19ENTqUK5eTQQcy7bprqhjNZqNWS3t1bZ4mTaA+/XAXJkFxpJIl7fwTqpb2uL7y5CfXRGODUtW+ZZK24WMGeL8OoLm5M8q5UbBuzdzvrWcRRgFzdqiX8ttDZg+51kwhAatc18U/SQvvdnRiraFrLt4wsqj8SIGzgsrWwiBjUvvNwA23rLMR6EdzmC6d3mlk+flnZ2QO7wQUH9f3+21eLzuyxeKjpcA+/vdZEuR3FI+IUd54YbfgM6QZ4RkmPknyP9m1xHoIDLh9SbZYgpSEdllD2aYC3ZOTKZfhVTUltdqGpZ4SjnvFeYRiFKQaOKLMJqRoISSLceiE87FqOOOD4SVYmEc3khUVzwWqeF+nw1goJAjnGfkkyUi+Vl8TJZAH5RYOijlZ/1VSUJdWeZkgABklmnmmWimqeaabBIp3ZaTzeglBAyGydElCCxZlQKNfAfnZBRWeaGdEDGjIAEMuMjan5L5OKeAhFY0wIosFqMbo5JRyqSikdpjkJcAXfqjh1AJ2V2nCVHJJAEALjrqZEFWuB2qAsVaJZifYVpjqSDmSKs8qs6ZnqtQGBesfFf+Go+jwhoCmq6T6QkcrsrC02X/syNAKhm0CLJYZ7Xq2IrtoOi9Clqg2ZELLjc2YkvCt+UWKx2z5cG7LjfHujvstuaCpilznN5rzbX6jnCqYdx66J+IAndTXcEnJBsvjdKJO9esDXeDIsQmBPwYxca1m5mvGW9jsb7qpiavd8hlBkzJ40TIcSn8ruydtEJRC7M16HJM8nP9trYxY4Tt3E3PEP9sm83eIS1UykYf47S+SqsM8nRyWmVv1MhM7W7VH3d4379Decy1MF5jC3ZWCbf2oVUMn61M2s2uLVXbrZ2sj3Byb0O3sHY3hTdrIoMUeN+x/D3n4UsNzpre5mCMeDKKe8n4UY6zhvM0Ok8u9cwmXP5T/+ag5XuOxJ5/DvpdCActXeWkQJ26LLAzKfpOpIOWdT5bzz5L7ULerlPuoMl8mu/OAH+j8DkR/9nb+cSNPNqrs16Y85/9lg/f03ddPc2tMz1g4b4w370kylda89UDQh6K5Ofnkn6v64ut4eaaOBm/MfNXaP5L2CudOVC3P9p9TwT/U0kAQUOwW7SqgNQ7YAJTssDP7G4UvYOgK/qnoAmipIKf4eARZKfBU4hQPh4cCQgV1gvplRAWJyxPCjmywsmQTRNme2EnYpidGV6khru6hQ91OAceMmeIFQGiZNwnBfgR8RVGBA4SIaJEwyhpFPp7YuIOCIEpJqSKhjEdFQioRf9URHE2XiQIGA3TQD10roxm5GIaB7LGwlywCnCUnxzrh4QicZCEeZzEGU0zR4HUsTD02oK2AgnFPYaPfS+6YRRyyEj0OfJ6rnvQUwJxsEo2UoJ83ISRmFgCJ3qSE4McWSgPZCTyIaGQpzxDKhkDS3scUjJijFgstwjKR9rPSPgbwRt3SYlZ/qWW8rhlt6KQQWJGwphzQWY8lDmhKADSmYqAplmkCQ9qGiaRN8HmJ7/HzXd40zCSJAElxXmPS+blnIWB3glcyE5L9hKT4hvlEUxZz2e6c2K/hJIry8lObVqFoOOAp2FaNoKX9dOE/xxOJmNEnmE+FBIGrQpCvaFQwwz/TQRFuygqIwq0fEKJQtcUaR8yykV3dWpGzVQpIlja0mahakXrlCkfaFrTOaFKP/TUaTZ7SlRB0AoA3BOqIIvKVOtEagBZVKo/m0pVSEo1fjytaoWuqsOsatU/XH2hV79anrCWcKxkZY5ZNYjWtM5mrRBsq1szA9cCynWuf6nr/u6KV7PoFat9Jetfz8fXwA5lsN0rrGFlgtjpKXaxIGks8h4L2YZI1neUraw+Lju7zGr2HJxNnWc/O43Qem60pI2GaSeH2tT2YrWIa61rbwHbvsl2tvWo7dlui9tQ6Ha3vT3gb7nG2+D6ZLgwK65xjYrcnSl3uXtobnKhCzrpTpe6/xyzbsmei92Oavd13YXYdxvG3fBadbydKq95+4jedal3vaxsb7UeiwA22fe++M2vfvfL3/6yybvyZc1jNxo29gb4VwOGEoAPDKhjKniiDOZRgp+04AgXZsJGqrCF8YLhIml4w2zpMI8+DOKviHhHJC5xVk6soxSruCksjpGLX7yUGMNoxjT+iY1fhOMc62THJuqxj2sC5ChBeMgEKvKRjoxk/Cg5Q0JuMkqe/KAoS5kjVNYSk6/8nSwTyMpcroiXBwTmMCdkzPgps5kHgub7qHnN/Wgze94MZ3nIeT10rjM87uynLeu5NXz2Tp7/PI5AT2fQhD6agyns50Q3OJoPNv+po6dj6Dc1etIXJunSzotp3bx3CwTmBqI7TTlNWy2gpAbvPd956VSP5dNUCPU2Ru3qCJJzlUWoddNMXWBR6to4sJ6CrK1B61/z8ta+NLCxcxNsYuD6BMsuTrOjMGxnFDvacVw1QJWN7RDymm2t7vZOpg2Faivj2uKuBLmfYO5koDvdS9W2RCUN71d/+27hrrdK1o2jZ5tA39WUd0k5DXAY31tw+S44lg/OlHcrfKYMb1zCHy7miGNu4hQ/s8VHh/GMs3njuOu4x+MM8uGJfOR2LnnzTu6NnH4zj/x+pb9LoJfv3AHmKq+Jw90AgZTmRQHtPmnOAcjybtBpOn4J+pP/Yn4EpRtj5yTpechA4XQ/Dl2BRRc1dIwTlKpL+OoUzPqsRWDREYGvjExPwsxxIfGtM/vsWkx7Ebw+C6izwXoWxPsT5X4CusvC7qkYAT/b0iW/x4jvoVv7CBpOgk6GsQSGhxHiIa94ETBenZO5ot6JOPnNDxzVKyfBIq+TeDh2Hu7b9jXHS+Dzw/CqizgX+KZBr3MTxHQp2vO8WMH+QbET+wQPHIs8ERh7ZOOT4CrUJWnmXvzqRf4VgLdJEaIqlTs+30SnJ36yVR/yEwxex2o3Pe+TT++wM/8rH6W8+GV/am6b3AguR4merl+i7MN++/FdfRGCmhOGqh/t40dDvmdt/0jQehbhStoHgOzXa/nXfUZweyOhN/SnIfY3gZ0QfWnwBMGnE8NXegpofKxWfr2HBGSkEumEepwXgD80gOf2BNSnEuDUd823OhbICRiIBlDwfRdBNzXoIBVYeRBwef2mE3fkgXGnghZxg4swSToRTD2YZEiYRCzobjORE7mke2cVhVQ0hcgwBQYID5pXbjMIOk84CUpoBlMAgfZASvf3gc4HhEIIBRsoKa8nc+sHgqnXgO8XBSU4ECcog3f4hviXa20nBS84EB1oh25Ig3BYiFGgg/FQO2XoZFr4RVx4DHowiWNQhE03hjOjietwiU+nB/HHDcADiuvxg4MIbY4oBf/89w5XeH6LSIaNeHF6oB4CEUxGuHeVqEaiKAwLkhBs+H9HuIDgJoLkpwdfeAwIOISz+Im1qH9b0IfdkHug5ok+E40O6Eb9kIjUho1Jo417qAeQqAx/6IzFiIfzhnwCOAgTyIliGIiMuIr/1opbkFSFVgio2GW9SEe/mAua8IrIkH6ZCI4Fs4+JcIZlEAq4yA262InySIv0SHP2qAdqKAuxyG4GSTXiGHqFsIyn0IzOFpHQOJFsZ4vz4Q3DCJHPmI0muXgVGQhlNwubFAoISWn9aEj/WHeiUI6vcI4j2ZLh+JKWF5OB4HQxKAg3qWrq+Hnu55GagI/8QwpLCWw52Q//CkkGtyCQ3yBEG/k1HVl7pNCQs9BG7phHxlOSx0d7REcKFzkJGSlsebSSQgKSbcmOK3gLdokIYTgKVVkcBMkxpTiOTymWpECNnECXGglHD1M9iIlwyNiOtzCTlCCSRxlIp+d4eUiIKEkKPgkJ1uiXgRSXTEKWTsl9hCmaseCN+shID+ktubKTf+cLUtkJaSkKf2ksq7OXd8mWWOcLXKkI8EgIuWkcZjknmhmCeJmE0jCYdWBMxVkcCVCHc6IUsRmZeekLb1kHpFmQlRSYVUIAprmZrNiZvcCbbvCa1+hJ3ckc4tkaWYkU0xBSlOB/XnlKB0CdIFIA46mcvml+0kCZ/3xgma0ZSwlwnPLRAG5ClEFolKPgUJOgmLHmTEh1IwUwh9e5nFJoDnPEmqpJTFCFoH8RAALqn4XZm8GxoH0AlJoQnfhhAAfAAEIwozRaozZ6oziaozpaowCwACr6LLIZC/oQnHCQlM2Bcr+poVuYD86pBizlohQXn2KgGZAwnB+KpJL5nyOYD+g5Bup5lliajFoqpuZAn3zQnsQZpmSKmlB5DiWqBgR6pWq6pEpqiQwBoXUgoUp5FP1pbFIaBobTB3EqpzXRpXD2p1rxEZ9pBixKlUcBpUKFqDFBpGXgoeVzFKPXbZIaE006VpD6APahb5sKEtv5AFbaC5+6L/A2qv8g8YUiGg2pmpzRxqofYaZrgKa4iTmPmWq0+hFv+gBfmqsch6F+GqSwMBR4qgZ62qIXV6qE1qsfcTiDiqq2aKhcBq0NAYmhGa226Kx6hq0NIatjYKkcipLWKmXg2hBm06iwipLJWqzYyZxVkalicKrTkKqNJ27p2hApU1j4SgLEyqvGCn1mYS/gya3SCAHvOasD6wp/0TnBeqQJCwHWCa916otmITH2GRP/WgIVq2v7irBhMK33ap4j8LEF9KP4Fq8bahazsqz3uY0e26epcwCfynMNOwyMcSo1CWkTywUB6zn0cLNRx7J0OhfawK7n0LFGwAAqyzUHmoAmyqaGORdUDWCkMsG0RlAA52onA4AdRHt3OXsKsxGx7fqzN9G1UHIAohG2gWe0dvpZWusEARC06wJV5OG20ge3GCu3JvsEBcAANNspA7AA6aS3GTi2F5hanxoCADs=" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0130—2023</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">基于SM2算法的无证书及隐式证书公钥机制</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Certificateless and implicit-certificate-based public key mechanisms</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_de9715be-2a7a-0c2d-0c95-8b29b3d6dae4">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_c0b8bef4-0e2a-45bc-1d68-965dcf76989d">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_f0ee6095-35ed-e773-4610-1f66828a0fdd">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_5b06e306-a6db-2a30-8b64-bdcd93602bc6">      
+  
+  7　符号和缩略语
+</a></li>
+<li class="h2"><a href="#_c5323175-b65e-4cbf-27d9-ae0d2184f543">      
+  
+  7.1　符号
+</a></li>
+<li class="h2"><a href="#_216ae160-f5d7-198d-e5a7-0ba3a35c6e01">      
+  
+  7.2　缩略语
+</a></li>
+<li class="h1"><a href="#_ba228244-3da8-a067-0a1d-be464d4ffbdb">      
+  
+  8　机制参数和辅助函数
+</a></li>
+<li class="h2"><a href="#_8f173012-ce30-b7c4-3445-b3058c9fac7f">      
+  
+  8.1　概述
+</a></li>
+<li class="h2"><a href="#_6257e69f-e65a-951c-d1ef-651734e51eeb">      
+  
+  8.2　椭圆曲线系统参数
+</a></li>
+<li class="h2"><a href="#_6d07d931-686c-4d42-a7e8-00345b4bc3d2">      
+  
+  8.3　辅助函数
+</a></li>
+<li class="h2"><a href="#_b24002cb-c841-10f9-1aff-5d98943c1384">      
+  
+  8.4　用户标识信息
+</a></li>
+<li class="h1"><a href="#_816a149f-68d5-dc9c-8292-ca36ff4fa218">      
+  
+  9　密钥生成机制及流程
+</a></li>
+<li class="h2"><a href="#_fed23507-ce1a-40b2-2d9f-adfadd4d3ed5">      
+  
+  9.1　主密钥生成机制
+</a></li>
+<li class="h2"><a href="#_26c64fcd-b775-2c82-e905-ae7869c30370">      
+  
+  9.2　用户密钥对生成机制
+</a></li>
+<li class="h2"><a href="#_157e4839-c45a-8043-74f7-f26713eaa966">      
+  
+  9.3　用户密钥对生成流程
+</a></li>
+<li class="h2"><a href="#_47daa87f-1a2c-cd24-71b0-124b0b2cf244">      
+  
+  9.4　用户密钥对校验机制
+</a></li>
+<li class="h2"><a href="#_4af50d81-1e13-173f-e943-08a550fac59d">      
+  
+  9.5　用户密钥对校验流程
+</a></li>
+<li class="h1"><a href="#_89214b1d-920d-0dbf-db2f-b96b440d282a">      
+  
+  10　数字签名机制
+</a></li>
+<li class="h2"><a href="#_4d273065-a6bd-4161-0874-bd913331980d">      
+  
+  10.1　数字签名的生成机制
+</a></li>
+<li class="h2"><a href="#_3978c334-218b-d9ee-94e1-3d00d815fa85">      
+  
+  10.2　数字签名的验证机制
+</a></li>
+<li class="h1"><a href="#_fe01ecb2-83db-c2db-e975-05d41b36b8a5">      
+  
+  11　公钥加密机制
+</a></li>
+<li class="h2"><a href="#_765b9b53-32d1-c60b-e0e9-16cf45b3e52e">      
+  
+  11.1　加密机制
+</a></li>
+<li class="h2"><a href="#_2b71b42e-a3f5-5e5f-6503-add9fc766eac">      
+  
+  11.2　解密机制
+</a></li>
+<li class="h1"><a href="#_b374c259-7b6c-d68d-6d44-42d7d4eb8968">      
+  
+  12　附录A（资料性） 机制数据示例
+</a></li>
+<li class="h2"><a href="#_1604d195-d3c5-af6c-c63d-99d9ce417bcf">      
+  
+  12.1　A.1 概述
+</a></li>
+<li class="h2"><a href="#_dd94ec86-b4ac-29e5-02ca-364948ba4573">      
+  
+  12.2　A.2 无证书系统密钥生成机制数据示例
+</a></li>
+<li class="h2"><a href="#_4748001e-997c-9282-aac5-ac6703c0aa03">      
+  
+  12.3　A.3 无证书系统数字签名机制数据示例
+</a></li>
+<li class="h2"><a href="#_58a5af0b-f331-c822-eeee-2874f2edf62a">      
+  
+  12.4　A.4 无证书系统公钥加密机制数据示例
+</a></li>
+<li class="h2"><a href="#_3bfe5686-9a12-2deb-53c3-47dc52d7b80b">      
+  
+  12.5　A.5 隐式证书系统密钥生成机制及隐式证书数据示例
+</a></li>
+<li class="h2"><a href="#_fecdcc2f-6ea6-95ed-f324-7c5894f06d91">      
+  
+  12.6　A.6 隐式证书系统数字签名机制数据示例
+</a></li>
+<li class="h2"><a href="#_5da1df01-9f48-d69a-4321-7bf26ab6af13">      
+  
+  12.7　A.7 隐式证书系统公钥加密机制数据示例
+</a></li>
+<li class="h1"><a href="#_9eff6ee7-ef27-0f12-c7c9-75a33b04223f">      
+  
+  13　附录B（资料性） 机制在隐式证书应用中的应用示例
+</a></li>
+<li class="h2"><a href="#_a577a855-c070-1791-3641-faa359e03a2c">      
+  
+  13.1　B.1 概述
+</a></li>
+<li class="h2"><a href="#_aa643405-de82-e760-da0e-f56c9c772bd3">      
+  
+  13.2　B.2 一种隐式证书格式
+</a></li>
+<li class="h2"><a href="#_6840aa67-14d9-6d06-8d2f-a44b5f0d6854">      
+  
+  13.3　B.3 隐式证书及密钥生成过程
+</a></li>
+<li class="h2"><a href="#_0763ef3b-f802-4951-ca16-2252ae6881a7">      
+  
+  13.4　B.4 使用隐式证书和私钥签名消息数据的过程
+</a></li>
+<li class="h2"><a href="#_f8ccf0c9-187a-521a-59ba-69a48a54e995">      
+  
+  13.5　B.5 使用隐式证书验证消息签名的过程
+</a></li>
+<li class="h1"><a href="#_8cae12ec-ce91-66ac-1d85-e6b7605dfbd7">      
+  
+  14　附录C（资料性） 机制在工业互联网标识解析系统中的应用示例
+</a></li>
+<li class="h2"><a href="#_7858ffc3-236f-e9db-beb0-0b31c2adf170">      
+  
+  14.1　C.1 概述
+</a></li>
+<li class="h2"><a href="#_a1ba25ee-6672-7dad-c3fd-24c6f3897a1f">      
+  
+  14.2　C.2 工业互联网标识解析系统及相关密钥
+</a></li>
+<li class="h2"><a href="#_85f79128-c0ed-b827-bb67-fdd1a5f3e3b3">      
+  
+  14.3　C.3 全局 Handle 注册机构使用无证书数字签名机制的方法
+</a></li>
+<li class="h2"><a href="#_924d7398-a95d-72c6-bec6-b4f7201d82a8">      
+  
+  14.4　C.4 本地 Handle 服务使用无证书数字签名机制的方法
+</a></li>
+<li class="h2"><a href="#_3bedbcde-255b-ed32-049a-b0c4017cbc23">      
+  
+  14.5　C.5 客户端使用无证书数字签名机制的方法
+</a></li>
+<li class="h1"><a href="#_f3e54c3f-1ef1-9f89-1eb3-de75c289e1f3">      
+  
+  15　附录D（资料性） 密钥生成中心用户密钥的确定性生成方法
+</a></li>
+<li class="h2"><a href="#_74c5259a-f62f-0eb8-be37-15db9aec7357">      
+  
+  15.1　D.1 概述
+</a></li>
+<li class="h2"><a href="#_165417e0-a774-a958-c940-6ea23761df67">      
+  
+  15.2　D.2 密钥生成中心生成确定性用户密钥的方法
+</a></li>
+<li class="h1"><a href="#_0f3c1023-f412-0981-c386-4a6e525a969d">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_de9715be-2a7a-0c2d-0c95-8b29b3d6dae4"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_de9715be-2a7a-0c2d-0c95-8b29b3d6dae4"></a><a class="header" href="#_de9715be-2a7a-0c2d-0c95-8b29b3d6dae4">1　范　围</a></h1><p id="_3f8a2fd0-59ae-8dd1-7778-5542da479373">本文件规定基于 SM2 算法的无证书及隐式证书公钥机制，包括密钥生成与校验机制、数字签名机制、公钥加密机制。</p><p id="_33582603-c9b7-daf0-52c1-8f9683d27247">本文件规定的数字签名机制适用于商用密码应用中的数字签名和验证，加密机制适用于商用密码应用中的消息加解密。本文件规定的机制特别适合带宽和计算资源受限的应用环境。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_2de72176-df5f-e3fa-521f-aa05f82a972a">GB/T 32918.1—2016 信息安全技术 SM2 椭圆曲线公钥密码算法 第1部分：总则</p>
+
+<p id="_2f7510e5-763a-afc3-9124-7129282b0ba8">GB/T 32918.2—2016 信息安全技术 SM2 椭圆曲线公钥密码算法 第2部分：数字签名算法</p>
+
+<p id="_1841a998-1920-bc1b-b6ee-2c7689cea037">GB/T 32918.4—2016 信息安全技术 SM2 椭圆曲线公钥密码算法 第4部分：公钥加密算法</p>
+
+<p id="_cf980549-0ce9-ee6d-6f83-20ecc06f8f77">GB/T 32918.5—2017 信息安全技术 SM2 椭圆曲线公钥密码算法 第5部分：参数定义</p>
+
+<p id="_a13211d1-1156-22a3-75bf-64867f0c8fb5">GB/T 32905 信息安全技术 SM3 密码杂凑算法</p>
+
+<p id="_212c89c6-c1b9-febe-54a1-5e15783979ae">GB/T 32915 信息安全技术 二元序列随机性检测方法</p>
+</div><div id="_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03"></a><a class="header" href="#_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03">3　目　次</a></h1><p id="_aa5d3f9a-6b20-ccab-2a2c-22fece8e9d51">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 2 4.1 符号 …… 2 4.2 缩略语 …… 3 5 机制参数和辅助函数 …… 3 5.1 概述 …… 3 5.2 椭圆曲线系统参数 …… 4 5.3 辅助函数 …… 4 5.4 用户标识信息 …… 4 6 密钥生成机制及流程 …… 5 6.1 主密钥生成机制 …… 5 6.2 用户密钥对生成机制 …… 5 6.3 用户密钥对生成流程 …… 5 6.4 用户密钥对校验机制 …… 6 6.5 用户密钥对校验流程 …… 7 7 数字签名机制 …… 7 7.1 数字签名的生成机制 …… 7 7.2 数字签名的验证机制 …… 8 8 公钥加密机制 …… 8 8.1 加密机制 …… 8 8.2 解密机制 …… 8 附录 A（资料性） 机制数据示例 …… 9 附录 B（资料性） 机制在隐式证书应用中的应用示例 …… 15 附录 C（资料性） 机制在工业互联网标识解析系统中的应用示例 …… 18 附录 D（资料性） 密钥生成中心用户密钥的确定性生成方法 …… 21 参考文献 …… 22</p></div><div id="_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69"></a><a class="header" href="#_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69">4　前　言</a></h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_3a0397e0-85f4-35d3-36c8-cff47db9410a">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_a678309e-a97d-1820-dc2e-9b9c050b2815">本文件起草单位：深圳奥联信息安全技术有限公司、兴唐通信科技有限公司、国汽（北京）智能网联汽车研究院有限公司、国家工业信息安全发展研究中心、中汽数据（天津）有限公司、中国电力科学研究院有限公司、北京信安世纪科技股份有限公司、中国石油勘探开发研究院、北京汽车研究总院有限公司、北京数字认证股份有限公司、北京国脉信安科技有限公司、国家电网能源互联网技术研究院、中国测绘科学研究院、中国科学院信息工程研究所、北京邮电大学、中国大唐集团科学技术研究总院有限公司、大唐微电子技术有限公司、大唐移动通信设备有限公司、大唐高鸿数据网络技术股份有限公司、格尔软件股份有限公司、大唐电信科技股份有限公司、中国信息通信研究院、中国移动研究院、中安网脉（北京）技术股份有限公司、广州汽车集团股份有限公司汽车工程研究院、中汽研软件测评（天津）有限公司、联通智网科技股份有限公司、上汽通用五菱汽车股份有限公司、握奇数据股份有限公司、三未信安科技股份有限公司、中国联通中讯邮电咨询设计院有限公司、青岛国创智能家电研究院有限公司、国家信息安全技术研究中心、北京江南天安科技有限公司、博雅中科（北京）信息技术有限公司、安徽问天量子科技股份有限公司。</p><p id="_86a802f8-0e1d-8167-7698-f8cc69be11a3">本文件主要起草人：程朝辉、万兆泽、刘建行、陈雪鸿、赵万里、翟峰、汪宗斌、冯梅、王冲华、袁峰、李志虎、马熙亭、刘奇旭、谭儒、徐国爱、张永强、郑强、李峰、郑丽娟、王妮娜、张金池、陈中林、周光涛、巩军、邵学彬、邓宇、徐晖、沈天珺、于润东、田野、李增欣、但波、熊开新、张渊、车业蒙、王首媛、王亮、李冰、金添、郭忠泉、浦雨三、李雪雁、刘会议。</p></div><div id="_c0b8bef4-0e2a-45bc-1d68-965dcf76989d"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_c0b8bef4-0e2a-45bc-1d68-965dcf76989d"></a><a class="header" href="#_c0b8bef4-0e2a-45bc-1d68-965dcf76989d">5　引　言</a></h1><p id="_af5b960a-e312-9bdb-3e28-8ecf2fdd67da">Al-Riyami 和 Paterson 在 2003 年提出无证书公钥密码 (Certificateless Public Key Cryptography)。无证书公钥系统不依赖数字证书验证用户的标识和公钥绑定关系的真实性并且密钥生成中心不具有密钥委托功能。扩展后的无证书公钥密码模型和安全定义允许基于标准公钥密码算法构造无证书公钥机制。</p><p id="_61081e47-03fd-0353-e855-9b316fa62191">隐式证书(Implicit Certificate)不包括证书签发机构的签名且证书处理者需要根据证书中的数据计算得出证书拥有者的公钥。</p><p id="_acd11e47-2666-c690-a959-7a5ec6d029c2">本文件描述基于 SM2 算法构造的无证书公钥机制和隐式证书公钥机制。</p><p id="_baaeb815-0102-34df-ca2b-f0c015b432a0">本文件的发布机构提请注意，声明符合本文件时，可能涉及与第 6 章、第 7 章相关的 ZL 2017 10792638.7 专利的使用。</p><p id="_2954ec2b-fcb7-2f7d-d71f-d6778ed0544f">本文件的发布机构对于该专利的真实性、有效性和范围无任何立场。</p><p id="_2da43c68-8db9-4c87-c679-a845f5adcff6">该专利持有人已向本文件的发布机构承诺，他愿意同任何申请人在合理且无歧视的条款和条件下，就专利授权许可进行谈判。该专利持有人的声明已在本文件的发布机构备案。相关信息可以通过以下联系方式获得：</p><p id="_714c3cd6-9a25-7e81-56b4-0d8572077066">专利持有人姓名：深圳奥联信息安全技术有限公司</p><p id="_25034054-f35b-d0ce-6705-219096102c97">地址：深圳市宝安区宝兴路海纳百川 B 座 16 楼</p><p id="_cc45d8aa-bca5-672e-594e-fe0ff23b9d08">请注意除上述专利外，本文件的某些内容仍可能涉及专利。本文件的发布机构不承担识别专利的责任。</p></div><div id="_f0ee6095-35ed-e773-4610-1f66828a0fdd"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_f0ee6095-35ed-e773-4610-1f66828a0fdd"></a><a class="header" href="#_f0ee6095-35ed-e773-4610-1f66828a0fdd">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_7ab38cc6-b7c8-533b-2877-f3f6ab53ff7b">GB/T 32918.1、GB/T 32918.2、GB/T 32918.4 界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-密钥生成中心-key-generation-center_KGC"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-密钥生成中心-key-generation-center_KGC"></a><a class="header" href="#term-密钥生成中心-key-generation-center_KGC">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥生成中心；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key generation center;KGC</dfn></b></p>
+<p id="_2429e2fb-04db-d1cc-2e4c-6203e7c36742">负责选择椭圆曲线系统参数、生成主密钥并产生用户部分私钥和声明公钥的可信机构。</p>
+
+
+<div id="term-标识-identity"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-标识-identity"></a><a class="header" href="#term-标识-identity">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>标识</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identity</dfn></b></p>
+<p id="_50691f21-f848-ff6e-d138-6c9ded7fd5a6">由实体无法否认的信息组成，如实体的可识别名称、电子邮箱、身份证号、电话号码、街道地址等，可唯一确定一个实体身份的信息。</p><p id="_be7aacd3-f0cd-aa5e-8dfa-6791a7a900cc">标识可进一步包括其他辅助信息，如标识用途、标识有效期等。</p><p id="_f805a21a-7f26-287d-bfad-c3cdbb680619">注：[来源：GB/T 38635.1—2020，3.1]</p>
+
+
+
+
+
+
+<div id="term-主密钥-master-key"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-主密钥-master-key"></a><a class="header" href="#term-主密钥-master-key">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>master key</dfn></b></p>
+<p id="_50c56e30-2ff0-f716-7e32-b35f074f4c21">处于无证书密码系统密钥分层结构最顶层的密钥，包括系统主私钥和系统主公钥，其中系统主公钥公开，系统主私钥由 KGC 秘密保存。</p>
+
+
+<div id="term-用户的声明公钥-user_s-claimed-public-key"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-用户的声明公钥-user_s-claimed-public-key"></a><a class="header" href="#term-用户的声明公钥-user_s-claimed-public-key">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>用户的声明公钥’</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>user’s claimed public key</dfn></b></p>
+<p id="_6add9656-ca77-22a3-2bec-078260b879db">用于与椭圆曲线系统参数、系统主公钥、用户的标识一起计算用户实际公钥的公开值。</p><p id="_148e0e41-fb08-f0a8-3888-8bea899d5bd6">注：用户的声明公钥在隐式证书中也称为公钥还原数据。</p>
+
+
+
+
+<div id="term-用户的实际公钥-user_s-real-public-key"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-用户的实际公钥-user_s-real-public-key"></a><a class="header" href="#term-用户的实际公钥-user_s-real-public-key">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>用户的实际公钥’</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>user’s real public key</dfn></b></p>
+<p id="_d0212a63-59be-aaca-8640-c72564458e07">由椭圆曲线系统、系统主公钥、用户的标识和用户的声明公钥一起计算得出的公钥值。</p><p id="_1777ac74-7a7e-6f79-e666-db7df2dd1806">注：用户实际公钥和用户私钥在指定的椭圆曲线系统参数下是一一对应的。</p>
+
+
+
+
+<div id="term-证书认证机构-certificate-authority_CA"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-证书认证机构-certificate-authority_CA"></a><a class="header" href="#term-证书认证机构-certificate-authority_CA">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>证书认证机构；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>certificate authority;CA</dfn></b></p>
+<p id="_79c8c548-b271-7682-b93b-0b2a33c17ae2">电子认证服务机构</p><p id="_2ea68f3f-2080-6125-7bae-2373b25e83ca">对数字证书进行全生命周期管理的实体。</p>
+
+
+
+
+<div id="term-隐式证书-implicit-certificate"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-隐式证书-implicit-certificate"></a><a class="header" href="#term-隐式证书-implicit-certificate">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>隐式证书</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>implicit certificate</dfn></b></p>
+<p id="_16d1c5be-0613-5438-3ee5-ab5e8d239f8f">包含用户标识、公钥还原数据和签发者标识等信息但不包含证书认证机构数字签名的一种数据结构。</p>
+
+
+<div id="term-公钥还原数据-public-key-reconstruction-data"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-公钥还原数据-public-key-reconstruction-data"></a><a class="header" href="#term-公钥还原数据-public-key-reconstruction-data">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>公钥还原数据</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>public key reconstruction data</dfn></b></p>
+<p id="_ba284b98-4c09-3ffa-7afc-284b84337d19">包含在隐式证书中用于计算还原用户实际公钥的数据。</p>
+
+</div><div id="_5b06e306-a6db-2a30-8b64-bdcd93602bc6"><h1 id="_f2a2b8d7-72f5-230e-95d7-ba9c4f5e9a4e"><a class="anchor" href="#_5b06e306-a6db-2a30-8b64-bdcd93602bc6"></a><a class="header" href="#_5b06e306-a6db-2a30-8b64-bdcd93602bc6">7　符号和缩略语</a></h1><div id="_c5323175-b65e-4cbf-27d9-ae0d2184f543"><h2 id="_42087ab5-eeae-854a-e8be-dd8a66195267"><a class="anchor" href="#_c5323175-b65e-4cbf-27d9-ae0d2184f543"></a><a class="header" href="#_c5323175-b65e-4cbf-27d9-ae0d2184f543">7.1　符号</a></h2>
+
+<p id="_bf983b33-54b6-4862-52f9-68e7df69c142">下列符号适用于本文件。</p>
+
+<p id="_76f7bd35-dc56-412d-b314-462e5f45b96d">A,B：使用无证书公钥密码系统的两个用户</p>
+
+<p id="_8f5de083-f535-11ba-cbe0-d75db58711bb">C：公钥加密的密文</p>
+
+<p id="_e195de13-b511-34bf-e5ef-bda493924884">d′_A：用户 A 的部分私钥</p>
+
+<p id="_502a74ad-ef75-0438-0f1a-18da17bac56d">d_A：用户 A 的私钥</p>
+
+<p id="_3367f5c7-6daf-9dd0-69f2-32484ecf981a">E(F_q)：F_q 上椭圆曲线 E 的所有有理点（包括无穷远点 O）组成的集合</p>
+
+<p id="_cab23ffb-5988-805d-333b-895aed4940e6">e：密码杂凑算法作用于消息 M 以及相关前级数据的输出值</p>
+
+<p id="_d93da5c1-a204-fc2f-886c-cb5f7f1af4bd">F_q：包含 q 个元素的有限域</p>
+
+<p id="_88502608-01cf-6227-c3fe-a992581986e4">G：椭圆曲线的一个基点，其阶为素数</p>
+
+<p id="_42a84052-c881-270b-1cad-bed5903153ad">H_v( )：消息摘要长度为 v 比特的密码杂凑算法</p>
+
+<p id="_78ec549a-908f-a4d5-97d5-d3d3763a1dc0">H_A：关于用户 A 的标识、部分椭圆曲线系统参数和系统主公钥的杂凑值</p>
+
+<p id="_202e4a00-bd4a-6374-817e-b2ec5dfba778">IC_A：用户 A 的隐式证书，其至少包括用户 A 的标识、公钥还原数据和隐式证书签发者标识</p>
+
+<p id="_4135b3cc-5f12-883d-15f3-6a73a6e66ebc">ID_A：用户 A 的标识</p>
+
+<p id="_f4571aa1-c0bd-77ea-37b6-ca859da2055e">KDF：密钥派生函数</p>
+
+<p id="_9eb5fe40-0718-acf6-42cc-139ecec17501">ks：KGC 秘密，用于派生伪随机数</p>
+
+<p id="_5eec7ed5-8aed-07b5-ac22-f3d56b0e2f0a">ms：系统主私钥</p>
+
+<p id="_095ed3cd-8bf1-67e5-81a1-a8a9db6887ab">M：待签名消息或待加密消息</p>
+
+<p id="_bc85fdbd-48dc-acae-1f71-a03b3dc6548d">M′：待验证消息</p>
+
+<p id="_3c90ab52-97b8-21d0-6f20-fc1a559e4851">mod n：模 n 运算。例如，23 mod 7 = 2</p>
+
+<p id="_f42344b9-9b53-144a-f8ee-8f97d1ac6af1">n：基点 G 的阶[n 是 #E(F_q) 的素因子]</p>
+
+<p id="_6b7e1c66-799c-66f6-9aee-9b8df31f87ef">O：椭圆曲线上的一个特殊点，称为无穷远点或零点，是椭圆曲线加法群的单位元</p>
+
+<p id="_6eb98a53-4313-68b6-165b-1c55eaa68f81">P_pub：系统主公钥</p>
+
+<p id="_ca57a36f-5df9-d50e-39e5-be4dc749c07d">param：椭圆曲线系统参数</p>
+
+<p id="_3e0c041a-7e1f-fe75-df1d-7fa3157a9160">P_A：用户 A 的实际公钥</p>
+
+<p id="_138f1b08-3cf9-7aa7-bcbb-7e013c2a5fb2">W_A：用户 A 的声明公钥</p>
+
+<p id="_a3d4b366-a16d-9479-f4ff-28643f053ed9">q：有限域 F_q 中元素的数目</p>
+
+<p id="_d1c22edc-ae1b-14d2-acb5-5f2fda75889a">t_A：KGC 为用户 A 生成的部分私钥</p>
+
+<p id="_52287e0b-3b5c-7b9a-496a-1717273afa27">U_A：用户 A 生成的部分公钥</p>
+
+<p id="_2a2e3e19-59eb-3682-132b-bcd231f27708">a,b：F_q 中的元素，它们定义 F_q 上的一条椭圆曲线 E</p>
+
+<p id="_ff2db33e-9cc3-5012-ea09-974dcbc4a3ed">x‖y：x 与 y 的拼接，其中 x、y 可以是比特串或字节串</p>
+
+<p id="_2fff8f38-70dd-490d-6991-95a3cb1938c1">x_G, y_G：点 G 的 x 轴值和 y 轴值</p>
+
+<p id="_e4188aa8-5dae-09c5-b92e-ac291f079346">⌈x⌉：顶函数，不小于 x 的最小整数。例如，⌈7⌉=7，⌈8.3⌉=9</p>
+
+<p id="_209635f7-346e-7955-590c-3236532b265a">(r,s)：发出的签名</p>
+
+<p id="_62b99b8c-f497-5a52-8bd3-2a487dd78a24">(r′,s′)：收到的签名</p>
+
+<p id="_e6e58130-e229-2ca3-54a4-840c0be23a31">[k]P：椭圆曲线上点 P 的 k 倍点，即，[k]P=(P+P+…+P)/(k 个)，k 是正整数</p>
+
+<p id="_7efa0f72-84a4-44b2-9370-a8b646de6228">ENC(param,M,P_A)：公钥加密算法，其使用椭圆曲线系统参数 param、公钥 P_A 对消息 M 进行加密</p>
+
+<p id="_0e472f11-24a4-2da1-ec9e-a3e8fcd4ee5f">DEC(param,C,d_A)：公钥解密算法，其使用椭圆曲线系统参数 param、私钥 d_A 解密密文 C</p>
+
+<p id="_1da2475d-edb2-e0c5-5249-33f7a586e4fb">SIGN(param,Z_A,M,d_A)：数字签名生成算法，其使用椭圆曲线系统参数 param、杂凑值 Z_A、私钥 d_A 对消息 M 进行签名并输出 (r,s)</p>
+
+<p id="_c27dfddd-215f-da10-29fd-300d550ccfbc">VERIFY(param,Z_A,P_A,M′,(r′,s′))：数字签名验证算法，其使用椭圆曲线系统参数 param、杂凑值 Z_A、公钥 P_A 对消息 M′ 的签名 (r′,s′) 进行验证并输出签名正确性</p>
+</div><div id="_216ae160-f5d7-198d-e5a7-0ba3a35c6e01"><h2 id="_73168b11-bef9-fc17-34ee-4bd10c094697"><a class="anchor" href="#_216ae160-f5d7-198d-e5a7-0ba3a35c6e01"></a><a class="header" href="#_216ae160-f5d7-198d-e5a7-0ba3a35c6e01">7.2　缩略语</a></h2>
+
+<p id="_141f2e57-1b87-11d4-aca3-963a518923d4">下列缩略语适用于本文件。</p>
+
+<p id="_b26c9aa5-f5d6-40ed-6df7-fa8c6e2b3107">CA：证书认证机构(Certificate Authority)</p>
+
+<p id="_5c711054-bbe4-e0b6-6bc2-05cd4fe13f0b">COER：正则八位字节编码规则(Canonical Octet Encoding Rules)</p>
+
+<p id="_8083792d-b707-cd03-7d70-5639554a9d8f">GHR：全球 Handle 注册机构(Global Handle Registry)</p>
+
+<p id="_515d8d7a-2bb7-52a7-eca9-d3d1a2642ef9">KGC：密钥生成中心(Key Generation Center)</p>
+
+<p id="_6a0dc1d7-6072-6969-0d39-6fa7cb70a233">LHS：本地 Handle 服务(Local Handle Service)</p>
+</div></div><div id="_ba228244-3da8-a067-0a1d-be464d4ffbdb"><h1 id="_23d84c1b-490f-661e-3277-5db694c44967"><a class="anchor" href="#_ba228244-3da8-a067-0a1d-be464d4ffbdb"></a><a class="header" href="#_ba228244-3da8-a067-0a1d-be464d4ffbdb">8　机制参数和辅助函数</a></h1><div id="_8f173012-ce30-b7c4-3445-b3058c9fac7f"><h2 id="_cd958c48-3fb8-71de-e4d1-c78ecafefa4d"><a class="anchor" href="#_8f173012-ce30-b7c4-3445-b3058c9fac7f"></a><a class="header" href="#_8f173012-ce30-b7c4-3445-b3058c9fac7f">8.1　概述</a></h2>
+
+<p id="_aa25e627-8e14-b96f-0d52-6d39772c39cc">本文件规定的公钥机制包括密钥生成与校验机制、数字签名机制和公钥加密机制。其中密钥生成与校验机制包括主密钥的生成机制以及用户密钥对的生成与校验机制和流程。主密钥由 KGC 生成，包括系统主私钥和系统主公钥。用户的私钥和声明公钥由 KGC 和用户协同生成。用户公开其用户标识和声明公钥，其实际公钥由椭圆曲线系统参数、系统主公钥、用户标识和用户的声明公钥根据本文件规定的方法计算生成。</p>
+
+<p id="_792a98b6-9f9e-c7a4-44f1-b8c8442563c3">本文件规定的密钥生成机制是一种可用于生成隐式证书应用所需密钥数据的机制。密钥数据包括 CA 的密钥对、用户公钥还原数据和私钥。校验机制可用于校验隐式证书中用户公钥还原数据和私钥的正确性。隐式证书用于分发用户标识、公钥还原数据等。</p>
+
+<p id="_3a94e05b-cc68-7f4d-ea8a-e91c86f2c1a7">无证书以及基于隐式证书的数字签名机制和公钥加密机制分别基于标准的基础数字签名算法（SIGN 和 VERIFY）和基础公钥加密算法（ENC 和 DEC）构造。本文件规定基础数字签名算法和基础公钥加密算法为 GB/T 32918.2—2016 和 GB/T 32918.4—2016 规定的 SM2 椭圆曲线公钥密码算法。本文件规定的数字签名机制可实现对消息的数字签名和验证。本文件规定的公钥加密机制可实现对消息的加解密。规定机制的数据示例见附录 A。</p>
+
+<p id="_1063ffb4-2030-0017-8e2d-cf48c29e289b">无证书公钥机制中的用户标识的格式可参考 GM/T 0090。隐式证书的格式和编码方式以及隐式证书内容与本文件中实体标识的对应关系不在本文件的范围内。隐式证书公钥机制和无证书公钥机制的应用参考示例分别见附录 B 和附录 C。</p>
+</div><div id="_6257e69f-e65a-951c-d1ef-651734e51eeb"><h2 id="_a99a27aa-8dd5-f312-c646-7b0419915823"><a class="anchor" href="#_6257e69f-e65a-951c-d1ef-651734e51eeb"></a><a class="header" href="#_6257e69f-e65a-951c-d1ef-651734e51eeb">8.2　椭圆曲线系统参数</a></h2>
+
+<p id="_40d31ec5-92da-f98c-2641-3fb333ec39d6">椭圆曲线系统参数包括有限域 F_q 的规模 q（当 q=2^m 时，还包括元素表示法的标识和约化多项式）；定义椭圆曲线 E(F_q) 的方程的两个元素 a,b∈F_q、E(F_q) 上的基点 G=(x_G,y_G)（G≠O）、G 的阶 n 及其他可选项（如 n 的余因子等）。</p>
+
+<p id="_c7ce4d2d-b96e-6240-de4d-08d5b9df70b1">椭圆曲线系统参数及其验证应符合 GB/T 32918.1—2016 中第 5 章及 GB/T 32918.5—2017 的规定。</p>
+</div><div id="_6d07d931-686c-4d42-a7e8-00345b4bc3d2"><h2 id="_f39342f5-6f34-0f0e-8865-b3b329fa04cf"><a class="anchor" href="#_6d07d931-686c-4d42-a7e8-00345b4bc3d2"></a><a class="header" href="#_6d07d931-686c-4d42-a7e8-00345b4bc3d2">8.3　辅助函数</a></h2>
+
+<div id="_5ff7d16a-ba5e-eda1-cc96-5117a8951399"><h3><a class="anchor" href="#_5ff7d16a-ba5e-eda1-cc96-5117a8951399"></a><a class="header" href="#_5ff7d16a-ba5e-eda1-cc96-5117a8951399">8.3.1　概述</a></h3>
+
+<p id="_b2decf3a-61f7-96d8-7d0d-56633f3e90d5">本文件规定的无证书公钥机制中涉及以下辅助函数：密码杂凑算法、密钥派生函数、随机数发生器，使用以下基础算法：数字签名生成算法 SIGN 和数字签名验证算法 VERIFY、公钥加密算法 ENC 和公钥解密算法 DEC。</p>
+</div>
+
+<div id="_7943a958-ec47-65fc-e6c5-951c169459f6"><h3><a class="anchor" href="#_7943a958-ec47-65fc-e6c5-951c169459f6"></a><a class="header" href="#_7943a958-ec47-65fc-e6c5-951c169459f6">8.3.2　密码杂凑算法</a></h3>
+
+<p id="_6ad3a47f-4975-8b71-439e-446a813a4688">本文件规定使用的密码杂凑算法遵循 GB/T 32905 的要求。</p>
+</div>
+
+<div id="_e3403691-07dd-49ab-d639-5d10b06e1626"><h3><a class="anchor" href="#_e3403691-07dd-49ab-d639-5d10b06e1626"></a><a class="header" href="#_e3403691-07dd-49ab-d639-5d10b06e1626">8.3.3　密钥派生函数</a></h3>
+
+<p id="_7970214b-2e3f-d131-70ec-cca2c8ef8ad2">本文件规定使用的密钥派生函数遵循 GB/T 32918.4—2016 中第 5 章的要求。</p>
+</div>
+
+<div id="_4ea2f38a-0798-d71e-4e2d-3957e8a7b141"><h3><a class="anchor" href="#_4ea2f38a-0798-d71e-4e2d-3957e8a7b141"></a><a class="header" href="#_4ea2f38a-0798-d71e-4e2d-3957e8a7b141">8.3.4　随机数发生器</a></h3>
+
+<p id="_5cdaa759-7ea4-6651-c3ee-e4e6e6bb9a9d">本文件规定使用的随机数发生器产生的随机数的随机性应符合 GB/T 32915 要求。</p>
+</div>
+
+<div id="_71e1f17c-772e-157f-9436-ef49cd201c11"><h3><a class="anchor" href="#_71e1f17c-772e-157f-9436-ef49cd201c11"></a><a class="header" href="#_71e1f17c-772e-157f-9436-ef49cd201c11">8.3.5　数字签名生成和验证算法</a></h3>
+
+<p id="_94d3a923-5f4d-01ad-c747-e38929dc8b25">本文件规定使用的数字签名生成算法 SIGN 和数字签名验证算法 VERIFY 分别遵循 GB/T 32918.2—2016 中第 6 章和第 7 章的要求。</p>
+</div>
+
+<div id="_e98157c4-443f-1606-86ee-2f394862211b"><h3><a class="anchor" href="#_e98157c4-443f-1606-86ee-2f394862211b"></a><a class="header" href="#_e98157c4-443f-1606-86ee-2f394862211b">8.3.6　公钥加密和解密算法</a></h3>
+
+<p id="_d923f389-2173-961b-da88-97ae0c811847">本文件规定使用的公钥加密算法 ENC 和公钥解密算法 DEC 分别遵循 GB/T 32918.4—2016 中第 6 章和第 7 章的要求。</p>
+</div>
+</div><div id="_b24002cb-c841-10f9-1aff-5d98943c1384"><h2 id="_a8fdbfc0-9eb6-67ce-27a3-231d31f116a0"><a class="anchor" href="#_b24002cb-c841-10f9-1aff-5d98943c1384"></a><a class="header" href="#_b24002cb-c841-10f9-1aff-5d98943c1384">8.4　用户标识信息</a></h2>
+
+<p id="_2d9ab62e-cd29-2562-85eb-dc4a454258fb">用户 A 具有长度为 entlen_A 比特的标识 ID_A，记 ENTL_A 是由整数 entlen_A 转换而成的两个字节。在本文件规定的密钥生成机制的 KGC、数字签名机制中的签名者和验证者以及公钥加密机制中的发送者都采用密码杂凑算法求得用户 A 的杂凑值 H_A。按 GB/T 32918.1—2016 中 4.2.6 和 4.2.5 给出的方法，将椭圆曲线方程参数 a、b、G 的坐标 x_G、y_G 和 P_pub 的坐标 x_Pub、y_Pub 的数据类型转换为比特串，计算 H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)。</p>
+</div></div><div id="_816a149f-68d5-dc9c-8292-ca36ff4fa218"><h1 id="_05352747-35a3-25bc-d348-5adbb2e28210"><a class="anchor" href="#_816a149f-68d5-dc9c-8292-ca36ff4fa218"></a><a class="header" href="#_816a149f-68d5-dc9c-8292-ca36ff4fa218">9　密钥生成机制及流程</a></h1><div id="_fed23507-ce1a-40b2-2d9f-adfadd4d3ed5"><h2 id="_93f3dd14-25d2-d218-fd7c-026a9ff794bf"><a class="anchor" href="#_fed23507-ce1a-40b2-2d9f-adfadd4d3ed5"></a><a class="header" href="#_fed23507-ce1a-40b2-2d9f-adfadd4d3ed5">9.1　主密钥生成机制</a></h2>
+
+<p id="_5d5614ce-d902-95da-8b05-34558cda7590">KGC 使用随机数 ms∈[1,n−1]作为系统主私钥，计算系统主公钥 P_pub=[ms]G。</p>
+
+<p id="_7bc78beb-8bed-331b-2516-701d256222cc">KGC 应采取必要安全措施保障主私钥 ms 的安全性。</p>
+
+<p id="_bba965d0-6cf7-0495-2a1c-6089cc1d9138">注：在隐式证书系统中，ms 和 P_pub 分别是 CA 的签名私钥和签名公钥。</p>
+</div><div id="_26c64fcd-b775-2c82-e905-ae7869c30370"><h2 id="_83c8e635-13f2-daa5-36b9-da6ffb3feb75"><a class="anchor" href="#_26c64fcd-b775-2c82-e905-ae7869c30370"></a><a class="header" href="#_26c64fcd-b775-2c82-e905-ae7869c30370">9.2　用户密钥对生成机制</a></h2>
+
+<p id="_8ae4f676-d303-c285-c238-55d459e2a133">用户 A 和 KGC 一起协同生成用户的密钥对：用户私钥 d_A 和声明公钥 W_A。两者应实现以下运算步骤：</p>
+
+<p id="_4009fcce-2a52-4ef9-aa5c-e8fb5d3dfaef">A₁：用户 A 用随机数发生器产生随机数 d′_A∈[1,n−1]；</p>
+
+<p id="_49c8ca77-080a-97ec-08b1-4e2854a26392">A₂：用户 A 计算 U_A=[d′_A]G，并将标识 ID_A 和 U_A 提交 KGC；</p>
+
+<p id="_78231e00-d88c-8259-4135-614838fd6184">KGC₁：KGC 计算 H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)；</p>
+
+<p id="_9c286de6-9401-f908-4089-3dba5cba96b5">KGC₂：KGC 用随机数发生器产生随机数 w∈[1,n−1]；</p>
+
+<p id="_63eefa48-cc0c-1388-f883-0cf9003e3cff">KGC₃：KGC 计算 W_A=[w]G+U_A；</p>
+
+<p id="_7012378d-f163-d4ce-2f34-bb932becebe1">KGC₄：KGC 按 GB/T 32918.1—2016 中 4.2.6 和 4.2.5 给出的方法将 W_A 的坐标 x_WA、y_WA 的数据类型转换为比特串，计算 λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n，按 GB/T 32918.1—2016 中 4.2.4 和 4.2.3 给出的方法将 λ 的数据类型转换为整数；</p>
+
+<p id="_5aa2a08c-ce73-bba1-8769-79290fc978ed">KGC₅：KGC 计算 t_A=(w+λ*ms) mod n，并将 t_A 和 W_A 安全地返回给用户 A；</p>
+
+<p id="_39cfc508-b6a6-631a-5ced-d7adbe79f03b">A₃：用户 A 计算 d_A=(t_A+d′_A) mod n；</p>
+
+<p id="_bc93deea-1d50-f4a9-2c9e-dd1f4e31b669">A₄：如果 0&#x3c;d_A&#x3c;n−1，则输出 (d_A,W_A)；否则返回 A₁。</p>
+
+<p id="_48ee3115-f4b4-40d3-8f5b-fe9508e225e6">生成加密密钥对时，KGC 可使用确定性方法生成 t_A 和 W_A，生成方法见附录 D。</p>
+
+<p id="_5b28f15d-a5c8-eed0-a364-95babe1bf2c9">KGC 将 t_A 返回用户 A 时可使用 U_A 作为公钥使用加密方法 ENC 加密包括 t_A 的数据后将密文传递到用户 A。用户 A 使用 d′_A 解密密文后还原包括 t_A 的数据。</p>
+
+<p id="_d99999c5-36ae-ecb6-c6db-b49e21cf4681">注：在隐式证书系统中，步骤 KGC₃ 生成的 W_A 为隐式证书中的公钥还原数据，步骤 A₃ 生成用户私钥。</p>
+</div><div id="_157e4839-c45a-8043-74f7-f26713eaa966"><h2 id="_8312928e-8313-ee97-577b-8bc9f9205bfe"><a class="anchor" href="#_157e4839-c45a-8043-74f7-f26713eaa966"></a><a class="header" href="#_157e4839-c45a-8043-74f7-f26713eaa966">9.3　用户密钥对生成流程</a></h2>
+
+<p id="_d37378b4-3472-ed94-a885-3a624404f5a3">用户密钥对生成流程见图 1。</p>
+
+<p id="_c4f2c961-99d7-27b6-03b6-6a952131fbee">[FIGURE] 图 1 用户密钥对生成流程</p>
+</div><div id="_47daa87f-1a2c-cd24-71b0-124b0b2cf244"><h2 id="_eee21681-7c4e-b864-197d-1fd49047058f"><a class="anchor" href="#_47daa87f-1a2c-cd24-71b0-124b0b2cf244"></a><a class="header" href="#_47daa87f-1a2c-cd24-71b0-124b0b2cf244">9.4　用户密钥对校验机制</a></h2>
+
+<p id="_f67635b6-cf0f-20bb-98ec-49528c268e8d">为了验证生成的密钥对(d_A,W_A)的正确性，用户 A 应实现以下运算步骤：</p>
+
+<p id="_83c76803-ff2e-975a-f124-7b33b61bd1e9">A₁：计算 H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)；</p>
+
+<p id="_128ec134-c52a-6d07-d6ec-cb237d1ae265">A₂：按 GB/T 32918.1—2016 中 4.2.6 和 4.2.5 给出的方法将 W_A 的坐标 x_WA、y_WA 的数据类型转换为比特串，计算 λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n，按 GB/T 32918.1—2016 中 4.2.4 和 4.2.3 给出的方法将 λ 的数据类型转换为整数；</p>
+
+<p id="_70107362-2e3e-ec35-df9a-de27acb29611">A₃：计算 P_A=W_A+[λ]P_pub；</p>
+
+<p id="_19987c30-668e-9c82-91fa-a67b5afe0017">A₄：计算 P′_A=[d_A]G；</p>
+
+<p id="_fc2c3d39-7ac8-380c-d833-ac3516de7c02">A₅：检查 P_A=P′_A 是否成立，若成立则验证通过；否则验证不通过。</p>
+
+<p id="_06e35eb7-c16d-53aa-e511-9c2ff7296587">注：步骤 A₃ 生成的 P_A 为用户的实际公钥。</p>
+</div><div id="_4af50d81-1e13-173f-e943-08a550fac59d"><h2 id="_d7c84450-5b42-2a37-c0e1-c11f70fd2240"><a class="anchor" href="#_4af50d81-1e13-173f-e943-08a550fac59d"></a><a class="header" href="#_4af50d81-1e13-173f-e943-08a550fac59d">9.5　用户密钥对校验流程</a></h2>
+
+<p id="_7d33e1c0-98da-bc18-8f60-d0368441e4ff">用户密钥对校验流程见图 2。</p>
+
+<p id="_779d48f6-6815-7814-a119-e3020eb030de">[FIGURE] 图 2 用户密钥对校验流程</p>
+</div></div><div id="_89214b1d-920d-0dbf-db2f-b96b440d282a"><h1 id="_7e51a447-45e6-c708-614c-eb49ba4546a1"><a class="anchor" href="#_89214b1d-920d-0dbf-db2f-b96b440d282a"></a><a class="header" href="#_89214b1d-920d-0dbf-db2f-b96b440d282a">10　数字签名机制</a></h1><div id="_4d273065-a6bd-4161-0874-bd913331980d"><h2 id="_24a64d14-4a51-ec7c-9f9d-fccb49c366d9"><a class="anchor" href="#_4d273065-a6bd-4161-0874-bd913331980d"></a><a class="header" href="#_4d273065-a6bd-4161-0874-bd913331980d">10.1　数字签名的生成机制</a></h2>
+
+<p id="_73ad82cf-614f-0593-6af9-133b487d921d">设待签名的消息为 M，为了获取消息 M 的数字签名(r,s)，作为签名者的用户 A 应实现以下运算步骤。</p>
+
+<p id="_d2a7b327-b29a-06b1-29e7-a35127907541">A₁：在无证书系统中，按 GB/T 32918.1—2016 中 4.2.6 和 4.2.5 给出的方法将 W_A 的坐标 x_WA、y_WA 的数据类型转换为比特串，执行 SIGN(param,H_A,x_WA ‖ y_WA ‖ M,d_A) 并输出签名(r,s)。</p>
+
+<p id="_c0985699-5cf5-891c-11ea-05b82c480da5">在隐式证书系统中，执行 SIGN(param,ZE,IC_A ‖ M,d_A) 并输出签名(r,s)，其中 ZE 为空串。</p>
+</div><div id="_3978c334-218b-d9ee-94e1-3d00d815fa85"><h2 id="_412971fe-84ee-ebc4-774d-bbcf98ff4162"><a class="anchor" href="#_3978c334-218b-d9ee-94e1-3d00d815fa85"></a><a class="header" href="#_3978c334-218b-d9ee-94e1-3d00d815fa85">10.2　数字签名的验证机制</a></h2>
+
+<p id="_85f98931-9dd9-36d3-a7fb-ac9e4b0edd3d">为了检验收到的消息 M′ 及其数字签名(r′,s′)，作为验证者的用户 B 应实现以下运算步骤：</p>
+
+<p id="_0764c05c-63c1-b584-fbc1-aed2f86ce0e1">B₁：计算 H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)；</p>
+
+<p id="_06b4d0a8-b353-770e-db2b-7b283b33543a">B₂：按 GB/T 32918.1—2016 中 4.2.6 和 4.2.5 给出的方法将 W_A 的坐标 x_WA、y_WA 的数据类型转换为比特串，计算 λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n，按 GB/T 32918.1—2016 中 4.2.4 和 4.2.3 给出的方法将 λ 的数据类型转换为整数；</p>
+
+<p id="_e3e7f519-9072-b8e6-3879-5a7564037977">B₃：计算 P_A=W_A+[λ]P_pub；</p>
+
+<p id="_bdb7c977-9830-3dd7-4794-f0cc6424574c">B₄：在无证书系统中，执行 VERIFY[param,H_A,x_WA ‖ y_WA ‖ M′,P_A,(r′,s′)] 并输出结果。在隐式证书系统中，执行 VERIFY[param,ZE,IC_A ‖ M′,P_A,(r′,s′)] 并输出结果，其中 ZE 为空串。</p>
+
+<p id="_7a785ca4-200b-1c58-1d48-19e5f8dcfc5c">注：SM2 数字签名验证机制涉及对公钥 P_A 的点乘计算。若机制实现允许，步骤 B₃ 中 P_A 的计算可推迟到数字签名验证阶段并采用快速方法计算多个点乘之和。</p>
+</div></div><div id="_fe01ecb2-83db-c2db-e975-05d41b36b8a5"><h1 id="_9030555d-223f-fdd1-b6ab-a9c936430be5"><a class="anchor" href="#_fe01ecb2-83db-c2db-e975-05d41b36b8a5"></a><a class="header" href="#_fe01ecb2-83db-c2db-e975-05d41b36b8a5">11　公钥加密机制</a></h1><div id="_765b9b53-32d1-c60b-e0e9-16cf45b3e52e"><h2 id="_a3c8a118-a0ac-1018-d47a-aa3e4b4a9a21"><a class="anchor" href="#_765b9b53-32d1-c60b-e0e9-16cf45b3e52e"></a><a class="header" href="#_765b9b53-32d1-c60b-e0e9-16cf45b3e52e">11.1　加密机制</a></h2>
+
+<p id="_d01d5028-3f79-2b2c-9b8a-d98c24dc2196">设需要发送的消息为比特串 M，为了对明文 M 加密并将密文发送给解密者用户 A，作为加密者的用户 B 应实现以下运算步骤：</p>
+
+<p id="_c0f458ec-52a4-1752-4cad-0d6b626e1f37">B₁：计算 H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)；</p>
+
+<p id="_f32943cf-7777-c471-23eb-1470b184bfcc">B₂：按 GB/T 32918.1—2016 中 4.2.6 和 4.2.5 给出的方法将 W_A 的坐标 x_WA、y_WA 的数据类型转换为比特串，计算 λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n，按 GB/T 32918.1—2016 中 4.2.4 和 4.2.3 给出的方法将 λ 的数据类型转换为整数；</p>
+
+<p id="_62fca2c5-f468-9abf-7b9c-f38c09a9b89c">B₃：计算 P_A=W_A+[λ]P_pub；</p>
+
+<p id="_2fcd4d77-2129-fe92-1326-dbcc9a566762">B₄：执行 ENC(param,M,P_A) 并输出结果。</p>
+
+<p id="_2b7e5823-5079-b4b0-180f-9249287bd612">注：SM2 加密机制涉及对公钥 P_A 的点乘计算。若机制实现允许，步骤 B₃ 中 P_A 的计算可推迟到加密阶段并采用快速方法计算多个点乘之和。</p>
+</div><div id="_2b71b42e-a3f5-5e5f-6503-add9fc766eac"><h2 id="_c5f9d7ff-00b4-24be-d046-d60891a6404a"><a class="anchor" href="#_2b71b42e-a3f5-5e5f-6503-add9fc766eac"></a><a class="header" href="#_2b71b42e-a3f5-5e5f-6503-add9fc766eac">11.2　解密机制</a></h2>
+
+<p id="_23048e5a-2d84-9e4a-7cc5-892f8dee8cd0">为了对密文 C 进行解密，作为解密者的用户 A 应实现以下运算步骤：</p>
+
+<p id="_2465b66c-da0c-bd69-fff2-acfe56172e1c">A₁：执行 DEC(param,C,d_A) 并输出结果。</p>
+</div></div><div id="_b374c259-7b6c-d68d-6d44-42d7d4eb8968"><h1 id="_37b224de-b818-2343-505d-93a0a62db126"><a class="anchor" href="#_b374c259-7b6c-d68d-6d44-42d7d4eb8968"></a><a class="header" href="#_b374c259-7b6c-d68d-6d44-42d7d4eb8968">12　附录A（资料性） 机制数据示例</a></h1><div id="_1604d195-d3c5-af6c-c63d-99d9ce417bcf"><h2 id="_14c09587-6192-b5d5-b84c-b3b04959b98a"><a class="anchor" href="#_1604d195-d3c5-af6c-c63d-99d9ce417bcf"></a><a class="header" href="#_1604d195-d3c5-af6c-c63d-99d9ce417bcf">12.1　A.1 概述</a></h2>
+
+<p id="_c35391d6-678a-52e4-3581-39a0a4e89226">本附录选用 GB/T 32905 给出的密码杂凑算法。</p>
+
+<p id="_a16d92b6-c973-ece1-342e-bd0eb61662a3">本附录选用 GB/T 32918.5 给出的 SM2 算法参数。</p>
+
+<p id="_0d4d953a-6988-a659-c60d-5b64097bd2e2">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+
+<p id="_6d5b3e40-cba2-6bf3-e850-9c24a6e86ea0">本附录中，字符串采用 GB/T 1988 编码，消息和明文采用 16 进制表示。</p>
+</div><div id="_dd94ec86-b4ac-29e5-02ca-364948ba4573"><h2 id="_1a4e545a-2713-3e38-f7ce-a448cd9562bc"><a class="anchor" href="#_dd94ec86-b4ac-29e5-02ca-364948ba4573"></a><a class="header" href="#_dd94ec86-b4ac-29e5-02ca-364948ba4573">12.2　A.2 无证书系统密钥生成机制数据示例</a></h2>
+
+<p id="_596083c0-d16f-a29a-522a-44285238d0b1">椭圆曲线系统参数（param）：</p>
+
+<p id="_9b084f32-801e-47e9-222b-4f8d242b5aae">q：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
+
+<p id="_8ea5d479-c5a3-9ca9-04bf-57fcbd6753ba">a：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
+
+<p id="_a612ec79-6fb5-6382-faea-c1f78b88c105">b：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93</p>
+
+<p id="_c0866a97-3208-c050-2325-4a805abb59dc">n：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
+
+<p id="_f1a08d7e-2446-7002-fb89-fd6968830b98">G=(x_G, y_G)：</p>
+
+<p id="_723929f5-ff45-054c-905d-49e622ac2349">x_G：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
+
+<p id="_007dbc54-774e-6207-8ed4-5fb3779eaac1">y_G：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
+
+<p id="_bc629e9b-b88c-80fb-30fe-682fe4f82048">主密钥</p>
+
+<p id="_f25a58db-d5f7-23d1-74b4-8908a7464df8">ms：6BDD93B2 10F79415 FE0F5E8A C1C3C202 08319FF7 D7E40C07 2B3535C9 F19A0FF9</p>
+
+<p id="_06cfe7ac-e48a-a6eb-f614-f235fc275833">P_pub=[ms]G=(x_Pub,y_Pub)：</p>
+
+<p id="_2a5cbb82-eb70-7643-206c-471d946f4a58">x_Pub：F294B710 601DE1C3 D54120C1 9CFD81C3 A3064493 3E5799BF E4013E56 C55C864C</p>
+
+<p id="_d6e6c8b7-cfbf-87d2-310c-906fdeb3ee2d">y_Pub：5C003EB1 B50B9BBB 2E880778 2AA3C38E A800E23B 30E777EA AD8F0F71 46D66AC1</p>
+
+<p id="_06296eb4-e977-2e24-c063-aea5a81bf734">用户密钥对生成过程数据：</p>
+
+<p id="_1316a5ff-37ac-7b23-3d71-5bd0c3dc3e92">d′_A：04914C20 251A59A2 C3111029 44C60043 0A02285A 04331442 28142A18 48004C00</p>
+
+<p id="_fd43a007-9b64-7b28-d8c6-04503c4151a2">U_A=[d′_A]G=(x_U,y_U)：</p>
+
+<p id="_9f2a42e5-5a8a-d689-7507-3e89e4e5395d">x_U：DE0ED7FD 0B7D7144 76318954 E5FBBFBF D73A67A8 D66090FA 6955725C 10C14015</p>
+
+<p id="_b124874c-3f0b-3d06-4f15-d029b55c0b8e">y_U：3340A21A 74CBD4B0 D902AA95 780E45F9 D79E8C94 C035CFF6 6357F928 8CD02C27</p>
+
+<p id="_e566046e-ea24-2746-7e01-b889e43ec598">ID_A：Alice</p>
+
+<p id="_9da0983b-cc0e-06bc-efd7-2100b5d877f4">H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)：</p>
+
+<p id="_8e1710e4-8fad-0b53-946a-44778113209f">CC2DC292 53D9C773 85781813 985D421A 6C6F9CCB CE61FAD3 7EC79D8B 6EFC8F71</p>
+
+<p id="_3c68989a-0aa1-fc69-e023-c28fc4788cf9">w：6CB28D99 385C175C 94F94E93 4817663F C176D925 DD72B727 260DBAAE 1FB2F96F</p>
+
+<p id="_1a7f17d6-4a0a-c898-7ace-365103d0e0c4">W_A=[w]G+U_A=(x_WA,y_WA)：</p>
+
+<p id="_cfc877a0-7899-c964-cc29-3bbd3101ef5e">x_WA：DB65BF80 F08E3FEA 9758A949 0F2C257A 2D8ADEAA 59DA786C BFAFEF22 1E78ADB4</p>
+
+<p id="_9d058991-afc0-dd22-2b7b-1f4e58d48d87">y_WA：0728185A 257F64B7 9DFA929C 16C987ED 956FB32D 00B6CAF7 678E56E6 6E01530F</p>
+
+<p id="_2f4ddf38-e6c6-cfcf-ed89-e46fe9778f9c">λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n：</p>
+
+<p id="_8ee5592a-0325-af15-19eb-4819f4bbdedf">F84BBC96 6F668583 D734971C 2F4DE1CC 8A620CD6 E4D09488 E1FBE205 2EFDC9E0</p>
+
+<p id="_82e42b66-a6ec-06b5-898a-f0f6ab4978da">t_A：BBB6EBEB 993D1EE3 E5F4C265 107D3AF7 C094169A 0E7DDD0A 7400638B E271614F</p>
+
+<p id="_90c8c11f-7538-05b2-f42c-64dfdc92b650">d_A=(t_A+d′_A) mod n：</p>
+
+<p id="_e154bc54-aacf-e4a6-0877-a418cf4b4ba8">C048380B BE577886 A905D28E 55433B3A CA963EF4 12B0F14C 9C148DA4 2A71ADAF</p>
+
+<p id="_28d7dca4-c8e4-bf10-2b0b-52f8ee0eec84">用户公钥：</p>
+
+<p id="_bb554dd4-b6eb-e220-5071-ce7d7a473b02">P_A=W_A+[λ]P_pub=(x_P,y_P)：</p>
+
+<p id="_593f5d61-acd8-7d38-d890-1a0694d997a7">x_P：12B72E93 6C902048 F99D77F4 C556D112 F72FDF6A 7BA24DE1 06BC5B73 00C4B5C4</p>
+
+<p id="_6058873e-95a9-6cb9-a1b3-a1ab45b55af6">y_P：8C5AF329 D45B9E62 70D07645 F10B283C 35D8BF9A 35F58AB4 1E8CD4A1 DD70D18B</p>
+</div><div id="_4748001e-997c-9282-aac5-ac6703c0aa03"><h2 id="_8175cf99-062b-0d8e-e505-c9ad8fa7c668"><a class="anchor" href="#_4748001e-997c-9282-aac5-ac6703c0aa03"></a><a class="header" href="#_4748001e-997c-9282-aac5-ac6703c0aa03">12.3　A.3 无证书系统数字签名机制数据示例</a></h2>
+
+<p id="_0795d7a4-8f29-5c25-e292-8deb07c6a058">M：6D657373 61676520 64696765 7374</p>
+
+<p id="_5494d21f-5bbe-3fae-6b0b-d6c996d7db61">ID_A：Alice</p>
+
+<p id="_da813a17-6277-621e-ab16-0b0e9e3002c6">W_A=(x_WA,y_WA)：</p>
+
+<p id="_78ec18b6-ea04-ce0e-5988-37c371b2e297">x_WA：DB65BF80 F08E3FEA 9758A949 0F2C257A 2D8ADEAA 59DA786C BFAFEF22 1E78ADB4</p>
+
+<p id="_e7f25eeb-4fdf-9f40-fb21-3f6289ee113a">y_WA：0728185A 257F64B7 9DFA929C 16C987ED 956FB32D 00B6CAF7 678E56E6 6E01530F</p>
+
+<p id="_ee50c91a-ec1a-016f-9ba4-738a60d677e3">无证书签名过程示例：</p>
+
+<p id="_df56dd48-b459-5d78-1017-2667f532cfba">H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)：</p>
+
+<p id="_2f69033e-9216-f10a-f86f-f1b3a25b8ce9">CC2DC292 53D9C773 85781813 985D421A 6C6F9CCB CE61FAD3 7EC79D8B 6EFC8F71</p>
+
+<p id="_3088c7dc-227a-c67f-8a83-9149d4c18152">SIGN(param,H_A,x_WA ‖ y_WA ‖ M,O,d_A) 即 SM2 数字签名生成过程示例：</p>
+
+<p id="_f05efad8-01dc-be80-739b-cc7ddc2d3e07">d_A：C048380B BE577886 A905D28E 55433B3A CA963EF4 12B0F14C 9C148DA4 2A71ADAF</p>
+
+<p id="_d3c17f9e-70d4-0150-70b8-b4765c684398">e=H_256(H_A ‖ x_WA ‖ y_WA ‖ M)：</p>
+
+<p id="_71c4df0c-49b9-b8f2-fe2d-59e83b0115d7">F303E917 EAAD2604 7E24E9D7 FB9ADABA A72DC0D2 8A6D217B 06596DBE 344B39F1</p>
+
+<p id="_bfe2cc8c-7725-bfca-bab0-7e1e7deff522">k：34914C20 251A59A2 C3111029 44C60043 0A02285A 04331442 28142A18 48004C14</p>
+
+<p id="_3a30455a-1365-029a-5e6f-b3ed8746309c">[k]G=(x₁,y₁)：</p>
+
+<p id="_18853d90-dec0-4c92-6f60-b469f917b588">x₁：80C8022B 011044A1 392310CD 3B7E722E 444B68D8 B20E948A 8517E5BD 8BB92531</p>
+
+<p id="_f62c45e9-4b46-0744-1071-d22a3448051c">y₁：1214F7E5 C4D4121D E8845B5D 81F138A2 5707C760 0FC63A62 D2F007C0 56FC0804</p>
+
+<p id="_cc053d09-0e6c-448c-eb23-cbb8794b0404">(r,s)：</p>
+
+<p id="_f644cdfe-e009-2cca-a35e-1c12af8e7707">73CBEB43 EBBD6AA5 B747FAA5 37194CE9 79754A40 1AB5B0DA 37B55F72 862F1DFF</p>
+
+<p id="_9e3c2dab-857e-d737-4d1b-1e943ae120ef">F358CDF5 527F157D 2B7DCB74 A82DBA83 60529016 4EBAA046 A584FAB0 D4CEAFB0</p>
+
+<p id="_62a3206a-5a56-d0b8-89a5-c0f5b3ad93fa">无证书验签过程示例：</p>
+
+<p id="_80745d1f-dd33-dc94-d5a8-8ef4fa1b5be5">H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)：</p>
+
+<p id="_1789a174-f0b0-b0f7-86a2-f0ac28d764e0">CC2DC292 53D9C773 85781813 985D421A 6C6F9CCB CE61FAD3 7EC79D8B 6EFC8F71</p>
+
+<p id="_bfe18077-9b30-0c96-1350-7c2d8bc5a417">λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n：</p>
+
+<p id="_60057dd5-0f7f-fdef-d944-f1d2f6aac427">F84BBC96 6F668583 D734971C 2F4DE1CC 8A620CD6 E4D09488 E1FBE205 2EFDC9E0</p>
+
+<p id="_2e68db34-7ee6-bce3-f410-5514d8a5a328">x_P：12B72E93 6C902048 F99D77F4 C556D112 F72FDF6A 7BA24DE1 06BC5B73 00C4B5C4</p>
+
+<p id="_a86cc1fc-508f-a92b-0aa2-987da7f74297">y_P：8C5AF329 D45B9E62 70D07645 F10B283C 35D8BF9A 35F58AB4 1E8CD4A1 DD70D18B</p>
+
+<p id="_53f00568-e742-7fc6-6849-134aef6cbd4e">VERIFY(param,H_A,x_WA ‖ y_WA ‖ M,P_A,(r′,s′)) 即 SM2 数字签名验证过程示例：</p>
+
+<p id="_f35463f3-6250-69d3-9434-e080ed40b924">e′=H_256(H_A ‖ x_WA ‖ y_WA ‖ M)：</p>
+
+<p id="_619de55c-c63c-5e10-ae34-9d03952b487e">F303E917 EAAD2604 7E24E9D7 FB9ADABA A72DC0D2 8A6D217B 06596DBE 344B39F1</p>
+
+<p id="_3600007d-d016-e86e-82f9-a2b22bb291b3">t=(r′+s′) mod n：</p>
+
+<p id="_df66b7ee-e908-fc56-ccab-20ca03375a89">6724B93A 3E3C8022 E2C5C619 DF47076D 67C3FAEB 47AA4BF5 897E661A 21288C8C</p>
+
+<p id="_cddb91a1-7672-b7fb-ac6b-3766064f3ba4">[s′]G+[t]P_A=(x′₁,y′₁)：</p>
+
+<p id="_b3348c39-4964-7ebf-28d8-76043d19a25b">x′₁：80C8022B 011044A1 392310CD 3B7E722E 444B68D8 B20E948A 8517E5BD 8BB92531</p>
+
+<p id="_da630639-58a6-71c5-1fec-c1bb69a619be">y′₁：1214F7E5 C4D4121D E8845B5D 81F138A2 5707C760 0FC63A62 D2F007C0 56FC0804</p>
+
+<p id="_8ee611f2-cf87-5a7b-7765-623aeb7eec34">R=(e′+x′₁) mod n：</p>
+
+<p id="_0a012b3d-c1df-06f2-05d0-eeb741d40739">73CBEB43 EBBD6AA5 B747FAA5 37194CE9 79754A40 1AB5B0DA 37B55F72 862F1DFF</p>
+</div><div id="_58a5af0b-f331-c822-eeee-2874f2edf62a"><h2 id="_c9238a73-d60f-6715-98b1-5616a486bd03"><a class="anchor" href="#_58a5af0b-f331-c822-eeee-2874f2edf62a"></a><a class="header" href="#_58a5af0b-f331-c822-eeee-2874f2edf62a">12.4　A.4 无证书系统公钥加密机制数据示例</a></h2>
+
+<p id="_9d5c6aee-9ed9-6c6a-adea-3f77adb5a604">M：01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101</p>
+
+<p id="_51767e57-7683-9e57-b56f-c32ce73a79f1">ID_A：Alice</p>
+
+<p id="_45459edf-f2d1-3ad8-0938-cc6c6e185886">无证书加密过程示例：</p>
+
+<p id="_1c932a4b-ec1a-d767-0828-2998f236feff">H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)：</p>
+
+<p id="_ce53de69-9bcd-5b9e-1b2a-5c1ae0c5d12b">CC2DC292 53D9C773 85781813 985D421A 6C6F9CCB CE61FAD3 7EC79D8B 6EFC8F71</p>
+
+<p id="_8b92510b-83cf-439a-497f-e281a31f1543">W_A=(x_WA,y_WA)：</p>
+
+<p id="_341c7408-f0d3-fc4b-9268-7dd76781e059">x_WA：DB65BF80 F08E3FEA 9758A949 0F2C257A 2D8ADEAA 59DA786C BFAFEF22 1E78ADB4</p>
+
+<p id="_841eebb0-d71d-942b-4998-ef5ddd1de131">y_WA：0728185A 257F64B7 9DFA929C 16C987ED 956FB32D 00B6CAF7 678E56E6 6E01530F</p>
+
+<p id="_bbb086d1-d2bf-e609-dc22-70d3db17894d">λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n：</p>
+
+<p id="_c004c2ee-c5ce-f52a-664e-e028861750bd">F84BBC96 6F668583 D734971C 2F4DE1CC 8A620CD6 E4D09488 E1FBE205 2EFDC9E0</p>
+
+<p id="_2265d05f-9b5c-ee6b-17f0-9b90f59495ac">P_A=W_A+[λ]P_pub=(x_P,y_P)：</p>
+
+<p id="_fc45122a-51f3-3b07-8545-33f974a83393">x_P：12B72E93 6C902048 F99D77F4 C556D112 F72FDF6A 7BA24DE1 06BC5B73 00C4B5C4</p>
+
+<p id="_671467b3-6657-5426-dae0-664882247a54">y_P：8C5AF329 D45B9E62 70D07645 F10B283C 35D8BF9A 35F58AB4 1E8CD4A1 DD70D18B</p>
+
+<p id="_f9e015fc-22b5-e43a-e9cb-bb73cfa69ec6">ENC(param,M,P_A) 即 SM2 加密过程示例：</p>
+
+<p id="_5404576c-4ac8-7399-11d1-2df5186305d0">k：4C62EEFD 6ECFC2B9 5B92FD6C 3D957514 8AFA1742 5546D490 18E5388D 49DD7B4F</p>
+
+<p id="_04b6540d-4d89-9aac-67bc-ddee2779aa82">C₁=[k]G=(x₁,y₁)：</p>
+
+<p id="_2664c656-054a-c0c0-19eb-34e48e8204d6">x₁：11C88AE0 4CEC1BA5 54D03D5B 5970333A 83585826 C2A985DE 5520D9E9 34389EFB</p>
+
+<p id="_49bf4dc5-3b0d-ef10-ecc5-c08e7d42b053">y₁：84B52D34 4FB21AA8 EA38A494 0C833269 2B8D4DA2 39354921 2EAFDC0F 11CA5C9C</p>
+
+<p id="_322c5f1e-5049-45ed-912d-a25e3710a5fc">[k]P_A=(x₂,y₂)：</p>
+
+<p id="_0acd0ec4-7321-539c-1c3c-c528a2318df0">x₂：2629AB80 DA9141F5 7C3B2BAC B37D7EFF 609AE3D7 03DCD97C B8BFA531 8FFCFA9A</p>
+
+<p id="_4d95dbbf-b2e2-b738-9350-cbb783af17ca">y₂：39A685A9 3BF11374 C5823959 38A5B40A 50381F94 E7A23BF0 921B4EE2 4C5E5A8F</p>
+
+<p id="_04a751b3-053d-edab-8331-5a119c3d840d">C=(C₁,C₃,C₂)：</p>
+
+<p id="_608fae30-c17f-8bc8-d75e-5a708ee7163b">11C88AE0 4CEC1BA5 54D03D5B 5970333A 83585826 C2A985DE 5520D9E9 34389EFB</p>
+
+<p id="_3d9c247c-6c6a-10ee-710a-0c4ccc22fdf2">84B52D34 4FB21AA8 EA38A494 0C833269 2B8D4DA2 39354921 2EAFDC0F 11CA5C9C</p>
+
+<p id="_506200da-a943-4f05-276c-7812e238937d">0705DE4A D1F60968 DE489936 BFD3BE7E B4855084 BF08E739 780701FA B236AC2D</p>
+
+<p id="_46764c29-0ae2-5d21-ed00-0b903131393e">4765BAD3 7BAEDEF1 6992224F 40B3A6C2 F216B481 9ABFC69F C6BFDD65 EDAD0E6F</p>
+
+<p id="_e4b944b7-cbe5-d25e-c3f9-690b79a70162">BC722FA3 2672DA83 0E10BAE8 4E06DA0E C4AC1852 66E49D6B CBC62615 779C8ABE</p>
+
+<p id="_83b4ce14-174d-0adb-0050-63e62f27d18b">无证书解密过程示例：</p>
+
+<p id="_de88db05-9b85-0891-1aa4-258601f80a06">DEC(param,C,d_A) 即 SM2 解密过程。</p>
+</div><div id="_3bfe5686-9a12-2deb-53c3-47dc52d7b80b"><h2 id="_6eb8b347-8ad1-169c-fab4-1dd257f70c19"><a class="anchor" href="#_3bfe5686-9a12-2deb-53c3-47dc52d7b80b"></a><a class="header" href="#_3bfe5686-9a12-2deb-53c3-47dc52d7b80b">12.5　A.5 隐式证书系统密钥生成机制及隐式证书数据示例</a></h2>
+
+<p id="_bf8dc98c-7c90-0353-a931-955b209cf400">椭圆曲线系统参数（param）：</p>
+
+<p id="_49f4c37a-b62c-e396-0ba4-dd72bcc39fb5">q：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
+
+<p id="_9cbf1942-b15d-f1e2-456e-f8dca0569da1">a：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
+
+<p id="_1d97f0e8-486f-1b6c-a483-f34c16b520c3">b：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93</p>
+
+<p id="_6b644c9e-a5f8-e9c7-ba0e-ce3089d99408">n：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
+
+<p id="_00a65b92-36d5-7aee-d217-7ec3a411ca83">G=(x_G,y_G)：</p>
+
+<p id="_d44a55ca-549f-a14c-5fb1-f265e39efbc4">x_G：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
+
+<p id="_2bba304c-7e76-259e-dca8-4146dcf5e7dd">y_G：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
+
+<p id="_adf7292f-545c-4dc1-4730-064a25c1d76a">主密钥：</p>
+
+<p id="_c2455d1a-937b-ec88-3821-469bab0195b3">ms：6BDD93B2 10F79415 FE0F5E8A C1C3C202 08319FF7 D7E40C07 2B3535C9 F19A0FF9</p>
+
+<p id="_78549fe3-b150-3271-5743-c96c2da11091">P_pub=[ms]G=(x_Pub,y_Pub)：</p>
+
+<p id="_74788838-af27-3cc4-8838-222605144eb8">x_Pub：F294B710 601DE1C5 D34420C4 902D81C3 A3064490 3E5799BF E4013E56 C55C864C</p>
+
+<p id="_8f543772-342b-efc8-e223-23289b1008f5">y_Pub：5C003EB1 B50B9BBB 2E880778 2AA3C38E A800E23B 30B777FA AD8F0F71 46D66AC1</p>
+
+<p id="_f81cea51-3e34-bc34-1d49-316a6fc867e6">用户密钥对生成过程数据：</p>
+
+<p id="_da8daa14-de53-ad80-c034-1189771c67db">d′_A：04914C20 251A59A2 C3111029 44C60043 0A02285A 04331442 28142A18 48004C00</p>
+
+<p id="_99390736-c8e4-75d6-e0d7-7127eb169091">U_A=[d′_A]G=(x_U,y_U)：</p>
+
+<p id="_7ecb755c-2827-900b-68a5-0585ee04e387">x_U：DE0ED7FD 0B7D7144 76318954 E5FBBFBF D73A67A8 D65090FA 6955725C 10C14015</p>
+
+<p id="_4c242bd9-7e49-1994-8449-0fa746f63c46">y_U：3340A21A 74CBD4B0 D902AA5E 780F45F9 D79E8C94 C035CFF6 6357F928 8CD02C27</p>
+
+<p id="_545c44da-82b3-9e24-de45-225e9982082b">按照 B.3.2 中隐式证书数据和标识数据对应关系获得 ID_A：</p>
+
+<p id="_ae182303-a0a8-b8b1-6d36-1de93d18d30c">8000000A 08080808 08080808 08090909 00020023 73008400 C6</p>
+
+<p id="_a4da77d5-1de0-0f81-3f34-541be4b9399c">H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)：</p>
+
+<p id="_5c8ebb55-1f48-6012-b8af-f85e9dc3c543">2138FC2C BF4B591D 156757D9 98A245BA EAD4FFA8 5586842E FFDA6D5F 33BE9384</p>
+
+<p id="_18886b93-f749-0fc4-705f-a5acf32b798b">w：6CB28D99 385C175C 94F94E93 4817663F C176D925 DD72B727 260DBAAE 1FB2F96F</p>
+
+<p id="_a8a75860-c119-df80-c772-0ad7528cc952">W_A=[w]G+U_A=(x_WA,y_WA)：</p>
+
+<p id="_fbae4d3d-a502-4f61-bc1f-3004d10477e7">x_WA：DB65BF80 F08E3FEA 9758A949 0F2C257A 2D8ADEAA 59DA786C BFAFEF22 1E78ADB4</p>
+
+<p id="_873e8ca7-8cdf-6ca6-7fa3-de60a71ca89c">y_WA：0728185A 257F64B7 9DFA929C 16C987ED 956FB32D 00B6CAF7 678E56E6 6E01530F</p>
+
+<p id="_7450cc5f-526d-e734-3634-0dfca24ee3e7">λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n：</p>
+
+<p id="_e588b864-6afa-f8d0-c3db-c8ccc6eaf95d">D343E4E6 679DBDBF BFED3F7E 9EF2491D EDF1FC14 D6372A5A 2530C731 846D8F21</p>
+
+<p id="_0803be98-ebbc-f9ed-e843-076ccf07220b">t_A：3F4F6FDD DACBC5A5 BFE4E19F A8E46135 1590F442 EB9E8B2E D3900</p>
+
+<p id="_3a18f43c-2b7d-a74f-c024-0af35e1ce9cb">d_A=(t_A+d′_A) mod n：</p>
+
+<p id="_47798e51-5337-158d-3be2-ebaa9a5908d7">43E0BBFD FFE6224A CCDB6C29 05E41A27 C1AB0CC1 41F47D51 6C42E400 FAED8500</p>
+
+<p id="_bf387aec-89fa-cb8a-9001-9596202a4b61">用户公钥：</p>
+
+<p id="_31622cd5-fcf4-7b9b-305f-5eb9460031ea">P_A=W_A+[λ]P_pub=(x_P,y_P)：</p>
+
+<p id="_4464cc2c-e6a5-50d3-175c-142b00510293">x_P：5E6203B3 E5B8B4C6 FDA394C9 ED0940C4 143D7AEC C933C129 A3B5CB1A 6A950D1B</p>
+
+<p id="_181a95d7-f134-ded7-3e9f-845ad75fbd69">y_P：A0CFE288 A04D33DD 6BA589DA 3AB397F7 5A6ED2CD FD9108AB 29B29CD4 0A624BD5</p>
+
+<p id="_00b84643-007a-5408-eccf-11e7eccf211e">按照附录B中隐式证书的格式编码后形成 ICA：</p>
+
+<p id="_b3705609-291d-dfdd-d78e-71edca6ef5d1">00030184 08212223 24252627 28008000 000A0808 08080808 08080819 09090002</p>
+
+<p id="_308c5b75-1fbe-dcdd-adf1-dbac6b532e98">00237300 8100C881 2183DB65 BF80F08E 3FEA9758 A9490F2C 257A2D8A DEAA59DA</p>
+
+<p id="_aee0aab5-6e38-0e8b-9148-8ed6501bb84e">786CBFAF EF221E78 ADB4</p>
+</div><div id="_fecdcc2f-6ea6-95ed-f324-7c5894f06d91"><h2 id="_acb5d068-bacc-c134-e3a9-c4deb6e62179"><a class="anchor" href="#_fecdcc2f-6ea6-95ed-f324-7c5894f06d91"></a><a class="header" href="#_fecdcc2f-6ea6-95ed-f324-7c5894f06d91">12.6　A.6 隐式证书系统数字签名机制数据示例</a></h2>
+
+<p id="_2a3c00c5-9dbe-1d33-88f7-1931ef2bfe23">M：6D657373 61676520 64696765 7374</p>
+
+<p id="_b1e6d194-a2d4-d465-d9a2-974af901df4d">ICA：</p>
+
+<p id="_d383f178-6f5c-f4a6-af33-bb17f134622a">00030183 08212223 24252627 28008000 000A0808 08080808 08080809 09090002</p>
+
+<p id="_86974457-ee5f-1b17-cd0f-8ff13c97dc54">00237300 8400C881 2183DB65 BF80F08E 3FEA9758 A9490F2C 257A2D8A DEAA59DA</p>
+
+<p id="_bf7bc4c2-d9a8-d2f0-3167-2a57c697f915">786CBFAF EF221E78 ADB4</p>
+
+<p id="_12380174-d7ff-e64c-a66a-22ab82a0647f">按照 B.3.2 中隐式证书数据和标识数据对应关系获得 ID_A：</p>
+
+<p id="_c5ed2de0-4526-1873-de67-e26b999c3d9c">8000000A 08080808 08080808 08090909 00020023 73008400 C8</p>
+
+<p id="_81ec08b6-69a2-86f0-8888-9163213c110e">基于隐式证书 IC_A 解压缩获得的 W_A=(x_WA,y_WA)：</p>
+
+<p id="_55cd30f2-c1ff-139e-6369-6e39902c4194">x_WA：DB65BF80 F08E3FEA 9758A949 0F2C257A 2D8ADEAA 59DA786C BFAFEF22 1E78ADB4</p>
+
+<p id="_b8d87969-0990-0529-34bd-da414b440c86">y_WA：0728185A 257F64B7 9DFA929C 16C987ED 956FB32D 00B6CAF7 678E56E6 6E01530F</p>
+
+<p id="_eeb082f1-6fcc-9727-4562-7f92a27a502b">基于隐式证书的签名过程示例：</p>
+
+<p id="_63d25c56-38f3-e84a-3e93-46a15c80920b">SIGN(param,ZE,ICA ‖ M,O,d_A) 即 SM2 数字签名生成过程示例：</p>
+
+<p id="_46c309f3-09e9-10d1-2a0e-a09c16c78647">d_A：43E0BBFD FFE6224A CCDB6C29 05E41A27 C1AB0CC1 41F47D51 6C42E400 FAED8500</p>
+
+<p id="_50b52e57-d89d-31c9-626e-ad79450829c5">e=H_256(ICA ‖ M)：</p>
+
+<p id="_17a8e5c4-7d28-3fcb-0795-cbe57ae97043">CF308D39 12BFD344 44F7EDB5 379160E7 4D4CEF12 159C9749 C16A391C E3946A8B</p>
+
+<p id="_62d62855-0e81-3adf-97f3-64f91e814984">k：34914C20 251A59A2 C3111029 44C60043 0A02285A 04331442 28142A18 48004C14</p>
+
+<p id="_59a041b9-ccdf-ef45-cec5-b6a1385a480c">[k]G=(x₁,y₁)：</p>
+
+<p id="_dee3d6a1-0cb4-59da-4185-7327ba9048bf">x₁：80C8022B 011044A1 392310CD 3B7E722E 444B68D8 B20E948A 8517E5BD 8BB92531</p>
+
+<p id="_03d35b64-f149-77ce-ae76-ccc61e28e23e">y₁：1214F7E5 C4D4121D E8845B5D 81F138A2 5707C760 0FC63A62 D2F007C0 56FC0804</p>
+
+<p id="_4761dca5-e486-555e-9e09-e7d44f5b235c">(r,s)：</p>
+
+<p id="_30250d79-ec79-6979-8d55-43b26bd7b493">4FF88F65 13D017E5 7E1AFE82 730FD316 1F94787F A5E526A8 F2C62AD1 35784E99</p>
+
+<p id="_a0f99217-fd79-7a3b-2500-244726d12f0e">BF6CCA55 B7AB45D0 33577A2A F860DB5F 0F0D6C9F 12957F54 5B2BC02A EDCF903A</p>
+
+<p id="_bf2288c6-5751-225f-9d9c-fdb3f81bec36">基于隐式证书的验签过程示例：</p>
+
+<p id="_a8929eb2-504c-725b-b74f-9988a7b30260">H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)：</p>
+
+<p id="_679af40b-dc33-bb7b-def9-99b273e5934a">2138FC2C BF4B591D 156757D9 98A245BA EAD4FFA8 5586842E FFDA6D5F 33BE9384</p>
+
+<p id="_de62c21d-e9dc-4969-31fa-b5489c7e3976">λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n：</p>
+
+<p id="_9b2e01c0-fca4-4d9d-1ec4-fd624e67f156">D343E4E6 679DBDBF BFED3F7E 9EF2491D EDF1FC14 D6372A5A 2530C731 846D8F21</p>
+
+<p id="_5d61f3b5-592c-109b-32e5-30bfc20862aa">P_A=W_A+[λ]P_pub=(x_P,y_P)：</p>
+
+<p id="_13bc2a3c-67b2-2c19-f5fc-c4e8514b460e">x_P：5E6203B3 E5B8B4C6 FDA394C9 ED0940C4 143D7AEC C933C129 A3B5CB1A 6A950D1B</p>
+
+<p id="_3852334b-fd12-9672-a24c-75f0afa5383d">y_P：A0CFE288 A04D33DD 6BA589DA 3AB397F7 5A6ED2CD FD9108AB 29B29CD4 0A624BD5</p>
+
+<p id="_2167ea88-6b15-5366-1bbb-347d57fb3942">VERIFY(param,ZE,ICA ‖ M,P_A,(r′,s′)) 即 SM2 数字签名验证过程示例：</p>
+
+<p id="_76eaa030-9b72-489b-6830-a43773ca496a">e′=H_256(ICA ‖ M)：</p>
+
+<p id="_1cdc2a46-957d-30fc-4a25-9a3c4c0ead1b">CF308D39 12BFD344 44F7EDB5 379160E7 4D4CEF12 159C9749 C16A391C E3946A8B</p>
+
+<p id="_3fe23ecf-e96a-ac13-e019-43ddfe4e20af">t=(r′+s′) mod n：</p>
+
+<p id="_455ec59d-fe37-f03c-01d8-49d895006fae">0F6559BB CB7B5DB5 B17278AD 6B70AE75 BC9E05B3 96B4A0D1 FA35F6F2 E9729DB0</p>
+
+<p id="_66d96749-60d2-7419-8487-018e34f9d72f">[s′]G+[t]P_A=(x′₁,y′₁)：</p>
+
+<p id="_d1fbd35e-df28-44b1-3056-e4fbea747fe7">x′₁：80C8022B 011044A1 392310CD 3B7E722E 444B68D8 B20E948A 8517E5BD 8BB92531</p>
+
+<p id="_6a92b307-2514-9436-a8d3-812d86fecacc">y′₁：1214F7E5 C4D4121D E8845B5D 81F138A2 5707C760 0FC63A62 D2F007C0 56FC0804</p>
+
+<p id="_83886e80-b49f-1be5-5103-9a996cc1d811">R=(e′+x′₁) mod n：</p>
+
+<p id="_de64cf83-bfb3-5f75-129d-b993b95de934">4FF88F65 13D017E5 7E1AFE82 730FD316 1F94787F A5E526A8 F2C62AD1 35784E99</p>
+</div><div id="_5da1df01-9f48-d69a-4321-7bf26ab6af13"><h2 id="_63011a82-4e4f-e5f1-7b1f-38dacc070078"><a class="anchor" href="#_5da1df01-9f48-d69a-4321-7bf26ab6af13"></a><a class="header" href="#_5da1df01-9f48-d69a-4321-7bf26ab6af13">12.7　A.7 隐式证书系统公钥加密机制数据示例</a></h2>
+
+<p id="_ac8fe71a-850d-a3ec-8609-e2a5f095fe30">M：01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101 01010101</p>
+
+<p id="_a6d97e96-75bf-9802-35dd-871482c83ee7">ICA：</p>
+
+<p id="_9cc3d063-295d-64dc-67fa-5794f0022656">00030183 08212223 24252627 28008000 000A0808 08080808 08080809 09090002</p>
+
+<p id="_b8ae4a91-b5b0-3c62-ca11-aec45a3f7cb9">00237300 8400C881 2183DB65 BF80F08E 3FEA9758 A9490F2C 257A2D8A DEAA59DA</p>
+
+<p id="_3c54d79d-4050-68f7-0d17-32a9de1888b5">786CBFAF EF221E78 ADB4</p>
+
+<p id="_17505026-ed17-7308-336c-de8de9e8302a">按照 B.3.2 中隐式证书数据和标识数据对应关系获得 ID_A：</p>
+
+<p id="_97d6492c-5552-764f-5e37-24eba3fc0e34">8000000A 08080808 08080808 08090909 00020023 73008400 C8</p>
+
+<p id="_d06e240d-73e8-115f-12a6-fc6afa47311a">基于隐式证书 IC_A 解压缩获得的 W_A=(x_WA,y_WA)：</p>
+
+<p id="_cb5748b3-0705-895f-1409-63937d3f597d">x_WA：DB65BF80 F08E3FEA 9758A949 0F2C257A 2D8ADEAA 59DA786C BFAFEF22 1E78ADB4</p>
+
+<p id="_9a287d7a-e288-a668-335c-f01a48807983">y_WA：0728185A 257F64B7 9DFA929C 16C987ED 956FB32D 00B6CAF7 678E56E6 6E01530F</p>
+
+<p id="_ee455043-13c5-a800-73a7-500352c6ce59">基于隐式证书的加密过程示例：</p>
+
+<p id="_8648246d-ef1a-d25a-fc6f-8a6241fb5e77">H_A=H_256(ENTL_A ‖ ID_A ‖ a ‖ b ‖ x_G ‖ y_G ‖ x_Pub ‖ y_Pub)：</p>
+
+<p id="_e0db2977-34a4-60d4-d49d-b879380ef108">2138FC2C BF4B591D 156757D9 98A245BA EAD4FFA8 5586842E FFDA6D5F 33BE9384</p>
+
+<p id="_33f0a459-5a71-dcc2-e77e-b86949ceed54">λ=H_256(x_WA ‖ y_WA ‖ H_A) mod n：</p>
+
+<p id="_8cdbebff-7b88-7046-08dc-28467fa4fb74">D343E4E6 679DBDBF BFED3F7E 9EF2491D EDF1FC14 D6372A5A 2530C731 846D8F21</p>
+
+<p id="_5a840e37-5fe9-b5d1-e653-55824c6d8e04">P_A=W_A+[λ]P_pub=(x_P,y_P)：</p>
+
+<p id="_9928bd40-2e9e-cd50-7f59-74787793e043">x_P：5E6203B3 E5B8B4C6 FDA394C9 ED0940C4 143D7AEC C933C129 A3B5CB1A 6A950D1B</p>
+
+<p id="_8cc0552f-f019-2953-fa0c-c28e3716fac5">y_P：A0CFE288 A04D33DD 6BA589DA 3AB397F7 5A6ED2CD FD9108AB 29B29CD4 0A624BD5</p>
+
+<p id="_35073902-b081-4c78-a536-9ada503cbf4e">ENC(param,M,P_A) 即 SM2 加密过程示例：</p>
+
+<p id="_b2480657-b93a-0d8c-c012-846b99c0a181">k：4C62EEFD 6ECFC2B9 5B92FD6C 3D957514 8AFA1742 5546D490 18E5388D 49DD7B4F</p>
+
+<p id="_c81ace44-83ba-3fb1-0140-8ccf2637c432">C₁=[k]G=(x₁,y₁)：</p>
+
+<p id="_7964c7ed-7988-8e47-01c0-fea6c83d4dc0">x₁：11C88AE0 4CEC1BA5 54D03D5B 5970333A 83585826 C2A985DE 5520D9E9 34389EFB</p>
+
+<p id="_a2983ada-8cee-cd2e-c59c-2edeedd578ae">y₁：84B52D34 4FB21AA8 EA38A494 0C833269 2B8D4DA2 39354921 2EAFDC0F 11CA5C9C</p>
+
+<p id="_dae2e398-58d4-7d9d-cbb9-f20841a97627">[k]P_A=(x₂,y₂)：</p>
+
+<p id="_7a8c269b-3915-d862-8fbe-5d6abe8559a7">x₂：91527074 7E888F0D DA97ED6A A91CF8CA FB9357AC A160C1FC A2768E48 267EEDE7</p>
+
+<p id="_d98cc391-7c67-a8ba-4a77-d99b13ea5db5">y₂：75697AB0 A3FC9DCB 711E37B4 AD624745 5CD31CC2 AA3C83BB B54A503D 0138DB05</p>
+
+<p id="_833fca82-212c-9b85-305b-85840a6d391c">C=(C₁,C₃,C₂)：</p>
+
+<p id="_0bb0f178-629f-e7af-0735-0bbc83850f51">11C88AE0 4CEC1BA5 54D03D5B 5970333A 83585826 C2A985DE 5520D9E9 34389EFB</p>
+
+<p id="_89c1906c-89fa-4a04-d079-494080e8cb32">84B52D34 4FB21AA8 EA38A494 0C833269 2B8D4DA2 39354921 2EAFDC0F 11CA5C9C</p>
+
+<p id="_fcc027e7-e369-8c1c-48c4-32798d5515de">53B13CD 4FC715 5E0C6B38 84C0E749 5AAF0851 3B0C2F7B DE80DBF6 0BA636E9</p>
+
+<p id="_46908f21-55ed-9691-4360-e18553340c70">424DDB9 650AC2FB DEAE46A2 5878F169 26F6DAC6 F8071EFB 12573166 47FDB0CE</p>
+
+<p id="_c2347e2d-74c9-2029-f2c2-243e41b7fc08">10C055AC BA4CF7C1 809768B 7E07E0B 884B9065 5903E21D BE9FC757 C17692EB</p>
+
+<p id="_0b35f291-966a-3b00-149f-158da6a2eb9c">基于隐式证书的解密过程示例：</p>
+
+<p id="_7839345f-865e-4bec-afce-f0b5fd3eb4f0">DEC(param,C,d_A) 即 SM2 解密过程。</p>
+</div></div><div id="_9eff6ee7-ef27-0f12-c7c9-75a33b04223f"><h1 id="_a001567d-a7b3-d495-c5b3-ed39c557c4e0"><a class="anchor" href="#_9eff6ee7-ef27-0f12-c7c9-75a33b04223f"></a><a class="header" href="#_9eff6ee7-ef27-0f12-c7c9-75a33b04223f">13　附录B（资料性） 机制在隐式证书应用中的应用示例</a></h1><div id="_a577a855-c070-1791-3641-faa359e03a2c"><h2 id="_d45c413a-073c-b995-9f2e-ce05b5739d61"><a class="anchor" href="#_a577a855-c070-1791-3641-faa359e03a2c"></a><a class="header" href="#_a577a855-c070-1791-3641-faa359e03a2c">13.1　B.1 概述</a></h2>
+
+<p id="_da984389-ad06-6b70-9259-622e36757a25">本附录描述使用本文件中规范的密钥机制生成密钥对和隐式证书以及使用数字签名机制保护消息的一个示例。本附录中的内容仅为参考，具体的应用规范由相关标准另行规定。</p>
+</div><div id="_aa643405-de82-e760-da0e-f56c9c772bd3"><h2 id="_5f70eaa9-96b0-8321-bbf1-5b9fb7fca9cd"><a class="anchor" href="#_aa643405-de82-e760-da0e-f56c9c772bd3"></a><a class="header" href="#_aa643405-de82-e760-da0e-f56c9c772bd3">13.2　B.2 一种隐式证书格式</a></h2>
+
+<p id="_f3c721e1-ccf7-2f2d-84c2-f745b044b9b6">一种可能的隐式证书格式如参考文献[6]中的定义：</p>
+
+<figure id="_5438779c-f136-51c8-d6c6-3c14d148f225" class="sourcecode" spellcheck="false" translation="no"><pre>CertificateBase ::= SEQUENCE {<br />    version            Uint8(3),<br />    type               CertificateType,<br />    issuer             IssuerIdentifier,<br />    toBeSigned         ToBeSignedCertificate,<br />    signature          Signature OPTIONAL<br />}</pre><figcaption class="SourceTitle">图1</figcaption></figure>
+
+
+<p id="_55a23da9-7b6f-ed41-876d-9474facf459f">该数据结构包含以下内容。</p>
+
+<p id="_c17b2298-ae20-4701-6cdf-f31664ad4252">——version：是证书格式的版本号，此字段设置为“3”。</p>
+
+<p id="_fdc424f4-845a-5fff-3c00-186b5755ec61">——type：指示证书是显式的或隐式的还是其他的。对于隐式证书，使用本文件规定的机制时此字段设置为1。</p>
+
+<p id="_e1b6db88-5fc6-1465-fbb8-2b4ddbbe9a65">——issuer：证书的签发方。</p>
+
+<p id="_22e00114-c8d7-964a-d34e-f598e5122379">——toBeSigned：证书的内容。</p>
+
+<p id="_d8d13014-6c42-baef-af1b-98c2d90e6586">——signature：包含在显式证书中。它由 Issuer 字段中标识的签名者在 toBeSigned 的散列上计算的签名。</p>
+
+<figure id="_eeabb092-cba5-389e-f1b7-705fbf2aa49b" class="sourcecode" spellcheck="false" translation="no"><pre>ToBeSignedCertificate ::= SEQUENCE {<br />    id                       CertificateId,<br />    cracaId                  HashedId3,<br />    crlSeries                CrlSeries,<br />    validityPeriod           ValidityPeriod,<br />    region                   GeographicRegion OPTIONAL,<br />    assuranceLevel           SubjectAssurance OPTIONAL,<br />    appPermissions           SequenceOfAidSsp OPTIONAL,<br />    certIssuePermissions     SequenceOfAidGroupPermissions OPTIONAL,<br />    certRequestPermissions   SequenceOfAidGroupPermissions OPTIONAL,<br />    canRequestRollover       NULL OPTIONAL,<br />    encryptionKey            PublicEncryptionKey OPTIONAL,<br />    verifyKeyIndicator       VerificationKeyIndicator,<br />    ...<br />}<br />(WITH COMPONENTS { ..., appPermissions PRESENT })</pre><figcaption class="SourceTitle">图2</figcaption></figure>
+
+
+<figure id="_26eafe59-f9f4-e95c-73f3-1efc3f7f6146" class="sourcecode" spellcheck="false" translation="no"><pre>WITH COMPONENTS { ..., certIssuePermissions PRESENT } |<br />WITH COMPONENTS { ..., certRequestPermissions PRESENT })</pre><figcaption class="SourceTitle">图3</figcaption></figure>
+
+
+<p id="_09fb80b1-158a-a8f0-f91c-5fc48d37bdd6">ToBeSignedCertificate 结构中的字段具有以下含义：</p>
+
+<p id="_d0a81c35-c547-039b-4b62-8af9cd3ab5a2">—id 包含在必要时识别证书持有者的信息；</p>
+
+<p id="_da8dac10-e727-0169-ceae-9f12111dee45">—cracaId 用于识别负责发布证书撤销列表的证书撤销授权 CA，它的证书可能出现在证书撤销列表上；</p>
+
+<p id="_bd37d63b-921f-bc0b-4570-1dfffb4b3d24">—crlSeries 表示与证书可能出现的特定证书撤销授权 CA 相关的证书撤销列表系列；</p>
+
+<p id="_497a4826-57f8-af1a-6ed4-0dc8c46f0bc8">—validityPeriod 包含证书的有效期；</p>
+
+<p id="_68474a77-c834-49ed-0534-9f7628c112ec">—region 表示证书的有效区域；</p>
+
+<p id="_afec8061-a190-9a8b-561d-2798000bfca2">—assuranceLevel 表示证书持有者的保证级别；</p>
+
+<p id="_a2cbde8f-5b31-0d9d-fb08-d34b1bfe6156">—appPermissions 表示证书持有者使用此证书签署应用程序数据的权限；</p>
+
+<p id="_38e7ad94-c6b3-46bd-101a-de1c6462411c">—certIssuePermissions 表示证书持有者使用此证书签署其他证书的权限；</p>
+
+<p id="_8bba2b70-1ef6-50ab-f52a-329a427ab8c5">—certRequestPermissions 表示证书持有者使用此证书签署证书请求的权限；</p>
+
+<p id="_9b7ab272-3450-737c-6052-ba43baf0dfb8">—canRequestRollover 表示该证书可用于签署请求具有相同权限的另一个证书的请求消息；</p>
+
+<p id="_3d62f97b-fd3a-82fb-fd5a-db8040df9d95">—encryptionKey 包含用于加密的公钥，证书持有者持有相应的私钥；</p>
+
+<p id="_d7fa4f91-fdf4-3a41-9724-64e4bacf82d3">—verifyKeyIndicator 包含可用于恢复公钥的公钥还原数据。</p>
+
+<p id="_96f8e84c-5221-4ff3-3900-319e5b8796be">具体的数据类型定义见参考文献[6]。证书数据采用正则八位字节编码规则（COER）编码[7]。</p>
+</div><div id="_6840aa67-14d9-6d06-8d2f-a44b5f0d6854"><h2 id="_bfc406f9-7b59-a5cb-b94c-0dbf08d8926e"><a class="anchor" href="#_6840aa67-14d9-6d06-8d2f-a44b5f0d6854"></a><a class="header" href="#_6840aa67-14d9-6d06-8d2f-a44b5f0d6854">13.3　B.3 隐式证书及密钥生成过程</a></h2>
+
+<div id="_089c2251-896f-c460-91aa-6e8dfb560c7f"><h3><a class="anchor" href="#_089c2251-896f-c460-91aa-6e8dfb560c7f"></a><a class="header" href="#_089c2251-896f-c460-91aa-6e8dfb560c7f">13.3.1　B.3.1 CA 的初始化</a></h3>
+
+<p id="_d69a6a6e-20db-344c-13da-1dc19496ad48">CA 按照 6.1 规定的主密钥生成机制执行如下过程，其和标准 CA 的系统初始化过程一致。</p>
+
+<p id="_39fbdafb-353d-09a1-2694-541cede6a935">a) CA 生成系统私钥 ms，系统公钥 P_pub=[ms]G；</p>
+
+<p id="_00623f2e-1f12-bb88-cdd3-a236dcab6039">b) CA 将 [ms]G 作为其签名公钥向其根 CA 申请一张 CA 证书。</p>
+
+<p id="_636e3212-8257-a138-eb02-bfdf7014a4de">步骤 b) 中证书申请过程为标准证书申请过程，生成的证书为根 CA 为该 CA 签发的 CA 证书。若无根 CA，则该 CA 可生成自签名的 CA 证书。</p>
+</div>
+
+<div id="_30b6cadc-32fc-ac61-1c8a-6df727cfc2bb"><h3><a class="anchor" href="#_30b6cadc-32fc-ac61-1c8a-6df727cfc2bb"></a><a class="header" href="#_30b6cadc-32fc-ac61-1c8a-6df727cfc2bb">13.3.2　B.3.2 隐式证书数据与规范中用户标识信息 ID_A 的对应关系</a></h3>
+
+<p id="_845a6809-2c6c-5bb5-fe4d-c6d817253be7">本文件中的 ID_A 至少包括 ToBeSignedCertificate 中从 id 域开始到 encryptionKey 域之前的数据域。若 encryptionKey 域存在且是普通公钥，则 ID_A 包括该数据域，否则 ID_A 不包括该数据域。ID_A 所包括的数据域的编码格式与 ToBeSignedCertificate 的编码格式一致。ID_A 所包括的数据域的顺序与 ToBeSignedCertificate 中对应域的顺序一致。</p>
+</div>
+
+<div id="_077d106a-17e9-2c1a-80f8-997677b90147"><h3><a class="anchor" href="#_077d106a-17e9-2c1a-80f8-997677b90147"></a><a class="header" href="#_077d106a-17e9-2c1a-80f8-997677b90147">13.3.3　B.3.3 隐式证书的申请和生成</a></h3>
+
+<p id="_69ea11ba-6ef6-cef1-2f12-35b1392869ff">实体按照 6.2 规定的用户密钥对的生成机制，执行如下过程申请隐式证书。</p>
+
+<p id="_f68df86f-c72c-435c-57df-9a833b086fcd">a) 实体执行 6.2 中的步骤 A₁ 和 A₂，产生随机数 d′_A∈[1,n−1]，计算 U_A=[d′_A]G；</p>
+
+<p id="_f228f07e-72a1-d0ff-f6e1-6a538cf15734">b) 实体生成隐式证书申请：包括公钥数据 U_A 等信息，提交隐式证书申请到 CA；</p>
+
+<p id="_011ae159-291a-177c-2740-ed11e79ad0c2">c) CA 验证隐式证书申请的合法性后，生成隐式证书中除密钥 verifyKeyIndicator 的其他部分，即从 id 开始到 encryptionKey 的部分。如果 encryptionKey 域存在且是普通公钥，则该密钥按照普通密钥生成方法生成。若 encryptionKey 域存在且是隐式证书类型的加密公钥，则密钥按照 6.2 规定的生成机制生成。CA 按照 B.3.2 的方法构造 ID_A，执行 6.2 中的步骤 KGC₁～步骤 KGC₅，获得 t_A 和 W_A；</p>
+
+<p id="_f5556ffe-bf03-d7a2-3f15-44f6377745ca">d) CA 将 W_A 作为隐式证书中数据域 verifyKeyIndicator 的数据进行编码，生成完整的隐式证书。</p>
+
+<p id="_fe44c911-9694-cdf0-5570-3a63496dff43">证书。</p>
+
+<p id="_56827511-e242-bb00-e2b0-fc6c43fab3ad">e) 如果实体在证书申请过程中生成了加密公私密钥对(Q,c)，并在证书申请中提供加密公钥 Q，则使用公钥 Q 加密 t_A 和隐式证书形成密文 C 后返回给实体。如果实体未提供加密公钥 Q，则使用 U_A 作为加密公钥执行加密运算，将加密结果返回实体。</p>
+
+<p id="_d2ba2b3a-7480-e9c2-b482-874e06aa7c39">f) 实体使用解密私钥 c（如果 Q=U_A，则 c=d′_A）解密 e) 中返回的密文 C，获得 t_A 和隐式证书。</p>
+
+<p id="_95a54de6-d8f0-0ed5-90d5-c2c0d1f2501d">g) 实体执行 6.2 中的步骤 A₃ 和 A₄ 计算完整签名私钥 d_A，并从隐式证书的数据域 verifyKeyIndicator 获得声明公钥 W_A；</p>
+
+<p id="_bc58482f-4f79-087d-15ca-a4ec2ac5fc32">h) 实体按照 6.4 规定的步骤验证用户密钥对的合法性，进而验证隐式证书的合法性。</p>
+</div>
+</div><div id="_0763ef3b-f802-4951-ca16-2252ae6881a7"><h2 id="_5a89940f-e706-316e-d3de-eaeb04cec09e"><a class="anchor" href="#_0763ef3b-f802-4951-ca16-2252ae6881a7"></a><a class="header" href="#_0763ef3b-f802-4951-ca16-2252ae6881a7">13.4　B.4 使用隐式证书和私钥签名消息数据的过程</a></h2>
+
+<p id="_58c731d1-614c-9cce-6727-98bf49922482">在需要对消息数据进行签名时，实体遵循 7.1 规定在隐式证书系统中的数字签名过程执行数据签名计算。</p>
+</div><div id="_f8ccf0c9-187a-521a-59ba-69a48a54e995"><h2 id="_a48936de-f89f-c7bd-2abc-6573d987fe44"><a class="anchor" href="#_f8ccf0c9-187a-521a-59ba-69a48a54e995"></a><a class="header" href="#_f8ccf0c9-187a-521a-59ba-69a48a54e995">13.5　B.5 使用隐式证书验证消息签名的过程</a></h2>
+
+<p id="_4acf691f-241d-6130-48b9-716a5f6ae40b">实体验签消息签名的基本过程如下：</p>
+
+<p id="_ddee9bdb-dfb3-f08b-3c37-f26638d6a95e">a) 按照 B.3.2 的方法根据隐式证书内容形成 ID_A，从 verifyKeyIndicator 提取公钥还原数据作为 W_A，从 CA 的根证书中提取公钥[ms]G 作为 P_pub；</p>
+
+<p id="_361226de-91b1-30e3-45bf-5e49bfc746bd">b) 根据 7.2 规定在隐式证书应用中的验证签名过程验证数字签名的有效性。</p>
+</div></div><div id="_8cae12ec-ce91-66ac-1d85-e6b7605dfbd7"><h1 id="_5e37e208-de0b-5630-6237-444b98efb789"><a class="anchor" href="#_8cae12ec-ce91-66ac-1d85-e6b7605dfbd7"></a><a class="header" href="#_8cae12ec-ce91-66ac-1d85-e6b7605dfbd7">14　附录C（资料性） 机制在工业互联网标识解析系统中的应用示例</a></h1><div id="_7858ffc3-236f-e9db-beb0-0b31c2adf170"><h2 id="_94c3525d-a15a-e93b-38a0-324c2cfb7cc2"><a class="anchor" href="#_7858ffc3-236f-e9db-beb0-0b31c2adf170"></a><a class="header" href="#_7858ffc3-236f-e9db-beb0-0b31c2adf170">14.1　C.1 概述</a></h2>
+
+<p id="_3d5a331c-6f3d-83cb-83eb-d77c9acf1583">本附录描述无证书公钥机制的一种应用示例。示例描述在工业互联网标识解析系统中使用本文件中规范的密钥机制生成密钥对以及使用数字签名机制进行实体认证、保护标识解析数据安全的一种可能的方式。本附录中的内容仅为参考，具体的应用规范由相关标准另行规定。</p>
+</div><div id="_a1ba25ee-6672-7dad-c3fd-24c6f3897a1f"><h2 id="_8b6d83af-84ea-c4b1-8b09-d77120aedd5f"><a class="anchor" href="#_a1ba25ee-6672-7dad-c3fd-24c6f3897a1f"></a><a class="header" href="#_a1ba25ee-6672-7dad-c3fd-24c6f3897a1f">14.2　C.2 工业互联网标识解析系统及相关密钥</a></h2>
+
+<p id="_d8d47270-98ee-93a2-a45d-f656b5b1130a">工业互联网 Handle 标识解析系统管理 Handle 命名空间中的 Handle，可用于工业互联网的标识解析。Handle 系统提供两类服务：Handle 解析服务和 Handle 管理服务。Handle 解析过程包括两个主要过程：1）查询全局 Handle 注册机构（GHR），解析 Handle 中的命名权威机构的服务信息。2）根据过程 1）的结果查询本地 Handle 服务（LHS），解析 Handle 值。Handle 管理服务用于创建、更新、删除 Handle 的值记录。Handle 系统至少包括 3 种组件：</p>
+
+<p id="_0a4fdeff-1f5b-1989-48cd-e597b980615b">a) 全局 Handle 注册机构（GHR）：以命名权威机构的 Handle 方式管理和解析本地 Handle 服务的服务信息；</p>
+
+<p id="_7f1e126f-326d-d864-cedb-35443b869c88">b) 本地 Handle 服务（LHS）：以 Handle 方式管理和解析其负责命名空间下的 Handle；</p>
+
+<p id="_a56ff3be-e992-3c83-1949-78708d5c89a4">c) 客户端：查询或管理 Handle 以及 Handle 的值记录。</p>
+
+<p id="_a0811adc-0e47-756a-a455-c3ff522f543d">按照访问权限的不同，Handle 系统中 Handle 值记录可分为两大类：公开访问 Handle 值记录与受控访问 Handle 值记录。公开访问 Handle 值记录没有数据机密性要求，但可具有数据完整性和数据源真实性的安全要求。例如，命名权威机构 Handle 值记录包括服务站点列表信息。该信息数据的完整性和数据源真实性对 Handle 系统的安全至关重要。对于查询或者管理需要额外授权的受控访问 Handle 值记录时，需要认证客户端的身份并根据访问控制权限要求进行授权。这类受控访问 Handle 值记录可能具有敏感性，操作过程可能还需要保护数据的机密性和完整性。</p>
+
+<p id="_97976e99-83d4-d4f8-2da2-199942f78d46">Handle 系统至少有以下三类密钥：</p>
+
+<p id="_894a459f-cb1b-544e-e332-52b3effabf3b">a) GHR 的公私密钥对：用于为命名权威机构 Handle 解析提供数据完整性和数据源真实性；</p>
+
+<p id="_5a79f39a-c150-3e5e-048a-e9d05b4bf2f9">b) LHS 的公私密钥对：用于为本地 Handle 解析提供数据完整性和数据源真实性；</p>
+
+<p id="_35fe631a-21e3-ec27-350d-4cbfb3a60d56">c) Handle 的管理密钥：用于访问受控访问 Handle 时的身份认证，安全会话建立过程的身份认证、会话密钥传递等。</p>
+
+<p id="_a631551a-280e-3454-927a-07288dc64d18">GHR 的公私密钥对由 GHR 的管理机构生成，通过 Handle “0.NA/0.NA”的&#x3c;HS_SITE&#x3e;类型 Handle 值方式对外发布。LHS 的公私密钥对由 LHS 的管理机构生成。LHS 的公钥通过 Handle “0.NA/LHS N.A.”（如“0.NA/10”）的&#x3c;HS_SITE&#x3e;类型 Handle 值方式对外发布，其格式与 GHR 的&#x3c;HS_SITE&#x3e;中公钥相同。Handle 客户端查询“0.NA/10”的&#x3c;HS_SITE&#x3e;Handle 值时可要求 GHR 对查询响应进行数字签名。客户端收到查询结果后，使用 GHR 的公钥验证 GHR 的签名；若签名有效，则接受 LHS 的公钥。</p>
+
+<p id="_a71d1646-5717-e059-49b9-fbba62194c61">访问受控的 Handle 时需要进行身份认证。Handle 系统使用&#x3c;HS_ADMIN&#x3e;类型 Handle 值定义某个 Handle 的管理权限以及进行身份认证使用的密钥 Handle 引用。&#x3c;HS_ADMIN&#x3e;类型 Handle 值中的数据域&#x3c;AdminRef&#x3e;指向进行客户端认证的 Handle 管理密钥的 Handle 和索引。</p>
+</div><div id="_85f79128-c0ed-b827-bb67-fdd1a5f3e3b3"><h2 id="_febcbfed-ae47-73b3-56e0-3f29013aad79"><a class="anchor" href="#_85f79128-c0ed-b827-bb67-fdd1a5f3e3b3"></a><a class="header" href="#_85f79128-c0ed-b827-bb67-fdd1a5f3e3b3">14.3　C.3 全局 Handle 注册机构使用无证书数字签名机制的方法</a></h2>
+
+<p id="_f2986fa6-82e1-ab85-2624-aa2adbdb7f95">GHR 的公私密钥对可采用第 6 章规定的密钥生成机制及流程生成。生成过程采用 GHR 的 Handle “0.NA/0.NA”作为 ID_A。按照参考文献[8]的规定，生成的声明公钥 W_A 可通过“0.NA/0.NA”Handle 的&#x3c;HS_SITE&#x3e;记录中&#x3c;PublicKeyRecord&#x3e;数据域发布。参考文献[7]中规定&#x3c;PublicKeyRecord&#x3e;域的格式为：&#x3c;PublicKeyRecord&#x3e;=4 字节整数|UTF8 编码的密钥类型|2 字节保留|公钥数据字节数组。采用本文件生成的密钥时，UTF8 编码的密钥类型值为 UTF-8 编码的算法标识“ECSSM2”，公钥数据字节数组为 W_A 按 GB/T 35276 规定的椭圆曲线点编码方式编码的结果值。</p>
+
+<p id="_ccdac2df-b345-ea65-ec0a-fc44e17e5061">GHR 需要对 Handle 系统中的数据执行数字签名操作时按照第 7 章规定的机制生成数字签名。验签方通过查询“0.NA/0.NA”的&#x3c;HS_SITE&#x3e;记录中的&#x3c;PublicKeyRecord&#x3e;数据域获得 W_A，使用“0.NA/0.NA”作为 ID_A，按照第 7 章规定的机制验证 GHR 生成的数字签名的有效性。</p>
+</div><div id="_924d7398-a95d-72c6-bec6-b4f7201d82a8"><h2 id="_d88c6179-3761-3362-3705-e6eaf7236541"><a class="anchor" href="#_924d7398-a95d-72c6-bec6-b4f7201d82a8"></a><a class="header" href="#_924d7398-a95d-72c6-bec6-b4f7201d82a8">14.4　C.4 本地 Handle 服务使用无证书数字签名机制的方法</a></h2>
+
+<p id="_faa0d4bf-1b20-67fb-20b7-f5e5ab0bdf03">LHS 的公私密钥对可采用第 6 章规定的密钥生成机制及流程生成。采用 LHS 的 Handle 如“0.NA/10”作为 ID_A。按照参考文献[8]的规定，生成的声明公钥 W_A 可通过“0.NA/10”Handle 的&#x3c;HS_SITE&#x3e;记录中的&#x3c;PublicKeyRecord&#x3e;数据域发布，发布方式见 C.3。</p>
+
+<p id="_61566b67-69c2-068a-66ca-ef7c7594c68e">LHS 需要对 Handle 系统中的数据执行数字签名操作时按照第 7 章规定的机制生成数字签名。验签方通过查询 LHS 的 Handle 如“0.NA/10”的&#x3c;HS_SITE&#x3e;记录中的&#x3c;PublicKeyRecord&#x3e;数据域获得 W_A，使用“0.NA/10”作为 ID_A，按照第 7 章规定的机制验证 LHS 生成的数字签名的有效性。</p>
+</div><div id="_3bedbcde-255b-ed32-049a-b0c4017cbc23"><h2 id="_e56b7131-8381-1220-f089-722fc39842f6"><a class="anchor" href="#_3bedbcde-255b-ed32-049a-b0c4017cbc23"></a><a class="header" href="#_3bedbcde-255b-ed32-049a-b0c4017cbc23">14.5　C.5 客户端使用无证书数字签名机制的方法</a></h2>
+
+<p id="_60e44c53-8b3e-7668-66b2-acf4750243df">按照参考文献[9]的规定，Handle 客户端在查询受控访问 Handle 值记录或管理 Handle 及 Handle 值记录时需要进行身份认证。Handle 客户端可采用第 6 章规定的密钥生成机制及流程生成其密钥对，Handle 客户端使用的标识可根据 Handle 系统的需要进行单独规定。例如，在 GHR 系统中管理某 LHS 的 Handle 时，客户为该 LHS 的管理者，此时客户端可采用 LHS 的 Handle 如“0.NA/10”作为 ID_A；在某 LHS 中，LHS 的客户可采用如邮箱地址、Handle 管理员帐号等其他类型标识作为 ID_A。</p>
+
+<p id="_5b9b7c54-69ad-b1e4-8cdd-0390b788a11b">Handle 系统使用&#x3c;HS_ADMIN&#x3e;类型 Handle 值定义一个 Handle 的管理权限以及进行身份认证时使用的密钥 Handle 引用。&#x3c;HS_ADMIN&#x3e;类型 Handle 值中的&#x3c;AdminRef&#x3e;数据域指向进行客户端认证的 Handle 管理密钥的 Handle 和索引。采用本文件的机制进行身份认证时，&#x3c;AdminRef&#x3e;指向的 Handle 值记录为标识集合类型记录&#x3c;HS_IDSET&#x3e;。&#x3c;HS_IDSET&#x3e;类型 Handle 值包括数据域：&#x3c;idset&#x3e;、&#x3c;blkset&#x3e;等。&#x3c;idset&#x3e;数据域指定了允许身份认证的标识集合。&#x3c;idset&#x3e;域格式如下：&#x3c;idset&#x3e;=4 字节整数|UTF-8 编码的标识列表。4 字节整数为标识列表中标识的个数。标识列表包括一个或多个 UTF-8 编码的标识。标识支持通配符号*或？，其中*可匹配一个或多个字符，？匹配一个字符。例如，*.admin@network 可匹配 alice.admin@network 或者 bob.admin@network 等字符串；admin?@network 则可匹配 admin2@network 或 adminX@network 等字符串。&#x3c;blkset&#x3e;指定了禁止身份认证的标识集合，&#x3c;blkset&#x3e;数据域的格式与&#x3c;idset&#x3e;相同。</p>
+
+<p id="_db5d9f43-259f-99e0-f68f-c5c20e33bfc4">客户端进行身份认证的具体过程遵循参考文献[9]中的规定。身份认证时，LHS 首先检查客户端标识是否在&#x3c;idset&#x3e;中，如果不在，则拒绝其身份认证；进一步检查客户端标识是否在&#x3c;blkset&#x3e;中，如果在，则拒绝其身份认证。身份认证过程涉及数字签名与验证的计算遵循第 7 章的规定。采用本文件的生成的数字签名的编码可采用如下 ASN.1 的编码格式：</p>
+
+<figure id="_daefb469-c24a-45ef-5369-d22ef13a794b" class="sourcecode" spellcheck="false" translation="no"><pre>ECS_SIGN ::= SEQUENCE {</pre><figcaption class="SourceTitle">图4</figcaption></figure>
+
+
+<figure id="_5ad00d17-bf44-3f2b-b7ae-4137d7740c97" class="sourcecode" spellcheck="false" translation="no"><pre>    r INTEGER,<br />    s INTEGER,<br />    W OCTET STRING OPTIONAL<br />}</pre><figcaption class="SourceTitle">图5</figcaption></figure>
+
+
+<p id="_eb314686-df22-61d2-5ad1-5020dfac4a75">其中 r 与 s，是第 7 章规定的数字签名机制的签名输出结果。W 是客户端声明公钥 W_A，按 GB/T 35276 规定的椭圆曲线点编码方式编码的结果值。</p>
+</div></div><div id="_f3e54c3f-1ef1-9f89-1eb3-de75c289e1f3"><h1 id="_71ff5520-7dc1-387a-127f-238b270419f4"><a class="anchor" href="#_f3e54c3f-1ef1-9f89-1eb3-de75c289e1f3"></a><a class="header" href="#_f3e54c3f-1ef1-9f89-1eb3-de75c289e1f3">15　附录D（资料性） 密钥生成中心用户密钥的确定性生成方法</a></h1><div id="_74c5259a-f62f-0eb8-be37-15db9aec7357"><h2 id="_0af46e1c-abe5-b612-c5cd-6dae91d106d1"><a class="anchor" href="#_74c5259a-f62f-0eb8-be37-15db9aec7357"></a><a class="header" href="#_74c5259a-f62f-0eb8-be37-15db9aec7357">15.1　D.1 概述</a></h2>
+
+<p id="_c54d0e77-f42a-567e-5f89-047eb5da0975">密码生成中心根据用户提供的标识及部分公钥生成确定的部分私钥以及声明公钥时，可采用本附录的方法。</p>
+</div><div id="_165417e0-a774-a958-c940-6ea23761df67"><h2 id="_a35dd999-ec47-73d6-30ca-3af7573d986c"><a class="anchor" href="#_165417e0-a774-a958-c940-6ea23761df67"></a><a class="header" href="#_165417e0-a774-a958-c940-6ea23761df67">15.2　D.2 密钥生成中心生成确定性用户密钥的方法</a></h2>
+
+<p id="_6f78c976-e30f-83db-6d14-3757abd8535a">在 6.1 规定的主密钥生成机制中，密钥生成中心还生成随机选取的长度至少为 256 的比特串 ks。</p>
+
+<p id="_71913cff-5041-b35b-ab8d-cd32438adc46">在 6.2 规定的用户密钥对的生成机制中，步骤 KGC₂ 中的随机数 w 可采用如下方式生成，按 GB/T 32918.1—2016 中 4.2.6 和 4.2.5 给出的方法将 U_A 的坐标 x_U、y_U 的数据类型转换为比特串，计算产生 w=KDF(H_A ‖ x_U ‖ y_U ‖ ks, 8×⌈(5×(log₂n))/32⌉) mod n，其中 KDF 的输出按 GB/T 32918.1—2016 中 4.2.4 和 4.2.3 给出的方法转换为整数再进行模运算。若 w=0，则运算终止。</p>
+
+<p id="_8e8d88bc-70ec-7a28-750c-e46f095d5f34">密钥生成中心生成部分私钥以及声明公钥的其他步骤遵照 6.2 的规定。</p>
+
+<p id="_508d1b89-0372-80f7-d2a3-984cf13efcdb">加密密钥对生成过程可由 KGC 代替 A 生成 U_A，并计算 W_A 和 d_A 后将 W_A 和 d_A 安全地分发给用户 A。若用户每次生成加密密钥对时使用的标识信息均不相同，则 KGC 可进一步设 U_A 为 O，采用确定性密钥生成方法生成 w 并计算 W_A 和 d_A 后将 W_A 和 d_A 安全地分发给用户 A。</p>
+</div></div><br /><div><h1 class="Section3" id="_0f3c1023-f412-0981-c386-4a6e525a969d">参考文献</h1>
+
+<p id="_36955455-4652-fe51-8c2b-b503d13abbe1">[1] GB/T 1988 信息技术 信息交换用七位编码字符集</p>
+
+<p id="_cad13062-6004-1a4c-e424-614d6f7bdd26">[2] GB/T 35276 信息安全技术 SM2 密码算法使用规范</p>
+
+<p id="_fe5a2f2d-1081-6527-586e-1b16caf1dc77">[3] GB/T 38635.1—2020 信息安全技术 SM9 标识密码算法 第1部分：总则</p>
+
+<p id="_c90d744c-2f6d-3ba1-93bb-1f23e38e5d50">[4] GM/T 0090 标识密码应用标识格式规范</p>
+
+<p id="_e3690dc0-1126-5859-8a08-d68b98164b7f">[5] GM/Z 4001—2013 密码术语</p>
+
+<p id="_8920419f-6163-906c-dbe9-ed4a60ff9ce4">[6] YD/T 3957—2021 基于 LTE 的车联网无线通信技术 安全证书管理系统技术要求</p>
+
+<p id="_e60f90a9-ad5b-4b60-cc1c-675fd3f557ce">[7] RFC 3650 Handle System Overview</p>
+
+<p id="_81a93d19-172f-2422-841f-e84e0ce80b72">[8] RFC 3651 Handle System Namespace and Service Definition</p>
+
+<p id="_e6fc15a8-f3b8-39c5-fd88-da91a58dd03e">[9] RFC 3652 Handle System Protocol (ver 2.1) Specification</p>
+
+<p id="_d420bdd1-05ff-eda9-6377-bc5eb0a31e05">[10] ITU-T X.696 Information technology—ASN.1 encoding rules: Specification of Octet Encoding Rules (OER)</p>
+
+<p id="_073cb919-6985-1eca-fc36-24c1a895fa4f">[11] S. Al-Riyami and K. G. Paterson. Certificateless Public Key Cryptography, In Proc. of Asiacrypt 2003, LNCS 2894, pp. 452–473, 2003.</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
