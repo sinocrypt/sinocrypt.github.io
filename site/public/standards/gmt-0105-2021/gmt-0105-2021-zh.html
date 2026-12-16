@@ -1,0 +1,2720 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>软件随机数发生器设计指南</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0105-2021/" title="Standard record page">GM/T 0105—2021</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/a302cf337eb6259967e0acc1878ece87b6a32ebe36c3878792a738e7e5c7a5e0">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0105-2021</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,R0lGODlhWAIxAcQQAH9/f7+/v0BAQBAQEO/v79/f3yAgIGBgYJ+fnzAwMM/Pz1BQUI+Pj6+vr3BwcAAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAABYAjEBAAX/ICSOZGmaRdAAbOu+cCzPdG3feK7vfO//rECgcCoaj0agctlDOp/QqHRKDTCvWBmVRGg4BI+weEwum8/otHrNbrvf8Lh8Tk8LAIGtvs7vywF6gYKDhFwDfoiJZ3oIC4qPkJGSk5SRAwd5hUeVnHADBJqhoqMjAJ2na1MEAIeorq+wsbJiBgikJLOyDre8vVIFrbmoUqzCxsfIyWu1vMqnRL7R0iUHzpVQAQbW29zdqAIKpN6SC9Pm0QrjkE4EDurv8PFyDKPyiZnn+aJg9nxICgn6CRzYbwEoTQTrCNDHsFCAhHOOKAgGsaJFZAmgEboYx1bDj1u0cWxjBAHFkShT/3IaEG6jymUgY0ZB8FJNkYc1c+pMxNLlTjOAZAotQkDkzzEnJh5dyrSNgYOBmo75NLQqCVNSH5ggcDKr16YJBn19ENTqUK5eTQQcy7bprqhjNZqNWS3t1bZ4mTaA+/XAXJkFxpJIl7fwTqpb2uL7y5CfXRGODUtW+ZZK24WMGeL8OoLm5M8q5UbBuzdzvrWcRRgFzdqiX8ttDZg+51kwhAatc18U/SQvvdnRiraFrLt4wsqj8SIGzgsrWwiBjUvvNwA23rLMR6EdzmC6d3mlk+flnZ2QO7wQUH9f3+21eLzuyxeKjpcA+/vdZEuR3FI+IUd54YbfgM6QZ4RkmPknyP9m1xHoIDLh9SbZYgpSEdllD2aYC3ZOTKZfhVTUltdqGpZ4SjnvFeYRiFKQaOKLMJqRoISSLceiE87FqOOOD4SVYmEc3khUVzwWqeF+nw1goJAjnGfkkyUi+Vl8TJZAH5RYOijlZ/1VSUJdWeZkgABklmnmmWimqeaabBIp3ZaTzeglBAyGydElCCxZlQKNfAfnZBRWeaGdEDGjIAEMuMjan5L5OKeAhFY0wIosFqMbo5JRyqSikdpjkJcAXfqjh1AJ2V2nCVHJJAEALjrqZEFWuB2qAsVaJZifYVpjqSDmSKs8qs6ZnqtQGBesfFf+Go+jwhoCmq6T6QkcrsrC02X/syNAKhm0CLJYZ7Xq2IrtoOi9Clqg2ZELLjc2YkvCt+UWKx2z5cG7LjfHujvstuaCpilznN5rzbX6jnCqYdx66J+IAndTXcEnJBsvjdKJO9esDXeDIsQmBPwYxca1m5mvGW9jsb7qpiavd8hlBkzJ40TIcSn8ruydtEJRC7M16HJM8nP9trYxY4Tt3E3PEP9sm83eIS1UykYf47S+SqsM8nRyWmVv1MhM7W7VH3d4379Decy1MF5jC3ZWCbf2oVUMn61M2s2uLVXbrZ2sj3Byb0O3sHY3hTdrIoMUeN+x/D3n4UsNzpre5mCMeDKKe8n4UY6zhvM0Ok8u9cwmXP5T/+ag5XuOxJ5/DvpdCActXeWkQJ26LLAzKfpOpIOWdT5bzz5L7ULerlPuoMl8mu/OAH+j8DkR/9nb+cSNPNqrs16Y85/9lg/f03ddPc2tMz1g4b4w370kylda89UDQh6K5Ofnkn6v64ut4eaaOBm/MfNXaP5L2CudOVC3P9p9TwT/U0kAQUOwW7SqgNQ7YAJTssDP7G4UvYOgK/qnoAmipIKf4eARZKfBU4hQPh4cCQgV1gvplRAWJyxPCjmywsmQTRNme2EnYpidGV6khru6hQ91OAceMmeIFQGiZNwnBfgR8RVGBA4SIaJEwyhpFPp7YuIOCIEpJqSKhjEdFQioRf9URHE2XiQIGA3TQD10roxm5GIaB7LGwlywCnCUnxzrh4QicZCEeZzEGU0zR4HUsTD02oK2AgnFPYaPfS+6YRRyyEj0OfJ6rnvQUwJxsEo2UoJ83ISRmFgCJ3qSE4McWSgPZCTyIaGQpzxDKhkDS3scUjJijFgstwjKR9rPSPgbwRt3SYlZ/qWW8rhlt6KQQWJGwphzQWY8lDmhKADSmYqAplmkCQ9qGiaRN8HmJ7/HzXd40zCSJAElxXmPS+blnIWB3glcyE5L9hKT4hvlEUxZz2e6c2K/hJIry8lObVqFoOOAp2FaNoKX9dOE/xxOJmNEnmE+FBIGrQpCvaFQwwz/TQRFuygqIwq0fEKJQtcUaR8yykV3dWpGzVQpIlja0mahakXrlCkfaFrTOaFKP/TUaTZ7SlRB0AoA3BOqIIvKVOtEagBZVKo/m0pVSEo1fjytaoWuqsOsatU/XH2hV79anrCWcKxkZY5ZNYjWtM5mrRBsq1szA9cCynWuf6nr/u6KV7PoFat9Jetfz8fXwA5lsN0rrGFlgtjpKXaxIGks8h4L2YZI1neUraw+Lju7zGr2HJxNnWc/O43Qem60pI2GaSeH2tT2YrWIa61rbwHbvsl2tvWo7dlui9tQ6Ha3vT3gb7nG2+D6ZLgwK65xjYrcnSl3uXtobnKhCzrpTpe6/xyzbsmei92Oavd13YXYdxvG3fBadbydKq95+4jedal3vaxsb7UeiwA22fe++M2vfvfL3/6yybvyZc1jNxo29gb4VwOGEoAPDKhjKniiDOZRgp+04AgXZsJGqrCF8YLhIml4w2zpMI8+DOKviHhHJC5xVk6soxSruCksjpGLX7yUGMNoxjT+iY1fhOMc62THJuqxj2sC5ChBeMgEKvKRjoxk/Cg5Q0JuMkqe/KAoS5kjVNYSk6/8nSwTyMpcroiXBwTmMCdkzPgps5kHgub7qHnN/Wgze94MZ3nIeT10rjM87uynLeu5NXz2Tp7/PI5AT2fQhD6agyns50Q3OJoPNv+po6dj6Dc1etIXJunSzotp3bx3CwTmBqI7TTlNWy2gpAbvPd956VSP5dNUCPU2Ru3qCJJzlUWoddNMXWBR6to4sJ6CrK1B61/z8ta+NLCxcxNsYuD6BMsuTrOjMGxnFDvacVw1QJWN7RDymm2t7vZOpg2Faivj2uKuBLmfYO5koDvdS9W2RCUN71d/+27hrrdK1o2jZ5tA39WUd0k5DXAY31tw+S44lg/OlHcrfKYMb1zCHy7miGNu4hQ/s8VHh/GMs3njuOu4x+MM8uGJfOR2LnnzTu6NnH4zj/x+pb9LoJfv3AHmKq+Jw90AgZTmRQHtPmnOAcjybtBpOn4J+pP/Yn4EpRtj5yTpechA4XQ/Dl2BRRc1dIwTlKpL+OoUzPqsRWDREYGvjExPwsxxIfGtM/vsWkx7Ebw+C6izwXoWxPsT5X4CusvC7qkYAT/b0iW/x4jvoVv7CBpOgk6GsQSGhxHiIa94ETBenZO5ot6JOPnNDxzVKyfBIq+TeDh2Hu7b9jXHS+Dzw/CqizgX+KZBr3MTxHQp2vO8WMH+QbET+wQPHIs8ERh7ZOOT4CrUJWnmXvzqRf4VgLdJEaIqlTs+30SnJ36yVR/yEwxex2o3Pe+TT++wM/8rH6W8+GV/am6b3AguR4merl+i7MN++/FdfRGCmhOGqh/t40dDvmdt/0jQehbhStoHgOzXa/nXfUZweyOhN/SnIfY3gZ0QfWnwBMGnE8NXegpofKxWfr2HBGSkEumEepwXgD80gOf2BNSnEuDUd823OhbICRiIBlDwfRdBNzXoIBVYeRBwef2mE3fkgXGnghZxg4swSToRTD2YZEiYRCzobjORE7mke2cVhVQ0hcgwBQYID5pXbjMIOk84CUpoBlMAgfZASvf3gc4HhEIIBRsoKa8nc+sHgqnXgO8XBSU4ECcog3f4hviXa20nBS84EB1oh25Ig3BYiFGgg/FQO2XoZFr4RVx4DHowiWNQhE03hjOjietwiU+nB/HHDcADiuvxg4MIbY4oBf/89w5XeH6LSIaNeHF6oB4CEUxGuHeVqEaiKAwLkhBs+H9HuIDgJoLkpwdfeAwIOISz+Im1qH9b0IfdkHug5ok+E40O6Eb9kIjUho1Jo417qAeQqAx/6IzFiIfzhnwCOAgTyIliGIiMuIr/1opbkFSFVgio2GW9SEe/mAua8IrIkH6ZCI4Fs4+JcIZlEAq4yA262InySIv0SHP2qAdqKAuxyG4GSTXiGHqFsIyn0IzOFpHQOJFsZ4vz4Q3DCJHPmI0muXgVGQhlNwubFAoISWn9aEj/WHeiUI6vcI4j2ZLh+JKWF5OB4HQxKAg3qWrq+Hnu55GagI/8QwpLCWw52Q//CkkGtyCQ3yBEG/k1HVl7pNCQs9BG7phHxlOSx0d7REcKFzkJGSlsebSSQgKSbcmOK3gLdokIYTgKVVkcBMkxpTiOTymWpECNnECXGglHD1M9iIlwyNiOtzCTlCCSRxlIp+d4eUiIKEkKPgkJ1uiXgRSXTEKWTsl9hCmaseCN+shID+ktubKTf+cLUtkJaSkKf2ksq7OXd8mWWOcLXKkI8EgIuWkcZjknmhmCeJmE0jCYdWBMxVkcCVCHc6IUsRmZeekLb1kHpFmQlRSYVUIAprmZrNiZvcCbbvCa1+hJ3ckc4tkaWYkU0xBSlOB/XnlKB0CdIFIA46mcvml+0kCZ/3xgma0ZSwlwnPLRAG5ClEFolKPgUJOgmLHmTEh1IwUwh9e5nFJoDnPEmqpJTFCFoH8RAALqn4XZm8GxoH0AlJoQnfhhAAfAAEIwozRaozZ6oziaozpaowCwACr6LLIZC/oQnHCQlM2Bcr+poVuYD86pBizlohQXn2KgGZAwnB+KpJL5nyOYD+g5Bup5lliajFoqpuZAn3zQnsQZpmSKmlB5DiWqBgR6pWq6pEpqiQwBoXUgoUp5FP1pbFIaBobTB3EqpzXRpXD2p1rxEZ9pBixKlUcBpUKFqDFBpGXgoeVzFKPXbZIaE006VpD6APahb5sKEtv5AFbaC5+6L/A2qv8g8YUiGg2pmpzRxqofYaZrgKa4iTmPmWq0+hFv+gBfmqsch6F+GqSwMBR4qgZ62qIXV6qE1qsfcTiDiqq2aKhcBq0NAYmhGa226Kx6hq0NIatjYKkcipLWKmXg2hBm06iwipLJWqzYyZxVkalicKrTkKqNJ27p2hApU1j4SgLEyqvGCn1mYS/gya3SCAHvOasD6wp/0TnBeqQJCwHWCa916otmITH2GRP/WgIVq2v7irBhMK33ap4j8LEF9KP4Fq8bahazsqz3uY0e26epcwCfynMNOwyMcSo1CWkTywUB6zn0cLNRx7J0OhfawK7n0LFGwAAqyzUHmoAmyqaGORdUDWCkMsG0RlAA52onA4AdRHt3OXsKsxGx7fqzN9G1UHIAohG2gWe0dvpZWusEARC06wJV5OG20ge3GCu3JvsEBcAANNspA7AA6aS3GTi2F5hanxoCADs=" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0105—2021</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">软件随机数发生器设计指南</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Design guide for software-based random number generators</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_aaf3d31d-272b-4a17-a6b0-380cd3760c93">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_5bf8d357-58a0-3fcc-be17-c0fc80b7146b">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_30c0a0c1-5437-1704-ed08-e1186a76a264">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_5260b345-73ae-de50-f8ff-dc3bc3ae6a3c">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_51cf3055-5e16-fe86-71ee-7e9b34e3d0e6">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_a385f2cd-bfd6-4513-cde4-157b46518012">      
+  
+  7　缩略语
+</a></li>
+<li class="h1"><a href="#_e1e9a6b1-0064-8b0b-09aa-c6ef6e83b89e">      
+  
+  8　软件随机数发生器设计
+</a></li>
+<li class="h2"><a href="#_1684dcb9-bd8d-17fb-ca35-9e5685b26c48">      
+  
+  8.1　基本模型
+</a></li>
+<li class="h2"><a href="#_5ed8c3f0-875d-a67f-b326-e93825f19e7d">      
+  
+  8.2　熵源
+</a></li>
+<li class="h2"><a href="#_179a2063-d973-98f3-dd10-76b5df036b99">      
+  
+  8.3　熵池
+</a></li>
+<li class="h2"><a href="#_96fbf1bf-c81d-3374-3c5d-af2b0459d91b">      
+  
+  8.4　熵估计
+</a></li>
+<li class="h2"><a href="#_6b6112ab-5ce0-d246-0266-70cda3c63e79">      
+  
+  8.5　健康测试
+</a></li>
+<li class="h2"><a href="#_13edf1d1-fc28-5084-4ece-fcf5f3eddb7e">      
+  
+  8.6　DRNG
+</a></li>
+<li class="h1"><a href="#_adf9689c-c6d9-58ae-63c5-792ab0701629">      
+  
+  9　安全分级方法
+</a></li>
+<li class="h2"><a href="#_595c67cd-1efb-0f39-6276-4add048fb536">      
+  
+  9.1　概述
+</a></li>
+<li class="h2"><a href="#_cd433916-b387-8567-6de2-b77fc65a142b">      
+  
+  9.2　GB/T 37092 安全等级一级
+</a></li>
+<li class="h2"><a href="#_f4eb9f9f-9983-8b26-5d98-b4871b849826">      
+  
+  9.3　GB/T 37092 安全等级二级
+</a></li>
+<li class="h1"><a href="#_1f01738d-2918-2fea-c8e9-3190b4731967">      
+  
+  10　实现
+</a></li>
+<li class="h2"><a href="#_fa498aaa-0519-9ee9-b430-f2ed14dfa5a8">      
+  
+  10.1　通用
+</a></li>
+<li class="h2"><a href="#_225f60d4-9ffa-8c9f-dd3d-c92de6f37e5a">      
+  
+  10.2　关键安全参数定义
+</a></li>
+<li class="h2"><a href="#_c9335eba-aebb-e817-390b-eb79f4595078">      
+  
+  10.3　熵源独占性
+</a></li>
+<li class="h1"><a href="#_cb4acfae-75b4-9516-8241-279ba745e093">      
+  
+  11　附录A（资料性） 熵源和熵池结构示例
+</a></li>
+<li class="h2"><a href="#_8479c6bc-cad4-98a2-d1f5-0d3757399315">      
+  
+  11.1　A.1 概述
+</a></li>
+<li class="h2"><a href="#_0e6a2be0-80f2-93ba-b9cd-1da08423c05b">      
+  
+  11.2　A.2 熵源示例
+</a></li>
+<li class="h2"><a href="#_5120614d-ccb9-0f92-ba47-2d1d9567a016">      
+  
+  11.3　A.3 熵池示例
+</a></li>
+<li class="h1"><a href="#_dae9627c-47c5-19c8-39e3-c6087a407967">      
+  
+  12　附录B（规范性） 基于SM3算法的RNG设计
+</a></li>
+<li class="h2"><a href="#_5b7e91a1-28e1-122c-5395-ff6d470aa64d">      
+  
+  12.1　B.1 参数函数说明
+</a></li>
+<li class="h2"><a href="#_97bf1a58-8d44-70b2-7bd5-fccc382d5a5e">      
+  
+  12.2　B.2 内部状态
+</a></li>
+<li class="h2"><a href="#_33fa733c-29db-25b6-e1aa-98642d1be0e9">      
+  
+  12.3　B.3 初始化函数
+</a></li>
+<li class="h2"><a href="#_1f8d29b2-9495-2707-1507-1b07e81cb8a5">      
+  
+  12.4　B.4 SM3 派生函数
+</a></li>
+<li class="h2"><a href="#_c29d1da9-f3bc-5e5b-8172-5b13ce899797">      
+  
+  12.5　B.5 重播种函数
+</a></li>
+<li class="h2"><a href="#_6ac3eaf3-62c8-32b7-d517-f4484446dde8">      
+  
+  12.6　B.6 输出函数
+</a></li>
+<li class="h1"><a href="#_5bf12f13-fac9-dc05-f334-3e3d6b7c16f3">      
+  
+  13　附录C（资料性） 熵估计方法
+</a></li>
+<li class="h2"><a href="#_1fb9ecf3-2918-5780-f911-41933d8f2201">      
+  
+  13.1　C.1 熵估计方法设计指导
+</a></li>
+<li class="h2"><a href="#_571ba01d-0a0c-5254-7831-51863b31b0ed">      
+  
+  13.2　C.2 熵估计流程
+</a></li>
+<li class="h2"><a href="#_b2dd0270-e04a-1dbe-320b-478fde4de7fc">      
+  
+  13.3　C.3 基于马尔可夫预测器的熵估计方法示例
+</a></li>
+<li class="h1"><a href="#_f7cf94bb-06f2-09b0-1519-e86cad9f0281">      
+  
+  14　附录D（规范性） 连续健康测试方法
+</a></li>
+<li class="h2"><a href="#_9f4c9583-d9f6-e568-8eb9-a7e49ab04fc0">      
+  
+  14.1　D.1 概述
+</a></li>
+<li class="h2"><a href="#_1c1e4e01-7ead-8202-7d05-caa8fcd28f74">      
+  
+  14.2　D.2 重复计数测试
+</a></li>
+<li class="h2"><a href="#_8db8eab5-6029-cb83-7bfb-f51d040ba86a">      
+  
+  14.3　D.3 自适应比例测试
+</a></li>
+<li class="h1"><a href="#_a8a1630a-1e00-dc69-5722-cbe3d9eb63d0">      
+  
+  15　附录E（规范性） 基于SM4算法的RNG设计
+</a></li>
+<li class="h2"><a href="#_f4a20a9c-b6bc-22cd-58b6-21f00aab3603">      
+  
+  15.1　E.1 参数函数说明
+</a></li>
+<li class="h2"><a href="#_05efe2bc-7690-6e36-3eaf-c13292403c90">      
+  
+  15.2　E.2 内部状态
+</a></li>
+<li class="h2"><a href="#_36bb7f9c-6696-b9f1-1162-88ccc8e09a0c">      
+  
+  15.3　E.3 初始化函数
+</a></li>
+<li class="h2"><a href="#_a441d89b-1778-2f73-3b1e-d6d1758b8ab3">      
+  
+  15.4　E.4 更新函数
+</a></li>
+<li class="h2"><a href="#_a5fc50e6-ae4a-e9e6-3484-58d0d73de76e">      
+  
+  15.5　E.5 SM4 派生函数
+</a></li>
+<li class="h2"><a href="#_2379afaa-359f-2b98-87f4-21b3bd725888">      
+  
+  15.6　E.6 CBC_MAC 函数
+</a></li>
+<li class="h2"><a href="#_ef6b9f4b-d3f9-5455-81ba-f3f5afdb41c4">      
+  
+  15.7　E.7 重播种函数
+</a></li>
+<li class="h2"><a href="#_2260779a-7dac-06d9-1477-990dd82b07e0">      
+  
+  15.8　E.8 输出函数
+</a></li>
+<li class="h1"><a href="#_0f3c1023-f412-0981-c386-4a6e525a969d">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_aaf3d31d-272b-4a17-a6b0-380cd3760c93"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_aaf3d31d-272b-4a17-a6b0-380cd3760c93"></a><a class="header" href="#_aaf3d31d-272b-4a17-a6b0-380cd3760c93">1　范　围</a></h1><p id="_356f72df-9f16-fb69-7f19-08072d57d0b2">本文件给出了软件随机数发生器设计的基本模型、基本部件的设计指南以及安全分级方法，并在附录中给出了基于 SM3 算法和基于 SM4 算法的设计实例。</p><p id="_14d1545a-d4d4-dde0-3403-618276bf53c6">本文件适用于软件随机数发生器的设计、开发、检测和评估。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_0d2490f1-cfe4-4949-0a06-0a5a9e13119a">GB/T 15852.1　信息技术　安全技术　消息鉴别码　第1部分:采用分组密码的机制</p>
+
+<p id="_89e624b2-0a1e-154b-5bd9-0744b576f31a">GB/T 17964　信息技术　安全技术　分组密码算法的工作模式</p>
+
+<p id="_9d65f956-75cf-f466-56a4-fb5edad71471">GB/T 32905　信息技术　安全技术　SM3 密码杂凑算法</p>
+
+<p id="_73a01854-9dab-9bac-e6e4-9141772bb20d">GB/T 32907　信息技术　安全技术　SM4 分组密码算法</p>
+
+<p id="_0b7a4633-4a93-9423-4220-4f63a260b362">GB/T 32915—2016　信息技术　安全技术　二元序列随机性检测方法</p>
+
+<p id="_0069bff1-5d3b-0347-f5a5-e21c46706cb8">GB/T 37092—2018　信息技术　安全技术　密码模块安全要求</p>
+
+<p id="_90dfc5d0-48b0-6b3a-5c52-b7548a7f5537">GM/Z 4001　密码术语</p>
+</div><div id="_5bf8d357-58a0-3fcc-be17-c0fc80b7146b"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_5bf8d357-58a0-3fcc-be17-c0fc80b7146b"></a><a class="header" href="#_5bf8d357-58a0-3fcc-be17-c0fc80b7146b">3　目　次</a></h1><p id="_8aeb6742-07a1-2fa1-43db-9876429ae87a">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 3 5 软件随机数发生器设计 …… 3 5.1 基本模型 …… 3 5.2 熵源 …… 4 5.3 熵池 …… 5 5.4 熵估计 …… 5 5.5 健康测试 …… 5 5.6 DRNG …… 6 6 安全分级方法 …… 7 6.1 概述 …… 7 6.2 GB/T 37092 安全等级一级 …… 8 6.3 GB/T 37092 安全等级二级 …… 8 7 实现 …… 8 7.1 通用 …… 8 7.2 关键安全参数定义 …… 8 7.3 熵源独占性 …… 8 附录A（资料性） 熵源和熵池结构示例 …… 9 附录B（规范性） 基于SM3算法的RNG设计 …… 11 附录C（资料性） 熵估计方法 …… 16 附录D（规范性） 连续健康测试方法 …… 20 附录E（规范性） 基于SM4算法的RNG设计 …… 23 参考文献 …… 29</p></div><div id="_30c0a0c1-5437-1704-ed08-e1186a76a264"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_30c0a0c1-5437-1704-ed08-e1186a76a264"></a><a class="header" href="#_30c0a0c1-5437-1704-ed08-e1186a76a264">4　前　言</a></h1><p id="_bc34db59-4f84-9d45-1e0f-761e78f87ee9">本文件按照GB/T 1.1—2020《标准化工作导则　第1部分:标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_f7aa557d-a25f-46e5-fcda-197587133578">本文件起草单位:中国科学院数据与通信保护研究教育中心、中国科学院软件研究所、浙江大学、深圳技术大学、深圳市纽创信安科技开发有限公司、成都卫士通信息产业股份有限公司、中国科学技术大学网络空间安全学院、成都信息工程大学、中国金融认证中心、北京宏思电子技术有限责任公司、北京智芯微电子科技有限公司、智巡密码(上海)检测技术有限公司。</p><p id="_5938425d-8d00-7657-d80e-af87331155df">本文件主要起草人:马原、吕娜、陈华、沈海斌、郑昉昱、陈天宇、张翌维、樊俊锋、林璟锵、刘攀、吴鑫莹、张立廷、吴震、王飞宇、张文婧、胡晓波、范丽敏、韩玮。</p></div><div id="_5260b345-73ae-de50-f8ff-dc3bc3ae6a3c"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_5260b345-73ae-de50-f8ff-dc3bc3ae6a3c"></a><a class="header" href="#_5260b345-73ae-de50-f8ff-dc3bc3ae6a3c">5　引　言</a></h1><p id="_fc65378a-4e85-248a-8a66-56ec44f97632">随机数的质量直接影响到密钥生成、数字签名以及其他密码算法和协议的实际安全性。随着软件密码模块使用越来越广泛，其中的随机数发生器设计备受关注。</p><p id="_eda70b4f-112b-b65b-788a-c99b30e8acda">本文件为软件随机数发生器的设计提供了通用的基本模型，描述了其基本部件的设计指导和建议，以指导软件随机数发生器的设计者、开发者和测试者。</p></div><div id="_51cf3055-5e16-fe86-71ee-7e9b34e3d0e6"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_51cf3055-5e16-fe86-71ee-7e9b34e3d0e6"></a><a class="header" href="#_51cf3055-5e16-fe86-71ee-7e9b34e3d0e6">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_3dd68d9d-faea-2ebf-3a25-a447eb3f1efe">GB/T 32915—2016、GB/T 37092—2018 和 GM/Z 4001 界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-熵-entropy"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-熵-entropy"></a><a class="header" href="#term-熵-entropy">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>熵</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>entropy</dfn></b></p>
+<p id="_0fa3ae55-e293-052c-6148-edb94b5845da">对一个封闭系统的无序性、随机性或变化性等状态的度量。</p><p id="_abdf6c0c-cd38-b0e1-53b4-8723c93fbc87">注：随机变量 X 的熵是对通过观测 X 所获得信息量的一个数学度量。</p>
+
+
+
+
+<div id="term-熵源-entropy-source"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-熵源-entropy-source"></a><a class="header" href="#term-熵源-entropy-source">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>熵源</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>entropy source</dfn></b></p>
+<p id="_7ae02b5a-1605-f781-431c-1a6c8fe2fe2e">产生输出的部件、设备或事件。当该输出以某种方法捕获和处理时，产生包含熵的比特串。</p>
+
+
+<div id="term-已知答案测试-known-answer-test"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-已知答案测试-known-answer-test"></a><a class="header" href="#term-已知答案测试-known-answer-test">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>已知答案测试-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>known-answer test</dfn></b></p>
+<p id="_f171b886-ba48-2e9f-4e2d-e529457703ac">一种测试确定性机制的方法，即通过该机制处理给定的输入，然后将所得到的输出与已知值进行比较。</p>
+
+
+<div id="term-熵池-entropy-pool"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-熵池-entropy-pool"></a><a class="header" href="#term-熵池-entropy-pool">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>熵池</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>entropy pool</dfn></b></p>
+<p id="_3703c172-d820-65eb-207f-07beae65090b">临时保存熵的存储区域。</p>
+
+
+<div id="term-最小熵-min-entropy"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-最小熵-min-entropy"></a><a class="header" href="#term-最小熵-min-entropy">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>最小熵-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>min-entropy</dfn></b></p>
+<p id="_6ab666f4-fecb-68bb-7acf-167091d1fd9e">熵的下界，是对确定样本熵最坏情况的估值。</p><p id="_7c160c6f-8b85-ed58-0e7b-39f3876ea444">注：如果 k 为最大值，使得 P(X=x)≤2⁻ᵏ，那么比特串 X（或更准确地说，是形成此类随机比特串的相应的随机变量）的最小熵为 k。也就是说，X 至少包含 k 比特的熵或随机性。</p>
+
+
+
+
+<div id="term-随机数发生器-random-number-generator_RNG"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-随机数发生器-random-number-generator_RNG"></a><a class="header" href="#term-随机数发生器-random-number-generator_RNG">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>随机数发生器；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>random number generator;RNG</dfn></b></p>
+<p id="_beb00407-7018-0acd-0d1d-6572abd83558">产生随机二元序列的器件或程序。</p>
+
+
+<div id="term-种子-seed"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-种子-seed"></a><a class="header" href="#term-种子-seed">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>种子</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>seed</dfn></b></p>
+<p id="_28ea7ab7-2b79-457f-d01e-7ab73f03490d">用作随机数发生器的输入的比特串。</p>
+
+
+<div id="term-重播种函数-reseed-function"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-重播种函数-reseed-function"></a><a class="header" href="#term-重播种函数-reseed-function">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>重播种函数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>reseed function</dfn></b></p>
+<p id="_ddea29da-fd39-9d88-49ff-25d8b2cc6f6f">一种特定的内部状态转移函数，该函数在提供新种子值的情况下更新内部状态。</p>
+
+
+<div id="term-关键安全参数-critical-security-parameter"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-关键安全参数-critical-security-parameter"></a><a class="header" href="#term-关键安全参数-critical-security-parameter">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>关键安全参数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>critical security parameter</dfn></b></p>
+<p id="_63f09f38-3095-dbf5-8726-55d5b4fb2918">与安全相关的秘密信息，这些信息被泄露或被修改后会危及密码模块的安全性。</p><p id="_e035878a-9e16-a8dd-fa02-c597cf0623fb">注：关键安全参数可以是明文形式的也可以是经过加密的。</p>
+
+
+
+
+<div id="term-确定性随机数发生器-deterministic-random-number-generator_DRNG"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-确定性随机数发生器-deterministic-random-number-generator_DRNG"></a><a class="header" href="#term-确定性随机数发生器-deterministic-random-number-generator_DRNG">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>确定性随机数发生器；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>deterministic random number generator;DRNG</dfn></b></p>
+<p id="_db7e79ac-a2b0-af6e-7756-b75773e1ea6c">一种随机数发生器，通过将确定性算法应用于适当的随机初始值（称为“种子”）产生随机样式的比特序列。</p>
+
+
+<div id="term-熵率-entropy-rate"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-熵率-entropy-rate"></a><a class="header" href="#term-熵率-entropy-rate">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>熵率</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>entropy rate</dfn></b></p>
+<p id="_a82fdfcb-8592-2db4-93d0-c7ed0fbc9a98">平均每比特数据包含的熵的大小。</p>
+
+
+<div id="term-密码边界-cryptographic-boundary"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-密码边界-cryptographic-boundary"></a><a class="header" href="#term-密码边界-cryptographic-boundary">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密码边界</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>cryptographic boundary</dfn></b></p>
+<p id="_adaf5b6b-48f0-c0e7-33b6-57d78e94a864">明确定义的边线，该边线建立了密码模块的物理和/或逻辑边界，并包括了密码模块的所有硬件、软件和/或固件部件。</p>
+
+
+<div id="term-软件随机数发生器-software-based-RNG"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-软件随机数发生器-software-based-RNG"></a><a class="header" href="#term-软件随机数发生器-software-based-RNG">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>软件随机数发生器-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>software-based RNG</dfn></b></p>
+<p id="_65cac519-d77b-66c3-c0b3-d247feb161b2">软件密码模块（或混合密码模块的软件部件）中的随机数发生器部件，可以单独作为软件密码模块，也可以作为软件密码模块（或混合密码模块的软件部件）的一部分。</p>
+
+
+<div id="term-密码模块-cryptographic-module"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-密码模块-cryptographic-module"></a><a class="header" href="#term-密码模块-cryptographic-module">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密码模块</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>cryptographic module</dfn></b></p>
+<p id="_93001ba8-9eeb-6b7f-7ce7-759b9196a4b5">实现了安全功能的硬件、软件和/或固件的集合，并且被包含在密码边界内。</p><p id="_ee4d90c4-2ff9-a89f-d22f-a32efb139537">注：密码模块根据其组成，可分为硬件密码模块、固件密码模块、软件密码模块以及混合密码模块。</p>
+
+
+
+
+<div id="term-公开安全参数-public-security-parameter"><h2 class="TermNum" id="_5893a3cd-98a9-2c7f-f364-c28d5ed2292c"><a class="anchor" href="#term-公开安全参数-public-security-parameter"></a><a class="header" href="#term-公开安全参数-public-security-parameter">6.15</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>公开安全参数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>public security parameter</dfn></b></p>
+<p id="_5f86fca1-5d3a-f31d-3da3-32b6a5aeed8c">与安全性相关的公开信息，一旦被修改，会威胁到密码模块安全。注：例如，公钥、公钥证书、自签名证书、信任锚、与计数器和内部保持的日期和时间相关联的一次性口令。公开安全参数如果不能被修改或者修改后能够被密码模块发现，此时可以认为该公开安全参数是受保护的。</p>
+
+
+<div id="term-敏感安全参数-sensitive-security-parameter"><h2 class="TermNum" id="_ac022e5d-2e20-dc09-cf0a-86d533e58d0a"><a class="anchor" href="#term-敏感安全参数-sensitive-security-parameter"></a><a class="header" href="#term-敏感安全参数-sensitive-security-parameter">6.16</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>敏感安全参数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>sensitive security parameter</dfn></b></p>
+<p id="_421d315a-8109-1617-2f8f-bc931872a6b0">包括关键安全参数和公开安全参数。</p>
+
+
+<div id="term-重播种计数器值-reseed-counter"><h2 class="TermNum" id="_9a1874b8-47fc-2e4e-49da-70a70765bbf1"><a class="anchor" href="#term-重播种计数器值-reseed-counter"></a><a class="header" href="#term-重播种计数器值-reseed-counter">6.17</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>重播种计数器值</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>reseed counter</dfn></b></p>
+<p id="_7dc54a52-da3d-67e9-b7b2-926ce5689722">一种内部状态计数器变量，表明自初始化或重播种期间获得新的熵输入以来，请求随机数生成的次数。</p>
+
+
+<div id="term-上次重播种时间值-time-value-of-last-reseed"><h2 class="TermNum" id="_0843bdfb-4167-92da-19d2-1d10368c734c"><a class="anchor" href="#term-上次重播种时间值-time-value-of-last-reseed"></a><a class="header" href="#term-上次重播种时间值-time-value-of-last-reseed">6.18</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>上次重播种时间值</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>time value of last reseed</dfn></b></p>
+<p id="_0befe058-01c9-a35a-c27c-58b7fb7a4005">软件随机数发生器上一次重播种的时间值，单位为秒。</p>
+
+
+<div id="term-重播种计数器阈值-reseed-counter-threshold"><h2 class="TermNum" id="_d5a87912-7a98-1f15-1e4c-ef2ced352415"><a class="anchor" href="#term-重播种计数器阈值-reseed-counter-threshold"></a><a class="header" href="#term-重播种计数器阈值-reseed-counter-threshold">6.19</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>重播种计数器阈值</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>reseed counter threshold</dfn></b></p>
+<p id="_d2cdc960-7174-3a36-cba8-a98b9f41916d">在软件随机数发生器重播种前，能够产生随机数的最大请求次数。</p>
+
+
+<div id="term-重播种时间阈值-reseed-time-threshold"><h2 class="TermNum" id="_7a6c85ca-2138-5339-e211-cf5631d110e2"><a class="anchor" href="#term-重播种时间阈值-reseed-time-threshold"></a><a class="header" href="#term-重播种时间阈值-reseed-time-threshold">6.20</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>重播种时间阈值</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>reseed time threshold</dfn></b></p>
+<p id="_30641e4e-cb19-dd29-5411-0bdcfea0612c">距离软件随机数发生器上一次重播种的最大时间间隔，单位为秒。</p>
+
+</div><div id="_a385f2cd-bfd6-4513-cde4-157b46518012"><h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566"><a class="anchor" href="#_a385f2cd-bfd6-4513-cde4-157b46518012"></a><a class="header" href="#_a385f2cd-bfd6-4513-cde4-157b46518012">7　缩略语</a></h1><p id="_1826ab40-8d89-fe71-5c9b-eeed30ee270d">下列缩略语适用于本文件。</p><p id="_902370eb-ddd1-40b6-a947-9c7ec4edd1b2">CPU:中央处理器(Central Processing Unit)</p><p id="_31601856-0336-4241-c15d-8c4bc159aab6">RNG:随机数发生器(Random Number Generator)</p><p id="_53e811ea-626c-1af3-1081-8f24e7e3dd19">SRNG:软件随机数发生器(Software-based RNG)</p><p id="_b7d863fc-e9e8-2e4e-0dae-dadbc088ae15">DRNG:确定性随机数发生器(Deterministic Random Number Generator)</p><p id="_42418002-5ba5-81e2-a9e7-069e6fc9d089">IV:初始向量(Initial Vector)</p></div><div id="_e1e9a6b1-0064-8b0b-09aa-c6ef6e83b89e"><h1 id="_432e310c-2745-f2f8-3e96-8807a0ccc87d"><a class="anchor" href="#_e1e9a6b1-0064-8b0b-09aa-c6ef6e83b89e"></a><a class="header" href="#_e1e9a6b1-0064-8b0b-09aa-c6ef6e83b89e">8　软件随机数发生器设计</a></h1><div id="_1684dcb9-bd8d-17fb-ca35-9e5685b26c48"><h2 id="_c86e9c21-93ce-b2eb-d62b-99dffa15809e"><a class="anchor" href="#_1684dcb9-bd8d-17fb-ca35-9e5685b26c48"></a><a class="header" href="#_1684dcb9-bd8d-17fb-ca35-9e5685b26c48">8.1　基本模型</a></h2>
+
+<p id="_3bbd3e72-71da-8938-1061-08dbb7d22f48">本文件给出的软件随机数发生器基本模型见图 1，主要包含系统熵源、熵估计、熵池、DRNG 和健康测试等部分。其中，DRNG 主要由内部状态、初始化函数、重播种函数、输出函数、自测试等基本部件组成。</p>
+
+<p id="_6b8198d8-cf1a-2f06-659f-49a60a7581b7">[FIGURE] 图 1 软件随机数发生器的基本模型</p>
+
+<p id="_3bb6ab14-72fd-4154-ea44-6adda54def21">软件随机数发生器收集系统熵源的随机性作为其随机性的来源（随机性的来源也可以来自系统或硬件随机数发生器）。系统熵源的数据进入熵池进行熵积累，等待收集足够的熵源数据，在对熵池中的数据经扩展函数压缩后，与系统或硬件随机数发生器的输出数据（可选）经数据拼接后一同作为 DRNG 的输入产生种子。DRNG 经过初始化，开始内部状态的迭代以及必要的重播种操作，以产生所需数量的随机数。除熵输入外，DRNG 输入还包括 nonce（必选）、个性化字符串（可选）和额外输入（可选）。</p>
+
+<p id="_fe0b14f9-01ec-5254-0d21-978049c35bcb">为保证软件随机数发生器的安全性，需要对熵源的熵进行熵估计，以及对熵源的状态进行必要的健康测试。对于一个关键安全参数，其收集的最小熵值应符合 GB/T 37092—2018 的要求，本文件以 256 比特的最小熵值为基准来给出软件随机数发生器的参数信息。</p>
+</div><div id="_5ed8c3f0-875d-a67f-b326-e93825f19e7d"><h2 id="_f797d4c2-07b3-f573-353e-152f23b43696"><a class="anchor" href="#_5ed8c3f0-875d-a67f-b326-e93825f19e7d"></a><a class="header" href="#_5ed8c3f0-875d-a67f-b326-e93825f19e7d">8.2　熵源</a></h2>
+
+<p id="_87a56110-7044-6405-fbd1-c1502b1e42ae">熵源是软件随机数发生器随机性的来源。由于软件密码模块运行在通用操作系统上，因此其随机性的来源也一般依赖操作系统提供，包括系统时间、特定的系统中断事件、磁盘状态、人机交互输入事件（如按键、鼠标移动等动作）等。为了保障软件随机数发生器的可靠性，建议随机性来源不少于 3 种。A.2 以操作系统中的中断事件为例，给出如何从中断事件中提取随机性。</p>
+
+<p id="_9262d78f-67ac-8169-7816-17490cf57fa6">此外，在特定的软硬件平台上，熵源也可以是平台已有的随机数发生器，包括硬件随机数发生器和系统随机数发生器（见图 1），如基于 CPU 抖动的随机数发生器、CPU 内置的硬件随机数发生器、外部硬件随机数发生器部件等。软件随机数发生器也可以用这些特定软硬件平台上的熵源作为熵输入来增大随机性，但仍然需要保证在没有这些熵源时，输入的熵仍然是充足的。不同的是，为了考虑效率和安全性，图 1 中的系统熵源的输出数据需要在熵池中累积并经过扩展函数输出后再作为 DRNG 的熵输入。</p>
+</div><div id="_179a2063-d973-98f3-dd10-76b5df036b99"><h2 id="_ae3fbfd6-37a8-9f5e-76b3-631c5bee50e8"><a class="anchor" href="#_179a2063-d973-98f3-dd10-76b5df036b99"></a><a class="header" href="#_179a2063-d973-98f3-dd10-76b5df036b99">8.3　熵池</a></h2>
+
+<p id="_e0aecef8-68dc-5880-98b1-3b1189530e80">熵池作为软件随机数发生器中保证熵采集的重要部件，在空闲时，RNG 可以把熵源输出收集起来；当需要时，可以及时从熵池中读取所需的数据，从而减少产生随机数的延迟。此外，为增加熵源数据混淆、节省熵池空间，熵池内可采用迭代压缩函数来增加熵率，如通过循环移位寄存器实现。如果熵池太小会导致累积的熵不足，如果熵池太大则浪费内存空间。出于以上考虑，熵池大小应大于或等于 512 字节，但不宜超过 4 096 字节。A.3 给出了一种基于循环移位寄存器的熵池结构示例。</p>
+
+<p id="_92b0fa7a-c561-cfb9-4713-59ecff77196e">在收到 DRNG 初始化或重播种请求时，在熵池中的熵值大于 256 比特后（根据 5.4 的熵估计结果），所有熵池中的数据进行压缩后与图 1 中的系统 RNG（可选）或硬件 RNG（可选）的输出数据经数据拼接后一同作为 DRNG 的输入。同时，扩展函数压缩后的结果也反馈回熵池中，以保证后向安全性。为保证熵池中的熵能够最大限度的保持，可使用密钥扩展函数作为压缩算法，仅使用密码杂凑算法无法保证压缩结果是满熵（full-entropy）的。一种基于 SM3 密码杂凑算法的密钥扩展函数（SM3_df）按附录 B，输出长度可设置为 440 比特。有关 SM3 密码杂凑算法的计算方法按 GB/T 32905。</p>
+</div><div id="_96fbf1bf-c81d-3374-3c5d-af2b0459d91b"><h2 id="_f5457073-61d5-e71c-00c6-1ab23ecd577f"><a class="anchor" href="#_96fbf1bf-c81d-3374-3c5d-af2b0459d91b"></a><a class="header" href="#_96fbf1bf-c81d-3374-3c5d-af2b0459d91b">8.4　熵估计</a></h2>
+
+<p id="_b9165c8e-2e07-c4e0-cb38-41fef67fcfb6">熵估计是保证随机数发生器安全性的关键。系统熵源一般属于非物理熵源，因此难以建立一个可靠的数学模型对熵源的随机行为进行刻画，也难以进一步通过理论建模的方法对熵源的熵进行估计。本文件给出了一种离线统计熵估计的方法，对系统熵源的最小熵进行估计（见附录 C），其中包含了一种较为通用的基于马尔可夫预测器的熵估计器，更多的熵估计器可以参考文献[2][5]。此外，对使用外部随机数发生器作为熵输入的情况（如系统 RNG 或硬件 RNG），统计熵估计也适用于对这些随机数发生器输出的熵估计。</p>
+</div><div id="_6b6112ab-5ce0-d246-0266-70cda3c63e79"><h2 id="_0eba0744-b7f5-1326-a037-049c5c9ce866"><a class="anchor" href="#_6b6112ab-5ce0-d246-0266-70cda3c63e79"></a><a class="header" href="#_6b6112ab-5ce0-d246-0266-70cda3c63e79">8.5　健康测试</a></h2>
+
+<p id="_42a75b08-3be5-46ac-7509-43fc923cb460">健康测试用于监测熵源的状态，以保证随机数发生器运行时的安全。健康测试包括上电健康测试、连续健康测试和按需健康测试三种。</p>
+
+<p id="_70e86237-ddaf-ae1d-86e8-f8ee2f0f19c7">a) 上电健康测试：</p>
+
+<div class="ul_wrap"><ul id="_cc5193fa-7aa5-624e-0fe9-035c60fd403e"><li id="_9132ecb1-0374-528d-00e2-0598d0561b33"><p id="_6693bd99-dbe2-c509-6d75-d2ae99fe3430">在软件随机数发生器或其所在的密码模块上电或重启，以及首次使用熵源之前执行；</p>
+</li>
+<li id="_3a6e9a01-9932-ddee-8a0b-1d2f6c9cb37f"><p id="_bec5e63c-4785-8c4d-bab2-332dc17a05b1">上电健康测试可以确保熵源在正常运行条件下使用前可以按预期工作，并且自上次上电健康测试以来没有发生任何故障；</p>
+</li>
+<li id="_8b71a3e1-6d77-2bde-5990-ae75db3973b3"><p id="_94cfda9c-efcc-374b-d26b-946e3c6f59e0">上电健康测试需要对至少 1 024 个连续样本执行连续健康测试；</p>
+</li>
+<li id="_dcea00b9-4b83-423b-cbc3-78feabadc947"><p id="_4fd78da2-ab18-20c3-f58d-c3a129862a50">在上电健康测试期间，熵源的输出不能用于其他操作；</p>
+</li>
+<li id="_0c975b11-9b60-37d4-2b8e-828634df4eac"><p id="_bca76c83-1e49-3e7f-c7fd-3c869ff0dd6c">在测试完成后且没有发现任何故障或错误，那么可以考虑使用测试期间的熵源的输出。</p>
+</li>
+</ul></div>
+
+<p id="_d472e691-af18-a3ec-04f7-8202898141e2">b) 连续健康测试：</p>
+
+<div class="ul_wrap"><ul id="_2a1ba552-3318-fb7e-da78-038b8b69504e"><li id="_7ed9fcaf-5d6d-4168-571e-16f697b510f5"><p id="_854caabb-7f9a-a95e-31f2-0067e66e7945">连续健康测试关注熵源的行为，在熵源工作时，持续地检测从熵源得到的所有数字化的样本，目的是当熵源输出时能够及时发现熵源潜在的多种故障，执行该测试时无需禁止熵源的输出；</p>
+</li>
+<li id="_27a08d57-06e0-bc3a-2ca1-70ecb8caf6a7"><p id="_b6bb91cd-5f93-ce8c-d772-8bd718699592">在熵源正常运行时，该测试的误警率应非常低，在许多系统中，一个合理的误警率策略可以保证即便在很长的使用时间内也几乎不会发生故障报警；</p>
+</li>
+<li id="_9ecfa158-36a4-09d1-78bd-182e31cce423"><p id="_90865a6c-6a36-23c0-fb47-37d59e07fc7a">连续健康测试会受到资源限制，这个限制将影响检测到熵源故障的能力，因此，连续健康测试通常被设计成检测严重故障。</p>
+</li>
+</ul></div>
+
+<p id="_04c6ce4f-05d0-436c-a86e-ffc3b99cbd18">c) 按需健康测试：</p>
+
+<div class="ul_wrap"><ul id="_282f9136-4b45-1d1e-67d0-a71d2fe2a2a6"><li id="_9ac2e055-b27f-1a64-6864-6cf4923bab09"><p id="_c4a3c31d-b967-031d-4688-c0672833580e">可以在任何时候被执行；</p>
+</li>
+<li id="_5ade36d7-ab7b-1cc1-705c-d564b90cbc6f"><p id="_6c56b2c5-63e6-8a23-4288-98a4f88b7540">在按需健康测试的过程中，从熵源收集的数据在测试完成前不应使用，可以随时丢弃，也可以在测试完成后且未发生任何错误的情况下使用。</p>
+</li>
+</ul></div>
+
+<p id="_6921f1d9-d37a-8241-aa15-3d9eb0f8f203">上述三种健康测试方法中，上电健康测试和连续健康测试是应做的。附录 D 给出了连续健康测试方法，包含 2 个测试算法:重复计数测试和自适应比例测试。除了附录 D 中的两种算法外，设计者也可以遵循如下两个要求，根据具体设计提出其他的连续健康测试方法。</p>
+
+<p id="_25d0c32b-8c22-5ee1-a25e-226b61c626dc">a) 如果一个样本在熵源采样序列中连续出现超过 ⌈100/H⌉ 次（H 为通过附录 C 估计的样本最小熵），那么连续健康测试方法应至少以 99% 的概率检测到该值；</p>
+
+<p id="_ca8f3e79-d15e-9489-48e6-cfba381a3a4a">b) 令 P=2⁻ᴴ，如果熵源的行为发生了变化，使得观察到特定样本值的概率至少增加到 P*=2⁻ᴴ/2，那么当检查来自该熵源的 5 万个连续样本时，连续健康测试方法应至少以 50% 的概率检测到这种变化。</p>
+</div><div id="_13edf1d1-fc28-5084-4ece-fcf5f3eddb7e"><h2 id="_227f2925-6afc-7630-2284-ee818dd4d53c"><a class="anchor" href="#_13edf1d1-fc28-5084-4ece-fcf5f3eddb7e"></a><a class="header" href="#_13edf1d1-fc28-5084-4ece-fcf5f3eddb7e">8.6　DRNG</a></h2>
+
+<div id="_9f12a26f-61cc-a887-cec5-97bbe727cf72"><h3><a class="anchor" href="#_9f12a26f-61cc-a887-cec5-97bbe727cf72"></a><a class="header" href="#_9f12a26f-61cc-a887-cec5-97bbe727cf72">8.6.1　概述</a></h3>
+
+<p id="_554cd7d1-3bc0-5b89-a11c-3a249d3a3735">本文件给出的 DRNG 架构见图 1，对外接口包括初始化函数、重播种函数、输出函数。DRNG 还在内部维持了内部状态，同时利用自测试模块对自身进行测试，确保 DRNG 在运行过程中能够及时检测出故障。本文件给出了两种 DRNG 的设计实例，包括基于 SM3 算法（见 GB/T 32905）的 DRNG 和基于 SM4 算法（见 GB/T 32907）的 DRNG，分别见附录 B 和附录 E。根据使用的密码算法不同，其内部状态组成、函数计算过程以及参数要求等不同，下面给出了 DRNG 中的内部状态以及相关函数的总体设计说明，关于具体参数要求、赋值要求等按附录 B 和附录 E。</p>
+</div>
+
+<div id="_c3c7737f-4e80-063e-1fbf-2910256f15b1"><h3><a class="anchor" href="#_c3c7737f-4e80-063e-1fbf-2910256f15b1"></a><a class="header" href="#_c3c7737f-4e80-063e-1fbf-2910256f15b1">8.6.2　内部状态</a></h3>
+
+<p id="_13d729e8-b8bc-6e67-1aa8-81ea6ec0d1ac">DRNG 的内部状态可视为软件随机数发生器的内部（临时）存储，由 DRNG 所使用或执行的所有参数、变量以及其他存储的值组成。DRNG 的内部状态包括：</p>
+
+<p id="_007d08a7-3598-bca6-111e-331b02834d38">a) 敏感状态信息：DRNG 的熵输入数据直接决定了 DRNG 的敏感状态信息的初始值，DRNG 根据敏感状态信息借助伪随机数生成算法直接产生随机数，并在每次生成随机数时按照一定规则不断迭代更新敏感状态信息，由于敏感内部状态直接决定了当前以及下一次重播种之前的所有随机数，它应看作 GB/T 37092—2018 中的关键安全参数受到保护，不能被非授权地访问、使用、泄露、修改和替换；</p>
+
+<p id="_1fc91feb-7407-cf5b-0143-0b3701d81123">b) 管理状态信息：即与 DRNG 运行相关的管理状态信息，包括重播种计数器值、上次重播种时间值，管理状态信息应看作 GB/T 37092—2018 中的公开安全参数受到保护，不能被非授权地修改和替换；</p>
+
+<p id="_9b1b8655-a785-eb30-3ca7-3dec8c73b747">c) 常量值：重播种计数器阈值和重播种时间阈值，该常量值与安全等级有关，不同安全等级的 SRNG，重播种计数器阈值和重播种时间阈值有所不同（见 6.2 和 6.3）。</p>
+</div>
+
+<div id="_b21d8ead-9938-861d-06eb-cba10c6e9f6f"><h3><a class="anchor" href="#_b21d8ead-9938-861d-06eb-cba10c6e9f6f"></a><a class="header" href="#_b21d8ead-9938-861d-06eb-cba10c6e9f6f">8.6.3　初始化函数</a></h3>
+
+<p id="_c911e077-236b-3ca4-2532-32a6f6e05ff8">初始化函数利用熵源数据、nonce 和个性化字符串对初始状态进行赋值。nonce 可以提供除熵源数据之外的额外安全保障，在软件 RNG 的熵源存在故障时提供额外的安全防护，降低 DRNG 在多次实例化过程中可能存在的风险。例如，一个存在故障的系统每次开机后在熵池中总是累积相同的熵源数据，此时如果不使用 nonce 值，那么每次初始化后将会产生相同的随机数，nonce 的使用可以在一定程度上缓解这一问题。个性化字符串的使用，可以降低不同平台上同一个软件 RNG 机制产生随机数过程中的安全风险。例如，存在故障的多个系统可能在熵池中累积了相同的熵源数据，如果没有使用个性化字符串，它们将会产生相同的随机数。</p>
+
+<p id="_38130b07-27e7-ea69-6413-384ce941739d">DRNG 自身的安全性应不依赖于 nonce 和个性化字符串的保密性。对 nonce 和个性化字符串的设计建议如下。</p>
+
+<p id="_70d456f5-dc17-487b-d9cd-61bb8dbb02d9">a) nonce（必选输入）：</p>
+
+<div class="ul_wrap"><ul id="_4332ad7b-c16f-936c-072e-b6f1979420f3"><li id="_a17dae60-36d6-b0a2-4e9a-adcc26bc5f1d"><p id="_32171b37-8b23-1d1e-3f25-199dd0c68eed">nonce 应至少具有 128 比特熵，或者预期重复概率不大于 2⁻¹²⁸；</p>
+</li>
+<li id="_17f9ff42-3caa-0d8d-d918-0573ab78742e"><p id="_b077b02e-d6db-74b6-6519-38c005249fd7">nonce 可以是随机值、时间戳、单调递增的计数器值或者它们的组合。</p>
+</li>
+</ul></div>
+
+<p id="_56493fe5-cc5e-bd1e-a5c1-46b18eef7c08">b) 个性化字符串（可选输入）：</p>
+
+<div class="ul_wrap"><ul id="_178ad546-ea88-dc78-e530-2b06edae9094"><li id="_4d9372e3-c6e1-6c28-79b1-511d1df3fd02"><p id="_006b2d0e-2421-0fa2-aab4-2622a85654db">如果使用个性化字符串，则个性化字符串与熵源数据以及 nonce 一起生成 DRNG 的初始种子；</p>
+</li>
+<li id="_c4651925-7585-5873-deba-0b6bb0df3bfd"><p id="_42f2740d-94bf-8fe8-e774-3c051f24b480">对于相同 DRNG 机制在不同平台的各个实例，个性化字符串需要具有唯一性；</p>
+</li>
+<li id="_2c76b0a2-672a-19a0-f174-7cb9d6dd5f7e"><p id="_b7848f6b-480f-8314-5d01-3dc69b9c4fcb">个性化字符串可包含的内容包括但不限于：设备序列号、公钥信息、用户标识、时间戳、网络地址、应用程序标识符、协议版本标识符。</p>
+</li>
+</ul></div>
+</div>
+
+<div id="_2550b7dd-6904-fde8-42f7-2ae2d252aa6c"><h3><a class="anchor" href="#_2550b7dd-6904-fde8-42f7-2ae2d252aa6c"></a><a class="header" href="#_2550b7dd-6904-fde8-42f7-2ae2d252aa6c">8.6.4　重播种函数</a></h3>
+
+<p id="_64798ad0-3642-e2d2-affc-2781a82498b0">重播种函数利用熵源数据、额外输入（可选）对内部状态进行更新。</p>
+
+<p id="_448571f9-43c2-cba4-5eef-22c5e101e518">额外输入可以是秘密的，也可以是公开的，但 DRNG 自身的安全性应不依赖于额外输入的保密性。额外输入可以为 DRNG 提供更多熵，如果额外输入是非公开的并且有充足的熵，可以为 DRNG 提供更多的安全保证。</p>
+
+<p id="_c2952d7d-69b3-0ffd-3bd4-afbc1c237b4b">除了可以在调用重播种函数时注入额外输入外，也可以在每次调用输出函数时注入额外输入。</p>
+</div>
+
+<div id="_fcdc7ec7-f743-f37f-ad87-2d7ea8e4f678"><h3><a class="anchor" href="#_fcdc7ec7-f743-f37f-ad87-2d7ea8e4f678"></a><a class="header" href="#_fcdc7ec7-f743-f37f-ad87-2d7ea8e4f678">8.6.5　输出函数</a></h3>
+
+<p id="_50e107d3-1609-2d84-d601-af7ad86d9662">输出函数利用 DRNG 的内部状态和额外输入（可选）通过特定的密码计算产生随机数据，同时更新 DRNG 的内部状态。可选的额外输入的要求与重播种函数中的额外输入要求一致。</p>
+
+<p id="_2fbcfbe4-20f7-0503-fdf7-e66b74b3c152">本文件建议输出函数每次调用只能输出一组随机数据，其中基于 SM3 算法的 DRNG 输出一组随机数据的长度为 256 比特，基于 SM4 算法的 DRNG 输出一组随机数据的长度为 128 比特。</p>
+</div>
+
+<div id="_e608606d-8b4f-4e6d-86bb-e5b8ecaafdd5"><h3><a class="anchor" href="#_e608606d-8b4f-4e6d-86bb-e5b8ecaafdd5"></a><a class="header" href="#_e608606d-8b4f-4e6d-86bb-e5b8ecaafdd5">8.6.6　DRNG 自测试</a></h3>
+
+<p id="_dc8159fb-c652-d4c1-e441-45fd466d9b58">类似于 GB/T 37092—2018 中密码模块的自测试，DRNG 也需要执行自测试以确保设计的 DRNG 能够持续按照所设计和实现的方式正确运行。</p>
+
+<p id="_48de5290-1c0c-a601-2d58-1acb6f12989e">本文件给出的 DRNG 采用已知答案测试，即 DRNG 实例利用已知的输入调用初始化函数、重播种函数和输出函数，并确认输出与预期答案是否一致，如果一致，则通过自测试；否则 DRNG 需要进入错误状态，并返回错误指示信号。</p>
+
+<p id="_abdf2fd6-fcd1-ac2e-1495-39294e18c0e3">对 DRNG 的自测试可以作为其所在软件密码模块自测试的一部分，也可以单独执行。但无论以何种形式进行，对 DRNG 的自测试需要满足与所在软件密码模块的安全等级相对应的自测试要求（按 GB/T 37092—2018 中 7.10）。在执行自测试时，应禁止从 DRNG 边界内输出数据；在 DRNG 正常运行期间，已知答案测试的结果不能作为随机数据输出。</p>
+</div>
+</div></div><div id="_adf9689c-c6d9-58ae-63c5-792ab0701629"><h1 id="_5c57e3f5-cdc3-bf1d-6447-ebcc87d2039d"><a class="anchor" href="#_adf9689c-c6d9-58ae-63c5-792ab0701629"></a><a class="header" href="#_adf9689c-c6d9-58ae-63c5-792ab0701629">9　安全分级方法</a></h1><div id="_595c67cd-1efb-0f39-6276-4add048fb536"><h2 id="_0ab9b96a-bc5a-da65-069e-52b47648af28"><a class="anchor" href="#_595c67cd-1efb-0f39-6276-4add048fb536"></a><a class="header" href="#_595c67cd-1efb-0f39-6276-4add048fb536">9.1　概述</a></h2>
+
+<p id="_4200cd00-b19f-32e1-3afa-fd010f982511">由于不同级别的密码模块的安全防护要求不相同，本文件针对 DRNG 重播种机制，从种子的使用时长和使用次数两方面考虑，对满足 GB/T 37092—2018 安全等级一级和安全等级二级密码模块中的软件随机数发生器给出分级方法。</p>
+</div><div id="_cd433916-b387-8567-6de2-b77fc65a142b"><h2 id="_b8899c57-475d-7a39-4399-cea814807246"><a class="anchor" href="#_cd433916-b387-8567-6de2-b77fc65a142b"></a><a class="header" href="#_cd433916-b387-8567-6de2-b77fc65a142b">9.2　GB/T 37092 安全等级一级</a></h2>
+
+<p id="_23187f05-5fcd-b769-83fb-9e4ad592b1c4">在 GB/T 37092—2018 安全等级一级的密码模块中，对于 DRNG 每一组新输入的熵（通过初始化或种子更新获得），当以下任意条件满足时，需要对 DRNG 执行重播种操作：</p>
+
+<p id="_51fc4b29-4f64-088a-3b43-8769f6828267">a) 距离上一次 DRNG 重播种时间超过 600 s（即，重播种时间阈值为 600 s）；</p>
+
+<p id="_83d295b7-f197-78e6-2471-6294ff3bbb89">b) 输出函数已被调用 2²⁰ 次（即，重播种计数器阈值为 2²⁰）。</p>
+</div><div id="_f4eb9f9f-9983-8b26-5d98-b4871b849826"><h2 id="_5fa5299e-6521-5cee-e224-ca71a3535193"><a class="anchor" href="#_f4eb9f9f-9983-8b26-5d98-b4871b849826"></a><a class="header" href="#_f4eb9f9f-9983-8b26-5d98-b4871b849826">9.3　GB/T 37092 安全等级二级</a></h2>
+
+<p id="_faa21648-f753-ea18-ca6e-26d0adf0f1d7">在 GB/T 37092—2018 安全等级二级的密码模块中，对于 DRNG 每一组新输入的熵（通过初始化或种子更新获得），当以下任意条件满足时，需要对 DRNG 执行重播种操作：</p>
+
+<p id="_02d5f675-4eda-112b-4d47-87a3be8eb883">a) 距离上一次 DRNG 重播种时间超过了 60 s（即，重播种时间阈值为 60 s）；</p>
+
+<p id="_8d8a7395-1f0b-b53e-94a3-78aed4c89296">b) 输出函数已被调用 2¹⁰ 次（即，重播种计数器阈值为 2¹⁰）。</p>
+</div></div><div id="_1f01738d-2918-2fea-c8e9-3190b4731967"><h1 id="_a8e23153-0785-a671-a114-4e51b799f6b4"><a class="anchor" href="#_1f01738d-2918-2fea-c8e9-3190b4731967"></a><a class="header" href="#_1f01738d-2918-2fea-c8e9-3190b4731967">10　实现</a></h1><div id="_fa498aaa-0519-9ee9-b430-f2ed14dfa5a8"><h2 id="_c02975c8-7f8a-5741-ffbe-e5bdd350c8c1"><a class="anchor" href="#_fa498aaa-0519-9ee9-b430-f2ed14dfa5a8"></a><a class="header" href="#_fa498aaa-0519-9ee9-b430-f2ed14dfa5a8">10.1　通用</a></h2>
+
+<p id="_4cc898ea-7d1e-744d-8c67-ee0423b482fa">软件随机数发生器既可以是单独的软件密码模块，也可以作为软件密码模块（或混合密码模块的软件部件）的一部分，在实现时应符合 GB/T 37092—2018 的所有适用指标。</p>
+</div><div id="_225f60d4-9ffa-8c9f-dd3d-c92de6f37e5a"><h2 id="_dd361aac-13f0-dcd8-fa8d-edd23f24db36"><a class="anchor" href="#_225f60d4-9ffa-8c9f-dd3d-c92de6f37e5a"></a><a class="header" href="#_225f60d4-9ffa-8c9f-dd3d-c92de6f37e5a">10.2　关键安全参数定义</a></h2>
+
+<p id="_6d8a5aa9-fb34-586e-19d2-91b060265164">软件随机数发生器相关部件的关键安全参数见表 1，包括熵源、熵池和 DRNG 所涉及的关键安全参数。</p>
+
+<table id="_397ac5f2-541a-54c6-4852-dc5e9d1df81c" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 1　软件随机数发生器的关键安全参数</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">软件随机数发生器部件</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">关键安全参数</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">熵源</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">熵源产生的熵</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">熵池</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">循环移位寄存器的状态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">DRNG</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">内部状态中的敏感状态信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">DRNG</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">熵输入</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">DRNG</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">输出的随机数</td></tr></tbody></table>
+</div><div id="_c9335eba-aebb-e817-390b-eb79f4595078"><h2 id="_ea16d8ce-82d6-9786-abbf-9915face24c6"><a class="anchor" href="#_c9335eba-aebb-e817-390b-eb79f4595078"></a><a class="header" href="#_c9335eba-aebb-e817-390b-eb79f4595078">10.3　熵源独占性</a></h2>
+
+<p id="_10b26abd-1569-6711-4569-b000af20ec5a">熵源同一时刻只能被一个软件随机数发生器独占访问，以保证软件随机数发生器独占过程中所读取的熵源数据无法被其他实体（例如，同一运行环境下的其他进程）获取，可以通过如下机制来保证熵源独占性：</p>
+
+<p id="_9ec74b8d-3792-ca93-0577-f1cdccc8698b">——软件随机数发生器本身的机制，例如，熵源本身是软件随机数发生器的一部分，软件随机数发生器自身的机制保证熵源访问的独占性；</p>
+
+<p id="_a55b0b4d-b1fc-2d64-3d26-f8bc673f1a87">——熵源本身的机制，例如，熵源同一时刻只能为一个实例提供熵，当熵源被占用时，将拒绝其他实体的访问；</p>
+
+<p id="_aa33f332-cee9-bf3f-ffbd-1fa44a5e1d30">——运行环境的安全机制，例如，操作系统通过互斥锁的机制，保证只有一个实体可以访问该熵源。</p>
+</div></div><div id="_cb4acfae-75b4-9516-8241-279ba745e093"><h1 id="_90c78e7a-275e-f386-2021-21df3d8ccbea"><a class="anchor" href="#_cb4acfae-75b4-9516-8241-279ba745e093"></a><a class="header" href="#_cb4acfae-75b4-9516-8241-279ba745e093">11　附录A（资料性） 熵源和熵池结构示例</a></h1><div id="_8479c6bc-cad4-98a2-d1f5-0d3757399315"><h2 id="_9f9a1e35-cf7c-9512-ae2c-e6d11f9f82aa"><a class="anchor" href="#_8479c6bc-cad4-98a2-d1f5-0d3757399315"></a><a class="header" href="#_8479c6bc-cad4-98a2-d1f5-0d3757399315">11.1　A.1 概述</a></h2>
+
+<p id="_09fab83c-6757-656a-6953-6c95924c7454">本附录给出了一种基于操作系统中断事件的熵源示例，以及一种基于循环移位寄存器实现熵池更新的方案，供软件随机数发生器的设计者作为参考。</p>
+</div><div id="_0e6a2be0-80f2-93ba-b9cd-1da08423c05b"><h2 id="_8b013ae3-adc5-6934-f6ac-4feb562e047a"><a class="anchor" href="#_0e6a2be0-80f2-93ba-b9cd-1da08423c05b"></a><a class="header" href="#_0e6a2be0-80f2-93ba-b9cd-1da08423c05b">11.2　A.2 熵源示例</a></h2>
+
+<p id="_7e17173c-d1d1-bfb7-10ec-997afd4b4f7f">这里选择中断事件发生的时间作为熵源，可以采用如下两种模式对中断事件发生时间的随机性进行数字化。</p>
+
+<p id="_aef41195-30cf-8e2a-04a4-9d603be9bd9b">——获取中断事件发生时的系统时间作为熵源数据：任何一个中断事件的发生都会促使操作系统生成两个字符串，其中第一个字符串表示事件发生的时间（自从系统启动以来所经过的毫秒数），第二个字符串表示所发生事件的类型，可以将第一个字符串或同时将这两个字符串输入熵池作为随机数据，在计算中断事件熵值时，只考虑中断事件的发生时间，不关注事件的类型。</p>
+
+<p id="_469d475d-7d91-2e62-9a41-d2aa131470a7">——通过 CPU 获取中断事件发生时的高精度时间值作为熵源数据：现代 CPU 一般会有高精度计时部件，该部件以 64 位无符号整型数的格式，记录了自 CPU 上电以来所经过的时钟周期数。由于目前的 CPU 主频都非常高，因此这个部件可以达到纳秒级的计时精度，根据熵提取的方式不同，有时可能仅处理高精度时间值的最低有效位而丢弃最高有效位，因为最低有效位是快速变化的位。</p>
+</div><div id="_5120614d-ccb9-0f92-ba47-2d1d9567a016"><h2 id="_18eaedf2-4452-5c00-0586-6f6daaa420bd"><a class="anchor" href="#_5120614d-ccb9-0f92-ba47-2d1d9567a016"></a><a class="header" href="#_5120614d-ccb9-0f92-ba47-2d1d9567a016">11.3　A.3 熵池示例</a></h2>
+
+<p id="_da3f6103-460d-2a80-6c86-7e2e8a814d39">一种基于循环移位寄存器实现熵池更新的方案如下：</p>
+
+<p id="_86c58b91-ad8f-fe67-3598-c1ee70ded1e3">随机数发生器的熵池更新基于一个本原多项式，本原多项式的阶数为熵池的大小（以字为单位）。假设熵池大小为 128 个字（512 字节），其本原多项式为 128 阶，即 x¹²⁸+x¹⁰³+x⁷⁶+x⁵¹+x²⁵+x+1。熵池更新的过程可以看作使用循环移位寄存器来加密输入的熵源数据，熵池结构见图 A.1，其中，Pool 代表熵池，j 为熵池中当前位置的索引（本示例中 j 为 0～127）。假设 g 为被添加到熵池中的新的熵数据（大小为 1 个字），则对熵池的更新操作如下：</p>
+
+<figure id="_ae958033-053b-7f2d-357b-884d258a6817" class="sourcecode" spellcheck="false" translation="no"><pre>temp=g ⊕ Pool[j]<br />temp=temp ⊕ Pool[(j+1) mod 128]<br />temp=temp ⊕ Pool[(j+25) mod 128]<br />temp=temp ⊕ Pool[(j+51) mod 128]<br />temp=temp ⊕ Pool[(j+76) mod 128]<br />temp=temp ⊕ Pool[(j+103) mod 128]<br />temp=(temp&#x3e;&#x3e;3) ⊕ table[temp &#x26; 7]<br />Pool[j]=temp</pre><figcaption class="SourceTitle">图1</figcaption></figure>
+
+
+<p id="_a73a73de-d4e4-7d77-2cbe-632fb6159106">其中，table 为自定义的 8 个字的数组，示例如下：</p>
+
+<figure id="_fcf9aa35-d4f2-6f45-6473-45a1695367ce" class="sourcecode" spellcheck="false" translation="no"><pre>table[0]=0x0<br />table[1]=0x3b6e20c8<br />table[2]=0x76dc4190<br />table[3]=0x4db26158</pre><figcaption class="SourceTitle">图2</figcaption></figure>
+
+
+<figure id="_54c1c2fd-7744-eded-0967-b14188c041b4" class="sourcecode" spellcheck="false" translation="no"><pre>table[4]=0xedb88320<br />table[5]=0xd6d6a3e8<br />table[6]=0x9b64c2b0<br />table[7]=0xa00ae278</pre><figcaption class="SourceTitle">图3</figcaption></figure>
+
+
+<p id="_5ae0168e-fd8a-6693-bbf0-c3416266e529">[FIGURE] 图 A.1 一种基于循环移位寄存器的熵池结构示例</p>
+</div></div><div id="_dae9627c-47c5-19c8-39e3-c6087a407967"><h1 id="_84d5cafb-bd70-c969-1d70-439d899f03eb"><a class="anchor" href="#_dae9627c-47c5-19c8-39e3-c6087a407967"></a><a class="header" href="#_dae9627c-47c5-19c8-39e3-c6087a407967">12　附录B（规范性） 基于SM3算法的RNG设计</a></h1><div id="_5b7e91a1-28e1-122c-5395-ff6d470aa64d"><h2 id="_d2243309-f00f-751d-4a2b-bea6d53b336b"><a class="anchor" href="#_5b7e91a1-28e1-122c-5395-ff6d470aa64d"></a><a class="header" href="#_5b7e91a1-28e1-122c-5395-ff6d470aa64d">12.1　B.1 参数函数说明</a></h2>
+
+<p id="_f224195d-6df9-f9da-4a67-7207687a5bfa">本附录给出了基于 SM3 算法的 DRNG 设计实例的伪代码，该发生器的实例为 SM3_RNG，包括内部状态、初始化函数、重播种函数和输出函数等。SM3_RNG 使用的符号及参数含义如下：</p>
+
+<p id="_fd6ee94d-4b9a-68c9-213c-8f447c54f55f">||:数据拼接</p>
+
+<p id="_1844c075-4d25-3f43-a7c9-e6fcef065a40">V:比特串 V，为随机数发生器的内部状态变量，在每次调用 DRNG 时更新值</p>
+
+<p id="_fe1534f2-b812-2bf5-69bd-84d027503cb8">C:长度为 seedlen 比特的常量 C，为随机数发生器的内部状态变量，在初始化和重播种时更新值</p>
+
+<p id="_ebf6058e-4a3a-b245-28e0-2a79808586dd">seedlen:种子的比特长度</p>
+
+<p id="_348f472d-a7bf-c4fa-839b-596fd9020bef">reseed_counter:重播种计数器值，是一种内部状态计数器变量，表明自初始化或重播种期间获得新的熵输入以来，请求随机数生成的次数</p>
+
+<p id="_f61b8fb7-6017-f615-865f-612cb747b7ca">reseed_interval_in_counter:重播种计数器阈值，在软件随机数发生器重播种前，能够产生随机数的最大请求次数</p>
+
+<p id="_b8244689-aff0-bed1-9766-ac14cfe164db">last_reseed_time:重播种时间值，指 DRNG 上一次重播种时间值，单位为秒</p>
+
+<p id="_d28f409d-3782-eeef-c117-ebd324685967">reseed_interval_in_time:重播种时间阈值，距离上一次 DRNG 重播种的最大时间间隔，单位为秒</p>
+
+<p id="_22c5f892-95a7-ca3e-60b5-5eff3e18701d">entropy_input:由熵输入源获得的比特串，用于确定种子材料和生成种子</p>
+
+<p id="_0389af0b-01ff-f828-74ea-75bd6ebf477d">personalization_string:个性化字符串</p>
+
+<p id="_5fea8976-c0bf-862d-42d4-fc3eab0c0586">additional_input:可选的额外输入的比特串</p>
+
+<p id="_6915ae2c-9a14-1377-fc2e-4bf6ec51a900">additional_input_length:可选的额外输入的比特串长度</p>
+
+<p id="_103c06ed-e75d-e083-a357-ca7eeea28d01">min_entropy:最小熵</p>
+
+<p id="_bc7f7817-0c3e-5e5c-4c23-ff45986e8ba5">min_entropy_input_length:最小的熵输入长度</p>
+
+<p id="_89361f39-f6f0-50dc-045e-e3fbadc86cf2">max_entropy_input_length:最大的熵输入长度</p>
+
+<p id="_7f0c50fc-b555-6bf2-f1a5-cfd1089eb3fc">nonce:随机比特串</p>
+
+<p id="_e97e5309-dc52-8e25-18b1-8bf821ed07ca">outlen:输出函数输出的比特长度</p>
+
+<p id="_6b59623c-c1b0-7dd1-0b0f-ce8a4d323233">seed:种子</p>
+
+<p id="_97df97f5-72ea-335e-475e-781b9802d04c">seed_material:种子材料</p>
+
+<p id="_7fd8c3d0-2470-9958-4e0e-1b293afc6941">working_state:当前内部状态</p>
+
+<p id="_8c1c1e19-de5d-60a3-6bb0-e3e6d5958db6">new_working_state:新的内部状态</p>
+
+<p id="_53f073c6-46ef-db6f-a409-343699b735e4">status:函数的返回状态</p>
+
+<p id="_226933cd-4122-894c-cf77-9c2761052b6b">temp:一个临时变量</p>
+
+<p id="_a396447c-fb67-83bd-25d4-478403dd69db">input_string:SM3 派生函数（SM3_df）的输入字符串</p>
+
+<p id="_cfff37ba-cbf9-2cb3-32ff-2f8fe2ca15ce">number_of_bits_to_return:SM3 派生函数（SM3_df）返回的比特长度</p>
+
+<p id="_418e8e9f-3ec8-704a-3c0f-44a230ede082">requested_bits:SM3 派生函数（SM3_df）返回的比特串</p>
+
+<p id="_77caa592-1fbe-a250-5a5f-4ee534068372">requested_number_of_bits:输出函数（SM3_RNG_Generate）返回的随机比特串的长度</p>
+
+<p id="_691d14a8-0692-392e-6d39-fd3e9fb35012">returned_bits:每调用 1 次输出函数（SM3_RNG_Generate），返回的随机比特串</p>
+
+<p id="_958996cd-dc95-0f8b-1db3-b9a58a373b9f">表 B.1、表 B.2 分别列出了 SM3_RNG 使用的参数要求和函数说明。</p>
+
+<table id="_4cab79a1-e021-727a-205f-cd3b4abe1e2b" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 B.1　SM3_RNG 使用的参数要求</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">参数名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">参数类型</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">取值要求</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">V</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度为 seedlen</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">C</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度为 seedlen</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">outlen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">256 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">seedlen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">440 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">reseed_interval_in_time</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全等级一级：600 s；安全等级二级：60 s</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">reseed_interval_in_counter</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全等级一级：2²⁰；安全等级二级：2¹⁰</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">last_reseed_time</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取值为以秒为单位的时间值</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">reseed_counter</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">初始值为 1，每调用一次输出函数自动加 1，最大值不超过 reseed_interval_in_counter</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">entropy_input</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">entropy_input 应至少具有 256 比特熵，其长度范围为 [256, 2³⁵)，单位为比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">min_entropy</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">256 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">min_entropy_input_length</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">256 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">max_entropy_input_length</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2³⁵ 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">nonce</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">—</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">nonce 应至少具有 128 比特熵或者预期重复概率不大于 2⁻¹²⁸，nonce 可以是随机值、时间戳、单调递增的计数器值或者它们的组合，长度范围为 [128, 2³⁴)</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">additional_input</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度不大于 2³⁵ 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">additional_input_length</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">不大于 2³⁵ 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">personalization_string</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度不大于 2³⁵ 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">requested_number_of_bits</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">不大于 256 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">number_of_bits_to_return</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">长度为 seedlen</td></tr></tbody></table>
+
+<table id="_26ebcc1d-381e-fa28-372d-cd97de16bef7" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 B.2　SM3_RNG 使用的函数说明</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">函数名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">leftmost (V,a)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串 V 从左边起的 a 个比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Get_entropy(min_entropy, min_entropy_input_length, max_entropy_input_length)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">从熵源获取一串比特的函数，要求返回的比特串（entropy_input），至少含有 min_entropy 比特熵，长度大于或等于 min_entropy_input_length 比特，小于或等于 max_entropy_input_length 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3(a)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">使用 SM3 对数据进行杂凑运算</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM3_df(input_string, number_of_bits_to_return)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM3 派生函数，对输入字符串进行杂凑运算，返回长度为 number_of_bits_to_return 的比特串</td></tr></tbody></table>
+
+<table id="_230a86f0-b08f-cc5a-64d4-a5858955438c" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4　表 B.2　SM3_RNG 使用的函数说明（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">函数名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3_RNG_Instantiate(personalization_string,nonce)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">初始化函数：利用个性化字符串、nonce，对内部状态进行设置</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3_RNG_Reseed(working_state,entropy_input,additional_input)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重播种函数：在提供新的熵输入的情况下更新内部状态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3_RNG_Generate(working_state,requested_number_of_bits,additional_input)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">输出函数：利用当前的内部状态和可能的额外输入返回随机数，并对内部状态进行更新</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Get_current_time_in_second()</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">获取当前的时间值，单位为秒</td></tr></tbody></table>
+</div><div id="_97bf1a58-8d44-70b2-7bd5-fccc382d5a5e"><h2 id="_fcd42bb7-6685-04e2-2376-90b2b1a9f307"><a class="anchor" href="#_97bf1a58-8d44-70b2-7bd5-fccc382d5a5e"></a><a class="header" href="#_97bf1a58-8d44-70b2-7bd5-fccc382d5a5e">12.2　B.2 内部状态</a></h2>
+
+<p id="_6665e5a1-3014-2154-1813-297ee6c7c4e2">内部状态组成为 {V, C, reseed_counter, last_reseed_time, reseed_interval_in_counter, reseed_interval_in_time}，定义如下：</p>
+
+<p id="_fc633ac5-1657-e82e-e235-c11a8e813001">——比特串 V，长度为 seedlen，每次随机数生成时会进行更新；</p>
+
+<p id="_df5489db-5705-3daf-4671-5bab2eed8ada">——比特串 C，长度为 seedlen，每次重播种时会进行更新；</p>
+
+<p id="_78d96ca9-4267-401a-9adf-d5e45d9ab5a7">——reseed_counter，在初始化或重播种之后，请求随机数的次数，每次执行随机数生成操作时会自动加 1；</p>
+
+<p id="_5010a6db-0b16-e4d3-4156-bf6a7eeb5f39">——last_reseed_time，上次 DRNG 重播种的时间值，单位为秒；</p>
+
+<p id="_51a5c0d9-a1fb-433a-910b-e4f0aa4385cd">——reseed_interval_in_counter，重播种计数器阈值，该值为常量值；</p>
+
+<p id="_e8fd3050-c89e-ce3c-7b6d-5b665bf9aef4">——reseed_interval_in_time，重播种时间阈值，单位为秒，该值为常量值。</p>
+</div><div id="_33fa733c-29db-25b6-e1aa-98642d1be0e9"><h2 id="_2462ae82-0f81-8121-d744-3683e0b5b02d"><a class="anchor" href="#_33fa733c-29db-25b6-e1aa-98642d1be0e9"></a><a class="header" href="#_33fa733c-29db-25b6-e1aa-98642d1be0e9">12.3　B.3 初始化函数</a></h2>
+
+<p id="_e48c5f9b-2fcc-c743-5d2c-e90a42f643d4">函数定义：SM3_RNG_Instantiate(personalization_string, nonce)</p>
+
+<p id="_b5a6cf67-aa32-d578-a587-4fb62a01c755">输入：</p>
+
+<p id="_91ec7511-985b-62e3-9f9c-36a1916070c8">——personalization_string（可选）；</p>
+
+<p id="_def8f76a-ae82-d14e-3e79-fb4c4f30ecc2">——nonce。</p>
+
+<p id="_994ec410-c215-540e-5405-e206fab3db1a">输出：</p>
+
+<p id="_bb53cc8a-0aa2-7159-7431-4453d57c4e4a">——初始内部状态，即 V，C，reseed_counter，last_reseed_time 的初始值。</p>
+
+<p id="_a59ccec9-787c-d4db-96a3-f7b15d8e7b00">SM3_RNG_Instantiate 流程：</p>
+
+<figure id="_f942d55b-ce11-e6f6-7df3-6ce5cfb23260" class="sourcecode" spellcheck="false" translation="no"><pre>a)  min_entropy = min_entropy_input_length;<br />b)  (status,entropy_input)=Get_entropy(min_entropy,min_entropy_input_length,<br />    max_entropy_input_length);<br />c)  If(status≠"Success"),返回错误信息；<br />d)  seed_material=entropy_input||nonce||personalization_string;<br />e)  生成种子:seed=SM3_df(seed_material,seedlen);<br />f)  初始化内部状态变量：<br />    1)V=seed;<br />    2)C=SM3_df(0x00||V,seedlen);<br />    3)reseed_counter=1;<br />    4)last_reseed_time=Get_current_time_in_second();</pre><figcaption class="SourceTitle">图4</figcaption></figure>
+
+
+<figure id="_2cc5d51e-7ca8-be43-5f30-e2142065af80" class="sourcecode" spellcheck="false" translation="no"><pre>g)  返回 V,C,reseed_counter,last_reseed_time,作为初始内部状态变量。</pre><figcaption class="SourceTitle">图5</figcaption></figure>
+
+
+<p id="_46bb7d0e-40b3-cf2f-2d28-02dc778e890b">函数定义：Get_entropy(min_entropy,min_entropy_input_length,max_entropy_input_length)，下同。</p>
+
+<p id="_b2be614d-05db-478b-03d6-d5dadcba2598">输入：</p>
+
+<p id="_73b84752-915d-c68a-284f-c21dc6b053f8">——min_entropy，min_entropy_input_length，max_entropy_input_length，均为整型。</p>
+
+<p id="_b311e9c7-40ac-c416-8a39-b02177424003">输出：</p>
+
+<p id="_ec41975d-7742-693f-1d35-cf144c143241">——status，entropy_input（含有熵的比特串），均为 string 类型。</p>
+
+<p id="_bbb9e227-b91b-19f5-e6bf-95266690b2fe">Get_entropy 流程：</p>
+
+<p id="_597b16f5-1d1a-a96e-fb0d-2cff453402d1">a) 从合适的熵源获取熵输入 entropy_input，entropy_input 的熵值≥min_entropy，min_entropy_input_length≤entropy_input 长度≤max_entropy_input_length；</p>
+
+<p id="_fd396323-cae0-e179-fadf-1bed2437fc59">b) 返回（status，entropy_input），status 为 Success 或错误信息。</p>
+</div><div id="_1f8d29b2-9495-2707-1507-1b07e81cb8a5"><h2 id="_93a4add3-773b-68e5-5e1d-b3f89015d286"><a class="anchor" href="#_1f8d29b2-9495-2707-1507-1b07e81cb8a5"></a><a class="header" href="#_1f8d29b2-9495-2707-1507-1b07e81cb8a5">12.4　B.4 SM3 派生函数</a></h2>
+
+<p id="_e14284ce-c513-291d-801e-6642b9113657">SM3 派生函数 SM3_df 在软件随机数发生器的初始化和重播种阶段使用，对输入字符串进行杂凑运算，并返回请求的随机比特串。定义如下：</p>
+
+<p id="_fc09ad79-0ba8-f394-18d4-69be8f978fe5">函数定义：SM3_df(input_string,number_of_bits_to_return)</p>
+
+<p id="_e7aad54d-ce57-6a93-da59-b974fb184eec">输入：</p>
+
+<p id="_20f34a90-c372-81cf-bbbf-e71a486584dc">——input_string：输入字符串；</p>
+
+<p id="_43fefa8b-4041-95ce-2030-9e74658921d7">——number_of_bits_to_return：SM3_df 函数返回的比特长度。</p>
+
+<p id="_cc3fa370-7d24-730f-65ae-166d3dea281b">输出：</p>
+
+<p id="_64885488-41ae-98cb-bcc7-867ad7bbcbc6">requested_bits：SM3_df 函数返回的结果。</p>
+
+<p id="_915a51e0-1dcc-d22c-0658-6bcfc9954f3c">SM3_df 流程：</p>
+
+<figure id="_53b65e97-50d4-0163-b3a7-4ccdb73dc25a" class="sourcecode" spellcheck="false" translation="no"><pre>a)  temp=NULL;<br />b)  len=⌈number_of_bits_to_return/outlen⌉；<br />c)  counter=0x01（计数器变量，初始值为 1）；<br />d)  For i=1 to len do<br />    1)  temp=temp||SM3(counter||number_of_bits_to_return||input_string);<br />    注：number_of_bits_to_return 用 32 比特位整数表示，采用十六进制的 big-endian 表示。<br />    2)  counter=counter+1;<br />e)  requested_bits=leftmost(temp,number_of_bits_to_return);<br />f)  返回（Success,requested_bits）。</pre><figcaption class="SourceTitle">图6</figcaption></figure>
+
+</div><div id="_c29d1da9-f3bc-5e5b-8172-5b13ce899797"><h2 id="_ba77d4a1-f6d4-16d3-0f06-ebe8dd576a3a"><a class="anchor" href="#_c29d1da9-f3bc-5e5b-8172-5b13ce899797"></a><a class="header" href="#_c29d1da9-f3bc-5e5b-8172-5b13ce899797">12.5　B.5 重播种函数</a></h2>
+
+<p id="_c91dcadb-3034-95f6-1ff1-6794e13229a7">利用熵输入及额外输入（可选）更新种子，同时对内部状态进行更新。SM3_RNG 的重播种操作函数如下：</p>
+
+<p id="_4ff8784b-26cd-7fa1-220f-f5d25fbc84a4">函数定义：SM3_RNG_Reseed(working_state,entropy_input,additional_input)</p>
+
+<p id="_7ea983bc-950e-06b0-e4d9-3dd163d165a3">输入：</p>
+
+<p id="_e00ee302-d28f-f5e0-17cd-59143cb9373e">——当前内部状态 working_state：V，C，reseed_counter 和 last_reseed_time 的当前值；</p>
+
+<p id="_0110eaf0-3c1d-7493-ceca-df4418781bde">——熵输入 entropy_input：由熵输入源获得的比特串；</p>
+
+<p id="_8388dd1d-d69a-ad05-dcd5-935ee12df2f8">——额外输入 additional_input：来自应用的比特串，其长度可能为 0。</p>
+
+<p id="_22957ec2-21c8-474d-6c46-ca3e7f6e51eb">输出：</p>
+
+<p id="_44768b81-3d2f-045a-2098-658fe7f389bb">——新的内部状态 new_working_state。</p>
+
+<p id="_5af1b5f4-fa51-d770-24de-4d348b1c922f">SM3_RNG_Reseed 流程：</p>
+
+<figure id="_14a3f555-171e-6a96-311c-f1c8ce3d5909" class="sourcecode" spellcheck="false" translation="no"><pre>a)  seed_material=0x01||entropy_input||V||additional_input;<br />b)  更新种子:seed=SM3_df(seed_material, seedlen);<br />c)  更新内部状态变量：<br />    1)  V=seed;<br />    2)  C=SM3_df(0x00||V,seedlen);<br />    3)  reseed_counter=1;<br />    4)  last_reseed_time=Get_current_time_in_second();<br />d)  返回 V,C,reseed_counter,last_reseed_time 作为新的内部状态，即 new_working_state。</pre><figcaption class="SourceTitle">图7</figcaption></figure>
+
+</div><div id="_6ac3eaf3-62c8-32b7-d517-f4484446dde8"><h2 id="_09b38b33-9ee1-5dfc-414f-4ff439b8fbfe"><a class="anchor" href="#_6ac3eaf3-62c8-32b7-d517-f4484446dde8"></a><a class="header" href="#_6ac3eaf3-62c8-32b7-d517-f4484446dde8">12.6　B.6 输出函数</a></h2>
+
+<p id="_bcb518cf-0c07-c89b-7a02-c6182510acc4">函数定义：SM3_RNG_Generate(working_state,requested_number_of_bits,additional_input)</p>
+
+<p id="_7efdfab3-37ff-2231-b862-f808c8dce458">输入：</p>
+
+<p id="_076ec28e-004e-5a3f-788a-84886a30201e">——当前内部状态 working_state：V，C，reseed_counter 和 last_reseed_time 的当前值；</p>
+
+<p id="_91911f7c-adbb-c971-a607-b92caf179381">——requested_number_of_bits：返回的随机数的长度，最大为 256 比特；</p>
+
+<p id="_07b78f17-8a28-7ff7-9b42-fbd7d3770877">——额外输入 additional_input：来自应用的比特串，其长度可能为 0。</p>
+
+<p id="_d9e8524c-3f97-68dc-64c6-68289f4ff2c4">输出：</p>
+
+<p id="_3ae7b1cb-57b6-28a1-0ab2-d9f3111eef74">——状态 status：Success 或者需要执行种子更新的标识；</p>
+
+<p id="_5a87d1f2-3fb8-241d-8c0d-02c0cfd87a1b">——返回的随机数 returned_bits：每调用 1 次输出函数，返回的随机比特；</p>
+
+<p id="_4f8f5ada-9ef6-e5f1-0fe2-096ac22b962f">——新的内部状态 new_working_state：V，C，reseed_counter，last_reseed_time 的新值。</p>
+
+<p id="_19f2f476-71e8-4e8b-3f97-af18a2edfc16">SM3_RNG_Generate 流程：</p>
+
+<figure id="_43103f20-43db-cfd2-d57d-cd8413dfa12e" class="sourcecode" spellcheck="false" translation="no"><pre>a)  如果 reseed_counter&#x3e;reseed_interval_in_counter，<br />    或者 Get_current_time_in_second()-last_reseed_time&#x3e;reseed_interval_in_time，则执行 SM3_RNG_Reseed，否则继续执行下述步骤；<br />b)  如果 additional_input 非空，则：<br />    1)  W=SM3(0x02||V||additional_input);<br />    2)  V=(V+W) mod 2^seedlen;<br />c)  temp=NULL;<br />d)  temp=SM3(V);<br />e)  returned_bits=leftmost(temp,requested_number_of_bits);<br />f)  H=SM3(0x03||V);<br />g)  V=(V+H+C+reseed_counter) mod 2^seedlen;<br />h)  reseed_counter=reseed_counter+1;<br />i)  返回（Success,returned_bits,V,C,reseed_counter,last_reseed_time）。</pre><figcaption class="SourceTitle">图8</figcaption></figure>
+
+
+<p id="_1d19fcf1-0058-4b94-515a-c30d39e7a312">注：如果实现时不需要额外输入，那么省略额外输入参数并且 SM3_RNG_Generate 函数中的第 b) 步可以省略。</p>
+</div></div><div id="_5bf12f13-fac9-dc05-f334-3e3d6b7c16f3"><h1 id="_4c7c5458-0157-eb08-fa8c-7262d78ea654"><a class="anchor" href="#_5bf12f13-fac9-dc05-f334-3e3d6b7c16f3"></a><a class="header" href="#_5bf12f13-fac9-dc05-f334-3e3d6b7c16f3">13　附录C（资料性） 熵估计方法</a></h1><div id="_1fb9ecf3-2918-5780-f911-41933d8f2201"><h2 id="_cba2b5f1-d1a7-dc61-d269-fc2202411521"><a class="anchor" href="#_1fb9ecf3-2918-5780-f911-41933d8f2201"></a><a class="header" href="#_1fb9ecf3-2918-5780-f911-41933d8f2201">13.1　C.1 熵估计方法设计指导</a></h2>
+
+<p id="_daaa3b4b-2b09-6f31-c79a-cd3703098189">假设熵源输出元素 s 的取值空间为 A={x₁,⋯,xₖ}，且取值概率分别是 P(s=xᵢ)=pᵢ，其中 i=1,2,⋯,k。</p>
+
+<p id="_f5f02152-c129-477e-5943-4105b7ae8e27">最常用的熵度量方式是香农熵，其在信息论等领域应用广泛，香农熵的计算方式：Hₛ=−∑ᵢ₌₁ᵏ pᵢ * log₂ pᵢ。但是在密码学领域，最小熵更为常用，最小熵的计算方式：Hₘᵢₙ=−log₂[max₁≤ᵢ≤ₖ(pᵢ)]。</p>
+
+<p id="_8ee7a127-78e9-0d56-a415-cf9c92b237c1">香农熵指熵源的平均熵值，而最小熵给出熵源的熵值的下界，即熵源具有的随机性的下界。在密码学应用中，在熵源随机性最差的情况下仍需保证安全，因此本文件选择最小熵作为熵估计计算方法。此外，最小熵和攻击者猜测熵源输出的最大正确概率密切相关。假设某熵源输出的序列具有最小熵 H，则攻击者猜对该序列的最大概率是 2⁻ᴴ，如果该攻击者拥有 2ʷ 次猜测机会，那么他猜测正确的最大概率是 2ʷ⁻ᴴ。</p>
+
+<p id="_b6a5a1f5-93fd-8708-a13c-1041953f4c81">设计者应根据设计的随机数发生器提供对熵源最大可能输出概率 max pᵢ 的估计 p̂，进而得到最小熵估计 Ĥ=−log₂ p̂。</p>
+
+<p id="_a9fa8282-5680-9631-fb87-2f2ac26da100">如果对熵源的分布有较好的了解，且熵源输出服从独立同分布，则可以根据熵源输出的最大频数计算 p̂。例如，熵源是投掷一枚硬币，该熵源有两个输出，分别是正面和反面，可以记作 0 和 1。虽然不知道投掷该硬币得到正面或反面的理论概率 p₀ 和 p₁，但是可以通过多次投掷的实验结果得到 p₀ 和 p₁ 的估计 p̂₀ 和 p̂₁。假设，投掷 n 次得到 h 次正面，则 p̂₀=h/n，对于任意的 ε&#x3e;0，存在足够大的 n 使得 P(|h/n−p₀|&#x3c;ε)→1。进而可计算出该熵源的最小熵估计 Ĥ=−log₂ max(p̂₀,p̂₁)。</p>
+
+<p id="_9894c5ca-9748-117e-6d1a-46b351525bd4">如果熵源的概率分布复杂，设计者也可以自行设计基于预测器的熵估计方法。根据已知熵源输出序列预测熵源的下一输出，预测器预测正确的概率即可作为估计 p̂，进而得到最小熵估计。一种基于马尔可夫预测器的熵估计方法参见 C.3，更多熵估计方法参见文献[2][5]。</p>
+</div><div id="_571ba01d-0a0c-5254-7831-51863b31b0ed"><h2 id="_df690782-5f08-de95-d5ed-a70eabd6f7c8"><a class="anchor" href="#_571ba01d-0a0c-5254-7831-51863b31b0ed"></a><a class="header" href="#_571ba01d-0a0c-5254-7831-51863b31b0ed">13.2　C.2 熵估计流程</a></h2>
+
+<p id="_6fca88cb-4576-7a28-85b3-d45bd419e372">为了确保软件随机数发生器熵源的熵率与其设计者所声称的熵率一致，需要对熵源进行测试验证，图 C.1 给出了熵源测试的一般流程。这里假设设计者声称的熵估计值为 H_submitter。</p>
+
+<p id="_27ae97e1-2ba2-dc3c-21d0-80f297a4fdde">[FIGURE] 图 C.1 软件随机数发生器熵源测试流程示例</p>
+
+<p id="_d9f2b9c0-3122-099e-003d-d4630acd879d">熵源测试步骤如下：</p>
+
+<p id="_673b7ec3-02a7-4db8-03cb-a96c4794a6d7">第一步：数据收集。软件随机数发生器的设计者需要提供采集的数据用于熵估计计算，数据收集方法和收集量如下：需要直接从熵源采集至少 100 万个样本；如果无法连续采集 100 万个样本，那么可以拼接几个较小的连续样本集（来自同一熵源），每个样本集至少包含 1 000 个样本，拼接后的数据至少包含 100 万个样本。</p>
+
+<p id="_798718a2-1a2e-8341-c010-68ffe60ce0fa">第二步：统计熵估计。选择合适的统计熵估计方法，对收集的数据进行熵估计，熵估计结果记为 H_original。此时，熵源的初始熵估计值为 H₁=min(H_original, H_submitter)。</p>
+
+<p id="_e70099bf-6e59-82f4-3928-a909758ea45a">第三步：重启测试。重启独立性测试是检查重新启动随机数发生器后产生序列之间的关系，并将结果与初始熵估计值 H₁ 进行比较，以确保随机数发生器在每次重启之后产生的随机数都是随机的，即多次重启后产生的多组数据不应具有相关性。对于不同类型熵源的软件随机数发生器而言，重启操作可能是各不相同的，例如所在设备重新上电、重新启动程序、延迟一段时间后再采样等。因此，软件随机数发生器的设计者需要明确指出所设计的发生器的重启操作。</p>
+
+<p id="_317b2315-e539-8aa7-9a0b-db8239bad3fd">本附录给出如下软件随机数发生器重启独立性测试方法供参考。对软件随机数发生器进行 1 000 次重启操作，并将随机数发生器输出的前 1 000 个数据存入矩阵 M[i][j]。i 表示重启序数，j 表示每组数据中的元素位置，i 和 j 均为 1 到 1 000 的整数。重启独立性测试步骤如下：</p>
+
+<p id="_04bcbf75-1d77-4c78-1a78-d6463440e825">a) 记 p=2⁻ᴴ¹，α=0.000 005；</p>
+
+<p id="_7a9a744b-efbd-968b-f19c-664f7a1159a2">b) 对于矩阵 M 每一行的 1 000 个数据，求出相同元素出现的最大频数记为 X_R；</p>
+
+<p id="_69a8ecc8-3b78-32d9-c92b-d803eb2467cd">c) 对于矩阵 M 每一列的 1 000 个数据，求出相同元素出现的最大频数记为 X_C；</p>
+
+<p id="_bb9fbc03-b475-f2eb-3796-79cc949ae94d">d) 记 X_max=max(X_R,X_C)；</p>
+
+<p id="_ded89f7f-888e-d4b4-5d38-53ac8606140f">e) 计算</p>
+
+<div id="_8ad9bce8-da7d-5ad2-f964-ec222fb8fe91"><div class="formula">　</div></div>
+
+<p id="_1af53b6f-559b-a9aa-60fb-d5a0753e0319">f) 如果 c 小于 α，则重启独立性测试失败，表明熵源测试失败；</p>
+
+<p id="_a3ee3365-6dc2-bdb0-074d-1e7c5f8867a4">g) 如果 c 大于 α，则对矩阵 M 的每一行和每一列数据分别采用上述第二步中选用的统计熵估计方法进行熵估计，熵估计结果分别记为 H_R 和 H_C。理想情况下，我们期望重启测试中所采集数据矩阵 M 的每一行和每一列数据的熵估计值与 H₁ 接近。如果 min(H_R,H_C)&#x3c;H₁/2，则熵源测试失败；否则，熵源的最终熵估计结果为 min(H_R,H_C,H₁)。</p>
+</div><div id="_b2dd0270-e04a-1dbe-320b-478fde4de7fc"><h2 id="_03983c38-22c0-2bdc-59ed-65f2d9e071b3"><a class="anchor" href="#_b2dd0270-e04a-1dbe-320b-478fde4de7fc"></a><a class="header" href="#_b2dd0270-e04a-1dbe-320b-478fde4de7fc">13.3　C.3 基于马尔可夫预测器的熵估计方法示例</a></h2>
+
+<p id="_d3a15d6d-f52c-5889-4b6d-79285de4cb49">假设待测样本数据为 S={s₁,⋯,s_L}，共包含 L 个样本，其中 L=10⁶，每个样本 sᵢ∈A={x₁,⋯,xₖ}。其中，A 为样本空间，k 为样本空间的大小，如对于二元序列，k 为 2，A={0,1}；对于三元序列，k 为 8，A={0,1,⋯,7}。对于 D 阶马尔可夫模型，基于马尔可夫预测器的熵估计计算过程如下。</p>
+
+<p id="_e48940f9-083e-2aad-ac16-6949261510da">a) 初始化参数 D=16，N=L−2，winner=1。分别创建包含 D 个值的列表 subpredict，scoreboard，entries 来记录 D 个子预测器的预测值、预测正确的次数以及已经记录的不同模板的个数，并分别初始化为 Null、0、0。其中，entries 的最大值为 maxEntries=100 000。创建数组 correct 包含 N 个值，初始化为全 0，用来记录马尔可夫预测器 N 次预测的结果。</p>
+
+<p id="_ce47c99e-f5f9-dc72-68a3-bb3435a9e530">b) 将 d 的值从 1 取到 D 分别代表 16 个不同的子预测器。设置 M_d 是一组计数器，M_d[x,y] 记录模板为 x，其后一个输出为 y 的元组(x,y)的出现次数。</p>
+
+<figure id="_d5b99d61-5e0c-aa29-5090-6274aa8fbf31" class="sourcecode" spellcheck="false" translation="no"><pre>c)  For i=3 to L:<br />    1)  For d=1 to D:<br />        If d&#x3c;i−1:<br />            i)  If [(s_{i−d−1},⋯,s_{i−2}),s_{i−1}] 在计数器 M_d 中，则 M_d[(s_{i−d−1},⋯,s_{i−2}),s_{i−1}] 加 1；<br />            ii) Else if entries_d&#x3c;maxEntries，为元组[(s_{i−d−1},⋯,s_{i−2}),s_{i−1}] 增加一个新计数器，初始化为 M_d[(s_{i−d−1},⋯,s_{i−2}),s_{i−1}]=1，并且给 entries_d 的值加 1。<br />    2)  For d=1 to D:<br />        If d&#x3c;i，找到元素 y 使得 M_d[(s_{i−d},⋯,s_{i−1}),y] 最大，将该元素记为 y_max。如果 y_max 存在多种选择，选取其中最大值。然后更新 subpredict_d=y_max。如果所有模板的 M_d[(s_{i−d},⋯,s_{i−1}),y] 都是 0，那么 subpredict_d=Null。<br />    3)  记 prediction=subpredict_winner。<br />    4)  If (prediction=sᵢ)，记 correct_{i−2}=1。<br />    5)  更新列表 scoreboard，For d=1 to D:<br />        If (subpredict_d=sᵢ)<br />            i)  记 scoreboard_d=scoreboard_d+1；<br />            ii) If scoreboard_d≥scoreboard_winner，记 winner=d。</pre><figcaption class="SourceTitle">图9</figcaption></figure>
+
+
+<p id="_10a5f81c-ccd5-70dc-9937-a77e34107d58">d) 记 C 为 correct 中 1 的个数。</p>
+
+<p id="_78506e65-33b5-5925-1e8e-fbe84058b019">e) 计算整体预测正确率：对于一个预测器估计器来说，首先需要对整体预测正确率进行一个直接的估计，基础整体预测正确率 P_global=C/N，其中 N 是总共的预测次数，C 是预测正确的个数。接着计算基础整体预测正确率的 99% 置信区间的上界，作为修正后的整体预测正确率，记作 P′_global，计算公式如下：</p>
+
+<div id="_9f4fac52-8f69-228a-bb9d-ee6bb67b0362"><div class="formula">　</div></div>
+
+<p id="_02730e6a-c322-10d9-b798-d495b835ee5b">f) 计算局部预测正确率：局部预测正确率根据局部出现的最长连续正确预测子序列的长度 r 计算。局部预测正确率 P_local 满足以下方程式：</p>
+
+<div id="_cbae5c88-f9ef-4ce7-19bc-912a81ad7338"><div class="formula">　</div></div>
+
+<p id="_5cf8415d-799f-5df7-08a1-e689fcc475ec">其中，q=1−P_local，N 是预测的次数，x 是方程 1−x+qP^r_local x^{r+1}=0 的正实数解[4]。</p>
+
+<p id="_eb59a739-a868-0ab9-18d4-43e9736efe4e">g) 计算最小熵估计 Ĥ=−log₂ max(P′_global, P_local, 1/k)。</p>
+</div></div><div id="_f7cf94bb-06f2-09b0-1519-e86cad9f0281"><h1 id="_8e5f72fa-efbf-8cac-08d6-0ed931365e03"><a class="anchor" href="#_f7cf94bb-06f2-09b0-1519-e86cad9f0281"></a><a class="header" href="#_f7cf94bb-06f2-09b0-1519-e86cad9f0281">14　附录D（规范性） 连续健康测试方法</a></h1><div id="_9f4c9583-d9f6-e568-8eb9-a7e49ab04fc0"><h2 id="_729d7117-ad4e-b2ba-850d-a7c6e1a50dc9"><a class="anchor" href="#_9f4c9583-d9f6-e568-8eb9-a7e49ab04fc0"></a><a class="header" href="#_9f4c9583-d9f6-e568-8eb9-a7e49ab04fc0">14.1　D.1 概述</a></h2>
+
+<p id="_efcef94b-22be-1156-6be0-5a2509eed56d">本附录给出了两种连续健康测试方法：重复计数测试和自适应比例测试。这两种连续健康测试方法都被设计为需要最少的资源，在熵源输出样本时进行实时计算。如果熵源的连续健康测试中包括这两项健康测试，则不需要其他测试。但是，建议设计者、开发者在开发中包含针对熵源量身定制的其他连续健康测试。</p>
+
+<p id="_4d06e306-6a1e-d590-9550-a92a20ad6416">和所有统计测试一样，这两种测试都具有假阳性概率，即正常运行的熵源的输出无法通过测试的概率。在许多应用中，对于 I 类错误概率（即假阳性概率）的合理选择是 α=2⁻²⁰。该值将在本附录其余部分的所有计算中使用。熵源的开发人员应根据熵源及其使用方法的详细信息，确定 I 类错误的合理概率和相应的临界值。</p>
+</div><div id="_1c1e4e01-7ead-8202-7d05-caa8fcd28f74"><h2 id="_894ad729-a41a-235f-1bb3-4854c62a2f2f"><a class="anchor" href="#_1c1e4e01-7ead-8202-7d05-caa8fcd28f74"></a><a class="header" href="#_1c1e4e01-7ead-8202-7d05-caa8fcd28f74">14.2　D.2 重复计数测试</a></h2>
+
+<p id="_c4d88ba1-5d8f-4bf7-55fa-729b1929e93e">重复计数测试的目的是快速检测出灾难性故障，这些故障会导致熵源长时间输出相同的值。</p>
+
+<p id="_d8c5b57b-c2c9-2c49-3536-b5ba5ef3d218">给定一个熵源的估计最小熵 H，该熵源连续生成 n 个相同样本的概率¹⁾最大为 2⁻ᴴ⁽ⁿ⁻¹⁾。如果样本重复 C 次或更多次，该测试将给出一个错误指示。临界值 C 可由可接受的假阳性概率 α 和熵估计值 H 按照如下公式计算：</p>
+
+<div id="_b3baf274-55c2-a61e-4b3a-56987da27ea1"><div class="formula">　</div></div>
+
+<p id="_d975df0f-4e9d-7035-985d-0757e6e36d67">C 是满足不等式 α≥2⁻ᴴ⁽ᶜ⁻¹⁾ 的最小整数，这可以确保从 C 个连续熵源样本获得相同值的序列的概率最大为 α。例如，对于 α=2⁻²⁰，每个样本 H=2.0 比特的熵源的重复计数测试临界值 C 为 1+⌈20/2.0⌉=11。</p>
+
+<p id="_bb951238-c0ec-a8dd-b8d1-de13e6d07aa7">假设 next() 为熵源输出的下一个样本，给定连续的熵源采样序列和临界值，重复计数测试执行过程如下：</p>
+
+<figure id="_e42a9a60-0823-a4e1-6a3e-74e3dc872548" class="sourcecode" spellcheck="false" translation="no"><pre>a)  A=next()；<br />b)  B=1；<br />c)  X=next()；<br />d)  If(X=A)<br />    B=B+1；<br />    If(B≥C)<br />    错误提示；<br />    else<br />    A=X；<br />    B=1；</pre><figcaption class="SourceTitle">图10</figcaption></figure>
+
+
+<p id="_7e56fef0-918e-e695-787e-88d35bbdfc3f">1) 该概率由以下方法计算得到，令随机变量取值的概率为 pᵢ，对于 i=1,⋯,k，其中 p₁≥p₂≥⋯≥pₖ，则产生 C 个连续相同样本的概率为 ∑pᵢᶜ，因为 ∑pᵢᶜ≤p₁p₁ᶜ⁻¹p₂p₁ᶜ⁻¹⋯pₖp₁ᶜ⁻¹=(p₁+p₂⋯+pₖ)p₁ᶜ⁻¹=p₁ᶜ⁻¹=2⁻ᴴ⁽ᶜ⁻¹⁾。</p>
+
+<p id="_82d1fc65-8668-60d2-c018-b6241bcfa3fc">e) 重复步骤 c)。</p>
+
+<p id="_0a305227-a30e-1cec-e70f-8602afee229b">该测试的临界值 C 可以适用于任何熵估计值 H，包括非常小和非常大的熵估计值。需要注意的是，重复计数测试作用有限，它只能检测到熵源的灾难性故障。例如，假设样本最小熵估计值为 8 比特的熵源的临界值 C 为 6（即重复 6 次），以确保每生成 10¹² 个样本的假阳性率约为 1 次。如果该熵源某种程度上未能使每个样本有 1/16 的概率与先前样本相同，从而每个样本仅提供 4 比特的最小熵，那么在重复计数测试发现这个问题之前，仍然需要抽取大约 100 万个样本。</p>
+</div><div id="_8db8eab5-6029-cb83-7bfb-f51d040ba86a"><h2 id="_6157ab26-b339-1c83-d8c3-d5ef3d985c41"><a class="anchor" href="#_8db8eab5-6029-cb83-7bfb-f51d040ba86a"></a><a class="header" href="#_8db8eab5-6029-cb83-7bfb-f51d040ba86a">14.3　D.3 自适应比例测试</a></h2>
+
+<p id="_e47a65e4-5b37-3222-f650-cbd008e62545">自适应比例测试的目的是检测由于某些物理故障或环境变化影响熵源而可能发生的大量熵损失。该测试连续测量一系列熵源样本中样本值的局部出现频率，以确定样本是否出现得过于频繁。因此，给定每个样本的评估熵，该测试能够检测出何时一些值比预期更频繁地出现。相比于重复计数测试，该测试可以检测熵源的更多的细微故障，而不像重复计数测试那样检测熵源的整体故障。</p>
+
+<p id="_7354bb4d-fdd0-cd65-f8f9-d5274bfecaf8">该测试从熵源中抽取一个样本，然后统计该抽取样本与熵源接下来输出的 W−1 个样本中值相同出现的次数。如果统计数值达到临界值 C，该测试将给出一个错误指示。窗口大小 W 根据样本空间大小进行设定。如果熵源的输出序列是二元序列（即熵源仅产生两个不同的值），那么 W 为 1 024；如果熵源输出不是二元序列（即，熵源会产生两个以上的不同值），那么 W 为 512。</p>
+
+<p id="_22a2130b-e23c-cbb3-c324-ed4c46baa3c1">假设 next() 为熵源输出的下一个样本，给定连续的熵源采样序列、临界值 C 和窗口大小 W，自适应比例测试执行过程如下：</p>
+
+<figure id="_7f6ccc83-9cd0-db6f-f0f8-d649cebadb39" class="sourcecode" spellcheck="false" translation="no"><pre>a)  A=next()；<br />b)  B=1；<br />c)  For i=1 to W−1<br />    If(A=next())<br />        B=B+1；<br />    If(B≥C)<br />        错误提示；<br />d)  返回步骤 a)。</pre><figcaption class="SourceTitle">图11</figcaption></figure>
+
+
+<p id="_86f03b27-466b-11f1-4b26-1d4f8e03a8e8">选择临界值 C，使得在 W 的窗口大小中观察到 C 个或更多个相同样本的概率最大为 α。C 满足以下关系式：</p>
+
+<div id="_48473bda-9970-51f7-847e-d0d7028419ba"><div class="formula">　</div></div>
+
+<p id="_c89d7330-7fd8-81e6-d9fe-9835160fd90c">对于二进制的熵源，开发人员可以通过检查 W−B≥C 来扩展测试，这可以确保出现频率太高的二进制值在第一个测试窗口中被捕获。</p>
+
+<p id="_efe8466d-6fdf-c90d-e21f-cf162a644f20">对于样本空间较大的熵源（例如，样本空间大于 256），设计者可以使用合理的方法将样本空间减小为一个较小的值。</p>
+
+<p id="_5913baa1-aecb-dd55-8285-9eacb59d9f87">表 D.1 给出了当 α=2⁻²⁰ 时，给定窗口大小、样本的不同最小熵估计值对应的自适应比例测试的临界值 C。</p>
+
+<table id="_f82c1ae2-55a8-0652-0137-8c3e63173a19" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表5　表 D.1　自适应比例测试的临界值示例</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">二进制数据 W=1 024</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">二进制数据 W=1 024</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">非二进制数据 W=512</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">非二进制数据 W=512</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">熵</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">临界值 C</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">熵</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">临界值 C</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">941</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0.5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">410</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0.4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">840</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">311</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0.6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">748</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">177</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0.8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">664</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">62</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">589</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">13</td></tr></tbody></table>
+</div></div><div id="_a8a1630a-1e00-dc69-5722-cbe3d9eb63d0"><h1 id="_1f5b99ed-daef-1c8b-60e5-40303e75be67"><a class="anchor" href="#_a8a1630a-1e00-dc69-5722-cbe3d9eb63d0"></a><a class="header" href="#_a8a1630a-1e00-dc69-5722-cbe3d9eb63d0">15　附录E（规范性） 基于SM4算法的RNG设计</a></h1><div id="_f4a20a9c-b6bc-22cd-58b6-21f00aab3603"><h2 id="_c2235455-b394-caca-a65a-e29b09cfe50e"><a class="anchor" href="#_f4a20a9c-b6bc-22cd-58b6-21f00aab3603"></a><a class="header" href="#_f4a20a9c-b6bc-22cd-58b6-21f00aab3603">15.1　E.1 参数函数说明</a></h2>
+
+<p id="_5b93517a-5a4f-9bf9-8aa2-b73add2138c4">本附录给出了基于 SM4 算法的 DRNG 设计实例的伪代码，该发生器的实例为 SM4_RNG，包括内部状态、初始化函数、重播种函数和输出函数等。SM4_RNG 使用的符号及参数含义如下：</p>
+
+<p id="_5b5b1936-b759-7cc7-ff7a-bac0db1f288f">||:数据拼接</p>
+
+<p id="_458a4e09-7788-f670-7b25-41e213306e22">V:比特串 V，为随机数发生器的内部状态变量，在每次调用 DRNG 时更新值</p>
+
+<p id="_f2a4b3e1-315b-d15a-3763-d65b2f4656cc">Key:内部状态变量</p>
+
+<p id="_4b96af69-59d6-6811-c8c4-5690a1819772">keylen:分组密码算法使用的密钥的长度</p>
+
+<p id="_f33527cd-d2f1-34db-7d7c-7ddf3b014dc6">reseed_counter:重播种计数器值，是一种内部状态计数器变量，表明自初始化或重播种期间获得新的熵输入以来，请求随机数生成的次数</p>
+
+<p id="_d043e4b4-8f3a-d360-3a33-4c5ecb0b1ed3">reseed_interval_in_counter:重播种计数器阈值，在软件随机数发生器重播种前，能够产生随机数的最大请求次数</p>
+
+<p id="_289b9b12-bf00-b79c-4e4b-c9195cad71b2">last_reseed_time:重播种时间值，指 DRNG 上一次重播种时间值，单位为秒</p>
+
+<p id="_94cc77cc-dac9-ed7d-1d2a-4182d2e7fee6">reseed_interval_in_time:重播种时间阈值，距离上一次 DRNG 重播种的最大时间间隔，单位为秒</p>
+
+<p id="_f6a7ab5b-f2a3-4b8e-eb1e-8ae68ef496ef">entropy_input:由熵输入源获得的比特串，用于确定种子材料和生成种子</p>
+
+<p id="_27dda02e-166a-f3fa-22cb-9990d3d9ac51">personalization_string:个性化字符串</p>
+
+<p id="_20d3b23c-5777-f18b-a254-4b2ad2fd24f4">additional_input:可选的额外输入的比特串</p>
+
+<p id="_b9d47140-77d5-5f47-2bb3-45139d279694">min_entropy_input_length:最小的熵输入长度</p>
+
+<p id="_dd6a5c12-ea64-dc01-8fba-42929a57d0bf">max_entropy_input_length:最大的熵输入长度</p>
+
+<p id="_9f3b7a3d-91b6-10ad-85e9-53150f1b770e">nonce:随机比特串</p>
+
+<p id="_271aa6e6-3201-65fb-6bf9-5d920caf0c78">seedlen:种子的比特长度</p>
+
+<p id="_5737afd5-44a5-370f-3ce2-10e179db22bb">outlen:输出函数输出的比特长度</p>
+
+<p id="_090f7fe0-9b63-1df0-d036-a3615c5bea05">blocklen:分组密码算法的输出分组的长度</p>
+
+<p id="_001f5e80-d4f4-5512-5260-31340b171c9c">seed_material:种子材料</p>
+
+<p id="_a92d5f68-6dd8-d50a-4ef7-8616165a25c7">min_entropy:从熵源获得并在种子中提供的最小熵值</p>
+
+<p id="_c24ccbc9-6f6e-f095-8ac2-7d4d4a9f6cb9">working_state:当前内部状态</p>
+
+<p id="_8709f3d6-3cf6-5ec4-a0f1-7f17c5b8e4e0">new_working_state:新的内部状态</p>
+
+<p id="_d557bc62-2fae-3272-5905-e785ca415ab3">status:函数的返回状态</p>
+
+<p id="_c48e802a-8c44-fe45-3c35-169811013cc4">input_string:SM4 派生函数（SM4_df）操作的比特串，长度为 8 的倍数</p>
+
+<p id="_acd1ebc0-7a89-e5a3-000e-75e36ce12c93">number_of_bits_to_return:由 SM4 派生函数（SM4_df）返回的比特数</p>
+
+<p id="_2bf9dfca-0e9c-c4e6-24b1-96659a5bb1d5">requested_bits:SM4 派生函数（SM4_df）返回的比特串</p>
+
+<p id="_04aa9398-d578-6f7b-4b51-ce22450ccb5c">output_block:SM4 算法返回的比特串</p>
+
+<p id="_477425c9-3fd1-5414-801e-92c58990700f">requested_number_of_bits:输出函数（SM4_RNG_Generate）返回的随机比特串的长度</p>
+
+<p id="_1bbb2a44-aab9-7678-399f-7ee6f4692539">returned_bits:输出函数（SM4_RNG_Generate）返回的随机比特串</p>
+
+<p id="_253a319d-24cd-dbb7-cdfe-aec361ada0c6">表 E.1、表 E.2 分别列出了 SM4_RNG 使用的参数要求和函数说明。</p>
+
+<table id="_6a4382ad-1713-bea8-a3f7-fe2583fe70e6" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表6　表 E.1　SM4_RNG 使用的参数要求</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">参数名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">参数类型</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">要求</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">V</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度为 blocklen</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Key</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度为 keylen</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">outlen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">128 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">keylen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">128 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">blocklen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">128 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">seedlen=outlen+ keylen</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">256 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">entropy_input</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">entropy_input 应至少具有 256 比特熵，其长度范围为 [256, 2³⁵)，单位为比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">min_entropy_input_length</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">256 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">max_entropy_input_length</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2³⁵ 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">nonce</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">—</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">nonce 应至少具有 128 比特熵或者预期重复概率不大于 2⁻¹²⁸，nonce 可以是随机值、时间戳、单调递增的计数器值或者它们的组合，长度范围为 [128, 2³⁴)</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">additional_input</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度不大于 2³⁵ 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">additional_input_length</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">[seenlen, 2³⁵)，单位为比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">personalization_string</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">长度不大于 2³⁵ 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">requested_number_of_bits</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">不大于 128 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">reseed_interval_in_time</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全等级一级：600 s；安全等级二级：60 s</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">reseed_interval_in_counter</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全等级一级：2²⁰；安全等级二级：2¹⁰</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">last_reseed_time</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取值为以秒为单位的时间值</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">reseed_counter</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">整型</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">初始值为 1，每调用一次输出函数自动加 1，最大值不超过 reseed_interval_in_counter</td></tr></tbody></table>
+
+<table id="_8950e1e0-2c2a-b6f3-3042-49d52fa8d7fd" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表7　表 E.2　SM4_RNG 使用的函数说明</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">函数名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">leftmost（V,a）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串 V 从左边起的 a 个比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">rightmost（V,a）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串 V 从右边起的 a 个比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">len（a）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串 a 的长度</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Get_entropy（min_entropy, min_entropy_input_length, max_entropy_input_length）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">从熵源获取一串比特的函数，要求返回的比特串（entropy_input），至少含有 min_entropy 比特熵，长度大于或等于 min_entropy_input_length 比特，小于或等于 max_entropy_input_length 比特</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">select（V,a,b）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">比特串 V 从比特位置 a 到 b 的子串</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4(K,V)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">使用 SM4 算法 ECB 工作模式加密 V（ECB 工作模式按 GB/T 17964）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM4_RNG_Instantiate（personalization_string,nonce）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">初始化函数：利用个性化字符串、nonce，对内部状态进行设置</td></tr></tbody></table>
+
+<table id="_c6b640f6-cb12-c647-e89d-e9e35894dcc9" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表8　表 E.2　SM4_RNG 使用的函数说明（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">函数名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4_RNG_Update (seed_material,Key,V)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">内部状态更新函数</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4_df(input_string,number_of_bits_to_return)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4 派生函数，对输入字符串进行密码运算，返回长度为 number_of_bits_to_return 的比特串</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CBC_MAC(Key,data_to_MAC)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一种基于 SM4 算法的 CBC 工作模式计算消息鉴别码的方法，按 GB/T 15852.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4_RNG_Reseed（working_state, additional_input）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重播种函数：在提供新的熵输入的情况下更新内部状态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4_RNG_Generate（working_state, requested_number_of_bits, additional_input）</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">输出函数：用当前的内部状态和可能的额外输入返回随机数，并对内部状态进行更新</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Get_current_time_in_second()</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">获取当前的时间值，单位为秒</td></tr></tbody></table>
+</div><div id="_05efe2bc-7690-6e36-3eaf-c13292403c90"><h2 id="_dff5518a-56d9-42a0-01c8-16b1523b511e"><a class="anchor" href="#_05efe2bc-7690-6e36-3eaf-c13292403c90"></a><a class="header" href="#_05efe2bc-7690-6e36-3eaf-c13292403c90">15.2　E.2 内部状态</a></h2>
+
+<p id="_81027eb4-5061-ef7c-7321-e8cb22520e71">内部状态组成为 working_state{V,Key,reseed_counter,last_reseed_time,reseed_interval_in_counter,reseed_interval_in_time}，定义如下：</p>
+
+<p id="_780297b3-757b-4761-8904-ade534b82b6c">——比特串 V，长度为 blocklen，每次一组长度为 blocklen 随机数生成时会进行更新；</p>
+
+<p id="_86e748e6-da9d-a05f-b5da-712f70eecb78">——比特串 Key，长度为 keylen，当生成预定组数的输出时，会进行更新；</p>
+
+<p id="_93f8154e-a5cf-a96d-eca9-35b9d74dfb8f">——reseed_counter，在初始化或重播种之后，请求随机数的次数，每次执行随机数生成操作时会自动加 1；</p>
+
+<p id="_77c25752-22e6-836a-efb2-9fa9e199cc8f">——last_reseed_time，上次 DRNG 重播种的时间值，单位为秒。</p>
+
+<p id="_f17fc6cd-c00d-4615-bac9-a49848b83996">——reseed_interval_in_counter，重播种计数器阈值，该值为常量值；</p>
+
+<p id="_06de5ba0-199f-5299-997e-4e9dd512e791">——reseed_interval_in_time，重播种时间阈值，单位为秒，该值为常量值。</p>
+</div><div id="_36bb7f9c-6696-b9f1-1162-88ccc8e09a0c"><h2 id="_959f6c11-9637-c9f2-9c95-bb30bff49d66"><a class="anchor" href="#_36bb7f9c-6696-b9f1-1162-88ccc8e09a0c"></a><a class="header" href="#_36bb7f9c-6696-b9f1-1162-88ccc8e09a0c">15.3　E.3 初始化函数</a></h2>
+
+<p id="_30eb80dc-2f23-8214-4b25-aa928414cc2c">SM4_RNG 的初始化函数如下。</p>
+
+<p id="_2d48aa92-89e3-91f5-dd1d-715daa5de7f8">函数定义：SM4_RNG_Instantiate(personalization_string,nonce)</p>
+
+<p id="_b048d022-aed0-9a32-add8-b52520692605">输入：</p>
+
+<p id="_46162da8-3d28-d95f-4af4-c450040a0d84">——personalization_string（可选）；</p>
+
+<p id="_8dad69f3-8fdf-e7c4-59e8-926b56cc8dfa">——nonce。</p>
+
+<p id="_ed186fbf-acd5-af25-495a-35b25f6f2146">输出：</p>
+
+<p id="_95e3f49a-2d9d-3e04-2665-c8eb8f235484">——初始内部状态，即 V，Key，reseed_counter，last_reseed_time 的初始值。</p>
+
+<p id="_f20a2f71-e20c-93ff-f39e-d5854e1152e5">SM4_RNG Instantiate 流程：</p>
+
+<figure id="_84f4921f-97a2-14ff-279b-4ee0147215bf" class="sourcecode" spellcheck="false" translation="no"><pre>a)  min_entropy=min_entropy_input_length;<br />b)  (status,entropy_input)=Get_entropy(min_entropy,min_entropy_input_length,<br />    max_entropy_input_length);<br />c)  如果(status≠"Success")，返回错误信息；<br />d)  seed_material=entropy_input||nonce||personalization_string;<br />    注：确保 seed_material 的长度为 seedlen 比特。<br />e)  seed_material=SM4_df (seed_material,seedlen);<br />f)  Key=0^keylen（keylen 位的零比特串）；</pre><figcaption class="SourceTitle">图12</figcaption></figure>
+
+
+<figure id="_96be4076-ad6b-98cb-6695-a7cd97c3da36" class="sourcecode" spellcheck="false" translation="no"><pre>g)  V=0^blocklen（blocklen 位的零比特串）；<br />h)  (Key,V)=SM4_RNG_Update(seed_material,Key,V);<br />i)  reseed_counter=1;<br />j)  last_reseed_time=Get_current_time_in_second();<br />k)  Return(V,Key,reseed_counter,last_reseed_time)。</pre><figcaption class="SourceTitle">图13</figcaption></figure>
+
+</div><div id="_a441d89b-1778-2f73-3b1e-d6d1758b8ab3"><h2 id="_331f6e5f-698e-940e-32d9-e46eaa471282"><a class="anchor" href="#_a441d89b-1778-2f73-3b1e-d6d1758b8ab3"></a><a class="header" href="#_a441d89b-1778-2f73-3b1e-d6d1758b8ab3">15.4　E.4 更新函数</a></h2>
+
+<p id="_05eb2f46-7368-28a9-1670-6dde39cf483d">更新函数 SM4_RNG_Update 使用 seed_material 更新 SM4_RNG 的内部状态。</p>
+
+<p id="_fde70686-170a-9a3a-bc57-348599e09414">函数定义：SM4_RNG_Update(seed_material,Key,V)</p>
+
+<p id="_d142badc-7219-ff27-8e70-8e0dccdf3906">输入：</p>
+
+<p id="_84532ac7-c6b3-8628-bc9f-c2857e0acff0">——seed_material：在初始化，重播种和输出函数中产生的比特串，长度为 seedlen；</p>
+
+<p id="_f7286c1a-7e3b-12b5-4346-57ecd6d4e23f">——Key：当前 Key 的值；</p>
+
+<p id="_76f0559e-522c-d2f1-3d99-fbf567d2b5df">——V：当前 V 的值。</p>
+
+<p id="_59958776-6c87-fd80-e065-61683b6c7080">输出：</p>
+
+<p id="_67016378-1d4d-d868-208e-6c1f26abb2e8">——Key：Key 的更新值；</p>
+
+<p id="_801f4f87-b97a-a869-175f-db7c440685ef">——V：V 的更新值。</p>
+
+<p id="_8e04804c-720b-2d4b-4912-4072c8e4dfdf">SM4_RNG_Update 流程：</p>
+
+<figure id="_15221686-edc9-2007-24f2-79180be09de9" class="sourcecode" spellcheck="false" translation="no"><pre>a)  temp=Null;<br />b)  While (len(temp)&#x3c;seedlen) do:<br />    1)  V=(V+1) mod 2^blocklen;<br />    2)  output_block=SM4(Key,V);<br />    3)  temp=temp||ouput_block;<br />c)  temp=leftmost(temp,seedlen);<br />d)  temp=temp ⊕ seed_material;<br />e)  Key=leftmost(temp,keylen);<br />f)  V=rightmost(temp,blocklen);<br />g)  Return(Key,V)。</pre><figcaption class="SourceTitle">图14</figcaption></figure>
+
+</div><div id="_a5fc50e6-ae4a-e9e6-3484-58d0d73de76e"><h2 id="_49f2b338-2669-72ec-eb2a-3761a5f7cae6"><a class="anchor" href="#_a5fc50e6-ae4a-e9e6-3484-58d0d73de76e"></a><a class="header" href="#_a5fc50e6-ae4a-e9e6-3484-58d0d73de76e">15.5　E.5 SM4 派生函数</a></h2>
+
+<p id="_2969755c-72d3-242e-b554-ce8f6d6374ba">函数定义：SM4_df(input_string,number_of_bits_to_return)</p>
+
+<p id="_57a789a4-5eb8-0b0c-21a4-ed59f726e84f">输入：</p>
+
+<p id="_135ff05f-6065-5f67-9780-41ae9655a905">——input_string：函数操作的比特串，长度为 8 的倍数；</p>
+
+<p id="_59e7c291-27b8-659e-72ad-7dbf20a90f09">——number_of_bits_to_return：由 SM4_df 返回的比特数。</p>
+
+<p id="_ae63d4aa-e63f-6d30-0c2f-7bc67ca7e206">输出：</p>
+
+<p id="_1d150f4b-d19b-7b35-3b29-8184a30861e2">——requested_bits：执行 SM4_df 的结果。</p>
+
+<p id="_d5566232-c708-4069-2670-b1e5c9b036d3">SM4_df 流程：</p>
+
+<figure id="_565768a2-9ea5-d1af-087e-b341e09afb6c" class="sourcecode" spellcheck="false" translation="no"><pre>a)  L=len(input_string)/8;<br />    注：L 是由 len(input_string)/8 产生的整数的位串，L 应该表示为一个 32 位整数。<br />b)  N=number_of_bits_to_return/8;<br />    注：N 是由 number_of_bits_to_return/8 产生的整数的位串表示，N 应表示为一个 32 位整数。<br />c)  S=L||N||input_string||0x80;<br />    注：将字符串长度和请求的输出长度添加到 input_string 中。如果需要，在 S 后面加 0。<br />d)  While (len(S) mod outlen≠0),S=S||0x00;</pre><figcaption class="SourceTitle">图15</figcaption></figure>
+
+
+<figure id="_23002166-f0a9-fd36-3af8-8a2078c6d066" class="sourcecode" spellcheck="false" translation="no"><pre>e)  temp=Null;<br />f)  i=0;<br />    注：i 为一个 32 位整数，如 len (i) = 32。<br />g)  K=leftmost (0x00010203...1F,keylen).<br />h)  While len(temp)&#x3c;keylen+outlen,do<br />    1)  IV=i||0^{outlen−len(i)};<br />        注：i 的 32 位整数表示形式由 0 填充到 outlen 位。<br />    2)  temp=temp||CBC_MAC(K,(IV||S));<br />    3)  i=i + 1;<br />i)  K=leftmost(temp,keylen);<br />j)  X=select(temp,keylen+1,keylen+outlen);<br />k)  temp=Null;<br />l)  While len(temp)&#x3c;number_of_bits_to_return,do:<br />    1)  X=SM4(K,X);<br />    2)  temp=temp||X;<br />m)  requested_bits=leftmost(temp,number_of_bits_to_return);<br />n)  Return(Success,requested_bits)。</pre><figcaption class="SourceTitle">图16</figcaption></figure>
+
+</div><div id="_2379afaa-359f-2b98-87f4-21b3bd725888"><h2 id="_cd269ca9-049b-855a-c1e6-b542169ac8b4"><a class="anchor" href="#_2379afaa-359f-2b98-87f4-21b3bd725888"></a><a class="header" href="#_2379afaa-359f-2b98-87f4-21b3bd725888">15.6　E.6 CBC_MAC 函数</a></h2>
+
+<p id="_71b66f4f-9f4a-dd99-b396-9c43f539a3ad">CBC_MAC 函数是一种计算消息鉴别码的方法，使用 SM4 算法的 CBC 模式。</p>
+
+<p id="_e89e4fe5-afd6-9d57-6ce6-ee54ed28290d">函数定义：CBC_MAC(Key,data_to_MAC)</p>
+
+<p id="_6e6a7cf4-ed71-78a5-9760-b628edbfcdc0">输入：</p>
+
+<p id="_29c114a9-ebc1-b5a2-0389-d799ff79616b">——Key：SM4 的加密密钥；</p>
+
+<p id="_01ef359f-8fd1-5380-01a2-c85f66c26f90">——data_to_MAC：要操作的数据（数据长度应是 outlen 的整数倍）。</p>
+
+<p id="_d399216f-9872-e9f9-a728-e2cd390d23f2">输出：</p>
+
+<p id="_7730078f-badd-f937-0da8-2f8e5513c2eb">——output_block：CBC_MAC 函数返回的结果。</p>
+
+<p id="_3db68817-3ca8-091e-46ec-f77c9551d70a">CBC_MAC 流程：</p>
+
+<figure id="_66d4c3b1-c1e0-880e-a376-66dd9b4830ef" class="sourcecode" spellcheck="false" translation="no"><pre>a)  chaining_value=0^outlen;<br />    注：将第一个连接值设置为长度为 outlen 个 0 的比特串。<br />b)  n=len(data_to_MAC)/outlen;<br />c)  从最左边的数据位开始，将 data_to_MAC 分割成 n 个 outlen 位块，形成块 block₁ 到块 blockₙ；<br />d)  For i=1 to n:<br />    1)  input_block=chaining_value ⊕ blockᵢ;<br />    2)  chaining_value=SM4 (Key,input_block);<br />e)  output_block=chaining_value;<br />f)  Return(output_block)。</pre><figcaption class="SourceTitle">图17</figcaption></figure>
+
+</div><div id="_ef6b9f4b-d3f9-5455-81ba-f3f5afdb41c4"><h2 id="_672b41e9-97ff-b3e6-93b6-ee0a5d8d5fce"><a class="anchor" href="#_ef6b9f4b-d3f9-5455-81ba-f3f5afdb41c4"></a><a class="header" href="#_ef6b9f4b-d3f9-5455-81ba-f3f5afdb41c4">15.7　E.7 重播种函数</a></h2>
+
+<p id="_d71cc4bd-7a50-16eb-6bfd-e162c9440f0c">函数定义：SM4_RNG_Reseed(working_state,additional_input)</p>
+
+<p id="_19500f7c-0d1e-7755-14a8-3ec79cd74933">输入：</p>
+
+<p id="_e91da9b7-d8cf-74ee-36a2-3a54315c1d64">——working_state：当前内部状态，即 V，Key，reseed_counter 和 last_reseed_time 的当前值；</p>
+
+<p id="_72875c55-68b2-2f73-620d-1029a6cfe663">——additional_input：额外输入（可选）。</p>
+
+<p id="_08663edc-f728-77ec-13ce-99e40399d4d1">——new_working_state：新的内部状态，即 V，Key，reseed_counter 和 last_reseed_time 的更新值。</p>
+
+<p id="_32e56c49-b842-9387-5065-f4448d1a0b89">SM4_RNG_Reseed 流程：</p>
+
+<figure id="_882add74-2576-e268-d304-b979dba1db49" class="sourcecode" spellcheck="false" translation="no"><pre>a)  min_entropy=min_entropy_input_length;<br />b)  (status,entropy_input)=Get_entropy(min_entropy,min_entropy_input_length,<br />    max_entropy_input_length);<br />c)  If (status≠"Success"),返回错误信息；<br />d)  seed_material=entropy_input||additional_input;<br />    注：确保 seed_material 的长度为 seedlen 比特。<br />    seed_material=SM4_df(seed_material,seedlen);<br />    (Key,V)=SM4_RNG_Update(seed_material,Key,V);<br />e)  reseed_counter=1;<br />f)  last_reseed_time=Get_current_time_in_second();<br />g)  Return(V,Key,reseed_counter,last_reseed_time)。</pre><figcaption class="SourceTitle">图18</figcaption></figure>
+
+</div><div id="_2260779a-7dac-06d9-1477-990dd82b07e0"><h2 id="_479fc060-eb45-f561-eeb8-14c30504f680"><a class="anchor" href="#_2260779a-7dac-06d9-1477-990dd82b07e0"></a><a class="header" href="#_2260779a-7dac-06d9-1477-990dd82b07e0">15.8　E.8 输出函数</a></h2>
+
+<p id="_658c284a-7f91-ccaf-e42e-cd1d44b40d5f">函数定义：SM4_RNG_Generate(working_state,requested_number_of_bits,additional_input)</p>
+
+<p id="_c1b5e054-7fb5-9404-95b4-de42d9783e3b">输入：</p>
+
+<p id="_f57fd290-2e1d-dc82-00c9-0c6527064a15">——working_state：当前内部状态，即 V，Key，reseed_counter 和 last_reseed_time 的当前值；</p>
+
+<p id="_4caf0b20-e5f8-3de2-b882-54d259be50e2">——requested_number_of_bits：返回的随机数的长度，最大为 128 比特；</p>
+
+<p id="_a2f6e72b-bc9a-b5da-7eab-c1ae4cbea33c">——additional_input：额外输入（可选）。</p>
+
+<p id="_c58510e5-72e8-44a0-06a4-23190536afd5">输出：</p>
+
+<p id="_268cd683-cccd-8ca4-3625-1307c8e66c5c">——new_working_state：新的内部状态，即 V，Key，reseed_counter 和 last_reseed_time 的新值；</p>
+
+<p id="_a155d783-3bc2-7bf2-8643-43e81d55f3ef">——returned_bits：每调用 1 次输出函数，返回的随机数。</p>
+
+<p id="_6477f077-2989-4f8b-9730-fec97fa1fdbf">SM4_RNG_Generate 流程：</p>
+
+<figure id="_3e12bfbe-0bd6-e1ba-23dd-3f863f7b3360" class="sourcecode" spellcheck="false" translation="no"><pre>a)  如果 reseed_counter&#x3e;reseed_interval_in_counter，或者 Get_current_time_in_second()-last_reseed_time&#x3e;reseed_interval_in_time，则执行 SM4_RNG_Reseed，否则继续执行下述步骤；<br />b)  If (additional_input≠Null),then:<br />    1)  additional_input=SM4_df(additional_input,seedlen);<br />    2)  (Key,V)=SM4_RNG_Update(additional_input,Key,V);<br />    Else additional_input=0^seedlen;<br />c)  V=(V+1) mod 2^blocklen;<br />d)  output_block=SM4(Key,V);<br />e)  returned_bits=leftmost(output_block,requested_number_of_bits);<br />f)  (Key,V)=SM4_RNG_Update(additional_input,Key,V);<br />g)  reseed_counter=reseed_counter+1;<br />h)  返回（Success,returned_bits,Key,V,reseed_counter,last_reseed_time）。</pre><figcaption class="SourceTitle">图19</figcaption></figure>
+
+</div></div><br /><div><h1 class="Section3" id="_0f3c1023-f412-0981-c386-4a6e525a969d">参考文献</h1>
+
+<p id="_12ab4d8c-94c3-8c3b-fa55-d22d04e14f50">[1] NIST SP 800-90A Revision 1,Recommendation for Random Number Generation Using Deterministic Random Bit Generators,June 2015</p>
+
+<p id="_509bde11-098e-e35a-6414-6a6b74e48ed5">[2] NIST SP 800-90B,Recommendation for the Entropy Sources Used for Random Bit Generation,January 2018</p>
+
+<p id="_35e305e6-eaf0-5d09-29f2-5f7d6d73a5a6">[3] ISO/IEC 18031, Information technology—Security techniques—Random bit generation,November 2011</p>
+
+<p id="_9ffa8e08-f6c6-ccb0-f699-2fe6010f3b13">[4] Feller W. An introduction to probability theory and its applications: volume 1 [M]. New York: Wiley,1950</p>
+
+<p id="_1d3e0e7a-fd76-5125-2ed3-64ac0ddfacff">[5] Zhu S, Ma Y, Li X, et al. On the analysis and improvement of min-entropy estimation on time-varying data. IEEE Transactions on Information Forensics and Security, 2020, 15: 1696-1708</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>

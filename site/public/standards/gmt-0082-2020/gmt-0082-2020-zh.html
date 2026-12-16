@@ -1,0 +1,3004 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>可信密码模块保护轮廓</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0082-2020/" title="Standard record page">GM/T 0082—2020</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/c32c8844bcf45d8fee4858cf91547c62847af90960d845e05549334d59dac7e5">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0082-2020</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,R0lGODlhWAIxAcQQAH9/f7+/v0BAQBAQEO/v79/f3yAgIGBgYJ+fnzAwMM/Pz1BQUI+Pj6+vr3BwcAAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAABYAjEBAAX/ICSOZGmaRdAAbOu+cCzPdG3feK7vfO//rECgcCoaj0agctlDOp/QqHRKDTCvWBmVRGg4BI+weEwum8/otHrNbrvf8Lh8Tk8LAIGtvs7vywF6gYKDhFwDfoiJZ3oIC4qPkJGSk5SRAwd5hUeVnHADBJqhoqMjAJ2na1MEAIeorq+wsbJiBgikJLOyDre8vVIFrbmoUqzCxsfIyWu1vMqnRL7R0iUHzpVQAQbW29zdqAIKpN6SC9Pm0QrjkE4EDurv8PFyDKPyiZnn+aJg9nxICgn6CRzYbwEoTQTrCNDHsFCAhHOOKAgGsaJFZAmgEboYx1bDj1u0cWxjBAHFkShT/3IaEG6jymUgY0ZB8FJNkYc1c+pMxNLlTjOAZAotQkDkzzEnJh5dyrSNgYOBmo75NLQqCVNSH5ggcDKr16YJBn19ENTqUK5eTQQcy7bprqhjNZqNWS3t1bZ4mTaA+/XAXJkFxpJIl7fwTqpb2uL7y5CfXRGODUtW+ZZK24WMGeL8OoLm5M8q5UbBuzdzvrWcRRgFzdqiX8ttDZg+51kwhAatc18U/SQvvdnRiraFrLt4wsqj8SIGzgsrWwiBjUvvNwA23rLMR6EdzmC6d3mlk+flnZ2QO7wQUH9f3+21eLzuyxeKjpcA+/vdZEuR3FI+IUd54YbfgM6QZ4RkmPknyP9m1xHoIDLh9SbZYgpSEdllD2aYC3ZOTKZfhVTUltdqGpZ4SjnvFeYRiFKQaOKLMJqRoISSLceiE87FqOOOD4SVYmEc3khUVzwWqeF+nw1goJAjnGfkkyUi+Vl8TJZAH5RYOijlZ/1VSUJdWeZkgABklmnmmWimqeaabBIp3ZaTzeglBAyGydElCCxZlQKNfAfnZBRWeaGdEDGjIAEMuMjan5L5OKeAhFY0wIosFqMbo5JRyqSikdpjkJcAXfqjh1AJ2V2nCVHJJAEALjrqZEFWuB2qAsVaJZifYVpjqSDmSKs8qs6ZnqtQGBesfFf+Go+jwhoCmq6T6QkcrsrC02X/syNAKhm0CLJYZ7Xq2IrtoOi9Clqg2ZELLjc2YkvCt+UWKx2z5cG7LjfHujvstuaCpilznN5rzbX6jnCqYdx66J+IAndTXcEnJBsvjdKJO9esDXeDIsQmBPwYxca1m5mvGW9jsb7qpiavd8hlBkzJ40TIcSn8ruydtEJRC7M16HJM8nP9trYxY4Tt3E3PEP9sm83eIS1UykYf47S+SqsM8nRyWmVv1MhM7W7VH3d4379Decy1MF5jC3ZWCbf2oVUMn61M2s2uLVXbrZ2sj3Byb0O3sHY3hTdrIoMUeN+x/D3n4UsNzpre5mCMeDKKe8n4UY6zhvM0Ok8u9cwmXP5T/+ag5XuOxJ5/DvpdCActXeWkQJ26LLAzKfpOpIOWdT5bzz5L7ULerlPuoMl8mu/OAH+j8DkR/9nb+cSNPNqrs16Y85/9lg/f03ddPc2tMz1g4b4w370kylda89UDQh6K5Ofnkn6v64ut4eaaOBm/MfNXaP5L2CudOVC3P9p9TwT/U0kAQUOwW7SqgNQ7YAJTssDP7G4UvYOgK/qnoAmipIKf4eARZKfBU4hQPh4cCQgV1gvplRAWJyxPCjmywsmQTRNme2EnYpidGV6khru6hQ91OAceMmeIFQGiZNwnBfgR8RVGBA4SIaJEwyhpFPp7YuIOCIEpJqSKhjEdFQioRf9URHE2XiQIGA3TQD10roxm5GIaB7LGwlywCnCUnxzrh4QicZCEeZzEGU0zR4HUsTD02oK2AgnFPYaPfS+6YRRyyEj0OfJ6rnvQUwJxsEo2UoJ83ISRmFgCJ3qSE4McWSgPZCTyIaGQpzxDKhkDS3scUjJijFgstwjKR9rPSPgbwRt3SYlZ/qWW8rhlt6KQQWJGwphzQWY8lDmhKADSmYqAplmkCQ9qGiaRN8HmJ7/HzXd40zCSJAElxXmPS+blnIWB3glcyE5L9hKT4hvlEUxZz2e6c2K/hJIry8lObVqFoOOAp2FaNoKX9dOE/xxOJmNEnmE+FBIGrQpCvaFQwwz/TQRFuygqIwq0fEKJQtcUaR8yykV3dWpGzVQpIlja0mahakXrlCkfaFrTOaFKP/TUaTZ7SlRB0AoA3BOqIIvKVOtEagBZVKo/m0pVSEo1fjytaoWuqsOsatU/XH2hV79anrCWcKxkZY5ZNYjWtM5mrRBsq1szA9cCynWuf6nr/u6KV7PoFat9Jetfz8fXwA5lsN0rrGFlgtjpKXaxIGks8h4L2YZI1neUraw+Lju7zGr2HJxNnWc/O43Qem60pI2GaSeH2tT2YrWIa61rbwHbvsl2tvWo7dlui9tQ6Ha3vT3gb7nG2+D6ZLgwK65xjYrcnSl3uXtobnKhCzrpTpe6/xyzbsmei92Oavd13YXYdxvG3fBadbydKq95+4jedal3vaxsb7UeiwA22fe++M2vfvfL3/6yybvyZc1jNxo29gb4VwOGEoAPDKhjKniiDOZRgp+04AgXZsJGqrCF8YLhIml4w2zpMI8+DOKviHhHJC5xVk6soxSruCksjpGLX7yUGMNoxjT+iY1fhOMc62THJuqxj2sC5ChBeMgEKvKRjoxk/Cg5Q0JuMkqe/KAoS5kjVNYSk6/8nSwTyMpcroiXBwTmMCdkzPgps5kHgub7qHnN/Wgze94MZ3nIeT10rjM87uynLeu5NXz2Tp7/PI5AT2fQhD6agyns50Q3OJoPNv+po6dj6Dc1etIXJunSzotp3bx3CwTmBqI7TTlNWy2gpAbvPd956VSP5dNUCPU2Ru3qCJJzlUWoddNMXWBR6to4sJ6CrK1B61/z8ta+NLCxcxNsYuD6BMsuTrOjMGxnFDvacVw1QJWN7RDymm2t7vZOpg2Faivj2uKuBLmfYO5koDvdS9W2RCUN71d/+27hrrdK1o2jZ5tA39WUd0k5DXAY31tw+S44lg/OlHcrfKYMb1zCHy7miGNu4hQ/s8VHh/GMs3njuOu4x+MM8uGJfOR2LnnzTu6NnH4zj/x+pb9LoJfv3AHmKq+Jw90AgZTmRQHtPmnOAcjybtBpOn4J+pP/Yn4EpRtj5yTpechA4XQ/Dl2BRRc1dIwTlKpL+OoUzPqsRWDREYGvjExPwsxxIfGtM/vsWkx7Ebw+C6izwXoWxPsT5X4CusvC7qkYAT/b0iW/x4jvoVv7CBpOgk6GsQSGhxHiIa94ETBenZO5ot6JOPnNDxzVKyfBIq+TeDh2Hu7b9jXHS+Dzw/CqizgX+KZBr3MTxHQp2vO8WMH+QbET+wQPHIs8ERh7ZOOT4CrUJWnmXvzqRf4VgLdJEaIqlTs+30SnJ36yVR/yEwxex2o3Pe+TT++wM/8rH6W8+GV/am6b3AguR4merl+i7MN++/FdfRGCmhOGqh/t40dDvmdt/0jQehbhStoHgOzXa/nXfUZweyOhN/SnIfY3gZ0QfWnwBMGnE8NXegpofKxWfr2HBGSkEumEepwXgD80gOf2BNSnEuDUd823OhbICRiIBlDwfRdBNzXoIBVYeRBwef2mE3fkgXGnghZxg4swSToRTD2YZEiYRCzobjORE7mke2cVhVQ0hcgwBQYID5pXbjMIOk84CUpoBlMAgfZASvf3gc4HhEIIBRsoKa8nc+sHgqnXgO8XBSU4ECcog3f4hviXa20nBS84EB1oh25Ig3BYiFGgg/FQO2XoZFr4RVx4DHowiWNQhE03hjOjietwiU+nB/HHDcADiuvxg4MIbY4oBf/89w5XeH6LSIaNeHF6oB4CEUxGuHeVqEaiKAwLkhBs+H9HuIDgJoLkpwdfeAwIOISz+Im1qH9b0IfdkHug5ok+E40O6Eb9kIjUho1Jo417qAeQqAx/6IzFiIfzhnwCOAgTyIliGIiMuIr/1opbkFSFVgio2GW9SEe/mAua8IrIkH6ZCI4Fs4+JcIZlEAq4yA262InySIv0SHP2qAdqKAuxyG4GSTXiGHqFsIyn0IzOFpHQOJFsZ4vz4Q3DCJHPmI0muXgVGQhlNwubFAoISWn9aEj/WHeiUI6vcI4j2ZLh+JKWF5OB4HQxKAg3qWrq+Hnu55GagI/8QwpLCWw52Q//CkkGtyCQ3yBEG/k1HVl7pNCQs9BG7phHxlOSx0d7REcKFzkJGSlsebSSQgKSbcmOK3gLdokIYTgKVVkcBMkxpTiOTymWpECNnECXGglHD1M9iIlwyNiOtzCTlCCSRxlIp+d4eUiIKEkKPgkJ1uiXgRSXTEKWTsl9hCmaseCN+shID+ktubKTf+cLUtkJaSkKf2ksq7OXd8mWWOcLXKkI8EgIuWkcZjknmhmCeJmE0jCYdWBMxVkcCVCHc6IUsRmZeekLb1kHpFmQlRSYVUIAprmZrNiZvcCbbvCa1+hJ3ckc4tkaWYkU0xBSlOB/XnlKB0CdIFIA46mcvml+0kCZ/3xgma0ZSwlwnPLRAG5ClEFolKPgUJOgmLHmTEh1IwUwh9e5nFJoDnPEmqpJTFCFoH8RAALqn4XZm8GxoH0AlJoQnfhhAAfAAEIwozRaozZ6oziaozpaowCwACr6LLIZC/oQnHCQlM2Bcr+poVuYD86pBizlohQXn2KgGZAwnB+KpJL5nyOYD+g5Bup5lliajFoqpuZAn3zQnsQZpmSKmlB5DiWqBgR6pWq6pEpqiQwBoXUgoUp5FP1pbFIaBobTB3EqpzXRpXD2p1rxEZ9pBixKlUcBpUKFqDFBpGXgoeVzFKPXbZIaE006VpD6APahb5sKEtv5AFbaC5+6L/A2qv8g8YUiGg2pmpzRxqofYaZrgKa4iTmPmWq0+hFv+gBfmqsch6F+GqSwMBR4qgZ62qIXV6qE1qsfcTiDiqq2aKhcBq0NAYmhGa226Kx6hq0NIatjYKkcipLWKmXg2hBm06iwipLJWqzYyZxVkalicKrTkKqNJ27p2hApU1j4SgLEyqvGCn1mYS/gya3SCAHvOasD6wp/0TnBeqQJCwHWCa916otmITH2GRP/WgIVq2v7irBhMK33ap4j8LEF9KP4Fq8bahazsqz3uY0e26epcwCfynMNOwyMcSo1CWkTywUB6zn0cLNRx7J0OhfawK7n0LFGwAAqyzUHmoAmyqaGORdUDWCkMsG0RlAA52onA4AdRHt3OXsKsxGx7fqzN9G1UHIAohG2gWe0dvpZWusEARC06wJV5OG20ge3GCu3JvsEBcAANNspA7AA6aS3GTi2F5hanxoCADs=" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0082—2020</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">可信密码模块保护轮廓</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Trusted cryptography module protection profile</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_42de01c8-40b7-1ca1-b934-535e6a194b78">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_81249597-22cc-58bf-5db3-9c09d4ece386">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_47900e53-bdd4-8863-8ba2-5e6cf8414040">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_59761fe2-7db4-bc37-6c72-ee351bfa869e">      
+  
+  5　术语和定义
+</a></li>
+<li class="h1"><a href="#_b7b5677e-e9be-7e9d-327e-dc67d5f55a73">      
+  
+  6　缩略语
+</a></li>
+<li class="h1"><a href="#_1459f3e4-7927-59d2-4f56-a005abb0756d">      
+  
+  7　TOE 描述
+</a></li>
+<li class="h1"><a href="#_549dbb9f-b1bf-fefc-10fb-287196f238ab">      
+  
+  8　TOE 安全环境
+</a></li>
+<li class="h2"><a href="#_0446d7f2-bacf-e160-f5eb-5e93f64d9963">      
+  
+  8.1　使用和环境假设
+</a></li>
+<li class="h2"><a href="#_48e67f25-146c-92b6-409d-8090d9fff6b5">      
+  
+  8.2　威胁
+</a></li>
+<li class="h1"><a href="#_6c72125c-16ea-6c27-94a0-ea86d3e3eb2d">      
+  
+  9　TOE 安全目的
+</a></li>
+<li class="h2"><a href="#_473b2235-60fc-9c21-bed3-2ff3c1677639">      
+  
+  9.1　TOE 安全目的
+</a></li>
+<li class="h2"><a href="#_f5a51bbf-d45a-61be-c075-b0f3588727d6">      
+  
+  9.2　环境安全目的
+</a></li>
+<li class="h1"><a href="#_f41c9648-cb75-1bf6-6dee-2135a73286bf">      
+  
+  10　IT 安全要求
+</a></li>
+<li class="h2"><a href="#_919601ba-3e74-69bb-510e-08372b54eded">      
+  
+  10.1　概述
+</a></li>
+<li class="h2"><a href="#_22c7424f-2b6f-fc7e-eab7-9c7ab75bb8ce">      
+  
+  10.2　TOE 安全功能要求
+</a></li>
+<li class="h2"><a href="#_f288ba4e-bdf1-2cd6-3901-5cba90df658b">      
+  
+  10.3　TOE 安全保证要求
+</a></li>
+<li class="h1"><a href="#_1eb22124-7cb9-6d14-6afb-1123ae2d869a">      
+  
+  11　基本原理
+</a></li>
+<li class="h2"><a href="#_9a8e9226-0321-f973-743e-8dff3fac526e">      
+  
+  11.1　安全目的基本原理
+</a></li>
+<li class="h2"><a href="#_9f73f8b9-5607-bbad-cb19-52ba6c72f50b">      
+  
+  11.2　安全要求基本原理
+</a></li>
+<li class="h2"><a href="#_f3ca12f2-e92d-a0ed-4803-0e82c227ee7c">      
+  
+  11.3　安全保证要求原理
+</a></li>
+<li class="h2"><a href="#_9802cc96-6d85-3937-6b39-8122f1247201">      
+  
+  11.4　依赖性原理
+</a></li>
+<li class="h2"><a href="#_99d79c5f-9f9f-4103-5b27-3dbb47d35507">      
+  
+  11.5　以安全目的为基础的安全功能要求
+</a></li>
+<li class="h1"><a href="#_14e63367-9906-2bc2-2ac9-cff85700f801">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_42de01c8-40b7-1ca1-b934-535e6a194b78"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_42de01c8-40b7-1ca1-b934-535e6a194b78"></a><a class="header" href="#_42de01c8-40b7-1ca1-b934-535e6a194b78">1　范　围</a></h1><p id="_d27198af-ff8b-5daa-9f7f-7ed2d1866405">本文件以 GB/T 29829 和 GB/T 18336 为基础，构建可信密码模块的保护轮廓，对符合评估保障级第 3 级的 TOE 的定义、安全环境、安全目的、安全要求等进行了详细说明，并给出相应的基本原理说明。</p><p id="_783de0d5-c6c9-0ead-b64a-b5aa47b22cd7">本文件适用于可信密码模块相关产品的生产、测评与应用开发。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_0b52c026-eaa6-ec6d-94eb-7c272892ad46">GB/T 18336（所有部分）　信息技术　安全技术　信息技术安全评估准则</p>
+
+<p id="_55045132-4c3d-acdf-4331-025043836b1c">GB/T 29829　信息技术　安全技术　可信计算密码支撑平台功能与接口规范</p>
+
+<p id="_9d65f956-75cf-f466-56a4-fb5edad71471">GB/T 32905　信息技术　安全技术　SM3 密码杂凑算法</p>
+
+<p id="_73a01854-9dab-9bac-e6e4-9141772bb20d">GB/T 32907　信息技术　安全技术　SM4 分组密码算法</p>
+
+<p id="_c6f28712-1814-a9e7-1590-b017dec517ca">GB/T 32918（所有部分）　信息技术　安全技术　SM2 椭圆曲线公钥密码算法</p>
+
+<p id="_fcf53900-258a-33a5-fdbf-9fb5f351b40f">GM/T 0012　可信计算可信密码模块接口规范</p>
+</div><div id="_81249597-22cc-58bf-5db3-9c09d4ece386"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_81249597-22cc-58bf-5db3-9c09d4ece386"></a><a class="header" href="#_81249597-22cc-58bf-5db3-9c09d4ece386">3　目　次</a></h1><p id="_52c29f8c-6a83-659f-49ce-979259d0c01c">前言 …… III 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 2 5 TOE 描述 …… 2 6 TOE 安全环境 …… 2 7 TOE 安全目的 …… 4 8 IT 安全要求 …… 5 9 基本原理 …… 19 参考文献 …… 29</p></div><div id="_47900e53-bdd4-8863-8ba2-5e6cf8414040"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_47900e53-bdd4-8863-8ba2-5e6cf8414040"></a><a class="header" href="#_47900e53-bdd4-8863-8ba2-5e6cf8414040">4　前　言</a></h1><p id="_a37e86b1-377b-d7e8-f1be-f7c7252dce7e">本文件按照 GB/T 1.1—2020《标准化工作导则　第 1 部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_de38442c-30ee-34c6-ac0f-d9ee337f9a6b">本文件起草单位：中国科学院软件研究所、同方股份有限公司、国民技术股份有限公司。</p><p id="_9a13cc01-41c4-f246-a7df-97d1b060b0d3">本文件主要起草人：赵世军、秦宇、初晓博、冯伟、刘孜文、胡浩、常德显、张倩颖、邵健雄、郑必可、刘鑫、汪丹。</p></div><div id="_59761fe2-7db4-bc37-6c72-ee351bfa869e"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_59761fe2-7db4-bc37-6c72-ee351bfa869e"></a><a class="header" href="#_59761fe2-7db4-bc37-6c72-ee351bfa869e">5　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_1e3edb7a-0eed-be44-7091-e02d318ce6a2">下列术语和定义适用于本文件。</p>
+
+<div id="term-可信计算平台-trusted-computing-platform"><h2 class="TermNum" id="_1dd6ad51-7064-3830-7763-48f705d76bc5"><a class="anchor" href="#term-可信计算平台-trusted-computing-platform"></a><a class="header" href="#term-可信计算平台-trusted-computing-platform">5.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>可信计算平台</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>trusted computing platform</dfn></b></p>
+<p id="_b6643418-ef80-4384-84a3-6b00c5352329">构建在计算系统中，用于实现可信计算功能的支撑系统。</p>
+
+
+<div id="term-可信密码模块-trusted-cryptography-module"><h2 class="TermNum" id="_cc917c23-96e7-5437-b975-58e5b5f0f325"><a class="anchor" href="#term-可信密码模块-trusted-cryptography-module"></a><a class="header" href="#term-可信密码模块-trusted-cryptography-module">5.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>可信密码模块</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>trusted cryptography module</dfn></b></p>
+<p id="_fdc2f2d3-05bf-fa5d-7db2-4da2a87f627d">可信计算平台的硬件模块，为可信计算平台提供密码运算功能，具有受保护的存储空间。</p>
+
+
+<div id="term-密码模块密钥-TCM-endorsement-key"><h2 class="TermNum" id="_e8269ac7-25bf-b529-0629-cbd514d3c41d"><a class="anchor" href="#term-密码模块密钥-TCM-endorsement-key"></a><a class="header" href="#term-密码模块密钥-TCM-endorsement-key">5.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密码模块密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>TCM endorsement key</dfn></b></p>
+<p id="_b47ce68d-4c16-f402-3962-691a1c38b5bd">可信密码模块的背书密钥。</p>
+
+
+<div id="term-存储主密钥-storage-master-key"><h2 class="TermNum" id="_e9b47f9a-05fd-e88b-d2c8-e18a26d78e1d"><a class="anchor" href="#term-存储主密钥-storage-master-key"></a><a class="header" href="#term-存储主密钥-storage-master-key">5.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>存储主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>storage master key</dfn></b></p>
+<p id="_4fda3f91-003a-c2c4-fd0c-906bb623047c">用于保护平台身份密钥和用户密钥的存储主密钥。</p>
+
+
+<div id="term-可迁移密钥-migratable-key"><h2 class="TermNum" id="_b9928e6f-f026-646c-ce55-485652704a11"><a class="anchor" href="#term-可迁移密钥-migratable-key"></a><a class="header" href="#term-可迁移密钥-migratable-key">5.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>可迁移密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>migratable key</dfn></b></p>
+<p id="_d656d899-6a78-d7d4-0dcd-e519390f7acf">可被迁移到其他特定可信密码模块的密钥。</p>
+
+
+<div id="term-不可迁移密钥-non-migratable-key"><h2 class="TermNum" id="_c5e6006c-be51-6c18-fc16-5d0588ca595c"><a class="anchor" href="#term-不可迁移密钥-non-migratable-key"></a><a class="header" href="#term-不可迁移密钥-non-migratable-key">5.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>不可迁移密钥-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>non-migratable key</dfn></b></p>
+<p id="_94984ac1-97b1-e1e2-1535-e6764c719560">不能够被迁移到特定可信密码模块外部的密钥。</p>
+
+
+<div id="term-SM2-算法"><h2 class="TermNum" id="_b466a85c-64d4-62e5-bf70-2181394f5d9f"><a class="anchor" href="#term-SM2-算法"></a><a class="header" href="#term-SM2-算法">5.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>2算法</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>SM2</dfn></b></p>
+<p id="_47339d9a-d936-3aa4-4256-087f0296e581">由 GB/T 32918 定义的一种公钥密码算法。</p>
+
+
+<div id="term-SM3-算法"><h2 class="TermNum" id="_88b00bc4-10e1-9ef7-594a-e85ea6a64d02"><a class="anchor" href="#term-SM3-算法"></a><a class="header" href="#term-SM3-算法">5.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>3算法</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>SM3</dfn></b></p>
+<p id="_88235d76-0294-0fa1-3b4f-215bbbc37860">由 GB/T 32905 定义的一种密码杂凑算法。</p>
+
+
+<div id="term-SM4-算法"><h2 class="TermNum" id="_1ea47993-21da-401d-bfd9-363a5ff26e78"><a class="anchor" href="#term-SM4-算法"></a><a class="header" href="#term-SM4-算法">5.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>4算法</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>SM4</dfn></b></p>
+<p id="_fe7216e6-4007-b7c5-ffba-80f079a1eff6">由 GB/T 32907 定义的一种分组加密算法。</p>
+
+
+<div id="term-HMAC-算法"><h2 class="TermNum" id="_6299ec76-0a45-f31a-d36c-271b96df2d68"><a class="anchor" href="#term-HMAC-算法"></a><a class="header" href="#term-HMAC-算法">5.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>算法</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>HMAC</dfn></b></p>
+<p id="_d5c88aab-ee37-6b5b-0e14-4688f66f271a">利用密码杂凑算法和秘密信息产生的消息验证码，本文件采用的密码杂凑算法为 SM3 算法。</p>
+
+</div><div id="_b7b5677e-e9be-7e9d-327e-dc67d5f55a73"><h1 id="_c05ba96f-ed2f-7e97-149a-11fd85bdc712"><a class="anchor" href="#_b7b5677e-e9be-7e9d-327e-dc67d5f55a73"></a><a class="header" href="#_b7b5677e-e9be-7e9d-327e-dc67d5f55a73">6　缩略语</a></h1><p id="_6f7dead5-9bd6-ae50-532f-eaa598475a1f">下列缩略语适用于本文件。</p><p id="_2a88ade5-d1f2-3687-6363-83dce57d42b5">EK：密码模块密钥（TCM Endorsement Key）</p><p id="_8dd76b28-5fd6-e067-2a79-f335bebe176b">IT：信息技术（Information Technology）</p><p id="_518adaf5-aad5-3f5a-d5de-66b1f79df8a1">SF：安全功能（Security Function）</p><p id="_4f411039-0993-ce86-a875-4342fcb11635">SFP：安全功能策略（Security Function Policy）</p><p id="_6be526cb-137a-4115-ce19-6a24d2422c57">SMK：存储主密钥（Storage Master Key）</p><p id="_b1258e39-5e55-b6d2-c23f-c16acfc3fee4">SOF：功能强度（Strength of Function）</p><p id="_27371f0c-6c0b-3f0a-3ef7-5a03d29b96fd">TCM：可信密码模块（Trusted Cryptography Module）</p><p id="_63325f13-dc8d-9066-f3a3-191b23d084d1">TOE：评估对象（Target of Evaluation）</p><p id="_0cc288d3-12c1-fa44-6581-95acde63d70a">TSC：TSF 控制范围（TSF Scope of Control）</p><p id="_808ff9b6-4768-400a-6355-3925feb392dd">TSF：TOE 安全功能（TOE Security Functions）</p><p id="_624cf440-94ad-1ef8-1a89-e81632227c02">TSP：TOE 安全策略（TOE Security Policy）</p></div><div id="_1459f3e4-7927-59d2-4f56-a005abb0756d"><h1 id="_d243ca2d-3ab7-752d-4dd3-30f9f2bfc6e0"><a class="anchor" href="#_1459f3e4-7927-59d2-4f56-a005abb0756d"></a><a class="header" href="#_1459f3e4-7927-59d2-4f56-a005abb0756d">7　TOE 描述</a></h1><p id="_02b8d890-c1a9-937e-416b-0160194af08b">本文件的安全要求适用于 TCM。本文件所指的 TOE 是 TCM，在 GB/T 29829 和 GM/T 0012 中定义。</p></div><div id="_549dbb9f-b1bf-fefc-10fb-287196f238ab"><h1 id="_644d8e93-6d53-b59e-0351-1f75c62c1311"><a class="anchor" href="#_549dbb9f-b1bf-fefc-10fb-287196f238ab"></a><a class="header" href="#_549dbb9f-b1bf-fefc-10fb-287196f238ab">8　TOE 安全环境</a></h1><div id="_0446d7f2-bacf-e160-f5eb-5e93f64d9963"><h2 id="_1d87f53c-cc28-b0ff-02b7-d5c281305f0f"><a class="anchor" href="#_0446d7f2-bacf-e160-f5eb-5e93f64d9963"></a><a class="header" href="#_0446d7f2-bacf-e160-f5eb-5e93f64d9963">8.1　使用和环境假设</a></h2>
+
+<p id="_0fa4e29d-6e6a-3a50-e7f4-e186f02a421c">TOE 使用假设是对 TOE 使用方式的假设，也是本文件中各项安全要求合理性和完整性的基础之一，TOE 使用假设见表 1。</p>
+
+<table id="_5ed0b2ed-1147-5a13-4f66-526e790769f9" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 1　使用假设</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">假设名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">正确配置</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">TOE 需要被正确的安装以及配置</td></tr></tbody></table>
+
+<p id="_84c07a97-c033-4b4e-8fd2-9965b28fa067">TOE 环境假设是对 TOE 运行环境的假设，也是本文件中各安全要求合理性和完整性的基础之一，TOE 环境假设见表 2。</p>
+
+<table id="_bb9e7e39-f627-7adc-c1c6-acedd7271951" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 2　环境假设</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">假设名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">篡改留证</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">TOE 只提供篡改的证据。它并不提供对诸如简单能量分析攻击、差分能量分析攻击、外部信号干扰和高温等物理威胁的保护。物理保护假设由 TOE 所处的环境来提供</td></tr></tbody></table>
+</div><div id="_48e67f25-146c-92b6-409d-8090d9fff6b5"><h2 id="_31077ec0-e70c-ee45-d743-297c510324b1"><a class="anchor" href="#_48e67f25-146c-92b6-409d-8090d9fff6b5"></a><a class="header" href="#_48e67f25-146c-92b6-409d-8090d9fff6b5">8.2　威胁</a></h2>
+
+<p id="_9deca488-0061-8070-c7ff-de5034e9c696">威胁是本文件中各安全要求需要应对和克服的主要对象，与 TOE 安全目的之间存在紧密的对应关系，TOE 所面临的威胁见表 3。</p>
+
+<table id="_081af8b3-c90a-917d-5b7f-b15631c9842b" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 3　威胁</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">威胁</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">攻击</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个攻击者会试图执行一个没有被授权的操作，从而使得 TOE 未能检测到对加密数据的威胁</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">旁路</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个未经授权的用户可能会篡改安全属性或其他数据，以绕过 TOE 的安全功能，从而未经授权而访问 TOE 数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个用户或攻击者可能会将数据导出而不附带安全属性或附带的安全属性不够安全，造成导出的数据是错误的并且无效</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码破解</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码算法可能没有被正确实现，因此一个用户可能会获取 TOE 生成的密钥，并未经授权用此密钥去访问被加密的数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">物理破解</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">通过与 TOE 物理交互并在物理环境中利用其弱点，一个未经授权的用户可能在未经授权的情况下获取或修改 TOE 数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">冒名</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个未经授权的用户可能伪装成一个已由 TOE 授权的用户，从而获得访问 TOE 数据、密钥以及执行操作的能力</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">导入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个用户或者攻击者可能会将不带有安全属性或带有错误安全属性的数据导入，造成所有权和鉴别的错误、系统故障或者非安全运行</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥生成和销毁</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥可能通过一种不安全的方式产生或销毁，从而对密钥构成危害</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能异常</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 出现故障时，TOE 的数据可能会被未经授权的 TOE 的用户修改或者访问</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个攻击者可能会修改 TSF 或者用户数据，例如存储的安全属性以及密钥，从而获得访问 TOE 以及 TOE 的数据的能力</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户可能会创建一个没有安全属性值的数据客体，例如没有安全属性值的密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">安全属性变化</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">用户或攻击者可能未经授权而改动数据的安全属性</td></tr></tbody></table>
+
+<table id="_a857554c-ab01-1358-3c3c-4d1542107f6b" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4　表 3　威胁（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">威胁</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未受保护的安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">用户可能会为一个客体设置一个未受保护的安全属性值</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">残留数据</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">当一个数据不再被 TOE 管理的时候（即产生了“残留”数据），用户可能未经授权而获得这个数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重放</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个未经授权的个体，可能通过重放攻击以及中间人攻击而获得已经通过鉴别的数据，从而能够非法访问系统以及机密数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">否认</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一个数据的生成者可能会否认某数据由其生成的事实，以逃避其应承担的责任</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">自检失败</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">TOE 可能以一个不安全的状态启动或者启动后进入了一个不安全的状态，使得攻击者能够获得机密数据或者威胁系统</td></tr></tbody></table>
+</div></div><div id="_6c72125c-16ea-6c27-94a0-ea86d3e3eb2d"><h1 id="_4d9e2200-4a5f-57a7-1ac6-73e6da953593"><a class="anchor" href="#_6c72125c-16ea-6c27-94a0-ea86d3e3eb2d"></a><a class="header" href="#_6c72125c-16ea-6c27-94a0-ea86d3e3eb2d">9　TOE 安全目的</a></h1><div id="_473b2235-60fc-9c21-bed3-2ff3c1677639"><h2 id="_6ca94a3d-312c-f477-559d-617bbfdf2f85"><a class="anchor" href="#_473b2235-60fc-9c21-bed3-2ff3c1677639"></a><a class="header" href="#_473b2235-60fc-9c21-bed3-2ff3c1677639">9.1　TOE 安全目的</a></h2>
+
+<p id="_0854a7a0-df40-361f-c42e-2aae24601ab2">TOE 安全目的是本文件中各安全要求所要达到的最终目的，与安全威胁之间存在紧密的对应关系，TOE 安全目的见表 4。</p>
+
+<table id="_b52bc255-99ba-8b21-79d3-9b44c74928b2" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表5　表 4　TOE 安全目的</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应以一种安全的方式产生和销毁密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">执行密码操作</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应能够执行与密码学相关的操作，这些操作包括 SM2、SM3、SM4、HMAC、密钥生成（遵循一定的算法和密钥的长度，密钥的长度应足够大以保证公私密钥对不被破解）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应具备自检功能，检验密码功能是否按照设计的模式运行</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应能够通过特定的访问控制策略来控制和限制用户对 TOE 数据的访问</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">当数据被导出 TOE 时，TOE 应保证安全属性与数据一起被导出，并且保证这些与数据相关的安全属性值之间密切关联</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">故障时安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应保证在发生与密码学相关的操作失败情况时，或发生其他故障时，系统仍然处于一个安全状态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">完整性检查</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应对系统完整性和用户数据完整性进行周期性检查</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息校验</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应提供检测安全属性或其他数据是否被更改的功能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份标识</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应能够识别各用户的唯一身份，并且在授权用户访问 TOE 功能之前，TOE 应鉴别用户所声称的身份</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">当数据被导入 TOE 时，TOE 应保证与数据关联的安全属性也一同被导入，并且保证这些数据来自一个合法的授权方。此外，TOE 应根据 TSF 访问控制规则对这些安全属性进行校验</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">功能调用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">TSF 应被 TOE 的行为所调用</td></tr></tbody></table>
+
+<table id="_02debe15-c9d9-7e89-aa26-3fe262a37a73" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表6　表 4　TOE 安全目的（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">限制操作</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 在核实用户身份之前，应限制用户进行任何操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息判定</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">当 TOE 与一个远程的系统交换数据时，应支持对数据的完整性和消息的不可否认性的判定</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无可重用信息</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应保证没有“可重用”的资源。例如通过将资源重复分配给不同的用户时，应保证在信息容器中或者系统资源中没有“残留”的信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">默认安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">当一个客体被创建时，TOE 要求其拥有默认的安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应允许一个授权用户修改某一个已被创建的客体的默认安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">可靠的安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应管理安全属性，并且保证这些安全属性必须具有安全值</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">18</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全属性管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应只允许授权用户初始化和修改客体的安全属性值</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">19</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全角色</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应管理与安全相关的角色以及与这些角色相关联的用户</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">20</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">受保护的功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TSF 应拥有属于其自身的一块区域用于执行安全功能操作，以避免外部干扰、篡改以及未经授权的信息泄露</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">21</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一次性鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应提供一次性鉴别的机制，通过要求重新鉴别来防止重放攻击和中间人攻击</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">22</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">篡改识别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">TOE 应具有让用户检测系统部件是否被物理篡改的特性</td></tr></tbody></table>
+</div><div id="_f5a51bbf-d45a-61be-c075-b0f3588727d6"><h2 id="_931e3612-0cc2-e3a6-dd39-f77d7a82dbda"><a class="anchor" href="#_f5a51bbf-d45a-61be-c075-b0f3588727d6"></a><a class="header" href="#_f5a51bbf-d45a-61be-c075-b0f3588727d6">9.2　环境安全目的</a></h2>
+
+<p id="_28a84721-9331-a8ee-2300-d6e44a96b9c9">环境安全目的见表 5。</p>
+
+<table id="_05d2060c-4890-cfc7-4431-7d94851ddc8b" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表7　表 5　环境安全目的</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">正确配置</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TOE 应被恰当的安装和配置，以保证 TOE 启动状态的安全性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">物理安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">环境应提供可接受的物理安全级别，以保证 TCM 不会被篡改以及不会遭受诸如能量分析攻击、时间分析攻击等多种形式的旁路攻击</td></tr></tbody></table>
+</div></div><div id="_f41c9648-cb75-1bf6-6dee-2135a73286bf"><h1 id="_87ace2cc-0e5d-65da-bc36-36692a3c617d"><a class="anchor" href="#_f41c9648-cb75-1bf6-6dee-2135a73286bf"></a><a class="header" href="#_f41c9648-cb75-1bf6-6dee-2135a73286bf">10　IT 安全要求</a></h1><div id="_919601ba-3e74-69bb-510e-08372b54eded"><h2 id="_bbd61fe6-df90-6ec6-a1af-c9d819e60388"><a class="anchor" href="#_919601ba-3e74-69bb-510e-08372b54eded"></a><a class="header" href="#_919601ba-3e74-69bb-510e-08372b54eded">10.1　概述</a></h2>
+
+<p id="_4ea513c1-910e-32dc-2b99-fdee3e6e54ea">本章定义了 TOE 安全功能要求和安全保证要求，这些要求的具体内容、描述形式以及相互间依赖关系均遵循和抽取自 GB/T 18336，并根据 GB/T 18336 的规定进行了具体规则的选择、赋值以及提炼。在下述具体要求描述中，这些选择、赋值以及提炼的操作都通过下划线标识出来。</p>
+</div><div id="_22c7424f-2b6f-fc7e-eab7-9c7ab75bb8ce"><h2 id="_5ddf6f78-4de6-d9a5-9072-a8db437abf16"><a class="anchor" href="#_22c7424f-2b6f-fc7e-eab7-9c7ab75bb8ce"></a><a class="header" href="#_22c7424f-2b6f-fc7e-eab7-9c7ab75bb8ce">10.2　TOE 安全功能要求</a></h2>
+
+<div id="_e9c2bae9-ae1b-7daa-91b8-b92ba4f562f2"><h3><a class="anchor" href="#_e9c2bae9-ae1b-7daa-91b8-b92ba4f562f2"></a><a class="header" href="#_e9c2bae9-ae1b-7daa-91b8-b92ba4f562f2">10.2.1　FCO 类：通信</a></h3>
+
+<div id="_0f2a6917-2893-1279-35c4-69584a0e5365"><h4><a class="anchor" href="#_0f2a6917-2893-1279-35c4-69584a0e5365"></a><a class="header" href="#_0f2a6917-2893-1279-35c4-69584a0e5365">10.2.1.1　FCO_NRO.2 强制性原发证明</a></h4>
+
+<p id="_3ffdc576-21fd-54f9-9f2f-5acaf43f11aa">从属于：FCO_NRO.1 选择性原发证明。</p>
+
+<p id="_d5de8832-2630-e6c4-416f-ad46eb8f8cf7">FCO_NRO.2.1　TSF 在任何时候都应对传送的使用身份密钥签名的 TCM 数据强制生成原发证据。</p>
+
+<p id="_38014d5d-6f6e-604d-82ec-22ed671679b8">FCO_NRO.2.2　TSF 应能将信息起源者的身份与证据适用的信息的 TCM 数据相关联。</p>
+
+<p id="_0c4935f3-c0fc-b518-d793-02c51b7309b7">FCO_NRO.2.3　TSF 应能为只有通过请求者正确鉴别才可用的证据的接收者提供验证原发证据的能力。</p>
+
+<p id="_2f9b7beb-d17d-bbd7-a97d-62773f3fb783">依赖关系：FIA_UID.1　标识定时。</p>
+</div>
+</div>
+
+<div id="_f62544a4-f24f-38fb-20bb-2faf1f421c68"><h3><a class="anchor" href="#_f62544a4-f24f-38fb-20bb-2faf1f421c68"></a><a class="header" href="#_f62544a4-f24f-38fb-20bb-2faf1f421c68">10.2.2　FCS 类：密码支持</a></h3>
+
+<div id="_e884b916-7e50-d0c8-faa1-9199c97bb634"><h4><a class="anchor" href="#_e884b916-7e50-d0c8-faa1-9199c97bb634"></a><a class="header" href="#_e884b916-7e50-d0c8-faa1-9199c97bb634">10.2.2.1　8.2.2.1 FCS_CKM.1 密钥产生</a></h4>
+
+<p id="_c72d8ec0-1134-f4b3-35b7-8d19302d248c">从属于：无其他组件。</p>
+
+<p id="_a2accb3f-09c3-342a-c7c3-e828833cb657">FCS_CKM.1.1　TSF 应根据特定的密钥产生算法 SM2/SM4 和规定的密钥长度 256/128 比特来生成密钥；</p>
+
+<p id="_6b01d3d3-ec3d-0ebe-a78b-4ded92d00897">依赖关系：FCS_COP.1 密码运算，FCS_CKM.4 密钥销毁，FMT_MSA.2 安全属性。</p>
+</div>
+
+<div id="_805c214a-e302-d7d9-9bc6-8d7b1a9591aa"><h4><a class="anchor" href="#_805c214a-e302-d7d9-9bc6-8d7b1a9591aa"></a><a class="header" href="#_805c214a-e302-d7d9-9bc6-8d7b1a9591aa">10.2.2.2　8.2.2.2 FCS_CKM.4 密钥销毁</a></h4>
+
+<p id="_7136886f-c27a-3ebe-9799-9b316bf9ac73">从属于：无其他组件。</p>
+
+<p id="_1ddb44d1-feee-ccea-ff40-72a38e388de9">FCS_CKM.4.1　TSF 应根据特定密钥销毁算法擦除含有密钥的存储区域来销毁密钥；</p>
+
+<p id="_c6f46450-3056-191c-eda6-fa1dc265b005">依赖关系：FCS_COP.1 密码运算，FMT_MSA.2 受保护的安全属性。</p>
+</div>
+
+<div id="_388f9b73-a319-d92e-9caa-659d4e6f0201"><h4><a class="anchor" href="#_388f9b73-a319-d92e-9caa-659d4e6f0201"></a><a class="header" href="#_388f9b73-a319-d92e-9caa-659d4e6f0201">10.2.2.3　8.2.2.3 FCS_COP.1;1 密码运算</a></h4>
+
+<div id="_1f1f2c8a-fa3a-08c0-4b4e-ad768d6c0ace"><h5><a class="anchor" href="#_1f1f2c8a-fa3a-08c0-4b4e-ad768d6c0ace"></a><a class="header" href="#_1f1f2c8a-fa3a-08c0-4b4e-ad768d6c0ace">10.2.2.3.1　8.2.2.3.1 SM2/SM4 加密和解密</a></h5>
+
+<p id="_59f6b8e1-c458-21d4-33fc-013c31fa89e3">从属于：无其他组件。</p>
+
+<p id="_7e3c484c-df68-bac0-1655-568037f499db">FCS_COP.1.1;1　TSF 应根据特定的密码算法 SM2/SM4 和密钥长度 256/128 比特来执行加密运算和解密运算。</p>
+</div>
+
+<div id="_08d09828-94e6-5764-9b76-45c176e0a210"><h5><a class="anchor" href="#_08d09828-94e6-5764-9b76-45c176e0a210"></a><a class="header" href="#_08d09828-94e6-5764-9b76-45c176e0a210">10.2.2.3.2　8.2.2.3.2 FCS_COP.1;2 SM2 签名和签名校验</a></h5>
+
+<p id="_95871fcb-1b66-42c7-b1a4-47d484df460d">从属于：无其他组件。</p>
+
+<p id="_27b5daa5-8d5b-ff24-4750-ce744e8055d0">FCS_COP.1.1;2　TSF 应根据特定的密码算法 SM2 和密钥长度 256 比特来执行签名和签名校验。</p>
+</div>
+
+<div id="_c98240b6-4b52-202e-fcb3-7571e2be5550"><h5><a class="anchor" href="#_c98240b6-4b52-202e-fcb3-7571e2be5550"></a><a class="header" href="#_c98240b6-4b52-202e-fcb3-7571e2be5550">10.2.2.3.3　8.2.2.3.3 FCS_COP.1;3 SM3</a></h5>
+
+<p id="_4a29b753-76a6-2baa-83b6-3ff08a2c0721">从属于：无其他组件。</p>
+
+<p id="_bd70bd77-0396-663c-9bd3-9f5934605f47">FCS_COP.1.1;3　TSF 应根据特定的密码算法 SM3 和一定长度的密钥来执行 SM3 密码杂凑运算。</p>
+</div>
+
+<div id="_3033374a-6135-dd57-1384-25bbbcfb73d9"><h5><a class="anchor" href="#_3033374a-6135-dd57-1384-25bbbcfb73d9"></a><a class="header" href="#_3033374a-6135-dd57-1384-25bbbcfb73d9">10.2.2.3.4　8.2.2.3.4 FCS_COP.1;4 HMAC</a></h5>
+
+<p id="_5e171007-a518-a722-d011-3534236bc8f5">从属于：无其他组件。</p>
+
+<p id="_b82c932a-b9e6-0282-86da-94926396c4cf">FCS_COP.1.1;4　TSF 应根据特定密码算法 SM3 和 256 比特长度的密钥来执行 HMAC 运算。</p>
+
+<p id="_00fc8309-7df2-9abb-433f-3cd5429fea09">依赖关系：FCS_CKM.1 密钥产生，FCS_CKM.4 密钥销毁，FMT_MSA.2 受保护的安全属性。</p>
+</div>
+</div>
+</div>
+
+<div id="_89f068be-d4f1-523e-3220-a23ac57d671c"><h3><a class="anchor" href="#_89f068be-d4f1-523e-3220-a23ac57d671c"></a><a class="header" href="#_89f068be-d4f1-523e-3220-a23ac57d671c">10.2.3　FDP 类：用户数据保护</a></h3>
+
+<div id="_95587488-1046-2eb2-95f7-68a5b1bdb1a7"><h4><a class="anchor" href="#_95587488-1046-2eb2-95f7-68a5b1bdb1a7"></a><a class="header" href="#_95587488-1046-2eb2-95f7-68a5b1bdb1a7">10.2.3.1　8.2.3.1 FDP_ACC.1 子集访问控制</a></h4>
+
+<p id="_2a0d5f60-5442-3095-358e-d3403e25612f">从属于：无其他组件。</p>
+
+<p id="_25465db6-f1ef-b6c7-7116-58dfde795e61">FDP_ACC.1.1　TSF 应对下列内容实施受保护的操作的访问控制：主体为用户执行的命令；客体为密钥和用户数据；操作包括签名、加密、解密。</p>
+
+<p id="_5ae2db37-5f7a-26a8-6902-56a7ff26d671">依赖关系：FDP_ACF.1 基于安全属性的访问控制。</p>
+</div>
+
+<div id="_f43efe1a-8796-0600-c517-82ef26618fb1"><h4><a class="anchor" href="#_f43efe1a-8796-0600-c517-82ef26618fb1"></a><a class="header" href="#_f43efe1a-8796-0600-c517-82ef26618fb1">10.2.3.2　8.2.3.2 FDP_ACF.1 基于安全属性的访问控制</a></h4>
+
+<p id="_afae3932-4122-628b-5375-f8bea087a6d4">从属于：无其他组件。</p>
+
+<p id="_dce85c95-c1bb-fec6-2de5-9c0c51483f51">FDP_ACF.1.1　TSF 应基于安全属性 TCM-AUTH-DATA-USAGE，TCM-KEY-FLAGS，TCM-KEY-USAGE 对客体依据 SFP 实施受保护的操作的访问控制。</p>
+
+<p id="_cf3ca7c9-a3c3-3531-021a-e460c708e562">FDP_ACF.1.2　TSF 应实施以下规则，以决定受控主体与受控客体间的操作是否被允许：对密钥和数据的访问被定义为基于安全属性 TCM-AUTH-DATA-USAGE 的值只被所有者访问或只被所有用户访问；每一个密钥的密码操作都要基于安全属性 TCM-KEY-USAGE 进行限制。</p>
+
+<p id="_0bbe3c62-ba33-644e-3698-3c7d00488958">FDP_ACF.1.3　TSF 应基于以下附加规则明确授权主体对客体的访问：基于安全属性明确授权主体访问客体的规则。</p>
+
+<p id="_1c9d7b95-64a9-c389-7142-4ab20910e444">FDP_ACF.1.4　TSF 应基于以下规则明确拒绝主体对客体的访问：基于安全属性明确拒绝主体访问客体的规则。</p>
+
+<p id="_2a64a101-8f44-29ca-54c1-8e7ca8d5ce4a">依赖关系：FDP_ACC.1 子集访问控制，FMT_MSA.3 静态属性初始化。</p>
+
+<p id="_12d10c64-58eb-2e96-2606-37b2c8c26286">应用注释：FDP_ACF.1.3，FDP_ACF.1.4 中的赋值操作应由安全目标制定者定义。</p>
+</div>
+
+<div id="_d1985713-c52e-ed1d-75e1-1ce5fe5bb08f"><h4><a class="anchor" href="#_d1985713-c52e-ed1d-75e1-1ce5fe5bb08f"></a><a class="header" href="#_d1985713-c52e-ed1d-75e1-1ce5fe5bb08f">10.2.3.3　8.2.3.3 FDP_ETC.2 有安全属性的用户数据输出</a></h4>
+
+<p id="_81b958a6-e540-ee19-0f1e-55c29eeced5a">从属于：无其他组件。</p>
+
+<p id="_c6bf2b21-8e1e-9b5f-b0b6-288f09cf183e">FDP_ETC.2.1　TSF 在 SFP 控制下输出用户数据到 TSC 之外时，应受保护的操作的访问控制。</p>
+
+<p id="_14f0f64b-a304-db93-7296-72c60df61268">FDP_ETC.2.2　TSF 应输出用户数据且带有用户数据关联的安全属性。</p>
+
+<p id="_1d987e17-fb63-e451-7451-0430fecd5301">FDP_ETC.2.3　TSF 在安全属性输出到 TSC 之外时，应确保其与输出的数据确切关联。</p>
+
+<p id="_369033a2-f19a-c7db-3917-e3d1b465dee7">FDP_ETC.2.4　TSF 在用户数据从 TSC 输出时应执行：只有当 TCM-KEY-FLAGS 中的可迁移标志位被设置时，一个密钥才能够被加密迁移。[赋值：其他的输出控制规则]</p>
+
+<p id="_aea12822-03f8-1186-ff5d-7e2cf642c668">应用注释：在输出之前，安全属性会被加密到数据块中。作为经过加密过的数据块的一部分，安全属性明确地与数据关联。</p>
+
+<p id="_18878a30-994c-f2c9-fdf5-a669feb4a389">依赖关系：FDP_ACC.1 子集访问控制。</p>
+</div>
+
+<div id="_3e141a71-3355-a12c-f2eb-6d0cc33ef6f8"><h4><a class="anchor" href="#_3e141a71-3355-a12c-f2eb-6d0cc33ef6f8"></a><a class="header" href="#_3e141a71-3355-a12c-f2eb-6d0cc33ef6f8">10.2.3.4　8.2.3.4 FDP_ITC.2 有安全属性的用户数据输入</a></h4>
+
+<p id="_152cf32a-dc94-c866-d804-f136f5cf6980">从属于：无其他组件。</p>
+
+<p id="_a7454160-e799-b06c-26b8-37c74143c389">FDP_ITC.2.1　TSF 在 SFP 控制下从 TSC 之外输入用户数据时，应实施受保护的操作的访问控制。</p>
+
+<p id="_60463225-8c08-c0da-f842-7aa4e87cd68e">FDP_ITC.2.2　TSF 应使用与输入数据相关的安全属性。</p>
+
+<p id="_fbb09110-7131-a170-491d-952811ca3357">FDP_ITC.2.3　TSF 应确保使用的协议在安全属性和接收的用户数据之间提供了明确的联系。</p>
+
+<p id="_43967ce3-f895-62b4-0ffb-7c9b292ebbe0">FDP_ITC.2.4　TSF 应确保对输入的用户数据的安全属性的解释与用户数据源的解释是一致的。</p>
+
+<p id="_9f6d2215-b161-b9b9-f68d-5648232c1d48">FDP_ITC.2.5　TSF 在 SFP 控制下从 TSC 之外导入用户数据时，应执行：[赋值：附加的输入控制策略]。</p>
+
+<p id="_81ad31e6-6cb7-af44-4752-34ae07ca5894">应用注释：安全属性作为被加密过的数据块的一部分一同输入。作为数据块的一部分，安全属性与数据确切关联；FDP_ITC.2.5 中的赋值操作应由安全目标的制定者定义。</p>
+
+<p id="_685dfd32-7052-5614-32d9-f6292ad8d171">依赖关系：FDP_ACC.1，子集访问控制，FTP_TRP.1，可信路径，FPT_TDC.1，TSF 间基本 TSF 数据的一致性。</p>
+</div>
+
+<div id="_f1a82b5b-1536-008d-7398-ac88f1be6c4c"><h4><a class="anchor" href="#_f1a82b5b-1536-008d-7398-ac88f1be6c4c"></a><a class="header" href="#_f1a82b5b-1536-008d-7398-ac88f1be6c4c">10.2.3.5　8.2.3.5 FDP_RIP.2 完全残余信息保护</a></h4>
+
+<p id="_74e466c7-7a8b-933b-bcb2-9a28452f3ca3">从属于：FDP_RIP.1　子集残余信息保护。</p>
+
+<p id="_61b44296-fcda-fc5a-d23d-d39f9b4eb8df">FDP_RIP.2.1　TSF 应确保对所有客体释放资源时，使该资源任何以前的信息内容不再使用。</p>
+
+<p id="_911d2df3-16ce-673b-f772-a5c8a4b42335">依赖关系：无依赖关系。</p>
+</div>
+</div>
+
+<div id="_2a8e2507-1ae6-46fd-47f5-a4004c44309e"><h3><a class="anchor" href="#_2a8e2507-1ae6-46fd-47f5-a4004c44309e"></a><a class="header" href="#_2a8e2507-1ae6-46fd-47f5-a4004c44309e">10.2.4　FIA 类：标识和鉴别</a></h3>
+
+<div id="_c19bab41-7950-468c-f0c7-aa81627de33f"><h4><a class="anchor" href="#_c19bab41-7950-468c-f0c7-aa81627de33f"></a><a class="header" href="#_c19bab41-7950-468c-f0c7-aa81627de33f">10.2.4.1　8.2.4.1 FIA_ATD.1 用户属性定义</a></h4>
+
+<p id="_31f1e257-64e7-4ba3-169b-498d5f08489c">从属于：无其他组件。</p>
+
+<p id="_656811c5-52a5-3056-0d27-8711e52250b2">FIA_ATD.1.1　TSF 应保存属于每个用户的下列安全属性：鉴别数据，角色。</p>
+
+<p id="_d16ed524-473c-4742-ee31-9ee41300b41e">依赖关系：无依赖关系。</p>
+</div>
+
+<div id="_adbbda5b-905b-db9b-ed24-75b09ecc73bc"><h4><a class="anchor" href="#_adbbda5b-905b-db9b-ed24-75b09ecc73bc"></a><a class="header" href="#_adbbda5b-905b-db9b-ed24-75b09ecc73bc">10.2.4.2　8.2.4.2 FIA_UAU.1 鉴别定时</a></h4>
+
+<p id="_3c13eff8-4358-7dd7-443e-95b292155ae7">从属于：无其他组件。</p>
+
+<p id="_78af0725-06f8-21da-66d4-7afc34c71d59">FIA_UAU.1.1　在用户鉴别前，当实体所有者基于 TCPA_AUTH_DATA_USAGE 的值得到全局访问权时，TSF 应允许其访问密钥和数据；当它代表用户执行时，应允许其对以下几个命令的访问：TCM-SelfTestFull，TCM-ContinueSelfTest，TCM-GetTestResult，TCM-PcrRead。</p>
+
+<p id="_78de4479-dd1a-93e5-d940-1ae6584327af">FIA_UAU.1.2　对于任何其他由 TSF 所协调的并能代表该用户的操作，在允许执行这些操作前，TSF 应要求该用户已被合法鉴别。</p>
+
+<p id="_2f9da1e0-cdd6-3a3a-1b95-f51e611fbaba">依赖关系：FIA_UID.1 标识定时。</p>
+</div>
+
+<div id="_dad712d9-df1a-c7e2-c834-a107b4f127d8"><h4><a class="anchor" href="#_dad712d9-df1a-c7e2-c834-a107b4f127d8"></a><a class="header" href="#_dad712d9-df1a-c7e2-c834-a107b4f127d8">10.2.4.3　8.2.4.3 FIA_UAU.4 一次性鉴别机制</a></h4>
+
+<p id="_2251683f-0e7d-7f81-1827-8cc1c70723af">从属于：无其他组件。</p>
+
+<p id="_9d127451-7660-1d2d-9de5-01f481bb5176">FIA_UAU.4.1　TSF 应防止与独立客体授权协议和特定客体授权协议有关的鉴别数据的重用。</p>
+
+<p id="_affc9bcd-b10f-e9a2-0c17-87e8d19bd322">依赖关系：无依赖关系。</p>
+</div>
+
+<div id="_9b60c157-e144-6071-b921-25b85aee5eeb"><h4><a class="anchor" href="#_9b60c157-e144-6071-b921-25b85aee5eeb"></a><a class="header" href="#_9b60c157-e144-6071-b921-25b85aee5eeb">10.2.4.4　8.2.4.4 FIA_UAU.6 重鉴别</a></h4>
+
+<p id="_26fd9f92-8071-73b6-1983-c2e746e22fad">从属于：无其他组件。</p>
+
+<p id="_25de300d-d155-a88d-4d63-53b336d6dbc0">FIA_UAU.6.1　在每一个需要鉴别用户才能执行的命令条件下，TSF 应重新鉴别用户。</p>
+
+<p id="_9b2c6cfa-176e-b268-ac99-5160c99c3dbe">依赖关系：无依赖关系。</p>
+</div>
+
+<div id="_2176e405-d60b-4a21-e36a-4b162357ee3c"><h4><a class="anchor" href="#_2176e405-d60b-4a21-e36a-4b162357ee3c"></a><a class="header" href="#_2176e405-d60b-4a21-e36a-4b162357ee3c">10.2.4.5　8.2.4.5 FIA_UID.1 标识定时</a></h4>
+
+<p id="_465d33ee-c0d1-30bd-d099-61b0bc9583e1">从属于：无其他组件。</p>
+
+<p id="_8feb8ac7-a55a-0f28-02b6-b1885059ae9e">FIA_UID.1.1　在用户鉴别前，当实体所有者基于 TCPA_AUTH_DATA_USAGE 的值得到全局访问权时 TSF 应允许其访问密钥和数据；当它代表用户执行时应允许其对以下几个命令的访问：TCM-SelfTestFull，TCM-ContinueSelfTest，TCM-GetTestResult，TCM-PcrRead。</p>
+
+<p id="_7a339906-ca76-84e5-e392-939bcd6e3be4">FIA_UID.1.2　对于任何其他由 TSF 所统一协调的并能代表该用户的操作，在允许执行这些操作前，TSF 应要求用户能够成功地标识自己。</p>
+
+<p id="_e46747ca-2640-b7e8-03ea-4ddcde2c3b5f">依赖关系：无依赖关系。</p>
+</div>
+</div>
+
+<div id="_ca8ed86e-f394-cf17-c5e2-04b9cc2a9d46"><h3><a class="anchor" href="#_ca8ed86e-f394-cf17-c5e2-04b9cc2a9d46"></a><a class="header" href="#_ca8ed86e-f394-cf17-c5e2-04b9cc2a9d46">10.2.5　FMT 类：安全管理</a></h3>
+
+<div id="_7083228b-e477-b9a9-c7cf-0cedafc14034"><h4><a class="anchor" href="#_7083228b-e477-b9a9-c7cf-0cedafc14034"></a><a class="header" href="#_7083228b-e477-b9a9-c7cf-0cedafc14034">10.2.5.1　8.2.5.1 FMT_MOF.1 安全功能行为的管理</a></h4>
+
+<p id="_87c0339f-0701-82bc-dc21-45f8053f5395">从属于：无其他组件。</p>
+
+<p id="_a2a63ade-3318-aee5-1ba4-1804a9b11e56">FMT_MOF.1.1　TSF 应限制 TCM 所有者对功能[赋值：功能列表]进行允许或禁止的能力。</p>
+
+<p id="_0ad0af88-5177-901b-03d5-73fcb76a980c">依赖关系：FMT_SMR.1 安全角色。</p>
+
+<p id="_6745ddbd-04ec-5b70-3867-0374a583dcd2">应用注释：赋值应由安全目标的制定者来定义。</p>
+</div>
+
+<div id="_dad94ebd-8edc-010c-bca4-7599c8489d74"><h4><a class="anchor" href="#_dad94ebd-8edc-010c-bca4-7599c8489d74"></a><a class="header" href="#_dad94ebd-8edc-010c-bca4-7599c8489d74">10.2.5.2　8.2.5.2 FMT_MSA.1 安全属性的管理</a></h4>
+
+<p id="_d755521e-b115-7a60-da42-797e2a3e9280">从属于：无其他组件。</p>
+
+<p id="_52055dc0-6d24-b586-45e8-67187ba370f2">FMT_MSA.1.1　TSF 应实施受保护的操作的访问控制，以仅限于资源所有者能够对安全属性与特定资源相关的安全属性进行控制，包括 TCM-KEY-USAGE，TCM-AUTH-DATA-USAGE，可迁移标志以及易变性标志进行创建。</p>
+
+<p id="_4ce84735-456a-8eae-2747-6b039b489fc1">依赖关系：FMT_SMR.1 安全角色，FDP_ACC.1 子集访问控制。</p>
+</div>
+
+<div id="_a16c1f38-f7aa-b0ca-5b86-0b6b67c14ddd"><h4><a class="anchor" href="#_a16c1f38-f7aa-b0ca-5b86-0b6b67c14ddd"></a><a class="header" href="#_a16c1f38-f7aa-b0ca-5b86-0b6b67c14ddd">10.2.5.3　8.2.5.3 FMT_MSA.2 受保护的安全属性</a></h4>
+
+<p id="_e9c6ec6e-1ca5-1125-604c-48d13f71d1a1">从属于：无其他组件。</p>
+
+<p id="_e88d1dd8-f1dc-dcef-cb8e-cbd576db1bbc">FMT_MSA.2.1　TSF 应确保安全属性只接受安全的值。</p>
+
+<p id="_396dec94-c142-9fe5-7a57-61b19ab308ff">依赖关系：ADV_SPM.1，非形式化的 TOE 安全策略模型，FMT_SMR.1，安全角色，FDP_ACC.1 子集访问控制，FMT_MSA.1 安全属性的管理。</p>
+</div>
+
+<div id="_d3ab92d2-335e-12fc-24c2-db708f0c0588"><h4><a class="anchor" href="#_d3ab92d2-335e-12fc-24c2-db708f0c0588"></a><a class="header" href="#_d3ab92d2-335e-12fc-24c2-db708f0c0588">10.2.5.4　8.2.5.4 FMT_MSA.3 静态属性初始化</a></h4>
+
+<p id="_963f4193-b747-8365-a0b3-4ae9f3bb4ee8">从属于：无其他组件。</p>
+
+<p id="_734e91c8-b076-b9b8-22ca-303734967b6e">FMT_MSA.3.1　TSF 应实施受保护的操作的访问控制，以便为用于执行 SFP 的安全属性提供特定的默认值。</p>
+
+<p id="_31a45dbb-9f9e-ff49-8b3d-3f201eee06b8">FMT_MSA.3.2　TSF 应允许资源所有者为生成的客体或信息指定替换性的初始值以代替原来的默认值。</p>
+
+<p id="_9635be70-30b7-1bad-3d4b-4240369f9f0f">应用注释　安全属性的默认值由生产厂商指定，生产厂商应在制定相关的安全目标中应详细说明。</p>
+
+<p id="_a97cfc44-d48d-a332-61e5-7bbb8ee1ed4f">依赖关系：FMT_SMR.1 安全角色，FMT_MSA.1 安全属性的管理。</p>
+</div>
+
+<div id="_19418b85-5538-5f3e-b9be-4039699397e8"><h4><a class="anchor" href="#_19418b85-5538-5f3e-b9be-4039699397e8"></a><a class="header" href="#_19418b85-5538-5f3e-b9be-4039699397e8">10.2.5.5　8.2.5.5 FMT_MTD.1;1 TSF 数据的管理——TCM 所有者修改</a></h4>
+
+<p id="_d860b902-274a-cde7-26b5-2ac75f8c299f">从属于：无其他组件。</p>
+
+<p id="_1f977bc5-8af0-f7ae-3f59-75ad724789db">FMT_MTD.1.1;1　TSF 应限制修改 TSF 数据的能力：与密码模块密钥和存储根密钥相关的标识与鉴别数据；向 TCM 所有者迁移的授权数据。</p>
+</div>
+
+<div id="_6c282777-ffbc-4e0c-80b8-338c14f41383"><h4><a class="anchor" href="#_6c282777-ffbc-4e0c-80b8-338c14f41383"></a><a class="header" href="#_6c282777-ffbc-4e0c-80b8-338c14f41383">10.2.5.6　8.2.5.6 FMT_MTD.1;2 TSF 数据的管理——TCM 所有者创建</a></h4>
+
+<p id="_110e7beb-d176-baad-8170-b41ce6333582">从属于：无其他组件。</p>
+
+<p id="_b90fc6f1-700a-cd79-914f-b6801bdd71b1">FMT_MTD.1.1;2　TSF 应限制产生 TSF 数据的能力：为 TCM 所有者产生存储根密钥和 TCM 证据。</p>
+</div>
+
+<div id="_d2fae1fd-01c8-5eda-4397-bf7fa0587953"><h4><a class="anchor" href="#_d2fae1fd-01c8-5eda-4397-bf7fa0587953"></a><a class="header" href="#_d2fae1fd-01c8-5eda-4397-bf7fa0587953">10.2.5.7　8.2.5.7 FMT_MTD.1;3 TSF 数据的管理——资源所有者</a></h4>
+
+<p id="_766a946a-e935-00af-d0f3-4c96a7e032f9">从属于：无其他组件。</p>
+
+<p id="_f0f5e9e9-8bd2-5851-9624-402c271cb3a4">FMT_MTD.1.1;3　TSF 应限制修改 TSF 数据的能力：为资源所有者修改与资源相关的标识与鉴别数据。</p>
+</div>
+
+<div id="_d465fa57-e859-4735-241e-f3c8def05585"><h4><a class="anchor" href="#_d465fa57-e859-4735-241e-f3c8def05585"></a><a class="header" href="#_d465fa57-e859-4735-241e-f3c8def05585">10.2.5.8　8.2.5.8 FMT_MTD.1;4 TSF 数据的管理——生产厂商</a></h4>
+
+<p id="_a33c05d8-222b-c849-591b-327cdc68cf28">从属于：无其他组件。</p>
+
+<p id="_810e9b0b-7bed-6a89-2157-0a59e3b56dd7">FMT_MTD.1.1;4　TSF 应限制产生 TSF 数据的能力：为 TCM 厂商或设计者产生密码模块密钥。</p>
+
+<p id="_d5587d6e-f82f-3f99-9752-ed4045136792">依赖关系：FMT_SMR.1 安全角色。</p>
+</div>
+
+<div id="_9e20c6af-faad-092d-b7dd-b5560483d536"><h4><a class="anchor" href="#_9e20c6af-faad-092d-b7dd-b5560483d536"></a><a class="header" href="#_9e20c6af-faad-092d-b7dd-b5560483d536">10.2.5.9　8.2.5.9 FMT_SMR.2 安全角色限制</a></h4>
+
+<p id="_e3a5ac92-39c8-49b5-1f7d-9dd4390c5ae8">从属于：FMT_SMR.1 安全角色。</p>
+
+<p id="_bbecfdc7-c5e9-54b9-7c63-29ca3879ecff">FMT_SMR.2.1　TSF 应维护的角色：TCM 所有者，资源所有者，TCM 生产厂商。</p>
+
+<p id="_b5e2d32f-76c6-8dc0-8a4a-7a196fdbf29e">FMT_SMR.2.2　TSF 应能够把用户和角色关联起来。</p>
+
+<p id="_291978d0-f4c6-b7a2-2c28-830c21cbb456">FMT_SMR.2.3　TSF 应确保条件：满足正确的鉴别数据能够被表述。</p>
+
+<p id="_8e5661f5-f2d6-8b9e-88f3-3004c4d44e84">依赖关系：FIA_UID.1 标识定时。</p>
+</div>
+</div>
+
+<div id="_4c5bf1d0-0466-8a83-5bbb-8b18049db3c6"><h3><a class="anchor" href="#_4c5bf1d0-0466-8a83-5bbb-8b18049db3c6"></a><a class="header" href="#_4c5bf1d0-0466-8a83-5bbb-8b18049db3c6">10.2.6　FPT 类：TSF 保护</a></h3>
+
+<div id="_90c5d48b-966a-0584-7aa6-dab9fa71a9eb"><h4><a class="anchor" href="#_90c5d48b-966a-0584-7aa6-dab9fa71a9eb"></a><a class="header" href="#_90c5d48b-966a-0584-7aa6-dab9fa71a9eb">10.2.6.1　8.2.6.1 FPT_FLS.1 带保存安全状态的失败</a></h4>
+
+<p id="_42753eeb-53f9-4a88-ca2f-b0562c70f584">从属于：无其他组件。</p>
+
+<p id="_6fe1ff7e-bbb6-68fa-17d4-6b3ecd61eec0">FPT_FLS.1.1　TSF 在下列失败发生时应保存一个安全状态：a)任何密码运算的失败；b)任何命令或内部操作的失败。</p>
+
+<p id="_cb13ded5-0fe7-9930-8e54-fa8e85c9d478">依赖关系：ADV_SPM.1 非形式化的 TOE 安全策略模型。</p>
+</div>
+
+<div id="_38780c5f-3e34-c593-4346-6d75ea881e70"><h4><a class="anchor" href="#_38780c5f-3e34-c593-4346-6d75ea881e70"></a><a class="header" href="#_38780c5f-3e34-c593-4346-6d75ea881e70">10.2.6.2　8.2.6.2 FPT_PHP.1 物理攻击的被动检测</a></h4>
+
+<p id="_7fed6f82-3338-9936-5942-ad615b829bc5">从属于：无其他组件。</p>
+
+<p id="_b92f4b1f-8c75-d411-73b8-2a3cd3ed7740">FPT_PHP.1.1　TSF 应对可能危及 TSF 的安全的物理篡改提供明确的检测。</p>
+
+<p id="_a57c4ccd-f3ba-251f-cb0f-cc28516afe5b">FPT_PHP.1.2　为 TSF 提供判断 TSF 设备或 TSF 元件是否已被物理篡改的能力。</p>
+
+<p id="_94f3a0a3-74f8-5945-7ccf-9de4a255b312">依赖关系：FMT_MOF.1 安全功能行为的管理。</p>
+</div>
+
+<div id="_68b2a356-b5e5-e991-1747-2d2d11187b33"><h4><a class="anchor" href="#_68b2a356-b5e5-e991-1747-2d2d11187b33"></a><a class="header" href="#_68b2a356-b5e5-e991-1747-2d2d11187b33">10.2.6.3　8.2.6.3 FPT_RCV.4 功能恢复</a></h4>
+
+<p id="_53d96ae0-51e1-68ce-c11b-dc0765ec6126">从属于：无其他组件。</p>
+
+<p id="_a3969aa9-a30e-0cb1-81d2-af59d28c9af7">FPT_RCV.4.1　TSF 应确保 TCM 命令有如下特征，即 SF 或者被成功完成，或者对指明的失败情况恢复到一致的安全状态。</p>
+
+<p id="_dff9a095-a9ff-6759-c1da-12609fdfe395">依赖关系：ADV_SPM.1 非形式化的 TOE 安全策略模型。</p>
+</div>
+
+<div id="_14cb4212-c9f2-be47-0f7d-fb9cd6a6470b"><h4><a class="anchor" href="#_14cb4212-c9f2-be47-0f7d-fb9cd6a6470b"></a><a class="header" href="#_14cb4212-c9f2-be47-0f7d-fb9cd6a6470b">10.2.6.4　8.2.6.4 FPT_RPL.1 重放检测</a></h4>
+
+<p id="_d630b0b7-0901-1f89-4687-f337cfe75eef">从属于：无其他组件。</p>
+
+<p id="_e33b8e6a-e36b-6d10-fcfa-880b40319043">FPT_RPL.1.1　TSF 应检测以下实体的重放：包含随机数的命令请求。</p>
+
+<p id="_cc435f27-0b95-3ee2-7356-5bb5453b5e6e">FPT_RPL.1.2　检测到重放时，TSF 应执行销毁会话。</p>
+
+<p id="_b473c2e1-db57-fac1-2254-6b5e364c042a">依赖关系：无依赖关系。</p>
+</div>
+
+<div id="_55bb4b81-c0a0-b618-88b3-a5937b798edd"><h4><a class="anchor" href="#_55bb4b81-c0a0-b618-88b3-a5937b798edd"></a><a class="header" href="#_55bb4b81-c0a0-b618-88b3-a5937b798edd">10.2.6.5　8.2.6.5 FPT_TDC.1 TSF 间基本 TSF 数据的一致性</a></h4>
+
+<p id="_21cbf2d6-c7c4-e954-b017-3548d3fa310c">从属于：无其他组件。</p>
+
+<p id="_cd8859c8-6f1f-9fca-4c38-854367d0f3f6">FPT_TDC.1.1　当 TSF 与其他可信 IT 产品共享 TSF 数据时，TSF 应提供对 TCM 命令和响应一致性解释的能力。</p>
+
+<p id="_fcae9950-2591-63f1-25ca-35492ea1783d">FPT_TDC.1.2　当解释来自其他可信 IT 产品的 TSF 数据时，TSF 应使用可信密码模块规范。</p>
+
+<p id="_5647da73-cbdc-4c82-6f55-72a6db938e51">依赖关系：无依赖关系。</p>
+</div>
+
+<div id="_26d1bea7-4205-5341-7e4b-39e1ea3c2845"><h4><a class="anchor" href="#_26d1bea7-4205-5341-7e4b-39e1ea3c2845"></a><a class="header" href="#_26d1bea7-4205-5341-7e4b-39e1ea3c2845">10.2.6.6　8.2.6.6 FPT_TST.1 TSF 检测</a></h4>
+
+<p id="_6545dd5d-89c1-986c-ac4f-28b639543760">从属于：无其他组件。</p>
+
+<p id="_0b6afcdb-b28e-b4ed-f092-fab3b9d84424">FPT_TST.1.1　TSF 应运行一套自检程序：1)在初始化启动期间；2)在正常工作时周期性地；3)授权用户要求；4)满足以下条件时：先于第一次对功能调用的执行以表明 TSF 操作的正确性。</p>
+
+<p id="_6094074d-370b-be15-d232-9d1b382aa9d5">FPT_TST.1.2　TSF 为授权用户提供对 TSF 数据完整性的验证能力。</p>
+
+<p id="_571aec61-a839-6ec9-f8c1-5356460a6d87">FPT_TST.1.3　TSF 为授权用户提供对存储的 TSF 可执行代码完整性的验证能力。</p>
+
+<p id="_f8660722-fe3b-29a5-5add-afc9c85232ff">应用注释　FPT_TST.1.1 中的授权用户应被解释为一个用户。对于运行自检或基于自检来校验系统正确性的用户来说不需要经过鉴别。</p>
+
+<p id="_3247df42-9a89-5340-f82c-59f83827a7db">依赖关系：FPT_AMT.1　抽象机测试。</p>
+</div>
+</div>
+
+<div id="_debaf81a-0111-9f2e-c54a-9c16231ba672"><h3><a class="anchor" href="#_debaf81a-0111-9f2e-c54a-9c16231ba672"></a><a class="header" href="#_debaf81a-0111-9f2e-c54a-9c16231ba672">10.2.7　FTP 类：可信路径</a></h3>
+
+<p id="_1e954795-8051-a3a5-49ed-178256afce46">FTP_TRP.1：可信路径</p>
+
+<p id="_57531fdd-1a55-d5b7-4d89-de51576a1273">从属于：无其他组件。</p>
+
+<p id="_2b125cfe-e8b0-467b-740f-cc7155791750">FTP_TRP.1.1　TSF 应在它自身和远程或本地用户之间提供一条通信路径，此路径在逻辑上与其他路径不同，并且确保对其端点提供鉴别，并保护通信数据免遭修改和泄露。</p>
+
+<p id="_229b9928-358a-fb87-a665-d3a2994f221e">FTP_TRP.1.2　TSF 应允许 TSF、本地用户或远程用户经可信路径发起通信。</p>
+
+<p id="_6dbefa08-39ea-5de5-4c98-c8c9ddd41e0c">FTP_TRP.1.3　对于初始化用户鉴别、所有 TCM 命令、所有用户命令及 TSF 响应，TSF 应要求经由可信路径发起通信。</p>
+
+<p id="_e29315b2-a9f0-5725-e383-2a9622bd3d14">依赖关系：无依赖关系。</p>
+</div>
+
+<div id="_be72608e-4ef6-4659-48ff-a540b87f04b7"><h3><a class="anchor" href="#_be72608e-4ef6-4659-48ff-a540b87f04b7"></a><a class="header" href="#_be72608e-4ef6-4659-48ff-a540b87f04b7">10.2.8　功能强度要求</a></h3>
+
+<p id="_c6c4270e-d931-4a34-eb8f-c85022f8d76b">TOE 鉴别功能的威胁程度假定为基本功能强度。密码算法的强度不在信息技术安全性评估准则范围之内。功能强度仅用于非密码的、概率或置换机制。功能强度要求适用于 TOE 内部的标识与鉴别功能。</p>
+</div>
+</div><div id="_f288ba4e-bdf1-2cd6-3901-5cba90df658b"><h2 id="_56bb74be-3d6a-1a58-8a88-d7810868acd0"><a class="anchor" href="#_f288ba4e-bdf1-2cd6-3901-5cba90df658b"></a><a class="header" href="#_f288ba4e-bdf1-2cd6-3901-5cba90df658b">10.3　TOE 安全保证要求</a></h2>
+
+<div id="_9bc09059-15a5-ccbf-c31b-067e08fd88ed"><h3><a class="anchor" href="#_9bc09059-15a5-ccbf-c31b-067e08fd88ed"></a><a class="header" href="#_9bc09059-15a5-ccbf-c31b-067e08fd88ed">10.3.1　ACM 类：配置管理</a></h3>
+
+<div id="_55c0eb16-cb0b-695a-69da-c6e1257fbcb4"><h4><a class="anchor" href="#_55c0eb16-cb0b-695a-69da-c6e1257fbcb4"></a><a class="header" href="#_55c0eb16-cb0b-695a-69da-c6e1257fbcb4">10.3.1.1　8.3.1.1 ACM_CAP.3：授权控制</a></h4>
+
+<p id="_931b26f1-abdd-acef-ad4b-8cc70ecc437e">依赖关系：ACM_SCP.1　TOE CM 范围，ALC_DVS.1　安全度量标识。</p>
+
+<p id="_0085dd63-4e92-9e2d-5a7c-4a44f6c3db37">开发者行为元素：</p>
+
+<p id="_a892a56a-98af-10a3-7316-00d1c8c13f02">ACM_CAP.3.1D　开发者应为 TOE 提供一个参照号。</p>
+
+<p id="_fdefc8c9-4269-dbe1-b140-1075cbacfbbc">ACM_CAP.3.2D　开发者应使用 CM 系统。</p>
+
+<p id="_5f87c10b-6ea8-f694-6b9d-5ff388309e8e">ACM_CAP.3.3D　开发者应提供 CM 文档。</p>
+
+<p id="_df5a2cc1-4388-366a-d24a-33e4d266b215">证据的内容和形式元素：</p>
+
+<p id="_6ff8969c-ad85-4455-a4ff-266b8a2e4a32">ACM_CAP.3.1 C　TOE 参照号对 TOE 的每一个版本应是唯一的。</p>
+
+<p id="_8917153f-7396-b9ad-7b96-e50faa042897">ACM_CAP.3.2C　应给 TOE 标记上其参照号。</p>
+
+<p id="_6ebf3195-e4df-1f97-374f-e82309e492eb">ACM_CAP.3.3C　CM 文档应包括一个配置清单和一个 CM 计划。</p>
+
+<p id="_827e36ca-83df-eef0-f6ed-47962406079f">ACM_CAP.3.4C　配置清单应描述组成 TOE 的配置项。</p>
+
+<p id="_f6e15ba5-3080-9ce8-faaf-7fe2dde60cab">ACM_CAP.3.5 C　CM 文档应描述用以唯一标识配置项的方法。</p>
+
+<p id="_019f85a2-0f07-0329-90e6-73059388e026">ACM_CAP.3.6C　CM 系统应唯一标识所有配置项。</p>
+
+<p id="_b8a1a08b-a2f7-25f7-d5c0-9342b92326ac">ACM_CAP.3.7C　CM 计划应描述 CM 系统是如何使用的。</p>
+
+<p id="_82a8135f-0a5e-1a84-8870-42c740d68ec1">ACM_CAP.3.8C　证据应论证 CM 系统的运作与 CM 计划相一致。</p>
+
+<p id="_58af6414-6a73-961a-8ad0-f099c1c506f7">ACM_CAP.3.9C　CM 文档应提供证据以证明在 CM 系统下有效地维护了所有的配置项。</p>
+
+<p id="_80f817f2-9a99-56ca-e933-c66f0531d19c">ACM_CAP.3.10C　CM 系统应提供措施使得对配置项只能进行授权修改。</p>
+
+<p id="_8cc1f3cd-38bb-d61f-1058-d4e971461860">评估者行为元素：</p>
+
+<p id="_8e303173-3f20-71fc-1de4-b57e9b960a44">ACM_CAP.3.1E　评估者应确认所提供的信息满足证据的内容和形式的所有要求。</p>
+</div>
+
+<div id="_83f9c679-4918-b3f7-271e-d4349902716f"><h4><a class="anchor" href="#_83f9c679-4918-b3f7-271e-d4349902716f"></a><a class="header" href="#_83f9c679-4918-b3f7-271e-d4349902716f">10.3.1.2　8.3.1.2 ACM_SCP.1 TOE CM 范围</a></h4>
+
+<p id="_8f06d34e-f665-f7ac-3beb-ba67f005cfcc">依赖关系：ACM_CAP.3　授权控制。</p>
+
+<p id="_0e68bdf1-f87f-798a-ed8c-77e11eb8851f">开发者行为元素：</p>
+
+<p id="_13175b66-b55c-5b61-7452-bd03565a9f06">ACM_SCP.1.1D　开发者应提供 CM 文档。</p>
+
+<p id="_072f7ebd-b724-9770-027f-bef7400a7381">证据的内容和形式元素：</p>
+
+<p id="_5b6a1a57-27e5-0226-58e1-eddcab7a1b96">ACM_SCP.1.1C　CM 文档应说明 CM 系统至少能跟踪以下几项：TOE 实现表示，设计文档，测试文档，用户文档，管理员文档和 CM 文档。</p>
+
+<p id="_66ed9a7a-445a-bf84-1c1e-85f7049acf38">ACM_SCP.1.2C　CM 文档应描述 CM 系统是如何跟踪配置项的。</p>
+
+<p id="_97f67fb4-e0f3-3117-f5bf-92b85d48d8c3">评估者行为元素：</p>
+
+<p id="_a586af96-3640-28ce-f2bd-3bb1e27228db">ACM_SCP.1.1E　评估者应确认所提供的信息满足证据的内容和形式的所有要求。</p>
+</div>
+</div>
+
+<div id="_0987a8f3-f6b8-7bbe-e673-dc6b7808464f"><h3><a class="anchor" href="#_0987a8f3-f6b8-7bbe-e673-dc6b7808464f"></a><a class="header" href="#_0987a8f3-f6b8-7bbe-e673-dc6b7808464f">10.3.2　ADO 类：交付和运行</a></h3>
+
+<div id="_e8eed360-dc78-5d18-18ee-765a6565f688"><h4><a class="anchor" href="#_e8eed360-dc78-5d18-18ee-765a6565f688"></a><a class="header" href="#_e8eed360-dc78-5d18-18ee-765a6565f688">10.3.2.1　8.3.2.1 ADO_DEL.1 交付过程</a></h4>
+
+<p id="_13af8198-3476-ce80-ce3f-063927a15b5b">依赖关系：无依赖关系。</p>
+
+<p id="_df35f594-adb3-ec09-bb25-8a62bba1ea2e">开发者行为元素：</p>
+
+<p id="_be7dbac0-6676-ccf8-baf9-32d838c0b607">ADO_DEL.1.1D　开发者应把 TOE 及其部分交付给用户的程序文档化。</p>
+
+<p id="_7d1d95ec-f7dc-d382-b6ba-1eb97b608625">ADO_DEL.1.2D　开发者应使用交付程序。</p>
+
+<p id="_86f3a475-2e12-4bba-6033-4da067d19475">证据的内容和形式元素：</p>
+
+<p id="_733628d2-1311-1f52-042f-48f57e656e5a">ADO_DEL.1.1 C　交付文档应描述，在给用户分配 TOE 的版本时，用于维护安全所必需的所有程序。</p>
+
+<p id="_866a195c-583e-e7bd-ab29-5ab015a73e4a">评估者行为元素：</p>
+
+<p id="_afe5dde6-1186-0898-8593-96a0ec29f79a">ADO_DEL.1.1E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+
+<div id="_e6b0bba7-9837-c1f7-b02a-cb111beafae1"><h4><a class="anchor" href="#_e6b0bba7-9837-c1f7-b02a-cb111beafae1"></a><a class="header" href="#_e6b0bba7-9837-c1f7-b02a-cb111beafae1">10.3.2.2　8.3.2.2 ADO_IGS.1 安装，生成和启动过程</a></h4>
+
+<p id="_e7b1ba4d-6c2c-8316-905b-5a2d65176c62">依赖关系：AGD_ADM.1　管理员指南。</p>
+
+<p id="_a7fc593c-9ae1-d613-4a3c-7f022c432f35">开发者行为元素：</p>
+
+<p id="_651f82ac-cf14-22d9-ca3e-86a08eb8f6bf">ADO_IGS.1.1D　开发者应将 TOE 安全地安装、生成和启动所必要的程序文档化。</p>
+
+<p id="_f8ecc89e-cbe3-ee38-43d5-30530d298e1d">证据的内容和形式元素：</p>
+
+<p id="_36a8a06e-2d28-b346-f619-bba056e75a9a">ADO_IGS.1.1C　文档应描述 TOE 安全地安装、生成和启动所必要的步骤。</p>
+
+<p id="_4bb48d10-c0b2-2bcc-eec2-450a7fda54af">评估者行为元素：</p>
+
+<p id="_bfd6be54-a5c7-4e80-4296-2166eba21f7d">ADO_IGS.1.1　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_5345392c-f182-140b-ba72-d9ac8496d189">ADO_IGS.1.2E　评估者应决定安装，生成和启动程序最终产生了安全的配置。</p>
+</div>
+</div>
+
+<div id="_78be194e-f45d-c9c2-ab2a-4fbd8483fa88"><h3><a class="anchor" href="#_78be194e-f45d-c9c2-ab2a-4fbd8483fa88"></a><a class="header" href="#_78be194e-f45d-c9c2-ab2a-4fbd8483fa88">10.3.3　ADV 类：开发</a></h3>
+
+<div id="_50a05453-a8ae-f9bb-3f15-c79ef801caf8"><h4><a class="anchor" href="#_50a05453-a8ae-f9bb-3f15-c79ef801caf8"></a><a class="header" href="#_50a05453-a8ae-f9bb-3f15-c79ef801caf8">10.3.3.1　8.3.3.1 ADV_FSP.1 非形式化功能规范</a></h4>
+
+<p id="_493481ad-cddc-9904-9812-c02084053bc5">依赖关系：ADV_RCR.1　非形式化对应性论证。</p>
+
+<p id="_29efa841-1bb3-f5e5-097c-ef72bdb7718f">开发者行为元素：</p>
+
+<p id="_3f2b88dc-60f6-2f1e-b95d-df998eeb5cd8">ADV_FSP.1.1D　开发者应提供功能规范。</p>
+
+<p id="_82746d86-0c37-7635-8aa5-c1030b78b902">证据的内容和形式元素：</p>
+
+<p id="_07f29f2a-c5ff-fb5f-d448-697d82c21819">ADV_FSP.1.1C　功能规范应使用非形式化的风格来描述 TSF 及其外部接口。</p>
+
+<p id="_11c189a5-1bc9-5036-264f-73b3b5947b00">ADV_FSP.1.2C　功能规范应是内在一致的。</p>
+
+<p id="_2e1e13a3-ffed-a0c9-37f0-d3b8aa1f4f22">ADV_FSP.1.3C　功能规范应描述所有外部 TSF 的接口的用途及使用方法，适当的时候，要提供产生的影响、例外情况和错误消息的细节。</p>
+
+<p id="_3c53d6d0-1da8-f1f0-7b4e-87ca395a268e">ADV_FSP.1.4C　功能规范应完备地表示 TSF。</p>
+
+<p id="_7630a589-0628-c7b7-9fbc-9861cab8ede6">评估者行为元素：</p>
+
+<p id="_b02a16c7-74cb-045d-9f09-e10a91ab078a">ADV_FSP.1.1E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_0ead860b-78e6-4bb7-889a-946fb28b7f22">ADV_FSP.1.2E　评估者应决定功能规范是 TOE 安全功能要求的一个精确且完备的实例。</p>
+</div>
+
+<div id="_210f5994-deee-e510-433a-d7fb96b96409"><h4><a class="anchor" href="#_210f5994-deee-e510-433a-d7fb96b96409"></a><a class="header" href="#_210f5994-deee-e510-433a-d7fb96b96409">10.3.3.2　8.3.3.2 ADV_HLD.2 安全加强的高层设计</a></h4>
+
+<p id="_4955a95c-a40c-02c3-102e-5720f85121ce">依赖关系：ADV_FSP.1　非形式化功能规范，ADV_RCR.1　非形式化对应性论证。</p>
+
+<p id="_3c2d3bff-648a-597a-a56c-36da39b8948a">开发者行为元素：</p>
+
+<p id="_4b3e93e7-3ab3-6997-c827-55a5292bf571">ADV_HLD.2.1 D　开发者应提供 TSF 的高层设计。</p>
+
+<p id="_240c6393-03fb-0216-7277-d9c289e35c28">证据的内容和形式元素：</p>
+
+<p id="_f1306eca-4a90-6536-18fb-f85087e19860">ADV_HLD.2.1C　高层设计的表示应是非形式化的。</p>
+
+<p id="_b6a761d8-2830-528a-cdf0-e192e69e7ee1">ADV_HLD.2.2 C　高层设计应是内在一致的。</p>
+
+<p id="_e572e0f6-148a-6894-92dd-a78318042de2">ADV_HLD.2.3 C　高层设计应按子系统来描述 TSF 的结构。</p>
+
+<p id="_3ee75687-0b5c-8185-2b61-b86729880346">ADV_HLD.2.4 C　高层设计应描述 TSF 的每一个子系统所提供的安全功能。</p>
+
+<p id="_b5154de5-11c3-f465-b4a2-471683d9fca6">ADV_HLD.2.5 C　高层设计应标识 TSF 所要求的任何基础性的硬件、固件或软件，以及在这些硬件、固件或软件中实现的支持性保护机制提供的功能表示。</p>
+
+<p id="_6c8c5911-c6b3-7c5d-7ced-1f7c2ba80c17">ADV_HLD.2.6 C　高层设计应标识 TSF 子系统的所有接口。</p>
+
+<p id="_ca94c242-f7f7-c248-091a-e725846ddd36">ADV_HLD.2.7 C　高层设计应标识 TSF 子系统的哪些接口是外部可见的。</p>
+
+<p id="_6d7c2bfc-a9ec-328a-6ccb-b6602235f88b">ADV_HLD.2.8 C　高层设计应描述 TSF 子系统所有接口的用途与使用方法，并适当提供影响、例外情况和错误消息的细节。</p>
+
+<p id="_6b87cce9-1bd7-df37-fcf4-8835dd7e3349">ADV_HLD.2.9 C　高层设计应描述把 TOE 分成 TSP-实施和其他子系统的这种分离。</p>
+
+<p id="_31c2d415-8b90-080b-1e54-7feb099f8069">评估者行为元素：</p>
+
+<p id="_11df671a-5227-a61b-3973-f80849f2e7c6">ADV_HLD.2.1E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_ad75be83-1375-3894-5193-8c2fb0e92e66">ADV_HLD.2.2E　评估者应决定功能规范是 TOE 安全功能要求的一个精确且完备的实例。</p>
+</div>
+
+<div id="_1228d036-065f-b67b-0a24-66d9cf745cbf"><h4><a class="anchor" href="#_1228d036-065f-b67b-0a24-66d9cf745cbf"></a><a class="header" href="#_1228d036-065f-b67b-0a24-66d9cf745cbf">10.3.3.3　8.3.3.3 ADV_RCR.1 非形式化对应性论证</a></h4>
+
+<p id="_3b54514b-16dc-dd30-abd6-196326d9718f">依赖关系：无依赖关系</p>
+
+<p id="_f2ac4173-ff93-5d92-376c-4c5a832092af">开发者行为元素：</p>
+
+<p id="_6ef911eb-3b6d-b02a-580a-63e891d837b2">ADV_RCR.1.1D　开发者应在所提供的 TSF 表示的所有相邻对之间提供其对应性分析。</p>
+
+<p id="_168de847-6902-fe50-95c6-2c6c2cc37854">证据的内容和形式元素：</p>
+
+<p id="_e776ad45-2983-6417-b883-f96025c6703b">ADV_RCR.1.1C　对于所提供的 TSF 表示的每个相邻对，分析应论证：较为抽象的 TSF 表示的所有相关安全功能都在较不抽象的 TSF 表示中得到正确且完备地细化。</p>
+
+<p id="_b252e5e2-a02f-d05f-1556-258882f5c936">评估者行为元素：</p>
+
+<p id="_cc04992a-86e6-a6dd-0e0a-43ab2a986dd5">ADV_RCR.1.1E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+
+<div id="_a3295c13-b3ab-5d8b-85d8-45fb74d69c97"><h4><a class="anchor" href="#_a3295c13-b3ab-5d8b-85d8-45fb74d69c97"></a><a class="header" href="#_a3295c13-b3ab-5d8b-85d8-45fb74d69c97">10.3.3.4　8.3.3.4 ADV_SPM.1 非形式化 TOE 安全策略模型</a></h4>
+
+<p id="_a0f4833b-ec27-c8dc-f596-19d2e0b2d3d1">依赖关系：ADV_FSP.1　非形式化功能规范。</p>
+
+<p id="_e9a00d43-4342-4f50-7238-3dad31c84538">开发者行为元素：</p>
+
+<p id="_bbcb6383-4f48-5958-7ec3-c63afe2c1b4e">ADV_SPM.1.1D　开发者应提供一个 TSP 模型。</p>
+
+<p id="_55ca6ddb-dd86-3844-1c42-62c05a1fbccb">ADV_SPM.1.2D　开发者应论证功能规范和 TSP 模型之间的对应性。</p>
+
+<p id="_b832d4a5-8fa8-74d9-eda2-a552f98e9f32">证据的内容和形式元素：</p>
+
+<p id="_c263d5df-01e8-23ea-c824-2749ec43bc56">ADV_SPM.1.1C　TSP 模型应是非形式化的。</p>
+
+<p id="_49009f9c-8fab-6a0c-eed8-5a77d1ec38ee">ADV_SPM.1.2C　TSP 模型应描述所有可模型化的 TSP 策略的规则与特征。</p>
+
+<p id="_dd484f2c-6e6c-6383-b75f-e7db01cde802">ADV_SPM.1.3C　TSP 模型应包括一个基本原理，即论证该模型对与所有可模型化的 TSP 策略来说，是与其一致而且是完备的。</p>
+
+<p id="_41ee31e3-3be1-4a64-27f9-091ae80e1a1b">ADV_SPM.1.4C　TSP 模型和功能规范之间的对应性论证应说明：所有功能规范中的安全功能对于 TSP 模型来说，是与其一致而且是完备的。</p>
+
+<p id="_6e9f3b22-6477-3131-afdd-9ba11d3fff2e">评估者行为元素：</p>
+
+<p id="_d53d9453-6699-8132-b23c-b501db9d2866">ADV_SPM.1.1E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+</div>
+
+<div id="_28f6683d-ed75-5ac5-628e-8227a7e06d40"><h3><a class="anchor" href="#_28f6683d-ed75-5ac5-628e-8227a7e06d40"></a><a class="header" href="#_28f6683d-ed75-5ac5-628e-8227a7e06d40">10.3.4　AGD 类：指导性文档</a></h3>
+
+<div id="_f816652f-6ae4-132e-9db3-49f2f6194b81"><h4><a class="anchor" href="#_f816652f-6ae4-132e-9db3-49f2f6194b81"></a><a class="header" href="#_f816652f-6ae4-132e-9db3-49f2f6194b81">10.3.4.1　8.3.4.1 AGD_ADM.1 管理员指南</a></h4>
+
+<p id="_e29aca26-241d-6192-583b-9c4eff8af1b8">依赖关系：ADV_FSP.1　非形式化功能规范。</p>
+
+<p id="_06b8c534-5a48-0fbc-8ba3-d1250d842fe2">开发者行为元素：</p>
+
+<p id="_45bee725-59db-f1d5-a1db-6bcd0d02f5b0">AGD_ADM.1.1D　开发者应提供针对系统管理员的管理员文档。</p>
+
+<p id="_713ab0d8-41d1-9e9c-8a44-efa6651abe30">证据的内容和形式元素：</p>
+
+<p id="_85e8e5e6-123d-396c-f357-30c7b07eca01">AGD_ADM.1.1 C　管理员指南应描述 TOE 管理员可使用的管理功能和接口。</p>
+
+<p id="_0f99cb99-82a8-7e29-0694-48cf6e535fb8">AGD_ADM.1.2 C　管理员指南应描述如何以安全的方式管理 TOE。</p>
+
+<p id="_964eeb55-aaa1-034f-6641-779d45298489">AGD_ADM.1.3 C　管理员指南应包含在安全处理环境中应进行控制的功能和权限的警告。</p>
+
+<p id="_c0a3347d-713d-d5d2-9278-0c07220291d7">AGD_ADM.1.4 C　管理员指南应描述所有与 TOE 的安全运行有关的用户行为的假设。</p>
+
+<p id="_b928d2d4-9071-3f99-6ae0-742cc3a59d6f">AGD_ADM.1.5 C　管理员指南应描述所有受管理员控制的安全参数，合适的情况下应指明安全值。</p>
+
+<p id="_8143b1dc-bb9e-09dd-b373-3f8ddf049d92">AGD_ADM.1.6 C　管理员指南应描述每一种与需要执行的管理功能有关的安全相关事件，包括改变 TSF 所控制的实体的安全特性。</p>
+
+<p id="_8eb982ed-da8e-4401-cc1e-990b0878c0a3">AGD_ADM.1.7 C　管理员指南应与为评估而提供的其他所有文档保持一致。</p>
+
+<p id="_ef36da7d-0cde-7381-d4e1-a29ac4e632ba">AGD_ADM.1.8 C　管理员指南应描述与管理员有关的 IT 环境的所有安全要求。</p>
+
+<p id="_9e6aa889-a63b-d351-c3f4-41809e02963f">评估者行为元素：</p>
+
+<p id="_5022f35e-0241-f5ed-e894-b32ff942051c">AGD_ADM.1.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+
+<div id="_59f4b19c-611c-64ed-502b-338cbe56b2bc"><h4><a class="anchor" href="#_59f4b19c-611c-64ed-502b-338cbe56b2bc"></a><a class="header" href="#_59f4b19c-611c-64ed-502b-338cbe56b2bc">10.3.4.2　8.3.4.2 AGD_USR.1 用户指南</a></h4>
+
+<p id="_a45f8e38-83d8-2ec4-4633-51cc33564893">依赖关系：ADV_FSP.1　非形式化功能规范</p>
+
+<p id="_534a06aa-6ea7-e6fe-3b20-3d0f0792a808">开发者行为元素：</p>
+
+<p id="_12ced57c-29f3-1bbc-2b63-d0c0addbcf50">AGD_USR.1.1 D　开发者应提供用户指南。</p>
+
+<p id="_fa739f18-5109-8af9-8306-ac92c486c503">证据的内容和形式元素：</p>
+
+<p id="_18c4ee78-5a15-3d3d-37ed-8b6cd463c659">AGD_USR.1.1 C　用户指南应描述 TOE 的非管理员可用的功能和接口。</p>
+
+<p id="_29d61c00-8492-311f-3e03-c44948d7b739">AGD_USR.1.2 C　用户指南应描述 TOE 提供的用户可访问的安全功能的用法。</p>
+
+<p id="_53fc8270-e298-69a2-254b-eb5846eea092">AGD_USR.1.3 C　用户指南应包含在安全处理环境中所控制的用户可访问的功能和权限的警告。</p>
+
+<p id="_6003e6bf-2d4a-8a3e-ade0-9fe7c7d38f29">AGD_USR.1.4 C　用户指南应清晰地阐述 TOE 安全运行中用户所应负的职责，包括有关在 TOE 安全环境阐述中找得到的用户行为的假设。</p>
+
+<p id="_52796f58-817e-7654-f815-66c99088be2d">AGD_USR.1.5 C　用户指南应与为评估而提供的其他所有文档保持一致。</p>
+
+<p id="_0c203bf3-7393-4505-1445-45855f618d2c">AGD_USR.1.6 C　用户指南应描述与用户有关的 IT 环境的所有安全要求。</p>
+
+<p id="_65db35c8-5b88-cc8f-f428-2150585b6844">评估者行为元素：</p>
+
+<p id="_ebbaf757-83de-e989-cb0a-34249966cf94">AGD_USR.1.6 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+</div>
+
+<div id="_e0c4e091-7cbe-2fee-3357-87a019f1f04d"><h3><a class="anchor" href="#_e0c4e091-7cbe-2fee-3357-87a019f1f04d"></a><a class="header" href="#_e0c4e091-7cbe-2fee-3357-87a019f1f04d">10.3.5　ALC 类：生命周期支持</a></h3>
+
+<div id="_60fc64e1-7f3a-f250-e065-8ce3bd383cc8"><h4><a class="anchor" href="#_60fc64e1-7f3a-f250-e065-8ce3bd383cc8"></a><a class="header" href="#_60fc64e1-7f3a-f250-e065-8ce3bd383cc8">10.3.5.1　8.3.5.1 ALC_DVS.1 安全度量标识</a></h4>
+
+<p id="_16affa9b-52e9-4049-ceaa-2ed5d9a1e53a">依赖关系：无依赖关系。</p>
+
+<p id="_5d02ce0f-1ecf-5e1e-e384-63b2a889a1a5">开发者行为元素：</p>
+
+<p id="_3c2fcb89-10db-093f-42a0-965fbf67a11f">ALC_DVS.1.1 D　开发者应提供开发安全文档。</p>
+
+<p id="_08b43aae-3130-c977-3677-f69601ab56f7">证据的内容和形式元素：</p>
+
+<p id="_92bbee13-a831-2bf9-7756-5d2d8e906389">ALC_DVS.1.1 C　开发安全文档应描述在 TOE 的开发环境中，为了保护 TOE 设计和实现的保密性和完整性而需要在物理，程序，人员以及其他方面应采取的必要安全措施。</p>
+
+<p id="_9176dc80-2ba5-faef-efb3-fb4aa9135ecf">ALC_DVS.1.2 C　开发安全文档应提供在 TOE 的开发和维护过程中执行安全措施的证据。</p>
+
+<p id="_41efacfd-7d8b-733d-15fc-cde409955b63">评估者行为元素：</p>
+
+<p id="_ffebbc77-0bd7-2ace-e83c-7c5d924622e2">ALC_DVS.1.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_7e3f5c6d-8bf7-5664-3aab-32debb16954a">ALC_DVS.1.2 E　评估者应确认应用了安全措施。</p>
+</div>
+
+<div id="_2270021f-d71a-f81a-4902-a6476f1decd3"><h4><a class="anchor" href="#_2270021f-d71a-f81a-4902-a6476f1decd3"></a><a class="header" href="#_2270021f-d71a-f81a-4902-a6476f1decd3">10.3.5.2　8.3.5.2 ALC_FLR.1 基本缺陷纠正</a></h4>
+
+<p id="_02d442b2-e3fe-7a08-37ca-8f5c83214d3f">依赖关系：无依赖关系。</p>
+
+<p id="_46407c40-f2dd-ab37-fab6-53639cb6e8dd">开发者行为元素：</p>
+
+<p id="_6ba4adff-1b89-c7f1-f656-9e880d821b1f">ALC_FLR.1.1 D　开发者应将缺陷纠正的程序文档化。</p>
+
+<p id="_8ba5da92-1a89-113b-64cc-069a1559cc75">证据的内容和形式元素：</p>
+
+<p id="_c9b64699-0656-4c80-71bc-110c75382d31">ALC_FLR.1.1 C　缺陷纠正程序文档应描述用以跟踪所有在 TOE 发布时已被报告的安全缺陷的程序。</p>
+
+<p id="_b6b0e49e-df23-f4c2-594e-95e1ca6b071a">ALC_FLR.1.2 C　缺陷纠正程序应要求描述所提供的每个安全缺陷的性质和效果，以及更正缺陷的情况。</p>
+
+<p id="_a2085c40-963b-2183-9eb5-d1b563a18ece">ALC_FLR.1.3 C　缺陷纠正程序应要求标识每个安全缺陷所采取的纠正措施。</p>
+
+<p id="_69cf51ad-589b-0850-807a-7f179a6a152b">ALC_FLR.1.4 C　缺陷纠正程序文档应描述为 TOE 用户的更正行为所提供的信息，更正和指导的方法。</p>
+
+<p id="_0fb01c7a-7373-de3d-bea3-a25f3fbc3013">评估者行为元素：</p>
+
+<p id="_5d87c31d-08c3-4dc9-d199-1f55548a0f93">ALC_FLR.1.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+</div>
+
+<div id="_09a75c33-fdf2-b5ff-705f-89d0eacc5d90"><h3><a class="anchor" href="#_09a75c33-fdf2-b5ff-705f-89d0eacc5d90"></a><a class="header" href="#_09a75c33-fdf2-b5ff-705f-89d0eacc5d90">10.3.6　ATE 类：测试类</a></h3>
+
+<div id="_4f9a1080-0f46-0eea-ac63-ef94bbfdd831"><h4><a class="anchor" href="#_4f9a1080-0f46-0eea-ac63-ef94bbfdd831"></a><a class="header" href="#_4f9a1080-0f46-0eea-ac63-ef94bbfdd831">10.3.6.1　8.3.6.1 ATE_COV.2 范围分析</a></h4>
+
+<p id="_3e5015a2-a123-557b-26e7-c111dbb3c1ee">依赖关系：ADV_FSP.1　非形式化功能规范，ATE_FUN.1　功能测试。</p>
+
+<p id="_97fab836-dd26-df8c-5ec0-17277cc0a48d">开发者行为元素：</p>
+
+<p id="_7a89cfc9-4695-15f6-8cdc-e0977442362f">ATE_COV.2.1D　开发者将提供测试覆盖范围的分析。</p>
+
+<p id="_2125e7f4-9451-f8f2-78bd-8e9fb624b968">证据的内容和形式元素：</p>
+
+<p id="_970f6c08-2e40-8549-80ba-92253dbec5ab">ATE_COV.2.1C　测试覆盖范围的分析应论证测试文档中所标识的测试和功能规范中所描述的 TSF 之间的对应性。</p>
+
+<p id="_24df8853-9887-4e66-0aa3-8cf5f3ca50d9">ATE_COV.2.2C　测试覆盖范围的分析应论证功能规范中所描述的 TSF 和测试文档中所标识的测试之间的对应性是完备的。</p>
+
+<p id="_3b3a2b6b-b004-45dd-3f33-326a57e7edad">评估者行为元素：</p>
+
+<p id="_121f74a1-bb78-6580-3ddc-8a99e990868e">ATE_COV.2.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+
+<div id="_0e31443c-e332-db43-f2c7-797c549e8a07"><h4><a class="anchor" href="#_0e31443c-e332-db43-f2c7-797c549e8a07"></a><a class="header" href="#_0e31443c-e332-db43-f2c7-797c549e8a07">10.3.6.2　8.3.6.2 ATE_DPT.1 测试：高层设计</a></h4>
+
+<p id="_4441927c-697b-706e-f97c-50a9ff5c3047">依赖关系：ADV_HLD.1，概述性高层设计，ATE_FUN.1，功能测试。</p>
+
+<p id="_92b524a2-3c0d-8473-c758-c78f21660180">开发者行为元素：</p>
+
+<p id="_02ea15bc-2d1e-197c-88dc-3496391627dd">ATE_DPT.1.1D　开发者应提供测试深度分析。</p>
+
+<p id="_287ea43d-c02e-c7d6-d009-3f1be41ecf0c">证据的内容和形式元素：</p>
+
+<p id="_a95c6667-d12d-449d-e9de-b1b04c463ad9">ATE_DPT.1.1 C　深度分析应论证测试文档中所标识的测试足以论证该 TSF 运行和高层设计是一致的。</p>
+
+<p id="_fc51b13d-e07a-12d0-b306-04c877ee2363">评估者行为元素：</p>
+
+<p id="_36cfc550-5088-6f4f-56e3-e1d0c488b139">ATE_DPT.1.1　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+
+<div id="_f293f7f2-e17e-44b5-0622-f20ac419ccbb"><h4><a class="anchor" href="#_f293f7f2-e17e-44b5-0622-f20ac419ccbb"></a><a class="header" href="#_f293f7f2-e17e-44b5-0622-f20ac419ccbb">10.3.6.3　8.3.6.3 ATE_FUN.1 功能测试</a></h4>
+
+<p id="_2f1556f5-fcba-d7bf-b45b-eea8d3a387b7">依赖关系：无依赖关系。</p>
+
+<p id="_86125198-3271-0823-6d3a-4db1687aedbf">开发者行为元素：</p>
+
+<p id="_fa682a22-c361-0d48-820c-6b4452ff4c95">ATE_FUN.1.1 D　开发者应测试 TSF，并将结果文档化。</p>
+
+<p id="_d8c8ab6e-4e12-c7ef-c3cd-24696662224e">ATE_FUN.1.2 D　开发者应提供测试文档。</p>
+
+<p id="_86f5b113-eb91-90e9-989e-204ab65f8674">证据的内容和形式元素：</p>
+
+<p id="_46b875ac-01db-f4f8-68f0-b0745e57605e">ATE_FUN.1.1 C　测试文档应包括测试计划，测试程序描述，预期的测试结果和实际的测试结果。</p>
+
+<p id="_0a8e7575-80d5-9052-0ce2-a6440925b408">ATE_FUN.1.2 C　测试计划应标识要测试的安全功能，描述要执行的测试目标。</p>
+
+<p id="_35d63dd0-df40-09d8-08bb-7ca205d5bef0">ATE_FUN.1.3 C　测试过程描述应标识要执行的测试，并描述每个安全功能的测试情况，这些概况包括对于其他测试结果的顺序性依赖。</p>
+
+<p id="_78b3fbf7-4f97-71c5-a566-a035b9c0f9ba">ATE_FUN.1.4 C　预期的测试结果应标明成功测试运行后的预期输出。</p>
+
+<p id="_9794d3d5-1873-b5cf-5c2d-4141f048b864">ATE_FUN.1.5 C　开发者执行测试的结果应论证每个被测试的安全性功能已按照规定进行了运作。</p>
+
+<p id="_88fbcce7-dab0-30f5-d44a-cffd0003138b">评估者行为元素：</p>
+
+<p id="_48fec17f-76f6-f491-78ed-08cd47b6c96e">ATE_FUN.1.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+</div>
+
+<div id="_adc4b2e9-a4b4-e570-4f91-fd6c8e0eb27b"><h4><a class="anchor" href="#_adc4b2e9-a4b4-e570-4f91-fd6c8e0eb27b"></a><a class="header" href="#_adc4b2e9-a4b4-e570-4f91-fd6c8e0eb27b">10.3.6.4　8.3.6.4 ATE_IND.2 独立性测试——抽样</a></h4>
+
+<p id="_3416055b-f02d-3464-fe33-dd222d2ccf70">依赖关系：ADV_FSP.1，非形式化功能规范，AGD_ADM.1，管理员指南，AGD_USR.1，用户指南，ATE_FUN.1，功能测试。</p>
+
+<p id="_d59717db-0518-9200-72b4-68dd044b1fd7">开发者行为元素：</p>
+
+<p id="_6a6e3b14-783b-4c0e-a5c9-142e745c0730">ATE_IND.2.1D　开发者应提供用于测试的 TOE。</p>
+
+<p id="_34c97d7d-620b-0aa0-dea0-cbcb0b399100">证据的内容和形式元素：</p>
+
+<p id="_e09742f5-4c43-5f2f-9126-18f0269f26e3">ATE_IND.2.1 C　TOE 应与测试相适应。</p>
+
+<p id="_11092bd6-71ed-3c6b-8e98-1badb49de1a5">ATE_IND.2.2 C　开发者应提供一个与开发者的 TSF 功能测试中使用的资源相当的集合。</p>
+
+<p id="_0aa2cdd2-bc32-be61-bdc7-31f27c4dea4d">评估者行为元素：</p>
+
+<p id="_e6dfc644-4097-451a-9431-b422a8f346c9">ATE_IND.2.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_878ab998-a7d3-5bc5-45a8-04908200af50">ATE_IND.2.2 E　评估者应适当测试一个 TSF 子集，以确认 TOE 相应的按照规范运行。</p>
+
+<p id="_fe47a506-7e09-3269-464b-822cda208379">ATE_IND.2.3 E　评估者应抽样执行测试文档里的测试样本，以验证开发者测试的结果。</p>
+</div>
+</div>
+
+<div id="_370597fd-9aec-e432-1d65-12f058d01d4a"><h3><a class="anchor" href="#_370597fd-9aec-e432-1d65-12f058d01d4a"></a><a class="header" href="#_370597fd-9aec-e432-1d65-12f058d01d4a">10.3.7　AVA 类：脆弱性评定</a></h3>
+
+<div id="_66841976-f901-5abb-ad25-43b8ec0471fa"><h4><a class="anchor" href="#_66841976-f901-5abb-ad25-43b8ec0471fa"></a><a class="header" href="#_66841976-f901-5abb-ad25-43b8ec0471fa">10.3.7.1　8.3.7.1 AVA_MSU.1 指南审查</a></h4>
+
+<p id="_ee01e236-9619-e9ab-729e-5bbb2c638722">依赖关系：ADO_IGS.1，安装，生成和启动过程，ADV_FSP.1，非形式化功能规范，AGD_ADM.1，管理员指南，AGD_USR.1，用户指南。</p>
+
+<p id="_2b265f4b-bac3-cbd8-a9bf-ab3872662c60">开发者行为元素：</p>
+
+<p id="_e075709e-b7c8-4af0-aa53-5a8ad3cf517e">AVA_MSU.1.1D　开发者应提供指导性文档。</p>
+
+<p id="_f6f02ef0-a768-93f5-9771-25fe167b36ee">证据的内容和形式元素：</p>
+
+<p id="_5ec84e91-aa93-f69c-e162-8f074e8e18c9">AVA_MSU.1.1 C　指导性文档应确定对 TOE 的所有可能的运行方式（包括失败和操作失误后的运行），它们的后果以及对于保持安全运行的意义。</p>
+
+<p id="_d5dda605-4dbd-7311-a0c1-43ff7fe03ea1">AVA_MSU.1.2 C　指导性文档应是完备的，清晰的，一致的，合理的。</p>
+
+<p id="_01734190-e750-3ffc-bd57-e495ded8a739">AVA_MSU.1.3 C　指导性文档应列出所有目标环境的假设。</p>
+
+<p id="_d55235a0-8f4a-9423-5326-d21d1f6124e0">AVA_MSU.1.4 C　指导性文档应列出所有外部安全措施（包括外部程序的，物理的或人员的控制）的要求。</p>
+
+<p id="_2fff2632-cb21-77c5-a553-02cbda04e8b9">评估者行为元素：</p>
+
+<p id="_36cbe91c-5269-e347-725c-6a5d89a130e0">AVA_MSU.1.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_9c31e3d1-8589-b1fa-2b3d-0c340be6691f">AVA_MSU.1.2 E　评估者应重复所有配置与安装程序，以确认只使用所提供的指导性文档就可让 TOE 安全配置和使用。</p>
+
+<p id="_1a65b596-c975-8b3f-5937-34b329ad1235">AVA_MSU.1.3 E　评估者应决定指导性文档的使用能检测到所有不安全状态。</p>
+</div>
+
+<div id="_3c4d22b1-18b3-ab08-37e3-99dcdc91dc2b"><h4><a class="anchor" href="#_3c4d22b1-18b3-ab08-37e3-99dcdc91dc2b"></a><a class="header" href="#_3c4d22b1-18b3-ab08-37e3-99dcdc91dc2b">10.3.7.2　8.3.7.2 AVA_SOF.1 TOE 安全功能强度评估</a></h4>
+
+<p id="_3e673048-d278-0608-7b6c-e4d38c90af01">依赖关系：ADV_FSP.1　非形式化功能规范，ADV_HLD.1　概述性高层设计。</p>
+
+<p id="_8c893c81-e447-237f-545c-3c25ac8b2f7a">开发者行为元素：</p>
+
+<p id="_4d30a6ff-ef97-bf91-d7ad-be8246003dfb">AVA_SOF.1.1D　开发者应对安全目标中标识的每个具有 TOE 安全功能强度声明的安全机制进行 TOE 安全功能强度分析。</p>
+
+<p id="_e6cca919-f154-0b46-9b78-462eb744e318">证据的内容和形式元素：</p>
+
+<p id="_5ddbb4a7-4e01-d773-699a-f507773acda3">AVA_SOF.1.1 C　对于具有 TOE 安全功能强度声明的每个安全机制，TOE 安全功能强度分析应说明该机制达到或超过保护轮廓/安全目标定义的最低强度。</p>
+
+<p id="_87d9e0ed-6529-4c29-b1d8-51b59f90e0d0">AVA_SOF.1.2 C　对于具有特定 TOE 安全功能强度声明的每个安全机制，TOE 安全功能强度分析应说明该机制达到或超过保护轮廓/安全目标定义的最低强度。</p>
+
+<p id="_9f0133a0-2f2c-f174-830a-86d0b2a4555a">评估者行为元素：</p>
+
+<p id="_d63a7975-fcae-1db9-d6cf-e9ca390a0f6a">AVA_SOF.1.1 E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_51e9b6a6-9a54-c302-3d9f-dc877cc5803e">AVA_SOF.1.2 E　评估者应确认强度声明是正确的。</p>
+</div>
+
+<div id="_2285c439-7570-a3ef-710b-f1908e22d4e5"><h4><a class="anchor" href="#_2285c439-7570-a3ef-710b-f1908e22d4e5"></a><a class="header" href="#_2285c439-7570-a3ef-710b-f1908e22d4e5">10.3.7.3　8.3.7.3 AVA_VLA.1 开发者脆弱性分析</a></h4>
+
+<p id="_7c546bde-b2db-adb7-e6d5-6cfbd1ed04b9">依赖关系：ADV_FSP.1　非形式化功能规范，ADV_HLD.1　概述性高层设计，AGD_ADM.1　管理员指南，AGD_USR.1　用户指南。</p>
+
+<p id="_42bb3502-f220-48d5-fd99-a9dfa5695d56">开发者行为元素：</p>
+
+<p id="_78023e3c-7d91-9eaf-64ba-37a5e5d07076">AVA_VLA.1.1 D　开发者应分析 TOE 的可交付材料，以寻找用户违反 TSP 的明显途径，并将分析结果文档化。</p>
+
+<p id="_7901a6fe-dcb2-ace8-d757-173236ff9d1b">AVA_VLA.1.2 D　开发者应将明显的脆弱性分析文档化。</p>
+
+<p id="_4ef78969-fcf4-d08d-d0bd-8b5bed5d735e">证据的内容和形式元素：</p>
+
+<p id="_8cecc7d2-0ff5-fc2a-af48-fe93848fabe2">AVA_VLA.1.1C　对所有已标识的脆弱性，文档应能说明在所期望的 TOE 环境中无法利用这些脆弱性。</p>
+
+<p id="_8fda1282-2e6a-7913-ec02-547afdb62089">评估者行为元素：</p>
+
+<p id="_507f0895-6a85-f003-b85d-bc91d7bc1d8c">AVA_VLA.1.1E　评估者应确认所提供的信息都满足证据的内容和形式的所有要求。</p>
+
+<p id="_a1df8dc1-c553-2920-f3ae-d0ee062e1e63">AVA_VLA.1.2E　评估者应在开发方脆弱性分析的基础上实施穿透性测试，确保已经表述了明显的脆弱性。</p>
+</div>
+</div>
+</div></div><div id="_1eb22124-7cb9-6d14-6afb-1123ae2d869a"><h1 id="_0fe6792b-7b39-d37b-1675-dbf4a44a0e37"><a class="anchor" href="#_1eb22124-7cb9-6d14-6afb-1123ae2d869a"></a><a class="header" href="#_1eb22124-7cb9-6d14-6afb-1123ae2d869a">11　基本原理</a></h1><div id="_9a8e9226-0321-f973-743e-8dff3fac526e"><h2 id="_e8366198-567f-0439-96aa-63a0d3b6a665"><a class="anchor" href="#_9a8e9226-0321-f973-743e-8dff3fac526e"></a><a class="header" href="#_9a8e9226-0321-f973-743e-8dff3fac526e">11.1　安全目的基本原理</a></h2>
+
+<p id="_bc67cc80-9ff7-19b9-18a8-2708cf103213">安全目的基本原理，通过安全目的与威胁之间的关系证明安全目标的合理性和完整性。安全假设向安全威胁的映射关系见表 6，所有假设和威胁都至少映射到一个目的。对应的，安全目标向安全假设和威胁的映射规定见表 7，所有的目标都至少映射到一个假设或威胁。表 7 后的文字说明了对抗每一个威胁的安全目的。</p>
+
+<table id="_f13072bb-5289-8150-cb7f-d3b7034896e1" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表8　表 6　TOE 安全环境与安全目的映射关系</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">假设/威胁</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1E</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">正确配置</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境应正确配置</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2E</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">篡改留证</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境篡改留证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">攻击</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制，身份标识，安全角色，受保护的功能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">旁路</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息校验，安全属性管理，功能调用</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导出</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码破解</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">执行密码操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">物理破解</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">篡改识别</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">冒名</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份标识，安全角色，安全导入</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">导入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导入</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥生成和销毁</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全密钥管理</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能异常</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">故障时安全</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">限制操作，安全属性管理，安全角色，自主访问控制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">默认安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全属性变化</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未受保护的安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">可靠的安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">残留数据</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无可重用信息，安全密钥管理</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重放</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一次性鉴别</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">否认</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息判定</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">自检失败</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">自检，完整性检查</td></tr></tbody></table>
+
+<table id="_82482248-d710-c025-b2c2-ec728a9246f1" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表9　表 7　安全目的与假设和威胁映射关系</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">假设/威胁</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1E</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境正确配置</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">正确配置</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2E</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境篡改留证</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">篡改留证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥生成和销毁</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">执行密码操作</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密码破解</td></tr></tbody></table>
+
+<table id="_418e5869-3e8c-c91a-9b85-4d94cb800fd0" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表10　表 7　安全目的与假设和威胁映射关系（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">假设/威胁</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检失败</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">攻击，修改</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">导出</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">故障时安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">完整性检查</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检失败</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息校验</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">旁路</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份标识</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">攻击，冒名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">导入，冒名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能调用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">旁路</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">限制操作</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息判定</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">否认</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无可重用信息</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">残留数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">默认安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全属性变化</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">可靠的安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未受保护的安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">18</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全属性管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改，旁路</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">19</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全角色</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">攻击，修改，冒名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">20</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">受保护的功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">攻击</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">21</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一次性鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重放</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">22</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">篡改识别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">物理破解</td></tr></tbody></table>
+
+<p id="_c68ea1fe-2bfa-2d51-2da8-a1900d7ef39f">攻击：一个攻击者会试图执行一个未授权操作，从而导致 TOE 没有检测到针对加密数据的威胁。“攻击”作为一个威胁，可通过“自主访问控制”“身份标识”“安全角色”和“受保护的功能”四个安全目的来消除。这些目的限制了用户的操作能力，只允许用户进行经过授权的活动：</p>
+
+<p id="_76a414d8-fbfa-f87a-069d-985982166967">——自主访问控制：TOE 应能够通过特定的访问控制策略来控制和限制用户对 TOE 数据的访问，该安全目的通过定义的访问控制策略来限制攻击者执行未经授权的操作；</p>
+
+<p id="_1c43a136-e9d4-5b52-6fd8-f123d283b58f">——身份标识：TOE 应唯一的识别所有的用户，并且在授权用户访问 TOE 功能之前，TOE 需要鉴别用户所宣称的身份；</p>
+
+<p id="_3ba325a2-b216-d33f-6a49-04a5fd40c4fc">——安全角色：TOE 应管理与安全相关的规则以及与这些规则相关联的用户，该安全目的通过将每一个用户与一个角色关联起来（并据此赋予特定的访问控制策略）来更进一步的支持访问控制策略；</p>
+
+<p id="_44fe247f-3187-691a-e01b-21081f6067a5">——受保护的功能：TSF 应拥有属于其自身的一块区域用于执行安全功能操作，以避免外部的干扰、篡改以及未经授权的泄露。</p>
+
+<p id="_9c5950a2-12f5-ec32-9f2c-7fa18a0b77e0">旁路：一个未经授权的用户可能会篡改安全属性或其他数据以绕过 TOE 的安全功能，从而未经授权而访问 TOE 的数据。“旁路”作为一个威胁，可通过“消息校验”“安全属性管理”“功能调用”三个目的消除。这三个安全目的使得 TOE 能够检测到数据的篡改，以及阻止未经授权的用户对安全属性或其他数据的篡改；</p>
+
+<p id="_ed1e11bf-ed02-261b-5cfe-f48fc1351bd6">——消息校验：TOE 应提供检测安全属性或其他数据是否被更改的功能，从而为系统提供了检测数据是否被篡改的能力；</p>
+
+<p id="_73afbc33-5c9c-f0b5-a355-2a3a6df47820">——安全属性管理：TOE 只允许授权用户初始化和修改客体的安全属性值，从而消除了非授权用户进行这些更改的威胁；</p>
+
+<p id="_cdb43e24-0ebb-7610-c00a-2b2bbab95100">——功能调用：TSF 应被 TOE 各功能调用，由于此安全目的要求 TOE 各功能都要调用 TSF，并且不允许被任何用户绕过，因此保护系统免遭非授权用户的篡改。</p>
+
+<p id="_462cd4fd-f375-53f7-80d1-34a572ec8955">导出：一个用户或攻击者可能会将数据导出而不附带安全属性或附带的安全属性不够安全，造成导出的数据是错误的并且不能使用。“导出”作为一个威胁，可通过“安全导出”来消除：</p>
+
+<p id="_1e59ec58-8508-3f90-b13a-628cd95e1beb">——安全导出：当数据被导出 TOE 时，TOE 应保证安全属性随着数据一起被导出，并且这些与数据相关的安全属性值是无歧义的。</p>
+
+<p id="_51ecf405-29b8-9c6d-76d2-33f5cce4242f">密码破解：密码算法可能没有被正确的实现，因此一个用户可能会解密由 TOE 生成的密钥，并未经授权用此密钥去访问加密的数据。“密码破解”作为一个威胁，可通过“执行密码操作”来消除：</p>
+
+<p id="_19b76b1f-a93f-e50a-c0c3-7133732a67d9">——执行密码操作：TOE 应能够执行与密码学相关的操作，这些操作包括 SM3 密码杂凑、HMAC、SM2 数字签名以及签名校验、SM2 加密与解密、SM2 密钥的生成（遵循一定的算法和密钥的长度，密钥的长度应足够大以保证公私密钥对不被破解）。</p>
+
+<p id="_b12dddba-2139-3512-c10a-8aeb4b84a9fd">物理破解：通过与 TOE 物理交互，在物理环境中利用其脆弱性，一个未经授权的个体或 TOE 的用户可能未经授权而泄露或修改 TOE 数据。“物理破解”作为一个威胁，可通过“物理破解”来消除。</p>
+
+<p id="_d80c2d67-c211-d78a-c8c6-4271af3254ed">——篡改识别：TOE 应具有让用户检测系统部件是否被物理篡改的特性。尽管这个安全目的并不能阻止物理篡改，但它能够在对 TOE 进行物理检查的时候检测出篡改。</p>
+
+<p id="_6a69b76a-02b6-ceb9-04a3-a0442a7f02aa">冒名：一个未经授权的个体可能伪装成一个已由 TOE 授权的用户，从而获得访问 TOE 数据、密钥以及操作的能力。“冒名”作为一个威胁，可通过“身份标识”“安全角色”和“安全导入”来消除。这三个安全目的要求用户需要通过标识与鉴别，并且限制了用户只能在与之所属角色相关的访问控制策略下进行操作。</p>
+
+<p id="_c74010cb-1c3e-1640-7927-d3fab9a1b76f">——身份标识：TOE 应唯一的识别所有的用户，并且在授权用户访问 TOE 功能之前，TOE 需要鉴别用户所宣称的身份。该安全目的要求鉴别每一个用户以确定每一个用户所属的角色适用的特定的访问控制规则。</p>
+
+<p id="_cac384b7-4917-28b9-2b7e-37122631f767">——安全角色：TOE 应管理与安全相关的规则以及与这些规则相关联的用户。该安全目的进一步地将每一个用户与一个角色关联起来，并据此赋予特定的访问控制策略。</p>
+
+<p id="_a5ae6eed-7708-19b2-9415-979cb5c3ac1b">——导入：当数据被导入 TOE 时，TOE 应保证与数据关联的安全属性也一同被导入，并且这些数据来源于一个已经被授权的资源。此外，TOE 应根据 TSF 访问控制规则校验这些安全属性。</p>
+
+<p id="_8f7fea6d-181c-8319-50be-6beeff3913d0">导入：一个用户或者攻击者可能会将不带有安全属性或带有错误的安全属性的数据导入，造成所有权和鉴别的不确定或错误、系统故障或者运行方式不安全。“导入”作为一个威胁，可通过“安全导入”消除。</p>
+
+<p id="_cb7885ee-4d7a-2593-30fb-b64410ffbbbd">——安全导入：当数据被导入 TOE 时，TOE 应保证与数据关联的安全属性也一同被导入，并且这些数据来源于一个已经被授权的资源。此外，TOE 应根据 TSF 访问控制规则校验这些安全属性。</p>
+
+<p id="_038af4ac-0ba9-5c62-76e7-0b47a52fed58">密钥生成和销毁：密钥可能通过一种不安全的方式产生或销毁，从而对密钥构成了危害。“密钥生成和销毁”作为一个威胁，可通过“安全密钥管理”消除。</p>
+
+<p id="_4d7048f9-aa48-2aeb-4a34-ba5d150a5016">——安全密钥管理：TOE 应以一种安全的方式产生和销毁密钥。</p>
+
+<p id="_2e727fb0-ccd4-d6e3-f772-28c98dc07720">功能异常：TOE 出现故障时，TOE 的数据可能会被未经授权的个体或者 TOE 的用户修改或者访问。功能异常通过故障时安全消除。</p>
+
+<p id="_196b8cb7-e9a8-0821-79b2-7286a877a54d">——故障时安全：TOE 应保证在出现与密码学相关的操作失败时或其他故障时，系统仍然处于一个安全状态。</p>
+
+<p id="_a22413bd-4ec2-ca29-fabc-fcb6fd0a7e24">修改：一个攻击者可能会修改 TSF 或者用户数据，例如存储的安全属性或密钥，从而获得访问 TOE 以及 TOE 的数据的能力。攻击者未经授权的更改或破坏信息对信息的完整性构成威胁。“修改”作为一个威胁，可通过“限制操作”“安全属性管理”“安全角色”和“自主访问控制”消除。这些安全目的支持 TOE 限制未经授权的用户的访问，还支持 TOE 通过对一些经过加密的特殊数据进行管理来维护数据和系统的完整性：</p>
+
+<p id="_cc10b24d-fbf1-c8d3-2fbf-0f8ac5b8e6c8">——受限操作：TOE 在核实用户身份之前，应限制用户能够进行的操作；</p>
+
+<p id="_990188cc-8290-6b0e-eea2-23b4f1cf0839">——安全属性管理：TOE 只允许授权用户初始化和修改客体的安全属性值；</p>
+
+<p id="_b78691d1-2cc6-274c-b9ec-b84eaac60d66">——安全角色：TOE 应管理与安全相关的规则以及与这些规则相关联的用户；</p>
+
+<p id="_6ac38f7a-01e7-f1ec-36c9-3c94a911461b">——自主访问控制：TOE 应能够通过特定的访问控制策略来控制和限制用户对 TOE 数据的访问。</p>
+
+<p id="_bc877112-db31-7143-17b9-4a563ad8678f">无安全属性：用户可能会创建一个没有安全属性值的客体。“无安全属性”作为一个威胁，可通过“默认安全属性”消除。</p>
+
+<p id="_ac317c6b-c92e-31c5-c744-451b228ead7f">——默认安全属性：当一个客体被创建时，TOE 要求其拥有默认的安全属性。</p>
+
+<p id="_b5b00c28-71cf-95f7-9961-e661ab21e80b">安全属性变化：用户或攻击者可能未经授权而改动客体的安全属性。“安全属性变化”作为一个威胁，可通过“修改安全属性”消除。</p>
+
+<p id="_26af52a2-89b7-4e1c-a97f-d8a6f1d36882">——修改安全属性：TOE 应允许一个授权用户修改某一个已被创建的客体的默认安全属性。</p>
+
+<p id="_7bb19060-212b-c811-7472-366a872d979d">未受保护的安全属性：用户可能会为一个客体设置一个未受保护的安全属性值。“未受保护的安全属性”作为一个威胁，可通过“可靠的安全属性”消除。</p>
+
+<p id="_6c0cb42a-7fe1-9fd8-63ac-47543453a3ed">——可靠的安全属性：TOE 管理安全属性，并且只允许这些安全属性具有安全的值。</p>
+
+<p id="_8c3eabc4-cb8a-f73e-f652-ded4aada2741">残留数据：当一个数据不再被 TOE 管理的时候（“残留”数据），用户可能未经授权而获得这个数据。残留数据通过无可重用信息，安全密钥管理消除。无可重用信息用于确保在缓冲区或者系统区域中没有残留的数据。安全密钥管理决定了密钥销毁应被执行：</p>
+
+<p id="_d8409358-f575-fe6f-746d-40d2b23eda52">——无重用数据：TOE 应保证没有“可重用”的资源，例如通过将资源重分配给不同的用户，保证在信息容器中或者系统资源中没有“残留”的信息；</p>
+
+<p id="_4bcbe8e2-7767-5a0c-597d-51ace7584377">——安全密钥管理：TOE 应以一种安全的方式产生和销毁密钥。</p>
+
+<p id="_dd6c305d-c355-f7a9-7da7-b4368414dd80">重放：一个未经授权的个人，可能通过重放攻击以及中间人攻击而获得标识与鉴别数据，从而能够非法访问系统以及机密数据。“重放”可通过“一次性鉴别”消除。</p>
+
+<p id="_d40ec060-5be0-e289-d25d-711b25e69d43">——一次性鉴别：TOE 应提供一次性鉴别的机制，通过要求重新鉴别来防止重放攻击和中间人攻击。</p>
+
+<p id="_5c3e1f8a-1b12-7a68-3041-5bbb2aaf18c3">否认：一个数据的生成者可能会否认产生过此数据以逃避其应承担的责任。“否认”作为一个威胁，可通过“消息判定”来消除。</p>
+
+<p id="_6182515b-2a6f-3367-7836-63fb467c50ca">——消息判定：当 TOE 与一个远程的系统交换数据时，应保证数据的完整性、消息的鉴别以及消息的不可否认性。</p>
+
+<p id="_8c5b3860-8b42-f00a-c638-1757ae575217">自检失败：TOE 可能以一个不安全的状态启动或者进入了一个不安全的状态，使得攻击者能够获得机密数据或者威胁系统。“自检失败”作为一个威胁，可通过“自检”和“完整性检查”来消除。这些安全目的要求 TOE 具有自检和检查数据完整性的功能，以便检测在启动时或正常操作时的不正常状态：</p>
+
+<p id="_0fcc5334-ed4e-cdd1-f97c-85cafc71d9a0">——自检：TOE 应具备检验密码功能是否按照设计的模式运行的能力；</p>
+
+<p id="_81349b68-e3cf-00ac-ea64-746c92942a22">——完整性检查：TOE 应提供对系统完整性和用户数据完整性的周期性检查。</p>
+</div><div id="_9f73f8b9-5607-bbad-cb19-52ba6c72f50b"><h2 id="_4e0e9257-e0e2-ef2b-5e73-8abad8f8ffa0"><a class="anchor" href="#_9f73f8b9-5607-bbad-cb19-52ba6c72f50b"></a><a class="header" href="#_9f73f8b9-5607-bbad-cb19-52ba6c72f50b">11.2　安全要求基本原理</a></h2>
+
+<div id="_e977cded-5ba5-3de5-e50e-70c405a078fc"><h3><a class="anchor" href="#_e977cded-5ba5-3de5-e50e-70c405a078fc"></a><a class="header" href="#_e977cded-5ba5-3de5-e50e-70c405a078fc">11.2.1　安全功能要求原理</a></h3>
+
+<p id="_e91db257-30ec-aed0-b4c8-96034197ff9d">安全功能要求基本原理，通过安全目的同安全功能要求之间的关系说明了安全功能要求的合理性和完整性。安全目的至功能组件的映射见表 8。</p>
+
+<table id="_fe7234f9-bd89-a93d-dfae-0377ae19e1ce" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表11　表 8　安全目的映射功能组件</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">功能组件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_CKM.1，FCS_CKM.4</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">执行密码操作</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_AMT.1，FPT_TST.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACC.1，FDP_ACF.1，FMT_MOF.1，FMT_MTD.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ETC.2</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">故障时安全</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_FLS.1，FPT_RCV.4</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">完整性检查</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_AMT.1，FPT_TST.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息校验</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1;4</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份标识</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.1，FIA_UID.1，FIA_ATD.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ITC.2，FPT_TDC.1，FTP_TRP.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能调用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_RVM.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">限制操作</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.1，FIA_UID.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息判定</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCO_NRO.2，FDP_ETC.2</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无可重用信息</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_RIP.2</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">默认安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.3</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.3</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">可靠的安全属性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.2，FPT_TDC.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">18</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全属性管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.3，FMT_MSA.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">19</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全角色</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_SMR.2，FIA_ATD.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">20</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">受保护的功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_SEP.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">21</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一次性鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.4，FIA_UAU.6，FPT_RPL.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">22</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">篡改识别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">FPT_PHP.1</td></tr></tbody></table>
+
+<p id="_99b885a6-c9d8-621f-ec60-a163eac76458">安全密钥管理：TOE 应以一种安全的方式产生和销毁密钥。作为一个安全目的，“安全密钥管理”映射到如下安全功能要求：</p>
+
+<p id="_4023d6fc-1550-e896-15bb-f0a966999add">——FCS_CKM.1：密钥产生，TOE 应按照 SM2/SM4 算法，生成指定长度的密钥；</p>
+
+<p id="_89f4ec7b-2d99-a23e-4362-32038085e38a">——FCS_CKM.4：密钥销毁，TOE 应依据安全的密钥销毁方法销毁密钥。</p>
+
+<p id="_ec911e5e-b21b-cbd1-e220-183aaded53b4">执行密码操作：TOE 应能够执行与密码学相关的操作，这些操作包括 SM3 密码杂凑、HMAC、SM2 数字签名以及签名校验、SM2/SM4 加密与解密、SM2/SM4 密钥的生成。作为一个安全目的，“执行密码操作”映射到如下安全功能要求：</p>
+
+<p id="_634381b2-c855-3db3-2d0c-d8d89dfc63a3">——FCS_COP.1：密码运算，TOE 应能够执行各类密码运算，包括 SM3 密码杂凑、SM2 加解密操作、SM2 签名和签名校验、HMAC 以及 SM4 对称密码的加解密操作，覆盖了所有必需遵循的密码运算、密钥长度和标准。</p>
+
+<p id="_52a196b8-8485-1572-b5e2-c0ab218e0b06">自检：TOE 应具备检验密码功能是否按照设计的模式运行的能力。作为一个安全目的，“自检”映射到如下安全功能要求：</p>
+
+<p id="_e097205f-9f3a-468c-5adc-685dee895907">——FPT_AMT.1：抽象机测试，TOE 应能够测试在抽象机下的密码运算部分；</p>
+
+<p id="_e9d2bde8-ecd5-0895-0f58-214d089ee56e">——FPT_TST.1：TSF 检测，TOE 应能够实施自检，以确保密钥运算正确运行。检测在启动期间或周期性的进行，这些测试包括对密码运算的已知答案测试，以及对随机数的统计测试。额外的测试可包括公私密钥对的生成，以及密钥对的加解密一致性测试、密钥入口测试和密钥完整性测试。</p>
+
+<p id="_8779ea8c-cccc-0385-5c54-484f60b72966">自主访问控制：TOE 应能够通过特定的访问控制策略来控制和限制用户对 TOE 数据的访问。作为一个安全目的，“自主访问控制”映射到如下安全功能要求：</p>
+
+<p id="_fae0e2ca-f288-6cb1-ed78-c9a3a1583656">——FDP_ACC.1：子集访问控制，TOE 应加强对主体、客体和运算的保护性访问控制；</p>
+
+<p id="_9947ce77-4bb0-09a3-089e-2152832ac45a">——FDP_ACF.1：基于安全属性的访问控制，TOE 应能够基于 TCM 内部属性值 TCM_AUTH_DATA_USAGE 和 TCM_KEY_USAGE 的实施访问控制；</p>
+
+<p id="_a0360b29-85bf-fa73-451f-0095baa8c4d8">——FMT_MOF.1：安全功能行为的管理，安全目标的制定者应指定由 TCM 的所有者限制的功能列表；</p>
+
+<p id="_2c24ec04-2888-d91f-1701-d72b359d9265">——FMT_MTD.1：TSF 数据的管理，TOE 应确保 TSF 数据对于授权用户是可访问的。</p>
+
+<p id="_9cdcb9a1-6de9-7194-8a50-ef95a5663b2f">安全导出：当数据被导出 TOE 时，TOE 应保证安全属性随数据一起被导出，并且这些与数据相关的安全属性值是无歧义的。作为一个安全目的，“安全导出”映射到如下安全功能要求：</p>
+
+<p id="_e27cc19d-70c4-20f0-8ded-a9293ff0126d">——FDP_ETC.2：有安全属性的用户数据输出，数据输出到 TSF 外时，安全属性与数据应确切关联。</p>
+
+<p id="_65038a9f-e1ea-bbf1-cc71-a0ccbb1d11f2">故障时安全：TOE 应保证在出现与密码学相关的操作失败时或其他故障时，系统仍然处于一个安全状态。作为一个安全目的，“故障时安全”映射到如下安全功能要求：</p>
+
+<p id="_b07213ca-fa94-1f7b-a8a8-83a39cfb6be5">——FPT_FLS.1：带保存安全状态的失败，TSF 应在失败发生时保存一个安全状态；</p>
+
+<p id="_8ef33132-c7d4-4d73-493a-f48553280d6c">——FPT_RCV.4：功能恢复，TOE 的功能执行应能够被成功完成，或者针对指明的失败情况恢复到安全状态。</p>
+
+<p id="_0daf7f1d-e3ca-f26b-7637-54a821b94fdc">完整性检查：TOE 应提供对系统完整性和用户数据完整性的周期性检查。作为一个安全目的，“完整性检查”映射到如下安全功能要求：</p>
+
+<p id="_d105c83b-de9c-2c0d-fe8b-7072b3d65446">——FPT_AMT.1：抽象机测试，TOE 应测试在抽象机下的密码运算部分；</p>
+
+<p id="_3a4f7ad7-48b5-c125-ee28-0836ff4895af">——FPT_TST.1：TSF 检测，TOE 应执行自检过程以确保密钥运算正确运行。检测应在启动时或周期性地进行，这些测试包括对密码运算的已知答案测试，以及对随机数的统计测试。额外的测试可包括公私密钥对的生成，以及密钥对的加解密一致性测试、密钥入口测试、密钥完整性测试。</p>
+
+<p id="_538972e3-9b9d-04e3-bac2-a0b82df60113">消息校验：TOE 应提供检测安全属性或其他数据是否被更改的功能。作为一个安全目的，“消息校验”映射到如下安全功能要求：</p>
+
+<p id="_ea61a55b-2852-dae4-7ce9-6da7ad6cf09b">——FCS_COP.1.1：TOE 应根据引用的标准提供 HMAC 功能，使其具有检测安全属性或其他数据被改动的能力。</p>
+
+<p id="_4696cce9-e936-5314-0530-161ba02e549c">身份标识：TOE 应唯一的识别所有的用户，并且在授权用户访问 TOE 功能之前，TOE 需要鉴别用户所宣称的身份。作为一个安全目的，“身份标识”映射到如下安全功能要求：</p>
+
+<p id="_c5fe0bf6-b3c6-187a-d0d2-5fda7aca4a45">——FIA_UAU.1：鉴别定时，除了一些已经明确定义的行为，用户在进行其他行为之前应被成功的鉴别；</p>
+
+<p id="_3fbee438-5a31-7163-47c4-951bcc66612f">——FIA_UID.1：标识定时，除了一些已经明确定义的行为，用户在进行其他行为之前应被成功的识别；</p>
+
+<p id="_337dd0b1-ca7b-5799-a389-34a3a6536e2b">——FIA_ATD.1：用户属性定义，通过要求用户属性来支持 FIA_UAU.1 和 FIA_UID.1。鉴别数据被定义为用户属性，在这里，鉴别数据与一个代表用户的特定密钥相关联。</p>
+
+<p id="_2aaa2094-ec78-5f36-a2d4-a6deb83101ed">安全导入：当数据被导入 TOE 时，TOE 应保证与数据关联的安全属性也一同被导入，并且这些数据来源于一个已经被授权的资源。此外，TOE 应根据 TOE 访问控制规则校验这些安全属性。“安全导入”映射到如下安全功能要求：</p>
+
+<p id="_f4c1ded4-633a-6545-62c0-b9d07c57423d">——FDP_ITC.2：有安全属性的用户数据输入，导入至 TOE 的数据应具有安全属性，这些安全属性包括基于密钥的鉴别数据。</p>
+
+<p id="_5ebe0d8e-db39-75ec-5b1d-2b859662c382">——FPT_TDC.1：TSF 间基本 TSF 数据的一致性，定义了安全属性，当导入数据时这些安全属性应被一致性解释。</p>
+
+<p id="_14427305-c077-2c09-ff67-ea211401a877">——FTP_TRP.1：可信路径，TOE 应确保接收的数据来源于一个已被授权的数据源。FDP_ITC.2 依赖于可信路径，数据的导入需要一条可信路径。</p>
+
+<p id="_ba7f8946-b5d9-f0f3-4c83-ed3bf403d412">功能调用：TSF 应被所有的活动调用。作为一个安全目的“功能调用”映射到如下安全功能要求：</p>
+
+<p id="_6b2e0073-8eb9-3d02-b366-bf626b5d1c0e">——FPT_RVM.1：TSP 的不可旁路性，保证 TSC 范围内的功能操作被执行前，TSP 功能被调用并成功执行。</p>
+
+<p id="_053bf1fb-0b45-ce35-64b6-9942fe04ce4c">限制操作：TOE 在核实用户身份之前，应限制用户能够进行的操作。作为一个安全目的“限制操作”映射到如下安全功能要求：</p>
+
+<p id="_f5622641-ec3e-856a-6359-085b6fd9035c">——FIA_UAU.1：鉴别定时，除了一些已经明确定义的行为，用户在进行其他行为之前应被成功的鉴别。</p>
+
+<p id="_f55fa4de-26fc-3f06-abe7-96e52207415e">——FIA_UID.1：标识定时，除了一些已经明确定义的行为，用户在进行其他行为之前应被成功的识别。</p>
+
+<p id="_fd33dd53-d331-6efe-3197-8159b3439c36">消息判定：当 TOE 与一个远程的系统交换数据时，应保证数据的完整性，消息的鉴别以及消息的不可否认性。作为一个安全目的“消息判定”映射到如下安全功能要求：</p>
+
+<p id="_4b5f1678-a361-61c1-c3ca-14712a28fcab">——FCO_NRO.2：强制原发证明；</p>
+
+<p id="_eafaa4cd-cbd6-dc4d-e336-ebb943559171">——FDP_ETC.2：有安全属性的用户数据输出。</p>
+
+<p id="_e2565aa2-266a-985b-fccd-39df32eb284f">无可重用信息：TOE 应保证没有“可重用”的资源。例如通过将资源重分配给不同的用户，保证在信息容器中或者系统资源中没有“残留”的信息。作为一个安全目的“无可重用信息”映射到如下安全功能要求：</p>
+
+<p id="_24d848e4-9ada-33b5-dac4-2f826961b183">——FDP_RIP.2：完全残余信息保护，任何资源所承载的过往信息都应不可再用。</p>
+
+<p id="_ce87dedd-41d6-91be-7268-5f6c47e6b2a3">默认安全属性：当一个客体被创建时，TOE 要求其拥有默认的安全属性。作为一个安全目的“默认安全属性映射到如下安全功能要求：</p>
+
+<p id="_c2d94e49-9362-1bba-cd66-36b0a445115a">——FMT_MSA.3：静态属性初始化，TOE 应确保安全属性已被生成并且已经设置了默认值。</p>
+
+<p id="_f6a5fc1f-78a9-3d0d-c1ec-85e55a6f3e95">修改安全属性：TOE 应允许一个授权用户修改某一个已被创建的客体的默认安全属性。作为一个安全目的“修改安全”属性映射到如下安全功能要求：</p>
+
+<p id="_60aa1c79-0164-1643-61dd-435e980ab3d2">——FMT_MSA.3：静态属性初始化，确保安全属性已被生成并且已经设置了默认值，授权用户可更改默认值。</p>
+
+<p id="_e2ab4c14-eabc-57c4-0bb9-9a39eb739572">可靠的安全属性：TOE 管理安全属性，并且只允许这些安全属性具有安全的值。作为一个安全目的“可靠的安全属性”映射到如下安全功能要求：</p>
+
+<p id="_40b2f493-ad3b-5955-0829-f008066a67f8">——FMT_MSA.2：受保护的安全属性，安全属性应只能具有安全的值；</p>
+
+<p id="_9bd51cfb-b97c-5997-1633-4d7a9d3da5ac">——FPT_TDC.1：TSF 间基本 TSF 数据应保持一致。</p>
+
+<p id="_0d1dcc73-8662-11ed-bd9a-81619e25cf18">安全属性管理：TOE 只允许授权用户初始化和修改客体的安全属性值。作为一个安全目的“安全属性管理”映射到：</p>
+
+<p id="_97992ea2-b692-1a7c-2938-ae9cf1af88d1">——FMT_MSA.3：静态属性初始化，TOE 应确保安全属性已被生成且已经设置了默认值；</p>
+
+<p id="_4b5e77c3-99b7-6e68-f51e-c1af591a4413">——FMT_MSA.1：安全属性的管理，TOE 中数据等访问客体应具有安全属性。</p>
+
+<p id="_3cb12e69-974d-5463-3fba-bb7aa1d82415">安全角色：TOE 应管理与安全相关的规则以及与这些规则相关联的用户。作为一个安全目的“安全角色”映射到如下安全功能要求：</p>
+
+<p id="_ddc8791c-ad1b-de8d-500b-e00860abe06a">——FMT_SMR.2：安全角色限制，TSF 应管理角色以及与这些角色相关联的用户；</p>
+
+<p id="_c3fc3a8c-d659-539a-d100-c19b85f04734">——FIA_ATD.1：用户属性定义，鉴别所依赖的数据被定义为用户属性，鉴别数据应与一个代表用户的特定密钥相关联。</p>
+
+<p id="_4a3f13bf-1320-2ffc-529d-f9ed5668f6a4">受保护的功能：TSF 应拥有属于其自身的一块区域用于执行安全功能操作，以避免外部的干扰、篡改以及未经授权的泄露。作为一个安全目的“受保护的功能”映射到如下安全功能要求：</p>
+
+<p id="_c32aee2b-9668-036e-05b3-11bcb80796ed">——FPT_SEP.1：TSF 域分离，TSF 应实现自我保护。</p>
+
+<p id="_8c30e3f8-5e16-b5ce-a1e6-cbb2e7cd00ea">一次性鉴别：TOE 应提供一次性鉴别的机制，通过要求重新鉴别来防止重放攻击和中间人攻击。作为一个安全目的“一次性鉴别”映射到如下安全功能要求：</p>
+
+<p id="_cb76aa76-68d6-46dd-581a-eeba72127ea0">——FIA_UAU.4：一次性鉴别机制，TOE 应防止鉴别数据的重用；</p>
+
+<p id="_6d831805-52a5-d794-e3c0-a624888f427c">——FIA_UAU.6：重鉴别，对于每一个要求鉴别用户的命令，TOE 都应对用户再次进行鉴别；</p>
+
+<p id="_3ebc8c25-868b-bef5-353b-82ce1880d2fe">——FPT_RPL.1：重放检测，TOE 应防止重放攻击。</p>
+
+<p id="_28680088-f259-5cfb-1e14-f76426b382c9">篡改识别：TOE 应具有让用户检测系统部件是否被物理篡改的特性。作为一个安全目的“篡改识别”映射到如下安全功能要求：</p>
+
+<p id="_ac1935f4-d200-ab58-2700-545697c036a8">——FPT_PHP.1：物理攻击的被动检测，TOE 的物理篡改应是可检测的。</p>
+</div>
+</div><div id="_f3ca12f2-e92d-a0ed-4803-0e82c227ee7c"><h2 id="_0f3d97ac-7917-f0fd-7dc5-b646ae593c03"><a class="anchor" href="#_f3ca12f2-e92d-a0ed-4803-0e82c227ee7c"></a><a class="header" href="#_f3ca12f2-e92d-a0ed-4803-0e82c227ee7c">11.3　安全保证要求原理</a></h2>
+
+<p id="_775b6d67-c6f9-f229-6153-3242152edf16">本文件选择 GB/T 18336 中的评估保证级 3 级作为对 TOE 的安全要求。这种选择的原因在于，TOE 自身要求达到中等级别的安全等级，能够对 TOE 和它的开发过程的全面的审查，但是不需要为达到该安全等级重新设计和实现 TOE。</p>
+
+<p id="_b6d7ac85-effc-bf67-ef78-8f48ab892dcd">评估保证级 3 级利用 TOE 功能和接口规范、用户指南、高层设计来理解安全行为，并通过分析安全功能来提供保证安全。该分析过程由以下各部分提供支持：TOE 安全功能独立性测试、基于功能规范和高层设计的开发者测试的证据、对开发者测试结果的选择性独立地确认、功能强度分析、开发者寻找明显的脆弱性的证据。</p>
+
+<p id="_888514d3-819a-81f3-a0cf-b2489abeefec">增强的评估保证级 3 级增加了 ADV_SPM.1 组件和 ALC_FLR.1 组件。增加 ADV_SPM.1 组件是因为安全功能组件 FMT_SMR.2 依赖该组件。增加的 ALC_FLR.1 用于提供基本缺陷纠正。</p>
+</div><div id="_9802cc96-6d85-3937-6b39-8122f1247201"><h2 id="_ad0299a4-4240-8de6-e7d2-73d36c5954ba"><a class="anchor" href="#_9802cc96-6d85-3937-6b39-8122f1247201"></a><a class="header" href="#_9802cc96-6d85-3937-6b39-8122f1247201">11.4　依赖性原理</a></h2>
+
+<p id="_f5eb927e-08a3-edfc-fd41-423661ceb199">本文件所使用的安全功能要求及其所依赖的组件关系见表 9。</p>
+
+<table id="_10d727d3-7f8b-da54-0fe2-8877252b1c08" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表12　表 9　安全功能要求依赖</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">功能要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">依赖的组件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCO_NRO.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UID.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_CKM.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1，FCS_CKM.4，FMT_MSA.2</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_CKM.4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_CKM.1，FMT_MSA.2</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_CKM.1，FCS_CKM.4，FMT_MSA.2</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACC.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACF.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACF.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACC.1，FMT_MSA.3</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ETC.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACC.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ITC.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACC.1，FTP_TRP.1，FPT_TDC.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_RIP.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_ATD.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UID.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">FIA_UAU.4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">无依赖性</td></tr></tbody></table>
+
+<table id="_849a8c48-0bed-f199-6063-e0cd9889bbbf" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表13　表 9　安全功能要求依赖（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">功能要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">依赖的组件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UID.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MOF.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_SMR.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACC.1，FMT_SMR.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ADV_SPM.1，FDP_ACC.1，FMT_MSA.1，FMT_SMR.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">18</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.1，FMT_SMR.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">19</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MTD.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_SMR.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">20</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_SMR.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">21</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_AMT.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">22</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_FLS.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ADV_SPM.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">23</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_PHP.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MOF.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">24</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_RCV.4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">ADV_SPM.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">25</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_RPL.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">26</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_RVM.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">27</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_SEP.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">28</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_TDC.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无依赖性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">29</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_TST.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_AMT.1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">30</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">FTP_TRP.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">无依赖性</td></tr></tbody></table>
+</div><div id="_99d79c5f-9f9f-4103-5b27-3dbb47d35507"><h2 id="_9e996bc3-d76a-2b43-2b05-47285fb70264"><a class="anchor" href="#_99d79c5f-9f9f-4103-5b27-3dbb47d35507"></a><a class="header" href="#_99d79c5f-9f9f-4103-5b27-3dbb47d35507">11.5　以安全目的为基础的安全功能要求</a></h2>
+
+<p id="_5194c9f3-e030-a6a5-e8e1-1bb70663f015">本文件中涉及的安全功能要求与对应的安全目的的映射关系见表 10。</p>
+
+<table id="_c21aeb43-13e7-cc6a-53b0-96820489eccb" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表14　表 10　安全功能要求映射安全目的</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">功能要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCO_NRO.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息判定</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_CKM.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全密钥管理</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_CKM.4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全密钥管理</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4-1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1;1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">执行密码操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4-2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1;2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">执行密码操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4-3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1;3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">执行密码操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4-4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FCS_COP.1;4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">执行密码操作，消息校验</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACC.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ACF.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">FDP_ETC.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">安全导出，消息判定</td></tr></tbody></table>
+
+<table id="_3884d410-4a57-87f8-67bf-4e5e947d89a0" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表15　表 10　安全功能要求映射安全目的（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">功能要求</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">目的</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_ITC.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全导入</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FDP_RIP.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无可重用信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_ATD.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份标识，安全角色</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份标识，限制操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一次性鉴别</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UAU.6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一次性鉴别</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FIA_UID.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份标识，限制操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MOF.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全属性管理</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">可靠的安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">18</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MSA.3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全属性管理，默认安全属性，修改安全属性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">19</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_MTD.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自主访问控制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">20</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FMT_SMR.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全角色</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">21</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_AMT.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检，完整性检查</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">22</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_FLS.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">故障时安全</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">23</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_PHP.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">篡改识别</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">24</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_RCV.4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">故障时安全</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">25</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_RPL.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">一次性鉴别</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">26</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_RVM.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">功能调用</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">27</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_SEP.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">受保护的功能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">28</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_TDC.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">可靠的安全属性，安全导入</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">29</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FPT_TST.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检，完整性检查</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">30</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">FTP_TRP.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">安全导入</td></tr></tbody></table>
+</div></div><br /><div><h1 class="Section3" id="_14e63367-9906-2bc2-2ac9-cff85700f801">参考文献</h1>
+
+<p id="_6267ead8-a505-034a-311f-0a5ff925f5c8">[1]　《可信计算密码支撑平台功能与接口规范》，2007.</p>
+
+<p id="_95861065-c807-dcfe-569a-4cf84f73e699">[2]　《可信计算平台密码技术规范》（简称 TCM/TSM 规范），2007.</p>
+
+<p id="_0886b3f4-0f93-556b-86ee-5cfc5ce4d729">[3]　Common Criteria for Information Technology Security Evaluation, Part 1: Introduction and General Model; Version 3.1, Revision 1, CCMB-2006-09-001, September 2006.</p>
+
+<p id="_c894480f-0ea4-5afa-1a4b-cc0d964d5f90">[4]　Common Criteria for Information Technology Security Evaluation, Part 2: Security Functional Requirements; Version 3.1, Revision 2, CCMB-2007-09-002, September 2007.</p>
+
+<p id="_65068210-0428-b7ec-b09b-aa0f99899d7a">[5]　Common Criteria for Information Technology Security Evaluation, Part 3: Security Assurance Requirements; Version 3.1, Revision 2, CCMB-2007-09-003, September 2007.</p>
+
+<p id="_9c721f0f-7c54-5e4b-ea7a-b51be8f93288">[6]　Common Methodology for Information Technology Security Evaluation Methodology, Evaluation Methodology, Version 3.1, Revision 2, CCMB-2007-09-004, September 2007.</p>
+
+<p id="_234564d3-b002-2996-735f-e14f98d76040">[7]　IEEE P1363-2000, Standard Specifications for Public Key Cryptography, Institute of Electrical and Electronics Engineers, Inc. (note reaffirmation PAR is actual running).</p>
+
+<p id="_781a43ed-f75d-6ffe-3475-2c00d1009be5">[8]　Trusted Computing Platform Alliance (TCPA), Trusted Platform ModuleProtection Profile, Version 1.9.7, July 1, 2002.</p>
+
+<p id="_5295e2b2-8bfc-f794-ccd2-131c3c546b7a">[9]　Trusted Computing GroupProtection Profile, PC Client Specific Trusted Platform ModuleTPM Family 1.2; Level 2, Version: 1.1; July 10, 2008.</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>

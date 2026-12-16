@@ -1,0 +1,2590 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>云服务器密码机检测规范</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0142-2024/" title="Standard record page">GM/T 0142—2024</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/66d0201416ddea53ec3df21628906425a0b76a25d6355f3b062aa69e3eb2e047">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0142-2024</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,R0lGODlhWAIxAcQQAH9/f7+/v0BAQBAQEO/v79/f3yAgIGBgYJ+fnzAwMM/Pz1BQUI+Pj6+vr3BwcAAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAABYAjEBAAX/ICSOZGmaRdAAbOu+cCzPdG3feK7vfO//rECgcCoaj0agctlDOp/QqHRKDTCvWBmVRGg4BI+weEwum8/otHrNbrvf8Lh8Tk8LAIGtvs7vywF6gYKDhFwDfoiJZ3oIC4qPkJGSk5SRAwd5hUeVnHADBJqhoqMjAJ2na1MEAIeorq+wsbJiBgikJLOyDre8vVIFrbmoUqzCxsfIyWu1vMqnRL7R0iUHzpVQAQbW29zdqAIKpN6SC9Pm0QrjkE4EDurv8PFyDKPyiZnn+aJg9nxICgn6CRzYbwEoTQTrCNDHsFCAhHOOKAgGsaJFZAmgEboYx1bDj1u0cWxjBAHFkShT/3IaEG6jymUgY0ZB8FJNkYc1c+pMxNLlTjOAZAotQkDkzzEnJh5dyrSNgYOBmo75NLQqCVNSH5ggcDKr16YJBn19ENTqUK5eTQQcy7bprqhjNZqNWS3t1bZ4mTaA+/XAXJkFxpJIl7fwTqpb2uL7y5CfXRGODUtW+ZZK24WMGeL8OoLm5M8q5UbBuzdzvrWcRRgFzdqiX8ttDZg+51kwhAatc18U/SQvvdnRiraFrLt4wsqj8SIGzgsrWwiBjUvvNwA23rLMR6EdzmC6d3mlk+flnZ2QO7wQUH9f3+21eLzuyxeKjpcA+/vdZEuR3FI+IUd54YbfgM6QZ4RkmPknyP9m1xHoIDLh9SbZYgpSEdllD2aYC3ZOTKZfhVTUltdqGpZ4SjnvFeYRiFKQaOKLMJqRoISSLceiE87FqOOOD4SVYmEc3khUVzwWqeF+nw1goJAjnGfkkyUi+Vl8TJZAH5RYOijlZ/1VSUJdWeZkgABklmnmmWimqeaabBIp3ZaTzeglBAyGydElCCxZlQKNfAfnZBRWeaGdEDGjIAEMuMjan5L5OKeAhFY0wIosFqMbo5JRyqSikdpjkJcAXfqjh1AJ2V2nCVHJJAEALjrqZEFWuB2qAsVaJZifYVpjqSDmSKs8qs6ZnqtQGBesfFf+Go+jwhoCmq6T6QkcrsrC02X/syNAKhm0CLJYZ7Xq2IrtoOi9Clqg2ZELLjc2YkvCt+UWKx2z5cG7LjfHujvstuaCpilznN5rzbX6jnCqYdx66J+IAndTXcEnJBsvjdKJO9esDXeDIsQmBPwYxca1m5mvGW9jsb7qpiavd8hlBkzJ40TIcSn8ruydtEJRC7M16HJM8nP9trYxY4Tt3E3PEP9sm83eIS1UykYf47S+SqsM8nRyWmVv1MhM7W7VH3d4379Decy1MF5jC3ZWCbf2oVUMn61M2s2uLVXbrZ2sj3Byb0O3sHY3hTdrIoMUeN+x/D3n4UsNzpre5mCMeDKKe8n4UY6zhvM0Ok8u9cwmXP5T/+ag5XuOxJ5/DvpdCActXeWkQJ26LLAzKfpOpIOWdT5bzz5L7ULerlPuoMl8mu/OAH+j8DkR/9nb+cSNPNqrs16Y85/9lg/f03ddPc2tMz1g4b4w370kylda89UDQh6K5Ofnkn6v64ut4eaaOBm/MfNXaP5L2CudOVC3P9p9TwT/U0kAQUOwW7SqgNQ7YAJTssDP7G4UvYOgK/qnoAmipIKf4eARZKfBU4hQPh4cCQgV1gvplRAWJyxPCjmywsmQTRNme2EnYpidGV6khru6hQ91OAceMmeIFQGiZNwnBfgR8RVGBA4SIaJEwyhpFPp7YuIOCIEpJqSKhjEdFQioRf9URHE2XiQIGA3TQD10roxm5GIaB7LGwlywCnCUnxzrh4QicZCEeZzEGU0zR4HUsTD02oK2AgnFPYaPfS+6YRRyyEj0OfJ6rnvQUwJxsEo2UoJ83ISRmFgCJ3qSE4McWSgPZCTyIaGQpzxDKhkDS3scUjJijFgstwjKR9rPSPgbwRt3SYlZ/qWW8rhlt6KQQWJGwphzQWY8lDmhKADSmYqAplmkCQ9qGiaRN8HmJ7/HzXd40zCSJAElxXmPS+blnIWB3glcyE5L9hKT4hvlEUxZz2e6c2K/hJIry8lObVqFoOOAp2FaNoKX9dOE/xxOJmNEnmE+FBIGrQpCvaFQwwz/TQRFuygqIwq0fEKJQtcUaR8yykV3dWpGzVQpIlja0mahakXrlCkfaFrTOaFKP/TUaTZ7SlRB0AoA3BOqIIvKVOtEagBZVKo/m0pVSEo1fjytaoWuqsOsatU/XH2hV79anrCWcKxkZY5ZNYjWtM5mrRBsq1szA9cCynWuf6nr/u6KV7PoFat9Jetfz8fXwA5lsN0rrGFlgtjpKXaxIGks8h4L2YZI1neUraw+Lju7zGr2HJxNnWc/O43Qem60pI2GaSeH2tT2YrWIa61rbwHbvsl2tvWo7dlui9tQ6Ha3vT3gb7nG2+D6ZLgwK65xjYrcnSl3uXtobnKhCzrpTpe6/xyzbsmei92Oavd13YXYdxvG3fBadbydKq95+4jedal3vaxsb7UeiwA22fe++M2vfvfL3/6yybvyZc1jNxo29gb4VwOGEoAPDKhjKniiDOZRgp+04AgXZsJGqrCF8YLhIml4w2zpMI8+DOKviHhHJC5xVk6soxSruCksjpGLX7yUGMNoxjT+iY1fhOMc62THJuqxj2sC5ChBeMgEKvKRjoxk/Cg5Q0JuMkqe/KAoS5kjVNYSk6/8nSwTyMpcroiXBwTmMCdkzPgps5kHgub7qHnN/Wgze94MZ3nIeT10rjM87uynLeu5NXz2Tp7/PI5AT2fQhD6agyns50Q3OJoPNv+po6dj6Dc1etIXJunSzotp3bx3CwTmBqI7TTlNWy2gpAbvPd956VSP5dNUCPU2Ru3qCJJzlUWoddNMXWBR6to4sJ6CrK1B61/z8ta+NLCxcxNsYuD6BMsuTrOjMGxnFDvacVw1QJWN7RDymm2t7vZOpg2Faivj2uKuBLmfYO5koDvdS9W2RCUN71d/+27hrrdK1o2jZ5tA39WUd0k5DXAY31tw+S44lg/OlHcrfKYMb1zCHy7miGNu4hQ/s8VHh/GMs3njuOu4x+MM8uGJfOR2LnnzTu6NnH4zj/x+pb9LoJfv3AHmKq+Jw90AgZTmRQHtPmnOAcjybtBpOn4J+pP/Yn4EpRtj5yTpechA4XQ/Dl2BRRc1dIwTlKpL+OoUzPqsRWDREYGvjExPwsxxIfGtM/vsWkx7Ebw+C6izwXoWxPsT5X4CusvC7qkYAT/b0iW/x4jvoVv7CBpOgk6GsQSGhxHiIa94ETBenZO5ot6JOPnNDxzVKyfBIq+TeDh2Hu7b9jXHS+Dzw/CqizgX+KZBr3MTxHQp2vO8WMH+QbET+wQPHIs8ERh7ZOOT4CrUJWnmXvzqRf4VgLdJEaIqlTs+30SnJ36yVR/yEwxex2o3Pe+TT++wM/8rH6W8+GV/am6b3AguR4merl+i7MN++/FdfRGCmhOGqh/t40dDvmdt/0jQehbhStoHgOzXa/nXfUZweyOhN/SnIfY3gZ0QfWnwBMGnE8NXegpofKxWfr2HBGSkEumEepwXgD80gOf2BNSnEuDUd823OhbICRiIBlDwfRdBNzXoIBVYeRBwef2mE3fkgXGnghZxg4swSToRTD2YZEiYRCzobjORE7mke2cVhVQ0hcgwBQYID5pXbjMIOk84CUpoBlMAgfZASvf3gc4HhEIIBRsoKa8nc+sHgqnXgO8XBSU4ECcog3f4hviXa20nBS84EB1oh25Ig3BYiFGgg/FQO2XoZFr4RVx4DHowiWNQhE03hjOjietwiU+nB/HHDcADiuvxg4MIbY4oBf/89w5XeH6LSIaNeHF6oB4CEUxGuHeVqEaiKAwLkhBs+H9HuIDgJoLkpwdfeAwIOISz+Im1qH9b0IfdkHug5ok+E40O6Eb9kIjUho1Jo417qAeQqAx/6IzFiIfzhnwCOAgTyIliGIiMuIr/1opbkFSFVgio2GW9SEe/mAua8IrIkH6ZCI4Fs4+JcIZlEAq4yA262InySIv0SHP2qAdqKAuxyG4GSTXiGHqFsIyn0IzOFpHQOJFsZ4vz4Q3DCJHPmI0muXgVGQhlNwubFAoISWn9aEj/WHeiUI6vcI4j2ZLh+JKWF5OB4HQxKAg3qWrq+Hnu55GagI/8QwpLCWw52Q//CkkGtyCQ3yBEG/k1HVl7pNCQs9BG7phHxlOSx0d7REcKFzkJGSlsebSSQgKSbcmOK3gLdokIYTgKVVkcBMkxpTiOTymWpECNnECXGglHD1M9iIlwyNiOtzCTlCCSRxlIp+d4eUiIKEkKPgkJ1uiXgRSXTEKWTsl9hCmaseCN+shID+ktubKTf+cLUtkJaSkKf2ksq7OXd8mWWOcLXKkI8EgIuWkcZjknmhmCeJmE0jCYdWBMxVkcCVCHc6IUsRmZeekLb1kHpFmQlRSYVUIAprmZrNiZvcCbbvCa1+hJ3ckc4tkaWYkU0xBSlOB/XnlKB0CdIFIA46mcvml+0kCZ/3xgma0ZSwlwnPLRAG5ClEFolKPgUJOgmLHmTEh1IwUwh9e5nFJoDnPEmqpJTFCFoH8RAALqn4XZm8GxoH0AlJoQnfhhAAfAAEIwozRaozZ6oziaozpaowCwACr6LLIZC/oQnHCQlM2Bcr+poVuYD86pBizlohQXn2KgGZAwnB+KpJL5nyOYD+g5Bup5lliajFoqpuZAn3zQnsQZpmSKmlB5DiWqBgR6pWq6pEpqiQwBoXUgoUp5FP1pbFIaBobTB3EqpzXRpXD2p1rxEZ9pBixKlUcBpUKFqDFBpGXgoeVzFKPXbZIaE006VpD6APahb5sKEtv5AFbaC5+6L/A2qv8g8YUiGg2pmpzRxqofYaZrgKa4iTmPmWq0+hFv+gBfmqsch6F+GqSwMBR4qgZ62qIXV6qE1qsfcTiDiqq2aKhcBq0NAYmhGa226Kx6hq0NIatjYKkcipLWKmXg2hBm06iwipLJWqzYyZxVkalicKrTkKqNJ27p2hApU1j4SgLEyqvGCn1mYS/gya3SCAHvOasD6wp/0TnBeqQJCwHWCa916otmITH2GRP/WgIVq2v7irBhMK33ap4j8LEF9KP4Fq8bahazsqz3uY0e26epcwCfynMNOwyMcSo1CWkTywUB6zn0cLNRx7J0OhfawK7n0LFGwAAqyzUHmoAmyqaGORdUDWCkMsG0RlAA52onA4AdRHt3OXsKsxGx7fqzN9G1UHIAohG2gWe0dvpZWusEARC06wJV5OG20ge3GCu3JvsEBcAANNspA7AA6aS3GTi2F5hanxoCADs=" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0142—2024</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">云服务器密码机检测规范</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Cloud host cryptographic server test specification</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_0c0adf46-75a7-580e-cded-f731ee33da4e">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_a2edabde-c6f8-09fa-81a6-15750bffed6a">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_16e7546d-71ec-bc84-ae5e-6ae1e76f54c1">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_e4e998ee-89cf-a506-edb8-638882b41b40">      
+  
+  5　术语和定义
+</a></li>
+<li class="h1"><a href="#_67873a7f-5d2c-2c48-73f2-5f2c9fea072e">      
+  
+  6　缩略语
+</a></li>
+<li class="h1"><a href="#_ffac6afa-41ab-6f32-1391-a662c92c2c47">      
+  
+  7　检测环境要求
+</a></li>
+<li class="h2"><a href="#_1c70a2c6-76c3-bc0d-fe50-8d1056e3343e">      
+  
+  7.1　常规检测环境
+</a></li>
+<li class="h2"><a href="#_cbfa9f78-f86a-57e5-f1fe-7061f35f811a">      
+  
+  7.2　跨网段检测环境
+</a></li>
+<li class="h2"><a href="#_a0b3944f-4c65-077a-f105-0f0a189ef571">      
+  
+  7.3　云计算检测环境
+</a></li>
+<li class="h1"><a href="#_cca5e530-78bf-f8c8-d7d9-fcdd36fc0f1c">      
+  
+  8　检测内容及检测方法
+</a></li>
+<li class="h2"><a href="#_df003d28-020f-5d6a-4375-5741fb021418">      
+  
+  8.1　概述
+</a></li>
+<li class="h2"><a href="#_9475551c-6f49-5e77-e374-90ead9f4a949">      
+  
+  8.2　设备外观和结构检查
+</a></li>
+<li class="h2"><a href="#_6649844f-7f90-ad32-dfcd-fa23911d06bf">      
+  
+  8.3　功能检测
+</a></li>
+<li class="h2"><a href="#_785e0d28-394a-343b-c4a6-ba9cfb9c9c6d">      
+  
+  8.4　安全性检测
+</a></li>
+<li class="h2"><a href="#_ab57ca66-6add-e0b6-9a03-ba9177aee8b3">      
+  
+  8.5　设备网络适应性检测
+</a></li>
+<li class="h2"><a href="#_4291f9c3-5ff8-d8b0-b83b-26a69aae3d20">      
+  
+  8.6　性能检测
+</a></li>
+<li class="h2"><a href="#_9ae31c83-8af8-5af3-0089-3263cbbd2829">      
+  
+  8.7　环境适应性检测
+</a></li>
+<li class="h2"><a href="#_17cff43c-3c50-8a3f-de0c-eb5fd6fc471e">      
+  
+  8.8　可靠性检测
+</a></li>
+<li class="h1"><a href="#_1ebe9842-dc33-f007-fed5-da8584b15f0d">      
+  
+  9　送检技术文档要求
+</a></li>
+<li class="h1"><a href="#_b0af6ace-3b37-5bfa-db00-7278de53f80d">      
+  
+  10　判定规则
+</a></li>
+<li class="h1"><a href="#_5f333eb3-0e27-6099-1cf4-fc6486feac45">      
+  
+  11　附录A（资料性） 检测项目列表
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_0c0adf46-75a7-580e-cded-f731ee33da4e"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_0c0adf46-75a7-580e-cded-f731ee33da4e"></a><a class="header" href="#_0c0adf46-75a7-580e-cded-f731ee33da4e">1　范　围</a></h1><p id="_d3b5bc58-7ef8-c761-98f0-bc41b2040439">本文件规定了云服务器密码机的检测环境、检测内容、检测方法、送检技术文档要求和判定规则。</p><p id="_44f52124-cf07-4f81-be32-b92365f2f48d">本文件适用于云服务器密码机的检测。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
+<p id="_f34bee45-11cd-b6d3-ce0c-3678a28d1457">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_0fc87679-e24f-c9c8-d62e-4f4c1e238886">GB/T 32905　信息安全技术　SM3 密码杂凑算法</p>
+
+<p id="_cb1532a5-97de-1015-1a59-08ebf7972bb2">GB/T 32907　信息安全技术　SM4 分组密码算法</p>
+
+<p id="_e2eed233-64dd-b635-b63c-5a81259b39af">GB/T 32918（所有部分）　信息安全技术　SM2 椭圆曲线公钥密码算法</p>
+
+<p id="_6d230092-aa33-b35c-00db-49bc87c58061">GB/T 15852.2　信息技术　安全技术　消息鉴别码　第 2 部分：采用专用杂凑函数的机制</p>
+
+<p id="_4d8c1706-1df9-1cb7-42c1-919a0951a041">GM/T 0005　随机性检测规范</p>
+
+<p id="_8c8ea53a-89a6-7d4d-8726-c4a51aefb165">GM/T 0018　密码设备应用接口规范</p>
+
+<p id="_6ba0d807-6f02-f37b-588d-b37c149059f2">GM/T 0022　IPSec VPN 技术规范</p>
+
+<p id="_6faa9401-677a-c887-f15d-4eecf7537cf0">GM/T 0024　SSL VPN 技术规范</p>
+
+<p id="_2ced6bcd-c414-a62a-6bd7-6dde7c62d620">GM/T 0028　密码模块安全技术要求</p>
+
+<p id="_25f41a6e-01a7-7c93-0a90-446421f5b9cd">GM/T 0039　密码模块安全检测要求</p>
+
+<p id="_d42cc69c-43fa-6dc5-e0c3-b958c063cf33">GM/T 0062　密码产品随机数检测要求</p>
+
+<p id="_b9f3fa41-3a5f-dd5f-6633-b4341836956c">GM/T 0088　云服务器密码机管理接口规范</p>
+
+<p id="_ddbea673-fe7c-d0eb-1c6b-d9b9e9512107">GM/T 0104—2021　云服务器密码机技术规范</p>
+
+<p id="_a4f7f375-2ea7-c0cc-aed4-95cd69acddc6">GM/Z 4001　密码术语</p>
+</div><div id="_a2edabde-c6f8-09fa-81a6-15750bffed6a"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_a2edabde-c6f8-09fa-81a6-15750bffed6a"></a><a class="header" href="#_a2edabde-c6f8-09fa-81a6-15750bffed6a">3　目　次</a></h1><p id="_f46a85b6-5a9b-e1c4-bd42-0ccbb1d548cc">前言 …… III 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 2 5 检测环境要求 …… 2 5.1 常规检测环境 …… 2 5.2 跨网段检测环境 …… 3 5.3 云计算检测环境 …… 3 6 检测内容及检测方法 …… 4 6.1 概述 …… 4 6.2 设备外观和结构检查 …… 4 6.3 功能检测 …… 5 6.4 安全性检测 …… 13 6.5 设备网络适应性检测 …… 14 6.6 性能检测 …… 14 6.7 环境适应性检测 …… 16 6.8 可靠性检测 …… 16 7 送检技术文档要求 …… 16 8 判定规则 …… 16 附录 A（资料性）检测项目列表 …… 17</p></div><div id="_16e7546d-71ec-bc84-ae5e-6ae1e76f54c1"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_16e7546d-71ec-bc84-ae5e-6ae1e76f54c1"></a><a class="header" href="#_16e7546d-71ec-bc84-ae5e-6ae1e76f54c1">4　前　言</a></h1><p id="_0d367e75-5a48-ea5e-74eb-2b3a6730a864">本文件按照 GB/T 1.1—2020《标准化工作导则 第 1 部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_2447f18a-7822-5fa1-5fe6-6f5f1bbbb7be">本文件起草单位：商用密码检测认证中心、北京信安世纪科技股份有限公司、三未信安科技股份有限公司、兴唐通信科技有限公司、卫士通信息产业股份有限公司、北京江南天安科技有限公司、山东渔翁信息技术股份有限公司、北京数字认证股份有限公司、格尔软件股份有限公司、鼎铉商用密码测评技术（深圳）有限公司、智巡密码（上海）检测技术有限公司。</p><p id="_9295cd7c-6dfa-5d61-5545-df04775b6837">本文件主要起草人：李国友、陈妍、孙艺铭、汪宗斌、胡耀华、顾伟平、李冬、邓开勇、刘芳、雷银花、李小雨、燕爽、秦体红、张宇、高志权、刘会议、姚长远、何济尘、罗俊、李国、马晓艳、张钊、郭刚、吴震、赵松、王春涛、吴远成、郝波、李振、邹家须、包斯刚、韩玮。</p></div><div id="_e4e998ee-89cf-a506-edb8-638882b41b40"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_e4e998ee-89cf-a506-edb8-638882b41b40"></a><a class="header" href="#_e4e998ee-89cf-a506-edb8-638882b41b40">5　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_ee70fcbf-54a2-46df-aa71-8763035c582f">GM/Z 4001 界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-云计算-cloud-computing"><h2 class="TermNum" id="_1dd6ad51-7064-3830-7763-48f705d76bc5"><a class="anchor" href="#term-云计算-cloud-computing"></a><a class="header" href="#term-云计算-cloud-computing">5.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>云计算</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>cloud computing</dfn></b></p>
+<p id="_b22836b6-82a4-60c8-bb22-598602eaa798">通过网络访问可扩展的、灵活的物理或虚拟资源池，并可按需自助获取和管理资源的模式。</p>
+
+
+<div id="term-云服务器密码机-cloud-host-cryptographic-server_cloud-hosted-hardware-security-module_CHSM"><h2 class="TermNum" id="_cc917c23-96e7-5437-b975-58e5b5f0f325"><a class="anchor" href="#term-云服务器密码机-cloud-host-cryptographic-server_cloud-hosted-hardware-security-module_CHSM"></a><a class="header" href="#term-云服务器密码机-cloud-host-cryptographic-server_cloud-hosted-hardware-security-module_CHSM">5.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>云服务器密码机；-；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>cloud host cryptographic server;cloud-hosted hardware security module;CHSM</dfn></b></p>
+<p id="_a7c39ab8-3dde-b354-330a-130a6fc68a2c">在云计算环境下，采用虚拟化技术，以网络形式，为多个租户的应用系统提供密码服务的服务器密码机。</p>
+
+
+<div id="term-宿主机-host"><h2 class="TermNum" id="_e8269ac7-25bf-b529-0629-cbd514d3c41d"><a class="anchor" href="#term-宿主机-host"></a><a class="header" href="#term-宿主机-host">5.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>宿主机</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>host</dfn></b></p>
+<p id="_08b56125-1144-82da-6fae-16f3821e17ec">为虚拟密码机提供运行环境和硬件资源的物理设备，同一台宿主机内的多个虚拟密码机共享该宿主机内的密码运算资源和密钥存储资源。</p>
+
+
+<div id="term-单根-IO-虚拟化-single-root-I_O-virtualization_SRIOV"><h2 class="TermNum" id="_e9b47f9a-05fd-e88b-d2c8-e18a26d78e1d"><a class="anchor" href="#term-单根-IO-虚拟化-single-root-I_O-virtualization_SRIOV"></a><a class="header" href="#term-单根-IO-虚拟化-single-root-I_O-virtualization_SRIOV">5.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>单根虚拟化/：</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>IO single root I/O virtualization:SRIOV</dfn></b></p>
+<p id="_b5da06b9-f061-9dcd-fa2f-9c5312cee4a0">使单根端口下的单个 PCI-E 物理设备可针对管理程序或客户机操作系统显示为多个单独的虚拟 PCI-E 设备（VF）的一种规范。</p>
+
+
+<div id="term-虚拟密码机-virtual-security-module_VSM"><h2 class="TermNum" id="_b9928e6f-f026-646c-ce55-485652704a11"><a class="anchor" href="#term-虚拟密码机-virtual-security-module_VSM"></a><a class="header" href="#term-虚拟密码机-virtual-security-module_VSM">5.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>虚拟密码机；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>virtual security module;VSM</dfn></b></p>
+<p id="_632f88d9-e22d-5bde-a296-95d3c9db2ed8">云服务器密码机上，采用虚拟化技术创建出来的提供类同实体密码机服务的密码服务实例。</p>
+
+
+<div id="term-虚拟密码机数据影像-VSM-data-image"><h2 class="TermNum" id="_c5e6006c-be51-6c18-fc16-5d0588ca595c"><a class="anchor" href="#term-虚拟密码机数据影像-VSM-data-image"></a><a class="header" href="#term-虚拟密码机数据影像-VSM-data-image">5.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>虚拟密码机数据影像</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>VSM data image</dfn></b></p>
+<p id="_22ad75f8-0054-8a2d-0901-dde6d710dc0c">包含虚拟密码机内与用户相关的配置、密钥及敏感信息等。虚拟密码机数据影像的安全性使用加密和签名机制进行保护。用于虚拟密码机的漂移过程。</p>
+
+
+<div id="term-虚拟密码机漂移-VSM-drift"><h2 class="TermNum" id="_b466a85c-64d4-62e5-bf70-2181394f5d9f"><a class="anchor" href="#term-虚拟密码机漂移-VSM-drift"></a><a class="header" href="#term-虚拟密码机漂移-VSM-drift">5.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>虚拟密码机漂移</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>VSM drift</dfn></b></p>
+<p id="_c76d6dac-5450-3762-4cf4-3adf3e0902f8">当一台虚拟密码机发生故障时，云平台管理系统自动将此虚拟密码机的数据影像导入至另外一台空闲正常的虚拟密码机上，并快速切换用户网络。在用户无感知的情况下，恢复虚拟密码机的可用性。</p>
+
+
+<div id="term-虚拟密码机镜像-VSM-image"><h2 class="TermNum" id="_88b00bc4-10e1-9ef7-594a-e85ea6a64d02"><a class="anchor" href="#term-虚拟密码机镜像-VSM-image"></a><a class="header" href="#term-虚拟密码机镜像-VSM-image">5.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>虚拟密码机镜像</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>VSM image</dfn></b></p>
+<p id="_34687c55-305a-ed3c-d76b-fb9baa94b032">包含虚拟密码机所有软件（包括操作系统）及配置的模板文件。虚拟密码机镜像的安全性使用签名机制保护。用于虚拟密码机的创建过程。</p>
+
+
+<div id="term-Web-服务-Web-service"><h2 class="TermNum" id="_1ea47993-21da-401d-bfd9-363a5ff26e78"><a class="anchor" href="#term-Web-服务-Web-service"></a><a class="header" href="#term-Web-服务-Web-service">5.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>服务</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>Web Web service</dfn></b></p>
+<p id="_b3500779-cff0-0b67-e7a1-6f6cb678812c">通过标准的规约进行定义，并通过标准进行访问和使用的一种应用编程接口或 Web 应用编程接口。</p>
+
+</div><div id="_67873a7f-5d2c-2c48-73f2-5f2c9fea072e"><h1 id="_c05ba96f-ed2f-7e97-149a-11fd85bdc712"><a class="anchor" href="#_67873a7f-5d2c-2c48-73f2-5f2c9fea072e"></a><a class="header" href="#_67873a7f-5d2c-2c48-73f2-5f2c9fea072e">6　缩略语</a></h1><p id="_6f7dead5-9bd6-ae50-532f-eaa598475a1f">下列缩略语适用于本文件。</p><p id="_00ec1dae-2308-58b2-7f06-90c17991c627">API：应用程序接口（Application Program Interface）</p><p id="_e0a002f0-1154-fbcb-e913-b4316fe35d68">CBC：密文分组链接工作模式（Cipher Block Chaining Operation Mode）</p><p id="_42506bd4-c335-b6d6-882d-b3b4aa6d2081">CFB：密码反馈工作模式（Cipher Feedback Operation Mode）</p><p id="_de938a7f-ecd5-239c-c1e4-488b9ee103f6">CHSM：云服务器密码机（Cloud-hosted Hardware Security Module）</p><p id="_d333ee68-056f-4455-3b87-6adc806082ec">ECB：电码本工作模式（Electronic Codebook Operation Mode）</p><p id="_57023083-7a5d-0e4d-0149-2786e5414593">IV：初始化向量/值（Initialization Vector/Value）</p><p id="_7083e8f6-7225-45fc-70f8-a9fce034d889">OFB：输出反馈工作模式（Output Feedback Operation Mode）</p><p id="_5c483164-c379-f6ce-6bc6-68f624920280">SRIOV：单根 IO 虚拟化（Single Root I/O Virtualization）</p><p id="_70f6d298-74ea-1ab1-e7ed-1255424cd905">VSM：虚拟密码机（Virtual Security Module）</p></div><div id="_ffac6afa-41ab-6f32-1391-a662c92c2c47"><h1 id="_73deb910-c4e8-959d-7641-92129ccb2b8c"><a class="anchor" href="#_ffac6afa-41ab-6f32-1391-a662c92c2c47"></a><a class="header" href="#_ffac6afa-41ab-6f32-1391-a662c92c2c47">7　检测环境要求</a></h1><div id="_1c70a2c6-76c3-bc0d-fe50-8d1056e3343e"><h2 id="_818b1bc8-bb79-719d-8994-1d7c190bada7"><a class="anchor" href="#_1c70a2c6-76c3-bc0d-fe50-8d1056e3343e"></a><a class="header" href="#_1c70a2c6-76c3-bc0d-fe50-8d1056e3343e">7.1　常规检测环境</a></h2>
+
+<p id="_5b0f0bfc-ce67-90c5-56dc-94978f65fb0c">常规检测环境用于检测云服务器密码机的功能，常规检测环境示意图见图 1，性能检测环境示意图见图 2。</p>
+
+<p id="_3d662bf5-d925-66a2-e205-f6eda024b79a">[FIGURE] 图 1 云服务器密码机常规检测环境拓扑图</p>
+
+<p id="_90e7d025-cfb1-b7be-422a-f82553f9ce07">[FIGURE] 图 2 云服务器密码机性能检测环境拓扑图</p>
+</div><div id="_cbfa9f78-f86a-57e5-f1fe-7061f35f811a"><h2 id="_997cc89b-6e1d-3cbf-5306-c6f949a3b5d3"><a class="anchor" href="#_cbfa9f78-f86a-57e5-f1fe-7061f35f811a"></a><a class="header" href="#_cbfa9f78-f86a-57e5-f1fe-7061f35f811a">7.2　跨网段检测环境</a></h2>
+
+<p id="_379b1028-61bb-671f-07cd-01c8c322ae11">跨网段检测环境用于检测云服务器密码机的跨网段服务能力，跨网段检测环境示意图见图 3。</p>
+
+<p id="_6e0e2556-8e0f-5328-b64a-9543c4285563">[FIGURE] 图 3 云服务器密码机跨网段检测环境拓扑图</p>
+</div><div id="_a0b3944f-4c65-077a-f105-0f0a189ef571"><h2 id="_b3344595-d6a1-aec2-9610-2120be9e6631"><a class="anchor" href="#_a0b3944f-4c65-077a-f105-0f0a189ef571"></a><a class="header" href="#_a0b3944f-4c65-077a-f105-0f0a189ef571">7.3　云计算检测环境</a></h2>
+
+<p id="_601b5952-2839-0bf2-e724-91383754c5de">云计算检测环境用于检测云服务器密码机部署在云计算环境下的服务能力，检测环境拓扑图见图 4。其中，云平台管理系统负责管理云服务器密码机，管理终端通过云平台管理系统管理云服务器密码机，业务服务器上以虚拟机或容器形式运行业务程序，使用云服务器密码机的密码服务。</p>
+
+<p id="_39554269-c65d-4101-8e56-5649c139510a">[FIGURE] 图 4 云服务器密码机云计算检测环境拓扑图</p>
+</div></div><div id="_cca5e530-78bf-f8c8-d7d9-fcdd36fc0f1c"><h1 id="_dc2b1c3d-a722-509b-30aa-608de4890bc3"><a class="anchor" href="#_cca5e530-78bf-f8c8-d7d9-fcdd36fc0f1c"></a><a class="header" href="#_cca5e530-78bf-f8c8-d7d9-fcdd36fc0f1c">8　检测内容及检测方法</a></h1><div id="_df003d28-020f-5d6a-4375-5741fb021418"><h2 id="_cd958c48-3fb8-71de-e4d1-c78ecafefa4d"><a class="anchor" href="#_df003d28-020f-5d6a-4375-5741fb021418"></a><a class="header" href="#_df003d28-020f-5d6a-4375-5741fb021418">8.1　概述</a></h2>
+
+<p id="_5044503b-d407-e00d-4d5c-6ec2fbd54422">云服务器密码机检测的主要内容包括 7 项，检测项目列表见附录 A，检测项目包括：</p>
+
+<p id="_28080a95-267e-3960-e957-5ecfbb3c7f31">a) 设备外观和结构检查；</p>
+
+<p id="_7e479110-c578-5cb9-0afb-c234b2fdc8f4">b) 功能检测；</p>
+
+<p id="_adfb5c4c-5949-66b2-c8f3-18333854c3b9">c) 安全性检测；</p>
+
+<p id="_84de5664-f9d1-1b94-6694-2b6a8702245d">d) 设备网络适应性检测；</p>
+
+<p id="_78f49e92-7689-392b-a2f5-e0aa01066884">e) 性能检测；</p>
+
+<p id="_f1509611-39f6-9ef3-8a3b-3c2e6faa35dc">f) 环境适应性检测；</p>
+
+<p id="_57d4beae-ed7b-3f60-2282-7f5169e9aa98">g) 可靠性检测。</p>
+</div><div id="_9475551c-6f49-5e77-e374-90ead9f4a949"><h2 id="_475e8bb6-811b-054b-4dd9-1d52ae204609"><a class="anchor" href="#_9475551c-6f49-5e77-e374-90ead9f4a949"></a><a class="header" href="#_9475551c-6f49-5e77-e374-90ead9f4a949">8.2　设备外观和结构检查</a></h2>
+
+<p id="_0905de7f-e806-ed87-315e-9d313a8a7970">根据产品的物理参数，对云服务器密码机的外观、尺寸、内部部件及附件进行检查。</p>
+
+<p id="_e8855cd5-48e0-42e7-2b3b-20d066de6892">检测内容：</p>
+
+<p id="_8551d425-a89a-e86c-a5b1-5654a19ea8b9">a) 核查云服务器密码机是否具备以下主要部件或接口：</p>
+
+<p id="_f4ce91f7-d8a9-ac6f-4958-23218b91bb2f">1) 应支持状态指示灯，状态灯能区分出正常工作状态和故障状态；</p>
+
+<p id="_7342387c-e10f-1792-9175-06cf4c938492">2) 应支持至少 2 个网络接口，分别为服务接口和管理接口；</p>
+
+<p id="_e3c48563-09d2-e145-ecc1-3699ba8b7382">3) 应支持电源指示灯，能区分设备是否上电。</p>
+
+<p id="_717a084d-e8a2-b668-bd28-892748c0fd54">b) 核查云服务器密码机是否具备以下主要部件或接口：</p>
+
+<p id="_5d2bf3d5-5e51-f2de-6b1e-7401d8b3169c">1) 宜支持控制口（如：RJ45、DB9、RS232 等）；</p>
+
+<p id="_7d2342f2-6bad-8660-a460-b04414ecf632">2) 宜支持冗余电源。</p>
+
+<p id="_a13076ab-1543-8560-b54d-b47694f9ec21">c) 核查云服务器密码机是否具备以下主要部件或接口：</p>
+
+<p id="_c8173862-9e74-0aed-f6f0-2f335b18b871">1) 可支持串口；</p>
+
+<p id="_c380ca1f-40ae-a9e1-a645-aaecf7e34419">2) 可支持 USB 接口；</p>
+
+<p id="_beff33a3-f55b-9c7a-3a26-19ffb761bc33">3) 可支持手动密钥销毁开关；</p>
+
+<p id="_ddd8250d-9617-2661-6072-5bcf508d1c17">4) 可支持人机交互部件，例如：键盘、显示等。</p>
+
+<p id="_f6b1be49-c460-e14b-49e6-c9dcb57f2337">结果判定：</p>
+
+<p id="_feb3eba4-6cb3-43f5-6ad6-462dbc088f7b">若 a)结果为肯定，则该检测项为通过。若涉及 b)和 c)项，且结果为肯定，则该检测项为通过。</p>
+</div><div id="_6649844f-7f90-ad32-dfcd-fa23911d06bf"><h2 id="_b3108f8b-3d96-34d7-8e2e-9830df4fba24"><a class="anchor" href="#_6649844f-7f90-ad32-dfcd-fa23911d06bf"></a><a class="header" href="#_6649844f-7f90-ad32-dfcd-fa23911d06bf">8.3　功能检测</a></h2>
+
+<div id="_c00c857a-e4d5-b95a-f0e5-474cdc9f6bfb"><h3><a class="anchor" href="#_c00c857a-e4d5-b95a-f0e5-474cdc9f6bfb"></a><a class="header" href="#_c00c857a-e4d5-b95a-f0e5-474cdc9f6bfb">8.3.1　初始化检测</a></h3>
+
+<p id="_d8186dfb-6fff-bd13-b45e-9eafe1fb8fbc">按照 5.1 进行连接，在云服务器密码机正常启动后，对云服务器密码机应按照 GM/T 0104—2021 中 5.2.2 的规定进行初始化功能检测。</p>
+
+<p id="_3274abc5-0d6f-5786-6c16-d57b3b92a516">检测内容：</p>
+
+<p id="_a6333d8b-2daf-b32a-d5df-97de03430006">a) 触发宿主机初始化，执行密钥生成（恢复）与安装、生成管理员操作，按照安全机制对密钥进行安全存储和备份，且宿主机能成功进入就绪状态；</p>
+
+<p id="_81706c29-3445-0379-9689-d67798191a39">b) 触发 VSM 初始化，执行密钥生成（恢复）与安装、生成管理员操作，生成或导入租户和 VSM 的数字证书或标识密码等身份鉴别信息，且 VSM 成功进入就绪状态。</p>
+
+<p id="_53e5f0ba-68f5-8679-701c-9b81dd8c10e9">结果判定：</p>
+
+<p id="_ade8cf47-9474-454d-55e6-5701929fd094">若 a)和 b)结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_fdd2d35b-3036-c231-c793-8ff580769090"><h3><a class="anchor" href="#_fdd2d35b-3036-c231-c793-8ff580769090"></a><a class="header" href="#_fdd2d35b-3036-c231-c793-8ff580769090">8.3.2　密码运算检测</a></h3>
+
+<p id="_fe0aaca6-eb94-728c-ce76-f67e841dcc60">云服务器密码机应具有对称密码运算、公钥密码运算以及密码杂凑运算等密码运算功能，并且支持多任务并发访问；使用 SM4 算法应遵循 GB/T 32907，使用 SM2 算法应遵循 GB/T 32918，使用 SM3 算法应遵循 GB/T 32905；宜采用经检测认证的芯片、密码模块、密码卡等作为主要密码部件。</p>
+
+<p id="_1e55b54f-72a3-d48d-ec26-8006771ae3e1">检测内容：</p>
+
+<p id="_da4e623e-afe1-a989-7674-d71af10ff998">a) 应至少支持 SM4 算法，并提供 ECB、CBC 两种工作模式，宜扩展支持 OFB、CFB 等多种工作模式。VSM 按照指定的工作模式对数据进行加解密运算，检测其运算结果的正确性：</p>
+
+<p id="_20f32a78-a884-3b55-2693-dee9e7b15b54">1) 对给定的密钥和明文经对称密码算法 ECB 模式加密，结果和相对应的密文相同；</p>
+
+<p id="_33160bc8-0937-0716-61ee-2ddf0c98a6af">2) 对给定的密钥和密文经对称密码算法 ECB 模式解密，结果和相对应的明文相同；</p>
+
+<p id="_011d175a-4bf8-8e12-d4f0-67a1a349b2a9">3) 对给定的密钥和明文经对称密码算法 CBC 模式加密，结果和相对应的密文相同，其中 IV 值可设定为全 1；</p>
+
+<p id="_c3cd6444-ff18-311e-6879-acd70d6a1363">4) 对给定的密钥和密文经对称密码算法 CBC 模式解密，结果和相对应的明文相同，其中 IV 值可设定为全 1；</p>
+
+<p id="_cd28bebe-e0d1-6479-e9d2-5c1d914603ac">5) 对给定的密钥和明文经对称密码算法 OFB 模式加密，结果和相对应的密文相同，其中 IV 值可设定为全 1；</p>
+
+<p id="_b8f5383a-ab71-4797-a912-f9a410d32fe9">6) 对给定的密钥和密文经对称密码算法 OFB 模式解密，结果和相对应的明文相同，其中 IV 值可设定为全 1；</p>
+
+<p id="_0fdec3e2-ae76-d97b-bbf5-fe494b5227ac">7) 对给定的密钥和明文经对称密码算法 CFB 模式加密，结果和相对应的密文相同，其中 IV 值可设定为全 1；</p>
+
+<p id="_4256f534-0c5b-2557-a1fb-d7236c2ca0ac">8) 对给定的密钥和密文经对称密码算法 CFB 模式解密，结果和相对应的明文相同，其中 IV 值可设定为全 1。</p>
+
+<p id="_583a42ef-71d7-8a87-babb-4ca714931957">b) 应至少支持 SM2 算法，应能够使用 SM2 算法对数据进行加解密、签名/验签和密钥协商运算，检测其运算结果的正确性：</p>
+
+<p id="_6e6b645c-8aa9-41ec-69a9-6aeb308e7663">1) VSM 对给定的密钥和明文调用密码算法加密后，检测平台对密文进行解密运算，解密结果和相对应的明文完全相同；</p>
+
+<p id="_6186b59c-6438-dde1-9982-746cecc739bf">2) 检测平台对给定的密钥和明文调用密码算法加密后，VSM 对密文进行解密运算，解密结果和相对应的明文完全相同；</p>
+
+<p id="_d2f0d555-118e-fe51-7ccd-777f69408f41">3) VSM 对给定的密钥和明文调用密码算法加密后，调用密码算法进行解密运算，解密结果和相对应的明文完全相同；</p>
+
+<p id="_a328353f-c45f-7ff5-83a6-effce8bd8701">4) VSM 使用给定的密钥对待签名消息调用密码算法签名后，检测平台对签名结果进行验签，验签通过；</p>
+
+<p id="_a3731d52-21e3-57d6-ee96-56821097ae0b">5) 检测平台使用给定的密钥对待签名消息调用密码算法签名后，VSM 对签名结果进行验签，验签通过；</p>
+
+<p id="_e22fff69-bf77-d142-8f21-367d9c74b4cf">6) VSM 使用给定的密钥对待签名消息调用密码算法签名后，调用密码算法进行验签运算，验签通过；</p>
+
+<p id="_315e4d34-ab13-c412-b5ca-d0e44949daa3">7) VSM 使用给定的密钥和密钥协商参数，调用密钥协商算法与检测平台进行密钥协商，协商结果正确。</p>
+
+<p id="_669cb7e4-b593-9324-8f33-f8a846a12e66">c) 应至少支持 SM3 算法，应能对数据进行杂凑运算，宜支持 GB/T 15852.2 规定的带密钥的消息鉴别码生成，检测其运算结果的正确性：</p>
+
+<p id="_db2ef0e5-d598-75dc-60c8-ed4af32452ad">1) VSM 对给定消息调用 SM3 算法计算杂凑值，结果和相对应的杂凑值相同；</p>
+
+<p id="_e3d16ce4-639d-7982-92e2-5c07685a8c66">2) VSM 对给定消息和参数调用 SM3 算法计算杂凑值，结果和给定杂凑值相同，计算过程按 GB/T 32905。</p>
+
+<p id="_db6053e2-ca59-8159-b58b-4e63d8eb0e7b">结果判定：</p>
+
+<p id="_913da8d6-36fd-a326-6b22-ea3bd8d08b05">若 a)中 1)～4)、b)、c)中 1)结果为肯定，则该检测项为通过。若涉及 a)中 5)～8)、c)中 2)项，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_08953017-b8d7-e757-9c85-8bde8a51c28d"><h3><a class="anchor" href="#_08953017-b8d7-e757-9c85-8bde8a51c28d"></a><a class="header" href="#_08953017-b8d7-e757-9c85-8bde8a51c28d">8.3.3　密钥管理检测</a></h3>
+
+<p id="_351599b7-730d-30aa-6ee8-27e4bd967b33">云服务器密码机应至少支持三层密钥结构，密钥管理包括宿主机和 VSM 中所有密钥的产生、安装、存储、使用、销毁以及备份和恢复等操作，云服务器密码机的宿主机和各个 VSM 应使用各自独立的管理工具产生各自的密钥并存储在各自独立的安全存储区域。云服务器密码机应按照 GM/T 0104—2021 中 6.1 的规定进行密钥管理检测。</p>
+
+<p id="_995e8f2a-ead6-4b4e-b824-63c8b8cb1551">检测内容：</p>
+
+<p id="_55605767-386f-d6f9-1dc5-2d3eb6081a2c">a) 密钥产生及安装：</p>
+
+<p id="_603bcf07-fa2a-305d-78f1-9479eae2f867">1) 私钥和对称密钥的生成中使用的随机数是由商用密码检测认证合格的密码设备或模块产生；</p>
+
+<p id="_44d0234b-265f-d7a9-f220-d593ad065ae0">2) 使用指定的参数生成对称或非对称密钥，核查是否能正确存储和使用；</p>
+
+<p id="_87030795-b8a8-1a55-6aed-ce117f043053">3) 在设备初始化时，宿主机和各 VSM 使用管理工具成功生成或者安装管理密钥，并以加密或者微电保护方式存储在设备内的安全存储区；</p>
+
+<p id="_f263ed41-1a7f-e013-b74d-3846739ee54f">4) 在初始状态，宿主机和各 VSM 通过管理工具成功生成或安装设备密钥，由各自的管理密钥加密存储，设备密钥对私钥不能以明文形式导出；</p>
+
+<p id="_677b4cff-b9e5-8d4b-f0a5-aa3e585958c7">5) 在就绪状态，各 VSM 通过管理工具成功生成和安装用户密钥，私钥以密文等安全形式存储，不能以明文形式导出；</p>
+
+<p id="_76a96d73-8b3b-b139-9752-b941e532af9b">6) 在就绪状态，各 VSM 通过管理工具成功生成或安装密钥加密密钥，并以密文等安全形式存储，不能以明文形式导出；</p>
+
+<p id="_671ec724-8742-1dc1-7d57-38f2422fb222">b) 密钥存储与销毁：</p>
+
+<p id="_9e7fd8d2-f3c2-d8c4-ed5f-4dc94d77ccdc">1) 核查各个 VSM 是否能够存储至少 32 对非对称密钥和 100 个对称密钥；</p>
+
+<p id="_c13b8db5-c67e-b1b6-bc26-1577b77670c0">2) 核查会话密钥长期存储时，是否使用用户密钥对或密钥加密密钥进行加密保护；</p>
+
+<p id="_5b105f32-09c5-79c3-0ddc-7cab9c707329">3) 除公钥外，所有密钥均不能以明文形式出现在云服务器密码机外；</p>
+
+<p id="_66ffcd60-2222-d9a0-62bc-a157ce2f29f0">4) 执行密钥销毁时，验证宿主机和 VSM 各自是否能对指定密钥正确置零；</p>
+
+<p id="_f27bbab1-9f60-de09-45e5-118c02576409">5) 使用微电保护的密钥存储部件，在毁钥触发装置被触发时，是否对所存储的所有密钥正确置零。</p>
+
+<p id="_14a4c0d9-0b67-fdb9-1fec-f0be50fc72a9">c) 密钥使用：</p>
+
+<p id="_db3abe13-8df8-0a1b-89ee-f0c2f5ad9934">1) 调用密码服务接口，验证租户和应用不能使用设备密钥进行密码运算；</p>
+
+<p id="_258dd5e0-1428-175c-62aa-9963bdd82247">2) 核查除公钥以外的所有密钥均不能以明文形式出现在 VSM 运行空间和安全存储区之外；</p>
+
+<p id="_16def155-3706-9212-cc21-37910feed11b">3) 核查云服务器密码机是否具备防止非法使用和导出密钥的权限控制机制，验证宿主机不能导出和使用 VSM 的密钥，VSM 不能导出和使用其他 VSM 的密钥；</p>
+
+<p id="_ca6512a3-b1e2-be03-f3b3-6d0afc7daaa1">4) 验证不同的 VSM 是否采用各自的私钥访问控制码进行私钥使用的控制。</p>
+
+<p id="_57af7667-1120-16e1-a64b-1e5aca8a3af4">d) 密钥备份与恢复：</p>
+
+<p id="_f6b0030c-7a7c-c333-d411-38a319cbf27a">1) 对持久性保存的密钥，核查云服务器密码机是否具备备份/恢复功能；</p>
+
+<p id="_ddf55faf-e8bc-a17b-11c0-8248f7030fd3">2) 执行密钥备份操作，验证产生的备份文件是否以密文形式存储到云服务器密码机外的安全存储介质中，加密备份文件的密钥是否有安全机制保证其安全；</p>
+
+<p id="_0a3956db-6b3c-6c08-862b-3a760c6a21ce">3) 执行密钥恢复操作，验证安全介质中备份的密钥是否能正确恢复到云服务器密码机；</p>
+
+<p id="_3d1c9f7f-7e8d-9eb9-b8a3-f89476102502">4) 核查宿主机的密钥恢复操作是否只能在宿主机中进行，VSM 的密钥恢复操作是否只能在 VSM 中进行；</p>
+
+<p id="_e639b794-8cc0-c353-4722-da57b25e6c1f">5) 核查同厂家的不同型号的云服务器密码机之间是否能够互相备份恢复。</p>
+
+<p id="_a3203877-43da-741f-2d15-20b1c4005687">结果判定：</p>
+
+<p id="_1ef55d46-d489-3e89-6319-a25e61799ca6">若涉及 b)中 5)和 d)中 5)，且结果为肯定，则该检测项为通过。若其他各项结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_ca450a14-6be9-998c-814e-e8807e1e977a"><h3><a class="anchor" href="#_ca450a14-6be9-998c-814e-e8807e1e977a"></a><a class="header" href="#_ca450a14-6be9-998c-814e-e8807e1e977a">8.3.4　随机数质量检测</a></h3>
+
+<p id="_daf731a3-440d-2df3-0aa2-479b52b0be4b">云服务器密码机应具备随机数生成功能，应至少具备两个独立的经检测认证具有物理噪声源功能的芯片或密码模块，提供随机数生成功能。</p>
+
+<p id="_32ff21ab-9058-0085-50a0-3e0d9e6fb609">检测内容：</p>
+
+<p id="_1a6813dc-26dd-a71c-1436-eab7cc406538">a) 随机数质量检测结果应符合 GM/T 0005 的规定，随机数不具备相关性且不能相互推导；</p>
+
+<p id="_28de4adc-3535-e8cd-62db-18916caf332d">b) 应支持随机数的上电/复位自检、使用自检（包括周期自检和单次自检）和接受指令后的自检，应按照 GM/T 0062 中 E 类产品的要求进行随机数检测；自检失败，应停止提供安全服务，进入错误状态，输出错误指示；</p>
+
+<p id="_703aec8d-28a9-8016-5776-0189745b5d76">c) 若 VSM 之间共享物理噪声源，核查是否通过虚拟化技术进行逻辑隔离，采用至少两个 VSM 同时进行指定长度随机数生成运算，验证生成的随机数不相同，并对已使用的随机数执行置零操作。</p>
+
+<p id="_3f82c753-7081-15d3-2e9c-4cb6681afb02">结果判定：</p>
+
+<p id="_cea47d29-3504-4b90-59f4-719ab0c3c7d9">若 a)和 b)结果为肯定，则该检测项为通过。若涉及 c)项，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_8b650cad-3108-a291-6eec-9026c5150f47"><h3><a class="anchor" href="#_8b650cad-3108-a291-6eec-9026c5150f47"></a><a class="header" href="#_8b650cad-3108-a291-6eec-9026c5150f47">8.3.5　设备管理功能检查</a></h3>
+
+<p id="_c7619469-b553-0968-7393-dfbabf2878c2">云服务器密码机应按照 GM/T 0104—2021 中 5.2 的规定进行设备管理功能检测。</p>
+
+<p id="_5e156da2-640b-78b5-f3f2-631aa1131615">检测内容：</p>
+
+<p id="_ced6d32a-414e-c9fc-8242-e86efedd273c">a) 调用 GM/T 0088 管理接口，验证云服务器密码机的宿主机能否接受云平台管理系统的集中统一管理。</p>
+
+<p id="_be78a4c2-758b-8519-0c54-82c6ef43f127">b) 以管理员身份登录宿主机和每个 VSM，验证各管理员的身份鉴别机制和管理的独立性，不同的管理员是否具备不同的操作权限。</p>
+
+<p id="_33f48845-d6cd-5b31-5dae-bd61a5d15a17">c) 验证宿主机的管理员是否无法对 VSM 执行初始化和系统配置、密钥管理等操作。</p>
+
+<p id="_679ed17c-ff9c-776a-f7f1-7cdf243fe091">d) 验证 VSM 的管理员是否无法对宿主机和其他 VSM 执行初始化和系统配置、密钥管理等操作。</p>
+
+<p id="_ea15bc22-222d-7ae7-10bc-b5b92336e9df">e) 验证 VSM 的管理员是否无法执行 VSM 的创建、启动、关闭、删除、漂移等操作。</p>
+
+<p id="_362b79af-49a7-8429-c494-a33179dd498b">f) 登录宿主机和每个 VSM 的管理界面，核查远程管理通道和维护通道是否彼此独立，是否采用加密和身份鉴别等技术手段对远程管理通道和维护通道进行保护。</p>
+
+<p id="_c22cf033-5e6b-c24a-a376-44636069248e">g) 核实管理界面是否支持如下管理功能：</p>
+
+<p id="_38e6d911-0e64-87be-cb24-fe7715889b9c">1) 支持宿主机和 VSM 的配置、具备管理员的添加和删除等功能；</p>
+
+<p id="_fb264499-0051-a3dd-9ba8-8c17d6dbbdde">2) 宿主机的管理员对宿主机进行初始化和系统配置、密钥管理等操作；</p>
+
+<p id="_908c77a2-83e1-ca0b-b8bd-4a6d83dd1a3f">3) VSM 的管理员对所属 VSM 进行初始化和系统配置、密钥管理等操作；</p>
+
+<p id="_7e58a935-9938-f1e9-6e5f-1d3307d4520e">4) 宿主机的管理员对 VSM 执行创建、启动、关闭、删除等操作；</p>
+
+<p id="_45eaea0e-93a1-3545-e95f-6cb89c715ca1">5) 宿主机和 VSM 提供日志审计功能，宿主机与 VSM 均提供日志记录、查看、导出等功能；</p>
+
+<p id="_99a981c7-758d-879a-ce65-8405b966c7f9">6) 具备密钥管理功能，包括密钥产生、存储、备份、恢复和销毁等功能；</p>
+
+<p id="_5b3886ca-1de3-acbe-6d8c-c8c36c15ca97">7) 设备状态管理功能包括设备状态查询功能。</p>
+
+<p id="_5e6e0306-7baa-40a5-5cca-3a38e4aeba89">h) 核查管理界面是否具备如下功能：</p>
+
+<p id="_d9b42d86-63ab-1557-ef77-0b89d9801c4a">1) 宿主机具有向云平台管理系统进行注册的功能，登记本宿主机物理设备的物理资源（处理器、内存、网络、密码运算能力、密钥存储容量等）；</p>
+
+<p id="_965b3491-95fd-d5e3-0083-cc7afaf72c61">2) 宿主机具备接受云平台管理系统对其进行调度管理和运行状态的实时监控的功能；</p>
+
+<p id="_ba99153a-7479-1e1f-d824-9cca1fdd7963">3) 宿主机具备 VSM 的漂移、镜像加载、资源调整等管理操作；</p>
+
+<p id="_60176d83-4ede-320d-7d1c-88d923c1693e">4) 设备状态管理功能包括硬件部件状态、软件状态和版本状态等状态管理功能。</p>
+
+<p id="_dad33dad-9266-2c35-cb91-1eb390b6fa81">结果判定：</p>
+
+<p id="_eecce0ff-21d2-cac4-f954-f307197794c7">若 a)～g)结果为肯定，则该检测项为通过。若涉及 h)项，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_b7b59d2f-3af1-e342-928c-e8b0805fe380"><h3><a class="anchor" href="#_b7b59d2f-3af1-e342-928c-e8b0805fe380"></a><a class="header" href="#_b7b59d2f-3af1-e342-928c-e8b0805fe380">8.3.6　设备配置管理检测</a></h3>
+
+<p id="_71bcb5ec-fe4b-42cb-14c3-4f3043d7c2d9">云服务器密码机应支持但不限于密码机权限配置、密码机网络配置以及密码机访问控制配置等配置管理功能。</p>
+
+<p id="_7bdbf80e-4e3e-d556-8dd9-62dec5558e07">检测内容：</p>
+
+<p id="_3f87dd8f-89a1-b4c7-7f89-e992232e58bd">a) 云服务器密码机的宿主机与 VSM 权限配置宜具备：</p>
+
+<p id="_3abeabde-fa51-b051-6c3c-7825f657a80a">1) 管理员、安全员、操作员三类角色管理；</p>
+
+<p id="_580acfe5-ef4f-2172-51c0-af468497be36">2) 管理员负责操作员的添加、修改和注销，以及操作员的权限管理；</p>
+
+<p id="_7847ad45-f538-c1ea-32c7-7ce8bb2da9dd">3) 安全员负责日志审计；</p>
+
+<p id="_075f1631-d46d-9a9d-de2a-33ceb478a981">4) 操作员负责密码机的常规配置操作。</p>
+
+<p id="_42710cad-ae71-aaa0-52b9-26575a11a167">b) 云服务器密码机的宿主机与 VSM 网络配置：</p>
+
+<p id="_9270436f-bb16-a4bb-e636-502bbaa609e4">1) 具备密码机本机 IP 地址、掩码以及端口配置，重配置设备宿主机与 VSM 的 IP 地址、掩码及端口，核实网络是否正常连通；</p>
+
+<p id="_b84cf2a6-0bfb-24ec-8ea0-2045fef9842d">2) 具备密码机网关配置，进行跨网段配置，核实网络是否正常连通。</p>
+
+<p id="_c63bec54-8a23-47a4-6d8d-4d8f833a7e60">c) 云服务器密码机的宿主机与 VSM 访问控制配置，可采用 IP 地址访问控制授权表配置，若采用该方式，配置许可 IP 地址，核实是否能获得密码服务。</p>
+
+<p id="_4823182b-bc6e-be9d-7de1-755fe382ec53">结果判定：</p>
+
+<p id="_114c1677-3a14-9458-ac51-8f0190dd45c0">若 b)结果为肯定，则该检测项为通过。若涉及 a)和 c)，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_cdb10b94-4c35-4958-7111-4ceabdb4e381"><h3><a class="anchor" href="#_cdb10b94-4c35-4958-7111-4ceabdb4e381"></a><a class="header" href="#_cdb10b94-4c35-4958-7111-4ceabdb4e381">8.3.7　设备自检检测</a></h3>
+
+<p id="_e39e2b7c-64a6-f607-389f-1e50cd380762">云服务器密码机应按照 GM/T 0104—2021 中 5.5 的规定进行设备自检功能检测。</p>
+
+<p id="_c2466b55-751b-0093-b374-e7c75cd42db7">检测内容：</p>
+
+<p id="_149ca860-f610-e1c8-21e4-178c54120341">a) 查看宿主机开机自检/复位自检日志及接收指令后的自检日志，若涉及以下自检内容，核实日志中是否包含硬件部件自检、物理噪声源的有效性自检、密码运算单元有效性自检、虚拟化功能自检、物理网络检查、数据完整性校验等记录，且记录内容与当前设备的状态相符；</p>
+
+<p id="_ff98906d-eb73-62bb-39ef-f70ab4d6a479">b) 查看 VSM 上电自检/复位自检日志及接收指令后的自检日志，若涉及以下自检内容，核实日志中是否包含密码算法正确性检查、随机数发生器检查、虚拟网络检查、密钥和数据的完整性检查等记录，且记录内容与当前 VSM 的状态相符；</p>
+
+<p id="_96309558-1728-cace-ae5a-bd228a293daa">c) 核实自检结果。若自检成功，云服务器密码机宿主机或 VSM 是否进入初始状态或就绪状态；若自检失败，是否记录日志并报警，停止对外提供密码服务；</p>
+
+<p id="_92d9fae6-72d2-ce3a-d8c2-198386dc7ca2">d) 模拟设备自检检测失败环境，验证是否和预定义的错误一致；</p>
+
+<p id="_2f097ba4-0c5e-c1f7-0182-70c271ef0118">e) 卸载关键部件驱动或删除关键配置文件，进行宿主机或 VSM 开机启动操作，检查开机日志，验证每项的自检结果是否相符，并且密码机无法正常提供管理及密码服务；</p>
+
+<p id="_aa573994-6895-9ff8-8df0-3549de5b68c2">f) 登录自检失败的宿主机或 VSM 执行管理员操作或签名等其他密码功能，查看宿主机或 VSM 是否无法进入就绪状态；</p>
+
+<p id="_3435b485-22ab-4adc-a2c0-00092607fb95">g) 登录自检通过的宿主机或 VSM 执行管理员操作，验证宿主机或 VSM 进入相应状态，并且能够正确执行相应操作权限。</p>
+
+<p id="_eaf78752-18bf-9d57-94ef-334d51e8adc2">结果判定：</p>
+
+<p id="_2fe25fac-b7ba-81fd-2aeb-51186ce6b79a">若 a)～g)结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_4017c019-c0db-a973-3096-c21198e91d05"><h3><a class="anchor" href="#_4017c019-c0db-a973-3096-c21198e91d05"></a><a class="header" href="#_4017c019-c0db-a973-3096-c21198e91d05">8.3.8　设备状态检测</a></h3>
+
+<p id="_f2771f83-912f-ab33-9435-c46188d8d250">云服务器密码机的设备状态按照 GM/T 0104—2021 中 6.9 的规定的要求检测。</p>
+
+<p id="_adfd9ec9-9df2-71b8-830c-1e8765771bfc">检测内容：</p>
+
+<p id="_fac2d49e-9e85-49dc-109b-a76f8110d192">a) 使宿主机和 VSM 处于不同状态，验证宿主机是否具备初始和就绪两个状态，VSM 是否具有初始、就绪和关闭状态；</p>
+
+<p id="_64eb5bd6-b321-49b3-a644-d21c730071a9">b) 在宿主机和 VSM 处于初始状态下，验证是否除读取设备信息以及设备密钥的生成或恢复操作外，无法执行任何操作；</p>
+
+<p id="_bc174bb0-7778-9611-3fa2-390ac4a0eac7">c) 在宿主机处于就绪状态下执行登录操作，验证是否鉴别管理员身份之后，方可进行密钥管理操作；</p>
+
+<p id="_cad0ebb0-66d8-5b36-3e3b-ee9c9c0a9968">d) 创建 VSM，启动 VSM 并查看 VSM 状态是否是初始状态；</p>
+
+<p id="_f884ad1d-3560-b6bd-2ea6-36e9e23fb050">e) 宿主机和 VSM 分别生成或恢复设备密钥，验证宿主机和 VSM 是否均能从初始状态进入就绪状态；</p>
+
+<p id="_ae5a46a5-db8a-cbb2-7c81-bb8f86b8dedc">f) 在就绪状态，核查宿主机和 VSM 是否无法执行设备密钥生成和恢复操作；</p>
+
+<p id="_ef0eee6e-9f11-475c-afe7-b945d0e83c99">g) 在就绪状态，核查宿主机和 VSM 是否可以执行除设备密钥生成或恢复以外的任何操作；</p>
+
+<p id="_951f49d0-c13a-0e70-e44a-37aaa2bbe2ac">h) 向 VSM 发送关闭命令，查看 VSM 是否进入关闭状态，进入关闭状态后，通过调用密码服务核实 VSM 密码服务和对外接口是否关闭，通过查看系统状态核实关键和敏感安全参数是否置零，是否释放所占用的 CPU、内存、IO 接口、持久化存储和密码部件等资源；</p>
+
+<div class="ol_wrap"><ol type="a" id="_327a65a8-106f-513c-92bc-96fe67c5e850"><li id="_12c44668-345b-6d4c-306d-29a226c51d35"><p id="_be34f28e-8fd1-028b-493c-a435888780a0">向就绪状态的 VSM 发送关闭指令，查看 VSM 是否进入关闭状态；之后向 VSM 发送启动指令，调用密码服务，验证 VSM 是否重新进入就绪状态；</p>
+</li>
+</ol></div>
+
+<p id="_6002a082-614f-d939-2f7f-6c37953f5e96">j) 向 VSM 发送停止指令后，查看 VSM 是否进入挂起状态；之后向 VSM 发送启动指令，查看 VSM 是否正常启动并恢复状态；</p>
+
+<p id="_0d99d575-7343-f1eb-e8e4-2301225a0a5a">k) 若具备挂起状态，向 VSM 发送停止命令，查看 VSM 是否进入挂起状态，调用密码服务验证 VSM 是否不能提供密码服务，VSM 管理员是否无法登录 VSM；核查 VSM 的运行时状态信息以及关键和敏感安全参数是否备份后加密存储。</p>
+
+<p id="_27af51f6-a050-2bbe-e76f-b6d956369a88">结果判定：</p>
+
+<p id="_ca28745d-a44d-24dc-dd0c-f81330a98da0">若 a)～i)结果为肯定，则该检测项为通过。若涉及 j)～k)项，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_4efbc9c7-43d8-e1f4-1580-7a05c454cff5"><h3><a class="anchor" href="#_4efbc9c7-43d8-e1f4-1580-7a05c454cff5"></a><a class="header" href="#_4efbc9c7-43d8-e1f4-1580-7a05c454cff5">8.3.9　服务接口检测</a></h3>
+
+<p id="_dc14eb84-99fd-f971-26d4-7d3f353845a1">虚拟密码机的服务接口按照 GM/T 0104—2021 中 9.1 的规定的要求检测。</p>
+
+<p id="_447fae56-7d47-32ac-a2ed-204fa69de3a9">检测内容：</p>
+
+<p id="_d70bce89-a9eb-94c5-7a68-27af87ad7848">a) 调用 API 服务接口，验证该接口格式是否符合 GM/T 0018 的规定；</p>
+
+<p id="_259b01d9-1d0d-3886-9b7d-f993547d26b2">b) 若具备 Web 服务接口，验证采用的接口格式与 GM/T 0018 的兼容性；</p>
+
+<p id="_0b78adec-2327-01c0-11e2-f9296600e9d3">c) 核查对密码服务调用过程的是否进行身份鉴别、机密性和完整性保护；</p>
+
+<p id="_44bb4401-12f5-1025-4123-085fb8256932">d) 若采用传输层密码协议（TLCP），采集协议交互数据并分析报文格式，验证协议是否实现正确，是否符合 GM/T 0024 的规定；</p>
+
+<p id="_dec8e009-6052-1253-8e7d-00c531bbaa21">e) 若采用 IPSec 协议，采集协议交互数据并分析报文格式，验证协议是否实现正确，是否符合 GM/T 0022 的规定；</p>
+
+<p id="_76b4b805-5212-dca8-a2db-dc34d086ddf2">f) 若采用自定义密码协议，采集协议交互数据并分析报文格式，验证协议是否实现正确，是否符合密码国家标准、行业标准规定。</p>
+
+<p id="_3dc0eae0-8fb6-8e9c-2ab1-39577b29c412">结果判定：</p>
+
+<p id="_1447af48-9a9f-752d-6702-3b40393fe66e">若 c)结果为肯定，则该检测项为通过。若涉及 a)、b)、d)～f)项，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_01e232f8-722c-0a62-c227-ae3c437b8d74"><h3><a class="anchor" href="#_01e232f8-722c-0a62-c227-ae3c437b8d74"></a><a class="header" href="#_01e232f8-722c-0a62-c227-ae3c437b8d74">8.3.10　管理接口检测</a></h3>
+
+<p id="_6cb580f0-b4eb-0368-c96b-d68419175f35">按照 5.3 进行连接，云服务器密码机的管理接口按照 GM/T 0104—2021 中 9.2 的规定的要求检测。</p>
+
+<p id="_68aed038-60f2-d689-cb07-beebd07c3a98">检测内容：</p>
+
+<p id="_df357a8c-0005-16a5-04b2-354a96c8f257">a) 核查云服务器密码机的管理接口和协议是否符合 GM/T 0088；</p>
+
+<p id="_b3f3f1a7-441c-75a6-d761-fd2ed79a516b">b) 启动宿主机管理服务，调用宿主机管理接口，执行 VSM 的创建、启动、关闭、删除、数据影像导入导出等操作，核查云服务器密码机是否能正确响应云平台管理系统的管理和调度；</p>
+
+<p id="_738e6d16-5934-4717-3d89-69e6d5472ccc">c) 调用 VSM 的密码运算服务、密钥管理服务的注册、发布、发现、获取和编排接口，对于正确的请求消息报文，VSM 能返回正确的响应消息报文；对于不正确的请求消息报文，VSM 返回的响应消息报文应带有相应的错误代码。</p>
+
+<p id="_262ece5c-afef-ae38-f6a5-4e5cf13251e5">结果判定：</p>
+
+<p id="_3e95e503-ea2e-f777-b1f4-ddd24f40399b">若 a)和 b)结果为肯定，则该检测项为通过。若涉及 c)项，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_e61a9fba-f3dd-daac-b186-960c1892e698"><h3><a class="anchor" href="#_e61a9fba-f3dd-daac-b186-960c1892e698"></a><a class="header" href="#_e61a9fba-f3dd-daac-b186-960c1892e698">8.3.11　虚拟密码机检测</a></h3>
+
+<p id="_994ef42e-650b-0ca6-a028-42fd6c288837">云服务器密码机的 VSM 按照 GM/T 0104—2021 中 5.7 的规定的要求检测。</p>
+
+<p id="_52a7dbe6-7f53-84c7-e1c1-21f219ee63d0">检测内容：</p>
+
+<p id="_e0bac493-b977-26ad-4601-9da35e8095fe">a) 验证云服务器密码机是否具备虚拟化功能，是否能通过宿主机管理工具或云平台管理系统接受外部命令，创建、启动、停止、销毁 VSM，检查如下功能：</p>
+
+<p id="_f821c509-6919-c0b5-0499-7cb5482e0880">1) 通过宿主机管理工具或者调用 GM/T 0088 中的“创建 VSM”管理接口，能够在指定的宿主机上创建新的 VSM；</p>
+
+<p id="_7bdadc43-9fe4-ddf5-d5ed-bd218b7b5fa7">2) 通过宿主机管理工具或者调用 GM/T 0088 中的“启动 VSM”管理接口，能够在指定的宿主机上启动指定的 VSM；</p>
+
+<p id="_0c67aa38-429d-375d-a9dd-f4b8a9c05a26">3) 通过宿主机管理工具或者调用 GM/T 0088 中的“停止 VSM”管理接口，能够在指定的宿主机上停止指定的 VSM；</p>
+
+<p id="_116268fc-c830-3e0c-715e-492d666b3902">4) 通过宿主机管理工具或者调用 GM/T 0088 中的“删除 VSM”管理接口，能够在指定的宿主机上销毁指定的 VSM。</p>
+
+<p id="_01a2e23a-f26a-e2cb-3293-a5d43ee11e69">b) 核查云服务器密码机是否具备密钥隔离功能：是否能防止 VSM 的密钥被盗用、防止 VSM 之间交叉使用密钥、防止宿主机管理员获取 VSM 密钥。</p>
+
+<p id="_0890f54c-a950-647a-1ea9-c347c35efc7c">c) 验证 VSM 的镜像文件是否进行了签名保护。</p>
+
+<p id="_239d7183-b7d3-89c7-8b81-e82f484bb708">d) 登录云平台管理系统，查看云服务器密码机是否支持定义并向云平台管理系统上报支持的最大 VSM 数量。</p>
+
+<p id="_60533bda-c8b0-081f-07d1-babae29430fb">e) 执行 VSM 漂移，验证 VSM 的数据影像是否具备加密和完整性保护功能。</p>
+
+<p id="_aca468ed-536e-481b-fafe-f05d4b5b24dc">f) 执行对 VSM 的处理器、内存、网络、密码运算、密钥存储等资源的调整功能，查看调整结果是否与预期一致。</p>
+
+<p id="_b2f1a939-a89c-8407-2bce-054c11e0d08d">结果判定：</p>
+
+<p id="_b4559f0d-0b52-2f36-cdc3-2d64b5ddb1ba">若 a)～c)结果为肯定，则该检测项为通过。若涉及 d)～f)项，且结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_b3035505-67a6-5665-4602-3d666df7a274"><h3><a class="anchor" href="#_b3035505-67a6-5665-4602-3d666df7a274"></a><a class="header" href="#_b3035505-67a6-5665-4602-3d666df7a274">8.3.12　设备访问控制与身份鉴别检测</a></h3>
+
+<p id="_a90d2413-2630-420e-225f-ad52d9d038f5">云服务器密码机设备访问控制与身份鉴别检测按照 GM/T 0104—2021 中 6.2 的规定的要求检测。</p>
+
+<p id="_12a12d34-4d48-a50c-05a0-d87d7c20e38a">检测内容：</p>
+
+<p id="_52bf4b42-16ec-4404-df9a-a313584ae5be">a) 分析宿主机和管理员之间、VSM 和管理员之间、使用 VSM 的租户/应用和 VSM 之间的身份鉴别数据，查看是否实现身份的双向鉴别功能；管理员和用户是否采用了基于数字证书、标识密码或硬件身份介质等实现身份鉴别机制，并符合 GM/T 0028 安全二级及以上的要求；</p>
+
+<p id="_42f6fb8c-663f-2c39-3252-78eb298518ac">b) 以不同宿主机或 VSM 的用户身份登录，查看是否具备不同的操作权限；</p>
+
+<p id="_c2425bc2-2226-6e13-9960-220457e907df">c) 验证是否使用私钥访问控制码对存储在 VSM 内部的私钥进行有效控制；</p>
+
+<p id="_e0a8bf7c-45fa-edb8-5838-3327417cceee">d) 对 VSM 服务接口进行调用和对宿主机和 VSM 进行远程管理，验证是否采用基于 IP 地址的授权访问控制技术；</p>
+
+<p id="_ed0d7435-eb72-3197-0261-c024303cd873">e) 验证 VSM 是否只能由其自身的管理员单独对其访问进行授权。</p>
+
+<p id="_ddb736e5-2f69-11a8-b9a4-4075806d9464">结果判定：</p>
+
+<p id="_72a77085-210b-fd39-5ef5-c2d5157f6a0f">若 a)～e)结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_4bf9110f-3592-0414-15d6-f423146afe00"><h3><a class="anchor" href="#_4bf9110f-3592-0414-15d6-f423146afe00"></a><a class="header" href="#_4bf9110f-3592-0414-15d6-f423146afe00">8.3.13　设备日志记录检测</a></h3>
+
+<p id="_15361226-03c3-b45d-d849-83010f92f003">云服务器密码机设备日志记录按照 GM/T 0104—2021 中 5.4 的规定的要求检测。</p>
+
+<p id="_ae4f7c5f-1806-e71b-26db-062a22176ccd">检测内容：</p>
+
+<p id="_95a49271-4da1-7357-5c6c-ec68adad6aae">a) 分别登录宿主机和每个 VSM 管理员，查看日志记录，核实是否独立存储和操作；</p>
+
+<p id="_3aacba6b-72a3-151e-b44d-de03bc1604bf">b) 执行管理员登录认证、系统配置、密钥管理等操作，查看宿主机和 VSM 是否有各自的操作日志记录；</p>
+
+<p id="_7d9d2e44-8d8b-53ff-e71b-953c9fb3c35b">c) 宿主机对 VSM 执行创建、启动、关闭、删除、漂移等操作，查看是否记录该操作或事件及其结果；</p>
+
+<p id="_ef9f0803-adc6-cb54-25ef-f5b17302624f">d) 宿主机和 VSM 执行认证失败、非法访问等异常事件，查看是否保存异常日志记录；</p>
+
+<p id="_d7b315f7-a00f-7a98-0c55-4175f4f5eafc">e) 宿主机接受云平台管理系统的相应管理命令及操作，查看是否记录该操作或事件及其结果；</p>
+
+<p id="_1daa09b2-e718-7e52-053c-af737d94a63e">f) 管理员登录，验证日志查看、日志导出等操作是否成功；</p>
+
+<p id="_0ecdf71a-67f7-af5f-1946-34d20bda92d8">g) 进行日志审计，验证是否具有关键日志记录的完整性校验或其他防篡改功能。</p>
+
+<p id="_74f86ec8-76a1-af66-b84b-d7b289eba7d7">结果判定：</p>
+
+<p id="_22ded30c-e37c-8990-4d96-08758569da03">若 a)～g)结果为肯定，则该检测项为通过。</p>
+</div>
+
+<div id="_36c7342c-d54f-215e-d3bf-cbbc6de5024d"><h3><a class="anchor" href="#_36c7342c-d54f-215e-d3bf-cbbc6de5024d"></a><a class="header" href="#_36c7342c-d54f-215e-d3bf-cbbc6de5024d">8.3.14　安全隔离检测</a></h3>
+
+<p id="_dc75869a-857b-d3ff-7eaa-689b6814830c">云服务器密码机的 VSM 之间、VSM 和宿主机之间应实现安全隔离，不准许相互访问。VSM 共享云服务器密码机的物理硬件接口，并通过虚拟化技术进行逻辑隔离。云服务器密码机应至少支持管理隔离、使用隔离、系统隔离、密码部件隔离、网络隔离和密钥隔离功能。安全隔离按照 GM/T 0104—2021 中 6.7 的规定的要求检测。</p>
+
+<p id="_4830f5a1-d7f2-6c4d-42fc-4947032a4f00">检测内容：</p>
+
+<p id="_0090c5d6-9fa5-3c25-7d4a-eaab4720b70c">a) 管理隔离：</p>
+
+<p id="_fecc97f0-7dfa-8c3c-b510-067a3e45d436">1) 执行宿主机与 VSM 网络配置，核查宿主机和不同的 VSM 是否具备不同的管理 IP 地址、管理域名或管理端口，运行不同的管理进程，并采用不同的安全通道进行远程管理或远程维护；</p>
+
+<p id="_8a9cc579-ab85-9603-5525-c00e47d946de">2) 使用来自同一 IP 的终端设备同时登录宿主机和不同的 VSM，验证是否无法登录；</p>
+
+<p id="_bf213d7e-1cd6-0644-c81a-de50249c289a">3) 分别登录宿主机和 VSM，验证宿主机和不同的 VSM 之间是否无法共享用户信息，能否进行完全独立的用户管理；</p>
+
+<p id="_9e8a2271-c509-3b41-3b66-b23ccb965258">4) 核查宿主机和不同的 VSM 是否具备独立的管理界面和管理员。</p>
+
+<p id="_5be4522f-46da-63fb-864b-c6b1c5aa2487">结果判定：若 1)～4)结果为肯定，则该检测项为通过。</p>
+
+<p id="_5b593b67-8bca-fb46-5fdd-e9311ccc3956">b) 使用隔离：</p>
+
+<p id="_4a7d39c6-2d65-47b7-bc63-fa6cfe764fd3">1) 启用对外密码服务，查看不同的 VSM 是否采用不同的服务 IP 地址、服务域名或服务端口并采用不同的安全通道；</p>
+
+<p id="_fa5b1916-ef73-139a-ad62-2055c7621e1f">2) 分别进入宿主机和不同 VSM 系统内，查看访问密码部件的进程信息是否不同、用于访问密码部件的标识信息是否不同；</p>
+
+<p id="_77b6c054-c6b3-7603-f18d-958ed4f28e9f">3) 当采用软件或固件模块提供密码运算时，查看宿主机和不同的 VSM 是否分配了不同的 CPU 物理核。</p>
+
+<p id="_bf7c3f25-8b3b-9945-3d94-49c79d33c426">结果判定：若 1)～3)结果为肯定，则该检测项为通过。</p>
+
+<p id="_bdf770a3-944f-49c8-e7f9-810a72cbc549">c) 系统隔离：</p>
+
+<p id="_ce496806-4e17-0df3-7875-f0e54c0ae266">1) 核查是否为经过论证的可用的安全隔离技术；</p>
+
+<p id="_91eb10a8-787a-f5e4-2ebc-f131c9bbc2c1">2) 核查网络协议栈、文件系统、进程空间和用户空间等系统资源的封装和隔离是否有效；</p>
+
+<p id="_4d13cb66-296f-4e89-22b3-7ee409178a2b">3) 核查 VSM 是否占用独立的 CPU 处理核；</p>
+
+<p id="_1ee2dc91-510f-990a-2164-cd9c841ddba1">4) 核查运行中的 VSM 是否使用专属内存；</p>
+
+<p id="_76e4c169-b6ac-196c-51d2-65cb14821d00">5) 登录进入 VSM 系统，验证是否不能查看其他 VSM 的系统信息、文件和进程，是否不能访问到其他 VSM；</p>
+
+<p id="_42061e4f-ab99-c810-66c2-ea903ebda37f">6) 核查不同 VSM 的持久性存储区域是否采用加密文件系统或文件/目录访问控制等技术进行安全隔离保护；</p>
+
+<p id="_3a3879ad-fa8e-8cb6-3483-19db51b8b45f">7) 如果采用加密文件系统方式，验证不同 VSM 是否采用不同的密钥加密保护持久性存储区域；如果采用文件/目录访问控制方式，查看不同 VSM 是否采用不同的文件/目录进行持久性存储。</p>
+
+<p id="_c65ab67c-6bbb-80bb-6bb2-ef5aa084c447">结果判定：若 1)和 2)结果为肯定，则该检测项为通过。若涉及 3)～7)项，且结果为肯定，则该检测项为通过。</p>
+
+<p id="_ac745ef2-cb08-2268-9ed9-4e525cba0b87">d) 密钥隔离：</p>
+
+<p id="_2fafe3a3-c247-3c99-7bbd-e95a3eb1d33c">1) 核查宿主机和不同 VSM 是否具备各自独立的密钥管理功能，核查宿主机是否具备管理密钥、设备密钥，各个 VSM 是否具有各自的管理密钥、设备密钥、用户密钥、密钥加密密钥和会话密钥，宿主机和 VSM 是否各自具备独立的密钥管理功能，且密钥结构符合 GM/T 0104—2021 中 6.1.2 的要求；</p>
+
+<p id="_cf33007a-a8c6-f8c2-23a5-acdd2a08ea35">2) 核查云服务器密码机的顶层密钥是否符合 GM/T 0104—2021 中 6.1.4 的要求；</p>
+
+<p id="_979d2e06-3e4b-6bd5-b653-89a52c359e32">3) 管理员登录宿主机和 VSM，验证宿主机和不同 VSM 的管理密钥是否采用不同的授权码（管理员口令或智能密码钥匙的 PIN 码等）进行存储和访问控制；</p>
+
+<p id="_846c1b1d-877b-d930-c0e4-7c92b35b9228">4) 核查宿主机管理密钥的授权码是否由宿主机管理员保管和使用，不同 VSM 管理密钥的授权码由各自租户管理员保管和使用。使用同一授权码访问多个 VSM，验证 VSM 的密钥隔离机制的有效性。</p>
+
+<p id="_d177d9a8-c607-3ceb-d25d-509f1df5dba6">结果判定：若 1)～4)结果为肯定，则该检测项为通过。</p>
+
+<p id="_e4219f3c-094d-beb0-1f92-012c35b279ba">e) 密码部件隔离：</p>
+
+<p id="_2adf14f7-b182-81ab-341e-08da996d51bc">1) 核查密码运算部件、密钥存储部件、随机数发生器等密码部件是否采用物理或逻辑方式为宿主机和不同 VSM 划分不同的运算单元和存储空间；</p>
+
+<p id="_1cd207f3-8bce-28eb-43da-48615a9e8968">2) 检查是否为宿主机和不同 VSM 划分不同的数据和控制命令传输通道：</p>
+
+<p id="_79072b28-24c5-9997-95fc-bb8eb425c66e">——密码部件的 IO（输入输出）接口若采用基于硬件的虚拟化技术，进入不同 VSM 系统内，核查是否为不同的 VSM 分配了独立的虚拟密码部件（VF），并能够查看 VF 的 id 信息；</p>
+
+<p id="_14e55ec4-548b-b578-56ec-291cd5985087">——密码部件的 IO（输入输出）接口若采用基于软件的虚拟化技术，设备驱动程序或 API 内部应具有访问控制手段；</p>
+
+<p id="_397c3324-eff2-fff6-d044-fa610053cf63">3) 如果采用基于硬件的虚拟化技术对设备的密码部件在 VSM 之间进行安全隔离与共享，则进入不同 VSM 系统内，核查是否为不同的 VSM 分配了独立的虚拟密码部件（VF），并能够查看 VF 的 id 信息；</p>
+
+<p id="_b84b6582-5f70-d58f-d805-541ca0116fe2">4) 如果采用基于软件的虚拟化技术对设备的密码部件在 VSM 之间进行安全隔离与共享，则进入不同 VSM 系统内，核查是否通过统一的设备驱动程序或 API 中间层对密码部件进行调用，是否通过为不同的 VSM 分配不同的设备句柄或任务 ID 进行 VSM 的区分和隔离。</p>
+
+<p id="_db30e322-413c-cc63-6d4b-e29a96315617">结果判定：若 1)和 2)结果为肯定，则该检测项为通过。若涉及 3)～4)项，且结果为肯定，则该检测项为通过。</p>
+
+<p id="_50882c95-50cd-56b8-cefc-14d630c4a25f">f) 网络隔离：</p>
+
+<p id="_d2f5b137-110d-7a72-e1a3-97a5ece99f9f">1) 核查是否采用基于硬件或软件的虚拟化技术对设备的网络接口在 VSM 之间进行安全隔离与共享；</p>
+
+<p id="_a20782c1-842e-0e16-2665-5a1b70800a90">2) 当采用 SRIOV 等硬件虚拟化技术进行网络接口的共享时，核查是否为不同的 VSM 分配独立的虚拟网络接口（VF），并为虚拟网络接口分配不同的 MAC 地址；</p>
+
+<p id="_d72b5572-acd6-c382-62b0-842a27616374">3) 当不采用 SRIOV 等硬件虚拟化技术进行网络接口的共享时，核查通过软件实现的虚拟交换机进行不同 VSM 的网络隔离，不同的虚拟网络接口应具有不同的 MAC 地址。</p>
+
+<p id="_4a40405e-6a57-2483-6032-0275402e39d1">结果判定：</p>
+
+<p id="_5ef43109-413b-9e56-83e5-fce602c1eb5a">若 1)结果为肯定，则该检测项为通过。若涉及 2)～3)项，且结果为肯定，则该检测项为通过。</p>
+
+<p id="_ddf3cf29-d3bc-d9a4-7743-b63e5d3ba9c2">结果判定：</p>
+
+<p id="_7ea87849-f8f9-1766-360e-adab2c8b6221">若 a)～f)结果为通过，则该检测项为通过。</p>
+</div>
+</div><div id="_785e0d28-394a-343b-c4a6-ba9cfb9c9c6d"><h2 id="_c9a12095-36c1-a3c2-89a1-83181d2b0e28"><a class="anchor" href="#_785e0d28-394a-343b-c4a6-ba9cfb9c9c6d"></a><a class="header" href="#_785e0d28-394a-343b-c4a6-ba9cfb9c9c6d">8.4　安全性检测</a></h2>
+
+<p id="_09ea9db0-1fd0-f128-f9d8-e41527fb6cc7">云服务器密码机应保证不存在已知漏洞。云服务器密码机的设备安全性检测按照 GM/T 0039 和 GM/T 0104—2021 中 6.4、6.5 的规定的要求检测。</p>
+
+<p id="_7e32a236-2b79-1c71-1959-1a5683057d78">检测内容：</p>
+
+<p id="_ed608cc1-1927-ff45-8af1-2a76c396f1c7">a) 核查云服务器密码机的硬件是否符合 GM/T 0028 的硬件安全要求；</p>
+
+<p id="_0d502e5b-8b6a-7fff-686b-5fb2d3634ad1">b) 核查云服务器密码机的软件和固件是否符合 GM/T 0028 的软件/固件的安全二级要求；</p>
+
+<p id="_acfa0c25-665b-3a7f-5a2b-ea63a204e2e9">c) 核查设备结构，是否具有支持防拆、防撬结构设计，如：采用全密封机壳、物理锁控制开启面板；</p>
+
+<p id="_6a41fc53-840c-484b-f549-b465bfd9241a">d) 核查云服务器密码机的操作系统是否进行安全加固，裁剪一切不需要的功能，关闭所有不需要的端口和服务；</p>
+
+<p id="_1bef8534-86ec-6e57-0d6e-f6d885f4e4d0">e) 送检单位承诺产品中不存在已知安全漏洞，并提供最近的漏洞扫描报告；</p>
+
+<p id="_56e154f3-faff-2037-f63a-cbc29562e0f7">f) 核查是否具备紧急情况下人工毁钥装置。</p>
+
+<p id="_678d6e6e-1eb9-93d8-a1c5-cc661ec141ce">结果判定：</p>
+
+<p id="_f89f2112-4964-fa8d-56b2-27cd22a81523">若 a)～e)结果为肯定，则该检测项为通过。若涉及 f)项，且结果为肯定，则该检测项为通过。</p>
+</div><div id="_ab57ca66-6add-e0b6-9a03-ba9177aee8b3"><h2 id="_76707341-5d0e-4d8d-cf53-be6da6d577a0"><a class="anchor" href="#_ab57ca66-6add-e0b6-9a03-ba9177aee8b3"></a><a class="header" href="#_ab57ca66-6add-e0b6-9a03-ba9177aee8b3">8.5　设备网络适应性检测</a></h2>
+
+<p id="_7be1a98a-8592-46fc-bf7e-d9963b763f0e">云服务器密码机对使用主体的服务模式应至少满足三种模式的应用要求，包括：</p>
+
+<p id="_3b6c557e-7e2f-f9b2-7599-946d39963a25">a) 应能够与使用云服务器密码机的设备直接连接使用，连接方式按照 5.1 进行；</p>
+
+<p id="_0d887457-3b90-558d-078f-144a6ad27591">b) 应能够通过交换机同时与多台使用云服务器密码机的设备连接使用，连接方式按照 5.1 进行；</p>
+
+<p id="_2ede385a-b8b2-6812-0b1a-d515b35921c0">c) 应能够与不同网段使用云服务器密码机的设备连接使用，连接方式按照 5.2 进行。</p>
+</div><div id="_4291f9c3-5ff8-d8b0-b83b-26a69aae3d20"><h2 id="_5e06d2e9-a916-2196-6a23-3f1f5d7144f3"><a class="anchor" href="#_4291f9c3-5ff8-d8b0-b83b-26a69aae3d20"></a><a class="header" href="#_4291f9c3-5ff8-d8b0-b83b-26a69aae3d20">8.6　性能检测</a></h2>
+
+<div id="_66ac3f17-aaeb-cf55-36bf-8c21991687ba"><h3><a class="anchor" href="#_66ac3f17-aaeb-cf55-36bf-8c21991687ba"></a><a class="header" href="#_66ac3f17-aaeb-cf55-36bf-8c21991687ba">8.6.1　通则</a></h3>
+
+<p id="_153a289d-dfb0-e26e-1ab1-2f5385b2a6c8">按照 5.1 进行连接，检测云服务器密码机的 VSM 数量以及进行各项密码运算的性能指标。</p>
+
+<p id="_281d11a8-0c23-716a-6f8b-d0d4a7ee65f4">云服务器密码机的性能检测应包括八方面：随机数产生性能、对称密钥产生性能、非对称密钥对产生性能、对称密码算法加解密性能、非对称密码算法加解密性能、非对称密码算法签名及验签性能、杂凑算法运算性能、VSM 最大数量。</p>
+
+<p id="_1f846305-a1f1-ece5-712e-9b47d1360bd7">密码算法各项性能检测，均包括两种情况：单一负载和满负载。单一负载指云服务器密码机仅启动一个 VSM 并将所有计算资源分配给该 VSM 时，该 VSM 的各项性能检测数据；满负载指创建和启动该云服务器密码机支持的最大数量 VSM 并对所有 VSM 并行进行各项性能检测时，所有 VSM 的各项性能检测数据之和、平均数据、单个最大及单个最小数据。测试应至少进行三次以上，结果取平均值。</p>
+</div>
+
+<div id="_1acc928e-5039-8d7f-dc09-fedbd7fa6449"><h3><a class="anchor" href="#_1acc928e-5039-8d7f-dc09-fedbd7fa6449"></a><a class="header" href="#_1acc928e-5039-8d7f-dc09-fedbd7fa6449">8.6.2　虚拟密码机最大数量检测</a></h3>
+
+<p id="_2f128d74-6fb5-54c5-f33a-5daa406aca89">通过宿主机管理工具或云平台管理系统对云服务器密码机连续进行虚拟密码机的创建和启动操作，每个虚拟密码机的资源分配按照厂家指定的最低资源配额进行，直至无法创建和启动新的虚拟密码机，此时能够正常提供密码运算服务的虚拟密码机数量即为该云服务器密码机支持的最大虚拟密码机数量，单位为个。</p>
+</div>
+
+<div id="_3117c282-af66-ff9a-2ac3-9b1fb043ab3c"><h3><a class="anchor" href="#_3117c282-af66-ff9a-2ac3-9b1fb043ab3c"></a><a class="header" href="#_3117c282-af66-ff9a-2ac3-9b1fb043ab3c">8.6.3　对称密码算法加解密性能检测</a></h3>
+
+<p id="_59824717-8837-dc61-bf1d-7c24adb0730f">检测 SM4 算法所支持的工作模式（至少包括 ECB、CBC 两种工作模式）中性能最高的模式下加/解密速度；将一个长度为 L（字节）的数据报文，发送给虚拟密码机进行加/解密操作，重复操作 N 次（N 不小于 1 000 次），测量其完成时间 T（秒）。公式为：</p>
+
+<div id="_ee64ab84-327c-844a-7f70-37a251f9f711"><div class="formula">　</div></div>
+
+<p id="_23f112ee-f2f0-09d1-7db4-1568613e120f">（1）</p>
+
+<p id="_5fb1e284-c2fa-0a47-f289-fb9b08764eab">式中：</p>
+
+<p id="_a6f18be8-9b6e-315a-4898-e2aba8eda402">S——速度，单位为兆比特每秒（Mb/s）；</p>
+
+<p id="_f23d095b-340f-fd20-260d-38575b9cb0f5">L——数据报文的长度，单位为字节（B）；</p>
+
+<p id="_aaca2c5b-c4f5-435d-5339-0e278696ccd8">N——测试次数；</p>
+
+<p id="_6f06a0c0-8a8a-defc-1cb3-a0620d9a47f4">T——测量所耗费的时间，单位为秒（s）。</p>
+</div>
+
+<div id="_24c809da-7fb7-763a-ebd2-bf9de85bb2c5"><h3><a class="anchor" href="#_24c809da-7fb7-763a-ebd2-bf9de85bb2c5"></a><a class="header" href="#_24c809da-7fb7-763a-ebd2-bf9de85bb2c5">8.6.4　非对称密码算法加解密性能检测</a></h3>
+
+<p id="_f916e06c-bf55-ee23-459f-c1830e149474">检测 SM2 算法的加密/解密速度；将一个长度为 L（字节）的数据报文发送给虚拟密码机进行签名/验证操作，重复操作 N 次（如：1 000 次），测量其完成时间 T（秒）。公式为：</p>
+
+<div id="_abed6b0e-8616-5aea-99d5-2045c2148f72"><div class="formula">　</div></div>
+
+<p id="_bdbd3701-0bbf-ce26-cd56-2c69726eecad">（2）</p>
+
+<p id="_d2de9a59-5944-e6af-5676-6cda13506d02">式中：</p>
+
+<p id="_c1c8eb24-34c8-32a6-e5bc-14b6624a98ff">S——速度，单位为兆比特每秒（Mb/s）；</p>
+
+<p id="_93211944-1dc0-2567-5b8a-e67e1f9bc25a">L——数据报文的长度，单位为字节（B）；</p>
+
+<p id="_00aa0d36-c46a-aa73-5edd-5042671d1970">N——测试次数；</p>
+
+<p id="_5080ddce-4b40-d4f2-fcc0-edc633bbf6a9">T——测量所耗费的时间，单位为秒（s）。</p>
+</div>
+
+<div id="_f4ca3c9a-60cb-52a6-15b8-5aafadc2f94e"><h3><a class="anchor" href="#_f4ca3c9a-60cb-52a6-15b8-5aafadc2f94e"></a><a class="header" href="#_f4ca3c9a-60cb-52a6-15b8-5aafadc2f94e">8.6.5　非对称密码算法签名验证性能检测</a></h3>
+
+<p id="_478ef37c-77d6-faa6-5991-1bfbe93d5b53">检测 SM2 算法的签名/验证速度；将一个定长的数据报文，发送给虚拟密码机进行签名/验证操作，重复操作 N 次（如：1 000 次），测量其完成时间 T（秒）。公式为：</p>
+
+<div id="_9b359eb3-64f5-e22f-9846-ff6676c623b7"><div class="formula">　</div></div>
+
+<p id="_e9231ab4-5bf8-801b-1628-ec1bd7cdea40">（3）</p>
+
+<p id="_5a6e726b-bf66-8f89-2077-7045d71dfa36">式中：</p>
+
+<p id="_5429f7b3-bd7e-614a-4a8d-2f2921a315f5">S——速度，单位为次每秒（次/s）；</p>
+
+<p id="_764f7b94-e28c-f53a-8ae3-e4935595f80f">N——测试次数；</p>
+
+<p id="_cae50e9a-874f-d1e9-700a-e8abe225f892">T——测量所耗费的时间，单位为秒（s）。</p>
+</div>
+
+<div id="_3178141d-e455-9b53-8f65-8bf799fbba8e"><h3><a class="anchor" href="#_3178141d-e455-9b53-8f65-8bf799fbba8e"></a><a class="header" href="#_3178141d-e455-9b53-8f65-8bf799fbba8e">8.6.6　杂凑算法运算性能检测</a></h3>
+
+<p id="_34245523-169c-f9b4-780d-6788056aef98">检测 SM3 算法运算速度；将一个长度为 L（字节）的数据报文，发送给虚拟密码机进行摘要运算，重复操作 N 次（如：1 000 次），测量其完成时间 T（秒）。公式为：</p>
+
+<div id="_2c181f99-04e9-eb40-12ce-46250b52693f"><div class="formula">　</div></div>
+
+<p id="_eb536fd1-da53-0ead-be1a-e8d532aa3adc">（4）</p>
+
+<p id="_7572570b-f19b-9349-f7ed-65da89af35b8">式中：</p>
+
+<p id="_6be0a11b-2cd3-502f-7f04-25d7ee5e7297">S——速度，单位为兆比特每秒（Mb/s）；</p>
+
+<p id="_71b71df7-68cc-7f6c-356d-ec2f7698b3aa">L——数据报文的长度，单位为字节（B）；</p>
+
+<p id="_2e6727bd-b3c9-2816-b781-22a049a179b4">N——测试次数；</p>
+
+<p id="_52b296cd-5bd2-b290-601b-73f36883d0be">T——测量所耗费的时间，单位为秒（s）。</p>
+</div>
+
+<div id="_3082d8d7-7a1e-3b05-4bde-48ea4c8930d7"><h3><a class="anchor" href="#_3082d8d7-7a1e-3b05-4bde-48ea4c8930d7"></a><a class="header" href="#_3082d8d7-7a1e-3b05-4bde-48ea4c8930d7">8.6.7　随机数产生性能检测</a></h3>
+
+<p id="_f1800d2b-7b58-40c5-6d1e-ddaa16c8212a">检测随机数的产生速度；让虚拟密码机生成并输出长度为 L（字节）的符合随机特性的随机序列 N 组（如：1 000 组），测量其完成时间 T（秒）。公式为：</p>
+
+<div id="_c41cfdf8-5367-5088-b948-c35781536169"><div class="formula">　</div></div>
+
+<p id="_f4b4d514-e1cf-4901-81e5-0c01b5055aa2">（5）</p>
+
+<p id="_a2b1a6a4-bfd8-92d8-a333-f7f8a7de9f59">式中：</p>
+
+<p id="_010debeb-deac-061c-a78e-5f06c059e2c2">S——速度，单位为兆比特每秒（Mb/s）；</p>
+
+<p id="_1312f963-9830-1819-3b6f-e793f497891b">L——数据报文的长度，单位为字节（B）；</p>
+
+<p id="_a426ce59-6797-1c3a-4228-c3e8d4e87c8f">N——随机序列组数；</p>
+
+<p id="_367b22e6-a2cf-4af3-2715-dc8e01bd1b0e">T——测量所耗费的时间，单位为秒（s）。</p>
+</div>
+
+<div id="_d1ace7c6-cb4e-9eaf-2d10-b8519fa25fbd"><h3><a class="anchor" href="#_d1ace7c6-cb4e-9eaf-2d10-b8519fa25fbd"></a><a class="header" href="#_d1ace7c6-cb4e-9eaf-2d10-b8519fa25fbd">8.6.8　对称密钥产生性能检测</a></h3>
+
+<p id="_0e06c8db-51e9-5d95-d96b-c803936e80d8">检测对称密钥生成速度；让虚拟密码机生成并输出 M 个（如：1 000 个）128 bit 密钥，测量其完成时间 T（秒）。公式为：</p>
+
+<div id="_e2b3c303-a18a-7cab-d181-fc03e931eac7"><div class="formula">　</div></div>
+
+<p id="_1b65fe7a-6186-135c-b272-5677d2e2bd3d">（6）</p>
+
+<p id="_385701ee-b67a-b98a-75ff-3a203d9d7ea5">式中：</p>
+
+<p id="_097eeb55-760f-ba71-728c-7c9d50cbd37a">S——速度，单位为次每秒（次/s）；</p>
+
+<p id="_3642a76f-2ebe-932e-80b2-620f2b0c9949">M——输出密钥的个数；</p>
+
+<p id="_06db205b-472d-4ba6-2704-a689aa279e03">T——测量所耗费的时间，单位为秒（s）。</p>
+</div>
+
+<div id="_0408f511-dc69-e662-5039-a1966cbb182a"><h3><a class="anchor" href="#_0408f511-dc69-e662-5039-a1966cbb182a"></a><a class="header" href="#_0408f511-dc69-e662-5039-a1966cbb182a">8.6.9　非对称密钥对产生性能检测</a></h3>
+
+<p id="_54e4f759-0733-6e9f-6314-ab5b42991ae2">检测非对称密钥对生成速度；让虚拟密码机生成并输出 M 对（如：1 000 对）密钥对，测量其完成时间 T（秒）。公式为：</p>
+
+<div id="_36e3f504-1b0c-485d-2bbf-f19f3f3bfe71"><div class="formula">　</div></div>
+
+<p id="_9b81ca81-338b-e52c-e35b-531ae93f02dc">（7）</p>
+
+<p id="_591043cd-c5c9-95a1-7087-7f646f044ec7">式中：</p>
+
+<p id="_fff712ff-611a-f1ea-5edd-0a409e8d022f">S——速度，单位为对每秒（对/s）；</p>
+
+<p id="_bf59dff1-4f06-1178-581c-cbb478bab74f">M——输出密钥对的对数；</p>
+
+<p id="_6a00e757-bd5c-b466-ed44-bf7fe9e5544f">T——测量所耗费的时间，单位为秒（s）。</p>
+</div>
+</div><div id="_9ae31c83-8af8-5af3-0089-3263cbbd2829"><h2 id="_7ae8c941-a436-dc43-f282-786647f1b9b5"><a class="anchor" href="#_9ae31c83-8af8-5af3-0089-3263cbbd2829"></a><a class="header" href="#_9ae31c83-8af8-5af3-0089-3263cbbd2829">8.7　环境适应性检测</a></h2>
+
+<p id="_5f2d2ffa-1640-1e36-193e-80110864c87f">云服务器密码机设备环境适应性检测应达到 GM/T 0104—2021 中 7.3 的要求。</p>
+</div><div id="_17cff43c-3c50-8a3f-de0c-eb5fd6fc471e"><h2 id="_5b5f0f44-1ccb-b532-5725-9f450c630f43"><a class="anchor" href="#_17cff43c-3c50-8a3f-de0c-eb5fd6fc471e"></a><a class="header" href="#_17cff43c-3c50-8a3f-de0c-eb5fd6fc471e">8.8　可靠性检测</a></h2>
+
+<p id="_45ac5396-d23e-1e87-437d-0cf2ed88dfe0">云服务器密码机设备可靠性检测应达到 GM/T 0104—2021 中 7.4 的要求。</p>
+</div></div><div id="_1ebe9842-dc33-f007-fed5-da8584b15f0d"><h1 id="_691b8a13-70e6-7d07-958b-e62844a31ff0"><a class="anchor" href="#_1ebe9842-dc33-f007-fed5-da8584b15f0d"></a><a class="header" href="#_1ebe9842-dc33-f007-fed5-da8584b15f0d">9　送检技术文档要求</a></h1><p id="_7fe119f0-fbe1-b657-c175-7398591db350">研制单位按照商用密码检测认证机构要求提交相关文档资料及虚拟化技术安全自测试报告，作为云服务器密码机的检测依据。</p></div><div id="_b0af6ace-3b37-5bfa-db00-7278de53f80d"><h1 id="_3ae3287e-1629-0fef-ee5d-1fdb8641e128"><a class="anchor" href="#_b0af6ace-3b37-5bfa-db00-7278de53f80d"></a><a class="header" href="#_b0af6ace-3b37-5bfa-db00-7278de53f80d">10　判定规则</a></h1><p id="_bfa24e62-7664-f430-5cc4-0d3804a07620">6.2～6.5 的各项检测中，所有项目检测结果判定为“通过”，则判定为产品合格，否则，产品不合格。</p></div><div id="_5f333eb3-0e27-6099-1cf4-fc6486feac45"><h1 id="_4c82383f-87da-fe7c-8642-e556e80d0e44"><a class="anchor" href="#_5f333eb3-0e27-6099-1cf4-fc6486feac45"></a><a class="header" href="#_5f333eb3-0e27-6099-1cf4-fc6486feac45">11　附录A（资料性） 检测项目列表</a></h1><p id="_a16c8b55-e78a-da75-9d66-a0a8b6ce9759">设备外观及结构检查见表 A.1。</p><table id="_6e676d48-8d5d-8d4f-de0d-cff8216e4c38" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 A.1 设备外观及结构检查</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备外观</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">状态指示灯</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备外观</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">电源指示灯</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备外观</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">手动密钥销毁开关</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备外观</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">接口</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备外观</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">冗余电源</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备外观</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">人机交互部件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备外观</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">外观和尺寸</td></tr></tbody></table><p id="_e5e33b66-b427-7985-a01b-bf8598e8993a">初始化检测见表 A.2。</p><table id="_aca1a1f9-b326-b868-c9c7-59718be1d09a" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 A.2 初始化检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">初始化</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">宿主机的密钥生成（恢复）与安装、生成管理员、密钥的安全存储和备份</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">初始化</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">虚拟机的密钥生成（恢复）与安装、生成管理员、密钥的安全存储和备份</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">初始化</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">虚拟机租户和对应虚拟密码机身份鉴别信息的生成或导入</td></tr></tbody></table><p id="_2e362c6d-7042-a4e9-02fa-0dcbf0924161">密码运算检测见表 A.3。</p><table id="_fb59ad74-76a4-89b3-a845-82dc72d53fb4" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 A.3 密码运算检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">SM2 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">给定密钥和明文进行 SM2 算法公钥加密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和密文进行 SM2 算法私钥解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定的密钥和签名值进行 SM2 算法验证签名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定的密钥和明文进行 SM2 算法签名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和密钥协商参数进行 SM2 算法密钥协商产生会话密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM3 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">给定明文和参数进行 SM3 算法计算杂凑值</td></tr></tbody></table><table id="_779ec98d-0c9f-cdab-ffc4-ccc46fb9e8db" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4　表 A.3 密码运算检测（续）</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">给定密钥和明文 SM4 算法 ECB 模式加密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和密文 SM4 算法 ECB 模式解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和明文 SM4 算法 CBC 模式加密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和密文 SM4 算法 CBC 模式解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和明文 SM4 算法 OFB 模式加密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和密文 SM4 算法 OFB 模式解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">给定密钥和明文 SM4 算法 CFB 模式加密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM4 密码运算检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">给定密钥和密文 SM4 算法 CFB 模式解密</td></tr></tbody></table><p id="_800df316-ac9a-a641-ba3b-57f05f796a0e">密钥管理检测见表 A.4。</p><table id="_35626ff2-44cf-ce72-2b36-07ded11d7eda" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表5　表 A.4 密钥管理检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密钥产生及安装</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥存储与销毁</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥使用</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密钥备份与恢复</td></tr></tbody></table><p id="_3d865f06-8ed1-1bef-bdf3-9773b45579eb">随机数质量检测见表 A.5。</p><table id="_c562394c-657c-3962-413a-d2318e7938cf" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表6　表 A.5 随机数质量检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">随机数质量检测</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">随机数质量检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">随机数质量检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">随机数自检功能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">随机数质量检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">随机数生成机制安全性测评</td></tr></tbody></table><p id="_d0b34cbb-37b4-4404-bff2-7dbd78e3895c">设备管理功能检测见表 A.6。</p><table id="_6a5e8446-0fdb-8412-0b31-d00fd4774bff" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表7　表 A.6 设备管理功能检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">管理功能</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">向云平台管理系统注册及接受管理操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">管理功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">管理员身份鉴别及管理独立性（宿主机和 VSM）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">管理功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">远程管理通道和维护通道独立性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">管理功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">管理界面功能</td></tr></tbody></table><p id="_d2fa679c-0b3d-42ff-c17f-2fe8a7462f6f">设备配置管理检测见表 A.7。</p><table id="_4078ac94-f2dd-d3f1-2fa2-4f74553d7904" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表8　表 A.7 设备配置管理检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">配置管理</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">宿主机与 VSM 权限配置</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">配置管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">宿主机与 VSM 网络配置</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">配置管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">宿主机与 VSM 访问控制配置</td></tr></tbody></table><p id="_9597cf22-9859-e72a-2ddc-7efc268d4c83">设备自检检测见表 A.8。</p><table id="_754350a8-8e28-8fcf-1892-d8411572d3b3" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表9　表 A.8 设备自检检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备自检</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">上电/复位、周期、单次和接受指令自检</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备自检</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自检成功自动进入初始化配置或就绪状态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备自检</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">自检失败报告检测结果</td></tr></tbody></table><p id="_e9f3a28f-b55c-d744-a381-2688a75f80b3">设备状态检测见表 A.9。</p><table id="_254ca3ff-2ad5-4239-8bb1-93b62022dd18" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表10　表 A.9 设备状态检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备状态</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">初始态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备状态</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">就绪态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备状态</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">挂起状态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备状态</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">关闭状态</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备状态</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">状态转换</td></tr></tbody></table><p id="_ae997c42-a869-7a8a-bba1-aaf83e810e31">设备服务接口检测见表 A.10。</p><table id="_1374f39b-86cf-3ff3-9525-91ec02c71b56" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表11　表 A.10 设备服务接口检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备服务接口</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">API 服务接口</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备服务接口</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Web 服务接口</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备服务接口</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码服务调用过程中传输层消息安全性</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备服务接口</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">传输层密码协议（TLCP）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备服务接口</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">IPSec 协议</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备服务接口</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">自定义密码协议</td></tr></tbody></table><p id="_24146427-99dd-80c2-42e0-e1c46e0d2392">管理接口检测见表 A.11。</p><table id="_a5747f7b-9d41-79ff-97ff-95d28033e7e1" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表12　表 A.11 设备管理接口检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">管理接口</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">云服务器密码机管理接口和协议</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">管理接口</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对云平台管理系统管理和调度的响应</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">管理接口</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">VSM 响应消息报文正确性</td></tr></tbody></table><p id="_de38ed18-b14d-0926-1e0e-f942be4ad2bf">虚拟密码机检测见表 A.12。</p><table id="_114da1b5-83a6-c058-682d-78501094b36c" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表13　表 A.12 虚拟密码机检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">虚拟密码机</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">虚拟化</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">虚拟密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥隔离</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">虚拟密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">镜像文件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">虚拟密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">VSM 数目</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">虚拟密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">VSM 的数据影像</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">虚拟密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">VSM 占用资源</td></tr></tbody></table><p id="_137ff64e-9428-85a8-10e7-167130dc1cea">设备访问控制与身份鉴别检测见表 A.13。</p><table id="_1cf836e3-e956-ba05-0e73-b0a0663b5e75" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表14　表 A.13 设备访问控制与身份鉴别检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备访问控制与身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">宿主机与其管理员的身份鉴别机制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备访问控制与身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">VSM 和其管理员的身份鉴别机制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备访问控制与身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">VSM 的租户/应用和 VSM 之间的身份鉴别机制</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备访问控制与身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">不同身份操作权限</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备访问控制与身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">私钥访问控制码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备访问控制与身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">基于 IP 地址的授权访问控制技术</td></tr></tbody></table><p id="_ea4c9335-770a-7db1-97c8-7d3fb1177a2a">设备日志记录检测见表 A.14。</p><table id="_3b30e2d4-6db5-52da-0d68-f00710e22501" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表15　表 A.14 设备日志记录检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备日志记录</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">日志记录</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备日志记录</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">日志查看/导出</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备日志记录</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">日志审计</td></tr></tbody></table><p id="_1f6cd52f-e22c-5dca-52fb-cda708d1e282">安全隔离检测见表 A.15。</p><table id="_79449a47-50ff-0518-a318-40247370f641" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表16　表 A.15 安全隔离检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">安全隔离</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">管理隔离</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全隔离</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">使用隔离</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全隔离</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">系统隔离</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全隔离</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥隔离</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全隔离</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码部件隔离</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">安全隔离</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">网络隔离</td></tr></tbody></table><p id="_0c221fd3-47e9-13bb-9617-3855bcceab06">安全性检测见表 A.16。</p><table id="_25eb27fc-b3f3-f11a-f782-2ef2be4793e3" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表17　表 A.16 安全性检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备安全性</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">硬件安全</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备安全性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">软件和固件安全</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备安全性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">VSM 安全</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备安全性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">操作系统安全</td></tr></tbody></table><p id="_944c591b-21a9-fd40-e1d8-0278781c7185">设备网络适应检测见表 A.17。</p><table id="_6c8a9bc9-8e8a-948d-e489-ab2e768b0df1" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表18　表 A.17 设备网络适应检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备网络适应</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">使用云服务器密码机的设备直连</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备网络适应</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">局域网连接</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备网络适应</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">跨网段连接使用</td></tr></tbody></table><p id="_804391fc-fff5-f3d6-0506-313f5e19761e">性能检测见表 A.18。</p><table id="_c91735d9-71dc-e6d9-e53c-65a7b3b122c3" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表19　表 A.18 性能检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">虚拟密码机最大数量</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对称密码算法加解密性能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">非对称密码算法加解密性能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">非对称密码算法签名/验证性能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">杂凑算法运算性能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">随机数产生性能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对称密钥产生性能</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备性能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">非对称密钥对产生性能</td></tr></tbody></table><p id="_9460a683-1681-b9b8-31f7-130c4d7a25f7">环境适应性检测见表 A.19。</p><table id="_10d3ae4b-50d1-e532-7530-c223bfa66379" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表20　表 A.19 环境适应性检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">设备日志记录</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">对设备环境适应性检测达到 GM/T 0104—2021 中 7.3 的要求</td></tr></tbody></table><p id="_beaa6847-3353-6892-a4d6-00f49a39b5ac">可靠性检测见表 A.20。</p><table id="_c384f234-2895-029b-6b80-d4436106c272" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表21　表 A.20 可靠性检测</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测项目</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">检测子项目</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">设备日志记录</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;">对设备可靠性检测达到 GM/T 0104—2021 中 7.4 的要求</td></tr></tbody></table></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
