@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-zh">
@@ -2337,7 +2341,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0004—2012</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0004—2012</div>
   
   <span class="header-doc-title" id="header-doc-title">SM3 Cryptographic Hash Algorithm</span>
   <div class="header-actions">
@@ -2517,43 +2521,43 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="en-#_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a" class="toc-link" data-target="en-_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a" class="toc-link" data-target="en-_5c1a45ef-0335-c28e-3f58-6bf64e3f6a5a">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_cd59debc-96de-7fdf-db1e-d1d5636e1c8d" class="toc-link" data-target="en-_cd59debc-96de-7fdf-db1e-d1d5636e1c8d">1 Scope</a></li>
+<li class="toc-level-1"><a href="#en-_cd59debc-96de-7fdf-db1e-d1d5636e1c8d" class="toc-link" data-target="en-_cd59debc-96de-7fdf-db1e-d1d5636e1c8d">1 Scope</a></li>
 
-<li class="toc-level-1"><a href="en-#_79611212-1a96-5a6d-60df-592f7fc0a182" class="toc-link" data-target="en-_79611212-1a96-5a6d-60df-592f7fc0a182">2 Contents</a></li>
+<li class="toc-level-1"><a href="#en-_79611212-1a96-5a6d-60df-592f7fc0a182" class="toc-link" data-target="en-_79611212-1a96-5a6d-60df-592f7fc0a182">2 Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_6246e928-9492-05a2-3120-093546931036" class="toc-link" data-target="en-_6246e928-9492-05a2-3120-093546931036">3 Terms and definitions</a></li>
+<li class="toc-level-1"><a href="#en-_6246e928-9492-05a2-3120-093546931036" class="toc-link" data-target="en-_6246e928-9492-05a2-3120-093546931036">3 Terms and definitions</a></li>
 
-<li class="toc-level-1"><a href="en-#_2f1e221e-31a8-af06-fbe7-93a8963c434a" class="toc-link" data-target="en-_2f1e221e-31a8-af06-fbe7-93a8963c434a">4 Symbols</a></li>
+<li class="toc-level-1"><a href="#en-_2f1e221e-31a8-af06-fbe7-93a8963c434a" class="toc-link" data-target="en-_2f1e221e-31a8-af06-fbe7-93a8963c434a">4 Symbols</a></li>
 
-<li class="toc-level-1"><a href="en-#_740b6512-9ef2-4b9a-88c7-cb3cdbf424c9" class="toc-link" data-target="en-_740b6512-9ef2-4b9a-88c7-cb3cdbf424c9">5 Constants and functions</a></li>
+<li class="toc-level-1"><a href="#en-_740b6512-9ef2-4b9a-88c7-cb3cdbf424c9" class="toc-link" data-target="en-_740b6512-9ef2-4b9a-88c7-cb3cdbf424c9">5 Constants and functions</a></li>
 
-<li class="toc-level-2"><a href="en-#_1244b691-95cd-c01c-52e6-5470be415f92" class="toc-link" data-target="en-_1244b691-95cd-c01c-52e6-5470be415f92">5.1 Initial Value</a></li>
+<li class="toc-level-2"><a href="#en-_1244b691-95cd-c01c-52e6-5470be415f92" class="toc-link" data-target="en-_1244b691-95cd-c01c-52e6-5470be415f92">5.1 Initial Value</a></li>
 
-<li class="toc-level-2"><a href="en-#_e9bb07e5-bc2e-0ca3-330a-e452435562c9" class="toc-link" data-target="en-_e9bb07e5-bc2e-0ca3-330a-e452435562c9">5.2 Constants</a></li>
+<li class="toc-level-2"><a href="#en-_e9bb07e5-bc2e-0ca3-330a-e452435562c9" class="toc-link" data-target="en-_e9bb07e5-bc2e-0ca3-330a-e452435562c9">5.2 Constants</a></li>
 
-<li class="toc-level-2"><a href="en-#_754ae24c-10d1-2965-616a-190a72e7e268" class="toc-link" data-target="en-_754ae24c-10d1-2965-616a-190a72e7e268">5.3 Boolean Functions</a></li>
+<li class="toc-level-2"><a href="#en-_754ae24c-10d1-2965-616a-190a72e7e268" class="toc-link" data-target="en-_754ae24c-10d1-2965-616a-190a72e7e268">5.3 Boolean Functions</a></li>
 
-<li class="toc-level-2"><a href="en-#_42c6d214-9405-029e-797d-7085e379b172" class="toc-link" data-target="en-_42c6d214-9405-029e-797d-7085e379b172">5.4 Permutations</a></li>
+<li class="toc-level-2"><a href="#en-_42c6d214-9405-029e-797d-7085e379b172" class="toc-link" data-target="en-_42c6d214-9405-029e-797d-7085e379b172">5.4 Permutations</a></li>
 
-<li class="toc-level-1"><a href="en-#_7fff5b6d-8bce-cc6a-7485-7f6de42deec6" class="toc-link" data-target="en-_7fff5b6d-8bce-cc6a-7485-7f6de42deec6">6 Algorithm description</a></li>
+<li class="toc-level-1"><a href="#en-_7fff5b6d-8bce-cc6a-7485-7f6de42deec6" class="toc-link" data-target="en-_7fff5b6d-8bce-cc6a-7485-7f6de42deec6">6 Algorithm description</a></li>
 
-<li class="toc-level-2"><a href="en-#_c0615f75-d51a-0132-6190-8a59728900ea" class="toc-link" data-target="en-_c0615f75-d51a-0132-6190-8a59728900ea">6.1 Overview</a></li>
+<li class="toc-level-2"><a href="#en-_c0615f75-d51a-0132-6190-8a59728900ea" class="toc-link" data-target="en-_c0615f75-d51a-0132-6190-8a59728900ea">6.1 Overview</a></li>
 
-<li class="toc-level-2"><a href="en-#_0aac1008-9559-8197-632b-e209bbc2cc2c" class="toc-link" data-target="en-_0aac1008-9559-8197-632b-e209bbc2cc2c">6.2 Padding</a></li>
+<li class="toc-level-2"><a href="#en-_0aac1008-9559-8197-632b-e209bbc2cc2c" class="toc-link" data-target="en-_0aac1008-9559-8197-632b-e209bbc2cc2c">6.2 Padding</a></li>
 
-<li class="toc-level-2"><a href="en-#_0a27001f-a5f4-efb8-c6b2-2fc4c200340c" class="toc-link" data-target="en-_0a27001f-a5f4-efb8-c6b2-2fc4c200340c">6.3 Iterative Compression</a></li>
+<li class="toc-level-2"><a href="#en-_0a27001f-a5f4-efb8-c6b2-2fc4c200340c" class="toc-link" data-target="en-_0a27001f-a5f4-efb8-c6b2-2fc4c200340c">6.3 Iterative Compression</a></li>
 
-<li class="toc-level-3"><a href="en-#_bed29bdc-7456-864b-a529-2fd0d39cea54" class="toc-link" data-target="en-_bed29bdc-7456-864b-a529-2fd0d39cea54">6.3.1 Iteration Procedure</a></li>
+<li class="toc-level-3"><a href="#en-_bed29bdc-7456-864b-a529-2fd0d39cea54" class="toc-link" data-target="en-_bed29bdc-7456-864b-a529-2fd0d39cea54">6.3.1 Iteration Procedure</a></li>
 
-<li class="toc-level-3"><a href="en-#_d17ad509-8d19-14d3-2506-d67247c091f3" class="toc-link" data-target="en-_d17ad509-8d19-14d3-2506-d67247c091f3">6.3.2 Message Expansion</a></li>
+<li class="toc-level-3"><a href="#en-_d17ad509-8d19-14d3-2506-d67247c091f3" class="toc-link" data-target="en-_d17ad509-8d19-14d3-2506-d67247c091f3">6.3.2 Message Expansion</a></li>
 
-<li class="toc-level-3"><a href="en-#_8e2ebfef-11c6-8fd5-9a43-8d90a635ed9a" class="toc-link" data-target="en-_8e2ebfef-11c6-8fd5-9a43-8d90a635ed9a">6.3.3 Compression Function</a></li>
+<li class="toc-level-3"><a href="#en-_8e2ebfef-11c6-8fd5-9a43-8d90a635ed9a" class="toc-link" data-target="en-_8e2ebfef-11c6-8fd5-9a43-8d90a635ed9a">6.3.3 Compression Function</a></li>
 
-<li class="toc-level-2"><a href="en-#_6e93346d-b5ca-4149-538b-482d26358051" class="toc-link" data-target="en-_6e93346d-b5ca-4149-538b-482d26358051">6.4 Hash Value</a></li>
+<li class="toc-level-2"><a href="#en-_6e93346d-b5ca-4149-538b-482d26358051" class="toc-link" data-target="en-_6e93346d-b5ca-4149-538b-482d26358051">6.4 Hash Value</a></li>
 
-<li class="toc-level-1"><a href="en-#_83253327-ddab-f8f4-90c5-f904dcbcd9c1" class="toc-link" data-target="en-_83253327-ddab-f8f4-90c5-f904dcbcd9c1">Index</a></li>
+<li class="toc-level-1"><a href="#en-_83253327-ddab-f8f4-90c5-f904dcbcd9c1" class="toc-link" data-target="en-_83253327-ddab-f8f4-90c5-f904dcbcd9c1">Index</a></li>
 
 
 
@@ -2572,7 +2576,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -6936,7 +6939,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });

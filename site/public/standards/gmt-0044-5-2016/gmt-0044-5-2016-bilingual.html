@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-zh">
@@ -2338,7 +2342,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0044.5—2016</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0044.5—2016</div>
   
   <span class="header-doc-title" id="header-doc-title">SM9 identity-based cryptographic algorithm</span>
   <div class="header-actions">
@@ -2444,31 +2448,31 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="en-#_14fe91d5-8c1e-a157-82e6-d3f2501e49ca" class="toc-link" data-target="en-_14fe91d5-8c1e-a157-82e6-d3f2501e49ca">Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_14fe91d5-8c1e-a157-82e6-d3f2501e49ca" class="toc-link" data-target="en-_14fe91d5-8c1e-a157-82e6-d3f2501e49ca">Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_33c707e4-e59c-9328-49f4-2bceddaaf2b4" class="toc-link" data-target="en-_33c707e4-e59c-9328-49f4-2bceddaaf2b4">1 Scope</a></li>
+<li class="toc-level-1"><a href="#en-_33c707e4-e59c-9328-49f4-2bceddaaf2b4" class="toc-link" data-target="en-_33c707e4-e59c-9328-49f4-2bceddaaf2b4">1 Scope</a></li>
 
-<li class="toc-level-1"><a href="en-#_c9511858-ee6f-260b-3196-4357434012c9" class="toc-link" data-target="en-_c9511858-ee6f-260b-3196-4357434012c9">2 Normative references</a></li>
+<li class="toc-level-1"><a href="#en-_c9511858-ee6f-260b-3196-4357434012c9" class="toc-link" data-target="en-_c9511858-ee6f-260b-3196-4357434012c9">2 Normative references</a></li>
 
-<li class="toc-level-1"><a href="en-#_52aa2275-ba47-c900-afc8-04529e120586" class="toc-link" data-target="en-_52aa2275-ba47-c900-afc8-04529e120586">3 Contents</a></li>
+<li class="toc-level-1"><a href="#en-_52aa2275-ba47-c900-afc8-04529e120586" class="toc-link" data-target="en-_52aa2275-ba47-c900-afc8-04529e120586">3 Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_88ac66ba-92ab-2cad-adf3-b8c0248e75d2" class="toc-link" data-target="en-_88ac66ba-92ab-2cad-adf3-b8c0248e75d2">4 Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_88ac66ba-92ab-2cad-adf3-b8c0248e75d2" class="toc-link" data-target="en-_88ac66ba-92ab-2cad-adf3-b8c0248e75d2">4 Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_2008c8f7-3d8d-370f-0230-5f838abbe1f6" class="toc-link" data-target="en-_2008c8f7-3d8d-370f-0230-5f838abbe1f6">5 Parameter definition</a></li>
+<li class="toc-level-1"><a href="#en-_2008c8f7-3d8d-370f-0230-5f838abbe1f6" class="toc-link" data-target="en-_2008c8f7-3d8d-370f-0230-5f838abbe1f6">5 Parameter definition</a></li>
 
-<li class="toc-level-2"><a href="en-#_5a0bc7d4-0a0a-3849-26e6-66506d914145" class="toc-link" data-target="en-_5a0bc7d4-0a0a-3849-26e6-66506d914145">5.1 System parameters</a></li>
+<li class="toc-level-2"><a href="#en-_5a0bc7d4-0a0a-3849-26e6-66506d914145" class="toc-link" data-target="en-_5a0bc7d4-0a0a-3849-26e6-66506d914145">5.1 System parameters</a></li>
 
-<li class="toc-level-1"><a href="en-#_fa68ff92-f8b8-ff7b-083c-1fc04cf86b0d" class="toc-link" data-target="en-_fa68ff92-f8b8-ff7b-083c-1fc04cf86b0d">6 in �� :</a></li>
+<li class="toc-level-1"><a href="#en-_fa68ff92-f8b8-ff7b-083c-1fc04cf86b0d" class="toc-link" data-target="en-_fa68ff92-f8b8-ff7b-083c-1fc04cf86b0d">6 in �� :</a></li>
 
-<li class="toc-level-1"><a href="en-#_8c841546-a467-58e8-bac6-b4eca05eec4e" class="toc-link" data-target="en-_8c841546-a467-58e8-bac6-b4eca05eec4e">7 in �� :</a></li>
+<li class="toc-level-1"><a href="#en-_8c841546-a467-58e8-bac6-b4eca05eec4e" class="toc-link" data-target="en-_8c841546-a467-58e8-bac6-b4eca05eec4e">7 in �� :</a></li>
 
-<li class="toc-level-1"><a href="en-#_c0bb9b39-d7c9-d1ff-76ec-2ab71b41f9cc" class="toc-link" data-target="en-_c0bb9b39-d7c9-d1ff-76ec-2ab71b41f9cc">8 in �� :</a></li>
+<li class="toc-level-1"><a href="#en-_c0bb9b39-d7c9-d1ff-76ec-2ab71b41f9cc" class="toc-link" data-target="en-_c0bb9b39-d7c9-d1ff-76ec-2ab71b41f9cc">8 in �� :</a></li>
 
-<li class="toc-level-1"><a href="en-#_fbab1062-ce3f-257e-1b22-95aa086c274f" class="toc-link" data-target="en-_fbab1062-ce3f-257e-1b22-95aa086c274f">9 in �� :</a></li>
+<li class="toc-level-1"><a href="#en-_fbab1062-ce3f-257e-1b22-95aa086c274f" class="toc-link" data-target="en-_fbab1062-ce3f-257e-1b22-95aa086c274f">9 in �� :</a></li>
 
-<li class="toc-level-1"><a href="en-#_0fbd6640-0229-5a1e-20fe-e2ba9a12f5d0" class="toc-link" data-target="en-_0fbd6640-0229-5a1e-20fe-e2ba9a12f5d0">10 in �� :</a></li>
+<li class="toc-level-1"><a href="#en-_0fbd6640-0229-5a1e-20fe-e2ba9a12f5d0" class="toc-link" data-target="en-_0fbd6640-0229-5a1e-20fe-e2ba9a12f5d0">10 in �� :</a></li>
 
 
 
@@ -2487,7 +2491,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -3977,7 +3980,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });

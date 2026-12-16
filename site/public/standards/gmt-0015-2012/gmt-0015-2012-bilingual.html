@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-both">
@@ -2336,7 +2340,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0015—2012</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0015—2012</div>
   
   <span class="header-doc-title" id="header-doc-title">Digital certificate format based on SM2 algorithm</span>
   <div class="header-actions">
@@ -2727,25 +2731,25 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <li class="toc-list-header" data-list="tables"><button class="toc-list-toggle" aria-expanded="false"><svg width="14" height="14" viewbox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="2" width="14" height="12" rx="1"></rect><line x1="1" y1="6" x2="15" y2="6"></line><line x1="1" y1="10" x2="15" y2="10"></line><line x1="7" y1="2" x2="7" y2="14"></line></svg> Tables <span class="toc-list-count">(10)</span></button></li>
 
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-a1" class="toc-link" data-target="en-table-a1">Table A.1 —Certificate Structure</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-a1" class="toc-link" data-target="en-table-a1">Table A.1 —Certificate Structure</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-a2" class="toc-link" data-target="en-table-a2">Table A.2 —TBSCertificate Structure</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-a2" class="toc-link" data-target="en-table-a2">Table A.2 —TBSCertificate Structure</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-a3" class="toc-link" data-target="en-table-a3">Table A.3 —Standard Extension Field Structure</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-a3" class="toc-link" data-target="en-table-a3">Table A.3 —Standard Extension Field Structure</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-b1" class="toc-link" data-target="en-table-b1">Table B.1 —User Certificate Structure</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-b1" class="toc-link" data-target="en-table-b1">Table B.1 —User Certificate Structure</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-b2" class="toc-link" data-target="en-table-b2">Table B.2 —Server Certificate Structure</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-b2" class="toc-link" data-target="en-table-b2">Table B.2 —Server Certificate Structure</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-c1" class="toc-link" data-target="en-table-c1">Table C.1 —TBS Structure</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-c1" class="toc-link" data-target="en-table-c1">Table C.1 —TBS Structure</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-c2" class="toc-link" data-target="en-table-c2">Table C.2 —Subordinate CA Certificate Content Table</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-c2" class="toc-link" data-target="en-table-c2">Table C.2 —Subordinate CA Certificate Content Table</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-c3" class="toc-link" data-target="en-table-c3">Table C.3 —End-Entity Signature Certificate Content Table</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-c3" class="toc-link" data-target="en-table-c3">Table C.3 —End-Entity Signature Certificate Content Table</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-c4" class="toc-link" data-target="en-table-c4">Table C.4 —End-Entity Signature Certificate Content Table</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-c4" class="toc-link" data-target="en-table-c4">Table C.4 —End-Entity Signature Certificate Content Table</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="en-#table-c5" class="toc-link" data-target="en-table-c5">Table C.5 —Certificate Revocation List Content Table</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#en-table-c5" class="toc-link" data-target="en-table-c5">Table C.5 —Certificate Revocation List Content Table</a></li>
 
 
 
@@ -2755,281 +2759,281 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 </li>
-<li class="toc-level-1"><a href="en-#_dbaa94e6-2e86-8192-db68-54014e6d6d88" class="toc-link" data-target="en-_dbaa94e6-2e86-8192-db68-54014e6d6d88">Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_dbaa94e6-2e86-8192-db68-54014e6d6d88" class="toc-link" data-target="en-_dbaa94e6-2e86-8192-db68-54014e6d6d88">Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#scope" class="toc-link" data-target="en-scope">1 Scope</a></li>
+<li class="toc-level-1"><a href="#en-scope" class="toc-link" data-target="en-scope">1 Scope</a></li>
 
-<li class="toc-level-1"><a href="en-#_855ff7f3-bb43-d47c-50f8-110c79730497" class="toc-link" data-target="en-_855ff7f3-bb43-d47c-50f8-110c79730497">2 Normative references</a></li>
+<li class="toc-level-1"><a href="#en-_855ff7f3-bb43-d47c-50f8-110c79730497" class="toc-link" data-target="en-_855ff7f3-bb43-d47c-50f8-110c79730497">2 Normative references</a></li>
 
-<li class="toc-level-1"><a href="en-#terms" class="toc-link" data-target="en-terms">3 Terms and definitions</a></li>
+<li class="toc-level-1"><a href="#en-terms" class="toc-link" data-target="en-terms">3 Terms and definitions</a></li>
 
-<li class="toc-level-1"><a href="en-#_d2a956d2-db87-116a-a303-7122eb56a2c2" class="toc-link" data-target="en-_d2a956d2-db87-116a-a303-7122eb56a2c2">4 Abbreviated terms</a></li>
+<li class="toc-level-1"><a href="#en-_d2a956d2-db87-116a-a303-7122eb56a2c2" class="toc-link" data-target="en-_d2a956d2-db87-116a-a303-7122eb56a2c2">4 Abbreviated terms</a></li>
 
-<li class="toc-level-1"><a href="en-#_aee627c1-ce0e-9283-db3b-454ddc33ad37" class="toc-link" data-target="en-_aee627c1-ce0e-9283-db3b-454ddc33ad37">5 Digital Certificate and CRL</a></li>
+<li class="toc-level-1"><a href="#en-_aee627c1-ce0e-9283-db3b-454ddc33ad37" class="toc-link" data-target="en-_aee627c1-ce0e-9283-db3b-454ddc33ad37">5 Digital Certificate and CRL</a></li>
 
-<li class="toc-level-2"><a href="en-#_3c28aded-d9eb-e5b2-563d-c2337dc92987" class="toc-link" data-target="en-_3c28aded-d9eb-e5b2-563d-c2337dc92987">5.1 Overview</a></li>
+<li class="toc-level-2"><a href="#en-_3c28aded-d9eb-e5b2-563d-c2337dc92987" class="toc-link" data-target="en-_3c28aded-d9eb-e5b2-563d-c2337dc92987">5.1 Overview</a></li>
 
-<li class="toc-level-2"><a href="en-#_9467a4e2-edb2-fae5-5cd4-bf7c08bbf11b" class="toc-link" data-target="en-_9467a4e2-edb2-fae5-5cd4-bf7c08bbf11b">5.2 Digital Certificate Format</a></li>
+<li class="toc-level-2"><a href="#en-_9467a4e2-edb2-fae5-5cd4-bf7c08bbf11b" class="toc-link" data-target="en-_9467a4e2-edb2-fae5-5cd4-bf7c08bbf11b">5.2 Digital Certificate Format</a></li>
 
-<li class="toc-level-3"><a href="en-#_89ba9932-b5f4-a7a5-2f8c-bc02b23948cb" class="toc-link" data-target="en-_89ba9932-b5f4-a7a5-2f8c-bc02b23948cb">5.2.1 General</a></li>
+<li class="toc-level-3"><a href="#en-_89ba9932-b5f4-a7a5-2f8c-bc02b23948cb" class="toc-link" data-target="en-_89ba9932-b5f4-a7a5-2f8c-bc02b23948cb">5.2.1 General</a></li>
 
-<li class="toc-level-3"><a href="en-#_8812df14-70bb-7e49-cef3-912f2900e0f7" class="toc-link" data-target="en-_8812df14-70bb-7e49-cef3-912f2900e0f7">5.2.2 Data Structure of Basic Certificate Domain</a></li>
+<li class="toc-level-3"><a href="#en-_8812df14-70bb-7e49-cef3-912f2900e0f7" class="toc-link" data-target="en-_8812df14-70bb-7e49-cef3-912f2900e0f7">5.2.2 Data Structure of Basic Certificate Domain</a></li>
 
-<li class="toc-level-3"><a href="en-#_b1cd2051-400e-5526-d384-639110ad3bc1" class="toc-link" data-target="en-_b1cd2051-400e-5526-d384-639110ad3bc1">5.2.3 TBSCertificate and its data structure</a></li>
+<li class="toc-level-3"><a href="#en-_b1cd2051-400e-5526-d384-639110ad3bc1" class="toc-link" data-target="en-_b1cd2051-400e-5526-d384-639110ad3bc1">5.2.3 TBSCertificate and its data structure</a></li>
 
-<li class="toc-level-4"><a href="en-#_6e70d78a-d711-e048-5c66-200e5bcb874b" class="toc-link" data-target="en-_6e70d78a-d711-e048-5c66-200e5bcb874b">5.2.3.1 Version</a></li>
+<li class="toc-level-4"><a href="#en-_6e70d78a-d711-e048-5c66-200e5bcb874b" class="toc-link" data-target="en-_6e70d78a-d711-e048-5c66-200e5bcb874b">5.2.3.1 Version</a></li>
 
-<li class="toc-level-4"><a href="en-#tbs-serial" class="toc-link" data-target="en-tbs-serial">5.2.3.2 serial number</a></li>
+<li class="toc-level-4"><a href="#en-tbs-serial" class="toc-link" data-target="en-tbs-serial">5.2.3.2 serial number</a></li>
 
-<li class="toc-level-4"><a href="en-#_02c55e59-41c0-45b1-980a-32455b424ed2" class="toc-link" data-target="en-_02c55e59-41c0-45b1-980a-32455b424ed2">5.2.3.3 signature</a></li>
+<li class="toc-level-4"><a href="#en-_02c55e59-41c0-45b1-980a-32455b424ed2" class="toc-link" data-target="en-_02c55e59-41c0-45b1-980a-32455b424ed2">5.2.3.3 signature</a></li>
 
-<li class="toc-level-4"><a href="en-#tbs-issuer" class="toc-link" data-target="en-tbs-issuer">5.2.3.4 Issuer</a></li>
+<li class="toc-level-4"><a href="#en-tbs-issuer" class="toc-link" data-target="en-tbs-issuer">5.2.3.4 Issuer</a></li>
 
-<li class="toc-level-4"><a href="en-#_15bc5573-52fa-7534-3d0e-f303e6927df1" class="toc-link" data-target="en-_15bc5573-52fa-7534-3d0e-f303e6927df1">5.2.3.5 validity</a></li>
+<li class="toc-level-4"><a href="#en-_15bc5573-52fa-7534-3d0e-f303e6927df1" class="toc-link" data-target="en-_15bc5573-52fa-7534-3d0e-f303e6927df1">5.2.3.5 validity</a></li>
 
-<li class="toc-level-5"><a href="en-#_4947d172-9242-3d2f-f842-3cdbb3d79abc" class="toc-link" data-target="en-_4947d172-9242-3d2f-f842-3cdbb3d79abc">5.2.3.5.1 Encoding Type Requirements</a></li>
+<li class="toc-level-5"><a href="#en-_4947d172-9242-3d2f-f842-3cdbb3d79abc" class="toc-link" data-target="en-_4947d172-9242-3d2f-f842-3cdbb3d79abc">5.2.3.5.1 Encoding Type Requirements</a></li>
 
-<li class="toc-level-5"><a href="en-#validity-utctime" class="toc-link" data-target="en-validity-utctime">5.2.3.5.2 UTCTime</a></li>
+<li class="toc-level-5"><a href="#en-validity-utctime" class="toc-link" data-target="en-validity-utctime">5.2.3.5.2 UTCTime</a></li>
 
-<li class="toc-level-5"><a href="en-#validity-generalizedtime" class="toc-link" data-target="en-validity-generalizedtime">5.2.3.5.3 GeneralizedTime</a></li>
+<li class="toc-level-5"><a href="#en-validity-generalizedtime" class="toc-link" data-target="en-validity-generalizedtime">5.2.3.5.3 GeneralizedTime</a></li>
 
-<li class="toc-level-4"><a href="en-#_ee144d53-2334-16cc-90c3-ff06d8914cb1" class="toc-link" data-target="en-_ee144d53-2334-16cc-90c3-ff06d8914cb1">5.2.3.6 subject</a></li>
+<li class="toc-level-4"><a href="#en-_ee144d53-2334-16cc-90c3-ff06d8914cb1" class="toc-link" data-target="en-_ee144d53-2334-16cc-90c3-ff06d8914cb1">5.2.3.6 subject</a></li>
 
-<li class="toc-level-4"><a href="en-#subject-public-key-info" class="toc-link" data-target="en-subject-public-key-info">5.2.3.7 Subject Public Key Info</a></li>
+<li class="toc-level-4"><a href="#en-subject-public-key-info" class="toc-link" data-target="en-subject-public-key-info">5.2.3.7 Subject Public Key Info</a></li>
 
-<li class="toc-level-4"><a href="en-#_03f05af2-0407-2706-1224-08995d4fd21a" class="toc-link" data-target="en-_03f05af2-0407-2706-1224-08995d4fd21a">5.2.3.8 IssuerUniqueID</a></li>
+<li class="toc-level-4"><a href="#en-_03f05af2-0407-2706-1224-08995d4fd21a" class="toc-link" data-target="en-_03f05af2-0407-2706-1224-08995d4fd21a">5.2.3.8 IssuerUniqueID</a></li>
 
-<li class="toc-level-4"><a href="en-#_d6d8bcad-9e48-e1aa-01c6-96df26ffd73f" class="toc-link" data-target="en-_d6d8bcad-9e48-e1aa-01c6-96df26ffd73f">5.2.3.9 SubjectUniqueID</a></li>
+<li class="toc-level-4"><a href="#en-_d6d8bcad-9e48-e1aa-01c6-96df26ffd73f" class="toc-link" data-target="en-_d6d8bcad-9e48-e1aa-01c6-96df26ffd73f">5.2.3.9 SubjectUniqueID</a></li>
 
-<li class="toc-level-4"><a href="en-#_2c2fa40d-cde7-cb3f-c264-3f360807ed5f" class="toc-link" data-target="en-_2c2fa40d-cde7-cb3f-c264-3f360807ed5f">5.2.3.10 extensions</a></li>
+<li class="toc-level-4"><a href="#en-_2c2fa40d-cde7-cb3f-c264-3f360807ed5f" class="toc-link" data-target="en-_2c2fa40d-cde7-cb3f-c264-3f360807ed5f">5.2.3.10 extensions</a></li>
 
-<li class="toc-level-3"><a href="en-#cert-extensions" class="toc-link" data-target="en-cert-extensions">5.2.4 Certificate Extension Domain and Data Structure</a></li>
+<li class="toc-level-3"><a href="#en-cert-extensions" class="toc-link" data-target="en-cert-extensions">5.2.4 Certificate Extension Domain and Data Structure</a></li>
 
-<li class="toc-level-4"><a href="en-#_704b4ed7-e7fd-c39a-7fdd-e7489d0e2773" class="toc-link" data-target="en-_704b4ed7-e7fd-c39a-7fdd-e7489d0e2773">5.2.4.1 Certificate Extension</a></li>
+<li class="toc-level-4"><a href="#en-_704b4ed7-e7fd-c39a-7fdd-e7489d0e2773" class="toc-link" data-target="en-_704b4ed7-e7fd-c39a-7fdd-e7489d0e2773">5.2.4.1 Certificate Extension</a></li>
 
-<li class="toc-level-4"><a href="en-#_5115ec56-d05a-b9ac-86c3-bc4c2c8238f2" class="toc-link" data-target="en-_5115ec56-d05a-b9ac-86c3-bc4c2c8238f2">5.2.4.2 Standard Extension</a></li>
+<li class="toc-level-4"><a href="#en-_5115ec56-d05a-b9ac-86c3-bc4c2c8238f2" class="toc-link" data-target="en-_5115ec56-d05a-b9ac-86c3-bc4c2c8238f2">5.2.4.2 Standard Extension</a></li>
 
-<li class="toc-level-5"><a href="en-#_80df29ef-0d19-33de-d5c3-9279e78c056e" class="toc-link" data-target="en-_80df29ef-0d19-33de-d5c3-9279e78c056e">5.2.4.2.1 General</a></li>
+<li class="toc-level-5"><a href="#en-_80df29ef-0d19-33de-d5c3-9279e78c056e" class="toc-link" data-target="en-_80df29ef-0d19-33de-d5c3-9279e78c056e">5.2.4.2.1 General</a></li>
 
-<li class="toc-level-5"><a href="en-#_24f1f208-0e18-2817-5879-752a989f3113" class="toc-link" data-target="en-_24f1f208-0e18-2817-5879-752a989f3113">5.2.4.2.2 authorityKeyIdentifier</a></li>
+<li class="toc-level-5"><a href="#en-_24f1f208-0e18-2817-5879-752a989f3113" class="toc-link" data-target="en-_24f1f208-0e18-2817-5879-752a989f3113">5.2.4.2.2 authorityKeyIdentifier</a></li>
 
-<li class="toc-level-6"><a href="en-#_56c1524b-cad8-df7e-a3eb-4d51aa5092df" class="toc-link" data-target="en-_56c1524b-cad8-df7e-a3eb-4d51aa5092df">5.2.4.2.2.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_56c1524b-cad8-df7e-a3eb-4d51aa5092df" class="toc-link" data-target="en-_56c1524b-cad8-df7e-a3eb-4d51aa5092df">5.2.4.2.2.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_3ea64ed4-c448-c171-53ae-1ad95f15778d" class="toc-link" data-target="en-_3ea64ed4-c448-c171-53ae-1ad95f15778d">5.2.4.2.2.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_3ea64ed4-c448-c171-53ae-1ad95f15778d" class="toc-link" data-target="en-_3ea64ed4-c448-c171-53ae-1ad95f15778d">5.2.4.2.2.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_33a7d069-77d8-a0cf-f888-0ffe4d98a853" class="toc-link" data-target="en-_33a7d069-77d8-a0cf-f888-0ffe4d98a853">5.2.4.2.3 subjectKeyIdentifier</a></li>
+<li class="toc-level-5"><a href="#en-_33a7d069-77d8-a0cf-f888-0ffe4d98a853" class="toc-link" data-target="en-_33a7d069-77d8-a0cf-f888-0ffe4d98a853">5.2.4.2.3 subjectKeyIdentifier</a></li>
 
-<li class="toc-level-6"><a href="en-#_1abbbcf6-a2b4-db2a-138a-9f81bb704e4d" class="toc-link" data-target="en-_1abbbcf6-a2b4-db2a-138a-9f81bb704e4d">5.2.4.2.3.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_1abbbcf6-a2b4-db2a-138a-9f81bb704e4d" class="toc-link" data-target="en-_1abbbcf6-a2b4-db2a-138a-9f81bb704e4d">5.2.4.2.3.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_82c39cd7-c14f-af59-6ffd-56ff59273888" class="toc-link" data-target="en-_82c39cd7-c14f-af59-6ffd-56ff59273888">5.2.4.2.3.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_82c39cd7-c14f-af59-6ffd-56ff59273888" class="toc-link" data-target="en-_82c39cd7-c14f-af59-6ffd-56ff59273888">5.2.4.2.3.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_8395ed52-4478-ee27-8bd7-7dc57e55d1de" class="toc-link" data-target="en-_8395ed52-4478-ee27-8bd7-7dc57e55d1de">5.2.4.2.4 KeyUsage</a></li>
+<li class="toc-level-5"><a href="#en-_8395ed52-4478-ee27-8bd7-7dc57e55d1de" class="toc-link" data-target="en-_8395ed52-4478-ee27-8bd7-7dc57e55d1de">5.2.4.2.4 KeyUsage</a></li>
 
-<li class="toc-level-6"><a href="en-#_95fa9548-b86b-4110-efa7-c3783248ef90" class="toc-link" data-target="en-_95fa9548-b86b-4110-efa7-c3783248ef90">5.2.4.2.4.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_95fa9548-b86b-4110-efa7-c3783248ef90" class="toc-link" data-target="en-_95fa9548-b86b-4110-efa7-c3783248ef90">5.2.4.2.4.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_12943b25-ab10-ff7b-56d5-980e33b518c5" class="toc-link" data-target="en-_12943b25-ab10-ff7b-56d5-980e33b518c5">5.2.4.2.4.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_12943b25-ab10-ff7b-56d5-980e33b518c5" class="toc-link" data-target="en-_12943b25-ab10-ff7b-56d5-980e33b518c5">5.2.4.2.4.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_d4a36a12-9a38-8501-ca83-01e7a2923edb" class="toc-link" data-target="en-_d4a36a12-9a38-8501-ca83-01e7a2923edb">5.2.4.2.5 extKeyUsage</a></li>
+<li class="toc-level-5"><a href="#en-_d4a36a12-9a38-8501-ca83-01e7a2923edb" class="toc-link" data-target="en-_d4a36a12-9a38-8501-ca83-01e7a2923edb">5.2.4.2.5 extKeyUsage</a></li>
 
-<li class="toc-level-6"><a href="en-#_28dd9d61-d98b-48fd-9826-96034f4e289c" class="toc-link" data-target="en-_28dd9d61-d98b-48fd-9826-96034f4e289c">5.2.4.2.5.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_28dd9d61-d98b-48fd-9826-96034f4e289c" class="toc-link" data-target="en-_28dd9d61-d98b-48fd-9826-96034f4e289c">5.2.4.2.5.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_eb221637-52f6-1a63-5fee-26c648a4ffe8" class="toc-link" data-target="en-_eb221637-52f6-1a63-5fee-26c648a4ffe8">5.2.4.2.5.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_eb221637-52f6-1a63-5fee-26c648a4ffe8" class="toc-link" data-target="en-_eb221637-52f6-1a63-5fee-26c648a4ffe8">5.2.4.2.5.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_4f30b3c0-ed3a-c876-08be-dc3b954520c3" class="toc-link" data-target="en-_4f30b3c0-ed3a-c876-08be-dc3b954520c3">5.2.4.2.6 privateKeyUsagePeriod</a></li>
+<li class="toc-level-5"><a href="#en-_4f30b3c0-ed3a-c876-08be-dc3b954520c3" class="toc-link" data-target="en-_4f30b3c0-ed3a-c876-08be-dc3b954520c3">5.2.4.2.6 privateKeyUsagePeriod</a></li>
 
-<li class="toc-level-6"><a href="en-#_31b64dc5-7734-bc8b-f313-2079d8db3b1f" class="toc-link" data-target="en-_31b64dc5-7734-bc8b-f313-2079d8db3b1f">5.2.4.2.6.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_31b64dc5-7734-bc8b-f313-2079d8db3b1f" class="toc-link" data-target="en-_31b64dc5-7734-bc8b-f313-2079d8db3b1f">5.2.4.2.6.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_7561ea50-311b-27eb-ad32-f02b917965f4" class="toc-link" data-target="en-_7561ea50-311b-27eb-ad32-f02b917965f4">5.2.4.2.6.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_7561ea50-311b-27eb-ad32-f02b917965f4" class="toc-link" data-target="en-_7561ea50-311b-27eb-ad32-f02b917965f4">5.2.4.2.6.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_f8ec5ab9-8aee-5435-6427-3bb89e11d414" class="toc-link" data-target="en-_f8ec5ab9-8aee-5435-6427-3bb89e11d414">5.2.4.2.7 certificatePolicies</a></li>
+<li class="toc-level-5"><a href="#en-_f8ec5ab9-8aee-5435-6427-3bb89e11d414" class="toc-link" data-target="en-_f8ec5ab9-8aee-5435-6427-3bb89e11d414">5.2.4.2.7 certificatePolicies</a></li>
 
-<li class="toc-level-6"><a href="en-#_9130508b-f2fe-4044-9ea8-92f204a68c27" class="toc-link" data-target="en-_9130508b-f2fe-4044-9ea8-92f204a68c27">5.2.4.2.7.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_9130508b-f2fe-4044-9ea8-92f204a68c27" class="toc-link" data-target="en-_9130508b-f2fe-4044-9ea8-92f204a68c27">5.2.4.2.7.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_9ab07239-87a8-a932-8741-1d4f47681673" class="toc-link" data-target="en-_9ab07239-87a8-a932-8741-1d4f47681673">5.2.4.2.7.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_9ab07239-87a8-a932-8741-1d4f47681673" class="toc-link" data-target="en-_9ab07239-87a8-a932-8741-1d4f47681673">5.2.4.2.7.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_1fa0ea0e-5b05-37ed-47e3-fb3454d36303" class="toc-link" data-target="en-_1fa0ea0e-5b05-37ed-47e3-fb3454d36303">5.2.4.2.8 policyMappings</a></li>
+<li class="toc-level-5"><a href="#en-_1fa0ea0e-5b05-37ed-47e3-fb3454d36303" class="toc-link" data-target="en-_1fa0ea0e-5b05-37ed-47e3-fb3454d36303">5.2.4.2.8 policyMappings</a></li>
 
-<li class="toc-level-6"><a href="en-#_87a2a94b-f738-6910-9417-c691cfc813f8" class="toc-link" data-target="en-_87a2a94b-f738-6910-9417-c691cfc813f8">5.2.4.2.8.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_87a2a94b-f738-6910-9417-c691cfc813f8" class="toc-link" data-target="en-_87a2a94b-f738-6910-9417-c691cfc813f8">5.2.4.2.8.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_4c4dc9cf-9a92-5b9f-4ecf-da10d09c792d" class="toc-link" data-target="en-_4c4dc9cf-9a92-5b9f-4ecf-da10d09c792d">5.2.4.2.8.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_4c4dc9cf-9a92-5b9f-4ecf-da10d09c792d" class="toc-link" data-target="en-_4c4dc9cf-9a92-5b9f-4ecf-da10d09c792d">5.2.4.2.8.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_79667644-57af-aa80-a280-5630d6774ae1" class="toc-link" data-target="en-_79667644-57af-aa80-a280-5630d6774ae1">5.2.4.2.9 subjectAltName</a></li>
+<li class="toc-level-5"><a href="#en-_79667644-57af-aa80-a280-5630d6774ae1" class="toc-link" data-target="en-_79667644-57af-aa80-a280-5630d6774ae1">5.2.4.2.9 subjectAltName</a></li>
 
-<li class="toc-level-6"><a href="en-#_231c9e38-a8ac-a08a-1cbc-821b25cefbbe" class="toc-link" data-target="en-_231c9e38-a8ac-a08a-1cbc-821b25cefbbe">5.2.4.2.9.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_231c9e38-a8ac-a08a-1cbc-821b25cefbbe" class="toc-link" data-target="en-_231c9e38-a8ac-a08a-1cbc-821b25cefbbe">5.2.4.2.9.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_d85a75d1-f30e-bb6c-7a37-878ea99d0003" class="toc-link" data-target="en-_d85a75d1-f30e-bb6c-7a37-878ea99d0003">5.2.4.2.9.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_d85a75d1-f30e-bb6c-7a37-878ea99d0003" class="toc-link" data-target="en-_d85a75d1-f30e-bb6c-7a37-878ea99d0003">5.2.4.2.9.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_ee0c8670-905c-601a-65e9-5ea4eca9b360" class="toc-link" data-target="en-_ee0c8670-905c-601a-65e9-5ea4eca9b360">5.2.4.2.10 issuerAltName</a></li>
+<li class="toc-level-5"><a href="#en-_ee0c8670-905c-601a-65e9-5ea4eca9b360" class="toc-link" data-target="en-_ee0c8670-905c-601a-65e9-5ea4eca9b360">5.2.4.2.10 issuerAltName</a></li>
 
-<li class="toc-level-6"><a href="en-#_93412204-bfa9-dea0-fe71-dc2e0fdb48de" class="toc-link" data-target="en-_93412204-bfa9-dea0-fe71-dc2e0fdb48de">5.2.4.2.10.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_93412204-bfa9-dea0-fe71-dc2e0fdb48de" class="toc-link" data-target="en-_93412204-bfa9-dea0-fe71-dc2e0fdb48de">5.2.4.2.10.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_127b216c-93a7-8377-a295-f95d3f41b14d" class="toc-link" data-target="en-_127b216c-93a7-8377-a295-f95d3f41b14d">5.2.4.2.10.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_127b216c-93a7-8377-a295-f95d3f41b14d" class="toc-link" data-target="en-_127b216c-93a7-8377-a295-f95d3f41b14d">5.2.4.2.10.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_7edf5c60-0992-71cd-de22-9897d45c9e53" class="toc-link" data-target="en-_7edf5c60-0992-71cd-de22-9897d45c9e53">5.2.4.2.11 subjectDirectoryAttributes</a></li>
+<li class="toc-level-5"><a href="#en-_7edf5c60-0992-71cd-de22-9897d45c9e53" class="toc-link" data-target="en-_7edf5c60-0992-71cd-de22-9897d45c9e53">5.2.4.2.11 subjectDirectoryAttributes</a></li>
 
-<li class="toc-level-6"><a href="en-#_cc61ab79-a34b-2d18-beb2-405f75433bbb" class="toc-link" data-target="en-_cc61ab79-a34b-2d18-beb2-405f75433bbb">5.2.4.2.11.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_cc61ab79-a34b-2d18-beb2-405f75433bbb" class="toc-link" data-target="en-_cc61ab79-a34b-2d18-beb2-405f75433bbb">5.2.4.2.11.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_81c868e1-45fb-7434-4241-617ea1eea646" class="toc-link" data-target="en-_81c868e1-45fb-7434-4241-617ea1eea646">5.2.4.2.11.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_81c868e1-45fb-7434-4241-617ea1eea646" class="toc-link" data-target="en-_81c868e1-45fb-7434-4241-617ea1eea646">5.2.4.2.11.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_6f057a39-764e-9cf0-7ff9-5b45512f753e" class="toc-link" data-target="en-_6f057a39-764e-9cf0-7ff9-5b45512f753e">5.2.4.2.12 basicConstraints</a></li>
+<li class="toc-level-5"><a href="#en-_6f057a39-764e-9cf0-7ff9-5b45512f753e" class="toc-link" data-target="en-_6f057a39-764e-9cf0-7ff9-5b45512f753e">5.2.4.2.12 basicConstraints</a></li>
 
-<li class="toc-level-6"><a href="en-#_8863f4dc-d6eb-e4dd-3792-3dd155ee4786" class="toc-link" data-target="en-_8863f4dc-d6eb-e4dd-3792-3dd155ee4786">5.2.4.2.12.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_8863f4dc-d6eb-e4dd-3792-3dd155ee4786" class="toc-link" data-target="en-_8863f4dc-d6eb-e4dd-3792-3dd155ee4786">5.2.4.2.12.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_3c06c713-fdc9-1b94-e812-f353e4112177" class="toc-link" data-target="en-_3c06c713-fdc9-1b94-e812-f353e4112177">5.2.4.2.12.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_3c06c713-fdc9-1b94-e812-f353e4112177" class="toc-link" data-target="en-_3c06c713-fdc9-1b94-e812-f353e4112177">5.2.4.2.12.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_f7eacca1-bae2-ed14-8c7c-0873dbfa77bf" class="toc-link" data-target="en-_f7eacca1-bae2-ed14-8c7c-0873dbfa77bf">5.2.4.2.13 nameConstraints</a></li>
+<li class="toc-level-5"><a href="#en-_f7eacca1-bae2-ed14-8c7c-0873dbfa77bf" class="toc-link" data-target="en-_f7eacca1-bae2-ed14-8c7c-0873dbfa77bf">5.2.4.2.13 nameConstraints</a></li>
 
-<li class="toc-level-6"><a href="en-#_27c816c7-d85a-a6bf-0b07-d8dd185e5c7c" class="toc-link" data-target="en-_27c816c7-d85a-a6bf-0b07-d8dd185e5c7c">5.2.4.2.13.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_27c816c7-d85a-a6bf-0b07-d8dd185e5c7c" class="toc-link" data-target="en-_27c816c7-d85a-a6bf-0b07-d8dd185e5c7c">5.2.4.2.13.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_6df314cd-10f2-db4d-eff7-40e12966039f" class="toc-link" data-target="en-_6df314cd-10f2-db4d-eff7-40e12966039f">5.2.4.2.13.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_6df314cd-10f2-db4d-eff7-40e12966039f" class="toc-link" data-target="en-_6df314cd-10f2-db4d-eff7-40e12966039f">5.2.4.2.13.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_f0002d98-9347-4123-8ae5-19af2aa7ea46" class="toc-link" data-target="en-_f0002d98-9347-4123-8ae5-19af2aa7ea46">5.2.4.2.14 policyConstraints</a></li>
+<li class="toc-level-5"><a href="#en-_f0002d98-9347-4123-8ae5-19af2aa7ea46" class="toc-link" data-target="en-_f0002d98-9347-4123-8ae5-19af2aa7ea46">5.2.4.2.14 policyConstraints</a></li>
 
-<li class="toc-level-6"><a href="en-#_ebddb50f-e07b-c308-95f7-d4bb2f4da378" class="toc-link" data-target="en-_ebddb50f-e07b-c308-95f7-d4bb2f4da378">5.2.4.2.14.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_ebddb50f-e07b-c308-95f7-d4bb2f4da378" class="toc-link" data-target="en-_ebddb50f-e07b-c308-95f7-d4bb2f4da378">5.2.4.2.14.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_37eb87b2-bb55-fdb6-f3d7-1b2dc459a969" class="toc-link" data-target="en-_37eb87b2-bb55-fdb6-f3d7-1b2dc459a969">5.2.4.2.14.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_37eb87b2-bb55-fdb6-f3d7-1b2dc459a969" class="toc-link" data-target="en-_37eb87b2-bb55-fdb6-f3d7-1b2dc459a969">5.2.4.2.14.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#crl-dist-points" class="toc-link" data-target="en-crl-dist-points">5.2.4.2.15 CRLDistributionPoints</a></li>
+<li class="toc-level-5"><a href="#en-crl-dist-points" class="toc-link" data-target="en-crl-dist-points">5.2.4.2.15 CRLDistributionPoints</a></li>
 
-<li class="toc-level-6"><a href="en-#_fca233b9-5c63-aed3-529b-cc541f04f34e" class="toc-link" data-target="en-_fca233b9-5c63-aed3-529b-cc541f04f34e">5.2.4.2.15.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_fca233b9-5c63-aed3-529b-cc541f04f34e" class="toc-link" data-target="en-_fca233b9-5c63-aed3-529b-cc541f04f34e">5.2.4.2.15.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_71f3e606-c486-f9e1-6f76-d9ac344358ba" class="toc-link" data-target="en-_71f3e606-c486-f9e1-6f76-d9ac344358ba">5.2.4.2.15.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_71f3e606-c486-f9e1-6f76-d9ac344358ba" class="toc-link" data-target="en-_71f3e606-c486-f9e1-6f76-d9ac344358ba">5.2.4.2.15.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_518e1b6b-3bbb-2b38-5c6e-acd2cf71df49" class="toc-link" data-target="en-_518e1b6b-3bbb-2b38-5c6e-acd2cf71df49">5.2.4.2.16 inhibitAnyPolicy</a></li>
+<li class="toc-level-5"><a href="#en-_518e1b6b-3bbb-2b38-5c6e-acd2cf71df49" class="toc-link" data-target="en-_518e1b6b-3bbb-2b38-5c6e-acd2cf71df49">5.2.4.2.16 inhibitAnyPolicy</a></li>
 
-<li class="toc-level-6"><a href="en-#_1da025bf-ab98-990b-a1d7-83490d386364" class="toc-link" data-target="en-_1da025bf-ab98-990b-a1d7-83490d386364">5.2.4.2.16.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_1da025bf-ab98-990b-a1d7-83490d386364" class="toc-link" data-target="en-_1da025bf-ab98-990b-a1d7-83490d386364">5.2.4.2.16.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_c44ac864-a1ee-bcc9-5a7c-10e9dbb852f6" class="toc-link" data-target="en-_c44ac864-a1ee-bcc9-5a7c-10e9dbb852f6">5.2.4.2.16.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_c44ac864-a1ee-bcc9-5a7c-10e9dbb852f6" class="toc-link" data-target="en-_c44ac864-a1ee-bcc9-5a7c-10e9dbb852f6">5.2.4.2.16.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_1fc0f876-689e-f2ee-91e6-52163d21a86d" class="toc-link" data-target="en-_1fc0f876-689e-f2ee-91e6-52163d21a86d">5.2.4.2.17 最新证书撤销列表freshestCRL</a></li>
+<li class="toc-level-5"><a href="#en-_1fc0f876-689e-f2ee-91e6-52163d21a86d" class="toc-link" data-target="en-_1fc0f876-689e-f2ee-91e6-52163d21a86d">5.2.4.2.17 最新证书撤销列表freshestCRL</a></li>
 
-<li class="toc-level-6"><a href="en-#_b58444b6-f8bf-8989-fd98-4130650c7a69" class="toc-link" data-target="en-_b58444b6-f8bf-8989-fd98-4130650c7a69">5.2.4.2.17.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_b58444b6-f8bf-8989-fd98-4130650c7a69" class="toc-link" data-target="en-_b58444b6-f8bf-8989-fd98-4130650c7a69">5.2.4.2.17.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_37cbb46b-2884-b11a-6475-55f77276dcc5" class="toc-link" data-target="en-_37cbb46b-2884-b11a-6475-55f77276dcc5">5.2.4.2.17.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_37cbb46b-2884-b11a-6475-55f77276dcc5" class="toc-link" data-target="en-_37cbb46b-2884-b11a-6475-55f77276dcc5">5.2.4.2.17.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_0ea9e93f-e4e8-669a-e4d5-041b43a41127" class="toc-link" data-target="en-_0ea9e93f-e4e8-669a-e4d5-041b43a41127">5.2.4.2.18 IdentifyCode</a></li>
+<li class="toc-level-5"><a href="#en-_0ea9e93f-e4e8-669a-e4d5-041b43a41127" class="toc-link" data-target="en-_0ea9e93f-e4e8-669a-e4d5-041b43a41127">5.2.4.2.18 IdentifyCode</a></li>
 
-<li class="toc-level-6"><a href="en-#_00ad5acb-1709-c91b-ff6d-5c257003ba66" class="toc-link" data-target="en-_00ad5acb-1709-c91b-ff6d-5c257003ba66">5.2.4.2.18.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_00ad5acb-1709-c91b-ff6d-5c257003ba66" class="toc-link" data-target="en-_00ad5acb-1709-c91b-ff6d-5c257003ba66">5.2.4.2.18.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_a8cd07bd-2fb7-3a2d-da3c-d394817b4bb3" class="toc-link" data-target="en-_a8cd07bd-2fb7-3a2d-da3c-d394817b4bb3">5.2.4.2.18.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_a8cd07bd-2fb7-3a2d-da3c-d394817b4bb3" class="toc-link" data-target="en-_a8cd07bd-2fb7-3a2d-da3c-d394817b4bb3">5.2.4.2.18.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_25fed5dd-2de2-8150-0357-ebb89257aeb4" class="toc-link" data-target="en-_25fed5dd-2de2-8150-0357-ebb89257aeb4">5.2.4.2.19 InsuranceNumber</a></li>
+<li class="toc-level-5"><a href="#en-_25fed5dd-2de2-8150-0357-ebb89257aeb4" class="toc-link" data-target="en-_25fed5dd-2de2-8150-0357-ebb89257aeb4">5.2.4.2.19 InsuranceNumber</a></li>
 
-<li class="toc-level-6"><a href="en-#_4837beae-0c68-734f-f0bd-97c69f67cd64" class="toc-link" data-target="en-_4837beae-0c68-734f-f0bd-97c69f67cd64">5.2.4.2.19.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_4837beae-0c68-734f-f0bd-97c69f67cd64" class="toc-link" data-target="en-_4837beae-0c68-734f-f0bd-97c69f67cd64">5.2.4.2.19.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_3fdd2d52-17d4-70e6-fad8-4d2ef72a4bb9" class="toc-link" data-target="en-_3fdd2d52-17d4-70e6-fad8-4d2ef72a4bb9">5.2.4.2.19.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_3fdd2d52-17d4-70e6-fad8-4d2ef72a4bb9" class="toc-link" data-target="en-_3fdd2d52-17d4-70e6-fad8-4d2ef72a4bb9">5.2.4.2.19.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_56215c42-c21a-5cb3-4997-62f491cafca6" class="toc-link" data-target="en-_56215c42-c21a-5cb3-4997-62f491cafca6">5.2.4.2.20 ICRegistrationNumber</a></li>
+<li class="toc-level-5"><a href="#en-_56215c42-c21a-5cb3-4997-62f491cafca6" class="toc-link" data-target="en-_56215c42-c21a-5cb3-4997-62f491cafca6">5.2.4.2.20 ICRegistrationNumber</a></li>
 
-<li class="toc-level-6"><a href="en-#_3a963c15-4210-0432-5ab8-a69d3768e7e8" class="toc-link" data-target="en-_3a963c15-4210-0432-5ab8-a69d3768e7e8">5.2.4.2.20.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_3a963c15-4210-0432-5ab8-a69d3768e7e8" class="toc-link" data-target="en-_3a963c15-4210-0432-5ab8-a69d3768e7e8">5.2.4.2.20.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_1a0a8357-24ad-d16e-851f-a13fc6b02116" class="toc-link" data-target="en-_1a0a8357-24ad-d16e-851f-a13fc6b02116">5.2.4.2.20.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_1a0a8357-24ad-d16e-851f-a13fc6b02116" class="toc-link" data-target="en-_1a0a8357-24ad-d16e-851f-a13fc6b02116">5.2.4.2.20.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_d2c217a8-ea0f-3807-8538-e01c61e0955a" class="toc-link" data-target="en-_d2c217a8-ea0f-3807-8538-e01c61e0955a">5.2.4.2.21 OrganizationCode</a></li>
+<li class="toc-level-5"><a href="#en-_d2c217a8-ea0f-3807-8538-e01c61e0955a" class="toc-link" data-target="en-_d2c217a8-ea0f-3807-8538-e01c61e0955a">5.2.4.2.21 OrganizationCode</a></li>
 
-<li class="toc-level-6"><a href="en-#_517c62c2-6cb6-5b48-e869-7c2114e46404" class="toc-link" data-target="en-_517c62c2-6cb6-5b48-e869-7c2114e46404">5.2.4.2.21.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_517c62c2-6cb6-5b48-e869-7c2114e46404" class="toc-link" data-target="en-_517c62c2-6cb6-5b48-e869-7c2114e46404">5.2.4.2.21.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_38acc88e-a494-4956-977b-accb37524759" class="toc-link" data-target="en-_38acc88e-a494-4956-977b-accb37524759">5.2.4.2.21.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_38acc88e-a494-4956-977b-accb37524759" class="toc-link" data-target="en-_38acc88e-a494-4956-977b-accb37524759">5.2.4.2.21.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_6d1aec81-50a2-720a-9977-6439696b2c62" class="toc-link" data-target="en-_6d1aec81-50a2-720a-9977-6439696b2c62">5.2.4.2.22 TaxationNumber</a></li>
+<li class="toc-level-5"><a href="#en-_6d1aec81-50a2-720a-9977-6439696b2c62" class="toc-link" data-target="en-_6d1aec81-50a2-720a-9977-6439696b2c62">5.2.4.2.22 TaxationNumber</a></li>
 
-<li class="toc-level-6"><a href="en-#_f6c72b9c-f90a-7897-a3fa-f1be898df2bb" class="toc-link" data-target="en-_f6c72b9c-f90a-7897-a3fa-f1be898df2bb">5.2.4.2.22.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_f6c72b9c-f90a-7897-a3fa-f1be898df2bb" class="toc-link" data-target="en-_f6c72b9c-f90a-7897-a3fa-f1be898df2bb">5.2.4.2.22.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_09159109-7c69-1916-08f9-a8db8d97c23b" class="toc-link" data-target="en-_09159109-7c69-1916-08f9-a8db8d97c23b">5.2.4.2.22.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_09159109-7c69-1916-08f9-a8db8d97c23b" class="toc-link" data-target="en-_09159109-7c69-1916-08f9-a8db8d97c23b">5.2.4.2.22.2 Specification</a></li>
 
-<li class="toc-level-4"><a href="en-#_53313a7d-b50a-26e1-6050-56513f42dd15" class="toc-link" data-target="en-_53313a7d-b50a-26e1-6050-56513f42dd15">5.2.4.3 PrivatelnternetExtensions id-pkix</a></li>
+<li class="toc-level-4"><a href="#en-_53313a7d-b50a-26e1-6050-56513f42dd15" class="toc-link" data-target="en-_53313a7d-b50a-26e1-6050-56513f42dd15">5.2.4.3 PrivatelnternetExtensions id-pkix</a></li>
 
-<li class="toc-level-5"><a href="en-#_2d31caa8-fea3-9dc8-82fb-6ba23172bd12" class="toc-link" data-target="en-_2d31caa8-fea3-9dc8-82fb-6ba23172bd12">5.2.4.3.1 General</a></li>
+<li class="toc-level-5"><a href="#en-_2d31caa8-fea3-9dc8-82fb-6ba23172bd12" class="toc-link" data-target="en-_2d31caa8-fea3-9dc8-82fb-6ba23172bd12">5.2.4.3.1 General</a></li>
 
-<li class="toc-level-5"><a href="en-#_dea27f8a-d0bc-d7e0-0f93-2a5f94997c0c" class="toc-link" data-target="en-_dea27f8a-d0bc-d7e0-0f93-2a5f94997c0c">5.2.4.3.2 authorityInfoAccess</a></li>
+<li class="toc-level-5"><a href="#en-_dea27f8a-d0bc-d7e0-0f93-2a5f94997c0c" class="toc-link" data-target="en-_dea27f8a-d0bc-d7e0-0f93-2a5f94997c0c">5.2.4.3.2 authorityInfoAccess</a></li>
 
-<li class="toc-level-6"><a href="en-#_db96a7c0-abe2-994c-0102-2749f707b2d8" class="toc-link" data-target="en-_db96a7c0-abe2-994c-0102-2749f707b2d8">5.2.4.3.2.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_db96a7c0-abe2-994c-0102-2749f707b2d8" class="toc-link" data-target="en-_db96a7c0-abe2-994c-0102-2749f707b2d8">5.2.4.3.2.1 Definition</a></li>
 
-<li class="toc-level-6"><a href="en-#_083eccd5-b29a-72d1-1190-5ad490ca79df" class="toc-link" data-target="en-_083eccd5-b29a-72d1-1190-5ad490ca79df">5.2.4.3.2.2 Specification</a></li>
+<li class="toc-level-6"><a href="#en-_083eccd5-b29a-72d1-1190-5ad490ca79df" class="toc-link" data-target="en-_083eccd5-b29a-72d1-1190-5ad490ca79df">5.2.4.3.2.2 Specification</a></li>
 
-<li class="toc-level-5"><a href="en-#_2206f85f-1d82-374c-8f10-180c98e448e4" class="toc-link" data-target="en-_2206f85f-1d82-374c-8f10-180c98e448e4">5.2.4.3.3 SubjectInformationAccess</a></li>
+<li class="toc-level-5"><a href="#en-_2206f85f-1d82-374c-8f10-180c98e448e4" class="toc-link" data-target="en-_2206f85f-1d82-374c-8f10-180c98e448e4">5.2.4.3.3 SubjectInformationAccess</a></li>
 
-<li class="toc-level-6"><a href="en-#_ce75d125-c371-7dec-7864-de4c6878070e" class="toc-link" data-target="en-_ce75d125-c371-7dec-7864-de4c6878070e">5.2.4.3.3.1 Definition</a></li>
+<li class="toc-level-6"><a href="#en-_ce75d125-c371-7dec-7864-de4c6878070e" class="toc-link" data-target="en-_ce75d125-c371-7dec-7864-de4c6878070e">5.2.4.3.3.1 Definition</a></li>
 
-<li class="toc-level-2"><a href="en-#_5de92052-d614-3e96-8847-0865465b5ce0" class="toc-link" data-target="en-_5de92052-d614-3e96-8847-0865465b5ce0">5.3 CRL Format</a></li>
+<li class="toc-level-2"><a href="#en-_5de92052-d614-3e96-8847-0865465b5ce0" class="toc-link" data-target="en-_5de92052-d614-3e96-8847-0865465b5ce0">5.3 CRL Format</a></li>
 
-<li class="toc-level-3"><a href="en-#_7d2e89d2-a11a-9a81-9ee0-590b10c6175b" class="toc-link" data-target="en-_7d2e89d2-a11a-9a81-9ee0-590b10c6175b">5.3.1 General</a></li>
+<li class="toc-level-3"><a href="#en-_7d2e89d2-a11a-9a81-9ee0-590b10c6175b" class="toc-link" data-target="en-_7d2e89d2-a11a-9a81-9ee0-590b10c6175b">5.3.1 General</a></li>
 
-<li class="toc-level-2"><a href="en-#_8586423d-1c87-3cbd-5a7c-e9bccaac1f44" class="toc-link" data-target="en-_8586423d-1c87-3cbd-5a7c-e9bccaac1f44">5.4 CRL Data Structure</a></li>
+<li class="toc-level-2"><a href="#en-_8586423d-1c87-3cbd-5a7c-e9bccaac1f44" class="toc-link" data-target="en-_8586423d-1c87-3cbd-5a7c-e9bccaac1f44">5.4 CRL Data Structure</a></li>
 
-<li class="toc-level-3"><a href="en-#_0a2b17cb-3fcd-9b74-1b8b-008358317a36" class="toc-link" data-target="en-_0a2b17cb-3fcd-9b74-1b8b-008358317a36">5.4.1 TBSCertList and Data Structure</a></li>
+<li class="toc-level-3"><a href="#en-_0a2b17cb-3fcd-9b74-1b8b-008358317a36" class="toc-link" data-target="en-_0a2b17cb-3fcd-9b74-1b8b-008358317a36">5.4.1 TBSCertList and Data Structure</a></li>
 
-<li class="toc-level-4"><a href="en-#_4f2ecc65-8f91-791f-19f3-b0283ebe9c29" class="toc-link" data-target="en-_4f2ecc65-8f91-791f-19f3-b0283ebe9c29">5.4.1.1 version</a></li>
+<li class="toc-level-4"><a href="#en-_4f2ecc65-8f91-791f-19f3-b0283ebe9c29" class="toc-link" data-target="en-_4f2ecc65-8f91-791f-19f3-b0283ebe9c29">5.4.1.1 version</a></li>
 
-<li class="toc-level-4"><a href="en-#_b104f561-c5ae-e2d5-5d67-50967c65b12e" class="toc-link" data-target="en-_b104f561-c5ae-e2d5-5d67-50967c65b12e">5.4.1.2 signature</a></li>
+<li class="toc-level-4"><a href="#en-_b104f561-c5ae-e2d5-5d67-50967c65b12e" class="toc-link" data-target="en-_b104f561-c5ae-e2d5-5d67-50967c65b12e">5.4.1.2 signature</a></li>
 
-<li class="toc-level-4"><a href="en-#_c6cd3a3d-00ed-fb24-b144-b07bca08e32c" class="toc-link" data-target="en-_c6cd3a3d-00ed-fb24-b144-b07bca08e32c">5.4.1.3 issuer</a></li>
+<li class="toc-level-4"><a href="#en-_c6cd3a3d-00ed-fb24-b144-b07bca08e32c" class="toc-link" data-target="en-_c6cd3a3d-00ed-fb24-b144-b07bca08e32c">5.4.1.3 issuer</a></li>
 
-<li class="toc-level-4"><a href="en-#_089030fc-451a-6385-6cda-67c7d3f5045a" class="toc-link" data-target="en-_089030fc-451a-6385-6cda-67c7d3f5045a">5.4.1.4 thisUpdate</a></li>
+<li class="toc-level-4"><a href="#en-_089030fc-451a-6385-6cda-67c7d3f5045a" class="toc-link" data-target="en-_089030fc-451a-6385-6cda-67c7d3f5045a">5.4.1.4 thisUpdate</a></li>
 
-<li class="toc-level-4"><a href="en-#_803c7398-5ab6-17e0-2b6b-8674fa6fdc76" class="toc-link" data-target="en-_803c7398-5ab6-17e0-2b6b-8674fa6fdc76">5.4.1.5 nextUpdate</a></li>
+<li class="toc-level-4"><a href="#en-_803c7398-5ab6-17e0-2b6b-8674fa6fdc76" class="toc-link" data-target="en-_803c7398-5ab6-17e0-2b6b-8674fa6fdc76">5.4.1.5 nextUpdate</a></li>
 
-<li class="toc-level-4"><a href="en-#_0dfc305b-68f3-1d4c-741f-aab95276213b" class="toc-link" data-target="en-_0dfc305b-68f3-1d4c-741f-aab95276213b">5.4.1.6 Revoked Certificates</a></li>
+<li class="toc-level-4"><a href="#en-_0dfc305b-68f3-1d4c-741f-aab95276213b" class="toc-link" data-target="en-_0dfc305b-68f3-1d4c-741f-aab95276213b">5.4.1.6 Revoked Certificates</a></li>
 
-<li class="toc-level-4"><a href="en-#_10a7484b-955f-fa07-dfe7-937a1e911ead" class="toc-link" data-target="en-_10a7484b-955f-fa07-dfe7-937a1e911ead">5.4.1.7 crlExtensions</a></li>
+<li class="toc-level-4"><a href="#en-_10a7484b-955f-fa07-dfe7-937a1e911ead" class="toc-link" data-target="en-_10a7484b-955f-fa07-dfe7-937a1e911ead">5.4.1.7 crlExtensions</a></li>
 
-<li class="toc-level-2"><a href="en-#crl-extensions" class="toc-link" data-target="en-crl-extensions">5.5 CRL扩展项及其数据结构</a></li>
+<li class="toc-level-2"><a href="#en-crl-extensions" class="toc-link" data-target="en-crl-extensions">5.5 CRL扩展项及其数据结构</a></li>
 
-<li class="toc-level-3"><a href="en-#_e71dfe4e-4c5e-4c0a-03b6-7c7c7440bcd1" class="toc-link" data-target="en-_e71dfe4e-4c5e-4c0a-03b6-7c7c7440bcd1">5.5.1 authorityKeyIdentifier</a></li>
+<li class="toc-level-3"><a href="#en-_e71dfe4e-4c5e-4c0a-03b6-7c7c7440bcd1" class="toc-link" data-target="en-_e71dfe4e-4c5e-4c0a-03b6-7c7c7440bcd1">5.5.1 authorityKeyIdentifier</a></li>
 
-<li class="toc-level-3"><a href="en-#_007504c8-f03b-7154-2adc-dd2e716426d0" class="toc-link" data-target="en-_007504c8-f03b-7154-2adc-dd2e716426d0">5.5.2 issuerAltName</a></li>
+<li class="toc-level-3"><a href="#en-_007504c8-f03b-7154-2adc-dd2e716426d0" class="toc-link" data-target="en-_007504c8-f03b-7154-2adc-dd2e716426d0">5.5.2 issuerAltName</a></li>
 
-<li class="toc-level-3"><a href="en-#_d110cf5c-aa17-5e68-6048-12b0c4ae679f" class="toc-link" data-target="en-_d110cf5c-aa17-5e68-6048-12b0c4ae679f">5.5.3 crlNumber</a></li>
+<li class="toc-level-3"><a href="#en-_d110cf5c-aa17-5e68-6048-12b0c4ae679f" class="toc-link" data-target="en-_d110cf5c-aa17-5e68-6048-12b0c4ae679f">5.5.3 crlNumber</a></li>
 
-<li class="toc-level-3"><a href="en-#_0197f8c0-3026-3690-e379-bba7a7167b39" class="toc-link" data-target="en-_0197f8c0-3026-3690-e379-bba7a7167b39">5.5.4 Delta CRL Indicator</a></li>
+<li class="toc-level-3"><a href="#en-_0197f8c0-3026-3690-e379-bba7a7167b39" class="toc-link" data-target="en-_0197f8c0-3026-3690-e379-bba7a7167b39">5.5.4 Delta CRL Indicator</a></li>
 
-<li class="toc-level-3"><a href="en-#_2fa014e9-6fb3-c0be-e02a-6742c9e515d8" class="toc-link" data-target="en-_2fa014e9-6fb3-c0be-e02a-6742c9e515d8">5.5.5 Issuing Distribution Point</a></li>
+<li class="toc-level-3"><a href="#en-_2fa014e9-6fb3-c0be-e02a-6742c9e515d8" class="toc-link" data-target="en-_2fa014e9-6fb3-c0be-e02a-6742c9e515d8">5.5.5 Issuing Distribution Point</a></li>
 
-<li class="toc-level-3"><a href="en-#_e9cf0063-1871-aed9-c2c4-b905157057c7" class="toc-link" data-target="en-_e9cf0063-1871-aed9-c2c4-b905157057c7">5.5.6 Freshest CRL</a></li>
+<li class="toc-level-3"><a href="#en-_e9cf0063-1871-aed9-c2c4-b905157057c7" class="toc-link" data-target="en-_e9cf0063-1871-aed9-c2c4-b905157057c7">5.5.6 Freshest CRL</a></li>
 
-<li class="toc-level-3"><a href="en-#crl-entry" class="toc-link" data-target="en-crl-entry">5.5.7 CRL Entry</a></li>
+<li class="toc-level-3"><a href="#en-crl-entry" class="toc-link" data-target="en-crl-entry">5.5.7 CRL Entry</a></li>
 
-<li class="toc-level-4"><a href="en-#_287d629e-9905-9a2d-5d16-22968c01ee77" class="toc-link" data-target="en-_287d629e-9905-9a2d-5d16-22968c01ee77">5.5.7.1 Reason Code</a></li>
+<li class="toc-level-4"><a href="#en-_287d629e-9905-9a2d-5d16-22968c01ee77" class="toc-link" data-target="en-_287d629e-9905-9a2d-5d16-22968c01ee77">5.5.7.1 Reason Code</a></li>
 
-<li class="toc-level-4"><a href="en-#_e8a0f1d6-b4de-ca18-6019-e82900ec752e" class="toc-link" data-target="en-_e8a0f1d6-b4de-ca18-6019-e82900ec752e">5.5.7.2 Invalidity Date</a></li>
+<li class="toc-level-4"><a href="#en-_e8a0f1d6-b4de-ca18-6019-e82900ec752e" class="toc-link" data-target="en-_e8a0f1d6-b4de-ca18-6019-e82900ec752e">5.5.7.2 Invalidity Date</a></li>
 
-<li class="toc-level-4"><a href="en-#_f377b6c8-b34f-d0e9-736e-dae5247414f6" class="toc-link" data-target="en-_f377b6c8-b34f-d0e9-736e-dae5247414f6">5.5.7.3 Certificate Issuer</a></li>
+<li class="toc-level-4"><a href="#en-_f377b6c8-b34f-d0e9-736e-dae5247414f6" class="toc-link" data-target="en-_f377b6c8-b34f-d0e9-736e-dae5247414f6">5.5.7.3 Certificate Issuer</a></li>
 
-<li class="toc-level-1"><a href="en-#_0786c190-be6f-efae-5d8d-7c4884ffb6a4" class="toc-link" data-target="en-_0786c190-be6f-efae-5d8d-7c4884ffb6a4">Annex A (normative) Certificate Structure</a></li>
+<li class="toc-level-1"><a href="#en-_0786c190-be6f-efae-5d8d-7c4884ffb6a4" class="toc-link" data-target="en-_0786c190-be6f-efae-5d8d-7c4884ffb6a4">Annex A (normative) Certificate Structure</a></li>
 
-<li class="toc-level-2"><a href="en-#_8874bf90-90b5-1def-ab9c-bbf79b8c3b0e" class="toc-link" data-target="en-_8874bf90-90b5-1def-ab9c-bbf79b8c3b0e">A.1 Certificate Composition (See  Table A.1)</a></li>
+<li class="toc-level-2"><a href="#en-_8874bf90-90b5-1def-ab9c-bbf79b8c3b0e" class="toc-link" data-target="en-_8874bf90-90b5-1def-ab9c-bbf79b8c3b0e">A.1 Certificate Composition (See  Table A.1)</a></li>
 
-<li class="toc-level-2"><a href="en-#_53604b32-7b5a-1f07-229b-9f8a80e95ddc" class="toc-link" data-target="en-_53604b32-7b5a-1f07-229b-9f8a80e95ddc">A.2 TBSCertificate  (See  Table A.2)</a></li>
+<li class="toc-level-2"><a href="#en-_53604b32-7b5a-1f07-229b-9f8a80e95ddc" class="toc-link" data-target="en-_53604b32-7b5a-1f07-229b-9f8a80e95ddc">A.2 TBSCertificate  (See  Table A.2)</a></li>
 
-<li class="toc-level-2"><a href="en-#appendix-a3" class="toc-link" data-target="en-appendix-a3">A.3 Standard Extension Field (See  Table A.3)</a></li>
+<li class="toc-level-2"><a href="#en-appendix-a3" class="toc-link" data-target="en-appendix-a3">A.3 Standard Extension Field (See  Table A.3)</a></li>
 
-<li class="toc-level-1"><a href="en-#_0f7a7289-1f6f-01a4-05e1-6069dcecfdec" class="toc-link" data-target="en-_0f7a7289-1f6f-01a4-05e1-6069dcecfdec">Annex B (normative) Certificate Structure Examples</a></li>
+<li class="toc-level-1"><a href="#en-_0f7a7289-1f6f-01a4-05e1-6069dcecfdec" class="toc-link" data-target="en-_0f7a7289-1f6f-01a4-05e1-6069dcecfdec">Annex B (normative) Certificate Structure Examples</a></li>
 
-<li class="toc-level-2"><a href="en-#_987944b8-7d9d-b574-6881-5294bdfe7f30" class="toc-link" data-target="en-_987944b8-7d9d-b574-6881-5294bdfe7f30">B.1 User Certificate Structure Example (See  Table B.1）</a></li>
+<li class="toc-level-2"><a href="#en-_987944b8-7d9d-b574-6881-5294bdfe7f30" class="toc-link" data-target="en-_987944b8-7d9d-b574-6881-5294bdfe7f30">B.1 User Certificate Structure Example (See  Table B.1）</a></li>
 
-<li class="toc-level-2"><a href="en-#_453ac2d7-4464-2ae3-4d65-0deae2cebd66" class="toc-link" data-target="en-_453ac2d7-4464-2ae3-4d65-0deae2cebd66">B.2 Server Certificate Structure Example (See  Table B.2）</a></li>
+<li class="toc-level-2"><a href="#en-_453ac2d7-4464-2ae3-4d65-0deae2cebd66" class="toc-link" data-target="en-_453ac2d7-4464-2ae3-4d65-0deae2cebd66">B.2 Server Certificate Structure Example (See  Table B.2）</a></li>
 
-<li class="toc-level-1"><a href="en-#_1134b46c-3cbc-4fa1-442f-826dfc64fd36" class="toc-link" data-target="en-_1134b46c-3cbc-4fa1-442f-826dfc64fd36">Annex C (normative) Certificate Content Tables</a></li>
+<li class="toc-level-1"><a href="#en-_1134b46c-3cbc-4fa1-442f-826dfc64fd36" class="toc-link" data-target="en-_1134b46c-3cbc-4fa1-442f-826dfc64fd36">Annex C (normative) Certificate Content Tables</a></li>
 
-<li class="toc-level-2"><a href="en-#_3293cefc-7c6f-08e4-d5fe-8dd2d04d6dc1" class="toc-link" data-target="en-_3293cefc-7c6f-08e4-d5fe-8dd2d04d6dc1">C.1 Self-Signed CA Certificate Content Table (See  Table C.1）</a></li>
+<li class="toc-level-2"><a href="#en-_3293cefc-7c6f-08e4-d5fe-8dd2d04d6dc1" class="toc-link" data-target="en-_3293cefc-7c6f-08e4-d5fe-8dd2d04d6dc1">C.1 Self-Signed CA Certificate Content Table (See  Table C.1）</a></li>
 
-<li class="toc-level-2"><a href="en-#_faee009e-0263-315d-0337-4ef075c3ed4f" class="toc-link" data-target="en-_faee009e-0263-315d-0337-4ef075c3ed4f">C.2 Subordinate CA Certificate Content Table  (See  Table C.2)</a></li>
+<li class="toc-level-2"><a href="#en-_faee009e-0263-315d-0337-4ef075c3ed4f" class="toc-link" data-target="en-_faee009e-0263-315d-0337-4ef075c3ed4f">C.2 Subordinate CA Certificate Content Table  (See  Table C.2)</a></li>
 
-<li class="toc-level-2"><a href="en-#_82ed133b-e9b5-94cd-864c-73ce5fbb209f" class="toc-link" data-target="en-_82ed133b-e9b5-94cd-864c-73ce5fbb209f">C.3 End-Entity Signature Certificate Content Table  (See  Table C.3)</a></li>
+<li class="toc-level-2"><a href="#en-_82ed133b-e9b5-94cd-864c-73ce5fbb209f" class="toc-link" data-target="en-_82ed133b-e9b5-94cd-864c-73ce5fbb209f">C.3 End-Entity Signature Certificate Content Table  (See  Table C.3)</a></li>
 
-<li class="toc-level-2"><a href="en-#_4ba61533-cd45-0c3d-5a59-4fb1b55be2de" class="toc-link" data-target="en-_4ba61533-cd45-0c3d-5a59-4fb1b55be2de">C.4 End-Entity Signature Certificate Content Table (See  Table C.4)</a></li>
+<li class="toc-level-2"><a href="#en-_4ba61533-cd45-0c3d-5a59-4fb1b55be2de" class="toc-link" data-target="en-_4ba61533-cd45-0c3d-5a59-4fb1b55be2de">C.4 End-Entity Signature Certificate Content Table (See  Table C.4)</a></li>
 
-<li class="toc-level-2"><a href="en-#_e57663d8-b9db-7738-4a87-69673461c703" class="toc-link" data-target="en-_e57663d8-b9db-7738-4a87-69673461c703">C.5 Certificate Revocation List Content Table (See  Table C.5)</a></li>
+<li class="toc-level-2"><a href="#en-_e57663d8-b9db-7738-4a87-69673461c703" class="toc-link" data-target="en-_e57663d8-b9db-7738-4a87-69673461c703">C.5 Certificate Revocation List Content Table (See  Table C.5)</a></li>
 
-<li class="toc-level-1"><a href="en-#_4b215485-ec4d-a021-82b7-cd07c7bca724" class="toc-link" data-target="en-_4b215485-ec4d-a021-82b7-cd07c7bca724">Annex D (informative) Digital Certificate Encoding Examples</a></li>
+<li class="toc-level-1"><a href="#en-_4b215485-ec4d-a021-82b7-cd07c7bca724" class="toc-link" data-target="en-_4b215485-ec4d-a021-82b7-cd07c7bca724">Annex D (informative) Digital Certificate Encoding Examples</a></li>
 
-<li class="toc-level-2"><a href="en-#_b54b7e87-1a35-443f-4ca7-7937f3cd15d8" class="toc-link" data-target="en-_b54b7e87-1a35-443f-4ca7-7937f3cd15d8">D.1 RSA Digital Certificate Encoding</a></li>
+<li class="toc-level-2"><a href="#en-_b54b7e87-1a35-443f-4ca7-7937f3cd15d8" class="toc-link" data-target="en-_b54b7e87-1a35-443f-4ca7-7937f3cd15d8">D.1 RSA Digital Certificate Encoding</a></li>
 
-<li class="toc-level-2"><a href="en-#_14af23b2-e15e-d8fb-0d0b-d5b5b65cca4c" class="toc-link" data-target="en-_14af23b2-e15e-d8fb-0d0b-d5b5b65cca4c">D.2 SM2 Digital Certificate Encoding</a></li>
+<li class="toc-level-2"><a href="#en-_14af23b2-e15e-d8fb-0d0b-d5b5b65cca4c" class="toc-link" data-target="en-_14af23b2-e15e-d8fb-0d0b-d5b5b65cca4c">D.2 SM2 Digital Certificate Encoding</a></li>
 
-<li class="toc-level-1"><a href="en-#_c9a61214-1aba-536d-8901-2b704b278169" class="toc-link" data-target="en-_c9a61214-1aba-536d-8901-2b704b278169">Bibliography</a></li>
+<li class="toc-level-1"><a href="#en-_c9a61214-1aba-536d-8901-2b704b278169" class="toc-link" data-target="en-_c9a61214-1aba-536d-8901-2b704b278169">Bibliography</a></li>
 
 
 
@@ -3048,7 +3052,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -21463,7 +21466,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });

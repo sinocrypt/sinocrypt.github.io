@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-zh">
@@ -2337,7 +2341,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0003.3—2012</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0003.3—2012</div>
   
   <span class="header-doc-title" id="header-doc-title">SM2 Public Key Cryptographic Algorithms Based on Elliptic...</span>
   <div class="header-actions">
@@ -2483,45 +2487,45 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="en-#_ad691539-5f4a-6165-9d6e-7e1b9baf0805" class="toc-link" data-target="en-_ad691539-5f4a-6165-9d6e-7e1b9baf0805">Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_ad691539-5f4a-6165-9d6e-7e1b9baf0805" class="toc-link" data-target="en-_ad691539-5f4a-6165-9d6e-7e1b9baf0805">Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_b7724470-ae2a-f159-24cb-76ae2d187116" class="toc-link" data-target="en-_b7724470-ae2a-f159-24cb-76ae2d187116">1 Contents</a></li>
+<li class="toc-level-1"><a href="#en-_b7724470-ae2a-f159-24cb-76ae2d187116" class="toc-link" data-target="en-_b7724470-ae2a-f159-24cb-76ae2d187116">1 Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_3ae9d422-fe90-01a9-6764-51c2a1a0da2b" class="toc-link" data-target="en-_3ae9d422-fe90-01a9-6764-51c2a1a0da2b">2 Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_3ae9d422-fe90-01a9-6764-51c2a1a0da2b" class="toc-link" data-target="en-_3ae9d422-fe90-01a9-6764-51c2a1a0da2b">2 Foreword</a></li>
 
-<li class="toc-level-2"><a href="en-#_26592f1f-baa4-8918-a377-3b75d76352c7" class="toc-link" data-target="en-_26592f1f-baa4-8918-a377-3b75d76352c7">2.1 key confirmation from A to B</a></li>
+<li class="toc-level-2"><a href="#en-_26592f1f-baa4-8918-a377-3b75d76352c7" class="toc-link" data-target="en-_26592f1f-baa4-8918-a377-3b75d76352c7">2.1 key confirmation from A to B</a></li>
 
-<li class="toc-level-2"><a href="en-#_a3acfdbe-c046-9d24-355b-c0a434aeb866" class="toc-link" data-target="en-_a3acfdbe-c046-9d24-355b-c0a434aeb866">2.2 key derivation function</a></li>
+<li class="toc-level-2"><a href="#en-_a3acfdbe-c046-9d24-355b-c0a434aeb866" class="toc-link" data-target="en-_a3acfdbe-c046-9d24-355b-c0a434aeb866">2.2 key derivation function</a></li>
 
-<li class="toc-level-2"><a href="en-#_a3586feb-d982-3744-17ef-4cf5593d999b" class="toc-link" data-target="en-_a3586feb-d982-3744-17ef-4cf5593d999b">2.3 initiator</a></li>
+<li class="toc-level-2"><a href="#en-_a3586feb-d982-3744-17ef-4cf5593d999b" class="toc-link" data-target="en-_a3586feb-d982-3744-17ef-4cf5593d999b">2.3 initiator</a></li>
 
-<li class="toc-level-2"><a href="en-#_c2f501ad-b145-f6f5-361c-38c055e2a55d" class="toc-link" data-target="en-_c2f501ad-b145-f6f5-361c-38c055e2a55d">2.4 responder</a></li>
+<li class="toc-level-2"><a href="#en-_c2f501ad-b145-f6f5-361c-38c055e2a55d" class="toc-link" data-target="en-_c2f501ad-b145-f6f5-361c-38c055e2a55d">2.4 responder</a></li>
 
-<li class="toc-level-2"><a href="en-#_a0b5eaf8-a050-82ba-34b4-c4e871c9fae3" class="toc-link" data-target="en-_a0b5eaf8-a050-82ba-34b4-c4e871c9fae3">2.5 distinguishable identifier</a></li>
+<li class="toc-level-2"><a href="#en-_a0b5eaf8-a050-82ba-34b4-c4e871c9fae3" class="toc-link" data-target="en-_a0b5eaf8-a050-82ba-34b4-c4e871c9fae3">2.5 distinguishable identifier</a></li>
 
-<li class="toc-level-2"><a href="en-#_aaf52f77-7c65-9f44-6883-7361ca472656" class="toc-link" data-target="en-_aaf52f77-7c65-9f44-6883-7361ca472656">2.6 General</a></li>
+<li class="toc-level-2"><a href="#en-_aaf52f77-7c65-9f44-6883-7361ca472656" class="toc-link" data-target="en-_aaf52f77-7c65-9f44-6883-7361ca472656">2.6 General</a></li>
 
-<li class="toc-level-2"><a href="en-#_3a8e0cd9-57b6-b2cf-742c-52c0173f277b" class="toc-link" data-target="en-_3a8e0cd9-57b6-b2cf-742c-52c0173f277b">2.7 System parameters of elliptic curves</a></li>
+<li class="toc-level-2"><a href="#en-_3a8e0cd9-57b6-b2cf-742c-52c0173f277b" class="toc-link" data-target="en-_3a8e0cd9-57b6-b2cf-742c-52c0173f277b">2.7 System parameters of elliptic curves</a></li>
 
-<li class="toc-level-2"><a href="en-#_5517ca33-82b3-202a-101b-088b91f3f072" class="toc-link" data-target="en-_5517ca33-82b3-202a-101b-088b91f3f072">2.8 User key pair</a></li>
+<li class="toc-level-2"><a href="#en-_5517ca33-82b3-202a-101b-088b91f3f072" class="toc-link" data-target="en-_5517ca33-82b3-202a-101b-088b91f3f072">2.8 User key pair</a></li>
 
-<li class="toc-level-2"><a href="en-#_71822aa6-d3eb-52a1-e95b-b2bc66c003a9" class="toc-link" data-target="en-_71822aa6-d3eb-52a1-e95b-b2bc66c003a9">2.9 Auxiliary functions</a></li>
+<li class="toc-level-2"><a href="#en-_71822aa6-d3eb-52a1-e95b-b2bc66c003a9" class="toc-link" data-target="en-_71822aa6-d3eb-52a1-e95b-b2bc66c003a9">2.9 Auxiliary functions</a></li>
 
-<li class="toc-level-3"><a href="en-#_bafb9ad1-32ba-f53b-6b9b-d68ba287e98f" class="toc-link" data-target="en-_bafb9ad1-32ba-f53b-6b9b-d68ba287e98f">2.9.1 Overview</a></li>
+<li class="toc-level-3"><a href="#en-_bafb9ad1-32ba-f53b-6b9b-d68ba287e98f" class="toc-link" data-target="en-_bafb9ad1-32ba-f53b-6b9b-d68ba287e98f">2.9.1 Overview</a></li>
 
-<li class="toc-level-3"><a href="en-#_6d65a1d9-cb00-c04f-aa51-1a60ce470de8" class="toc-link" data-target="en-_6d65a1d9-cb00-c04f-aa51-1a60ce470de8">2.9.2 Cryptographic hash functions</a></li>
+<li class="toc-level-3"><a href="#en-_6d65a1d9-cb00-c04f-aa51-1a60ce470de8" class="toc-link" data-target="en-_6d65a1d9-cb00-c04f-aa51-1a60ce470de8">2.9.2 Cryptographic hash functions</a></li>
 
-<li class="toc-level-3"><a href="en-#_54e9967f-81c4-fe1e-b128-ae458245546a" class="toc-link" data-target="en-_54e9967f-81c4-fe1e-b128-ae458245546a">2.9.3 Key derivation function</a></li>
+<li class="toc-level-3"><a href="#en-_54e9967f-81c4-fe1e-b128-ae458245546a" class="toc-link" data-target="en-_54e9967f-81c4-fe1e-b128-ae458245546a">2.9.3 Key derivation function</a></li>
 
-<li class="toc-level-3"><a href="en-#_d85a288d-9cba-e512-2240-56962d679914" class="toc-link" data-target="en-_d85a288d-9cba-e512-2240-56962d679914">2.9.4 Random number generators</a></li>
+<li class="toc-level-3"><a href="#en-_d85a288d-9cba-e512-2240-56962d679914" class="toc-link" data-target="en-_d85a288d-9cba-e512-2240-56962d679914">2.9.4 Random number generators</a></li>
 
-<li class="toc-level-2"><a href="en-#_b6cb8efe-b12e-80c8-d51e-e3e067b87566" class="toc-link" data-target="en-_b6cb8efe-b12e-80c8-d51e-e3e067b87566">2.10 Other information of user</a></li>
+<li class="toc-level-2"><a href="#en-_b6cb8efe-b12e-80c8-d51e-e3e067b87566" class="toc-link" data-target="en-_b6cb8efe-b12e-80c8-d51e-e3e067b87566">2.10 Other information of user</a></li>
 
-<li class="toc-level-2"><a href="en-#_21fd5360-dec9-fe01-e488-64b3c2dfd76f" class="toc-link" data-target="en-_21fd5360-dec9-fe01-e488-64b3c2dfd76f">2.11 Key exchange protocol</a></li>
+<li class="toc-level-2"><a href="#en-_21fd5360-dec9-fe01-e488-64b3c2dfd76f" class="toc-link" data-target="en-_21fd5360-dec9-fe01-e488-64b3c2dfd76f">2.11 Key exchange protocol</a></li>
 
-<li class="toc-level-2"><a href="en-#_4a91eecb-6a3f-a502-e6fa-e539b35eb833" class="toc-link" data-target="en-_4a91eecb-6a3f-a502-e6fa-e539b35eb833">2.12 Process of key exchange protocol</a></li>
+<li class="toc-level-2"><a href="#en-_4a91eecb-6a3f-a502-e6fa-e539b35eb833" class="toc-link" data-target="en-_4a91eecb-6a3f-a502-e6fa-e539b35eb833">2.12 Process of key exchange protocol</a></li>
 
 
 
@@ -2540,7 +2544,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -4658,7 +4661,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });

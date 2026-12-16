@@ -2277,10 +2277,11 @@ h1.gb-cover-title::after {
 .sc-seg button:hover { color: var(--color-text); background: var(--color-border); }
 .sc-seg button[aria-pressed="true"] { background: var(--color-text); color: var(--color-bg); }
 .sc-seg button:focus-visible { outline: 2px solid var(--color-text); outline-offset: 2px; }
-.sc-keys { display: inline-flex; gap: .22rem; }
-.sc-keys kbd { font-family: var(--font-mono, monospace); font-size: .62rem; line-height: 1;
-  padding: .2rem .32rem; border: 1px solid var(--color-border); border-radius: 5px;
-  color: var(--color-text-muted); background: var(--color-bg-light); }
+.toc-link.sc-toc-active { background: rgba(156, 96, 193, 0.12); border-left-color: var(--mn-accent);
+  color: var(--mn-primary); font-weight: 500; }
+[data-theme="dark"] .toc-link.sc-toc-active { background: #1c2858; border-left-color: #6882d4; color: #d0d8f8; }
+[data-theme="sepia"] .toc-link.sc-toc-active { background: #e0d4b0; border-left-color: #a67c20; color: #6b4423; }
+[data-theme="oled"] .toc-link.sc-toc-active { background: #0a0a0a; border-left-color: #9C60C1; color: #f0f0f0; }
 .sc-colheads { display: none; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding-top: .45rem; margin-top: .1rem;
   border-top: 1px solid var(--color-border); }
@@ -2292,6 +2293,7 @@ body.sc-view-both .sc-colheads { display: grid; }
   vertical-align: middle; opacity: .7; }
 body.sc-view-both .doc-content { max-width: min(96vw, 1500px); }
 .sc-pair { position: relative; }
+.sc-pair[id], .sc-lang [id] { scroll-margin-top: calc(var(--header-height, 52px) + 96px); }
 body.sc-view-both .sc-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: var(--sc-gap); padding: 1.15rem 0 1.35rem; }
 body.sc-view-both .sc-pair + .sc-pair { border-top: 1px solid var(--color-border); }
@@ -2314,13 +2316,15 @@ body.sc-view-en .toc-nav .sc-toc-zh { display: none !important; }
 body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 @media (max-width: 1023px) {
   .sc-seg button[data-view="both"] { display: none; }
-  .sc-keys { display: none; }
   body.sc-view-both .sc-pair { display: block; padding: 0 0 .9rem; border-top: 0; }
   body.sc-view-both .sc-pair::before { display: none; }
   body.sc-view-both .sc-colheads { display: none; }
   body.sc-view-both .sc-lang-en { display: none !important; }
 }
 @media print { .sc-bar { display: none !important; } }
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
 <body lang="zh" class="sc-view-zh">
@@ -2337,7 +2341,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
     
   </div>
   
-  <div class="header-doc-id">中华人民共和国国家标准 GM/T 0001.1—2012</div>
+  <div class="header-doc-id">中华人民共和国密码行业标准 GM/T 0001.1—2012</div>
   
   <span class="header-doc-title" id="header-doc-title">ZUC Stream Cipher Algorithm</span>
   <div class="header-actions">
@@ -2535,65 +2539,65 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="en-#_59109a3c-b4eb-bf25-60dd-3892a6931ab7" class="toc-link" data-target="en-_59109a3c-b4eb-bf25-60dd-3892a6931ab7">Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_59109a3c-b4eb-bf25-60dd-3892a6931ab7" class="toc-link" data-target="en-_59109a3c-b4eb-bf25-60dd-3892a6931ab7">Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
+<li class="toc-level-1"><a href="#en-_13d7055e-30fc-845a-c60e-8972faf092d9" class="toc-link" data-target="en-_13d7055e-30fc-845a-c60e-8972faf092d9">Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_5777ff54-6779-ac9a-3a74-a247111b8484" class="toc-link" data-target="en-_5777ff54-6779-ac9a-3a74-a247111b8484">1 Scope</a></li>
+<li class="toc-level-1"><a href="#en-_5777ff54-6779-ac9a-3a74-a247111b8484" class="toc-link" data-target="en-_5777ff54-6779-ac9a-3a74-a247111b8484">1 Scope</a></li>
 
-<li class="toc-level-1"><a href="en-#_0afb8282-0a64-8ef2-03cf-fea1bcf2922c" class="toc-link" data-target="en-_0afb8282-0a64-8ef2-03cf-fea1bcf2922c">2 Normative references</a></li>
+<li class="toc-level-1"><a href="#en-_0afb8282-0a64-8ef2-03cf-fea1bcf2922c" class="toc-link" data-target="en-_0afb8282-0a64-8ef2-03cf-fea1bcf2922c">2 Normative references</a></li>
 
-<li class="toc-level-1"><a href="en-#_8323bdfe-83bb-2a6f-e1a0-e51242baeb8b" class="toc-link" data-target="en-_8323bdfe-83bb-2a6f-e1a0-e51242baeb8b">3 Contents</a></li>
+<li class="toc-level-1"><a href="#en-_8323bdfe-83bb-2a6f-e1a0-e51242baeb8b" class="toc-link" data-target="en-_8323bdfe-83bb-2a6f-e1a0-e51242baeb8b">3 Contents</a></li>
 
-<li class="toc-level-1"><a href="en-#_1f3a1f1c-5785-2cbe-8b04-891762435eae" class="toc-link" data-target="en-_1f3a1f1c-5785-2cbe-8b04-891762435eae">4 Foreword</a></li>
+<li class="toc-level-1"><a href="#en-_1f3a1f1c-5785-2cbe-8b04-891762435eae" class="toc-link" data-target="en-_1f3a1f1c-5785-2cbe-8b04-891762435eae">4 Foreword</a></li>
 
-<li class="toc-level-1"><a href="en-#_bb86d06f-c53e-e35f-3389-32d05f65c273" class="toc-link" data-target="en-_bb86d06f-c53e-e35f-3389-32d05f65c273">5 Introduction</a></li>
+<li class="toc-level-1"><a href="#en-_bb86d06f-c53e-e35f-3389-32d05f65c273" class="toc-link" data-target="en-_bb86d06f-c53e-e35f-3389-32d05f65c273">5 Introduction</a></li>
 
-<li class="toc-level-1"><a href="en-#_fb149b38-95b2-578d-3518-8ef9e45d53fd" class="toc-link" data-target="en-_fb149b38-95b2-578d-3518-8ef9e45d53fd">6 Terms and definitions</a></li>
+<li class="toc-level-1"><a href="#en-_fb149b38-95b2-578d-3518-8ef9e45d53fd" class="toc-link" data-target="en-_fb149b38-95b2-578d-3518-8ef9e45d53fd">6 Terms and definitions</a></li>
 
-<li class="toc-level-1"><a href="en-#_dc2d8b63-17ff-88f0-7016-88bdd36b59e4" class="toc-link" data-target="en-_dc2d8b63-17ff-88f0-7016-88bdd36b59e4">7 Symbols and Abbreviations</a></li>
+<li class="toc-level-1"><a href="#en-_dc2d8b63-17ff-88f0-7016-88bdd36b59e4" class="toc-link" data-target="en-_dc2d8b63-17ff-88f0-7016-88bdd36b59e4">7 Symbols and Abbreviations</a></li>
 
-<li class="toc-level-2"><a href="en-#_9825f682-b0bf-ddf8-db7e-332f11016c70" class="toc-link" data-target="en-_9825f682-b0bf-ddf8-db7e-332f11016c70">7.1 Operators</a></li>
+<li class="toc-level-2"><a href="#en-_9825f682-b0bf-ddf8-db7e-332f11016c70" class="toc-link" data-target="en-_9825f682-b0bf-ddf8-db7e-332f11016c70">7.1 Operators</a></li>
 
-<li class="toc-level-2"><a href="en-#_6f139b65-08d3-3760-eadd-4d92faeafcc7" class="toc-link" data-target="en-_6f139b65-08d3-3760-eadd-4d92faeafcc7">7.2 Symbols</a></li>
+<li class="toc-level-2"><a href="#en-_6f139b65-08d3-3760-eadd-4d92faeafcc7" class="toc-link" data-target="en-_6f139b65-08d3-3760-eadd-4d92faeafcc7">7.2 Symbols</a></li>
 
-<li class="toc-level-2"><a href="en-#_7a4e7432-6eb0-fe2c-3300-58b737b22c9d" class="toc-link" data-target="en-_7a4e7432-6eb0-fe2c-3300-58b737b22c9d">7.3 Abbreviations</a></li>
+<li class="toc-level-2"><a href="#en-_7a4e7432-6eb0-fe2c-3300-58b737b22c9d" class="toc-link" data-target="en-_7a4e7432-6eb0-fe2c-3300-58b737b22c9d">7.3 Abbreviations</a></li>
 
-<li class="toc-level-1"><a href="en-#_92b9a336-b562-ad66-9ca8-9a3e0c800f86" class="toc-link" data-target="en-_92b9a336-b562-ad66-9ca8-9a3e0c800f86">8 Algorithm Flow</a></li>
+<li class="toc-level-1"><a href="#en-_92b9a336-b562-ad66-9ca8-9a3e0c800f86" class="toc-link" data-target="en-_92b9a336-b562-ad66-9ca8-9a3e0c800f86">8 Algorithm Flow</a></li>
 
-<li class="toc-level-2"><a href="en-#_6f60cde4-e679-eb43-6e17-198ae8f1a5c5" class="toc-link" data-target="en-_6f60cde4-e679-eb43-6e17-198ae8f1a5c5">8.1 Algorithm Structure</a></li>
+<li class="toc-level-2"><a href="#en-_6f60cde4-e679-eb43-6e17-198ae8f1a5c5" class="toc-link" data-target="en-_6f60cde4-e679-eb43-6e17-198ae8f1a5c5">8.1 Algorithm Structure</a></li>
 
-<li class="toc-level-2"><a href="en-#_bbd08f16-7ca6-ad39-3d82-fec5aaea8cb5" class="toc-link" data-target="en-_bbd08f16-7ca6-ad39-3d82-fec5aaea8cb5">8.2 Linear Feedback Shift Register (LFSR)</a></li>
+<li class="toc-level-2"><a href="#en-_bbd08f16-7ca6-ad39-3d82-fec5aaea8cb5" class="toc-link" data-target="en-_bbd08f16-7ca6-ad39-3d82-fec5aaea8cb5">8.2 Linear Feedback Shift Register (LFSR)</a></li>
 
-<li class="toc-level-3"><a href="en-#_9a4ec0d1-f0d8-4311-99d9-54184194d650" class="toc-link" data-target="en-_9a4ec0d1-f0d8-4311-99d9-54184194d650">8.2.1 Overview</a></li>
+<li class="toc-level-3"><a href="#en-_9a4ec0d1-f0d8-4311-99d9-54184194d650" class="toc-link" data-target="en-_9a4ec0d1-f0d8-4311-99d9-54184194d650">8.2.1 Overview</a></li>
 
-<li class="toc-level-3"><a href="en-#_4102a2bc-25c0-e4ed-f015-d98751df822b" class="toc-link" data-target="en-_4102a2bc-25c0-e4ed-f015-d98751df822b">8.2.2 Initialization Mode</a></li>
+<li class="toc-level-3"><a href="#en-_4102a2bc-25c0-e4ed-f015-d98751df822b" class="toc-link" data-target="en-_4102a2bc-25c0-e4ed-f015-d98751df822b">8.2.2 Initialization Mode</a></li>
 
-<li class="toc-level-3"><a href="en-#_674c5144-9e5d-b4ca-525f-2373575e82ee" class="toc-link" data-target="en-_674c5144-9e5d-b4ca-525f-2373575e82ee">8.2.3 Working Mode</a></li>
+<li class="toc-level-3"><a href="#en-_674c5144-9e5d-b4ca-525f-2373575e82ee" class="toc-link" data-target="en-_674c5144-9e5d-b4ca-525f-2373575e82ee">8.2.3 Working Mode</a></li>
 
-<li class="toc-level-2"><a href="en-#_7c0baeef-9f09-bf5a-1c32-53c3fc407a57" class="toc-link" data-target="en-_7c0baeef-9f09-bf5a-1c32-53c3fc407a57">8.3 Bit Reorganization (BR)</a></li>
+<li class="toc-level-2"><a href="#en-_7c0baeef-9f09-bf5a-1c32-53c3fc407a57" class="toc-link" data-target="en-_7c0baeef-9f09-bf5a-1c32-53c3fc407a57">8.3 Bit Reorganization (BR)</a></li>
 
-<li class="toc-level-2"><a href="en-#_691ff983-7c39-cab2-d9bf-db51ef1a08bb" class="toc-link" data-target="en-_691ff983-7c39-cab2-d9bf-db51ef1a08bb">8.4 Nonlinear Function F</a></li>
+<li class="toc-level-2"><a href="#en-_691ff983-7c39-cab2-d9bf-db51ef1a08bb" class="toc-link" data-target="en-_691ff983-7c39-cab2-d9bf-db51ef1a08bb">8.4 Nonlinear Function F</a></li>
 
-<li class="toc-level-2"><a href="en-#_f813806a-0005-127c-297c-674824835b71" class="toc-link" data-target="en-_f813806a-0005-127c-297c-674824835b71">8.5 Key Loading</a></li>
+<li class="toc-level-2"><a href="#en-_f813806a-0005-127c-297c-674824835b71" class="toc-link" data-target="en-_f813806a-0005-127c-297c-674824835b71">8.5 Key Loading</a></li>
 
-<li class="toc-level-2"><a href="en-#_b9286c85-ace9-32c8-70f8-e0a2320391bf" class="toc-link" data-target="en-_b9286c85-ace9-32c8-70f8-e0a2320391bf">8.6 Algorithm Operation</a></li>
+<li class="toc-level-2"><a href="#en-_b9286c85-ace9-32c8-70f8-e0a2320391bf" class="toc-link" data-target="en-_b9286c85-ace9-32c8-70f8-e0a2320391bf">8.6 Algorithm Operation</a></li>
 
-<li class="toc-level-3"><a href="en-#_37e75e61-be84-aa67-c7e6-7c92f0bdd938" class="toc-link" data-target="en-_37e75e61-be84-aa67-c7e6-7c92f0bdd938">8.6.1 General</a></li>
+<li class="toc-level-3"><a href="#en-_37e75e61-be84-aa67-c7e6-7c92f0bdd938" class="toc-link" data-target="en-_37e75e61-be84-aa67-c7e6-7c92f0bdd938">8.6.1 General</a></li>
 
-<li class="toc-level-3"><a href="en-#_896d25ca-204c-853a-b57f-33d6a790fb86" class="toc-link" data-target="en-_896d25ca-204c-853a-b57f-33d6a790fb86">8.6.2 Initialization Steps</a></li>
+<li class="toc-level-3"><a href="#en-_896d25ca-204c-853a-b57f-33d6a790fb86" class="toc-link" data-target="en-_896d25ca-204c-853a-b57f-33d6a790fb86">8.6.2 Initialization Steps</a></li>
 
-<li class="toc-level-3"><a href="en-#_0a5f8dde-7d69-eb61-acbd-60cf2937eafd" class="toc-link" data-target="en-_0a5f8dde-7d69-eb61-acbd-60cf2937eafd">8.6.3 Working Steps</a></li>
+<li class="toc-level-3"><a href="#en-_0a5f8dde-7d69-eb61-acbd-60cf2937eafd" class="toc-link" data-target="en-_0a5f8dde-7d69-eb61-acbd-60cf2937eafd">8.6.3 Working Steps</a></li>
 
-<li class="toc-level-1"><a href="en-#_2b500a1a-db2a-ab13-2c0c-0bd86b204273" class="toc-link" data-target="en-_2b500a1a-db2a-ab13-2c0c-0bd86b204273">9 7fc4d7ff</a></li>
+<li class="toc-level-1"><a href="#en-_2b500a1a-db2a-ab13-2c0c-0bd86b204273" class="toc-link" data-target="en-_2b500a1a-db2a-ab13-2c0c-0bd86b204273">9 7fc4d7ff</a></li>
 
-<li class="toc-level-1"><a href="en-#_3b963c1c-cad0-9df6-9deb-dd227279484e" class="toc-link" data-target="en-_3b963c1c-cad0-9df6-9deb-dd227279484e">10 ff8f9aff</a></li>
+<li class="toc-level-1"><a href="#en-_3b963c1c-cad0-9df6-9deb-dd227279484e" class="toc-link" data-target="en-_3b963c1c-cad0-9df6-9deb-dd227279484e">10 ff8f9aff</a></li>
 
-<li class="toc-level-1"><a href="en-#_bd812249-bac8-906c-229c-07a65c52ea14" class="toc-link" data-target="en-_bd812249-bac8-906c-229c-07a65c52ea14">11 edc9acff</a></li>
+<li class="toc-level-1"><a href="#en-_bd812249-bac8-906c-229c-07a65c52ea14" class="toc-link" data-target="en-_bd812249-bac8-906c-229c-07a65c52ea14">11 edc9acff</a></li>
 
-<li class="toc-level-1"><a href="en-#_f9a8d03b-7d31-2520-9620-299bc2d4c3bf" class="toc-link" data-target="en-_f9a8d03b-7d31-2520-9620-299bc2d4c3bf">12 bc5b9a1a</a></li>
+<li class="toc-level-1"><a href="#en-_f9a8d03b-7d31-2520-9620-299bc2d4c3bf" class="toc-link" data-target="en-_f9a8d03b-7d31-2520-9620-299bc2d4c3bf">12 bc5b9a1a</a></li>
 
-<li class="toc-level-1"><a href="en-#_418e9e1a-8283-e7a7-725c-863574d5671a" class="toc-link" data-target="en-_418e9e1a-8283-e7a7-725c-863574d5671a">13 1879dddc</a></li>
+<li class="toc-level-1"><a href="#en-_418e9e1a-8283-e7a7-725c-863574d5671a" class="toc-link" data-target="en-_418e9e1a-8283-e7a7-725c-863574d5671a">13 1879dddc</a></li>
 
 
 
@@ -2612,7 +2616,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
-    <span class="sc-keys" aria-hidden="true"><kbd>1</kbd><kbd>2</kbd></span>
   </div>
   <div class="sc-colheads" aria-hidden="true">
 <span>中文 · Chinese</span><span>English</span>
@@ -6109,7 +6112,30 @@ try {
     }
     root.setAttribute('lang', view === 'en' ? 'en' : origLang);
     try { localStorage.setItem(KEY, view); } catch (e) {}
+    activeToc();
   }
+  function activeToc() {
+    var stale = document.querySelectorAll('.toc-link.sc-toc-active');
+    for (var k = 0; k < stale.length; k++) stale[k].classList.remove('sc-toc-active');
+    var list = document.querySelector(body.classList.contains('sc-view-en') ? '.sc-toc-en' : '.sc-toc-zh');
+    if (!list) return;
+    var links = Array.prototype.slice.call(list.querySelectorAll('.toc-link'));
+    var cut = Math.max(200, window.innerHeight * 0.3);
+    var active = null;
+    for (var i = 0; i < links.length; i++) {
+      var id = links[i].getAttribute('data-target');
+      var el = id && document.getElementById(id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= cut) active = links[i]; else break;
+    }
+    if (active) active.classList.add('sc-toc-active');
+  }
+  var tocTick = false;
+  window.addEventListener('scroll', function () {
+    if (tocTick) return;
+    tocTick = true;
+    window.requestAnimationFrame(function () { tocTick = false; activeToc(); });
+  }, { passive: true });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { apply(b.getAttribute('data-view')); });
   });
