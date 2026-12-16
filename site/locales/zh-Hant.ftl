@@ -89,7 +89,7 @@ about-labels-h = 標識含義
 about-label-off = 綠色——官方英文文本。密碼行業標準化技術委員會發布的譯本。本站僅為便利而收錄，並非權威站點。
 about-label-un = 黃色——非官方翻譯或轉錄。由本項目製作，僅供參考，對不準確之處不承擔責任。
 about-how-h = 文檔如何製作
-about-how = 文檔源自官方 PDF 轉錄，以 AsciiDoc 編寫，使用 Metanorma 的 GB flavor 渲染，並以中文、英文及中英對照視圖發布。每一條目均連結至官方政府出版物。已替代版本與新版並列出版，以供參考。
+about-how = 文檔源自官方 PDF 轉錄，以 AsciiDoc 編寫，並以中文、英文及中英對照視圖發布。每一條目均連結至官方政府出版物。已替代版本與新版並列出版，以供參考。
 about-src = 文檔原始檔位於 sinocrypt/docs，歡迎透過 Pull Request 提交修訂。
 
 about-community-h = 社群支持
