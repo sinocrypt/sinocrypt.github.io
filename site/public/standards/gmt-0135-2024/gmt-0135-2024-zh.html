@@ -1,0 +1,2127 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>多方安全计算 技术框架</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0135-2024/" title="Standard record page">GM/T 0135—2024</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/ced53568b96d1627754cc46714dfa5ae162b95a832ee196791eb8afca96b6d8d">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0135-2024</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0135—2024</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">多方安全计算 技术框架</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Secure multi-party computation — Technical framework</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_3f614083-fc6f-0af9-7007-883b6abca132">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_5ab71c1d-c2be-21b3-244f-971afd521055">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_e0aa9a3c-a985-7c9c-0f9e-8a9541bb5334">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_b2b8f956-6713-746c-7002-5d5715bce8c5">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_67b19784-ba21-f272-68e6-2f812eac2304">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_5ad45048-d683-8efb-24db-127f54440bcd">      
+  
+  7　缩略语
+</a></li>
+<li class="h1"><a href="#_9178a25b-b253-47c1-21f1-ab9111539fc3">      
+  
+  8　SMPC 协议框架和系统组成
+</a></li>
+<li class="h2"><a href="#_2b780fd5-8c13-eccf-a442-a02223acb153">      
+  
+  8.1　SMPC 协议框架
+</a></li>
+<li class="h2"><a href="#_0de064af-5152-cbb9-63db-9a8ef4b3e23c">      
+  
+  8.2　SMPC 系统组成
+</a></li>
+<li class="h1"><a href="#_12b66140-baa3-c85c-be51-f3bf2758bc1c">      
+  
+  9　SMPC 协议安全要求
+</a></li>
+<li class="h2"><a href="#_799f9916-afb4-422c-41db-4621cb00941b">      
+  
+  9.1　敌手模型
+</a></li>
+<li class="h2"><a href="#_bf831882-575c-8d30-18c1-376ae5ebe0ab">      
+  
+  9.2　安全属性
+</a></li>
+<li class="h2"><a href="#_23d5cf10-af60-d74c-35df-b276247b79ab">      
+  
+  9.3　安全要求
+</a></li>
+<li class="h1"><a href="#_ed44e1d5-dd97-1ac8-7a16-fbb12ecbd980">      
+  
+  10　SMPC 应用技术体系框架
+</a></li>
+<li class="h2"><a href="#_749ffb7a-8ffd-cad7-9184-a2030e76127a">      
+  
+  10.1　概述
+</a></li>
+<li class="h2"><a href="#_f997956a-d72c-b9fb-1744-667aa094c540">      
+  
+  10.2　SMPC 协议层
+</a></li>
+<li class="h2"><a href="#_61bcc46f-a9a7-7f70-e7ac-74f7bfc41bc3">      
+  
+  10.3　SMPC 设备层
+</a></li>
+<li class="h2"><a href="#_b01c44cb-7753-7de2-8644-7982a473d838">      
+  
+  10.4　SMPC 系统层
+</a></li>
+<li class="h2"><a href="#_2c38d098-d83a-7f2e-5a5f-16fc80a5bf5e">      
+  
+  10.5　SMPC 应用支撑层
+</a></li>
+<li class="h1"><a href="#_f0276038-8b7a-0413-fecb-0c93c16fdf14">      
+  
+  11　附录A（资料性） SMPC 系统部署模式
+</a></li>
+<li class="h2"><a href="#_e3f2c702-9b7c-810d-5f56-861a29d0b8cc">      
+  
+  11.1　A.1 对等模式
+</a></li>
+<li class="h2"><a href="#_1ea32317-3edc-5649-d721-47a1b16ce4de">      
+  
+  11.2　A.2 客户端-计算服务端模式
+</a></li>
+<li class="h2"><a href="#_7360af4c-7140-1565-e268-e85efe9beb20">      
+  
+  11.3　A.3 混合模式
+</a></li>
+<li class="h1"><a href="#_14e63367-9906-2bc2-2ac9-cff85700f801">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_3f614083-fc6f-0af9-7007-883b6abca132"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_3f614083-fc6f-0af9-7007-883b6abca132"></a><a class="header" href="#_3f614083-fc6f-0af9-7007-883b6abca132">1　范　围</a></h1><p id="_12036edd-124f-9840-8c66-22312c81f664">本文件规定了多方安全计算的协议框架和系统组成、协议安全要求和应用技术体系框架等内容。</p><p id="_9d329921-6e20-ae9b-7a06-d3d65d68f9ff">本文件适用于多方安全计算系统和产品的设计、研制和应用，为密码行业的多方安全计算相关标准提供指导和参考。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_4e14b8e0-8b27-d45e-9762-c1da24854534">GB/T 37092　信息安全技术　密码模块安全要求</p>
+</div><div id="_5ab71c1d-c2be-21b3-244f-971afd521055"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_5ab71c1d-c2be-21b3-244f-971afd521055"></a><a class="header" href="#_5ab71c1d-c2be-21b3-244f-971afd521055">3　目　次</a></h1><p id="_de598f08-93ea-8257-0051-9745bcd187b9">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 3 5 SMPC 协议框架和系统组成 …… 3 5.1 SMPC 协议框架 …… 3 5.2 SMPC 系统组成 …… 4 6 SMPC 协议安全要求 …… 5 6.1 敌手模型 …… 5 6.2 安全属性 …… 5 6.3 安全要求 …… 6 7 SMPC 应用技术体系框架 …… 6 7.1 概述 …… 6 7.2 SMPC 协议层 …… 7 7.3 SMPC 设备层 …… 8 7.4 SMPC 系统层 …… 8 7.5 SMPC 应用支撑层 …… 8 附录 A（资料性） SMPC 系统部署模式 …… 10 参考文献 …… 14</p></div><div id="_e0aa9a3c-a985-7c9c-0f9e-8a9541bb5334"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_e0aa9a3c-a985-7c9c-0f9e-8a9541bb5334"></a><a class="header" href="#_e0aa9a3c-a985-7c9c-0f9e-8a9541bb5334">4　前　言</a></h1><p id="_0d367e75-5a48-ea5e-74eb-2b3a6730a864">本文件按照 GB/T 1.1—2020《标准化工作导则 第 1 部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_4c096947-25f6-16b7-53bf-ad265fac87e5">本文件起草单位：中国科学技术大学、清华大学、华控清交信息科技（北京）有限公司、中国信息通信研究院、中电科网络安全科技股份有限公司、中移动信息技术有限公司、山东大学、兴唐通信科技有限公司、蚂蚁科技集团股份有限公司、中国电力科学研究院有限公司、三未信安科技股份有限公司、北京海泰方圆科技股份有限公司、北京数字认证股份有限公司、北京炼石网络技术有限公司、联想（北京）有限公司、复旦大学、中安网脉（北京）技术股份有限公司、中国石油昆仑数智科技有限责任公司、北京原语科技有限公司、中国科学院信息工程研究所、深圳市全同态科技有限公司、精华教育科技股份有限公司、浙江智贝信息科技有限公司、武汉大学。</p><p id="_229785b5-1b6e-171d-8feb-ca19597d8b40">本文件的主要起草人：林璟锵、徐葳、李智虎、高志权、王伟、王云河、郭娟娟、李艺、黄熹之、王琼霄、茹志强、赵原、昌文婷、孔凡玉、张立廷、靳晨、王现方、白小勇、韩伟力、梁心茹、杨国强、张嵩、王学进、何德彪、白玉真、林齐平、袁博、王云浩、周伟、刘仁章、马逸龙、曹耀和、李雪岩、黄保华、郭陶。</p></div><div id="_b2b8f956-6713-746c-7002-5d5715bce8c5"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_b2b8f956-6713-746c-7002-5d5715bce8c5"></a><a class="header" href="#_b2b8f956-6713-746c-7002-5d5715bce8c5">5　引　言</a></h1><p id="_92500298-caff-df6c-2100-54613a92a626">数据作为新型生产要素，是数字化、网络化、智能化的基础，已融入生产、分配、流通、消费和社会服务管理等各环节，深刻改变着生产方式、生活方式和社会治理方式。多方安全计算，作为一种典型的密码技术，能够保证各参与方在不泄露原始输入的前提下，协同计算预期函数并得到最终结果。在多方安全计算协议执行过程中，原始输入数据经密码技术处理后得到计算因子，并进一步计算处理得到正确的最终结果，多方安全计算协议对计算因子的处理不会泄露多于最终结果的、有关原始输入的信息。计算因子处理过程满足“原始数据不出域、数据可用不可见”的要求；因此，多方安全计算将在数据流通体系中发挥重要的基础性作用，形成有效的数据流通安全保障技术，在避免原始数据流转的情况下，促进数据使用价值复用与充分利用、促进数据使用权交换和市场化流通。</p><p id="_67d5c6d7-62d2-b5da-97e8-a8accfb1c902">本文件阐述了多方安全计算的协议框架和系统组成、协议安全要求和应用技术体系框架等。本文件凡涉及密码算法相关内容，按国家有关法规实施。</p><p id="_d30ff781-795c-449e-1ac7-305932d110ee">SMPC 协议由数据提供者、计算提供者和结果获取者等角色协同执行。数据提供者对原始输入进行处理得到输入因子，并发送给计算提供者。计算提供者利用输入因子进行计算、得到输出因子；或者计算提供者对输入因子进行处理、得到中间因子，然后在若干次中间因子处理之后再进一步计算获得输出因子。结果获取者从计算提供者获取输出因子，对其计算得到最终结果。输入因子、中间因子和输出因子统称为计算因子。某些 SMPC 协议还要求有受信辅助者为计算提供者、结果获取者等生成执行 SMPC 协议所必需的计算参数。</p><p id="_af7b205f-031c-1b67-6fc7-0ffd659672d2">除了上述角色，在 SMPC 系统中，还包括可选的配置器和调度器：在 SMPC 协议执行之前，对 SMPC 系统的预期函数、实现预期函数的 SMPC 协议和执行 SMPC 协议的各角色进行配置和调度。</p><p id="_bab56a42-5125-c339-e5ea-44cf44c05d2f">在给定的角色组成和敌手模型下，SMPC 协议以某一种安全程度（半诚实安全或恶意安全）满足基本属性（计算正确性和数据隐私性），且具备某一种输出属性（安全中止、输出公平或确保结果输出）。</p><p id="_c4f55873-46e5-a7bb-1dd4-ccc91ea794a8">SMPC 应用技术体系框架包括 SMPC 协议层、SMPC 设备层、SMPC 系统层、SMPC 应用支撑层等，各层有机结合组成 SMPC 应用技术体系。SMPC 协议层由通用计算功能 SMPC 协议、特定计算功能 SMPC 协议，以及 SMPC 协议组件和 SMPC 协议转换机制等组成。SMPC 设备层由不同类型、不同形式的 SMPC 设备组成，分别完成 SMPC 协议的一种或多种角色的功能；SMPC 设备可以是软件、固件、硬件或者混合密码模块的形式。SMPC 系统层调用 SMPC 设备层的不同角色功能来实现 SMPC 计算功能，包括利用 SMPC 协议实现的通用计算功能和特定计算功能。SMPC 应用支撑层由多种典型的 SMPC 应用支撑功能组成，为上层业务应用提供支撑。</p></div><div id="_67b19784-ba21-f272-68e6-2f812eac2304"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_67b19784-ba21-f272-68e6-2f812eac2304"></a><a class="header" href="#_67b19784-ba21-f272-68e6-2f812eac2304">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_5d1a1eef-d334-088b-69b6-481ec5f4c962">以下术语和定义适用于本文件。</p>
+
+<div id="term-多方安全计算-secure-multi-party-computation_SMPC"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-多方安全计算-secure-multi-party-computation_SMPC"></a><a class="header" href="#term-多方安全计算-secure-multi-party-computation_SMPC">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>多方安全计算-；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>secure multi-party computation;SMPC</dfn></b></p>
+<p id="_3f4afc42-e301-0f1d-01a4-30ee12b93adb">保证各参与方在不泄露原始输入的前提下，协同计算预期函数并得到最终结果的密码技术。</p>
+
+
+<div id="term-预期函数-intended-function"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-预期函数-intended-function"></a><a class="header" href="#term-预期函数-intended-function">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>预期函数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>intended function</dfn></b></p>
+<p id="_2463dcb0-e8b1-2153-d160-6a3de3f97f83">SMPC 协议对原始输入进行处理、得到最终结果的计算过程的函数表达。</p>
+
+
+<div id="term-参与方-party"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-参与方-party"></a><a class="header" href="#term-参与方-party">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>参与方</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>party</dfn></b></p>
+<p id="_01dcc2e4-6734-8a5e-19de-94e6555ffca6">参与执行 SMPC 协议计算过程的实体。</p>
+
+
+<div id="term-数据提供者-data-provider"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-数据提供者-data-provider"></a><a class="header" href="#term-数据提供者-data-provider">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>数据提供者</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>data provider</dfn></b></p>
+<p id="_528878ea-53bd-44ff-242a-ce371098c86d">SMPC 协议的一种角色，持有原始输入，对原始输入进行处理得到输入因子，并将输入因子发送给计算提供者。</p>
+
+
+<div id="term-计算提供者-computing-provider"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-计算提供者-computing-provider"></a><a class="header" href="#term-计算提供者-computing-provider">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>计算提供者</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>computing provider</dfn></b></p>
+<p id="_75a12985-326f-edbd-acaa-4b86cada324c">SMPC 协议的一种角色，利用输入因子和中间因子进行计算、得到输出因子。</p>
+
+
+<div id="term-结果获取者-result-obtainer"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-结果获取者-result-obtainer"></a><a class="header" href="#term-结果获取者-result-obtainer">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>结果获取者</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>result obtainer</dfn></b></p>
+<p id="_274feab9-3e59-6f36-06f1-7bf2d7a08da8">SMPC 协议的一种角色，从计算提供者获取输出因子、对其计算得到最终结果。</p>
+
+
+<div id="term-受信辅助者-trusted-assistant"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-受信辅助者-trusted-assistant"></a><a class="header" href="#term-受信辅助者-trusted-assistant">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>受信辅助者</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>trusted assistant</dfn></b></p>
+<p id="_67ed8047-bdfe-0882-464a-5db47a1147a7">SMPC 协议的一种可选角色，为计算提供者、结果获取者等生成执行 SMPC 计算过程所必需的、与原始输入无关的计算参数。</p>
+
+
+<div id="term-配置器-configurator"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-配置器-configurator"></a><a class="header" href="#term-配置器-configurator">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>配置器</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>configurator</dfn></b></p>
+<p id="_b12cbb84-0b32-bd09-888d-179ad77412de">SMPC 系统的一种可选功能角色，设定 SMPC 系统的预期函数。</p>
+
+
+<div id="term-调度器-coordinator"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-调度器-coordinator"></a><a class="header" href="#term-调度器-coordinator">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>调度器</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>coordinator</dfn></b></p>
+<p id="_11b04237-9927-5766-6bd7-8cd79ff92fe4">SMPC 系统的一种可选功能角色，设定 SMPC 系统计算预期函数的 SMPC 协议和设定执行 SMPC 协议的各角色。</p>
+
+
+<div id="term-原始输入-original-input"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-原始输入-original-input"></a><a class="header" href="#term-原始输入-original-input">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>原始输入</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>original input</dfn></b></p>
+<p id="_e379ee80-67e0-7317-a808-8f8b71355524">数据提供者所拥有的、用于输入 SMPC 计算过程的明文数据。</p>
+
+
+<div id="term-最终结果-final-result"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-最终结果-final-result"></a><a class="header" href="#term-最终结果-final-result">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>最终结果</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>final result</dfn></b></p>
+<p id="_f7b9d153-d34c-c692-8505-933fd96c2a80">结果获取者所获得的、SMPC 计算过程输出的结果数据。</p>
+
+
+<div id="term-输入因子-input-factor"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-输入因子-input-factor"></a><a class="header" href="#term-输入因子-input-factor">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>输入因子</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>input factor</dfn></b></p>
+<p id="_3b8d63cb-9105-c3d3-4e6c-bb913809edaa">数据提供者对原始输入进行处理后得到的变量；例如，按照秘密分享方案拆分后的份额、按照混淆电路方案生成的标签，或者按照同态加密方案计算得到的密文等。</p>
+
+
+<div id="term-中间因子-intermediate-factor"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-中间因子-intermediate-factor"></a><a class="header" href="#term-中间因子-intermediate-factor">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>中间因子</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>intermediate factor</dfn></b></p>
+<p id="_f769a4cb-323d-ff67-e45e-b25e681f8153">计算提供者对输入因子进行计算后得到的中间变量。</p>
+
+
+<div id="term-输出因子-output-factor"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-输出因子-output-factor"></a><a class="header" href="#term-输出因子-output-factor">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>输出因子</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>output factor</dfn></b></p>
+<p id="_79b362e6-a149-46be-e3af-53075d18d9e4">计算提供者对输入因子、中间因子进行计算后得到的变量，用于结果获取者计算获得最终结果。</p>
+
+
+<div id="term-计算因子-computation-factor"><h2 class="TermNum" id="_5893a3cd-98a9-2c7f-f364-c28d5ed2292c"><a class="anchor" href="#term-计算因子-computation-factor"></a><a class="header" href="#term-计算因子-computation-factor">6.15</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>计算因子</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>computation factor</dfn></b></p>
+<p id="_43a0777c-c63f-5398-1ada-8dfbcfb12501">输入因子、中间因子和输出因子的统称；在给定的敌手模型下，敌手不能从计算因子获得有关原始输入或最终结果的信息。</p>
+
+
+<div id="term-敌手-adversary"><h2 class="TermNum" id="_ac022e5d-2e20-dc09-cf0a-86d533e58d0a"><a class="anchor" href="#term-敌手-adversary"></a><a class="header" href="#term-敌手-adversary">6.16</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>敌手</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>adversary</dfn></b></p>
+<p id="_deef6bd1-a437-c894-d009-091d9b04b5cf">试图阻止 SMPC 协议计算过程达到其应满足的安全要求的实体。</p>
+
+
+<div id="term-半诚实敌手-semi-honest-adversary"><h2 class="TermNum" id="_9a1874b8-47fc-2e4e-49da-70a70765bbf1"><a class="anchor" href="#term-半诚实敌手-semi-honest-adversary"></a><a class="header" href="#term-半诚实敌手-semi-honest-adversary">6.17</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>半诚实敌手-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>semi-honest adversary</dfn></b></p>
+<p id="_b9e233c0-1bf9-8ffc-408f-13f00a741696">按照 SMPC 协议执行、不会背离协议，但是能对协议执行过程中所获得的信息进行任意处理的敌手，例如根据获得的信息推测其他参与方的输入和计算因子等。</p>
+
+
+<div id="term-恶意敌手-malicious-adversary"><h2 class="TermNum" id="_0843bdfb-4167-92da-19d2-1d10368c734c"><a class="anchor" href="#term-恶意敌手-malicious-adversary"></a><a class="header" href="#term-恶意敌手-malicious-adversary">6.18</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>恶意敌手</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>malicious adversary</dfn></b></p>
+<p id="_f8df8b00-e4ad-5734-cb7a-3ffaf52eb9f6">能按照 SMPC 协议执行，也能在协议执行过程中任意地背离协议的敌手，例如不执行协议要求的操作、篡改协议执行过程中的数据、乱序执行协议的某些操作等。</p>
+
+
+<div id="term-腐化-corruption"><h2 class="TermNum" id="_d5a87912-7a98-1f15-1e4c-ef2ced352415"><a class="anchor" href="#term-腐化-corruption"></a><a class="header" href="#term-腐化-corruption">6.19</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>腐化</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>corruption</dfn></b></p>
+<p id="_8b2ee28d-cc93-0413-691b-e0c2b2122354">敌手通过各种方式的网络攻击，控制 SMPC 系统的参与方。</p>
+
+</div><div id="_5ad45048-d683-8efb-24db-127f54440bcd"><h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566"><a class="anchor" href="#_5ad45048-d683-8efb-24db-127f54440bcd"></a><a class="header" href="#_5ad45048-d683-8efb-24db-127f54440bcd">7　缩略语</a></h1><p id="_1826ab40-8d89-fe71-5c9b-eeed30ee270d">下列缩略语适用于本文件。</p><p id="_55bfd4d6-7452-0761-c591-55c272bee232">GC:混淆电路(Garbled Circuit)</p><p id="_7aa58b68-7151-93c3-6a56-852c67bcce36">HE:同态加密(Homomorphic Encryption)</p><p id="_e3e01b22-5343-6e74-e9cd-72c31db949d5">OT:不经意传输(Oblivious Transfer)</p><p id="_5e377793-bb3e-a548-1a46-7a00840b6615">PIR:隐匿信息检索(Private Information Retrieval)</p><p id="_8c5a1e7a-6821-3257-bb21-4398600ed843">PSI:隐私集合求交(Private Set Intersection)</p><p id="_4f518939-9f09-a991-dc58-8aaccc7b54a9">SMPC:多方安全计算(Secure Multi-Party Computation)</p><p id="_cfe29c9b-c9c5-82f9-dbdd-b6d777e3cd19">SS:秘密分享(Secret Sharing)</p></div><div id="_9178a25b-b253-47c1-21f1-ab9111539fc3"><h1 id="_59985a30-f74e-8674-3fd6-15b00764d3d9"><a class="anchor" href="#_9178a25b-b253-47c1-21f1-ab9111539fc3"></a><a class="header" href="#_9178a25b-b253-47c1-21f1-ab9111539fc3">8　SMPC 协议框架和系统组成</a></h1><div id="_2b780fd5-8c13-eccf-a442-a02223acb153"><h2 id="_8692cc02-8f78-7274-d2d4-787240bb980f"><a class="anchor" href="#_2b780fd5-8c13-eccf-a442-a02223acb153"></a><a class="header" href="#_2b780fd5-8c13-eccf-a442-a02223acb153">8.1　SMPC 协议框架</a></h2>
+
+<p id="_52065d75-5217-5e7e-d61f-012bb991b729">SMPC 协议框架如图 1 所示。</p>
+
+<p id="_ce34f702-9af9-d88c-25ad-a971b993b436">[FIGURE] 图 1 SMPC 协议框架</p>
+
+<p id="_4b422483-7a6c-53e4-6152-ec6f5d6b94b8">在 SMPC 计算过程中，数据提供者、计算提供者和结果获取者按照 SMPC 协议执行，过程如下：</p>
+
+<p id="_4a83fd9b-4f78-eace-a2d9-188e20df9090">a) 数据提供者持有原始输入，对原始输入进行处理得到输入因子，例如按照秘密分享方案拆分得到多个份额、按照混淆电路方案生成标签，或者按照同态加密方案计算密文，然后将其发送给计算提供者；</p>
+
+<p id="_42831f35-363b-818b-5e46-37f39608614d">b) 计算提供者利用输入因子进行计算，得到输出因子，例如基于秘密分享方案计算原始输入的和的份额；或者，计算提供者先对输入因子进行处理、得到中间因子，然后在若干次中间因子处理之后再进一步计算获得输出因子，例如在基于秘密分享方案计算原始输入的乘积时，有中间因子的多次计算和多次交换；</p>
+
+<p id="_9dfda562-57ae-bc3a-7bdd-556a566cd868">c) 结果获取者从计算提供者获取输出因子，计算得到最终结果，例如从秘密分享方案的份额合成得到最终结果、利用混淆电路方案的标签解密混淆表得到最终结果；</p>
+
+<p id="_4eb43cc3-9a3f-baad-071f-837b27aa3a5c">d) 某些 SMPC 协议还要求有受信辅助者为计算提供者、结果获取者等生成执行 SMPC 协议所必需的计算参数，例如在某些 SMPC 协议基于秘密分享的份额计算原始输入的乘积时，要求受信辅助者向计算提供者生成满足乘法关系的随机数三元组的秘密分享份额。</p>
+
+<p id="_e7fa0687-d1f0-e66f-f50c-757c833dff4f">数据提供者的数量应大于或等于 2。</p>
+
+<p id="_4bc9d185-2665-5db5-0330-106a3df45748">受信辅助者不应接收原始输入、输入因子、中间因子和输出因子，受信辅助者生成的计算参数应与原始输入无关。</p>
+</div><div id="_0de064af-5152-cbb9-63db-9a8ef4b3e23c"><h2 id="_c41ec14b-8fd0-7666-043a-fbd5b15f3077"><a class="anchor" href="#_0de064af-5152-cbb9-63db-9a8ef4b3e23c"></a><a class="header" href="#_0de064af-5152-cbb9-63db-9a8ef4b3e23c">8.2　SMPC 系统组成</a></h2>
+
+<p id="_6e82830a-b6ae-825f-ab9a-5600cc07053a">SMPC 系统框架如图 2 所示。</p>
+
+<p id="_69aad4f0-546c-d54b-77c8-d08651a3874d">[FIGURE] 图 2 SMPC 系统框架</p>
+
+<p id="_b881095e-a08c-88ce-1873-c0096eb7a609">在 SMPC 系统中，各参与方按照 SMPC 协议执行，完成 SMPC 计算过程。一个参与方可承担一种或多种角色，但是一个参与方不能同时承担受信辅助者和其他角色。除了数据提供者、计算提供者、结果获取者、受信辅助者等角色，SMPC 系统还包括可选的配置器和调度器。在 SMPC 协议执行之前，配置器和调度器对系统的预期函数、SMPC 协议以及 SMPC 协议的各角色进行配置和调度。</p>
+
+<p id="_59388726-c6df-ce51-1ec3-aaa70e557950">常见的 SMPC 系统典型部署模式见附录 A。对于不同的 SMPC 协议，SMPC 系统可采取不同部署模式，由不同的 SMPC 设备作为参与方、承担相应的角色，说明如下：</p>
+
+<p id="_615760cf-ac94-5eb2-dfed-fe146418b665">a) 在对等模式下，SMPC 系统由若干 SMPC 计算服务端组成，SMPC 计算服务端承担数据提供者与计算提供者、部分或者全部 SMPC 计算服务端承担结果获取者；例如，多个 GC-SMPC 计算服务端协同执行混淆电路 SMPC 机制，或者多个 PSI 计算服务端协同执行隐私集合求交协议；</p>
+
+<p id="_da5a9be3-bfc2-9d1c-8cdd-5a4c04deb1e7">b) 在客户端-计算服务端模式和混合模式下，SMPC 系统由若干 SMPC 客户端和若干 SMPC 计算服务端组成，SMPC 客户端承担数据提供者、SMPC 计算服务端承担计算提供者、部分或者全部 SMPC 客户端承担结果获取者；例如，SS-SMPC 客户端和 SS-SMPC 计算服务端协同执行基于秘密分享的 SMPC 机制，HE-SMPC 计算服务端和 HE-SMPC 客户端协同执行基于同态加密的 SMPC 机制，或者 PIR 客户端和 PIR 计算服务端协同执行隐匿信息检索协议；</p>
+
+<p id="_8f6c68aa-19ef-5066-19b3-39e79f824ee9">c) 在 a) 和 b) 所述的部署模式中，SMPC 系统还可包括 SMPC 受信辅助服务端，在某些特定 SMPC 协议中承担受信辅助者；</p>
+
+<p id="_468b328a-5101-d5f4-ff98-062223f1aa0d">d) 配置器和调度器由 SMPC 系统的配置调度子系统实现，配置器设定 SMPC 系统的预期函数（例如，设定联合统计、联合建模/预测、隐匿查询、样本对齐等功能相对应的预期函数），调度器设定计算预期函数的 SMPC 协议（例如，根据预期函数设定某种基于秘密分享或同态加密的通用计算功能 SMPC 协议，或某种特定计算功能 SMPC 协议），并设定执行该 SMPC 协议的数据提供者、计算提供者、结果获取者和受信辅助者等角色。</p>
+</div></div><div id="_12b66140-baa3-c85c-be51-f3bf2758bc1c"><h1 id="_d1859324-d463-ed2c-614c-4d31fcb7633f"><a class="anchor" href="#_12b66140-baa3-c85c-be51-f3bf2758bc1c"></a><a class="header" href="#_12b66140-baa3-c85c-be51-f3bf2758bc1c">9　SMPC 协议安全要求</a></h1><div id="_799f9916-afb4-422c-41db-4621cb00941b"><h2 id="_0f5732e3-ee94-984a-dabb-322af8cba908"><a class="anchor" href="#_799f9916-afb4-422c-41db-4621cb00941b"></a><a class="header" href="#_799f9916-afb4-422c-41db-4621cb00941b">9.1　敌手模型</a></h2>
+
+<p id="_dce03ef0-0314-0845-95f2-0e306ea42b94">SMPC 协议应明确描述其敌手模型。敌手模型的描述应至少包括：敌手行为、敌手计算能力与敌手腐化情况。</p>
+
+<p id="_a7ed17ea-5193-6125-035a-d51a4f406e4c">a) 根据敌手行为，敌手分为半诚实敌手和恶意敌手：</p>
+
+<p id="_62f66e88-c0f7-dacf-0315-4054f81988e0">1) 半诚实敌手按照 SMPC 协议执行、不会背离协议，但是能对协议执行过程中所获得的信息进行任意处理，例如根据获得的信息推测其他参与方的输入和计算因子等；</p>
+
+<p id="_870b0958-3870-e479-24d8-5c77ce230e62">2) 恶意敌手能按照 SMPC 协议执行，也能在协议执行过程中任意地背离协议，例如不执行协议要求的操作、篡改协议执行过程中的数据、乱序执行协议的某些操作等。</p>
+
+<p id="_781178b0-88e2-8842-e96c-b8b206100630">b) 根据敌手具有的计算能力，可将敌手分为如下两类：</p>
+
+<p id="_7d90fe19-7279-eea0-e347-7a6b09654f4d">1) 具有多项式时间计算能力的敌手，</p>
+
+<p id="_efa2f9e9-e51b-faf8-f6ce-975721dd71b8">2) 具有无限计算能力的敌手。</p>
+
+<p id="_2a8a56ce-fc06-8199-120a-8e083907ee50">c) 敌手腐化情况可采取如下的某一种方式来描述：</p>
+
+<p id="_82f6d96d-4556-9e10-27e9-e8303e1ed25e">1) 被敌手腐化的参与方的最大数量，</p>
+
+<p id="_1939b553-eec2-eaba-f59a-2d709408761a">2) 被敌手腐化的参与方数量占参与方总数量的最大比例，</p>
+
+<p id="_d13c5ece-7643-60a7-cd7d-38c828b7a152">3) 列举所有可能的、被敌手腐化的参与方组合。</p>
+
+<p id="_ad2869f0-5009-9a72-3d08-1e20922751e4">在 SMPC 协议中，未被敌手腐化的参与方是诚实参与方；被半诚实敌手腐化的参与方称为半诚实参与方，执行与半诚实敌手相同的行为；被恶意敌手腐化的参与方称为恶意参与方，执行与恶意敌手相同的行为。</p>
+
+<p id="_2cdce0cc-4ab2-0230-2a7d-d03b12c06e15">被敌手腐化的多个参与方能相互合谋合作，例如共享信息、合作采取操作等。</p>
+</div><div id="_bf831882-575c-8d30-18c1-376ae5ebe0ab"><h2 id="_5657da52-5073-ad79-bd97-07aa950bf384"><a class="anchor" href="#_bf831882-575c-8d30-18c1-376ae5ebe0ab"></a><a class="header" href="#_bf831882-575c-8d30-18c1-376ae5ebe0ab">9.2　安全属性</a></h2>
+
+<div id="_fd3b1b1e-349b-9f2d-5ab1-5aa922235f60"><h3><a class="anchor" href="#_fd3b1b1e-349b-9f2d-5ab1-5aa922235f60"></a><a class="header" href="#_fd3b1b1e-349b-9f2d-5ab1-5aa922235f60">9.2.1　基本属性</a></h3>
+
+<p id="_60286bbe-0eb8-3bab-fefe-e225c189e903">SMPC 协议的基本属性包括计算正确性和数据隐私性。</p>
+
+<p id="_57d140c9-61d5-870b-f348-4f3b18fc2caf">a) 计算正确性：</p>
+
+<p id="_071b52cf-b084-059a-60d5-add7098ab290">结果获取者获得的最终结果应与将数据提供者持有的原始输入按照预期函数进行计算得到的结果一致。SMPC 协议执行的最终结果与原始输入按照预期函数计算结果一致，是在指定的计算精度范围内二者的值相等。</p>
+
+<p id="_9706fd71-e480-8a87-16a4-08e4ba8f9ceb">b) 数据隐私性：</p>
+
+<p id="_72c99fca-0ccc-5d7c-3700-e4fb917769a2">参与方在执行 SMPC 计算过程中不能获得多于最终结果的、有关原始输入的任何信息。在给定的角色组成和敌手模型下，SMPC 协议的一个参与方即使承担一种或多种角色、获得每种角色的相应信息，也不能从计算因子中获得其他数据提供者的原始输入信息，敌手也不能利用被腐化的参与方从输入因子、中间因子或输出因子获得诚实数据提供者的原始输入信息。</p>
+</div>
+
+<div id="_94819e22-d15f-72f3-6e48-a002a4d10301"><h3><a class="anchor" href="#_94819e22-d15f-72f3-6e48-a002a4d10301"></a><a class="header" href="#_94819e22-d15f-72f3-6e48-a002a4d10301">9.2.2　输出属性</a></h3>
+
+<p id="_022da212-664a-bfbe-c920-93361929147c">SMPC 协议的输出属性可以是安全中止、输出公平或确保结果输出。</p>
+
+<p id="_3a764afc-3cfd-127d-3a94-4a282cb30850">a) 安全中止：</p>
+
+<p id="_9e2d6193-90da-f643-f2a3-646ccec58edf">当存在恶意的数据提供者或计算提供者时，诚实的计算提供者或结果获取者应发现背离协议的恶意行为并输出中止。</p>
+
+<p id="_94647826-c76d-44ae-a087-2b230a6e8765">b) 输出公平：</p>
+
+<p id="_ebd5ba32-fc12-1bab-e121-ca829ce80386">仅当诚实的结果获取者获得最终结果时，恶意的结果获取者才能获得最终结果。</p>
+
+<p id="_78fb5755-d7ea-7e88-d0d6-7c50b197a9f1">c) 确保结果输出：</p>
+
+<p id="_f79a06f9-cc0e-f612-8212-202c1dbc86ac">保证诚实的结果获取者能够获得最终结果。</p>
+</div>
+</div><div id="_23d5cf10-af60-d74c-35df-b276247b79ab"><h2 id="_11fb36a3-58b7-309a-5162-725143e7453a"><a class="anchor" href="#_23d5cf10-af60-d74c-35df-b276247b79ab"></a><a class="header" href="#_23d5cf10-af60-d74c-35df-b276247b79ab">9.3　安全要求</a></h2>
+
+<p id="_7f8e623f-80c3-dbb1-9c38-b124ae24d3b8">在给定的角色组成和敌手模型下，SMPC 协议应以如下某一种安全程度（半诚实安全或恶意安全）满足基本属性（计算正确性和数据隐私性），且应具备某一种输出属性（安全中止、输出公平或确保结果输出）。</p>
+
+<p id="_6944404f-8c44-ea6a-2303-5b6441ccbf18">a) 半诚实安全：</p>
+
+<p id="_8847c426-7496-d292-7862-8c77d4ecd4cd">在仅存在半诚实敌手的情况下，SMPC 协议满足基本属性和所声称的输出属性，输出属性是确保结果输出。</p>
+
+<p id="_a9e7c33d-70fd-e912-b42b-aab9b207e209">b) 恶意安全：</p>
+
+<p id="_bd29eb8e-e520-89fc-5ed4-b9ac0e50372b">在存在恶意敌手的情况下，SMPC 协议满足基本属性和所声称的输出属性，输出属性可以是安全中止、输出公平或确保结果输出的某一种。</p>
+
+<p id="_8260d296-894c-b132-2af6-a633002b5bc4">根据能够抵御的敌手计算能力，SMPC 协议的安全程度还可进一步分为计算安全或信息论安全。计算安全的 SMPC 协议能够抵御具有多项式时间计算能力的敌手，敌手可以是半诚实或恶意敌手；信息论安全的 SMPC 协议能够抵御具有无限计算能力的敌手，敌手可以是半诚实或恶意敌手。</p>
+</div></div><div id="_ed44e1d5-dd97-1ac8-7a16-fbb12ecbd980"><h1 id="_22345525-ab00-b427-be86-fd1251158b0f"><a class="anchor" href="#_ed44e1d5-dd97-1ac8-7a16-fbb12ecbd980"></a><a class="header" href="#_ed44e1d5-dd97-1ac8-7a16-fbb12ecbd980">10　SMPC 应用技术体系框架</a></h1><div id="_749ffb7a-8ffd-cad7-9184-a2030e76127a"><h2 id="_bbd61fe6-df90-6ec6-a1af-c9d819e60388"><a class="anchor" href="#_749ffb7a-8ffd-cad7-9184-a2030e76127a"></a><a class="header" href="#_749ffb7a-8ffd-cad7-9184-a2030e76127a">10.1　概述</a></h2>
+
+<p id="_59ab0cc9-44f4-952b-0c37-3e45e2a82214">SMPC 应用技术体系框架包括 SMPC 协议层、SMPC 设备层、SMPC 系统层、SMPC 应用支撑层等，各层有机结合组成 SMPC 应用技术体系，如图 3 所示。</p>
+
+<p id="_17e60995-a109-3e73-b118-53f573abf307">SMPC 协议层规范了不同的 SMPC 协议机制。每一种 SMPC 设备实现了 SMPC 协议的部分或全部功能，承担 SMPC 协议的一种或多种角色，SMPC 系统层调用 SMPC 设备的功能、完成 SMPC 计算功能。SMPC 应用支撑层为业务应用提供典型的 SMPC 应用支撑，从而简化业务应用的调用过程，业务应用可以调用 SMPC 应用支撑层的功能，也可以直接调用 SMPC 系统层的 SMPC 计算功能。</p>
+
+<p id="_8241e7a5-04cf-3291-da75-d933125f4a53">[FIGURE] 图 3 SMPC 应用技术体系框架</p>
+</div><div id="_f997956a-d72c-b9fb-1744-667aa094c540"><h2 id="_264b4c83-7b70-4907-c7b2-8d72cdf4360b"><a class="anchor" href="#_f997956a-d72c-b9fb-1744-667aa094c540"></a><a class="header" href="#_f997956a-d72c-b9fb-1744-667aa094c540">10.2　SMPC 协议层</a></h2>
+
+<p id="_b0c1d99c-6d62-3fd9-a4b0-509352660240">SMPC 协议层由通用计算功能 SMPC 协议、特定计算功能 SMPC 协议、SMPC 协议组件以及 SMPC 协议转换机制等组成，包括如下：</p>
+
+<p id="_b26b1422-c271-7cb8-ed8c-c948e1bae215">a) 通用计算功能 SMPC 协议支持灵活定义的预期函数（例如，乘法、加法、布尔运算及其组合等），包括基于秘密分享的 SMPC 机制（SS-SMPC）、混淆电路 SMPC 机制（GC-SMPC）、基于同态加密的 SMPC 机制（HE-SMPC）等；</p>
+
+<p id="_97e653a7-2689-8e87-70dd-69cf5a6d4cbf">b) 特定计算功能 SMPC 协议只能支持固定类型的预期函数，包括隐私集合求交（PSI）协议、隐匿信息检索（PIR）协议，以及不经意传输（OT）协议等，其中 OT 协议作为特定计算功能 SMPC 协议，也可作为其他 SMPC 协议的组件；</p>
+
+<p id="_d0a96479-6db3-9f30-c141-1e79cde72f38">c) SMPC 协议转换机制将一种 SMPC 协议的计算因子转换成另一种 SMPC 协议的计算因子，例如 SS-SMPC 计算因子与 GC-SMPC 计算因子之间的转换，在计算因子的转换过程中，也应满足基本属性和输出属性的要求。</p>
+</div><div id="_61bcc46f-a9a7-7f70-e7ac-74f7bfc41bc3"><h2 id="_f5a06953-b6f9-8a49-6ee4-bbc7adfc2caf"><a class="anchor" href="#_61bcc46f-a9a7-7f70-e7ac-74f7bfc41bc3"></a><a class="header" href="#_61bcc46f-a9a7-7f70-e7ac-74f7bfc41bc3">10.3　SMPC 设备层</a></h2>
+
+<p id="_370cec48-63b8-0088-8d91-1b60ee138de0">SMPC 设备层由不同类型的 SMPC 设备组成，分别完成 SMPC 协议的一种或多种角色的 SMPC 协议功能。SMPC 设备应满足 GB/T 37092 规范的密码模块安全要求，可以是软件、固件、硬件或者混合模块的形式。常见的 SMPC 设备包括：SS-SMPC 客户端、SS-SMPC 计算服务端、GC-SMPC 计算服务端、SMPC 受信辅助服务端、PIR 客户端、PIR 计算服务端、PSI 计算服务端等。</p>
+
+<p id="_939dbdfb-1b26-5073-9174-00b0cfebf5d4">a) SS-SMPC 客户端和 SS-SMPC 计算服务端，协同执行基于秘密分享的 SMPC 机制</p>
+
+<p id="_224d97e0-e242-e993-02c3-316d0349c530">SS-SMPC 客户端实现数据提供者和结果获取者的功能，处理原始输入、得到输入因子，获取输出因子、计算得到最终结果；SS-SMPC 计算服务端实现计算提供者的功能，多个 SS-SMPC 计算服务端协同处理输入因子和中间因子，直至最后得到输出因子。</p>
+
+<p id="_9d006539-2694-b8b1-7d45-bbc14e6de2e2">b) 多个 GC-SMPC 计算服务端，协同执行混淆电路 SMPC 机制</p>
+
+<p id="_238509b0-5c72-39aa-1c8a-80540b50526e">GC-SMPC 计算服务端同时实现了数据提供者、计算提供者和结果获取者的功能；2 个 GC-SMPC 计算服务端协同处理原始输入、分别执行混淆电路机制的混淆器和评估器功能。</p>
+
+<p id="_43fdc143-9e18-b071-61f8-925468c98da2">c) HE-SMPC 计算服务端和 HE-SMPC 客户端，协同执行基于同态加密的 SMPC 机制</p>
+
+<p id="_24f30ee0-68d5-22e4-1a3e-5ddac3977b19">HE-SMPC 计算服务端完成同态密文处理的计算功能，实现计算提供者的功能，HE-SMPC 客户端完成同态密码算法的加密操作和解密操作，实现数据提供者和结果获取者的功能。</p>
+
+<p id="_c18c0ce7-8a14-07b3-a444-d18df74039a6">d) SMPC 受信辅助服务端</p>
+
+<p id="_25c5a6b1-2f6a-caac-192a-901d1b0ab835">作为某些特定 SMPC 协议的受信辅助者，配合其他 SMPC 设备协同执行 SMPC 计算功能。</p>
+
+<p id="_ff482a34-4eb4-04ae-0f8c-f00d54a3ba76">e) PIR 客户端和 PIR 计算服务端，协同执行隐匿信息检索协议</p>
+
+<p id="_053dc8fe-794a-30d1-445c-385da8f1dc33">PIR 客户端实现了数据提供者、计算提供者和结果获取者的功能，PIR 计算服务端实现了数据提供者和计算提供者的功能。</p>
+
+<p id="_749a36ca-be2c-6841-355c-8a4c0304995b">f) 多个 PSI 计算服务端，协同执行隐私集合求交协议</p>
+
+<p id="_db25a6d6-0541-c54d-72a1-dd6a368bbacd">PSI 计算服务端同时实现了数据提供者、计算提供者和结果获取者的功能。</p>
+</div><div id="_b01c44cb-7753-7de2-8644-7982a473d838"><h2 id="_1543cc30-a70e-9eab-5f85-6fe1eee4df75"><a class="anchor" href="#_b01c44cb-7753-7de2-8644-7982a473d838"></a><a class="header" href="#_b01c44cb-7753-7de2-8644-7982a473d838">10.4　SMPC 系统层</a></h2>
+
+<p id="_240e31f0-0c4a-0b31-9a9b-6c33a8692832">SMPC 系统层调用 SMPC 设备层的不同角色功能来实现 SMPC 计算功能，包括利用 SMPC 协议实现的通用计算功能和特定计算功能，构建 SMPC 系统。SMPC 系统层通常还需要实现配置调度、身份鉴别与权限管理、数据授权管理、通信安全、存储安全、日志等功能。</p>
+
+<p id="_1e169ec3-e0c5-86f3-1070-cecd83f2acbf">a) 可选的配置器和调度器由 SMPC 系统的配置调度子系统实现，通常由 SMPC 系统的操作员发起执行配置调度功能，可静态或者动态地设定预期函数和 SMPC 协议。</p>
+
+<p id="_353d6f81-12a3-4060-a022-db0eb15b1548">b) 对于预期函数可配置的 SMPC 系统（例如，实现 SS-SMPC、GC-SMPC 或者 HE-SMPC 机制的通用计算功能 SMPC 系统），应先通过配置器、根据上层功能的要求来设定 SMPC 系统的预期函数。</p>
+
+<p id="_3e95105d-d0bb-37a7-f080-bdd3bf1e917c">c) 对于 SMPC 协议可调度的 SMPC 系统（例如，实现了多种 SS-SMPC 协议的 SMPC 系统，或实现了多种 PSI 协议的 SMPC 系统），应先通过调度器、根据上层功能的要求来设定 SMPC 系统所执行的 SMPC 协议。</p>
+
+<p id="_64fcea5d-7180-4eb7-f31c-6b319282e948">SMPC 系统层通过 SMPC 服务接口为应用支撑层和业务应用提供与 SMPC 设备无关的、与 SMPC 协议无关的 SMPC 服务，将上层的应用支撑层和业务应用的计算请求转化为具体的 SMPC 协议操作请求。</p>
+</div><div id="_2c38d098-d83a-7f2e-5a5f-16fc80a5bf5e"><h2 id="_60229a0a-e9d1-1ec6-1aee-b65a7b783d55"><a class="anchor" href="#_2c38d098-d83a-7f2e-5a5f-16fc80a5bf5e"></a><a class="header" href="#_2c38d098-d83a-7f2e-5a5f-16fc80a5bf5e">10.5　SMPC 应用支撑层</a></h2>
+
+<p id="_3a437e41-7d8a-6917-cfef-6b94de4d4a54">SMPC 应用支撑是指利用 SMPC 计算功能完成的处理用户数据的典型共性应用功能。SMPC 应用支撑层目前主要由联合统计、联合建模/预测、隐匿查询、样本对齐等组成，并将在将来的 SMPC 技术应用过程中继续丰富。SMPC 应用支撑层通过调用 SMPC 服务接口访问 SMPC 系统来实现 SMPC 应用支撑功能。</p>
+
+<p id="_99d97098-336d-192b-44b5-d93997badb38">a) 联合统计</p>
+
+<p id="_3d9b8130-a796-fda7-2c63-15cb855e8bc6">完成多方数据的统计计算（例如总和、方差、极值等），除了输出的统计计算结果，不泄露输入数据的任何信息。持有输入数据的各方作为数据提供者，并根据所使用的不同 SMPC 机制、运行不同的 SMPC 设备：可以是 SS-SMPC 客户端、GC-SMPC 计算服务端或 HE-SMPC 客户端等。根据所使用的不同 SMPC 机制，结果获取者运行 SS-SMPC 客户端、GC-SMPC 计算服务端或 HE-SMPC 客户端等，获得联合统计的计算结果。如果使用 SS-SMPC 机制和 HE-SMPC 机制，还分别有 SS-SMPC 计算服务端和 HE-SMPC 计算服务端等，用于协同完成联合统计计算功能。</p>
+
+<p id="_403a2844-8672-2372-0043-4f81b973a3f9">b) 联合建模</p>
+
+<p id="_edc66367-a0ba-9474-1132-c02cede4a93e">完成基于多方数据的模型训练（例如逻辑回归、梯度提升决策树等），除了输出的模型参数，不泄露输入数据的任何信息。持有用于模型训练的输入数据的各方作为数据提供者，并根据所使用的不同 SMPC 机制、运行不同的 SMPC 设备：可以是 SS-SMPC 客户端、GC-SMPC 计算服务端或 HE-SMPC 客户端等。根据所使用的不同 SMPC 机制，结果获取者运行 SS-SMPC 客户端、GC-SMPC 计算服务端或 HE-SMPC 客户端等，获得模型参数结果。如果使用 SS-SMPC 机制和 HE-SMPC 机制，还分别有 SS-SMPC 计算服务端和 HE-SMPC 计算服务端等，用于协同完成联合建模计算功能。</p>
+
+<p id="_1b29ec50-e9a9-fb9f-b62f-69ab8b4104ee">c) 联合预测</p>
+
+<p id="_96ab844a-0403-fd7f-a7f3-75442acd034a">完成基于模型的预测计算并保护各方的数据隐私性，除了输出的预测结果，不泄露输入数据和模型参数的任何信息。持有预测模型和输入数据的各方均作为数据提供者，并根据所使用的不同 SMPC 机制、运行不同的 SMPC 设备：可以是 SS-SMPC 客户端、GC-SMPC 计算服务端或 HE-SMPC 客户端等。根据所使用的不同 SMPC 机制，结果获取者运行 SS-SMPC 客户端、GC-SMPC 计算服务端或 HE-SMPC 客户端等，获得联合预测结果。如果使用 SS-SMPC 机制和 HE-SMPC 机制，还分别有 SS-SMPC 计算服务端和 HE-SMPC 计算服务端等，用于协同完成联合预测计算功能。</p>
+
+<p id="_5af9782a-de44-58ab-a4f9-073b8fb2ee00">d) 隐匿查询</p>
+
+<p id="_1da9888b-7d27-a14c-ebed-46f988020328">查询方设定查询条件、完成查询操作，查询方不能获得除查询结果以外的任何信息，查询服务方不能获得查询条件参数的任何信息。查询方运行 PIR 客户端设备、获得查询结果，查询服务方运行 PIR 计算服务端、提供隐匿查询服务。</p>
+
+<p id="_e6a1cf48-20de-0167-5a61-42eb24d6184f">e) 样本对齐</p>
+
+<p id="_1bad2ff9-d8c1-b886-ddb4-101bad019dd2">完成多方样本数据集合的交集计算，除了输出的样本交集元素，不泄露各方样本数据集合的任何信息。各参与方分别运行各自的 PSI 计算服务端设备，多个 PSI 计算服务端协同完成样本对齐计算功能。</p>
+</div></div><div id="_f0276038-8b7a-0413-fecb-0c93c16fdf14"><h1 id="_1d0aaeb1-6418-2abf-8061-8be51d95fcd8"><a class="anchor" href="#_f0276038-8b7a-0413-fecb-0c93c16fdf14"></a><a class="header" href="#_f0276038-8b7a-0413-fecb-0c93c16fdf14">11　附录A（资料性） SMPC 系统部署模式</a></h1><div id="_e3f2c702-9b7c-810d-5f56-861a29d0b8cc"><h2 id="_66b65153-75ec-b97d-7337-66d4c8d286f5"><a class="anchor" href="#_e3f2c702-9b7c-810d-5f56-861a29d0b8cc"></a><a class="header" href="#_e3f2c702-9b7c-810d-5f56-861a29d0b8cc">11.1　A.1 对等模式</a></h2>
+
+<p id="_cbab8072-fdc5-9d1a-4e64-ffafb81dbf5d">在对等模式下，如图 A.1 和图 A.2 所示，SMPC 系统包括多个对等的 SMPC 计算服务端节点，按照如下方式承担 SMPC 协议的角色、执行 SMPC 协议。</p>
+
+<p id="_b9cc1e68-8932-2974-9183-bdb5023720c1">a) SMPC 计算服务端同时承担数据提供者与计算提供者。SMPC 节点将原始输入处理为输入因子并发送给其他 SMPC 节点，所有 SMPC 节点基于输入因子及计算过程中交换的中间因子进行计算，得到输出因子，并将输出因子发送给结果获取者。</p>
+
+<p id="_937a2624-5623-0f26-1192-d8f3e93af784">b) 结果获取者（图中省略表示）可以是部分或者全部的 SMPC 计算服务端。例如，2 个参与方执行 GC-SMPC 协议，双方都同时是数据提供者与计算提供者，可以是单方获得结果，也可以是双方都获得结果；或者，多个参与方分别持有原始输入，各自将原始输入按照秘密分享方案拆分后的份额分别发送至各参与方，然后按照 SS-SMPC 协议执行，各参与方计算得到输出因子，从其他参与方获取足够输出因子后、计算最终结果；或者，多个参与方执行 PSI 协议，各参与方都同时持有各自的元素集合，协议执行之后部分参与方或全部参与方得到交集元素结果。</p>
+
+<p id="_5f1b8283-800a-4d39-ca21-026da405db4f">c) 在对等模式下，SMPC 系统各节点的通信方式如下：</p>
+
+<p id="_95a480c5-3984-88b2-c848-0b07e689c3f1">1) SMPC 计算服务端节点可以是网状组网，如图 A.1 所示，例如，各参与方之间相互直接通信、协同执行 SMPC 协议；</p>
+
+<p id="_c0b7315f-1c89-b529-6c08-6835b0bafda9">2) SMPC 计算服务端节点可以是星状组网，如图 A.2 所示，例如，服务器分别和多个移动设备通信、协同执行 SMPC 协议；</p>
+
+<p id="_24d3d8f7-c055-3c8c-92bd-a85fa0353d64">3) 可选的 SMPC 受信辅助服务端与其他参与方可存在通信（图中省略表示）。</p>
+
+<p id="_99a5ff39-26a3-d0a0-e3f5-75eae7695ed0">[FIGURE] 图 A.1 对等模式——网状组网方式</p>
+
+<p id="_d2fd37d2-08dc-831d-9c84-9069a5d144e2">[FIGURE] 图 A.2 对等模式——星状组网方式</p>
+</div><div id="_1ea32317-3edc-5649-d721-47a1b16ce4de"><h2 id="_b75bd917-189e-e752-2142-b4360c75b908"><a class="anchor" href="#_1ea32317-3edc-5649-d721-47a1b16ce4de"></a><a class="header" href="#_1ea32317-3edc-5649-d721-47a1b16ce4de">11.2　A.2 客户端-计算服务端模式</a></h2>
+
+<p id="_84c9e2fe-1f1f-e24a-5925-058f21314a2b">在客户端-计算服务端模式下，如图 A.3 和图 A.4 所示，SMPC 系统包括 SMPC 客户端和 SMPC 计算服务端，按照如下方式承担 SMPC 协议的角色、执行 SMPC 协议。</p>
+
+<p id="_6109c40a-18f9-faca-cfb9-c5dfd8e9e3d4">a) SMPC 客户端承担数据提供者，SMPC 计算服务端承担计算提供者。SMPC 客户端将原始输入处理为输入因子并发送给 SMPC 计算服务端，多个 SMPC 计算服务端基于输入因子及中间因子进行计算，得到输出因子，并将其发送给结果获取者（图中省略表示）。例如，多个 SMPC 计算服务端按照 SS-SMPC 协议协同处理输入因子，直至得到输出因子。</p>
+
+<p id="_936796ac-96a6-3a33-f5ed-e794474b09f1">b) 结果获取者可以是部分或者全部 SMPC 客户端。</p>
+
+<p id="_b96b306a-46dc-7215-aaf1-bdf92af357ef">c) 在客户端-计算服务端模式下，SMPC 系统各节点的通信方式如下：</p>
+
+<p id="_e451c4c5-b54d-b6c7-f554-bc74cf42a9ce">1) 所有 SMPC 计算服务端可直接从 SMPC 客户端获得输入因子，如图 A.3 所示；</p>
+
+<p id="_03fb2377-045a-8d16-4841-230389e29909">2) 或者，部分 SMPC 计算服务端直接从 SMPC 客户端获得输入因子，其他 SMPC 计算服务端从已获得输入因子的 SMPC 计算服务端获得对输入因子计算处理后得到的中间因子，如图 A.4 所示；</p>
+
+<p id="_b90028aa-cd29-8b89-542c-96dfe417aef0">3) 可选的 SMPC 受信辅助服务端与 SMPC 计算服务端可存在通信（图中省略表示）。</p>
+
+<p id="_a3d905c5-a23a-93cb-fdd7-e39173b9400c">[FIGURE] 图 A.3 客户端-计算服务端模式：所有计算提供者与数据提供者通信</p>
+
+<p id="_ad476b0e-2f2b-ecac-8b25-49761127e688">[FIGURE] 图 A.4 客户端-计算服务端模式：部分计算提供者与数据提供者通信</p>
+</div><div id="_7360af4c-7140-1565-e268-e85efe9beb20"><h2 id="_5ffc0863-fa19-35a2-ee0b-fc54728ddf80"><a class="anchor" href="#_7360af4c-7140-1565-e268-e85efe9beb20"></a><a class="header" href="#_7360af4c-7140-1565-e268-e85efe9beb20">11.3　A.3 混合模式</a></h2>
+
+<p id="_dc9cd8b8-9a4f-8c39-1e78-81559b1b9283">在混合模式下，如图 A.5 所示，SMPC 系统包括 SMPC 客户端和 SMPC 计算服务端，按照如下方式承担 SMPC 协议的角色、执行 SMPC 协议。</p>
+
+<p id="_9a78b6ca-c33b-7912-5e56-7e273a20e2ab">a) SMPC 客户端承担数据提供者，SMPC 计算服务端同时承担计算提供者和数据提供者。</p>
+
+<p id="_fd481a40-81bc-7371-6bd8-430cb50d1ada">b) SMPC 客户端将部分原始输入处理为输入因子并发送给 SMPC 计算服务端，SMPC 计算服务端将部分原始输入处理为输入因子并发送给其他 SMPC 计算服务端。然后，SMPC 计算服务端基于来自于全部数据提供者（包括 SMPC 客户端和 SMPC 计算服务端）的输入因子进行计算处理，最终获得输出因子，并将其发送给结果获取者（图中省略）。例如，数据提供者 1 和 2 将作为 SMPC 客户端按照 SS-SMPC 协议将输入因子发送给多个 SMPC 计算服务端（作为计算提供者），然后 SMPC 计算服务端（同时作为计算提供者和数据提供者）之间又按照 GC-SMPC 协议处理其中部分数据。</p>
+
+<p id="_6b582956-3482-4f68-a8dd-9975f696f7f5">c) 可选的 SMPC 受信辅助服务端与 SMPC 计算服务端可存在通信（图中省略表示）。</p>
+
+<p id="_14def8cc-26a2-decb-ab62-1670a1653694">[FIGURE] 图 A.5 混合模式</p>
+</div></div><br /><div><h1 class="Section3" id="_14e63367-9906-2bc2-2ac9-cff85700f801">参考文献</h1>
+
+<p id="_842a863b-a9aa-b856-8629-301b7e65e383">[1] ISO/IEC 4922-1:2023　Information security—Secure multiparty computation—Part 1:General</p>
+
+<p id="_d3b32452-ee65-18fb-d394-59f1daebab7a">[2] A.Yao.Protocols for Secure Computations.23rd Annual Symposium on Foundations of Computer Science (FOCS),1982.</p>
+
+<p id="_1c379dc3-709c-ad4e-e1fe-e2ab3a783874">[3] A.Yao.How to Generate and Exchange Secrets.27th Annual Symposium on Foundations of Computer Science (FOCS),1986.</p>
+
+<p id="_1e1e0caa-bd84-96ec-3c8b-cfc3fb4c1aa3">[4] D.Beaver.Efficient Multiparty Protocols Using Circuit Randomization.11th Annual International Cryptology Conference (CRYPTO),1991.</p>
+
+<p id="_1afc924e-1e0a-7d4a-610d-c6785155cda3">[5] I.Damgard, V.Pastro, N.Smart, and S.Zakarias.Multiparty Computation from Somewhat Homomorphic Encryption.32nd Annual International Cryptology Conference (CRYPTO),2012.</p>
+
+<p id="_7a6c63ef-16d4-5c00-a9dd-6e653c09ef52">[6] P.Bogetoft, D.Christensen, I.Damgard, et al..Secure Multiparty Computation Goes Live.13th International Conference on Financial Cryptography and Data Security (FC),2009.</p>
+
+<p id="_28ce6cf9-9e29-d7d1-a640-ddd922356a37">[7] P.Mohassel, P.Rindal.ABY3: A Mixed Protocol Framework for Machine Learning.25th ACM Conference on Computer and Communications Security (CCS),2018.</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>

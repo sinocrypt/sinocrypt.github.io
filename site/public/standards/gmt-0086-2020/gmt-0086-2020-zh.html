@@ -1,0 +1,2748 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>基于SM9标识密码算法的密钥管理系统技术规范</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0086-2020/" title="Standard record page">GM/T 0086—2020</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/c32c8844bcf45d8fee4858cf91547c626fef841c8eb427c089721a18ee2929d8">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0086-2020</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0086—2020</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">基于SM9标识密码算法的密钥管理系统技术规范</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Specification of key management system based on SM9 identity cryptography algorithm</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_012c9e8b-e733-0439-989c-e8c63a56b65a">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_ef561c13-88e0-6589-c234-f0b4098c9ff8">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_7a354730-2e1f-dd10-0f9b-d519bf013477">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_eb9ec12c-e65c-ebb2-eb89-138e49fc5ffb">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_585331cf-2063-7691-7a2c-c1b475ed86e8">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_e605527d-f85c-e7a4-736a-a18e9cedd7e1">      
+  
+  7　缩略语
+</a></li>
+<li class="h1"><a href="#_22e8151c-2352-9bfe-644c-9dd32d15bcfe">      
+  
+  8　基本特征描述
+</a></li>
+<li class="h1"><a href="#_bdc5e88f-7359-19e4-fc06-f69a92683765">      
+  
+  9　标识密钥管理系统架构
+</a></li>
+<li class="h1"><a href="#_fe55e81d-b580-53e2-187f-72a42fcfd8ea">      
+  
+  10　标识密钥管理系统组成与功能
+</a></li>
+<li class="h2"><a href="#_1b886b63-2eba-a917-2a0d-577dc8d0ef89">      
+  
+  10.1　私钥生成系统
+</a></li>
+<li class="h2"><a href="#_d97c4082-3a7f-182d-f484-006399910f25">      
+  
+  10.2　注册服务系统
+</a></li>
+<li class="h2"><a href="#_d8031037-f02b-540a-c623-37ae0d24e325">      
+  
+  10.3　公开参数服务系统
+</a></li>
+<li class="h2"><a href="#_b60b080e-702d-f5d6-69cb-a6ff42cdfd9a">      
+  
+  10.4　终端实体
+</a></li>
+<li class="h2"><a href="#_69897eaa-7cab-d4b8-8a72-73cf1b454987">      
+  
+  10.5　本地代理
+</a></li>
+<li class="h1"><a href="#_b5cdb9ce-dd51-f244-0ec2-20c241f94d53">      
+  
+  11　密钥管理基本要求
+</a></li>
+<li class="h2"><a href="#_133633d6-29c5-4daa-44b2-7dc9a02cd694">      
+  
+  11.1　密钥申请登录认证
+</a></li>
+<li class="h2"><a href="#_497af880-e8dc-723e-57f6-b9657a92cf6f">      
+  
+  11.2　密钥生成
+</a></li>
+<li class="h2"><a href="#_2bc1db15-8932-21db-9bcb-5553879a2686">      
+  
+  11.3　密钥传输
+</a></li>
+<li class="h2"><a href="#_59212c64-7c51-d48e-6ea9-6d4daba086a9">      
+  
+  11.4　密钥存储
+</a></li>
+<li class="h2"><a href="#_ebb88450-d47e-b4a8-21a8-3e23655cbb81">      
+  
+  11.5　密钥更新
+</a></li>
+<li class="h2"><a href="#_12eb1271-6dbf-64b8-c0ed-8323994c1317">      
+  
+  11.6　密钥注销
+</a></li>
+<li class="h2"><a href="#_eb961ad2-3f0b-823b-2ed8-a9770555eae0">      
+  
+  11.7　密钥备份
+</a></li>
+<li class="h2"><a href="#_147b76a4-d75a-7252-4964-0661e434bda6">      
+  
+  11.8　密钥恢复
+</a></li>
+<li class="h2"><a href="#_b8b112cc-4539-051f-1185-332ab376ed94">      
+  
+  11.9　系统主密钥管理
+</a></li>
+<li class="h1"><a href="#_ef713cec-6a54-d934-25ca-d062c45ed4e7">      
+  
+  12　标识密钥管理系统密码使用
+</a></li>
+<li class="h2"><a href="#_669db9da-fbef-7906-b738-f7d196e626eb">      
+  
+  12.1　密码算法使用
+</a></li>
+<li class="h2"><a href="#_04f50aa2-b2d7-1168-a866-14cdec13e752">      
+  
+  12.2　密码设备
+</a></li>
+<li class="h1"><a href="#_9f2c7b91-9388-f34e-af9c-0ea1529e7156">      
+  
+  13　密钥管理安全操作流程
+</a></li>
+<li class="h2"><a href="#_577fc125-f3c6-aecb-b82f-12526f41ca2a">      
+  
+  13.1　系统初始化流程
+</a></li>
+<li class="h2"><a href="#_d2db384e-9b17-d7ec-d7da-6a88aa142379">      
+  
+  13.2　密钥载体初始化
+</a></li>
+<li class="h2"><a href="#_6653cfbc-a447-6938-c2d4-fcffb35fff23">      
+  
+  13.3　用户密钥生成流程
+</a></li>
+<li class="h2"><a href="#_3372228c-5c51-c468-50b0-3a08b4f853cf">      
+  
+  13.4　标识状态发布流程
+</a></li>
+<li class="h2"><a href="#_4864193f-fb0c-6b7d-ac49-fb8332570fee">      
+  
+  13.5　更新用户标识密钥状态流程
+</a></li>
+<li class="h2"><a href="#_e601d39d-46d4-1de9-4b3f-32df30d28e07">      
+  
+  13.6　恢复用户标识密钥状态流程
+</a></li>
+<li class="h2"><a href="#_61514a84-c8ce-9538-769c-72f84d230c81">      
+  
+  13.7　用户信息状态查询与响应流程
+</a></li>
+<li class="h2"><a href="#_bc08d2a4-ca50-f2aa-a1bd-02bf1b93e8b9">      
+  
+  13.8　主密钥更新流程
+</a></li>
+<li class="h1"><a href="#_2aa19d47-144e-0e34-d765-f6b9635e71fc">      
+  
+  14　标识密钥管理系统建设与安全防护
+</a></li>
+<li class="h2"><a href="#_a8584077-87e2-59a8-205a-463f6b4c5cc5">      
+  
+  14.1　系统建设
+</a></li>
+<li class="h2"><a href="#_c7d78e41-f6bb-fc18-270e-ed918c131a0d">      
+  
+  14.2　安全防护设置
+</a></li>
+<li class="h1"><a href="#_5bb7aad9-0ad1-e562-2c69-693857cbc39f">      
+  
+  15　安全管理要求
+</a></li>
+<li class="h2"><a href="#_3ef21be9-88b8-1078-31cc-261561ed9f36">      
+  
+  15.1　安全管理机制
+</a></li>
+<li class="h2"><a href="#_b8039a64-dab9-29ad-dbfa-6e727233575f">      
+  
+  15.2　人员管理
+</a></li>
+<li class="h2"><a href="#_5a8ceb40-d69b-19c2-c4bb-ef0af4fada1d">      
+  
+  15.3　管理制度
+</a></li>
+<li class="h2"><a href="#_72844464-a57c-5e9e-4244-9b9172e9ef47">      
+  
+  15.4　审计管理
+</a></li>
+<li class="h2"><a href="#_dabad02a-551b-ab57-b973-31b4788321a8">      
+  
+  15.5　管理平台
+</a></li>
+<li class="h1"><a href="#_1dac16d5-015e-7b0e-4e19-c3be696af689">      
+  
+  16　标识密钥管理系统层次结构
+</a></li>
+<li class="h2"><a href="#_259efb7d-b9b6-4cab-8757-ec3d7640a1bf">      
+  
+  16.1　标识密钥管理系统类型
+</a></li>
+<li class="h2"><a href="#_9602d660-4336-7992-e13d-dda94d9e189f">      
+  
+  16.2　区分 KMS 的标识
+</a></li>
+<li class="h2"><a href="#_c5e9d824-0f77-d502-b08d-5e2c38e27b8d">      
+  
+  16.3　注册下级 KMS
+</a></li>
+<li class="h2"><a href="#_65160b4b-9599-5e2e-5641-660fde15d7ba">      
+  
+  16.4　下级 KMS 主密钥生成流程
+</a></li>
+<li class="h2"><a href="#_3354bd73-ade8-1fff-8999-a5fa7906555b">      
+  
+  16.5　下级 KMS 主密钥发布
+</a></li>
+<li class="h2"><a href="#_c62a1afe-e0e1-57b2-7617-fc7c4eebff15">      
+  
+  16.6　验证 KMS 主密钥
+</a></li>
+<li class="h1"><a href="#_bba8876b-b7ea-736c-f3e6-e52e37899a22">      
+  
+  17　附录A（规范性）密码算法的 OID 与算法标识
+</a></li>
+<li class="h1"><a href="#_a14f4b4c-d999-b604-de4c-7aa3d411ddb0">      
+  
+  18　附录B（资料性）标识密钥管理系统网络结构
+</a></li>
+<li class="h1"><a href="#_cde2ca8a-4ae2-c6c5-34bf-f2fe9ef04ecc">      
+  
+  19　附录C（资料性）用户第一次申请密钥流程
+</a></li>
+<li class="h1"><a href="#_59bb843f-2b4d-a8bd-a22a-24f76e065095">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_012c9e8b-e733-0439-989c-e8c63a56b65a"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_012c9e8b-e733-0439-989c-e8c63a56b65a"></a><a class="header" href="#_012c9e8b-e733-0439-989c-e8c63a56b65a">1　范　围</a></h1><p id="_68f1a748-076a-3721-f6cc-0a62ce35cf9b">本文件规定了基于SM9标识密码算法的密钥管理系统架构及其建设要求。该架构可作为基于标识密码应用的普适性基础标准，为其提供密钥生成、管理以及公开参数查询等服务。</p><p id="_508cb9a0-79b9-88cb-d42b-c8afcf24c7d2">本文件适用于指导基于SM9标识密码的标识密钥管理系统设计、建设和管理，也可以用于相关系统的检测。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_121798d0-d9cf-e7cf-c6c3-7cfa4d9f3978">GB/T 2887—2011　计算机场地通用规范</p>
+
+<p id="_83537f38-8796-4180-cde9-21d59335c828">GB/T 9361—2011　计算机场地安全要求</p>
+
+<p id="_878ae80e-4dfb-4357-bfaa-414a3dcfd568">GB 50174—2017　数据中心设计规范</p>
+
+<p id="_2ad52e5c-6308-34a4-91e5-7cb5b2f632b1">GB/T 24363　信息安全技术　信息安全应急响应计划规范</p>
+
+<p id="_7b0e4429-1580-7727-4f75-91dc711eb755">GB/T 32905　信息安全技术　SM3 密码杂凑算法</p>
+
+<p id="_ccb00a33-a716-8e8c-0e26-ed69767efeba">GB/T 32907　信息安全技术　SM4 分组密码算法</p>
+
+<p id="_12ca34c9-53f4-570e-0471-0dbc4871ec91">GB/Z 24364　信息安全技术　信息安全风险管理指南</p>
+
+<p id="_a21bf668-e2d0-1710-b3df-b9930692db6f">GM/T 0044（所有部分）　SM9 标识密码算法</p>
+
+<p id="_c02e257c-047e-5d9f-83c2-5a5d96d748ee">GM/T 0057　基于 HBC 技术的身份鉴别规范</p>
+
+<p id="_4d89b558-95dc-df21-a30e-d3db2918ccfd">GM/Z 4001　密码术语</p>
+</div><div id="_ef561c13-88e0-6589-c234-f0b4098c9ff8"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_ef561c13-88e0-6589-c234-f0b4098c9ff8"></a><a class="header" href="#_ef561c13-88e0-6589-c234-f0b4098c9ff8">3　目　次</a></h1><p id="_9535310d-2a94-c11f-50c7-8d8f9d5525b5">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 3 5 基本特征描述 …… 3 6 标识密钥管理系统架构 …… 3 7 标识密钥管理系统组成与功能 …… 4 7.1 私钥生成系统 …… 4 7.2 注册服务系统 …… 5 7.3 公开参数服务系统 …… 6 7.4 终端实体 …… 7 7.5 本地代理 …… 7 8 密钥管理基本要求 …… 7 8.1 密钥申请登录认证 …… 7 8.2 密钥生成 …… 7 8.3 密钥传输 …… 7 8.4 密钥存储 …… 8 8.5 密钥更新 …… 8 8.6 密钥注销 …… 8 8.7 密钥备份 …… 8 8.8 密钥恢复 …… 8 8.9 系统主密钥管理 …… 9 9 标识密钥管理系统密码使用 …… 9 9.1 密码算法使用 …… 9 9.2 密码设备 …… 9 10 密钥管理安全操作流程 …… 10 10.1 系统初始化流程 …… 10 10.2 密钥载体初始化 …… 10 10.3 用户密钥生成流程 …… 10 10.4 标识状态发布流程 …… 11 10.5 更新用户标识密钥状态流程 …… 12 10.6 恢复用户标识密钥状态流程 …… 12 10.7 用户信息状态查询与响应流程 …… 12 10.8 主密钥更新流程 …… 13 11 标识密钥管理系统建设与安全防护 …… 13 11.1 系统建设 …… 13 11.2 安全防护设置 …… 13 12 安全管理要求 …… 15 12.1 安全管理机制 …… 15 12.2 人员管理 …… 15 12.3 管理制度 …… 16 12.4 审计管理 …… 16 12.5 管理平台 …… 16 13 标识密钥管理系统层次结构 …… 16 13.1 标识密钥管理系统类型 …… 16 13.2 区分 KMS 的标识 …… 17 13.3 注册下级 KMS …… 17 13.4 下级 KMS 主密钥生成流程 …… 17 13.5 下级 KMS 主密钥发布 …… 18 13.6 验证 KMS 主密钥 …… 18 附录A（规范性）密码算法的 OID 与算法标识 …… 19 附录B（资料性）标识密钥管理系统网络结构 …… 20 附录C（资料性）用户第一次申请密钥流程 …… 21 参考文献 …… 23</p></div><div id="_7a354730-2e1f-dd10-0f9b-d519bf013477"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_7a354730-2e1f-dd10-0f9b-d519bf013477"></a><a class="header" href="#_7a354730-2e1f-dd10-0f9b-d519bf013477">4　前　言</a></h1><p id="_33fdb228-fc4a-db0f-5a75-d536cab23154">本文件按照GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_cdbafb0c-9a50-97aa-0ee6-62124f95a0dd">本文件起草单位：上海信息安全工程技术研究中心、北京国脉信安科技有限公司、航天信息股份有限公司、深圳奥联信息安全技术有限公司、三未信安科技发展有限公司。</p><p id="_65423c9e-b7f3-c519-26ab-508455a01906">本文件主要起草人：袁文恭、袁峰、王晓春、郭宝安、蔡先勇、张岳公、封维端、张立圆、王学进、蒋楠、药乐、陈祎。</p></div><div id="_eb9ec12c-e65c-ebb2-eb89-138e49fc5ffb"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_eb9ec12c-e65c-ebb2-eb89-138e49fc5ffb"></a><a class="header" href="#_eb9ec12c-e65c-ebb2-eb89-138e49fc5ffb">5　引　言</a></h1><p id="_a860b334-e48b-c46f-5889-243922175656">本文件依据我国SM9标识密码算法的应用需求而制定，给出了基于SM9标识密码的标识密钥管理系统（简称标识密钥管理系统）完整的架构包含组成说明、功能要求和技术规范，还给出了用户标识密钥（本文件中特指私钥）的申请、生成、签发、下载、更新、作废、验证以及公开参数查询等实现流程。</p></div><div id="_585331cf-2063-7691-7a2c-c1b475ed86e8"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_585331cf-2063-7691-7a2c-c1b475ed86e8"></a><a class="header" href="#_585331cf-2063-7691-7a2c-c1b475ed86e8">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_b400998f-5665-3d93-57d2-c654abd4c9ff">GM/T 0044（所有部分）和 GM/Z 4001 界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-鉴别-authentication"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-鉴别-authentication"></a><a class="header" href="#term-鉴别-authentication">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>鉴别</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>authentication</dfn></b></p>
+<p id="_9e8d2bce-f131-d4eb-eeac-8ed2e247c7d0">确认一个实体所声称的身份或属性。</p>
+
+
+<div id="term-鉴别凭证-authentication-credentials_AC"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-鉴别凭证-authentication-credentials_AC"></a><a class="header" href="#term-鉴别凭证-authentication-credentials_AC">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>鉴别凭证；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>authentication credentials;AC</dfn></b></p>
+<p id="_1b877295-9749-09e5-7911-ea6f704423dd">对用户进行身份鉴别时，被鉴别方提供的有效可信证据。</p>
+
+
+<div id="term-双线性对-bilinear-pairing"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-双线性对-bilinear-pairing"></a><a class="header" href="#term-双线性对-bilinear-pairing">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>双线性对</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>bilinear pairing</dfn></b></p>
+<p id="_d3ffb91e-cbac-11ff-8204-f5213d889ecf">线性空间上的一种函数，其定义为：设 V 是数域 F 上的一个线性空间，f(α,β) 是 V 上一个二元函数，对∀α,β∈V，f 确定 F 中唯一的数 f(α,β) 与之对应。若对∀α,α₁,α₂,β,β₁,β₂∈V，k₁,k₂∈F，f(α,β) 满足 f(α,k₁β₁+k₂β₂)=k₁f(α,β₁)+k₂f(α,β₂)；和 f(k₁α₁+k₂α₂,β)=k₁f(α₁,β)+k₂f(α₂,β)，则称 f(α,β)为 V 上的一个双线性函数，α,β 为双线性对。</p>
+
+
+<div id="term-用户加密密钥-encryption-key"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-用户加密密钥-encryption-key"></a><a class="header" href="#term-用户加密密钥-encryption-key">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>用户加密密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>encryption key</dfn></b></p>
+<p id="_31ed1d61-319e-491b-1dbc-318acf5a3205">由标识密钥管理系统将用户唯一标识利用加密主私钥进行计算产生的密钥，并下发给用户用于加密、解密和密钥协商。</p>
+
+
+<div id="term-加密主密钥-encryption-master-key"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-加密主密钥-encryption-master-key"></a><a class="header" href="#term-加密主密钥-encryption-master-key">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>加密主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>encryption master key</dfn></b></p>
+<p id="_3d76012e-2c01-cbaa-98f8-b6e63514ea17">标识密钥管理系统的主加密密钥对，包括加密主私钥和加密主公钥，用于进行数字加密、解密和为用户生成用户加密密钥。</p>
+
+
+<div id="term-标识符-identifier_ID"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-标识符-identifier_ID"></a><a class="header" href="#term-标识符-identifier_ID">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>标识符；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identifier;ID</dfn></b></p>
+<p id="_6313ff86-cdd8-6078-f95f-3c0c04c7f56d">唯一标识某一对象的一个数据项序列。</p><p id="_84522561-efc5-4d87-d404-b634031f14c4">注：在本文件中用标识符 ID 代表身份标识 Identity，当进行密码运算时，见 GM/T 0081 中定义的结构。</p>
+
+
+
+
+<div id="term-标识-identity"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-标识-identity"></a><a class="header" href="#term-标识-identity">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>标识</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identity</dfn></b></p>
+<p id="_21f7860e-f895-7f11-f582-a9d22b5fb8e0">可唯一确定一个实体身份的信息。标识应由实体无法否认的信息组成，如实体的可识别名称、电子邮箱、身份证号、电话号码等。</p>
+
+
+<div id="term-基于标识的密码技术-identity-based-cryptography_IBC"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-基于标识的密码技术-identity-based-cryptography_IBC"></a><a class="header" href="#term-基于标识的密码技术-identity-based-cryptography_IBC">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>基于标识的密码技术-；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identity-based cryptography;IBC</dfn></b></p>
+<p id="_c98ee245-a7d5-d62e-32ea-16b7c0b1fee6">在指定应用范围内基于用户唯一性身份标识和系统主密钥而生成用户密钥的密码机制。</p>
+
+
+<div id="term-密钥生成中心-key-generation-center_KGC"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-密钥生成中心-key-generation-center_KGC"></a><a class="header" href="#term-密钥生成中心-key-generation-center_KGC">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥生成中心；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key generation center;KGC</dfn></b></p>
+<p id="_07710e69-641d-3161-82b4-aa4c13dad93e">负责系统参数、主密钥、用户密钥管理、用户注册管理的服务机构。</p>
+
+
+<div id="term-标识密钥管理系统-key-management-system_KMS"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-标识密钥管理系统-key-management-system_KMS"></a><a class="header" href="#term-标识密钥管理系统-key-management-system_KMS">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>标识密钥管理系统；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key management system;KMS</dfn></b></p>
+<p id="_f51bcae9-5a0d-dc8c-bd3a-6c6366a03f1e">支撑 KGC 可信机构的 SM9 标识密钥注册、生成、管理、发布的信息系统。</p>
+
+
+<div id="term-主密钥-master-key"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-主密钥-master-key"></a><a class="header" href="#term-主密钥-master-key">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>master key</dfn></b></p>
+<p id="_9d454dc7-75da-c365-052b-9332842fcd27">处于标识密码密钥分层结构最顶层的密钥，包括主私钥和主公钥，主私钥由 KMS 通过随机数发生器产生，主公钥由主私钥结合系统参数产生，其中主公钥公开，主私钥由 KMS 秘密保存。</p><p id="_8a9c2800-2994-9b71-997c-6489e7b6db50">注：本文件中，签名系统的主密钥与加密系统的主密钥不同。数字签名算法属于签名系统，其主密钥为签名主密钥包含签名主私钥和签名主公钥；密钥交换协议、密钥封装机制和公钥加密算法属于加密系统，其主密钥为加密主密钥包含加密主私钥和加密主公钥。KMS 用主私钥和用户的标识生成用户的私钥。</p>
+
+
+
+
+<div id="term-私钥生成器-private-key-generator"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-私钥生成器-private-key-generator"></a><a class="header" href="#term-私钥生成器-private-key-generator">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>私钥生成器</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>private key generator</dfn></b></p>
+<p id="_93837541-a547-9ea8-5b60-cb56cfa8504b">用以生成用户签名和加密私钥的设备或系统。</p>
+
+
+<div id="term-公开参数服务-public-parameter-service"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-公开参数服务-public-parameter-service"></a><a class="header" href="#term-公开参数服务-public-parameter-service">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>公开参数服务</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>public parameter service</dfn></b></p>
+<p id="_b978f3d8-66f4-6819-ee65-1849ea35dc30">用于发布基于标识的密码技术中公开参数、私钥生成策略、用户标识信息和状态等数据的应用服务。通常采用发布服务方式实现该功能。</p>
+
+
+<div id="term-用户签名密钥-signature-key"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-用户签名密钥-signature-key"></a><a class="header" href="#term-用户签名密钥-signature-key">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>用户签名密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signature key</dfn></b></p>
+<p id="_dc70f466-7587-ee89-3028-cb8bdbc6c765">由标识密钥管理系统将用户唯一标识利用签名主私钥进行计算产生的密钥，并下发给用户用于数字签名和验签。</p>
+
+
+<div id="term-签名主密钥-signature-master-key"><h2 class="TermNum" id="_5893a3cd-98a9-2c7f-f364-c28d5ed2292c"><a class="anchor" href="#term-签名主密钥-signature-master-key"></a><a class="header" href="#term-签名主密钥-signature-master-key">6.15</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signature master key</dfn></b></p>
+<p id="_8ec6f6a0-cc71-678e-7d2f-7238174d69d2">标识密钥管理系统的主签名密钥对，包括签名主私钥和签名主公钥，用于进行数字签名、验签和为用户生成用户签名密钥。</p>
+
+</div><div id="_e605527d-f85c-e7a4-736a-a18e9cedd7e1"><h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566"><a class="anchor" href="#_e605527d-f85c-e7a4-736a-a18e9cedd7e1"></a><a class="header" href="#_e605527d-f85c-e7a4-736a-a18e9cedd7e1">7　缩略语</a></h1><p id="_1826ab40-8d89-fe71-5c9b-eeed30ee270d">下列缩略语适用于本文件。</p><p id="_c924bddf-a424-8bb3-f8d3-95f8a25f87ea">IBC：基于标识的密码技术（Identity-Based Cryptography）</p><p id="_cd871106-aad9-8a4a-42fe-5b92f72dde26">KMS：标识密钥管理系统（Key Management System）</p><p id="_4a0654f0-db51-5c77-28d3-8ec34bb542fb">LA：本地注册代理（Local Agency）</p><p id="_4fc3b855-f9b6-d40e-8aff-8d4108990cad">OID：对象标识符（Object Identifier）</p><p id="_721ee4e9-c0eb-5e96-61ec-4fde85cc76d2">PKG：私钥生成系统（Private Key Generator）</p><p id="_415d16e8-bfc5-c1f9-788b-971ab741bb3d">PP：参数与策略（Parameter and Policy）</p><p id="_6f2313e5-4e6a-f4e9-f493-efaca96dba11">PPS：公开参数服务器（Public Parameter Server）</p><p id="_36e74592-d358-375f-87c3-b86127cb4250">RA：用户注册服务系统（Registration Agency）</p><p id="_9fbf8d57-2f0c-8075-5cd2-6ea033702986">URI：统一资源标识符（Uniform Resource Identifier）</p></div><div id="_22e8151c-2352-9bfe-644c-9dd32d15bcfe"><h1 id="_dcba6902-4d28-31f2-5fea-879e6d5d47c3"><a class="anchor" href="#_22e8151c-2352-9bfe-644c-9dd32d15bcfe"></a><a class="header" href="#_22e8151c-2352-9bfe-644c-9dd32d15bcfe">8　基本特征描述</a></h1><p id="_14d015d6-0cc3-4326-d8fc-cb6113bc7489">本文件给出的基于标识密码的标识密钥管理系统，由密钥管理系统 KMS 保持系统主密钥，为用户签发私钥，并通过安全方式传递给用户；用户的公钥计算可依据用户标识、公开参数和 SM9 相关算法。</p><p id="_dd9d424d-d4f4-757d-cb1b-ddd028738db3">本文件支持在线或离线方式为用户签发密钥。</p></div><div id="_bdc5e88f-7359-19e4-fc06-f69a92683765"><h1 id="_d3d4994d-e7de-9cf2-1ee4-378d30b4d7e6"><a class="anchor" href="#_bdc5e88f-7359-19e4-fc06-f69a92683765"></a><a class="header" href="#_bdc5e88f-7359-19e4-fc06-f69a92683765">9　标识密钥管理系统架构</a></h1><p id="_600ccb3e-87c6-3060-4698-3873f9e7d728">标识密钥管理系统组成包括三部分：注册服务部分、密钥生成部分和发布部分，见图 1。</p><p id="_48cae067-8aff-b97e-0559-9c81472ca832">[FIGURE] 图 1 标识密钥管理系统组成</p><p id="_345e8cc7-1757-2fd1-de9a-7e406189d6a7">标识密钥管理系统架构具体内容见图2，包括以下内容。</p><p id="_6b41fe48-d831-e53a-9acb-0ab5318eba7e">a) 私钥生成系统（PKG），是标识密钥管理系统的核心组成部分，为用户生成私钥，进行相关管理与查询服务。PKG 用系统主密钥和相关参数，生成用户私钥。PKG 接收用户注册服务系统发来的用户密钥生成申请，生成并返回用户私钥。</p><p id="_91a54491-8eea-7ffb-a3d9-522d1b9cd4fe">b) 用户注册服务系统（RA），用于用户密钥注册申请和本地代理接入服务，承担用户密钥申请注册、申请认证、申请管理，与 PKG 进行业务交流工作。在向 PKG 申请密钥时，为接入认证提供用户 ID 唯一性验证资料服务。用户注册服务系统可以通过本地代理（Local Agent）实现远程注册，本地代理设置于用户注册服务系统外部，用户通过本地的代理接入用户注册服务系统。本地代理作为远程代理的实体，承担为远程用户代理注册并申请密钥的功能。</p><p id="_65e08259-9673-9085-ae67-36b373d06440">c) 公开参数服务器（PPS），是面向用户的信息服务系统，公开参数包括可公开共享的密码参数、用户标识状态目录。PPS 提供公开可访问的地址，进行公开参数和策略的安全查询与分发。</p><p id="_cffea47c-333e-779e-e05c-dd9e9762d54b">d) 终端实体（User/Client），是应用系统的终端用户系统，直接或通过注册代理向私钥生成系统申请密钥，实现对自身私钥的存储和使用。</p><p id="_f8a77b95-d149-3e17-484d-cd9b2edeca89">e) 系统安全管理与防护，应依据国家规定，设置必要的安全管理机制和防护机制。</p><p id="_96d3c1da-c6cd-b99c-52bd-4979916928a2">[FIGURE] 图 2 标识密钥管理系统架构</p></div><div id="_fe55e81d-b580-53e2-187f-72a42fcfd8ea"><h1 id="_a71c0300-d374-fc1e-0a45-3209e094fe05"><a class="anchor" href="#_fe55e81d-b580-53e2-187f-72a42fcfd8ea"></a><a class="header" href="#_fe55e81d-b580-53e2-187f-72a42fcfd8ea">10　标识密钥管理系统组成与功能</a></h1><div id="_1b886b63-2eba-a917-2a0d-577dc8d0ef89"><h2 id="_e7575dbf-9a35-b7cb-2388-2c83c3d4e497"><a class="anchor" href="#_1b886b63-2eba-a917-2a0d-577dc8d0ef89"></a><a class="header" href="#_1b886b63-2eba-a917-2a0d-577dc8d0ef89">10.1　私钥生成系统</a></h2>
+
+<div id="_976bab5a-d3c4-b517-7e38-964830a64e48"><h3><a class="anchor" href="#_976bab5a-d3c4-b517-7e38-964830a64e48"></a><a class="header" href="#_976bab5a-d3c4-b517-7e38-964830a64e48">10.1.1　私钥生成系统组成</a></h3>
+
+<p id="_86245461-240c-73b3-73ab-10727e394fd2">私钥生成系统模块包括：</p>
+
+<p id="_d1d3b9c8-9a8a-a8cd-c530-8175413908d7">a) 私钥生成；</p>
+
+<p id="_7e72db7c-2e7e-c269-ab66-379af6ebf4d3">b) 密钥管理；</p>
+
+<p id="_72c6031a-543c-4a2f-f439-d25ab89dc0ec">c) 密码服务；</p>
+
+<p id="_00b9176e-3fa2-9f69-fc53-dc170aa7017d">d) 公开参数服务；</p>
+
+<p id="_881ba858-32ed-7b49-5298-6e580bc25881">e) 系统管理；</p>
+
+<p id="_e7362207-30ce-0092-286e-ef52f5e56314">f) 接入认证。</p>
+</div>
+
+<div id="_8e41b3f0-fcc9-d0f1-8049-e8c8b03530b4"><h3><a class="anchor" href="#_8e41b3f0-fcc9-d0f1-8049-e8c8b03530b4"></a><a class="header" href="#_8e41b3f0-fcc9-d0f1-8049-e8c8b03530b4">10.1.2　私钥生成系统功能</a></h3>
+
+<p id="_274fece8-c83d-c35d-266a-b212436d700b">私钥生成系统功能包括以下内容。</p>
+
+<p id="_8336c46d-950b-c44c-24e2-5551db7573c9">a) 私钥生成，包括私钥生成和发布、依据主私钥和用户标识等数据生成用户私钥，并通过安全协议或安全通道进行传输与下载，密钥产生应在安全密码设备内实现。私钥生成后将产生的标识状态等信息发布到公开参数服务模块中。</p>
+
+<p id="_102785e8-d54b-3649-e5fb-7b87aeaf122f">b) 密钥管理，包括密钥更新、恢复、主密钥备份，以及用户标识信息存储、查询、注销等功能：</p>
+
+<p id="_81ee5819-e338-39b9-af65-26d85f969ddc">1) 密钥更新：通过更改用户标识的方式更改密钥；</p>
+
+<p id="_58866a98-b7b0-d4e0-76b0-5d883c905a2b">2) 密钥恢复：个人密钥恢复可按照个人私钥重新申请方式实现；司法密钥恢复可依据法律或特定文件规定，设置专用接口，专用凭证，并设置安全访问控制技术和载体；</p>
+
+<p id="_145872d4-4b00-58ec-360e-86865b08b69a">3) 主密钥备份：系统主密钥实施密钥分割 m/n 安全分散方式、秘密共享机制或其他安全方式进行备份；</p>
+
+<p id="_d3969c67-4d9d-b6db-4859-d61974148830">4) 密钥注销：依据用户要求或系统策略实现用户标识注销，撤销后应在公开参数服务中标明已注销的标识状态。</p>
+
+<p id="_00cd475e-5c3c-1de9-3591-e2c736598145">c) 密码服务，包括主密钥生成、存储，用户私钥生成功能，并且为私钥生成模块、公开参数模块、系统管理模块、接入认证模块等提供对称密码、非对称密码以及杂凑密码算法服务。</p>
+
+<p id="_74b32f12-8c8b-a2f6-b36b-18b6f3f76733">d) 公开参数服务，包括系统和密码参数管理、系统策略管理、用户标识状态数据管理。及时向从公开参数发布服务 PPS 推送相关数据，或者撤销发布的信息。发布的数据应由 PKG 进行数字签名，保证数据的可认证和完整性。</p>
+
+<p id="_559cb984-7ba0-b059-28a9-d7ee680186e8">e) 系统管理，包括系统初始化，管理员管理，安全审计，系统配置与监管等功能：</p>
+
+<p id="_cb410b12-313b-2d94-c8eb-c1d87170a152">1) 系统初始化，包括主密钥生成或导入，服务器私钥生成，相关系统参数配置，服务系统参数配置以及初始管理员生成等。</p>
+
+<p id="_a071702d-c4e4-ed02-91ca-02f6f89468e2">2) 管理员管理，包括各类管理员生成、权限管理、访问认证等。</p>
+
+<p id="_3ccba8f2-5bbb-2cc2-8e3b-8d1c78f68eed">3) 安全审计，负责各个功能模块的安全审计，具有独立的审计数据库和审计策略，由审计管理员或审计员操作管理。审计数据只可调阅，不可修改。审计日志处理情况需做标记。</p>
+
+<p id="_c2d02531-8fc4-591b-76b7-6b31af202b55">4) 系统配置与监管，包括对各功能模块、设备、系统参数配置、日志查询，以及对各个功能模块运行状态信息的获取。</p>
+</div>
+</div><div id="_d97c4082-3a7f-182d-f484-006399910f25"><h2 id="_b9040b9a-8c54-5802-51a5-2426b36ed717"><a class="anchor" href="#_d97c4082-3a7f-182d-f484-006399910f25"></a><a class="header" href="#_d97c4082-3a7f-182d-f484-006399910f25">10.2　注册服务系统</a></h2>
+
+<div id="_7c3f1b37-c3cc-62bf-1a43-5760dc2b0995"><h3><a class="anchor" href="#_7c3f1b37-c3cc-62bf-1a43-5760dc2b0995"></a><a class="header" href="#_7c3f1b37-c3cc-62bf-1a43-5760dc2b0995">10.2.1　注册服务系统组成</a></h3>
+
+<p id="_238d65f6-15c2-1747-1b6b-a808b7b0e0ab">注册服务系统模块包括：</p>
+
+<p id="_7a7c3e5b-9b90-c895-f0c5-7b4401dd6ac3">a) 用户密钥注册申请、审核、下载；</p>
+
+<p id="_a880555e-fc5a-3467-28a3-2c8ac35b0e18">b) 注册管理；</p>
+
+<p id="_775be6bb-bfc2-5229-62c3-fb24f038e19f">c) 系统管理；</p>
+
+<p id="_c49feb39-c55f-9160-760b-38a61d0d93c3">d) 密码服务。</p>
+</div>
+
+<div id="_0dd5a2a1-9435-c3d9-4ef0-d9656bd66887"><h3><a class="anchor" href="#_0dd5a2a1-9435-c3d9-4ef0-d9656bd66887"></a><a class="header" href="#_0dd5a2a1-9435-c3d9-4ef0-d9656bd66887">10.2.2　注册服务系统功能</a></h3>
+
+<p id="_5efa2658-a1d5-e774-875f-4399f48e0ef8">注册服务系统功能包括以下内容。</p>
+
+<p id="_d7245bc2-8d99-9956-0a0e-be8007f0c218">a) 用户密钥注册申请、审核、下载，包括用户密码申请服务、申请信息审核服务、密钥下载服务：</p>
+
+<p id="_5ae2aaf2-5e88-c9af-be86-b5d653ddc9d8">1) 用户密码申请服务，依据注册申请表录入用户信息，并确保标识信息的唯一性，存入数据库，包括密钥申请、更新、注销、恢复等请求。可提供单个用户或批量用户的信息录入能力。</p>
+
+<p id="_152ec490-af16-4008-704b-658ae9b71409">2) 申请信息审核服务，提取用户申请密钥的信息，审核真实身份和申请信息。审核通过后，将密钥生成所需的信息提交 PKG。</p>
+
+<p id="_568acec7-14b4-8987-3164-64e121ed456d">3) 密钥下载服务，接收 PKG 返回的密钥数据包，通过认证后，向密钥数据包写入指定的密钥载体中，分发给用户。</p>
+
+<p id="_ff36b260-48bd-7291-8e7e-3383f2960e88">b) 注册管理，对用户及其注册数据进行数据备份和访问控制等安全管理。</p>
+
+<p id="_e58cde60-27ef-56d3-11b0-914308339ff8">c) 系统管理，包括管理员管理、安全审计、系统配置与监管，以及为本地代理操作员签发密钥，实现代理操作员的注册等功能。</p>
+
+<p id="_ddf59c06-3d82-5270-e796-ff026fee5eb8">d) 密码服务，为注册系统相关功能模块提供对称密码、非对称密码以及杂凑密码算法服务。</p>
+</div>
+
+<div id="_0a754b15-c97f-194e-1a78-92710615a817"><h3><a class="anchor" href="#_0a754b15-c97f-194e-1a78-92710615a817"></a><a class="header" href="#_0a754b15-c97f-194e-1a78-92710615a817">10.2.3　注册内容</a></h3>
+
+<p id="_fd8cae8e-8e27-886e-cc95-bed5d99348b1">用户申请注册时，需提交如下用户信息：</p>
+
+<p id="_6e72f741-d8c6-fd70-bb05-0f4cfe1c92f0">a) 标识类型，如 SM9、CLA 等类型等；</p>
+
+<p id="_6cfa318a-7b6a-0cfa-e8a5-6bfebc05092a">b) 标识名称，如手机号；</p>
+
+<p id="_b692275b-f632-a322-b2f0-de90da93169d">c) 标识信息；</p>
+
+<p id="_e2300b4a-6e66-618b-b57c-d188c9b3cc08">d) 申请者联系方式（可选）；</p>
+
+<p id="_a49989b2-147b-d976-fe32-8198f356a204">e) 密钥载体识别编码；</p>
+
+<p id="_c2be4ca0-e8fd-bdd4-c423-edb7adba09f6">f) 其他信息（可选）。</p>
+
+<p id="_8d7f09c8-6148-d0dc-93d0-719201121cb0">注：对语音、图像、视频等特殊类型申请信息，用户应提供所代表对象的证明资料以及语音、图像、视频等特征标识数据。</p>
+</div>
+</div><div id="_d8031037-f02b-540a-c623-37ae0d24e325"><h2 id="_28931349-985a-4b24-b521-8a8ca92c3100"><a class="anchor" href="#_d8031037-f02b-540a-c623-37ae0d24e325"></a><a class="header" href="#_d8031037-f02b-540a-c623-37ae0d24e325">10.3　公开参数服务系统</a></h2>
+
+<div id="_f3205170-a7ce-5b04-7d29-ba96a679142b"><h3><a class="anchor" href="#_f3205170-a7ce-5b04-7d29-ba96a679142b"></a><a class="header" href="#_f3205170-a7ce-5b04-7d29-ba96a679142b">10.3.1　公开参数服务系统组成</a></h3>
+
+<p id="_65f2a94d-eb86-e0a9-c3f2-16caae13794c">公开参数服务系统模块包括：</p>
+
+<p id="_12939fac-1165-eb8b-5a61-e4a4ad09e301">a) 存储服务；</p>
+
+<p id="_d4b7d37a-2610-8769-a0a2-a163af445a32">b) 查询服务；</p>
+
+<p id="_06bcfc16-4009-958d-9cec-9e176061256d">c) 下载服务；</p>
+
+<p id="_bb85a2c3-d9c1-29e2-bea8-12463af8f693">d) 同步服务；</p>
+
+<p id="_d7707e40-54b8-feff-8f33-30f7c50f8284">e) 管理服务。</p>
+</div>
+
+<div id="_6bd1184e-09cc-74e6-cc4d-d366cbb83c85"><h3><a class="anchor" href="#_6bd1184e-09cc-74e6-cc4d-d366cbb83c85"></a><a class="header" href="#_6bd1184e-09cc-74e6-cc4d-d366cbb83c85">10.3.2　公开参数服务系统功能</a></h3>
+
+<p id="_27f459cd-7c50-e14c-189d-b80149abd5f9">公开参数服务系统功能包括：</p>
+
+<p id="_ebb746d2-6103-d591-93e3-021a586ed103">a) 存储服务，用于存储系统公开参数、标识状态信息、变更历史信息、系统策略信息等，在公开参数服务系统中存储的信息，都应有相应 PKG 系统的签名；</p>
+
+<p id="_fc056342-f38e-356a-b851-a0ffd49d0361">b) 查询服务，包括用户标识状态查询、系统公开参数查询，查询宜支持多种索引法，通过用户状态查询可以获得标识有效性、有效期、对应系统参数、变更信息等信息；通过系统公开参数查询可以获得系统公开参数、参数变更、目前支持的所有其他参数域等信息；</p>
+
+<p id="_805974c8-733c-102b-a23d-57de839a097c">c) 下载服务，支持系统公开参数下载、标识状态信息批量下载；</p>
+
+<p id="_f8c96078-7e9b-06a2-0a5f-3d2d55bd3c49">d) 同步服务，PPS 可采用“推”的方式，将其有关数据同步到从 PPS 中，从 PPS 也可采用“拉”的方式，从主 PPS 中获取信息；</p>
+
+<p id="_e33d3684-6c66-fec0-6413-9e76ff944251">e) 管理服务，提供 URL 配置、系统公开参数配置、系统策略信息配置、发布信息验证功能。</p>
+</div>
+</div><div id="_b60b080e-702d-f5d6-69cb-a6ff42cdfd9a"><h2 id="_ae0eecfb-cadd-00c8-e32d-e7fa813c2b67"><a class="anchor" href="#_b60b080e-702d-f5d6-69cb-a6ff42cdfd9a"></a><a class="header" href="#_b60b080e-702d-f5d6-69cb-a6ff42cdfd9a">10.4　终端实体</a></h2>
+
+<div id="_5562f91b-5ff3-7658-b14f-e925b473eb31"><h3><a class="anchor" href="#_5562f91b-5ff3-7658-b14f-e925b473eb31"></a><a class="header" href="#_5562f91b-5ff3-7658-b14f-e925b473eb31">10.4.1　终端实体组成</a></h3>
+
+<p id="_3a4b075e-631f-f6f0-2638-4828e3439d7c">终端实体包括：</p>
+
+<p id="_bd928537-d634-3adf-d789-baab66a7c9b0">a) 密钥载体；</p>
+
+<p id="_38b064f2-e9ca-5e40-b33b-c6ef44c4e03d">b) 安全客户端插件。</p>
+</div>
+
+<div id="_8c65ecac-ad42-c10a-b1d2-2de855212a1b"><h3><a class="anchor" href="#_8c65ecac-ad42-c10a-b1d2-2de855212a1b"></a><a class="header" href="#_8c65ecac-ad42-c10a-b1d2-2de855212a1b">10.4.2　终端实体功能</a></h3>
+
+<p id="_166c0577-6d5d-5c09-1757-505e104d1fb1">终端实体功能包括：</p>
+
+<p id="_21babdf5-56d8-ad43-c3d5-ebf7143ed487">a) 密钥载体，用于安全存储用户私钥，以及进行密码计算。硬件密钥载体中在安全密码芯片中存储私钥并进行相关计算，密钥载体中还存储系统公开参数用于密码计算；</p>
+
+<p id="_b35a4bbc-49ae-99b1-d2f2-0bc7652e4754">b) 安全客户端插件，包括基于密钥载体的安全中间件接口和安全协议，为客户端密钥管理和各种密码应用提供接口服务。</p>
+</div>
+</div><div id="_69897eaa-7cab-d4b8-8a72-73cf1b454987"><h2 id="_71830719-0e6a-0da8-e0ce-a6a29cff6c6d"><a class="anchor" href="#_69897eaa-7cab-d4b8-8a72-73cf1b454987"></a><a class="header" href="#_69897eaa-7cab-d4b8-8a72-73cf1b454987">10.5　本地代理</a></h2>
+
+<p id="_b9052859-b77c-0f2b-c1e8-73dbde6a4a33">远程用户可以通过本地代理向注册服务系统提交注册申请，并接受注册服务系统的各种返回信息，以及密钥下载。</p>
+</div></div><div id="_b5cdb9ce-dd51-f244-0ec2-20c241f94d53"><h1 id="_b854ee32-fb14-9af7-518a-0d873e40fa3a"><a class="anchor" href="#_b5cdb9ce-dd51-f244-0ec2-20c241f94d53"></a><a class="header" href="#_b5cdb9ce-dd51-f244-0ec2-20c241f94d53">11　密钥管理基本要求</a></h1><div id="_133633d6-29c5-4daa-44b2-7dc9a02cd694"><h2 id="_1c8fdec3-5b9e-c5bd-a6e5-62ee5a7cdb96"><a class="anchor" href="#_133633d6-29c5-4daa-44b2-7dc9a02cd694"></a><a class="header" href="#_133633d6-29c5-4daa-44b2-7dc9a02cd694">11.1　密钥申请登录认证</a></h2>
+
+<p id="_924d4eb9-c459-4031-1c2b-a034aa669553">用户登录标识密钥管理系统申请私钥，应进行登录身份鉴别和私钥申请认证，具体要求包括：</p>
+
+<p id="_0d23f9a6-27c8-0e4b-9bd4-5cb842a6a762">a) 对申请用户的真实性和有效性验证，需提供相应有效材料，有条件的采用现场面对面方式验证；</p>
+
+<p id="_5b7f3ed8-2627-2cad-265e-789b3a7365af">b) 对硬件密钥载体进行合规性鉴别，应通过国家密码管理部门的认证，并核实载体与用户身份绑定关系；</p>
+
+<p id="_6d59ff32-1cfb-7973-15bb-45bdce6132b6">c) 申请私钥的数据包应做完整性认证。</p>
+</div><div id="_497af880-e8dc-723e-57f6-b9657a92cf6f"><h2 id="_ceadeb3e-07a3-4e04-16c3-8ef772220205"><a class="anchor" href="#_497af880-e8dc-723e-57f6-b9657a92cf6f"></a><a class="header" href="#_497af880-e8dc-723e-57f6-b9657a92cf6f">11.2　密钥生成</a></h2>
+
+<div id="_3a57744f-e972-c56e-cb75-32e3f8e1770b"><h3><a class="anchor" href="#_3a57744f-e972-c56e-cb75-32e3f8e1770b"></a><a class="header" href="#_3a57744f-e972-c56e-cb75-32e3f8e1770b">11.2.1　系统主密钥对生成</a></h3>
+
+<p id="_448792e9-1ca8-6c62-b8ad-961ee499cbe1">PKG 产生随机数 k_s ∈ [1,N−1] 作为签名主私钥，计算 G₂ 中的元素 P_pub-s = [k_s]P₂ 作为签名主公钥，则签名主密钥对为 (k_s,P_pub-s)。PKG 秘密保存 k_s，公开 P_pub-s。见 GM/T 0044.2—2016 中 5.3，具体参数见 GM/T 0044.5—2016 中第 3 章。</p>
+
+<p id="_689aecd5-bdfb-58bf-a022-9b95309cae8c">PKG 产生随机数 k_e ∈ [1,N−1] 作为加密主私钥，计算 G₁ 中的元素 P_pub-e = [k_e]P₁ 作为加密主公钥，则加密主密钥对为 (k_e,P_pub-e)。PKG 秘密保存 k_e，公开 P_pub-e。见 GM/T 0044.3—2016 中 5.3，具体参数见 GM/T 0044.5—2016 中第 3 章。</p>
+</div>
+
+<div id="_fbe0d970-2725-5370-16e7-43a7be7e99d6"><h3><a class="anchor" href="#_fbe0d970-2725-5370-16e7-43a7be7e99d6"></a><a class="header" href="#_fbe0d970-2725-5370-16e7-43a7be7e99d6">11.2.2　用户密钥对生成</a></h3>
+
+<p id="_4ea31494-e591-e954-7700-2ff7b4915777">用户密钥对的生成包括签名私钥和加密私钥，具体方法见 GM/T 0044.2 和 GM/T 0044.4。</p>
+</div>
+</div><div id="_2bc1db15-8932-21db-9bcb-5553879a2686"><h2 id="_cb3349f1-8a02-7398-5c23-9c5e7c8c65fe"><a class="anchor" href="#_2bc1db15-8932-21db-9bcb-5553879a2686"></a><a class="header" href="#_2bc1db15-8932-21db-9bcb-5553879a2686">11.3　密钥传输</a></h2>
+
+<p id="_daedc36a-a4a0-1f21-1bf8-3683fa8a18ca">密钥传输包括：</p>
+
+<p id="_c62c2b1c-9a64-a1cb-5296-716c78267615">a) 用户密钥通过安全加密或者安全通道方式传送到用户密钥载体，PKG 对用户密钥进行签名、加密保护，通过注册系统安全下载到用户密钥载体；</p>
+
+<p id="_3627f027-c1e8-ae1b-011d-a69a5f577cb0">b) 用户密钥下载的安全传输协议，参见附录 C。</p>
+</div><div id="_59212c64-7c51-d48e-6ea9-6d4daba086a9"><h2 id="_357378ec-9b42-3982-1101-25498c7a7df5"><a class="anchor" href="#_59212c64-7c51-d48e-6ea9-6d4daba086a9"></a><a class="header" href="#_59212c64-7c51-d48e-6ea9-6d4daba086a9">11.4　密钥存储</a></h2>
+
+<p id="_2fe06cce-70dc-0b04-0504-993a57072599">密钥存储包括：</p>
+
+<p id="_96b4097b-c42c-c923-ace1-181bac22d060">a) 本文件支持标识密钥管理系统只存储标识信息（用户标识、名称、相应的主私钥版本号、hid 码版本号、有效期、生成时间），如果有特殊要求需要存储用户私钥，用户私钥依据私钥生成系统存储要求，用对称加密算法加密保护；</p>
+
+<p id="_0adbcea7-73e6-27cc-6909-0b84eded9642">b) 对于安全要求高的客户端使安全硬件如智能密码钥匙保存密钥，对于安全要求不高的按照不同密码模块安全要求保存密钥；</p>
+
+<p id="_336a0c32-cf98-cba4-f9cc-b6a969ba6755">c) 作废的私钥目录应安全存储于历史库，以备事后查询，保留年限由系统策略确定。</p>
+</div><div id="_ebb88450-d47e-b4a8-21a8-3e23655cbb81"><h2 id="_a37cc69f-ce13-530c-e4af-500303784f46"><a class="anchor" href="#_ebb88450-d47e-b4a8-21a8-3e23655cbb81"></a><a class="header" href="#_ebb88450-d47e-b4a8-21a8-3e23655cbb81">11.5　密钥更新</a></h2>
+
+<p id="_51665d94-4b55-052c-931c-87b42c18ca7b">用户更新自己的密钥，先申请原密钥作废，再申请新密钥分发。密钥更新可包括改变标识、改变有效期等方式。</p>
+</div><div id="_12eb1271-6dbf-64b8-c0ed-8323994c1317"><h2 id="_dbfcba9c-6aed-31a1-3672-139b84814569"><a class="anchor" href="#_12eb1271-6dbf-64b8-c0ed-8323994c1317"></a><a class="header" href="#_12eb1271-6dbf-64b8-c0ed-8323994c1317">11.6　密钥注销</a></h2>
+
+<p id="_c002c321-7f52-e685-7dbd-bcc433bf7c33">用户密钥注销，由用户到注册点或代理点进行申请。注册点或代理点依据策略，经审核后，进行密钥作废操作，并将相关信息传给 PKG。PKG 将该用户 ID 从在用密钥库撤销，并将其转移到历史库。对该密钥相关的 ID 进行撤消签名，改变该 ID 的状态标志，并送入 PPS 服务器。历史库的数据可依据安全策略，定期转移到磁带、磁盘或其他存储介质安全保留或销毁。</p>
+</div><div id="_eb961ad2-3f0b-823b-2ed8-a9770555eae0"><h2 id="_91bf2a06-3a8d-bc5e-bd74-27b91fc2c2a2"><a class="anchor" href="#_eb961ad2-3f0b-823b-2ed8-a9770555eae0"></a><a class="header" href="#_eb961ad2-3f0b-823b-2ed8-a9770555eae0">11.7　密钥备份</a></h2>
+
+<p id="_681e7879-faa4-559a-3fde-af57689f2962">主私钥备份采用密钥分割、秘密共享机制备份方式或者其他安全方式。备份数据格式应包括私钥版本号、私钥实体、hid 码、有效时间等项。</p>
+</div><div id="_147b76a4-d75a-7252-4964-0661e434bda6"><h2 id="_3102d253-9e1a-21ca-6a37-706d7dafa19b"><a class="anchor" href="#_147b76a4-d75a-7252-4964-0661e434bda6"></a><a class="header" href="#_147b76a4-d75a-7252-4964-0661e434bda6">11.8　密钥恢复</a></h2>
+
+<div id="_ceda75f8-ad28-c421-9487-721a3d3d788e"><h3><a class="anchor" href="#_ceda75f8-ad28-c421-9487-721a3d3d788e"></a><a class="header" href="#_ceda75f8-ad28-c421-9487-721a3d3d788e">11.8.1　基本要求</a></h3>
+
+<p id="_c2ddb31e-9f0b-cfee-b88a-dfd7f8782e1c">系统应分别设置用户密钥恢复与司法密钥恢复。用户密钥恢复只限于对客户本身的密钥进行恢复；司法密钥恢复依据国家安全法规实施。用户密钥恢复应到注册点或代理点申请。司法密钥恢复可到私钥生成系统实施，或经过私钥生成系统认证控制实施。</p>
+</div>
+
+<div id="_17a63eaf-14dd-c4ce-d3f7-570b805c92b7"><h3><a class="anchor" href="#_17a63eaf-14dd-c4ce-d3f7-570b805c92b7"></a><a class="header" href="#_17a63eaf-14dd-c4ce-d3f7-570b805c92b7">11.8.2　用户密钥恢复</a></h3>
+
+<p id="_3452cc82-5b41-6eff-fda8-3f5e62937fed">用户密钥恢复设置单独的管理系统。密钥恢复实施要求：持有效证明材料，到注册服务系统或其代理点申请。经受理者审核后，且只可对有效证明材料一致的用户密钥实施恢复。</p>
+</div>
+
+<div id="_23ea7847-66eb-d777-8804-394f9329e341"><h3><a class="anchor" href="#_23ea7847-66eb-d777-8804-394f9329e341"></a><a class="header" href="#_23ea7847-66eb-d777-8804-394f9329e341">11.8.3　司法密钥恢复</a></h3>
+
+<p id="_51eb6857-ffd3-5dde-eb93-c901ab42afee">司法密钥恢复应依据国家安全法规，严格按照法律程序实施，可设置司法密钥恢复管理平台，配置必需的安全应用软件，建立严格的安全管理程序、工作流程和工作制度，切实保护国家利益，保护公民隐私。</p>
+
+<p id="_b4c03949-e642-cc42-194a-c1e813441464">a) 系统结构</p>
+
+<p id="_ad402cb5-59e6-5cf4-d68e-97ed961cd205">司法密钥恢复设置单独的管理系统。该系统涉及认证鉴别、密钥生成、密钥下载、审计管理、参数管理等模块，应保障被执法恢复的数据安全传送和安全下载。</p>
+
+<p id="_eb1e9e26-362c-2a6e-6b66-008b24d3fd6c">b) 终端部署</p>
+
+<p id="_843e3aee-8d1c-d6c0-e9df-53df7191c175">司法密钥恢复管理系统设置于私钥生成系统。具体实现方式可采用：</p>
+
+<p id="_563c5dae-803a-b9f6-c0ce-886f46cb44ad">1) 各个地区或部门的应用系统到私钥生成系统实施司法密钥恢复申请，依据系统安全策略，经鉴别验证后，现场进行响应恢复；</p>
+
+<p id="_f0ae290b-3c0f-4a36-429d-b2be477c8a72">2) 应用部门设置访问终端，通过安全通道和访问控制协议实施密钥安全恢复。密钥恢复时，登录私钥生成系统，请求密钥恢复，密钥恢复管理系统验证后，进行响应，依据权限打开相关通道，支持特定执法应用终端实现特定的密钥恢复。</p>
+
+<p id="_81bf1061-82b6-0be0-d8d1-7206eed09995">c) 安全审计</p>
+
+<p id="_52928195-6ff7-ab90-0de8-85f85cafa9b2">密钥恢复应作安全审计。审计管理员依据规定，将密钥恢复审计记录汇总上报。该信息应严格保密控制，不得向外泄露。</p>
+</div>
+</div><div id="_b8b112cc-4539-051f-1185-332ab376ed94"><h2 id="_e34ff6b9-98f6-f10f-70a1-c2267d22df90"><a class="anchor" href="#_b8b112cc-4539-051f-1185-332ab376ed94"></a><a class="header" href="#_b8b112cc-4539-051f-1185-332ab376ed94">11.9　系统主密钥管理</a></h2>
+
+<p id="_50085474-e8b6-e5d6-78bb-541e47a2bcb7">系统主密钥应加密存放在密码机安全存储区，同时采用密钥分散机制安全备份保管。</p>
+</div></div><div id="_ef713cec-6a54-d934-25ca-d062c45ed4e7"><h1 id="_50111ef7-e1c3-d634-29f4-d6bd2f5a4a1f"><a class="anchor" href="#_ef713cec-6a54-d934-25ca-d062c45ed4e7"></a><a class="header" href="#_ef713cec-6a54-d934-25ca-d062c45ed4e7">12　标识密钥管理系统密码使用</a></h1><div id="_669db9da-fbef-7906-b738-f7d196e626eb"><h2 id="_20e12b50-27ec-762c-2c66-09318877a233"><a class="anchor" href="#_669db9da-fbef-7906-b738-f7d196e626eb"></a><a class="header" href="#_669db9da-fbef-7906-b738-f7d196e626eb">12.1　密码算法使用</a></h2>
+
+<div id="_752ace4f-cdfb-5b5c-2aab-0773319a6db5"><h3><a class="anchor" href="#_752ace4f-cdfb-5b5c-2aab-0773319a6db5"></a><a class="header" href="#_752ace4f-cdfb-5b5c-2aab-0773319a6db5">12.1.1　加密运算</a></h3>
+
+<p id="_b98cb1b8-c164-eb3a-fa97-54ee8201bb38">加密运算包括：</p>
+
+<p id="_80b4451c-cd9d-8769-ddda-e5e1b6233ad7">a) 非对称加密算法，遵循 GM/T 0044.4—2016；</p>
+
+<p id="_4d316be5-ebf4-f54f-3d83-e8f9277530c2">b) 对称加密算法，遵循 GB/T 32907。</p>
+</div>
+
+<div id="_59f62fdc-50be-5f22-cb3f-1ac078cb3846"><h3><a class="anchor" href="#_59f62fdc-50be-5f22-cb3f-1ac078cb3846"></a><a class="header" href="#_59f62fdc-50be-5f22-cb3f-1ac078cb3846">12.1.2　签名/验证运算</a></h3>
+
+<p id="_491fc748-5f54-7f37-9b44-a71f6c1d0626">遵循 GM/T 0044.2—2016。</p>
+</div>
+
+<div id="_54c1487d-38ea-3a3c-61b2-4c072c6637d5"><h3><a class="anchor" href="#_54c1487d-38ea-3a3c-61b2-4c072c6637d5"></a><a class="header" href="#_54c1487d-38ea-3a3c-61b2-4c072c6637d5">12.1.3　密钥交换</a></h3>
+
+<p id="_a8cc88b9-b7da-d99d-3cd0-81136ceee748">遵循 GM/T 0044.3—2016。</p>
+</div>
+
+<div id="_455efc49-048e-b858-b3bb-71be9c09167b"><h3><a class="anchor" href="#_455efc49-048e-b858-b3bb-71be9c09167b"></a><a class="header" href="#_455efc49-048e-b858-b3bb-71be9c09167b">12.1.4　密钥封装</a></h3>
+
+<p id="_f5d5a63e-0b8d-3aff-ee8e-35ec33b9a9af">遵循 GM/T 0044.4—2016。</p>
+</div>
+
+<div id="_b5cb3299-22da-8a1c-84df-619f04874764"><h3><a class="anchor" href="#_b5cb3299-22da-8a1c-84df-619f04874764"></a><a class="header" href="#_b5cb3299-22da-8a1c-84df-619f04874764">12.1.5　密码杂凑算法</a></h3>
+
+<p id="_fb4628a5-184b-05ab-3256-80cb1b48955d">遵循 GB/T 32905。</p>
+</div>
+</div><div id="_04f50aa2-b2d7-1168-a866-14cdec13e752"><h2 id="_dd88976a-553c-8a6a-3e4b-decb693bb1f6"><a class="anchor" href="#_04f50aa2-b2d7-1168-a866-14cdec13e752"></a><a class="header" href="#_04f50aa2-b2d7-1168-a866-14cdec13e752">12.2　密码设备</a></h2>
+
+<p id="_e0c465e5-8c0e-a3a9-0a44-1c879355c9e7">标识密钥管理系统应采用国家密码主管部门批准使用的密码设备，包括：</p>
+
+<p id="_9356cc3b-2e25-a068-d079-ef00b42c6cd3">a) 服务端密码设备：除能提供密钥空间、密钥管理、密码算法（例如：数据加密/解密、数字签名/验证、摘要运算、双线性对运算、密钥生成）等基本功能外，还需设有载体唯一编号、能够配置密码算法参数、支持密钥下载协议等内容；</p>
+
+<p id="_ff844c1d-3b4e-000a-b458-c6f66644d22c">b) 客户端密码模块：除能提供密钥空间、密码算法（例如：数据加密/解密、数字签名/验证、摘要运算、双线性对运算、密钥生成）等基本功能外，还需设有载体唯一编号、能够配置密码算法参数、支持密钥下载协议等内容。</p>
+</div></div><div id="_9f2c7b91-9388-f34e-af9c-0ea1529e7156"><h1 id="_18eafe8d-982b-0bfd-4354-9983682f2c04"><a class="anchor" href="#_9f2c7b91-9388-f34e-af9c-0ea1529e7156"></a><a class="header" href="#_9f2c7b91-9388-f34e-af9c-0ea1529e7156">13　密钥管理安全操作流程</a></h1><div id="_577fc125-f3c6-aecb-b82f-12526f41ca2a"><h2 id="_339facc9-5109-9916-3804-c34e8eedfe85"><a class="anchor" href="#_577fc125-f3c6-aecb-b82f-12526f41ca2a"></a><a class="header" href="#_577fc125-f3c6-aecb-b82f-12526f41ca2a">13.1　系统初始化流程</a></h2>
+
+<p id="_454c329d-d062-bbcc-4ce0-9902dc0e052a">KMS 初始化之前应完成管理员设置、角色定位、管理制度，通用硬件设备的配置、基础软件安装调试等基础工作。</p>
+
+<p id="_cafa3892-6af4-31eb-53bc-3672c15c6bc0">初始化应在安全条件下完成下列工作。</p>
+
+<p id="_1e1b3cbc-ee60-4d6d-b188-9f1e93d723e4">a) 配置相应密码设备，完成初始化，设备密钥生成以及自检（预先实施）。</p>
+
+<p id="_60d1cdc4-dc28-1271-de61-5e1a7c9caf2f">b) 安装 KMS 相关软、硬件系统（预先实施）。</p>
+
+<p id="_738e710b-2930-9155-ed80-7b33a968f6bf">c) 首先，进行 PPS 系统初始化，配置公开系统参数，等待 PKG 生成主公钥，并导入 PPS 用于验证 PKG 信息，由 PKG 为 PPS 生成管理员，当主公钥导入完成后 PPS 系统初始化完成。</p>
+
+<p id="_0c927d18-361e-33ca-e8ee-75e28641d473">d) 再次，进行 PKG 初始化，配置系统参数（包括秘密参数和公开参数），生成系统主密钥（需将主公钥导入到 PPS 中），并安全备份；PKG 完成自身初始化管理员私钥的签发，生成初始化管理员，向 PPS 发布自签的 PKG 标识、主公钥、对应的系统参数和公开参数标识，PKG 初始化完成。由 PKG 初始化管理员完成 PKG 其他管理员私钥签发和角色配置，PKG 可以正常工作。</p>
+
+<p id="_78163c5b-50d5-02d6-b2e8-f3a90324420e">e) 最后，进行 RA 系统初始化，由 PKG 为 RA 系统密码设备签发标识私钥，RA 系统进行自身初始化配置，生成 RA 系统初始化管理员，RA 系统初始化完成。</p>
+
+<p id="_c0134ff1-8d2b-2c57-2eba-6f8ecb0bde70">f) KMS 初始化完成。</p>
+
+<p id="_fbdf6b15-f16e-f40c-c2dd-d61900408ac9">g) 如有 LA 应继续进行下列工作。</p>
+
+<p id="_2ed44c7a-927e-5a1d-e4b0-12af5cdc3452">h) 通过 RA 对 LA 进行注册，并签发相应 LA 的标识私钥。</p>
+</div><div id="_d2db384e-9b17-d7ec-d7da-6a88aa142379"><h2 id="_a9739378-3322-3537-44d8-742a59fbdfbd"><a class="anchor" href="#_d2db384e-9b17-d7ec-d7da-6a88aa142379"></a><a class="header" href="#_d2db384e-9b17-d7ec-d7da-6a88aa142379">13.2　密钥载体初始化</a></h2>
+
+<p id="_45f82a0b-1c7c-9553-f4e9-180bf200feff">需预先对用户载体进行初始化，将系统运行所需必要内容安全预制、下载到用户终端载体，内容包括：</p>
+
+<p id="_0897d8fd-8c01-e6a2-eb5e-9d8dbed4b0c5">系统公开参数：G₁、G₂、P₁、P₂、g₁、g₂、p_pub1、p_pub2、p、e。</p>
+
+<p id="_50c53e4c-ee83-8f62-e4de-b3d682bde2c2">其中，P_pub1 = [s]P₁，P_pub2 = [s]P₂，g₁ = e(p_pub1, P₂)，g₂ = e(P₁, p_pub2)。P_pub1、g₁ 用于加密；P_pub2、g₂ 用于签名，g₁、g₂ 为双线性对运算，详细定义见 GM/T 0044.1。</p>
+</div><div id="_6653cfbc-a447-6938-c2d4-fcffb35fff23"><h2 id="_a1a096cf-7ad0-53f0-817b-b0543f60d3cb"><a class="anchor" href="#_6653cfbc-a447-6938-c2d4-fcffb35fff23"></a><a class="header" href="#_6653cfbc-a447-6938-c2d4-fcffb35fff23">13.3　用户密钥生成流程</a></h2>
+
+<p id="_706287a8-ebfe-a667-a374-95e8744a8cf2">用户密钥生成流程包括：</p>
+
+<p id="_0f876162-0295-49fa-add3-3a4f407993b0">a) 用户申请密钥前载体应该已经进行了初始化，见 10.2；</p>
+
+<p id="_d377a73e-b38c-2afe-85b6-a1a290faf1cd">b) 将密钥载体与申请终端设备连接，进行载体确认，获取载体序列号 Sn 和载体密钥密文，参见附录 C；</p>
+
+<p id="_d1a501b3-4f00-1832-7987-34c95d42e95e">c) 用户直接或通过 LA 向 RA 系统发出用户私钥申请，如果通过 LA 向 RA 申请，需要 LA 对申请信息附上自身的 Sn 进行签名；RA 对 LA 的申请信息进行验证；</p>
+
+<p id="_eadd542e-1504-1c33-2a86-f9ecac77acee">d) 用户注册时，应如实填写注册登记表，RA 的接入认证系统对申请信息进行认证，确认标识的唯一性；</p>
+
+<p id="_ec306a0e-ca72-a752-83d7-c436447ae587">e) 审核用户身份数据真实性、完整性；</p>
+
+<p id="_0a9633aa-f818-8316-745c-a5d245d5fa72">f) 若审核通过，RA 系统依据用户申请表内容，生成用户申请密钥数据，对有关数据做数字签名和加密，生成申请用户私钥消息，发送给 PKG；</p>
+
+<p id="_958cc872-86c8-7263-d5ec-fa07517a06f2">g) PKG 做双向身份鉴别，验证 RA 签名，确认标识的唯一性，利用系统参数生成用户私钥，并把用户标识状态信息发布到 PPS 上；</p>
+
+<p id="_575891be-23e3-bc01-2702-2a7e2184204a">h) PKG 对用户私钥密文和相关信息组成响应数据包并进行数字签名，回送给 RA；</p>
+
+<div class="ol_wrap"><ol type="a" id="_5ce6daef-fa18-dbd5-5ed7-1367c46b9ac9"><li id="_249ee299-2845-51c2-2656-3c448b4bb6fb"><p id="_a0ee929b-6623-9159-047a-d189825cc36a">RA 做双向身份鉴别，验证收到的数据，验证通过后，把私钥密文数据直接或通过 LA 下载到用户密钥载体内；</p>
+</li>
+</ol></div>
+
+<p id="_164aac01-687c-efc1-516d-a5484aa3b654">j) 在用户密钥载体内安全解密，验证私钥正确性，如果正确，安全存储用户私钥。</p>
+
+<p id="_d548404b-3e27-4df4-7293-ff9eaf335f9b">身份鉴别协议应遵循 GM/T 0057。</p>
+
+<p id="_2fe3a03b-1a4c-376d-89bf-05c1c3ad36aa">用户密钥申请总流程如图 3 所示。</p>
+
+<p id="_5d6a73ed-1d02-97fd-e6ee-7fdf1ed0bafb">[FIGURE] 图 3 密钥生成流程图示</p>
+</div><div id="_3372228c-5c51-c468-50b0-3a08b4f853cf"><h2 id="_3f6a02ce-a9fe-3196-f5fc-57b89e42b17c"><a class="anchor" href="#_3372228c-5c51-c468-50b0-3a08b4f853cf"></a><a class="header" href="#_3372228c-5c51-c468-50b0-3a08b4f853cf">13.4　标识状态发布流程</a></h2>
+
+<div id="_ccdfcdab-ddc5-5356-6add-5e1680abd5cb"><h3><a class="anchor" href="#_ccdfcdab-ddc5-5356-6add-5e1680abd5cb"></a><a class="header" href="#_ccdfcdab-ddc5-5356-6add-5e1680abd5cb">13.4.1　新增用户标识密钥状态发布流程</a></h3>
+
+<p id="_7022d392-2187-35bd-d107-c59115bbf72a">新增用户标识密钥状态发布流程如下：</p>
+
+<p id="_26c71211-b23d-2d4b-29ac-de9dbd24ea05">a) 用户申请密钥完成后，PKG 系统对该用户的身份标识、相关有效状态、有效期等数据进行签名，发布到 PPS；</p>
+
+<p id="_0fb1ed37-0800-5473-55f6-b95cdab1a220">b) PPS 对 PKG 的数据进行验证后，由 PPS 增加并标注该标识信息，存放于公开参数服务器的用户标识状态库。</p>
+</div>
+
+<div id="_16e655f8-b3ef-b55e-5ca6-fd4523181898"><h3><a class="anchor" href="#_16e655f8-b3ef-b55e-5ca6-fd4523181898"></a><a class="header" href="#_16e655f8-b3ef-b55e-5ca6-fd4523181898">13.4.2　注销用户标识密钥状态发布流程</a></h3>
+
+<p id="_2ad31308-8c20-2bc2-02e0-3fe23ed5b4de">注销用户标识密钥状态发布流程如下：</p>
+
+<p id="_6eed93c6-0d04-b8f6-0956-5f9d6bbc5e17">a) 由 RA 或 LA 办理标识密钥注销申请。如果欲被注销的标识的密钥可以使用，则用欲被注销的标识密钥对注销信息表签名，并附上申请办理者相关身份信息即可；如果欲被注销的标识的密钥无法使用，申请办理者需提供该标识申请时的证明材料，核实与申请注册时的数据相同即可；</p>
+
+<p id="_1c17ebe0-cf13-a6c6-597b-0482a139683b">b) RA 将申请注销的标识信息签名发送给 PKG，此过程与 10.3 f) 过程相同，PKG 对该标识相关信息进行注销处理，并将相关状态及时间数据进行签名，发布到 PPS。</p>
+
+<p id="_8caa29df-6a87-9345-5b0e-027532cce21b">c) PPS 对 PKG 的数据进行验证后，由 PPS 修改标识信息状态内容，存放于公开参数服务器的用户标识状态库。</p>
+</div>
+
+<div id="_28c3ac8c-b176-ec16-c8e6-47ea46a1d2a8"><h3><a class="anchor" href="#_28c3ac8c-b176-ec16-c8e6-47ea46a1d2a8"></a><a class="header" href="#_28c3ac8c-b176-ec16-c8e6-47ea46a1d2a8">13.4.3　冻结用户标识密钥状态流程</a></h3>
+
+<p id="_e9abbb95-4994-d0ce-5bdc-c42bdd5c85ff">冻结用户标识密钥状态流程如下。</p>
+
+<p id="_54dede36-a4ab-f391-5afb-dd09b8af52fa">a) 由 RA 或 LA 办理标识密钥冻结申请。申请办理者需提供该标识冻结原因证明材料，核实后方能进行。</p>
+
+<p id="_177dcbf6-0d43-9eff-b3db-53c0c2f12d0f">b) RA 将申请冻结的标识信息签名发送给 PKG，此过程与 10.3 f) 过程相同，PKG 对该标识相关信息进行冻结处理，并将相关状态及时间数据进行签名，发布到 PPS。</p>
+
+<p id="_919051c1-45cc-46a6-34c3-44e66b794573">c) PPS 对 PKG 的数据进行验证后，由 PPS 修改标识信息状态内容，存放于公开参数服务器的用户标识状态库。</p>
+</div>
+
+<div id="_3c203b93-d7ad-5d87-2b4e-2d05322d0490"><h3><a class="anchor" href="#_3c203b93-d7ad-5d87-2b4e-2d05322d0490"></a><a class="header" href="#_3c203b93-d7ad-5d87-2b4e-2d05322d0490">13.4.4　恢复用户标识密钥状态流程</a></h3>
+
+<p id="_28fc2c6b-a186-820e-7da9-90626a9f2e6d">恢复用户标识密钥状态流程如下。</p>
+
+<p id="_a8931c0c-e2a3-a8ab-6b82-16c12a29aef6">a) 由 RA 或 LA 办理标识密钥恢复申请。申请办理者需提供该标识恢复原因证明材料，核实后方能进行。</p>
+
+<p id="_7e2afd3d-6251-2e65-a35d-930172ab7e99">b) RA 将申请恢复的标识信息签名发送给 PKG，此过程与 10.3 f) 过程相同，PKG 对该标识相关信息进行恢复处理，并将相关状态及时间数据进行签名，发布到 PPS。</p>
+
+<p id="_323ed80d-4a01-dd80-a61c-09e420fba375">c) PPS 对 PKG 的数据进行验证后，由 PPS 修改标识信息状态内容，存放于公开参数服务器的用户标识状态库。</p>
+</div>
+</div><div id="_4864193f-fb0c-6b7d-ac49-fb8332570fee"><h2 id="_eb095fae-72e4-270f-2f5a-bd1f0aa405e5"><a class="anchor" href="#_4864193f-fb0c-6b7d-ac49-fb8332570fee"></a><a class="header" href="#_4864193f-fb0c-6b7d-ac49-fb8332570fee">13.5　更新用户标识密钥状态流程</a></h2>
+
+<p id="_f489053d-3f9a-44be-527d-ef63ec560c22">更新用户标识密钥状态流程如下。</p>
+
+<p id="_711b5588-14f8-65fe-fb87-a76d88217285">a) 用户提供规定的变更信息数据，包括原标识、变更标识、变更原因等。</p>
+
+<p id="_a7a04093-992a-22fd-89ce-6249f036d4cd">b) 由 RA 或 LA 办理标识密钥更新申请。用原标识私钥对变更信息表签名，并附上申请办理者相关身份信息即可。</p>
+
+<p id="_fd89dcb3-7ca2-c681-5a10-390a2b36ce1f">c) RA 验证签名数据和申请信息后，RA 将申请变更的标识信息签名发送给 PKG，此过程与 10.3 f) 过程相同。PKG 先将原标识及其对应的密钥作废，然后签发新标识对应的密钥，并将更新变化数据送给 PPS 系统，更新目录服务内容。</p>
+
+<p id="_496310ee-2741-7e7c-7cad-b65799b18d6e">d) PKG 加密新密钥安全传送 RA，后续过程与 10.3 g)～j) 过程相同。</p>
+</div><div id="_e601d39d-46d4-1de9-4b3f-32df30d28e07"><h2 id="_0849001d-86c0-ec82-44a8-ffb8e964c3c8"><a class="anchor" href="#_e601d39d-46d4-1de9-4b3f-32df30d28e07"></a><a class="header" href="#_e601d39d-46d4-1de9-4b3f-32df30d28e07">13.6　恢复用户标识密钥状态流程</a></h2>
+
+<div id="_90e339b1-611b-9379-e9af-c9501173bcfe"><h3><a class="anchor" href="#_90e339b1-611b-9379-e9af-c9501173bcfe"></a><a class="header" href="#_90e339b1-611b-9379-e9af-c9501173bcfe">13.6.1　用户密钥恢复</a></h3>
+
+<p id="_df16344d-594d-1ad8-a2a5-e9afe4defd77">用户的密钥遭到破坏，用户可通过 RA 办理密钥恢复，用户密钥恢复流程如下：</p>
+
+<p id="_a4494b04-8e15-588b-6911-d0dd791562b8">a) 用户提出申请密钥时的信息；</p>
+
+<p id="_c0534194-27ef-f191-c738-eb4fe75e6140">b) RA 或者 LA 比对审核注册记录；</p>
+
+<p id="_d4e67fe5-f8f6-20dc-05cb-7ff0245f81ca">c) RA 按照用户密钥生成的流程将密钥恢复数据包送交 PKG；</p>
+
+<p id="_3778b086-9ecc-9c24-db73-6a777a4b434d">d) PKG 接收申请数据包，依据系统策略，验证恢复申请；</p>
+
+<p id="_84d65bae-e6e1-7b11-563d-ea3f11ca215f">e) RA 按照用户密钥生成的流程将被恢复的密钥安全下载到用户密钥载体。</p>
+</div>
+
+<div id="_c649149f-6adf-dd04-e2de-0b6d4ff66bc1"><h3><a class="anchor" href="#_c649149f-6adf-dd04-e2de-0b6d4ff66bc1"></a><a class="header" href="#_c649149f-6adf-dd04-e2de-0b6d4ff66bc1">13.6.2　司法密钥恢复</a></h3>
+
+<p id="_40757050-6a5a-8188-2965-cf7d32c9d5dd">司法密钥恢复在 PKG 办理，其操作流程依据 8.8.3 要求实施。</p>
+</div>
+</div><div id="_61514a84-c8ce-9538-769c-72f84d230c81"><h2 id="_4418cc70-4e95-a5be-b37b-f28714ada5d8"><a class="anchor" href="#_61514a84-c8ce-9538-769c-72f84d230c81"></a><a class="header" href="#_61514a84-c8ce-9538-769c-72f84d230c81">13.7　用户信息状态查询与响应流程</a></h2>
+
+<p id="_50f6df10-cf14-bd2a-5170-3e0e57a1fc7a">用户信息状态查询与响应流程如下：</p>
+
+<p id="_a035bc5e-22f8-5a79-3f55-3a6346a6337d">a) 用户通过 URL 访问 PPS，提出查询申请；</p>
+
+<p id="_4abd026e-fbdd-2a04-316c-85535a59a917">b) 用户发送查询申请，可以通过注册的名称、注册的标识、注册的唯一编码等，提出需要查询的状态、历史变更信息等；</p>
+
+<p id="_8405b7d3-80c2-ef73-dd9a-5e3fa75ebda4">c) PPS 接收申请数据包，根据请求响应查询，返回被查询标识、状态、有效期、历史变更记录等内容。</p>
+</div><div id="_bc08d2a4-ca50-f2aa-a1bd-02bf1b93e8b9"><h2 id="_e9a904d2-8ae2-ff65-4497-16b089a7b471"><a class="anchor" href="#_bc08d2a4-ca50-f2aa-a1bd-02bf1b93e8b9"></a><a class="header" href="#_bc08d2a4-ca50-f2aa-a1bd-02bf1b93e8b9">13.8　主密钥更新流程</a></h2>
+
+<p id="_2a3b68b9-ccbb-c01a-b91a-27f53ff65c05">主密钥更新需采用公开参数标识方式标识不同的主密钥。公开参数标识用于区分不同主密钥、其他公开系统参数组成的独立信任域，也可以视为直接区分不同 KMS 的特征标识。主密钥更新流程如下：</p>
+
+<p id="_bf76695e-f339-fe73-ced0-7d88445d9927">a) 主密钥更新由 PKG 实施，主密钥更新将生成新的主密钥，并备份原主公钥及其对应的系统参数；</p>
+
+<p id="_00d726c7-bb0b-3303-484b-6b7f5ae16585">b) 由原主私钥签名将更新的主公钥，推送到 PPS 中替换验签中的原主公钥；</p>
+
+<p id="_2fc90c21-8ef9-a636-ef9c-5b9b08dd2db9">c) PKG 将 PKG 标识、原主公钥、对应的系统参数和公开参数标识进行签名，同时将新主公钥对应的系统参数和自己的公开参数标识进行签名，发布到 PPS 中；</p>
+
+<p id="_ec2f090f-6120-4010-a5ef-5d19ecda2b25">d) PPS 将原主公钥和相关参数进行注销操作；</p>
+
+<p id="_debd5078-4af7-70b9-e3aa-cd7f6df6c447">e) PPS 发布新主公钥和相关参数。</p>
+</div></div><div id="_2aa19d47-144e-0e34-d765-f6b9635e71fc"><h1 id="_5c5eefaf-5546-ff1b-668d-aa7ab14a6d0e"><a class="anchor" href="#_2aa19d47-144e-0e34-d765-f6b9635e71fc"></a><a class="header" href="#_2aa19d47-144e-0e34-d765-f6b9635e71fc">14　标识密钥管理系统建设与安全防护</a></h1><div id="_a8584077-87e2-59a8-205a-463f6b4c5cc5"><h2 id="_a7b5bbfd-84b3-bcbd-103d-102bbc119fec"><a class="anchor" href="#_a8584077-87e2-59a8-205a-463f6b4c5cc5"></a><a class="header" href="#_a8584077-87e2-59a8-205a-463f6b4c5cc5">14.1　系统建设</a></h2>
+
+<div id="_c70f8042-d8b2-41ca-e2ef-8159fee890de"><h3><a class="anchor" href="#_c70f8042-d8b2-41ca-e2ef-8159fee890de"></a><a class="header" href="#_c70f8042-d8b2-41ca-e2ef-8159fee890de">14.1.1　物理环境要求</a></h3>
+
+<p id="_769189ed-7e12-4e9a-85e7-50635d46cc58">PKG 中心的建筑和机房建设应按照国家密码管理局相关要求，遵照下列标准实施：</p>
+
+<p id="_f4ecb272-5f8a-0920-1899-ca540ea18529">a) GB/T 9361—2011；</p>
+
+<p id="_54cb37f6-d2e3-64ce-00aa-9743a6d1b737">b) GB/T 2887—2011；</p>
+
+<p id="_da7ecd4a-f18c-372a-06db-7ecfe671e30e">c) GB 50174—2017。</p>
+</div>
+
+<div id="_9d707698-09b2-2229-2c4a-0351d0d80e67"><h3><a class="anchor" href="#_9d707698-09b2-2229-2c4a-0351d0d80e67"></a><a class="header" href="#_9d707698-09b2-2229-2c4a-0351d0d80e67">14.1.2　网络配置</a></h3>
+
+<p id="_8adc3830-d65f-27e1-d7e0-a9afc337df29">应合理划分系统网络的安全域，在 B/S 结构条件下，至少应划分为三部分：</p>
+
+<p id="_a149ad3f-ff86-7191-ac11-9b73c137df1b">a) 服务域：应用用户所在的网络，所有用户通过该网络访问 LA 和从 PPS；</p>
+
+<p id="_295968aa-d112-8da0-e20d-771942e0478b">b) 管理域：为系统用户提供注册，从公开参数服务，以及提供用户访问界面，该域也是外部用户访问内部功能的前置接入网络系统，RA 部署在该区；</p>
+
+<p id="_2876b73c-e9f0-7da9-752f-1d94c23e1b2b">c) 核心域：包括系统的各种核心服务系统、数据系统，PKG、主 PPS 部署在该区。</p>
+</div>
+</div><div id="_c7d78e41-f6bb-fc18-270e-ed918c131a0d"><h2 id="_e5ec1773-557b-3b03-bc29-82292a2950b4"><a class="anchor" href="#_c7d78e41-f6bb-fc18-270e-ed918c131a0d"></a><a class="header" href="#_c7d78e41-f6bb-fc18-270e-ed918c131a0d">14.2　安全防护设置</a></h2>
+
+<div id="_61b8238c-6be7-5888-3169-74f06d132a32"><h3><a class="anchor" href="#_61b8238c-6be7-5888-3169-74f06d132a32"></a><a class="header" href="#_61b8238c-6be7-5888-3169-74f06d132a32">14.2.1　系统安全</a></h3>
+
+<p id="_29112b54-defd-762a-5a4b-27e89632e85e">应采用合理的系统安全防护机制，包括：</p>
+
+<p id="_9eeb8e31-db76-3f70-2499-2f0084e24d2f">a) 设置综合防护技术，实现统一威胁管理，保护整个系统安全；</p>
+
+<p id="_4381d57e-338e-37fa-7da4-7e9b6eb27ffb">b) 设置系统检测与维护机制，保障整个系统的软硬件安全运行；</p>
+
+<p id="_9844cf5a-2b2e-4683-8a5f-9e17b879ad01">c) 设置系统可靠性保障机制，保障系统稳定不间断工作。</p>
+</div>
+
+<div id="_48312df8-ac10-94ca-fc11-f0d050ff3699"><h3><a class="anchor" href="#_48312df8-ac10-94ca-fc11-f0d050ff3699"></a><a class="header" href="#_48312df8-ac10-94ca-fc11-f0d050ff3699">14.2.2　接入与边界安全</a></h3>
+
+<p id="_addc62c5-7c7a-195f-0319-ef65daa9181e">系统应设置安全认证与访问控制机制，保障系统接入和系统边界安全。</p>
+
+<p id="_8cdae920-40c6-cb9d-23eb-05729faae117">a) 访问控制对象包括服务器、代理点 PC 机、密码系统、操作系统、业务系统和数据库系统层面的访问控制，防止受到人为或自然灾害的攻击与破坏。</p>
+
+<p id="_8ef22106-1844-5ee1-57d4-f96a80ced360">b) 访问控制技术应设置身份鉴别、授权管理、安全标记、可信路径、安全审计和资源控制等安全保护技术，保障操作系统和数据库系统在内的网络安全。</p>
+
+<p id="_51f75fb0-e20a-21a9-7bc3-21e20c97a599">c) 设置边界防护技术，保护网络边界安全，防止受到非法的攻击与破坏，保护系统的安全和网络正常服务。其主要内容包括：设置防火墙、入侵检测、漏洞扫描、恶意代码防治、边界访问过滤控制；设置边界安全访问控制技术，实现安全可靠的访问与响应。</p>
+</div>
+
+<div id="_fa6189bd-ed25-a507-8f46-d7fb8a808e8a"><h3><a class="anchor" href="#_fa6189bd-ed25-a507-8f46-d7fb8a808e8a"></a><a class="header" href="#_fa6189bd-ed25-a507-8f46-d7fb8a808e8a">14.2.3　主机安全</a></h3>
+
+<p id="_b279bcfd-4fc1-f03a-74e0-2ee63a63009b">系统应设置合理的安全机制保证系统内主机的安全。</p>
+
+<p id="_5da15df3-3026-a207-ebcd-327086c8dfd3">a) 应设置访问控制机制；</p>
+
+<p id="_09345950-a31f-ed4c-c9d8-b88e94839829">b) 应设置身份鉴别机制；</p>
+
+<p id="_77685c7b-f0b4-df69-e9af-f3cb26df15e3">c) 应设置主机的安全审计机制；</p>
+
+<p id="_bcfccc0d-e60d-4d42-b168-0ce58bd5a6d0">d) 应设置主机的入侵检测和恶意代码防范机制；</p>
+
+<p id="_6512f8de-ef5d-7d8c-ec4a-208acf5f1879">e) 应设置主机或关键元件的备份与资源控制机制；</p>
+
+<p id="_6662fc4d-e0c1-8e9d-898b-7edf6f2d4b41">f) 设置剩余信息保护机制，保护存储空间安全。</p>
+</div>
+
+<div id="_a5f583c9-aaf8-bf4b-eea2-70957cfe1537"><h3><a class="anchor" href="#_a5f583c9-aaf8-bf4b-eea2-70957cfe1537"></a><a class="header" href="#_a5f583c9-aaf8-bf4b-eea2-70957cfe1537">14.2.4　密钥数据安全</a></h3>
+
+<div id="_4189ff82-5574-9717-25cf-5251a2b4a6ac"><h4><a class="anchor" href="#_4189ff82-5574-9717-25cf-5251a2b4a6ac"></a><a class="header" href="#_4189ff82-5574-9717-25cf-5251a2b4a6ac">14.2.4.1　11.2.4.1 基本要求</a></h4>
+
+<p id="_283ed7b1-8a75-5d8d-1db1-de7fa877404c">KMS 密钥管理的基本要求是：</p>
+
+<p id="_70c99df8-3f10-a93f-aa44-c934acaaa2a0">a) 私钥的生成与使用应在硬件密码设备中实现；</p>
+
+<p id="_519e3b39-ee68-cc9d-d91a-7837b5daf9cb">b) 私钥不以明文形态出现在硬件密码设备之外；</p>
+
+<p id="_c7e9f432-d3c2-714b-7986-3f7a9e0f9ce9">c) 主私钥应有安全可靠的备份与恢复机制；</p>
+
+<p id="_434910ed-2e0d-9a59-4ecd-0fa417d30749">d) 对主私钥的备份、恢复操作应由多个操作员实施。</p>
+</div>
+
+<div id="_54dc8526-f7b8-60fd-981b-345fdd245ce6"><h4><a class="anchor" href="#_54dc8526-f7b8-60fd-981b-345fdd245ce6"></a><a class="header" href="#_54dc8526-f7b8-60fd-981b-345fdd245ce6">14.2.4.2　11.2.4.2 主密钥</a></h4>
+
+<p id="_f8465693-079e-5acf-494f-20a79c7dc10c">主密钥安全应满足如下要求。</p>
+
+<p id="_d5d7880f-ce68-21f2-68c0-05338f4bfc8f">a) 系统主密钥应由硬件密码设备生成，主私钥存储于密码设备中。</p>
+
+<p id="_d1d7ea3f-00a2-7435-7777-ef7000bff609">b) 主密钥应进行安全备份，宜采用密钥分割、秘密共享机制进行备份。依据系统安全策略，选定备份密钥的分管者，分管的密钥应在口令控制下安全存放于有备份的智能密码钥匙中。</p>
+
+<p id="_42b92d38-5b55-a05c-dd2f-94046d67ab52">c) 主密钥恢复应采用 m/n 机制，选定所需的 m 个分管人员，通过口令认证，在密码设备中恢复。</p>
+
+<p id="_5600a262-a584-2a0e-1889-fe1badd4ebd2">d) 主密钥更新应依据系统安全策略，参照密钥生成要求实施。若无特殊安全原因，主密钥不宜频繁更新。</p>
+
+<p id="_9defeefd-ddbf-3def-4263-8fa9bd6cc2c4">e) 主密钥废除与主密钥更新同步进行。</p>
+
+<p id="_16ea010c-9d21-9964-1a5c-bf79ed23ef24">f) 主密钥销毁应由密码主管部门授权机构实施，且其备份密钥同时销毁。</p>
+</div>
+
+<div id="_46be076e-e958-c30a-a20c-7a925e4ffd22"><h4><a class="anchor" href="#_46be076e-e958-c30a-a20c-7a925e4ffd22"></a><a class="header" href="#_46be076e-e958-c30a-a20c-7a925e4ffd22">14.2.4.3　11.2.4.3 代理点密钥</a></h4>
+
+<p id="_1d6e5046-df85-37ee-4056-101cd62a0491">除基本要求外，代理点密钥应满足如下要求：</p>
+
+<p id="_cb239f30-bd00-43fb-e56a-79bd001ef86b">a) 私钥生成与更新由注册系统管理员实施；</p>
+
+<p id="_c6d6e19b-4e72-ecc8-ded2-44daeb2844cd">b) 私钥的使用应在硬件密码载体内实施。</p>
+</div>
+
+<div id="_8515afc6-15b9-2275-4286-60575959e6af"><h4><a class="anchor" href="#_8515afc6-15b9-2275-4286-60575959e6af"></a><a class="header" href="#_8515afc6-15b9-2275-4286-60575959e6af">14.2.4.4　11.2.4.4 管理员密钥</a></h4>
+
+<p id="_966700e6-847a-bda9-56cb-6b86f94c670c">除基本要求外，各类管理员密钥应满足如下要求：</p>
+
+<p id="_c3de1b5d-93e7-0d6a-7b43-0305695ef900">a) 管理员私钥的使用应在其硬件载体内实现；</p>
+
+<p id="_61d7a0bf-1fd6-fecb-a906-0a9ab6e76f5a">b) 管理员的私钥使用应设置安全可靠的权限管理机制和口令控制；</p>
+
+<p id="_5e5411c7-6eba-e3a0-666b-a7b3d544699f">c) 管理员的账号应和普通用户的账号严格分类管理；</p>
+
+<p id="_0d78f2ab-ed11-9ff6-03b4-48b0eea0e7f0">d) 管理员私钥的使用应设置审计机制。</p>
+</div>
+
+<div id="_9b16c870-1a16-6eb7-e60f-571c151b2669"><h4><a class="anchor" href="#_9b16c870-1a16-6eb7-e60f-571c151b2669"></a><a class="header" href="#_9b16c870-1a16-6eb7-e60f-571c151b2669">14.2.4.5　11.2.4.5 用户密钥</a></h4>
+
+<p id="_4f7a2cf8-cbef-d361-d14e-eea6ac382a27">除基本要求外，用户密钥应满足如下要求。</p>
+
+<p id="_053ca812-bff4-a306-04e3-7f5bea7d428b">a) 用户私钥生成、分发。私钥生成系统依据系统主私钥和用户身份标识统一生成与分发用户私钥；</p>
+
+<p id="_8c30d666-51c2-a68d-b3db-06c20a591842">b) 用户私钥安全传输。私钥生成系统到用户之间通过安全协议，将用户私钥安全加密传输并下载到用户密钥载体。</p>
+
+<p id="_d837644d-92ed-0153-0e19-f774a28b1641">c) 用户私钥安全存储。用户私钥采取加密方式进行存储。本文件允许不设置用户私钥库，可设置用户密钥记录索引，内含用户名、标识、注册时间、有效期、主私钥版本、hid 码版本等项。</p>
+
+<p id="_501c05ba-5ec2-fa4e-eaaf-dbd9c7e33dbc">d) 密钥安全恢复。系统支持司法密钥恢复和用户密钥恢复。密钥恢复直接在 PKG 进行，或依据策略和协议通过网络实施。被恢复的密钥应安全注入特定载体。</p>
+</div>
+</div>
+</div></div><div id="_5bb7aad9-0ad1-e562-2c69-693857cbc39f"><h1 id="_b1a7620a-f58f-9e38-9c6c-bf0a0a73bb46"><a class="anchor" href="#_5bb7aad9-0ad1-e562-2c69-693857cbc39f"></a><a class="header" href="#_5bb7aad9-0ad1-e562-2c69-693857cbc39f">15　安全管理要求</a></h1><div id="_3ef21be9-88b8-1078-31cc-261561ed9f36"><h2 id="_05c4fe87-3644-e25f-9334-6e5260f51f47"><a class="anchor" href="#_3ef21be9-88b8-1078-31cc-261561ed9f36"></a><a class="header" href="#_3ef21be9-88b8-1078-31cc-261561ed9f36">15.1　安全管理机制</a></h2>
+
+<p id="_711917d8-a7e2-1cf1-48b6-46dc55ce00ca">系统应设置合理的安全管理机制，包括：</p>
+
+<p id="_b2b7ec45-c878-177d-5809-091f8d3b5227">a) 生成用户私钥的机构应遵守国家相关管理条例和规范，确保系统安全、主私钥安全和用户私钥安全；</p>
+
+<p id="_dfb87835-2619-fd9a-1b2c-3ba98d2da472">b) 系统应采用国家发布的标准密码算法和相应参数；</p>
+
+<p id="_a3c2d02b-e723-c64f-0fd3-b92988ae6693">c) 用户私钥的生成、传送、存储和使用应在安全环境下，通过安全协议实现；</p>
+
+<p id="_8d50caf6-e47e-362d-b14c-fd162ad943cc">d) 每个客户端载体需配置具有个性特征的安全参数，本文件客户端载体宜采用安全硬件（例如智能密码钥匙）作为私钥载体。含有相关密码算法、用户标识、载体唯一编号、用户密钥、系统基本参数、用户口令字验证码等信息，用户应依据密钥生成机构提示和要求，妥善保护其私钥和安全载体；</p>
+
+<p id="_4a8705f4-553e-2283-c8e7-fd298625212b">e) KMS 应提供并配置标准的客户端安全插件，包括安全协议、安全参数和安全使用说明；</p>
+
+<p id="_ccf9048e-6b15-86dc-8031-cdcadbd2ffb8">f) 本文件规定一个用户可拥有多个标识对应于不同应用，但不准许多个用户使用同样的一个标识。</p>
+</div><div id="_b8039a64-dab9-29ad-dbfa-6e727233575f"><h2 id="_e201aec1-e38e-3ea0-7f6f-7db691dbab64"><a class="anchor" href="#_b8039a64-dab9-29ad-dbfa-6e727233575f"></a><a class="header" href="#_b8039a64-dab9-29ad-dbfa-6e727233575f">15.2　人员管理</a></h2>
+
+<p id="_fc436970-54b7-00d2-dfd9-f8f11f8fafd3">系统应设置如下管理和操作人员：初始化管理员、超级管理员、审计管理员、业务管理员、系统管理员、安全管理员和相应的业务操作人员，并规范各类人员职责。</p>
+
+<p id="_c6b6beb1-3a9f-2d31-46ac-499f61ec9903">a) 初始化管理员负责系统在初始化过程中创建系统超级管理员、系统主密钥生成等初始操作，初始化完成后不再使用；</p>
+
+<p id="_6bdc2a65-428f-ce8b-a453-d041c681e35a">b) 超级管理员负责系统策略管理、人员设置管理、人员授权管理；</p>
+
+<p id="_7f488076-6ee6-dd49-ec3a-d9d396da246b">c) 审计管理员负责系统安全事件，各类管理员与操作人员的行为审计与监督，参与人员授权管理；</p>
+
+<p id="_818fadc9-c612-4b95-5dd0-74b506e4037a">d) 业务管理员负责某个业务子系统的业务管理、操作员设置与授权；</p>
+
+<p id="_84da56ed-3bd8-56c7-bd9f-9bcf527cd8d0">e) 系统管理员负责系统与网络的正常运行、维护与管理；</p>
+
+<p id="_4f7a9918-419c-4fe6-dea2-ccc616489c70">f) 安全管理员负责整个系统的安全与保密工作；</p>
+
+<p id="_134fde68-371f-db04-3f97-65dffbf4b2ff">g) 业务操作员负责执行并完成本职责与权限内的业务操作；</p>
+
+<p id="_e6e91093-42c0-775d-c048-5ad37ee76da3">h) 各类人员进行系统登录或操作时，需插入本人密码载体，系统依据身份认证码和预先注册分配的权限进行身份鉴别和操作权限控制。</p>
+</div><div id="_5a8ceb40-d69b-19c2-c4bb-ef0af4fada1d"><h2 id="_f528d6d2-902b-2f52-8e11-064978392fa0"><a class="anchor" href="#_5a8ceb40-d69b-19c2-c4bb-ef0af4fada1d"></a><a class="header" href="#_5a8ceb40-d69b-19c2-c4bb-ef0af4fada1d">15.3　管理制度</a></h2>
+
+<p id="_1221a702-12d9-5cc5-0d25-06bb3f4a6baa">系统应制定完善的管理制度，包括：</p>
+
+<p id="_917a22f3-9483-7202-e5c5-fc5f8e93e117">a) 依据国家相关规范条例要求建立系统的安全运维管理制度；</p>
+
+<p id="_aebecf11-ed0d-9864-0c58-e2560c4cb51e">b) 依据国家相关要求建立等级保护安全管理机制；</p>
+
+<p id="_0fde7e8d-691a-f729-e2fb-4ffb51aa1e24">c) 系统应按照 GB/Z 24364 要求，建立管理规范和安全管理制度，定期进行风险分析与评估，明确处理残余风险的原则，实施系统安全技术升级，保障系统和设备高效稳定运行；</p>
+
+<p id="_74e78aaf-fd35-1adb-2e58-a2758dc3b484">d) 系统应按照 GB/T 24363 要求，建立应急处理机制，包括：制定应急响应预案，能及时处理系统故障或重大灾难性事故；依据事件严重程度、紧急程度和事件类别规范其告警、报告、保护、处置、善后、总结等相关流程和处置措施，并应尽快查明起因，消除事故；系统恢复正常运行后，应对应急处理过程进行总结，详细记录事件起因、影响范围、处理过程，明确经验教训，提出改进建议。</p>
+</div><div id="_72844464-a57c-5e9e-4244-9b9172e9ef47"><h2 id="_2c6f7511-f309-8631-3e5f-e5e88226c020"><a class="anchor" href="#_72844464-a57c-5e9e-4244-9b9172e9ef47"></a><a class="header" href="#_72844464-a57c-5e9e-4244-9b9172e9ef47">15.4　审计管理</a></h2>
+
+<p id="_b93233df-ae6d-dbd0-3c2d-5b225c4e6c6a">系统应建立完善的审计管理机制，包括以下内容。</p>
+
+<p id="_79e82ffb-3b7a-fafa-51e2-e7305d7c92e4">a) 建立安全审计系统，对系统的操作行为进行安全审计与追踪，实现责任认定功能。依据审计数据存储空间的容量，制定审计数据处理策略。审计管理员可依据策略处理审计数据，但不可修改或删除数据。</p>
+
+<p id="_616943e8-d2ee-be63-4cf7-f3c8b2405881">b) 功能模块调用审计，系统内各服务功能模块之间发生相互请求调用操作行为时，各模块应做日志记录。</p>
+
+<p id="_45cb7e25-61ad-d6f2-0bf6-51a8ece46a89">c) 管理员操作审计，系统管理员的有关操作应做日志记录。</p>
+
+<p id="_1d584f28-1f35-6af5-fc42-b88e874c5c7c">d) 业务操作员操作审计，业务操作员的有关操作应做日志记录。</p>
+
+<p id="_e14c792d-92dd-4221-4488-ca450b267259">e) 代理点接入审计，代理点的有关操作应做日志记录。</p>
+
+<p id="_b884c29b-c852-db0d-71a7-12ac2ca105a5">f) 维护员测试操作审计，维护员的有关操作应做日志记录。</p>
+</div><div id="_dabad02a-551b-ab57-b973-31b4788321a8"><h2 id="_edad57da-a597-78b0-849f-dab8167b9420"><a class="anchor" href="#_dabad02a-551b-ab57-b973-31b4788321a8"></a><a class="header" href="#_dabad02a-551b-ab57-b973-31b4788321a8">15.5　管理平台</a></h2>
+
+<p id="_247ec11d-ec22-0d8c-5eac-208ee6ebce35">依据信息系统安全等级保护要求，系统可设置安全管理平台，通过安全管理平台实现系统安全监控、安全审计、安全防护以及风险评估和等级保护等综合管理。</p>
+</div></div><div id="_1dac16d5-015e-7b0e-4e19-c3be696af689"><h1 id="_2d78d5f0-3679-5420-8b71-cb680bd4b6b5"><a class="anchor" href="#_1dac16d5-015e-7b0e-4e19-c3be696af689"></a><a class="header" href="#_1dac16d5-015e-7b0e-4e19-c3be696af689">16　标识密钥管理系统层次结构</a></h1><div id="_259efb7d-b9b6-4cab-8757-ec3d7640a1bf"><h2 id="_6bea21d2-ce33-e41d-3576-678acc9ef622"><a class="anchor" href="#_259efb7d-b9b6-4cab-8757-ec3d7640a1bf"></a><a class="header" href="#_259efb7d-b9b6-4cab-8757-ec3d7640a1bf">16.1　标识密钥管理系统类型</a></h2>
+
+<p id="_78397b67-9f3d-d770-0325-7d66d66a3e66">标识密钥管理系统的类型包括独立部署类型和分级类型。</p>
+
+<p id="_4bdc2744-7a0e-66e1-647c-c94cbbf0c43f">独立部署类型的标识密钥管理系统可以自行产生主密钥和设置应用层主密钥。不同应用系统的用户密钥可由不同或同一主密钥统一管理。</p>
+
+<p id="_b7c53846-095d-0ef3-caef-d9f2e5059e08">分级类型的标识密钥管理系统依据管理需求，可设置下级标识密钥管理系统，其下级主密钥可由上级标识密钥管理系统产生，利用密钥分发机制导入下级系统；或者采用自行产生后，向上级报备主公钥的方式，如图 4 所示。</p>
+
+<p id="_c00e66bb-fc78-7ea5-c150-3cc67241040d">[FIGURE] 图 4 标识密钥管理系统类型图</p>
+</div><div id="_9602d660-4336-7992-e13d-dda94d9e189f"><h2 id="_2fded091-d274-37b1-7333-124dc7fc9f66"><a class="anchor" href="#_9602d660-4336-7992-e13d-dda94d9e189f"></a><a class="header" href="#_9602d660-4336-7992-e13d-dda94d9e189f">16.2　区分 KMS 的标识</a></h2>
+
+<p id="_aa4e6bcb-f3c5-4953-3eaf-946d5cda7463">在分级类型的标识密钥管理系统中，每一 KMS 应分配唯一标识，这里我们采用 10.8 中公开参数标识的方法。标识数据结构包含当前 KMS 的标识和其上级 KMS 的标识，其定义见 GB/T 33560—2017。</p>
+</div><div id="_c5e9d824-0f77-d502-b08d-5e2c38e27b8d"><h2 id="_03527900-6156-bd2a-e9f7-bb2bb6353c75"><a class="anchor" href="#_c5e9d824-0f77-d502-b08d-5e2c38e27b8d"></a><a class="header" href="#_c5e9d824-0f77-d502-b08d-5e2c38e27b8d">16.3　注册下级 KMS</a></h2>
+
+<p id="_8e2101e5-6907-c1f6-14e9-6e75f366bcc2">分级标识密钥管理系统，可以申请注册为当前 KMS 的下级 KMS，实现标识密钥管理系统的分级管理。</p>
+
+<p id="_7d2e4839-d435-de98-72e6-e3f33514ce24">下级 KMS 应按照 7.2 的用户注册流程向其上级 KMS 注册并产生用户密钥，用户密钥用于加密通信或对下级 KMS 的主公钥进行签名。顶级 KMS 的上级 KMS 可视为自己。</p>
+</div><div id="_65160b4b-9599-5e2e-5641-660fde15d7ba"><h2 id="_9703b518-cebe-6003-9a94-477513e45859"><a class="anchor" href="#_65160b4b-9599-5e2e-5641-660fde15d7ba"></a><a class="header" href="#_65160b4b-9599-5e2e-5641-660fde15d7ba">16.4　下级 KMS 主密钥生成流程</a></h2>
+
+<p id="_ee66e18a-c9b7-a3f9-0e47-e9152095888b">下级 KMS 的主密钥，可以通过两种方式产生。</p>
+
+<p id="_6fd29452-8ebd-08c0-27ab-6b7e2e9b55d2">a) 报备方式。下级 KMS 根据 8.2.1 产生一对主密钥，并通过下列流程由其上级 KMS 对其主公钥签名：</p>
+
+<p id="_12c27e47-7d49-6ca3-616d-7910ffe7fd65">1) 下级 KMS 发出申请，双方身份认证。</p>
+
+<p id="_154caa46-11c9-0ffb-021d-6d16020b0ffd">2) 下级 KMS 发送申请数据包：data1 = 申请类型 || 下级 KMS 名称 || 下级 KMS 标识 || 下级 KMS 主公钥密钥（签名主公钥/加密主公钥）|| 时间。</p>
+
+<p id="_b36cc602-7df0-7057-1ac1-a602ab95bc1f">3) 发送：data2 = Sign_下级KMSPrivKey(data1)。</p>
+
+<p id="_e04c5c24-9af8-ef16-d086-5cd5b9ae8b86">4) 上级 KMS 接收申请数据包并做处理。验证下级 KMS 身份信息和标识，用主签名密钥对下级 KMS 主公钥进行签名，并发布到上级 PPS 中。</p>
+
+<p id="_ffa3af6c-c871-e2f8-2b2e-f75c3331d292">5) 响应：响应类型 || 下级 KMS 用户名 || 下级 KMS 标识 || 对下级 KMS 主公钥的签名值 || 签名时间。</p>
+
+<p id="_03e2bab3-671c-61d2-a651-df6f7e907f68">6) 下级 KMS 将被上级签名的主公钥信息发布到自己的 PPS 中。</p>
+
+<p id="_ffbf4a06-6097-7615-bbac-d590bd87a275">7) 将事件记入审计系统。</p>
+
+<p id="_ded7afe2-98c9-5a0d-c2e1-8acc10a5cc58">b) 分发方式。下级 KMS 通过下列流程向其上级 KMS 申请产生主密钥对并签名。</p>
+
+<p id="_e1a3cbb5-52e6-6ab8-81f8-c709106cbdcd">1) 下级 KMS 发出申请，双方身份认证。</p>
+
+<p id="_6d4dbe83-814f-e0d1-2e9e-9e776a4f8d53">2) 下级 KMS 生成对称加密密钥 r，并用上级主加密公钥加密 E_上级KMSPubKey®。</p>
+
+<p id="_9dd15ab4-203a-595e-8039-45739ac5d4c0">3) 下级 KMS 发送申请数据包：data1 = 申请类型 || 下级 KMS 用户名 || 下级 KMS 标识 || E_上级KMSPubKey® || 时间。</p>
+
+<p id="_394de2cf-4f58-83e0-e4c7-1cd7c865afc1">4) 上级 KMS 接收申请数据包并做处理。验证下级 KMS 身份信息和标识，采用国家密码管理部门规定的密钥分发算法生成下级 KMS 的主私钥，并用下级 r 加密 data3 = Enc_r(下级 KMS 的主私钥)。</p>
+
+<p id="_c0fc3ebe-ec64-028f-8bbf-77f7a02565fd">5) 同时计算出下级 KMS 的主公钥，并使用自己的主签名密钥对下级 KMS 主公钥进行签名。</p>
+
+<p id="_46bef669-2fe5-d333-e0a9-ed15f8dcea46">6) 响应：data3 = 响应类型 || 下级 KMS 用户名 || 下级 KMS 标识 || data3 || 下级 KMS 主公钥签名 || 时间，并由上级 KMS 签名。</p>
+
+<p id="_d6d1acab-8328-c265-a967-23c0bf5bb969">7) 下级 KMS 验证 data3 的签名，在密码机中解密获得主私钥，将主公钥发布到自己的 PPS 中。</p>
+
+<p id="_7adf261a-c4ba-7b33-4c3b-e026836b463b">8) 将事件记入审计系统。</p>
+</div><div id="_3354bd73-ade8-1fff-8999-a5fa7906555b"><h2 id="_ec034e89-402e-b5de-6b7d-8f95d0b27719"><a class="anchor" href="#_3354bd73-ade8-1fff-8999-a5fa7906555b"></a><a class="header" href="#_3354bd73-ade8-1fff-8999-a5fa7906555b">16.5　下级 KMS 主密钥发布</a></h2>
+
+<div id="_7a4932db-034a-6b5c-aa19-37a9513bcd7e"><h3><a class="anchor" href="#_7a4932db-034a-6b5c-aa19-37a9513bcd7e"></a><a class="header" href="#_7a4932db-034a-6b5c-aa19-37a9513bcd7e">16.5.1　下级 KMS 主密钥生成发布</a></h3>
+
+<p id="_1d35e087-9bfe-2ac4-e06e-7f792b262d92">下级 KMS 主密钥生成发布流程如下：</p>
+
+<p id="_7267451a-c0d3-1d2e-d7c1-55aaa2adee32">a) 下级 KMS 产生应向 PPS 发布其公开参数；</p>
+
+<p id="_a635b0c5-fd14-ee1c-fe84-40f581cf1bf8">b) 下级 KMS 主密钥生成完成后，上级 KMS 对该 KMS 的身份标识、主公钥、状态信息等数据进行签名并提交公开参数服务系统 PPS；</p>
+
+<p id="_d0f5c805-9085-c5b3-2424-baf9348944a2">c) PPS 对提交的数据进行验证，通过后，由 PPS 加注该标识的数据格式信息，存放于公开参数服务器。</p>
+</div>
+
+<div id="_a510487e-7689-54e9-eca8-71ef4ac66d78"><h3><a class="anchor" href="#_a510487e-7689-54e9-eca8-71ef4ac66d78"></a><a class="header" href="#_a510487e-7689-54e9-eca8-71ef4ac66d78">16.5.2　下级 KMS 主密钥更新发布</a></h3>
+
+<p id="_f72f484f-ca38-c39d-0cc0-a1ae5e3a8ecc">下级 KMS 主密钥更新发布流程如下：</p>
+
+<p id="_6ce0f353-c463-f5a5-c670-76bea5a28718">a) 报备方式，按照 13.4 a) 方式获得新被签主密钥；</p>
+
+<p id="_1d8e87d6-1bf3-65bf-b598-639ca64e6db5">b) 再按照 10.8 b)～10.8 e) 的步骤发布信息。</p>
+</div>
+
+<div id="_e204b773-6fdb-764e-9253-b9c7cbf060e8"><h3><a class="anchor" href="#_e204b773-6fdb-764e-9253-b9c7cbf060e8"></a><a class="header" href="#_e204b773-6fdb-764e-9253-b9c7cbf060e8">16.5.3　下级 KMS 主密钥作废发布</a></h3>
+
+<p id="_f32992ea-f689-dc15-5489-3222621b014d">下级 KMS 主密钥作废发布流程如下：</p>
+
+<p id="_7e2f0d0d-6d1f-0b21-f708-454d921e304c">a) 下级 KMS 向上级 KMS 提出更新申请；</p>
+
+<p id="_c0b3ca3b-89e9-b521-f36a-eb3e6d491680">b) 上级 KMS 对该 KMS 的标识及相关作废状态及时间数据进行作废签名并提交公开参数服务系统 PPS；</p>
+
+<p id="_50bca1c2-4420-ca70-0ab4-4c7a6d966654">c) PPS 对上级 KMS 提交的数据进行验证，通过后，由 PPS 加注该作废 KMS 标识的数据格式信息，存放于公开参数服务器的用户 ID 状态库。</p>
+</div>
+</div><div id="_c62a1afe-e0e1-57b2-7617-fc7c4eebff15"><h2 id="_469d2cd5-2ce6-b11b-5c5f-2636b361da04"><a class="anchor" href="#_c62a1afe-e0e1-57b2-7617-fc7c4eebff15"></a><a class="header" href="#_c62a1afe-e0e1-57b2-7617-fc7c4eebff15">16.6　验证 KMS 主密钥</a></h2>
+
+<p id="_14afaac2-b717-275b-822d-0c1dfe250afa">验证 KMS 的主公钥。属于同层级 KMS 下的用户需要相互进行密码运算时，用户本地可能未保存对方 KMS 主公钥信息，或需要验证对方 KMS 主公钥是否可信，则需要向 PPS 查询并验证对方 KMS 的主公钥。</p>
+
+<p id="_5d350e6f-bff7-857f-937e-4d15705e987b">a) 用户向签发自己标识密钥所属 PPS 提出申请；</p>
+
+<p id="_08c713c3-73a3-e7c5-3b1a-5a4312be1949">b) 用户发送查询申请：用户名 || 标识 || 被查询 KMS 标识 || 时间；</p>
+
+<p id="_43b5a75d-7022-8f39-74fb-23b28d249403">c) PPS 接收申请数据包，响应查询：用户名 || 标识 || 被查询 KMS 标识 || 被查询 KMS 的上级 KMS 标识 || 被查询 KMS 主公钥 || 被查询 KMS 主公钥签名 || 时间；</p>
+
+<p id="_2cbc5998-a59d-419c-1ac7-ef2728baac65">d) 用户接收到 PPS 响应数据包，使用被查询 KMS 的上级 KMS 标识对被查询 KMS 主公钥签名进行签名验证。若想进一步验证被查询 KMS 的上级 KMS 标识及其主公钥，则重复 a)～d)；</p>
+
+<p id="_5acf4ac0-321a-c8ee-38b3-62792922f329">e) 验证成功，确认对方 KMS 主公钥。</p>
+</div></div><div id="_bba8876b-b7ea-736c-f3e6-e52e37899a22"><h1 id="_3b588810-97b4-c681-a5b7-b6021e26eb3d"><a class="anchor" href="#_bba8876b-b7ea-736c-f3e6-e52e37899a22"></a><a class="header" href="#_bba8876b-b7ea-736c-f3e6-e52e37899a22">17　附录A（规范性）密码算法的 OID 与算法标识</a></h1><p id="_231820b4-a7c5-03a3-880f-ae735201d634">本附录依据 GB/T 33560 中的有关密码算法 OID，在原基础上宜增补与 SM9 密码算法有关的 OID。具体内容见表 A.1～表 A.4。</p><table id="_29cf280e-8be8-dd83-7107-3f11d6aee1c8" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 A.1　算法对象标识符的相关 OID 定义</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">对象标识符 OID</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">对象标识符定义</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">备注</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1.2.156.10197.1.302</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9 标识密码算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1.2.156.10197.1.302.1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9-1 数字签名算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1.2.156.10197.1.302.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9-2 密钥交换协议</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1.2.156.10197.1.302.3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9-3 密钥封装机制和公钥加密算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1.2.156.10197.1.502</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">基于 SM9 算法和 SM3 算法的签名</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">1.2.156.10197.6.2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">PPS 代码</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td></tr></tbody></table><table id="_7a3c918a-cd1b-bb71-f9c9-ccf8aac370eb" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 A.2　非对称密码算法的标识</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标识符</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SGD_SM9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x00040100</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9 IBC 密码算法</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SGD_SM9_1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x00040200</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9 IBC 签名算法</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SGD_SM9_2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x00040400</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9 IBC 密钥交换协议</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SGD_SM9_3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0x00040800</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM9 IBC 加密算法</td></tr></tbody></table><table id="_c00d5e70-d403-d384-1e89-5b390bbb0100" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 A.3　签名算法的标识</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标识符</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SGD_SM3_SM9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0x00040201</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">基于 SM3 算法和 SM9 算法的签名</td></tr></tbody></table><table id="_d777c48f-c838-0d07-2af9-530e03501485" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4　表 A.4　通用数据对象标识</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标识符</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SGD_PUBLIC_KEY_SIGN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x00000118</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9 签名公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SGD_PUBLIC_KEY_ENCRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x00000119</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9 加密公钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SGD_PRIVATE_KEY_SIGN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0x0000011A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM9 签名私钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SGD_PRIVATE_KEY_ENCRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0x0000011B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM9 加密私钥</td></tr></tbody></table></div><div id="_a14f4b4c-d999-b604-de4c-7aa3d411ddb0"><h1 id="_744895ad-9326-f91f-00a6-c05c66274c9c"><a class="anchor" href="#_a14f4b4c-d999-b604-de4c-7aa3d411ddb0"></a><a class="header" href="#_a14f4b4c-d999-b604-de4c-7aa3d411ddb0">18　附录B（资料性）标识密钥管理系统网络结构</a></h1><p id="_e2589d90-48d8-f6dd-bf28-35888b527c0e">核心域、管理域和服务域，PKG 的网络结构见图 B.1。系统配置有 SM9、SM3、SM4 密码算法的密码机，并根据需要可设置冗余结构。</p><p id="_d27a164b-a0a5-788b-14f0-9ae2e48cef43">[FIGURE] 图 B.1 C/S 模式时 PKG 的网络结构图示</p></div><div id="_cde2ca8a-4ae2-c6c5-34bf-f2fe9ef04ecc"><h1 id="_e13e8a88-7ab6-39d1-4db6-a76c7783451a"><a class="anchor" href="#_cde2ca8a-4ae2-c6c5-34bf-f2fe9ef04ecc"></a><a class="header" href="#_cde2ca8a-4ae2-c6c5-34bf-f2fe9ef04ecc">19　附录C（资料性）用户第一次申请密钥流程</a></h1><p id="_1f36e628-c6f7-f743-0367-577aa6cf14e6">这里给出支持离线方式的用户密钥申请流程。</p><p id="_1065cfa1-ebdb-694f-5957-336e7ab3a882">本部分使用的数学符号的定义见 GM/T 0044。</p><p id="_391b81ee-397b-d2ee-0c09-ab4ad899c83a">a) 注册申请</p><p id="_e63dabf7-e891-7bf9-10eb-625c317dafa7">从注册点申请签发密钥，根据提交的资料填写注册表。</p><p id="_db51fc8d-019b-f017-3cf5-d29d77630254">b) 注册审核</p><p id="_a408d5a8-ab52-b4a8-09f3-aec4e207da8f">审核用户申请材料。若未通过审核，则中断操作。若通过，则继续做密钥申请。</p><p id="_be19811f-72d3-9f4c-0043-2be34e55f7b8">c) 注册点生成并发送申请数据</p><p id="_3fc55ba7-358b-125f-eddb-4288c7a36fcd">1) 用户载体中生成随机数 r1 作为对称密钥。用 PKG 通信公钥加密生成 P(r1)，送给注册点。</p><p id="_245c952b-3edc-ef5c-256e-a9f01aaa7748">2) 注册点提取用户注册表中相关项数据和 P(r1)，生成 Data1。</p><p id="_a3484ea6-189e-429a-b605-22ba6e0d22af">Data1 = [用户注册名、用户标识 ID、终端载体号 EID、P(r1)]。</p><p id="_89f9f7aa-a68f-67f7-a4ea-fa291481fd08">3) 注册点对 Data1 做数字签名 sign = SIGN(Data1)，并生成数据包 Data2。</p><p id="_d85dd747-c42f-18e4-5032-89031693bc10">Data2 = [用户注册名 || 用户标识 ID || 终端载体号 EID || P(r1) || sign]。</p><p id="_d6f521e2-657b-ef7e-1def-a2c7260cc13c">4) 注册点生成随机数 r2 作为对称密钥，用 PKG 公钥加密 r2，生成 P(r2)。</p><p id="_7f33d911-12de-e329-52fe-177011cf2287">5) 注册点用对称密钥 r2 对 Data2 加密，生成数据包 Data3。</p><p id="_574acb30-4372-04fa-697b-4e1fba959d54">Data3 = Er2(Data2)。</p><p id="_100af1df-efa3-f6f3-fa06-2a2411a778b5">6) 注册点发送申请数据包 Data4 给 PKG。</p><p id="_98923cde-0d87-0177-d528-1075b4b64737">Data4 = P(r2) || Data3。</p><p id="_503cdd7a-3670-0f9f-6cd1-068f154ec1e5">d) PKG 验证申请数据包</p><p id="_0a121242-5f24-9d75-8175-b341b1278d8f">1) PKG 收到数据包 Data4。用本方私钥 d_PKG 解密 P(r2)，Ed_PKG[P(r2)] = r2，得到对称密钥 r2。</p><p id="_0113572b-7f38-c7f2-c79b-86a829ef7170">2) PKG 用 r2 解密数据包 Data3，DEr2(Data3) = Data2 = [用户实名 || 用户标识 ID || 终端载体号 EID || 电话号码 || 电子邮箱 || 通信地址 || P(r1) || sign]。</p><p id="_6f4dc6ad-82de-3187-8aef-2b03fc1e78f5">3) PKG 验证 Data2 数字签名 sign。</p><p id="_3f8c908b-2d5f-3015-5017-0637dd917ccd">4) PKG 用本方私钥解密 Data2 中的 P(r1)，Ed_PKG[P(r1)] = r1，得到对称密钥 r1。</p><p id="_f5e8a4db-9cf1-c901-c9af-f2ec764c4701">e) PKG 生成并发送用户密钥</p><p id="_faac648b-bf00-1f89-ca30-df04df1866c1">1) PKG 生成标识为 ID_A 的用户私钥 d_A。</p><p id="_ee2faab1-b2ad-540b-d63f-03dbce322d14">2) PKG 用 r1 对 d_A 加密，生成 E(d_A)，并做 Hash(d_A) = H。</p><p id="_7cb3783f-32d1-17a2-901b-e0bd8e308671">3) PKG 生成 Data5，用本方的私钥 d_PKG 对 Data5 做数字签名 sign。</p><p id="_59165008-fb28-c621-b4cc-5a3059c3ab02">Data5 = [用户名 || 用户标识 ID_A || E(d_A || H) || 有效期]。</p><p id="_8e94e639-218a-dcc6-fec2-6c1ecbfa81f6">sign = SIGNd_PKG(Data5) = (h, S)。</p><p id="_2b8a6010-d42f-2ec9-2f8b-5db60a502bc3">4) PKG 生成随机数 r3，作为对称密钥。</p><p id="_ee51055a-b5af-d242-ae95-a7503bfb5d43">PKG 用密钥 r3 对数字签名 sign 和签发时间 t 等数据进行加密，生成 Data6。</p><p id="_25772e79-7d58-6571-713c-e899d6513111">Data6 = Er3[用户名 || 用户标识 ID_A || E(d_A || H) || 有效期 || sign || t]，</p><p id="_1126c389-03ca-8d14-4e8a-d0a28f945a99">PKG 用注册点的公钥对 r3 加密，生成 P(r3)。</p><p id="_859979ba-345c-a6ff-66b9-2412baa1c456">5) PKG 发送给注册点：[注册点 || 用户名 || 用户 ID || P(r3) || Data6]。</p><p id="_61edc2ca-de56-961b-eea4-75a3ab53ad63">6) 注册点接收与验证数据。</p><p id="_bcfa1bf0-c112-d1dd-18b8-776a58059613">注册点接收 PKG 发送来的数据：[注册点 || 用户名 || 用户 ID || P(r3) || Data6]。</p><p id="_9c4e2b96-6396-1cbc-9f3d-33742c33e09a">注册点用本方的私钥做解密 EdR_A[P(r3)]。EdR_A[P(r3)] = r3，得到对称密钥 r3。</p><p id="_7b1bf87f-4f53-eec3-d26d-a1d289328bd2">注册点用 r3 解密 Data6。DEr3(Data6) = [用户名 || 用户标识 ID_A || E(d_A || H) || 有效期 || sign || t]。</p><p id="_1061b9b2-d8bc-d814-5b66-4c57c4159255">注册点验证数据 [用户名 || 用户标识 ID_A || E(d_A || H) || 有效期] 的数字签名。</p><p id="_e30175a6-e4d6-a94b-410a-7ea476188fb5">注册点把加密数据 E(d_A || H) || 有效期 || t 送入用户载体。</p><p id="_a843629a-3b8f-1098-068f-2ce2a77156ea">用户载体内用 r1 解密 E(d_A)，并存储，</p><p id="_c2d1c5c0-6a1e-fa9d-76ae-1c6291c4eb1a">DEr1[E(d_A)] = d_A，</p><p id="_fdf3a840-2466-9e1e-b4dd-661cc1f94d50">用户对 d_A || H 进行验证。若通过，将私钥及有关数据存入安全区；反之，反馈：申请失败。</p></div><br /><div><h1 class="Section3" id="_59bb843f-2b4d-a8bd-a22a-24f76e065095">参考文献</h1>
+
+<p id="_81a967d3-dc72-bbfe-40cd-7298bd71c5f7">[1]　GB/T 15843.3—2016　信息技术　安全技术　实体鉴别　第 3 部分：采用数字签名技术的机制</p>
+
+<p id="_0554aafd-bbfd-1f2a-c35e-e25af3897425">[2]　GB/T 16262.1—2006　信息技术　抽象语法记法一（ASN.1）　第 1 部分：基本记法规范（ISO/IEC 8824-1:2002,IDT）</p>
+
+<p id="_49d5d505-99e3-dcc9-7b9c-3486b4ddf351">[3]　GB/T 33560—2017　信息安全技术　密码应用标识规范</p>
+
+<p id="_8af2bee9-1094-2fcb-39b5-ce02163b7b71">[4]　GM/T 0081　SM9 密码算法加密签名消息语法规范</p>
+
+<p id="_59988077-a478-ce08-7782-06b45c5df4ad">[5]　RFC5408 IETF Identity-Based Encryption Architecture and Supporting Data Structures January 2009</p>
+
+<p id="_edb8dc5c-57c0-93b0-04b8-d51f0888cb70">[6]　RFC5409 IETF Using the Boneh-Franklin and Boneh-Boyen Identity-Based Encryption January 2009</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
