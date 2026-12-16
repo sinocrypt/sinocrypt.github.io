@@ -7,9 +7,10 @@ interface Props {
   description?: string;
   active?: "home" | "standards" | "about";
   page?: "home" | "standards" | "about";
+  staticTitle?: boolean;
 }
 
-const { title, description = "Bilingual reference publications of Chinese commercial cryptography standards — SM2, SM3, SM4, SM9 and related GM/T standards.", active = "", page = "home" } = Astro.props;
+const { title, description = "Bilingual reference publications of Chinese commercial cryptography standards — SM2, SM3, SM4, SM9 and related GM/T standards.", active = "", page = "home", staticTitle = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -35,7 +36,7 @@ const { title, description = "Bilingual reference publications of Chinese commer
       })();
     </script>
   </head>
-  <body class="min-h-screen flex flex-col" data-page={page}>
+  <body class="min-h-screen flex flex-col" data-page={page} data-static-title={staticTitle ? "1" : undefined}>
     <script id="l10n-bundles" type="application/json" set:html={bundleJson}></script>
     <header class="acrylic sticky top-0 z-40">
       <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between gap-4">
@@ -111,7 +112,7 @@ const { title, description = "Bilingual reference publications of Chinese commer
           if (id in msgs) el.textContent = msgs[id];
         });
         const title = msgs[`title-${page}`];
-        if (title) document.title = title;
+        if (title && !document.body.dataset.staticTitle) document.title = title;
         document.querySelectorAll<HTMLButtonElement>("[data-set-lang]").forEach((b) =>
           b.setAttribute("aria-checked", String(b.dataset.setLang === lang)),
         );

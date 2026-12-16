@@ -18,7 +18,7 @@ const hasOfficialEn = Boolean(official && (en || bi));
 const hasUnofficial = Boolean(zh) || (Boolean(en) && !official) || (Boolean(bi) && !official);
 ---
 
-<Base title={`${code(s)} — ${s["title-en"] ?? s["title-zh"] ?? s.id}`} active="standards" page="standards">
+<Base title={`${code(s)} — ${s["title-en"] ?? s["title-zh"] ?? s.id}`} active="standards" page="standards" staticTitle>
   <section class="max-w-4xl mx-auto px-6 pt-12">
     <a href="/standards/" class="t-caption hover:text-[var(--accent)]">← <span data-l10n-id="doc-all">All standards</span></a>
 
