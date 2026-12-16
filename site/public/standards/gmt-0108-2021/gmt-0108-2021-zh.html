@@ -1,0 +1,2664 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>诱骗态BB84量子密钥分配产品技术规范</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0108-2021/" title="Standard record page">GM/T 0108—2021</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/a302cf337eb6259967e0acc1878ece8702c936c90a06c8c7080788fb1599e010">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0108-2021</a></p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0108—2021</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">诱骗态BB84量子密钥分配产品技术规范</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Decoy-state BB84 quantum key distribution product technology specification</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_18830b30-5575-7b97-88c4-4154ec15a7e9">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_c8b56574-aa18-aa25-ccd9-9cec98f03756">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_5e3c7f66-358f-490a-b51f-0df5806cdc8d">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_5efe3a8d-927c-455b-1962-542626bd24b4">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_3d1f2a87-c5e5-859a-1f08-6313e71fcbb3">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_99dc69ce-33fe-6e34-411d-bc03b4b6f2c5">      
+  
+  7　符号和缩略语
+</a></li>
+<li class="h2"><a href="#_9450af80-be4a-c24b-09f0-27365c39fea6">      
+  
+  7.1　符号
+</a></li>
+<li class="h2"><a href="#_bfd70db1-60a9-d314-57c8-aa220aa38888">      
+  
+  7.2　缩略语
+</a></li>
+<li class="h1"><a href="#_d5fa878c-8a48-d967-dafa-beee2c2cf49f">      
+  
+  8　概　述
+</a></li>
+<li class="h2"><a href="#_3f25a1f1-4534-65bb-d338-a98bf4a555ed">      
+  
+  8.1　量子密钥分配产品在量子保密通信系统的位置
+</a></li>
+<li class="h2"><a href="#_da72b48f-26cf-dd87-7854-73079c04c519">      
+  
+  8.2　量子密钥分配产品的网络部署
+</a></li>
+<li class="h1"><a href="#_acc5bbdd-b211-918e-ede9-18e20731fcdf">      
+  
+  9　诱骗态 BB84 协议实现要求
+</a></li>
+<li class="h2"><a href="#_04dc4993-81e2-4613-9c4c-deb5c6e1cc25">      
+  
+  9.1　概述及协议流程
+</a></li>
+<li class="h2"><a href="#_1dc1d3f3-c60f-db6b-4708-a12fadf8574b">      
+  
+  9.2　协议实现
+</a></li>
+<li class="h2"><a href="#_795f924c-e46c-ac1f-3633-4500a3b391e0">      
+  
+  9.3　量子态传输
+</a></li>
+<li class="h2"><a href="#_901bfd4e-0958-09d9-5a2c-eb0077e5e732">      
+  
+  9.4　量子态测量
+</a></li>
+<li class="h2"><a href="#_5bb85d7b-6ed4-4f86-8f91-aeaf17901e8d">      
+  
+  9.5　对基
+</a></li>
+<li class="h2"><a href="#_fadb97cb-7f5c-c617-36d8-cf07c9e8b3d5">      
+  
+  9.6　纠错
+</a></li>
+<li class="h2"><a href="#_1fff7af3-cee1-bf94-cdfd-430325aa662a">      
+  
+  9.7　安全增强
+</a></li>
+<li class="h1"><a href="#_6888afa4-404a-eb29-5119-e53e010592fe">      
+  
+  10　量子密钥分配的产品要求
+</a></li>
+<li class="h2"><a href="#_0b3f9952-80d3-3f0d-8f9f-b4668b2818f6">      
+  
+  10.1　基本要求
+</a></li>
+<li class="h2"><a href="#_bc5421c1-26cd-1fd5-0d59-29d2a4410e56">      
+  
+  10.2　鉴别要求
+</a></li>
+<li class="h2"><a href="#_1cc239e9-9d65-5316-095c-ae0042c24df8">      
+  
+  10.3　接口要求
+</a></li>
+<li class="h2"><a href="#_3870cb01-6919-278c-1bdf-94488ed06e82">      
+  
+  10.4　随机数发生器
+</a></li>
+<li class="h2"><a href="#_f2633430-1a40-5440-a334-17db031a2814">      
+  
+  10.5　日志管理
+</a></li>
+<li class="h2"><a href="#_57aad850-409d-a7f6-6c4d-3c7e5c56f6f8">      
+  
+  10.6　远程管理
+</a></li>
+<li class="h1"><a href="#_1fc99d4c-7f36-c749-9d3c-07b235a4cf6d">      
+  
+  11　附录 A（资料性） 诱骗态 BB84 协议的简介
+</a></li>
+<li class="h1"><a href="#_fca2b8e1-2bd3-7a84-7819-43d4b5695e5d">      
+  
+  12　附录 B（资料性） 量子密钥分配产品的组成结构
+</a></li>
+<li class="h1"><a href="#_99222ffa-478c-69f6-6c6c-38513d8282fa">      
+  
+  13　附录 C（资料性） 抵御攻击与防护措施要求
+</a></li>
+<li class="h1"><a href="#_a054bbc0-ad95-64c7-ba15-18b8386c970a">      
+  
+  14　附录 D（资料性） 纠错方法
+</a></li>
+<li class="h2"><a href="#_1749d7a1-8104-893a-429e-0edd389467b0">      
+  
+  14.1　D.1 概述
+</a></li>
+<li class="h2"><a href="#_e93b260c-136c-f56a-678f-91b3b8184cbf">      
+  
+  14.2　D.2 Cascade 纠错
+</a></li>
+<li class="h2"><a href="#_0b0daa7c-87c1-aca0-0208-557ec2571662">      
+  
+  14.3　D.3 LDPC 纠错
+</a></li>
+<li class="h1"><a href="#_48b01917-bb05-6112-9f8b-25f3517c179d">      
+  
+  15　附录 E（资料性） 安全增强方法
+</a></li>
+<li class="h2"><a href="#_df7b9104-8534-7b4b-69fd-b3a5e1ccc133">      
+  
+  15.1　E.1 安全增强方法
+</a></li>
+<li class="h2"><a href="#_30e87617-0122-1957-f44d-bd0401215212">      
+  
+  15.2　E.2 常用泛 2 杂凑函数类
+</a></li>
+<li class="h1"><a href="#_1b1fb124-1bf0-c504-f5bf-b3755dcb5e50">      
+  
+  16　附录 F（资料性） 安全增强过程中压缩比的计算公式
+</a></li>
+<li class="h2"><a href="#_ed78bf26-23aa-8a2f-27bc-861f8b0e1db0">      
+  
+  16.1　F.1 无限码长情况下，安全增强过程中压缩比计算公式
+</a></li>
+<li class="h2"><a href="#_1d37285d-11cf-438a-1dfd-ded17331237b">      
+  
+  16.2　F.2 有限码长情况下，安全增强过程中压缩比计算公式
+</a></li>
+<li class="h1"><a href="#_b46d058b-07a0-6d27-cdf2-be4eea24c674">      参考文献</a></li>
+<li class="h1"><a href="#_1214a2df-5a1f-a29e-f8cf-dcee547add88">      
+  
+  索引
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_18830b30-5575-7b97-88c4-4154ec15a7e9"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_18830b30-5575-7b97-88c4-4154ec15a7e9"></a><a class="header" href="#_18830b30-5575-7b97-88c4-4154ec15a7e9">1　范　围</a></h1><p id="_a968ac7e-f136-085c-328d-3c3150ac185e">本文件基于采用弱相干态光源的诱骗态 BB84 协议，对协议各阶段的技术实现进行了规范，并对采用该协议的产品设计提出了基本要求。</p><p id="_b39676ee-6700-148c-9bea-6db13c2e005f">本文件适用于诱骗态 BB84 协议的量子密钥分配产品的研制和检测。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_44b11ad7-f631-670b-a159-a3f871f5616e">GB/T 2423.1　电工电子产品环境试验　第 2 部分：试验方法　试验 A：低温</p>
+
+<p id="_63b83361-a1f0-2cb0-441b-61faa8ff44d1">GB/T 2423.2　电工电子产品环境试验　第 2 部分：试验方法　试验 B：高温</p>
+
+<p id="_b210a4cc-b671-5c2b-e4fc-a22bb966a355">GB/T 15843.2　信息技术　安全技术　实体鉴别　第 2 部分：采用对称加密算法的机制</p>
+
+<p id="_62d47ace-536c-6ff7-536f-fb4ac299dbc5">GB/T 15843.4　信息技术　安全技术　实体鉴别　第 4 部分：采用密码校验函数的机制</p>
+
+<p id="_e146e0f4-dfe5-4e2c-a41b-dcfcf3a0004b">GB/T 15852.1　信息技术　安全技术　消息鉴别码　第 1 部分：采用分组密码的机制</p>
+
+<p id="_069f2eeb-0bbc-499e-b1d1-335b713c35ce">GB/T 15852.2　信息技术　安全技术　消息鉴别码　第 2 部分：采用专用杂凑函数的机制</p>
+
+<p id="_ad3f0a27-0b2a-b9c0-45bd-7b6943038880">GB/T 15852.3　信息技术　安全技术　消息鉴别码　第 3 部分：采用泛杂凑函数的机制</p>
+
+<p id="_70e2291c-622b-9fde-8348-ad9a7c23d271">GB/T 32915　信息安全技术　二元序列随机性检测方法</p>
+
+<p id="_38fd22ae-0e91-6266-ed28-14ed14b8a86c">GB/T 37092　信息安全技术　密码模块安全要求</p>
+
+<p id="_1a6ecefa-20f8-0681-3258-327a8b168ad0">GM/T 0050　密码设备管理　设备管理技术规范</p>
+
+<p id="_dee4ba58-5a70-816a-ff15-c9d59a6be409">GM/T 0062　密码产品随机数检测要求</p>
+
+<p id="_f010fdaa-16a8-fa26-7070-25dcc4ba6071">GM/Z 4001　密码术语</p>
+</div><div id="_c8b56574-aa18-aa25-ccd9-9cec98f03756"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_c8b56574-aa18-aa25-ccd9-9cec98f03756"></a><a class="header" href="#_c8b56574-aa18-aa25-ccd9-9cec98f03756">3　目　次</a></h1><p id="_a5750f9f-7935-11a6-c812-0936cc317362">前言 …… I 引言 …… II 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 3 4.1 符号 …… 3 4.2 缩略语 …… 4 5 概述 …… 4 5.1 量子密钥分配产品在量子保密通信系统的位置 …… 4 5.2 量子密钥分配产品的网络部署 …… 5 6 诱骗态 BB84 协议实现要求 …… 7 6.1 概述及协议流程 …… 7 6.2 协议实现 …… 8 7 量子密钥分配的产品要求 …… 13 7.1 基本要求 …… 13 7.2 鉴别要求 …… 14 7.3 接口要求 …… 14 7.4 随机数发生器 …… 14 7.5 日志管理 …… 14 7.6 远程管理 …… 14 附录 A（资料性） 诱骗态 BB84 协议的简介 …… 15 附录 B（资料性） 量子密钥分配产品的组成结构 …… 16 附录 C（资料性） 抵御攻击与防护措施要求 …… 17 附录 D（资料性） 纠错方法 …… 18 附录 E（资料性） 安全增强方法 …… 19 附录 F（资料性） 安全增强过程中压缩比的计算公式 …… 21 参考文献 …… 23</p></div><div id="_5e3c7f66-358f-490a-b51f-0df5806cdc8d"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_5e3c7f66-358f-490a-b51f-0df5806cdc8d"></a><a class="header" href="#_5e3c7f66-358f-490a-b51f-0df5806cdc8d">4　前　言</a></h1><p id="_0d367e75-5a48-ea5e-74eb-2b3a6730a864">本文件按照 GB/T 1.1—2020《标准化工作导则 第 1 部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_4450f110-afba-b1e9-acc3-fbf1ee06f872">本文件起草单位：安徽问天量子科技股份有限公司、中国科学技术大学、中国人民解放军信息工程大学、科大国盾量子技术股份有限公司、中国电子科技集团第三十研究所、清华大学、北京大学、重庆大学、上海交通大学、北京邮电大学、南京邮电大学、哈尔滨工业大学、密码科学技术国家重点实验室、数据通信科学技术研究所、江苏亨通问天量子信息研究院有限公司、北京天融信网络安全技术有限公司、格尔软件股份有限公司。</p><p id="_e4ed8bdf-e017-de25-8010-f361c5c809e8">本文件主要起草人：韩正甫、刘云、刘婧婧、苗春华、银振强、鲍皖苏、李宏伟、赵勇、徐兵杰、宋晨、凌杰、张启发、刘杰杰、王剑锋、龙桂鲁、郭弘、向宏、曾贵华、喻松、张一辰、王琴、李琼、韩琦、何远杭、黄伟、王宇、胡滨、苏琦、于宗文、李申、赵良圆、薛梦驰、李金国、赵梅生、唐世彪、彭翔、蔡斌、张春梅、黄鹏、郑强、费新伟。</p></div><div id="_5efe3a8d-927c-455b-1962-542626bd24b4"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_5efe3a8d-927c-455b-1962-542626bd24b4"></a><a class="header" href="#_5efe3a8d-927c-455b-1962-542626bd24b4">5　引　言</a></h1><p id="_4a7fca4e-7d5d-6ad0-7c78-f09afde82836">量子密钥分配技术经历了多年的发展历程，已经得到广泛应用。其中，BB84 协议是由 Charles Henry Bennett 和 Gilles Brassard 在 1984 年提出的量子密钥分配协议，同时也是迄今为止最为成熟和应用最广的量子密钥分配协议，其理论安全性已得到严格的证明。为推动量子行业在我国信息安全领域的发展，本文件将涵盖采用弱相干态光源的诱骗态 BB84 协议及该类产品的要求规范。</p></div><div id="_3d1f2a87-c5e5-859a-1f08-6313e71fcbb3"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_3d1f2a87-c5e5-859a-1f08-6313e71fcbb3"></a><a class="header" href="#_3d1f2a87-c5e5-859a-1f08-6313e71fcbb3">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_f07b0373-6982-28e9-1127-ae70b84c0424">GB/T 37092、GM/T 0050 和 GM/Z 4001 界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-安全增强-privacy-amplification"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-安全增强-privacy-amplification"></a><a class="header" href="#term-安全增强-privacy-amplification">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>安全增强</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>privacy amplification</dfn></b></p>
+<p id="_bd1d9d4c-f793-0469-81dc-7e0182244460">发送端与接收端对纠错后密钥进行数学处理，从中提取共享密钥的过程。</p>
+
+
+<div id="term-BB84-协议-BB84-protocol"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-BB84-协议-BB84-protocol"></a><a class="header" href="#term-BB84-协议-BB84-protocol">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>84协议84</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>BB84 BB84 protocol</dfn></b></p>
+<p id="_46ea389c-d774-353e-4915-990c65aaa223">由 Charles Henry Bennett 和 Gilles Brassard 在 1984 年提出的量子密钥分配协议。</p>
+
+
+<div id="term-参数估计-parameter-estimation"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-参数估计-parameter-estimation"></a><a class="header" href="#term-参数估计-parameter-estimation">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>参数估计</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>parameter estimation</dfn></b></p>
+<p id="_6bcf499a-8662-aa9c-7f89-dbdf0647b6d8">估算出量子比特误码率和相位误码率等参数的过程。</p>
+
+
+<div id="term-对基-basis-sifting"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-对基-basis-sifting"></a><a class="header" href="#term-对基-basis-sifting">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>对基</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>basis sifting</dfn></b></p>
+<p id="_86489eae-da45-ce79-a13e-47b07ee48c39">发送端与接收端进行基矢比对，双方只保留接收端测量过程与发送端发送过程时所使用了相同基矢的数据的过程，也称作筛选。</p>
+
+
+<div id="term-基-basis"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-基-basis"></a><a class="header" href="#term-基-basis">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>基</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>basis</dfn></b></p>
+<p id="_289a55f5-47fc-753d-8534-0218b37891bc">N 维希尔伯特空间中，N 个完备正交归一量子态组成的量子态集合。</p>
+
+
+<div id="term-纠错-error-correction"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-纠错-error-correction"></a><a class="header" href="#term-纠错-error-correction">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>纠错</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>error correction</dfn></b></p>
+<p id="_49725eb5-2a2d-d630-9a2c-8dc3d3174527">对发送端与接收端筛后密钥中量子比特误码进行纠正的过程。</p>
+
+
+<div id="term-纠错后密钥-corrected-key"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-纠错后密钥-corrected-key"></a><a class="header" href="#term-纠错后密钥-corrected-key">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>纠错后密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>corrected key</dfn></b></p>
+<p id="_d01213d7-c98e-b3c0-e576-2b1fc26378aa">筛后密钥经过纠错之后获得的数据。</p>
+
+
+<div id="term-经典信道-classical-channel"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-经典信道-classical-channel"></a><a class="header" href="#term-经典信道-classical-channel">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>经典信道</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>classical channel</dfn></b></p>
+<p id="_f38122f8-66d4-3a29-d3aa-c346c5ef5921">传输除量子态以外的其他信息的信道。</p>
+
+
+<div id="term-量子保密通信系统-quantum-secure-communication-system"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-量子保密通信系统-quantum-secure-communication-system"></a><a class="header" href="#term-量子保密通信系统-quantum-secure-communication-system">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子保密通信系统</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum secure communication system</dfn></b></p>
+<p id="_58f3aeb6-f55c-db3f-f045-6323b2856d6f">利用量子密钥分配产品所产生的共享密钥实现安全通信的系统。</p>
+
+
+<div id="term-量子比特-qubit"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-量子比特-qubit"></a><a class="header" href="#term-量子比特-qubit">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子比特</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>qubit</dfn></b></p>
+<p id="_f38f6b3b-3ec0-38dd-0d8a-9df128c85f83">量子信息的最小单位，物理上通常用一个二维量子态实现，数学上可用二维希尔伯特空间的一个单位向量来表示。</p>
+
+
+<div id="term-量子比特误码-quantum-error-bit"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-量子比特误码-quantum-error-bit"></a><a class="header" href="#term-量子比特误码-quantum-error-bit">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子比特误码</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum error bit</dfn></b></p>
+<p id="_8d2cfa4b-d044-bfe1-48d5-1d78b47888c3">发送端与接收端的筛后密钥中不一致的数据比特，也称作误码。</p>
+
+
+<div id="term-量子比特误码率-quantum-bit-error-rate"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-量子比特误码率-quantum-bit-error-rate"></a><a class="header" href="#term-量子比特误码率-quantum-bit-error-rate">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子比特误码率</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum bit error rate</dfn></b></p>
+<p id="_a44658da-ef52-7c72-b382-aad0973c4325">也称作误码率，是指筛后密钥的量子比特误码的比率，即筛后密钥中误码个数与筛后密钥长度的比值。</p>
+
+
+<div id="term-共享密钥-shared-key"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-共享密钥-shared-key"></a><a class="header" href="#term-共享密钥-shared-key">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>共享密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>shared key</dfn></b></p>
+<p id="_1a3c8375-b86d-e4fe-d4a7-ce71585ab7fa">采用量子密钥分配协议所产生的对称密钥。</p>
+
+
+<div id="term-量子密钥分配-quantum-key-distribution"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-量子密钥分配-quantum-key-distribution"></a><a class="header" href="#term-量子密钥分配-quantum-key-distribution">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子密钥分配</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum key distribution</dfn></b></p>
+<p id="_d5c08501-c6a5-2060-1dc6-7f187bec33b1">也称作量子密钥协商或量子密钥分发，是密码学与量子力学结合的产物，利用量子力学原理，以量子态为载体通过量子信道实现异地间协商对称密钥。</p>
+
+
+<div id="term-量子密钥分配产品-quantum-key-distribution-product"><h2 class="TermNum" id="_5893a3cd-98a9-2c7f-f364-c28d5ed2292c"><a class="anchor" href="#term-量子密钥分配产品-quantum-key-distribution-product"></a><a class="header" href="#term-量子密钥分配产品-quantum-key-distribution-product">6.15</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子密钥分配产品</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum key distribution product</dfn></b></p>
+<p id="_1644e11c-029b-7210-0ed2-3d28488a815b">具有量子密钥分配功能的产品。</p>
+
+
+<div id="term-共享密钥生成率-shared-key-rate"><h2 class="TermNum" id="_ac022e5d-2e20-dc09-cf0a-86d533e58d0a"><a class="anchor" href="#term-共享密钥生成率-shared-key-rate"></a><a class="header" href="#term-共享密钥生成率-shared-key-rate">6.16</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>共享密钥生成率</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>shared key rate</dfn></b></p>
+<p id="_1f84810b-ab36-bde9-3109-4af9922586f0">量子密钥分配产品在单位时间内生成的共享密钥量的比率。</p>
+
+
+<div id="term-量子态-quantum-state"><h2 class="TermNum" id="_9a1874b8-47fc-2e4e-49da-70a70765bbf1"><a class="anchor" href="#term-量子态-quantum-state"></a><a class="header" href="#term-量子态-quantum-state">6.17</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子态</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum state</dfn></b></p>
+<p id="_607617b1-5d7c-096a-0892-e9fb54a7033f">量子力学中对物理系统运动状态的完备描述，可用希尔伯特空间的一个向量表示。</p>
+
+
+<div id="term-量子信道-quantum-channel"><h2 class="TermNum" id="_0843bdfb-4167-92da-19d2-1d10368c734c"><a class="anchor" href="#term-量子信道-quantum-channel"></a><a class="header" href="#term-量子信道-quantum-channel">6.18</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子信道</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum channel</dfn></b></p>
+<p id="_2c7b9a01-0360-6b1d-6db1-b3b313a8ed6f">传输量子态的信道。</p>
+
+
+<div id="term-量子信息-quantum-information"><h2 class="TermNum" id="_d5a87912-7a98-1f15-1e4c-ef2ced352415"><a class="anchor" href="#term-量子信息-quantum-information"></a><a class="header" href="#term-量子信息-quantum-information">6.19</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>量子信息</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>quantum information</dfn></b></p>
+<p id="_680a01b5-ae01-0be5-948f-8b964f73328b">量子体系所蕴含的信息，其特性必须使用量子力学进行描述和解释。</p>
+
+
+<div id="term-筛后密钥-sifted-key"><h2 class="TermNum" id="_7a6c85ca-2138-5339-e211-cf5631d110e2"><a class="anchor" href="#term-筛后密钥-sifted-key"></a><a class="header" href="#term-筛后密钥-sifted-key">6.20</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>筛后密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>sifted key</dfn></b></p>
+<p id="_d8b55086-f2e1-9d7f-c83e-9995d6022ba5">原始密钥经对基（筛选）之后获得的数据。</p>
+
+
+<div id="term-信号态-signal-state"><h2 class="TermNum" id="_0c169aff-d5fe-258b-7b22-deadae77c8f0"><a class="anchor" href="#term-信号态-signal-state"></a><a class="header" href="#term-信号态-signal-state">6.21</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>信号态</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signal state</dfn></b></p>
+<p id="_464e0002-d2be-b4fc-de7e-24b598a14aa2">用以加载经典比特信息的量子态。</p>
+
+
+<div id="term-相位随机化-phase-randomization"><h2 class="TermNum" id="_92147fc9-2572-2a86-f3bd-a0fb2992d0e0"><a class="anchor" href="#term-相位随机化-phase-randomization"></a><a class="header" href="#term-相位随机化-phase-randomization">6.22</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>相位随机化</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>phase randomization</dfn></b></p>
+<p id="_5e290385-de78-7e51-3313-7c1851028c02">发送端对弱相干光的相位进行随机调制的过程。</p>
+
+
+<div id="term-相位误码率-phase-error-rate"><h2 class="TermNum" id="_90d604e4-11b4-9700-348b-04561f5bd4e6"><a class="anchor" href="#term-相位误码率-phase-error-rate"></a><a class="header" href="#term-相位误码率-phase-error-rate">6.23</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>相位误码率</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>phase error rate</dfn></b></p>
+<p id="_0b9eade6-d643-08f5-3fb4-0795f22d5ec0">一个量子比特发生相位翻转错误的比率，该数值被用于估计窃听者可能知晓的密钥信息的数量。</p>
+
+
+<div id="term-诱骗态-decoy-state"><h2 class="TermNum" id="_7ac35b06-b37c-082e-64a9-d44e002ee97e"><a class="anchor" href="#term-诱骗态-decoy-state"></a><a class="header" href="#term-诱骗态-decoy-state">6.24</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>诱骗态</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>decoy state</dfn></b></p>
+<p id="_bad3a10d-c8c9-11f8-ae0d-b0f805959568">与信号态相比，仅强度和调制信息不同，但频域、时域特性等其他物理量都相同的量子态。</p>
+
+
+<div id="term-诱骗态-BB84-协议-decoy-state-BB84-protocol"><h2 class="TermNum" id="_ab5530fb-ae2f-5733-be77-ff098cb11013"><a class="anchor" href="#term-诱骗态-BB84-协议-decoy-state-BB84-protocol"></a><a class="header" href="#term-诱骗态-BB84-协议-decoy-state-BB84-protocol">6.25</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>诱骗态84协议-84</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>BB84 decoy-state BB84 protocol</dfn></b></p>
+<p id="_a2e63000-f1ac-0b9a-a9fe-7e0a9c8faca7">基于 BB84 协议，采用多种随机的光强来监测信道并估计单光子态特性，从而解决基于非理想单光子源的安全性问题的协议。诱骗态 BB84 协议的简介，见附录 A。</p>
+
+
+<div id="term-原始密钥-raw-key"><h2 class="TermNum" id="_209fb52d-7aff-8ff4-399c-d829c68e1b12"><a class="anchor" href="#term-原始密钥-raw-key"></a><a class="header" href="#term-原始密钥-raw-key">6.26</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>原始密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>raw key</dfn></b></p>
+<p id="_9f7f4d34-6519-c443-f530-1702a9ee65ce">量子信号经接收端测量之后获得的原始数据。</p>
+
+
+<div id="term-最大距离-maximal-distance"><h2 class="TermNum" id="_f068daf1-5cb0-b7ff-8776-2cbc8e5d6281"><a class="anchor" href="#term-最大距离-maximal-distance"></a><a class="header" href="#term-最大距离-maximal-distance">6.27</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>最大距离</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>maximal distance</dfn></b></p>
+<p id="_f502e1f4-7b6b-f5b4-9356-e5b712c18c57">在满足量子密钥分配产品性能和安全需求的前提下，发送端与接收端之间量子信道的最大长度。</p>
+
+</div><div id="_99dc69ce-33fe-6e34-411d-bc03b4b6f2c5"><h1 id="_f2a2b8d7-72f5-230e-95d7-ba9c4f5e9a4e"><a class="anchor" href="#_99dc69ce-33fe-6e34-411d-bc03b4b6f2c5"></a><a class="header" href="#_99dc69ce-33fe-6e34-411d-bc03b4b6f2c5">7　符号和缩略语</a></h1><div id="_9450af80-be4a-c24b-09f0-27365c39fea6"><h2 id="_42087ab5-eeae-854a-e8be-dd8a66195267"><a class="anchor" href="#_9450af80-be4a-c24b-09f0-27365c39fea6"></a><a class="header" href="#_9450af80-be4a-c24b-09f0-27365c39fea6">7.1　符号</a></h2>
+
+<p id="_bf983b33-54b6-4862-52f9-68e7df69c142">下列符号适用于本文件。</p>
+
+<p id="_44c2da4a-36f9-544c-2c33-cea73d124fe2">E_μ　实际的信号态的量子比特误码率</p>
+
+<p id="_cc873d0b-e2db-f123-7288-2194cd704f69">E_ν1　实际的诱骗态 1 的量子比特误码率</p>
+
+<p id="_c8a3e6b9-c182-3f7c-31b4-2ef6ab221686">E_ν2　实际的诱骗态 2 的量子比特误码率</p>
+
+<p id="_13a36d71-31e3-6e83-3e8f-5b041867e21e">I_ec　纠错过程中暴露的信息量 leak_EC 和被纠错后的密钥量 L_CK 的比值</p>
+
+<p id="_265a39e5-3bf6-f3ea-0259-5e50a21bb537">leak_EC　纠错过程中暴露的信息量</p>
+
+<p id="_d20bc922-4773-9c6b-e912-e620fb82e99f">L_CK　被纠错后的密钥量</p>
+
+<p id="_d44cea5c-29c4-cf5b-7356-b010c3fc98b8">M_μ　对基过程后接收端生成的信号态的筛后密钥的数量</p>
+
+<p id="_dbdf4cb7-8b80-8e84-ab8a-2481a67eb1eb">M_ν1　对基过程后接收端生成的诱骗态 1 的筛后密钥的数量</p>
+
+<p id="_137f8122-3fb9-1900-82d1-874f5404ef4c">M_ν2　对基过程后接收端生成的诱骗态 2 的筛后密钥的数量</p>
+
+<p id="_f4b33414-64c5-d515-c039-3fc659f36e9d">N_μ　发送端发送信号态光脉冲的数量</p>
+
+<p id="_523e6d1b-c829-8938-fe21-e54d01f80227">N_ν1　发送端发送诱骗态 1 光脉冲的数量</p>
+
+<p id="_861c5a18-9601-2a9e-0874-7cb683f0dba2">N_ν2　发送端发送诱骗态 2 光脉冲的数量</p>
+
+<p id="_e096b513-d7e2-b452-c28e-4ca12bff958f">Q_μ　接收端信号态的筛后密钥数量与发送端发送的信号态光脉冲数量的比值</p>
+
+<p id="_adc4d411-6ad2-f29e-680f-77ddb9af65bd">Q_ν1　接收端诱骗态 1 的筛后密钥数量与发送端发送信号态光脉冲数量的比值</p>
+
+<p id="_066d4bc0-1a44-6da2-c82c-1f88407f92e4">Q_ν2　接收端诱骗态 2 的筛后密钥数量与发送端发送信号态光脉冲数量的比值</p>
+
+<p id="_704e125f-e045-5b7d-453a-2ca986e4f452">μ　信号态光脉冲的平均光子数</p>
+
+<p id="_d51a30bb-9e0b-f1c9-9f47-860ac1ac4f7d">ν₁　诱骗态 1 光脉冲的平均光子数</p>
+
+<p id="_7f2d865c-0075-361d-309b-c09b138dd2bb">ν₂　诱骗态 2 光脉冲的平均光子数</p>
+</div><div id="_bfd70db1-60a9-d314-57c8-aa220aa38888"><h2 id="_73168b11-bef9-fc17-34ee-4bd10c094697"><a class="anchor" href="#_bfd70db1-60a9-d314-57c8-aa220aa38888"></a><a class="header" href="#_bfd70db1-60a9-d314-57c8-aa220aa38888">7.2　缩略语</a></h2>
+
+<p id="_141f2e57-1b87-11d4-aca3-963a518923d4">下列缩略语适用于本文件。</p>
+
+<p id="_7b2f2cc6-c5a3-f1cb-42a9-65641188b6e0">APD：雪崩光电二极管（Avalanche Photon Diode）</p>
+
+<p id="_9465f922-4210-c14a-bf20-099347a103cc">LDPC：低密度奇偶校验（Low Density Parity Check）</p>
+
+<p id="_59dd7e20-fdcb-c6d2-d0a1-002b2710c8d0">QKD：量子密钥分配（Quantum Key Distribution）</p>
+</div></div><div id="_d5fa878c-8a48-d967-dafa-beee2c2cf49f"><h1 id="_0674e969-2ff2-b842-af1f-9371ff9249f1"><a class="anchor" href="#_d5fa878c-8a48-d967-dafa-beee2c2cf49f"></a><a class="header" href="#_d5fa878c-8a48-d967-dafa-beee2c2cf49f">8　概　述</a></h1><div id="_3f25a1f1-4534-65bb-d338-a98bf4a555ed"><h2 id="_e909c4c0-d107-7357-bc11-17961c173e94"><a class="anchor" href="#_3f25a1f1-4534-65bb-d338-a98bf4a555ed"></a><a class="header" href="#_3f25a1f1-4534-65bb-d338-a98bf4a555ed">8.1　量子密钥分配产品在量子保密通信系统的位置</a></h2>
+
+<p id="_e954d816-bec7-cd70-41d5-905345425f4d">量子密钥分配产品在量子保密通信系统的位置见图 1。</p>
+
+<p id="_49041241-0faa-1a75-cf8c-7701f1d843b2">[FIGURE] 图 1 量子密钥分配产品在量子保密通信系统的位置</p>
+
+<p id="_118b48c0-7793-61d7-fc19-be9d7c2890d6">量子密钥分配层：主要包括量子密钥分配产品等，借助经典信道和量子信道，完成共享密钥的协商和分配，可为共享密钥管理层提供共享密钥。量子密钥分配产品的组成结构，见附录 B。</p>
+
+<p id="_c27d71ea-41b3-c46a-23a6-3ff3cf2206b5">共享密钥管理层：可在经典信道中实现共享密钥的存储、传输和中继，为共享密钥应用层系统提供共享密钥的服务。</p>
+
+<p id="_566b4902-d870-6715-b033-923e70ae273d">共享密钥应用层：主要包括共享密钥应用系统和设备，可通过经典信道，使用共享密钥管理层提供的共享密钥，实现传输数据加解密。</p>
+
+<p id="_b38c99cc-3789-bf74-0266-6d049ae0c1c3">管理平台：主要包括量子网络管控系统，管控对象包括量子保密通信网络内的被管设备。通过经典信道实现对量子保密通信网络的监控和管理。</p>
+
+<p id="_652c9df5-40f7-ea6c-affb-b72789e7742c">量子密钥分配层、共享密钥管理层、共享密钥应用层和管理平台组成量子保密通信系统。</p>
+
+<p id="_783f21fd-20b5-8720-97e1-207a4967b41d">本文件仅对量子密钥分配产品的技术实现进行规范。</p>
+</div><div id="_da72b48f-26cf-dd87-7854-73079c04c519"><h2 id="_3a0b4445-b86c-ec83-9591-55a9065a6a1a"><a class="anchor" href="#_da72b48f-26cf-dd87-7854-73079c04c519"></a><a class="header" href="#_da72b48f-26cf-dd87-7854-73079c04c519">8.2　量子密钥分配产品的网络部署</a></h2>
+
+<p id="_19ec1b1b-8b92-a4c7-909a-025d63c9f87a">量子密钥分配产品的网络部署见图 2。要求量子密钥分配产品间应同时建立经典信道和量子信道，在量子信道中不应存在信号放大和再生的器件。</p>
+
+<p id="_d56508c2-1253-c926-95f7-85fa2324f181">量子密钥分配产品间的经典信道可由局域网或广域网组成，量子信道可由光纤和无源光器件组成。通过网络部署，可实现量子密钥分配产品间一对一、一对多、多对一、多对多的应用场景。</p>
+
+<p id="_7e05003a-f4ab-4735-c14d-aeed7a01a570">经典信道网络安全不属于本标准规定的范围，但应采取网络安全的措施以保障经典信道的网络安全。</p>
+
+<p id="_23325efd-40f2-c0f1-f4f4-bb8b0b85273a">[FIGURE] 图 2 网络部署图</p>
+</div></div><div id="_acc5bbdd-b211-918e-ede9-18e20731fcdf"><h1 id="_7e780f78-48ce-dd7f-789c-4302fd3ace9c"><a class="anchor" href="#_acc5bbdd-b211-918e-ede9-18e20731fcdf"></a><a class="header" href="#_acc5bbdd-b211-918e-ede9-18e20731fcdf">9　诱骗态 BB84 协议实现要求</a></h1><div id="_04dc4993-81e2-4613-9c4c-deb5c6e1cc25"><h2 id="_35c13333-4660-17fe-0908-6e1f2a846abe"><a class="anchor" href="#_04dc4993-81e2-4613-9c4c-deb5c6e1cc25"></a><a class="header" href="#_04dc4993-81e2-4613-9c4c-deb5c6e1cc25">9.1　概述及协议流程</a></h2>
+
+<div id="_5b10e2ab-fc9e-bba5-8a75-10041a4f28f1"><h3><a class="anchor" href="#_5b10e2ab-fc9e-bba5-8a75-10041a4f28f1"></a><a class="header" href="#_5b10e2ab-fc9e-bba5-8a75-10041a4f28f1">9.1.1　概述</a></h3>
+
+<p id="_b00ed404-4d0c-0081-744c-5930e8f3387b">诱骗态 BB84 协议包括量子态制备、量子态传输、量子态测量、对基、纠错、安全增强等步骤，其协议简介，见附录 A。</p>
+</div>
+
+<div id="_79d6b8e9-34f0-4f08-e099-27f53267690b"><h3><a class="anchor" href="#_79d6b8e9-34f0-4f08-e099-27f53267690b"></a><a class="header" href="#_79d6b8e9-34f0-4f08-e099-27f53267690b">9.1.2　协议基本流程</a></h3>
+
+<p id="_306e20ab-bd1b-6eb3-27b1-b069d6f97333">诱骗态 BB84 协议基本流程见图 3。</p>
+
+<p id="_afd2391c-17ab-529c-27db-4ebb1d93eb72">[FIGURE] 图 3 诱骗态 BB84 协议基本流程示意图</p>
+
+<p id="_10f068bb-e90c-cb98-1515-a1837ea26db8">诱骗态 BB84 协议基本流程描述如下：</p>
+
+<p id="_b03e7200-1ae3-f5b4-cf41-f97ddd359278">a) 量子态制备：发送端制备量子态作为信息的载体，将用以加载信息的量子态随机加载在对应的光脉冲上，量子态可由偏振、相位、时间、自旋、动量等物理量表征。</p>
+
+<p id="_95b37668-e0cf-2771-0d9e-4fae40f12ff6">b) 量子态传输：发送端将加载了信息的量子态发送给接收端。</p>
+
+<p id="_739c80df-5873-891d-8500-6f108aadee6e">c) 量子态测量：接收端随机选择测量基对发送端发来的已加载了信息的量子态进行测量，生成原始密钥。</p>
+
+<p id="_54838cf9-e6d3-bef1-dbcb-69c94eb1690d">d) 对基：发送端和接收端将量子态制备时所采用的编码基与接收端探测所采用的测量基进行比对，双方只保留使用相同基矢的数据，生成筛后密钥。</p>
+
+<p id="_01f64c84-02c0-2307-9c23-d5cc82382d90">e) 纠错：发送端和接收端纠正两端筛后密钥中的量子比特误码，生成纠错后密钥。</p>
+
+<p id="_59045ff1-64f6-81d5-6fdf-aec6104ff4d2">f) 安全增强：发送端和接收端通过计算压缩比对纠错后密钥进行压缩，生成共享密钥。</p>
+</div>
+</div><div id="_1dc1d3f3-c60f-db6b-4708-a12fadf8574b"><h2 id="_69763468-931f-290a-72c0-6ad5e90e4ed4"><a class="anchor" href="#_1dc1d3f3-c60f-db6b-4708-a12fadf8574b"></a><a class="header" href="#_1dc1d3f3-c60f-db6b-4708-a12fadf8574b">9.2　协议实现</a></h2>
+
+<div id="_6b8ff42a-b046-d1ff-80b5-e3bd8b2838ca"><h3><a class="anchor" href="#_6b8ff42a-b046-d1ff-80b5-e3bd8b2838ca"></a><a class="header" href="#_6b8ff42a-b046-d1ff-80b5-e3bd8b2838ca">9.2.1　量子态制备</a></h3>
+
+<div id="_2df02079-86e7-4766-35cd-c8ae04752568"><h4><a class="anchor" href="#_2df02079-86e7-4766-35cd-c8ae04752568"></a><a class="header" href="#_2df02079-86e7-4766-35cd-c8ae04752568">9.2.1.1　6.2.1.1 基和态的描述</a></h4>
+
+<p id="_6cc9e1f5-7657-f6c7-2234-7187ef765746">态的描述：定义二维希尔伯特空间的四种量子态分别记为 |φ₁⟩、|φ₂⟩、|ψ₁⟩、|ψ₂⟩。</p>
+
+<p id="_d9c198ec-71b0-f4b8-0df7-edb5df5c1f22">基的描述：定义二维希尔伯特空间的两组基分别记为与 Φ 与 Ψ，且 Φ={|φ₁⟩,|φ₂⟩}，Ψ={|ψ₁⟩,|ψ₂⟩}。</p>
+
+<p id="_aed3edfd-a19e-3788-7282-f9616e655bfd">信息约定：在选基时，定义基 Φ 与经典比特“0”对应；基 Ψ 与经典比特“1”对应。</p>
+
+<p id="_19dc1545-1f71-203e-77b4-ed6d61d62176">当基选择 Φ 时，定义量子态 |φ₁⟩ 与经典比特“0”对应，量子态 |φ₂⟩ 与经典比特“1”对应。</p>
+
+<p id="_3db794c7-c49c-7374-b97e-fa749c041b76">当基选择 Ψ 时，定义量子态 |ψ₁⟩ 与经典比特“0”对应，量子态 |ψ₂⟩ 与经典比特“1”对应。</p>
+</div>
+
+<div id="_e4f8208c-017d-da97-1d86-f4060af270bb"><h4><a class="anchor" href="#_e4f8208c-017d-da97-1d86-f4060af270bb"></a><a class="header" href="#_e4f8208c-017d-da97-1d86-f4060af270bb">9.2.1.2　6.2.1.2 基和态的选择</a></h4>
+
+<p id="_9589d39d-cc72-ce25-09e6-bb1c9c539cab">发送端和接收端选择二维希尔伯特空间中两组标准正交基，且这两组基互为共轭。发送端制备的两组基称为编码基，接收端制备的两组基称为测量基。每组基包含两个正交的量子态，即发送端应制备四种量子态。</p>
+</div>
+
+<div id="_10784dc0-c0a0-4d62-e84c-09f61d91ad45"><h4><a class="anchor" href="#_10784dc0-c0a0-4d62-e84c-09f61d91ad45"></a><a class="header" href="#_10784dc0-c0a0-4d62-e84c-09f61d91ad45">9.2.1.3　6.2.1.3 基制备要求</a></h4>
+
+<p id="_63cb556a-bbe9-56db-659e-b777a8d7f0b5">两组基共轭，即 Φ 和 Ψ 共轭。</p>
+
+<p id="_6d49fe5e-6df4-aae0-fb64-5e13501983b5">定义 1：记 A=|⟨φ₁|ψ₁⟩|，B=|⟨φ₁|ψ₂⟩|，C=|⟨φ₂|ψ₁⟩|，D=|⟨φ₂|ψ₂⟩|，理论值均为 E=1/√2，偏离共轭性相对误差定义为 max(|A−E|,|B−E|,|C−E|,|D−E|)/E。</p>
+
+<p id="_40065032-de18-85ac-c07f-d209e8919c77">定义 2：发送端的两组基分别记为 Φᴬ 与 Ψᴬ，其中 Φᴬ={|φ₁ᴬ⟩,|φ₂ᴬ⟩}，Ψ={|ψ₁ᴬ⟩,|ψ₂ᴬ⟩}，接收端与之对应的两组基分别记为 Φᴮ 与 Ψᴮ，其中 Φᴮ={|φ₁ᴮ⟩,|φ₂ᴮ⟩}，Ψᴮ={|ψ₁ᴮ⟩,|ψ₂ᴮ⟩}。记 ε₁=cos⁻¹|⟨φ₁ᴬ|φ₁ᴮ⟩|，ε₂=cos⁻¹|⟨φ₂ᴬ|φ₂ᴮ⟩|，ε₃=cos⁻¹|⟨ψ₁ᴬ|ψ₁ᴮ⟩|，ε₄=cos⁻¹|⟨ψ₂ᴬ|ψ₂ᴮ⟩|。编码基与测量基的相对误差定义为 (2/π)max(ε₁,ε₂,ε₃,ε₄)。</p>
+
+<p id="_ab4d50f8-c502-1c97-02d2-b592a64e75f4">要求：</p>
+
+<p id="_33acfdce-6769-f748-2409-b075a0934b73">a) 编码基共轭性相对误差应小于 10%；</p>
+
+<p id="_203ccaa2-e93a-39fb-78d3-b0cd8f76d899">b) 测量基共轭性相对误差应小于 10%；</p>
+
+<p id="_b66e6d08-011d-89db-4d23-c79b01f00c23">c) 编码基与测量基的相对误差应小于 10%。</p>
+</div>
+
+<div id="_7adeaf84-6921-678b-d01c-a8922f7d604f"><h4><a class="anchor" href="#_7adeaf84-6921-678b-d01c-a8922f7d604f"></a><a class="header" href="#_7adeaf84-6921-678b-d01c-a8922f7d604f">9.2.1.4　6.2.1.4 态制备要求</a></h4>
+
+<p id="_99c098e3-acfc-a344-fa1c-25035482fafd">每组基的两种量子态应正交，即 |φ₁⟩ 与 |φ₂⟩ 正交，|ψ₁⟩ 与 |ψ₂⟩ 正交。</p>
+
+<p id="_e219cb1c-5464-2c9c-5de8-0e0caa654774">定义：|φ₁⟩ 与 |φ₂⟩ 的正交误差定义为 ε=π/2−θ，其中 θ=arccos|⟨φ₁|φ₂⟩|；|ψ₁⟩ 与 |ψ₂⟩ 的正交误差定义为 ε′=π/2−θ′，其中 θ′=arccos|⟨ψ₁|ψ₂⟩|。</p>
+
+<p id="_e69e7edd-6d64-9122-8573-e5b5c9c4d21b">要求：</p>
+
+<p id="_564d665d-edec-7b68-2ec2-d38b2811a0f3">a) |φ₁⟩ 与 |φ₂⟩ 的正交误差应满足：</p>
+
+<p id="_c77b5a6e-0a9f-b026-57f8-92917ed6d32b">ε/(π/2)&#x3c;10%</p>
+
+<p id="_70a5d0d2-cc33-b22f-667a-278f607a5870">b) |ψ₁⟩ 与 |ψ₂⟩ 的正交误差应满足：</p>
+
+<p id="_1cd40cae-7694-4be9-502c-7d3f9a26d92d">ε′/(π/2)&#x3c;10%</p>
+</div>
+
+<div id="_5699f18a-35a9-5fe0-bce0-18c816d9b002"><h4><a class="anchor" href="#_5699f18a-35a9-5fe0-bce0-18c816d9b002"></a><a class="header" href="#_5699f18a-35a9-5fe0-bce0-18c816d9b002">9.2.1.5　6.2.1.5 光强制备要求</a></h4>
+
+<p id="_490729c6-727d-2ab1-4521-cab96815b8cd">发送端制备量子态作为量子信息的载体。量子态是通过光源发射的、具有不同强度的光脉冲。以诱骗态协议中常使用的三态协议为例，量子态具有三种不同强度，可分别作为信号态、诱骗态 1、诱骗态 2。</p>
+
+<p id="_6c4cea4b-0bf5-3663-23d1-a9c11328d2a7">定义：信号态是平均光子数为 μ 的光脉冲；诱骗态 1 光脉冲是平均光子数为 ν₁ 的光脉冲；诱骗态 2 光脉冲是平均光子数为 ν₂ 的光脉冲。</p>
+
+<p id="_691606ef-5e4a-c071-ed85-41214a14c3d9">要求：</p>
+
+<p id="_3119c760-ee7f-d4a9-6799-0c123605e7b4">a) 信号态、诱骗态 1、诱骗态 2 光脉冲的强度应满足 0≤ν₂&#x3c;ν₁&#x3c;μ、ν₂+ν₁&#x3c;μ；</p>
+
+<p id="_7400519a-f7e7-844a-2001-189b9008a389">b) 同种强度的量子态应满足：</p>
+
+<p id="_02577399-94f5-a141-d189-620b688e329c">|p′−p|/p&#x3c;20%</p>
+
+<p id="_1ad4b3f0-4657-9e3d-05fa-f8b0eae72dc0">式中：</p>
+
+<p id="_e3f4049d-4183-b014-50f4-5d97b71d764b">p′——实际光脉冲强度；</p>
+
+<p id="_0a512b62-38aa-2b32-3179-b357f89651b1">p——理论光脉冲强度。</p>
+</div>
+
+<div id="_d3300a2d-25bc-db39-508b-54be32bd67ae"><h4><a class="anchor" href="#_d3300a2d-25bc-db39-508b-54be32bd67ae"></a><a class="header" href="#_d3300a2d-25bc-db39-508b-54be32bd67ae">9.2.1.6　6.2.1.6 其他属性制备要求</a></h4>
+
+<p id="_e1f8ce76-2aa7-bcce-7e6f-32965c0c26a2">各种量子态之间，在其他测量属性上应满足以下要求：</p>
+
+<p id="_42600cfa-edde-3050-9a71-9b9e40c82bcd">a) 信号态下，各种量子态之间幅度应满足：</p>
+
+<p id="_19ba12b9-8e72-1ed6-57ab-476e6cd3086e">|Amp_max−Amp_min|/Amp_avg&#x3c;10%</p>
+
+<p id="_4b042759-277d-a5bc-65f6-ae120fb3ff6e">式中：</p>
+
+<p id="_2b539d35-7990-7e1a-4da5-55f3cb136f10">Amp_max——幅度均方根最大值；</p>
+
+<p id="_4716f202-8608-0635-742c-59c9b390d4b4">Amp_min——幅度均方根最小值；</p>
+
+<p id="_0a43cb74-d30b-6d6f-4eba-b790c4b2efb7">Amp_avg——幅度均方根平均值。</p>
+
+<p id="_9bba17af-09f8-b24f-8069-705a22732f0a">b) 诱骗态下，各种量子态之间幅度应满足：</p>
+
+<p id="_051aaa1b-5aec-78cd-096a-b680973c6658">|Amp_max−Amp_min|/Amp_avg&#x3c;10%</p>
+
+<p id="_ee63bce8-50fc-65ba-61f6-756d0bd972cc">式中：</p>
+
+<p id="_db7b797e-eb4c-3c54-8bc3-6c244717ecc4">Amp_max——幅度均方根最大值；</p>
+
+<p id="_39a274ab-5e23-15ac-033e-ae87f075ecfc">Amp_min——幅度均方根最小值；</p>
+
+<p id="_064d3474-fb8a-40bf-1ef7-15948e567927">Amp_avg——幅度均方根平均值。</p>
+
+<p id="_5ca8f2e0-798c-845b-c379-69ab538c4040">c) 信号态与诱骗态下，各种量子态之间脉宽均应满足：</p>
+
+<p id="_7b86bfcf-ec0c-25fa-d1ae-0a31a298ff07">|Wid_max−Wid_min|&#x3c;20 ps</p>
+
+<p id="_bb720d0a-d12f-3c95-5b03-3247771a47d7">式中：</p>
+
+<p id="_3189f52d-2e9b-94e9-d783-0526993aabd3">Wid_max——半高宽均方根最大值；</p>
+
+<p id="_24b812a5-094e-0e9c-2d30-993a0a9115fb">Wid_min——半高宽均方根最小值。</p>
+
+<p id="_bf1a5732-cdc5-6596-91cd-74bdff191f98">d) 信号态与诱骗态下，各种量子态之间波长偏差和谱宽偏差均应小于 0.02 nm。</p>
+
+<p id="_f2bfd507-b873-4158-9342-927ecaf7fea9">e) 信号态与诱骗态下，各种量子态之间相对参考时钟信号的时间偏差均应满足：</p>
+
+<p id="_2ddb7d99-2943-a92b-176e-f9a894dc4803">|Tim_max−Tim_min|&#x3c;20 ps</p>
+
+<p id="_39fafcf9-58c2-db2a-29d9-52a74a270064">式中：</p>
+
+<p id="_763bf0c9-ac3f-35d5-fe91-2991d895a210">Tim_max——时间偏差均方根最大值；</p>
+
+<p id="_4bec4fae-ba7f-2db2-4ad9-e9c0adb2b4da">Tim_min——时间偏差均方根最小值。</p>
+
+<p id="_cdbdcc25-90d2-1a0d-19ea-43d946870096">f) 若发送端使用脉冲光激光器制备光脉冲时，可不考虑相位随机化的要求；否则，发送方需在范围[0,2π)内对弱相干态光脉冲进行相位随机化操作，且选取的随机化相位数量不小于 10，并且取值应该均匀分布。</p>
+</div>
+
+<div id="_8d2c31d5-7c87-2696-9480-eac6a587bcc4"><h4><a class="anchor" href="#_8d2c31d5-7c87-2696-9480-eac6a587bcc4"></a><a class="header" href="#_8d2c31d5-7c87-2696-9480-eac6a587bcc4">9.2.1.7　6.2.1.7 编码</a></h4>
+
+<p id="_45ad6fc2-0dec-dc20-e838-3555db8e945a">编码过程，是发送端将用以加载信息的量子态随机加载在对应的光脉冲上，量子态可以是偏振、相位、自旋、时间、动量等。</p>
+
+<p id="_51e46a47-5567-94bb-f300-f2bc9889f313">编码即信息加载的过程，编码过程应符合如下要求：</p>
+
+<p id="_6cb02715-9ae5-3522-69ed-12fde873a3f3">a) 依据随机数发生器输出的物理随机序列，通过 6.2.1.1 中约定的二进制比特 0、1 与基和量子态的对应关系，确定需要编码的量子态；</p>
+
+<p id="_7b00c83f-550a-0c99-18fa-3cfe1bb45a44">b) 根据 a) 中确定的量子态信息，将用以加载信息的量子态调制到对应的光脉冲上，并保存加载在量子态上的经典比特信息。</p>
+
+<p id="_74a88499-1f51-bb75-dc71-ca709f62c2de">其中，执行 b) 时，需按照信号态、诱骗态 1、诱骗态 2 的光脉冲发送数量的预设比例要求，随机制备 6.2.1.5 和 6.2.1.6 中规定要求的特定强度的光脉冲；需按照两组基的制备数量的预设比例要求，随机制备的编码基和量子态光应遵循本标准 6.2.1.3 和 6.2.1.4 的要求。</p>
+
+<p id="_46983410-1de1-f7de-e778-83e8d412c21c">在编码过程中，应至少具有抵御特洛伊攻击、激光注入攻击、种子光攻击的能力。抵御编码过程中的相关攻击可采用的推荐措施，见附录 C 中 a)。</p>
+</div>
+</div>
+</div><div id="_795f924c-e46c-ac1f-3633-4500a3b391e0"><h2 id="_3aa9f257-37e8-b446-cba8-95de87379f95"><a class="anchor" href="#_795f924c-e46c-ac1f-3633-4500a3b391e0"></a><a class="header" href="#_795f924c-e46c-ac1f-3633-4500a3b391e0">9.3　量子态传输</a></h2>
+
+<p id="_3c772441-ddb6-d396-4833-9f978e8cfcdd">发送端按照本标准 6.2.1 的要求，将加载了信息的量子态通过量子信道发送给接收端，并记录所发光脉冲的光强制备信息和编码信息。</p>
+</div><div id="_901bfd4e-0958-09d9-5a2c-eb0077e5e732"><h2 id="_18d79738-400e-4ab4-4f72-cc85038a553e"><a class="anchor" href="#_901bfd4e-0958-09d9-5a2c-eb0077e5e732"></a><a class="header" href="#_901bfd4e-0958-09d9-5a2c-eb0077e5e732">9.4　量子态测量</a></h2>
+
+<div id="_e1b2c9ba-d57b-2ce8-2ab8-f7c76d5a6b71"><h3><a class="anchor" href="#_e1b2c9ba-d57b-2ce8-2ab8-f7c76d5a6b71"></a><a class="header" href="#_e1b2c9ba-d57b-2ce8-2ab8-f7c76d5a6b71">9.4.1　解码</a></h3>
+
+<p id="_903409ae-1923-1642-3b73-520f2c45dbf5">解码过程是接收端随机选择一个测量基对发送端发来的加载了信息的量子态进行解调。</p>
+
+<p id="_b3f6ed77-d4f1-7a27-b462-f1ce03fb4332">解码过程应符合如下要求：</p>
+
+<p id="_2805ab7c-317f-9ed7-9b35-c521b843e80d">依据随机数发生器输出的物理随机序列，通过 6.2.1.1 中约定的二进制比特 0、1 与基的对应关系，选择需要测量量子态所用的测量基，对量子态进行解调。测量基的制备应遵循 6.2.1.3 的要求；两组基制备数量的比例应按照产品预设要求。</p>
+
+<p id="_5827f7fc-2118-4aa5-bfe9-dbff6c510be4">在解码过程中，若接收端为主动选基方案时，应至少具有抵御特洛伊木马攻击的能力。</p>
+
+<p id="_9158d31e-48ad-0d4d-a740-57912182caa4">在解码过程中，若接收端为主动选基（不选态）时，应至少具有抵御荧光攻击的能力；若接收端为主动选基（不选态）且使用多个探测器时，应至少具有抵御伪造态攻击、时间位移攻击和设备校准攻击的能力。</p>
+
+<p id="_8e262dd7-74c3-746b-eff6-f95bb3565293">在解码过程中，若接收端为被动选基方案时，应至少具有抵御波长相关攻击和抵御荧光攻击的能力；若接收端为被动选基方案且使用多个探测器时，应至少具有抵御伪造态攻击、时间位移攻击和设备校准攻击的能力。</p>
+
+<p id="_62be0b55-5a4b-eb36-b4a9-c54d405b30c9">抵御解码过程中的相关攻击可采用的推荐措施，见附录 C 中 b)、c)、d)、e)、f)。</p>
+</div>
+
+<div id="_000d86e3-ecc2-275f-f850-6d9c098e3415"><h3><a class="anchor" href="#_000d86e3-ecc2-275f-f850-6d9c098e3415"></a><a class="header" href="#_000d86e3-ecc2-275f-f850-6d9c098e3415">9.4.2　探测</a></h3>
+
+<p id="_ec9c82b4-775c-4a68-fa5a-761b8fd5a435">探测过程是对作为信息载体的单个光子的探测，将探测到的量子态信息转换成经典比特信息，得到原始密钥。目前的实现方式主要基于单光子探测器。</p>
+
+<p id="_9af65f02-b323-f7d1-1fb9-afeec94c2077">探测过程应符合如下基本要求、接口要求和关键属性要求：</p>
+
+<p id="_a48cc07b-59df-df73-067e-ec672f4217d8">a) 基本要求：</p>
+
+<p id="_64c11e6e-7072-4c2f-3845-d533c67703b3">量子密钥分配产品在探测过程中，若接收端通过多个探测器时，应至少具有抵御双计数攻击的能力。</p>
+
+<p id="_105f1f07-4a4e-d0a0-84a0-9148df70b4ae">量子密钥分配产品在探测过程中，若接收端通过基于 APD 的单光子探测器，应至少具有抵御强光攻击、死时间攻击、门后攻击和雪崩过渡区攻击的能力。</p>
+
+<p id="_39874220-3b28-f803-a304-fbe8e6d91274">抵御探测过程中的相关攻击可采用的推荐措施，见附录 C 中 g)、h)、i)、j)、k)。</p>
+
+<p id="_fab4a7eb-58fe-352a-5e36-30be488e5901">b) 接口要求：</p>
+
+<p id="_58be8c20-d726-9da7-3b22-8d2fe3187437">1) 单光子探测器接口应包括量子信号接口、光电转换后的电脉冲输出接口、电源接口；</p>
+
+<p id="_84f0c20e-7ede-678d-8d73-86067c10fa1f">2) 如果单光子探测器集成在量子密钥分配产品内部时，可与其他模块有相连接的内部接口（例如串口、网口、I2C、自定义总线等），用于单光子探测器的运行状态上报（例如温度、电压、探测计数统计等上报，异常、攻击检测等上报）、特定运行流程控制命令下发（仅接收特定几种运行流程控制命令，如启动门控探测器的延时扫描、多个单光子探测器的效率均衡自校准（采用内部光源））。</p>
+
+<p id="_175eea60-ff3f-7f20-7636-ee7181589876">c) 关键属性要求：</p>
+
+<p id="_4b323b1a-5a43-9515-8a69-b035dd1b0be4">门控模式单光子探测器，应满足如下 a)、b) 的要求；自由运行模式探测器，应满足如下 b) 要求；当接收端采用主动基矢选择方案进行量子态解码，且每个探测器的探测结果随机表示 0 或 1 的信息时，可不满足如下 a)、b) 的要求。</p>
+
+<p id="_161e325c-6321-4a42-f102-431fb06d5466">1) 多通道探测器通道间探测效率半高宽应满足：</p>
+
+<p id="_a8d6ee5f-26e3-3a5f-9dec-a857e3e0b071">(ω_max−ω_min)/ω_avg&#x3c;10%</p>
+
+<p id="_74b1a52b-c5ec-327a-af66-8b2fca93d5c0">式中：</p>
+
+<p id="_d123e15b-7d16-bb06-92a4-2a69b6815d0e">ω_max——最大半高宽；</p>
+
+<p id="_1bf5392b-d477-aabb-be4f-b02e30dbbbd2">ω_min——最小半高宽；</p>
+
+<p id="_1ab45fc0-0a7c-75f6-08c0-a3c6ff476d59">ω_avg——所有通道探测效率半高宽平均值。</p>
+
+<p id="_71862f13-7721-fe10-2f07-f098d038ea2d">2) 多通道探测器通道间探测效率峰值应满足：</p>
+
+<p id="_5d3cbcd7-367f-63dd-6d14-64e06c032af2">(η_max−η_min)/η_avg&#x3c;10%</p>
+
+<p id="_6fa78d2f-4190-2f19-07c3-d8f7d5e8bde0">式中：</p>
+
+<p id="_3f256e52-cfc2-019b-417e-774b508b7a83">η_max——最大探测效率；</p>
+
+<p id="_d140643f-f5aa-111f-ea1b-aa2c73213e90">η_min——最小探测效率；</p>
+
+<p id="_ce6ebc2e-a486-1acc-ab5c-5f72e1a32559">η_avg——所有通道的探测效率平均值。</p>
+</div>
+</div><div id="_5bb85d7b-6ed4-4f86-8f91-aeaf17901e8d"><h2 id="_2d50805d-ee42-c436-56d5-33c9d4eefdb4"><a class="anchor" href="#_5bb85d7b-6ed4-4f86-8f91-aeaf17901e8d"></a><a class="header" href="#_5bb85d7b-6ed4-4f86-8f91-aeaf17901e8d">9.5　对基</a></h2>
+
+<div id="_11ea47f3-ec96-e30c-b956-ffb242a61bc8"><h3><a class="anchor" href="#_11ea47f3-ec96-e30c-b956-ffb242a61bc8"></a><a class="header" href="#_11ea47f3-ec96-e30c-b956-ffb242a61bc8">9.5.1　对基</a></h3>
+
+<p id="_8078344c-36e5-17a7-0a7d-f52bc80c0843">对基过程是发送端和接收端将量子态制备时所采用的编码基与接收端所采用的测量基进行比对，双方只保留相同基矢的数据，生成筛后密钥。</p>
+
+<p id="_baf6cf8b-6ee7-2b4a-f8df-ba36c1b27260">对基过程应符合如下逻辑要求和通信要求：</p>
+
+<p id="_01d07789-ee4d-9bdb-9a48-648462dd30ad">a) 逻辑要求：</p>
+
+<p id="_5ab534d6-bd1f-456c-253d-73d1592d50a0">1) 接收端通过经典信道将探测到的每个量子态所用的测量基与位置信息告知发送端；</p>
+
+<p id="_b77401ce-88b7-ffda-a629-d881b5e8f622">2) 发送端将接收端探测到的每个量子态所用的测量基与制备这些量子态时所用的编码基进行比较；</p>
+
+<p id="_3e482fbf-2d5d-0a28-bae3-3c994a823339">3) 发送端通过经典信道将上述基比对结果告知接收端，但不得透露其他信息；</p>
+
+<p id="_3a698ac2-2554-3b3a-0a64-42d41d689e69">4) 若基比对结果为一致，则双方保留原始密钥，生成筛后密钥；若基比对结果为不一致，则双方应丢弃原始密钥。</p>
+
+<p id="_219c326e-6aa4-bad7-3939-6dff8d310956">b) 通信要求：</p>
+
+<p id="_c8c35702-157d-86b1-01d2-3e8cba321855">1) 接收端通过经典信道向发送端传送的可公开信息包括测量基信息、测量到的光脉冲位置信息；</p>
+
+<p id="_9819ff7a-fc29-eed1-b89a-bad32f8ffe10">2) 发送端通过经典信道向接收端传送的可公开信息包括发送的光脉冲位置信息、光脉冲强度信息、基比对结果；</p>
+
+<p id="_481377d4-4e7f-d4b5-e6f0-40dd0443f821">3) 对基过程中交互的全部信息应执行鉴别过程，过程应遵循 GB/T 15852.1 或 GB/T 15852.2 或 GB/T 15852.3，其实现过程中所需的密钥应事先预置。</p>
+</div>
+
+<div id="_e817b8c0-4323-7468-cdf8-53accb3c4416"><h3><a class="anchor" href="#_e817b8c0-4323-7468-cdf8-53accb3c4416"></a><a class="header" href="#_e817b8c0-4323-7468-cdf8-53accb3c4416">9.5.2　参数估计</a></h3>
+
+<p id="_aad27e5d-0ba6-5a8d-b3b5-fa0c020eaef0">对基过程应同时对 Q_μ 和 Q_ν1 进行统计，结果用于安全增强阶段的压缩比计算。</p>
+</div>
+</div><div id="_fadb97cb-7f5c-c617-36d8-cf07c9e8b3d5"><h2 id="_f4b7ab7b-8f4b-13af-90cf-58c048ea4479"><a class="anchor" href="#_fadb97cb-7f5c-c617-36d8-cf07c9e8b3d5"></a><a class="header" href="#_fadb97cb-7f5c-c617-36d8-cf07c9e8b3d5">9.6　纠错</a></h2>
+
+<div id="_5d55f8eb-75a6-fd3c-1e7d-d5ab8b2a061d"><h3><a class="anchor" href="#_5d55f8eb-75a6-fd3c-1e7d-d5ab8b2a061d"></a><a class="header" href="#_5d55f8eb-75a6-fd3c-1e7d-d5ab8b2a061d">9.6.1　参数估计</a></h3>
+
+<p id="_9c25fc80-580e-ea26-e59e-5fd9033126c0">纠错方法执行前，发送端和接收端通过分析筛后密钥，估算量子比特误码率，用于优化算法，提高效率，并根据判别条件确认是否终止协议流程。</p>
+
+<p id="_f7172d75-5503-2ce1-bbfc-ec03a838cb6a">参数估计的过程应符合如下要求：</p>
+
+<p id="_62b16d34-4554-9058-81c7-617bb93254c1">a) 对筛后密钥量子比特误码率的估算。</p>
+
+<p id="_8f61a401-e2cc-3372-dcc5-788725a5477e">b) 量子比特误码率的估算值 E′_μ 可用于设置和调整纠错方法的运行参数。估算的方法包括：根据运行环境和其他性能参数估算出的量子比特误码率；或者通过随机采样实时估算筛后密钥的量子比特误码率；或者通过上一次筛后密钥的实际量子比特误码率估算筛后密钥的量子比特误码率。</p>
+
+<p id="_7b98b452-bcf5-9d13-ada7-c1de623bf7c4">c) 在理想情况下，BB84 协议的安全密钥生成率不超过 1−2H(σ)，其中 H 是二元香农熵，当误码率 σ=11% 时，安全密钥生成率为 0。若 E′_μ≥ρ，ρ∈[0,11%]，则判定系统不安全，终止剩余的步骤；若 E′_μ&#x3c;ρ，ρ∈[0,11%]，则判定系统安全，继续执行。</p>
+
+<p id="_cdac8ccd-3a85-cf83-a458-6086eb69e9eb">注：当纠错方法不需要量子比特误码率作为运行参数时，可不执行 6.2.5.1 的参数估计；c) 中系统安全的判定，可在此处不执行，而在 6.2.5.2 步骤 e) 中使用 E_μ 执行。</p>
+</div>
+
+<div id="_c694a8b8-11fe-d1c1-5787-bd9f64a375c4"><h3><a class="anchor" href="#_c694a8b8-11fe-d1c1-5787-bd9f64a375c4"></a><a class="header" href="#_c694a8b8-11fe-d1c1-5787-bd9f64a375c4">9.6.2　纠错</a></h3>
+
+<p id="_1d0a478e-d6c7-89d9-2a2a-9c435d89b1bc">纠错过程是发送端和接收端纠正两端筛后密钥中的量子比特误码，获得一致的密钥，即纠错后密钥。</p>
+
+<p id="_7aa30719-96ef-4e38-dfef-7efbf32398a1">纠错过程应符合如下要求：</p>
+
+<p id="_fadd7575-d9fb-a5e3-3eb6-58c2c4cb22b3">a) 为了纠正发送端和接收端双方筛后密钥中的量子比特误码，采用纠错方法对筛后密钥进行纠错，推荐的纠错方法参见附录 D。</p>
+
+<p id="_a073f1ff-bbfc-5694-4059-826e5aa5426e">b) 为了判断发送端和接收端的密钥是否相同，假设密钥分别为 K_A 和 K_B，应采用数据校验的方法，判定 K_A 和 K_B 是否相同。</p>
+
+<p id="_84f44029-c19d-cadc-8238-a8ca2a2f55bb">c) 若 K_A=K_B，则判定纠错成功，该组密钥保留，继续执行下一阶段的步骤；若 K_A≠K_B，则判定</p>
+
+<p id="_b567c7c9-6d8d-2f54-952b-f28211d885a3">纠错不成功，终止剩余的步骤。</p>
+
+<p id="_195ad7ec-83d7-3b03-2f3d-1bca66b34bed">d) 记录实际被纠正的由信号态、诱骗态 1 和诱骗态 2 生成的筛后密钥的错误比特的数量，即实际量子比特误码的数量 ME_μ、ME_ν1、ME_ν2。</p>
+
+<p id="_3046f7e7-d8dd-89dd-7928-0dc4109a38e3">e) 计算实际的信号态、诱骗态 1 和诱骗态 2 的量子比特误码率 E_μ=ME_μ/M_μ，E_ν1=ME_ν1/M_ν1，E_ν2=ME_ν2/M_ν2。</p>
+
+<p id="_eb96b7a1-2ceb-0cfb-8e3a-c5af234093e6">f) 记录所有纠错过程中暴露的信息量 leak_EC，用于安全增强阶段使用。</p>
+
+<p id="_75c67dc3-dd33-7e96-7cfc-451a87f98ea6">注：如果诱骗态量子比特误码率通过发送端和接收端双方公开信息而获得，则不需要对诱骗态执行 d)～e) 过程。</p>
+</div>
+</div><div id="_1fff7af3-cee1-bf94-cdfd-430325aa662a"><h2 id="_ae75a784-8617-770c-17b5-498000b7ae67"><a class="anchor" href="#_1fff7af3-cee1-bf94-cdfd-430325aa662a"></a><a class="header" href="#_1fff7af3-cee1-bf94-cdfd-430325aa662a">9.7　安全增强</a></h2>
+
+<p id="_a98dd7b4-b4b6-b34c-287c-e97f9119b93b">安全增强过程指发送端与接收端使用杂凑函数类对纠错后密钥进行杂凑，提取共享密钥的过程。推荐的杂凑函数类，见附录 E。</p>
+
+<p id="_8ac18812-1f69-7262-64eb-83a283eb6b77">安全增强过程应符合如下要求：</p>
+
+<p id="_0f1a94a7-b7d8-7fb5-f88a-1d0eaf65f977">a) 安全增强过程的输入为纠错后密钥，输出为共享密钥。</p>
+
+<p id="_6ab3753f-44fc-d50a-d5ef-aa656ccd4194">b) 结合对基过程和纠错过程估算或统计的参数，估算出安全增强过程中的压缩比 R，即“共享密钥量/纠错后密钥量”，压缩比 R 根据 6.2.5.1 计算，压缩比 R 的计算公式见附录 F。</p>
+
+<p id="_23251d61-cab2-318d-3204-a8fc74ab5228">c) 安全增强过程中交互的全部信息，都应执行鉴别过程，进行消息源合法性和数据完整性的检验，鉴别过程可遵循 GB/T 15852.1 或 GB/T 15852.2 或 GB/T 15852.3，其实现过程中所需的密钥应事先预置。</p>
+</div></div><div id="_6888afa4-404a-eb29-5119-e53e010592fe"><h1 id="_1172fdcd-dc13-52a5-9cc8-2ed3b21dd4c7"><a class="anchor" href="#_6888afa4-404a-eb29-5119-e53e010592fe"></a><a class="header" href="#_6888afa4-404a-eb29-5119-e53e010592fe">10　量子密钥分配的产品要求</a></h1><div id="_0b3f9952-80d3-3f0d-8f9f-b4668b2818f6"><h2 id="_c7f6969f-e65a-e35b-de9d-328cd93752f4"><a class="anchor" href="#_0b3f9952-80d3-3f0d-8f9f-b4668b2818f6"></a><a class="header" href="#_0b3f9952-80d3-3f0d-8f9f-b4668b2818f6">10.1　基本要求</a></h2>
+
+<div id="_921167ab-e54a-2bb8-3a0a-33d2e0ac27a5"><h3><a class="anchor" href="#_921167ab-e54a-2bb8-3a0a-33d2e0ac27a5"></a><a class="header" href="#_921167ab-e54a-2bb8-3a0a-33d2e0ac27a5">10.1.1　功能要求</a></h3>
+
+<p id="_ff7bd875-4d6d-6204-65db-6449d50a02d5">量子密钥分配产品应遵循诱骗态 BB84 协议，遵循 6.1 和 6.2 的要求。</p>
+
+<p id="_ffff7cc7-b682-2553-bf40-40589f645342">量子密钥分配产品产生的共享密钥的随机性应遵循 GB/T 32915 的要求。</p>
+
+<p id="_d04cdeeb-cad1-e741-e7dd-2766b4c9f253">量子密钥分配产品发送端和接收端产生的共享密钥应一致。</p>
+</div>
+
+<div id="_718fa2db-d6e5-c05c-6a5a-135b51d40932"><h3><a class="anchor" href="#_718fa2db-d6e5-c05c-6a5a-135b51d40932"></a><a class="header" href="#_718fa2db-d6e5-c05c-6a5a-135b51d40932">10.1.2　性能要求</a></h3>
+
+<div id="_bec1afe8-faf4-fb45-5589-f3f7382e3d1c"><h4><a class="anchor" href="#_bec1afe8-faf4-fb45-5589-f3f7382e3d1c"></a><a class="header" href="#_bec1afe8-faf4-fb45-5589-f3f7382e3d1c">10.1.2.1　7.1.2.1 共享密钥生成率</a></h4>
+
+<p id="_232a9acd-6999-9fe5-5475-b7977fcaacdd">定义：共享密钥生成率 r=M/T，其中 T 指单位时间，M 指单位时间内量子密钥分配产品产生的共享密钥总量。</p>
+
+<p id="_fc04c874-a720-a57d-4564-0c33339ce763">共享密钥生成率的单位可用 b/s 的形式表示。</p>
+
+<p id="_bb347561-7647-5eaf-f551-b72274197404">量子密钥分配产品应符合产品送检文档中规定的共享密钥生成率的要求。</p>
+</div>
+
+<div id="_1dd1a4ae-cddd-a07e-9877-4eea84e862c2"><h4><a class="anchor" href="#_1dd1a4ae-cddd-a07e-9877-4eea84e862c2"></a><a class="header" href="#_1dd1a4ae-cddd-a07e-9877-4eea84e862c2">10.1.2.2　7.1.2.2 最大距离</a></h4>
+
+<p id="_93d43f50-d6a9-6e8c-9f8e-48295ae33abf">量子密钥分配产品应符合产品送检文档中规定的最大距离的要求。</p>
+</div>
+
+<div id="_61e32415-4c5f-7747-7421-0c28d278b92a"><h4><a class="anchor" href="#_61e32415-4c5f-7747-7421-0c28d278b92a"></a><a class="header" href="#_61e32415-4c5f-7747-7421-0c28d278b92a">10.1.2.3　7.1.2.3 环境适应性和可靠性</a></h4>
+
+<p id="_a558e180-e1b1-08af-2b0d-3d1c11a3505d">量子密钥分配产品的工作环境应根据实际应遵循 GB/T 2423.1 和 GB/T 2423.2 的要求。</p>
+
+<p id="_4bb809f4-8461-783c-00f6-677b39a97d70">量子密钥分配产品的平均无故障工作时间应不低于 4 000 h。</p>
+</div>
+</div>
+
+<div id="_7cc0a34a-23e0-7909-9e12-c5bc0506f068"><h3><a class="anchor" href="#_7cc0a34a-23e0-7909-9e12-c5bc0506f068"></a><a class="header" href="#_7cc0a34a-23e0-7909-9e12-c5bc0506f068">10.1.3　安全性设计要求</a></h3>
+
+<p id="_44d346a2-91bd-3acf-b73d-782bd462e9ff">量子密钥分配产品的角色、服务和鉴别、物理安全、敏感安全参数管理及自测试等安全性设计应遵循 GB/T 37092 的要求。</p>
+</div>
+</div><div id="_bc5421c1-26cd-1fd5-0d59-29d2a4410e56"><h2 id="_024d457e-ce20-7da4-2bdd-742312d29c8e"><a class="anchor" href="#_bc5421c1-26cd-1fd5-0d59-29d2a4410e56"></a><a class="header" href="#_bc5421c1-26cd-1fd5-0d59-29d2a4410e56">10.2　鉴别要求</a></h2>
+
+<p id="_b810549c-11f5-07c4-c359-b17c2fc09c76">本文件中诱骗态 BB84 协议流程的对基和安全增强阶段，发送端与接收端之间通过经典信道交互的全部信息应采用消息鉴别，以保证信息完整性，鉴别机制应遵循 GB/T 15852.1 或 GB/T 15852.2 或 GB/T 15852.3 的要求。</p>
+
+<p id="_fe2026b9-1488-c184-14b7-0e9f7881717d">本文件中量子密钥分配产品的发送端与接收端之间应通过经典信道进行实体鉴别，以保证实体真实性，鉴别机制应遵循 GB/T 15843.2 或 GB/T 15843.4 的要求。</p>
+
+<p id="_0c59c2fc-9c7e-a819-8498-f1a44e616f70">量子密钥分配产品与共享密钥管理层系统、管理平台或管理工具之间也应通过经典信道进行实体鉴别，以保证实体真实性，鉴别机制应遵循 GB/T 15843.2 或 GB/T 15843.4 的要求。它们之间交互的全部信息也应采用消息鉴别，鉴别机制应遵循 GB/T 15852.1 或 GB/T 15852.2 或 GB/T 15852.3 的要求。</p>
+
+<p id="_94e2bdc6-5c87-87e1-0077-7796ff41df5c">消息鉴别和实体鉴别机制所使用的密钥应事先预置；当所需密钥为对称密钥时，可采用由量子密钥分配产品自身产生的共享密钥进行替换。</p>
+
+<p id="_b1f2c935-cd04-19a8-02dd-7e8bed854de5">在鉴别过程中，应至少具有抵御重放攻击的能力。</p>
+
+<p id="_18850d8b-f9fe-4218-46c3-50a52fe18619">抵御鉴别过程中的相关攻击可采用的推荐措施，见附录 C 中 l)。</p>
+</div><div id="_1cc239e9-9d65-5316-095c-ae0042c24df8"><h2 id="_55448844-e4a9-fa75-26f8-9a6e18d56aac"><a class="anchor" href="#_1cc239e9-9d65-5316-095c-ae0042c24df8"></a><a class="header" href="#_1cc239e9-9d65-5316-095c-ae0042c24df8">10.3　接口要求</a></h2>
+
+<p id="_92cc9b85-4e3d-49a2-b089-a183081472b3">量子密钥分配产品应至少具备量子信道接口、经典信道接口和共享密钥应用接口。量子信道接口用于量子态的输入和输出；经典信道接口用于数据、控制信息的输入，以及数据、控制信息和状态信息的输出；共享密钥应用接口为应用服务提供共享密钥输出。</p>
+
+<p id="_53af7567-4b45-bd55-cb5a-7785f1280ee8">量子信道接口应为光纤接口，经典信道接口和共享密钥应用接口可采用以太网、串口、USB 或者其他接口形式与外部设备连接。</p>
+</div><div id="_3870cb01-6919-278c-1bdf-94488ed06e82"><h2 id="_a985ed41-a2d9-1dac-9657-5bdc07810da1"><a class="anchor" href="#_3870cb01-6919-278c-1bdf-94488ed06e82"></a><a class="header" href="#_3870cb01-6919-278c-1bdf-94488ed06e82">10.4　随机数发生器</a></h2>
+
+<p id="_75e3b19c-3cb5-3646-555b-0b332c7655e0">量子密钥分配产品配用的随机数发生器应通过商用密码产品检测认证。</p>
+
+<p id="_f78930d5-b4b3-f37b-a8f0-c98410fbe5fb">量子密钥分配产品配用的随机数发生器应使用基于物理过程的随机数发生器，并能通过送样检测、出厂检测、上电检测和使用检测四个不同应用阶段的随机数检测，应遵循 GM/T 0062 中 D 类产品的要求。</p>
+</div><div id="_f2633430-1a40-5440-a334-17db031a2814"><h2 id="_14c5667e-6f1f-463d-9303-ead4bca575bc"><a class="anchor" href="#_f2633430-1a40-5440-a334-17db031a2814"></a><a class="header" href="#_f2633430-1a40-5440-a334-17db031a2814">10.5　日志管理</a></h2>
+
+<p id="_e8cf2b8c-b6d6-dfe6-d20b-01553275b547">量子密钥分配产品应提供日志功能，日志可被查看、导出。</p>
+
+<p id="_c6af12d2-dcc0-43e3-556f-483e7edc7d88">日志内容包括：</p>
+
+<p id="_fe3edfcd-181a-cbe2-6bff-4bc59623850a">a) 操作行为，包括登录认证、系统配置、密钥管理等操作；</p>
+
+<p id="_b87a9b22-1b0c-9a66-d7e8-a6ca74af1cd0">b) 安全事件，包括与管理平台连接、密钥产生、密钥更新、密钥销毁等事件；</p>
+
+<p id="_e0fbd93a-aa5c-b7d8-08d7-3e197ae90b02">c) 异常事件，包括认证失败、非法访问、完整性校验失败等异常事件。</p>
+</div><div id="_57aad850-409d-a7f6-6c4d-3c7e5c56f6f8"><h2 id="_c477367f-377d-e5b4-21fb-6c929f731976"><a class="anchor" href="#_57aad850-409d-a7f6-6c4d-3c7e5c56f6f8"></a><a class="header" href="#_57aad850-409d-a7f6-6c4d-3c7e5c56f6f8">10.6　远程管理</a></h2>
+
+<p id="_6c54aa1c-08d6-a635-bb5d-a4ea7c425f02">量子密钥分配产品可具有远程管理功能，用于远程密钥管理、远程设备监控、远程设备参数配置等。</p>
+
+<p id="_84c17b76-7c04-2f7e-d1d2-e708e13e18a8">量子密钥分配产品远程管理功能的实现应遵循 GM/T 0050 的要求。</p>
+</div></div><div id="_1fc99d4c-7f36-c749-9d3c-07b235a4cf6d"><h1 id="_0a381ea6-bbec-2508-7b5d-5ab03a456d09"><a class="anchor" href="#_1fc99d4c-7f36-c749-9d3c-07b235a4cf6d"></a><a class="header" href="#_1fc99d4c-7f36-c749-9d3c-07b235a4cf6d">11　附录 A（资料性） 诱骗态 BB84 协议的简介</a></h1><p id="_7596b9e2-2a29-8bc3-989d-1f5afeab84ba">BB84 协议是历史上第一个量子密钥分配协议，由 Charles Henry Bennett 与 Gilles Brassard 于 1984 年提出。在所有的量子密钥分配协议研究中，关于 BB84 协议的研究最为丰富和深入，包括最早的 Mayers，Lo-Chau，Shor-Preskill 等基于理想模型的安全性分析，后来的 GLLP、诱骗态等基于实际系统模型的安全性分析，以及有限码长、偏置基矢选择、相位随机化、光强涨落等问题的研究。在密码学领域中，被研究的深入程度和时间长短是衡量一个密码协议安全性能的重要指标。从这个层面上来说，BB84 协议无疑是一种具备高强度安全性的量子密钥分配协议。</p><p id="_bfd7f158-d85b-ba25-8b27-81cf3bac8406">原始的 BB84 协议要求发送端使用理想单光子源进行量子态的制备。然而，后者技术尚不成熟，实验者只能借助技术成熟、成本较低的半导体激光器制备弱相干态光来近似模拟理想单光子源。然而，弱相干态光以一定的概率含有多光子成分，使得 BB84 协议受光子数分束攻击的威胁，因此其安全成码率会受到很大限制。在这样的背景下，诱骗态技术应运而生。该技术通过在激光器发射的信号光中随机掺杂一些不同强度的诱骗光来监测信道和窃听者对光脉冲的影响。结合诱骗态技术，即便使用弱相干态光源，BB84 协议的成码率也几乎与使用理想单光子源的协议一样。因此，在实验室和工程化实践中，诱骗态 BB84 协议受到广泛采纳。</p></div><div id="_fca2b8e1-2bd3-7a84-7819-43d4b5695e5d"><h1 id="_b4a1e299-211e-a5dd-2ea6-581b8e9393d1"><a class="anchor" href="#_fca2b8e1-2bd3-7a84-7819-43d4b5695e5d"></a><a class="header" href="#_fca2b8e1-2bd3-7a84-7819-43d4b5695e5d">12　附录 B（资料性） 量子密钥分配产品的组成结构</a></h1><p id="_d5be82f1-3998-aacf-33bc-6161c040850a">量子密钥分配产品由发送端和接收端构成，两者通过量子信道和经典信道连接，组成结构见图 B.1。其中，量子信道用于传输量子态信息，经典信道用于传输除量子态以外的其他信息。</p><p id="_2134f4d1-abff-b3c8-68d2-1b6a948940c6">发送端由光源、调制模块、随机数发生器、数据处理模块组成。其中，调制模块的作用包括随机地对光脉冲进行强度调制来制备信号态光脉冲和诱骗态光脉冲，根据由随机数发生器输入的随机序列，对信号态光脉冲和诱骗态光脉冲进行编码信息的加载。</p><p id="_4d42ba64-73c0-4b93-afc1-b4d053a2ea03">接收端由探测模块、解调模块、随机数发生器、数据处理模块组成。解调模块的功能包含测量基选择和量子态测量，其中测量基的选择是随机的。测量基的选择分为主动选择和被动选择，前者需要输入随机数发生器产生的随机序列，后者可以采用分束器等被动光学元件来实现。随后，探测模块对测量后的光脉冲进行探测。接收端将所选择的测量基信息通过经典信道告知发送端，发送端对量子态制备时所采用的编码基与接收端的测量基进行比对。</p><p id="_54c6ade0-78ff-2b0b-126e-0c8ec71ad3f1">双方的数据处理模块通过经典信道进行对基、纠错、安全增强、鉴别等过程协商生成共享密钥。</p><p id="_61c45d2e-0fdf-6242-2731-38fb60be8cf1">[FIGURE] 图 B.1 量子密钥分配产品的组成结构图</p></div><div id="_99222ffa-478c-69f6-6c6c-38513d8282fa"><h1 id="_5eff0047-1c32-1dc5-6fb3-30f2d7ac35fc"><a class="anchor" href="#_99222ffa-478c-69f6-6c6c-38513d8282fa"></a><a class="header" href="#_99222ffa-478c-69f6-6c6c-38513d8282fa">13　附录 C（资料性） 抵御攻击与防护措施要求</a></h1><p id="_a8cd8507-b6d1-fd2d-45e1-ac050c2f80e2">可采用抵御攻击与防护措施的要求如下。</p><p id="_34a19244-b470-07d0-9e00-f3173fa89a4c">a) 发送端可采用输入隔离措施，以此抵御特洛伊木马攻击、激光注入攻击、种子光攻击等。</p><p id="_09ae1da6-6095-b84f-e7b3-40556584ee67">b) 接收端为主动选基方案进行量子态测量时，可采用反向隔离措施，以此抵御特洛伊木马攻击。</p><p id="_d8dee311-b0fd-0bb9-b459-6b921b1d82b1">c) 接收端为主动选基（不选态）和被动选基方案进行量子态测量时，可采用反向隔离措施，以此抵御荧光攻击。</p><p id="_a9de17d0-69e2-cf9c-d14a-8a2a81a79c0e">d) 接收端为主动选基（不选态）和被动选基方案进行量子态解码时，如果使用多个探测器，可要求同组基下的多个探测器的性能一致，包括：最大探测效率一致、门宽一致、延时扫描曲线一致、不同波长探测效率一致等，以此抵御伪造态攻击和时间位移攻击。</p><p id="_f371dfc5-ee79-ad30-5067-f4617b74fd85">e) 接收端为主动选基（不选态）和被动选基方案进行量子态解码时，如果使用多个探测器，接收端在扫描延时过程后，可将多路探测器的门信号的相对延时与出厂预置的相对延时进行比较判断并具备异常告警功能，以此抵御设备校准攻击。</p><p id="_1e43e5fa-8086-7647-1a40-f3d32d88eee0">f) 接收端为被动选基方案进行量子态测量时，可采用弱波长相关性的基矢选择器件，或加入滤波器限制探测器的正常工作波长范围，以此抵御波长相关攻击。</p><p id="_4aa00d62-197a-4dd7-c6d9-725543715f3c">g) 接收端通过多个探测器对量子态进行测量时，若同组基下的两个探测器同时响应，可采用随机选择其中之一的结果进行保留的措施，以此抵御双计数攻击。</p><p id="_6ee37875-f73b-202f-d7ba-036d5832de97">h) 接收端通过基于 APD 的单光子探测器对量子态进行测量时，若在线性工作模式探测到信号，探测器可采用告警措施，以此抵御强光攻击。</p><div class="ol_wrap"><ol type="a" id="_4fd760ef-1cd2-2c8b-612a-3a0362f943fe"><li id="_e96e5988-820e-094d-e604-42868be1264a"><p id="_480788f1-5e3a-eeb3-c4f1-b7768141d850">接收端通过基于 APD 的单光子探测器对量子态进行测量时，对于单探测器系统，可对 APD 的反向偏置电压检测措施，保证探测效率曲线在正常范围内；对于多探测器系统，除上述措施外，还可采用当一个探测器响应时，多探测器同时进入死时间状态的措施，以此抵御死时间攻击。</p>
+</li>
+</ol></div><p id="_e6d51f7f-82f0-c112-d3dc-889ee5ecfc8f">j) 接收端通过基于 APD 的单光子探测器对量子态进行测量时，可监测两个连续的探测响应时间间隔，若低于安全阈值时，则进行告警；或对探测器输出信号增加门控信号符合过滤措施，以此抵御门后攻击。</p><p id="_db6a8c34-39a4-69f6-0ae5-03a1248aae2d">k) 接收端通过基于 APD 的单光子探测器对量子态进行测量时，可对光脉冲到达探测器的实际时间进行监测，当实际到达时间与预计时间差超过阈值，则 QKD 进行告警，以此抵御雪崩过渡区攻击。</p><p id="_1bb9af8a-c30e-6bea-1265-3178611bb042">l) 接收端可采用随机数、时间戳、流水号等措施，以此抵御重放攻击。</p></div><div id="_a054bbc0-ad95-64c7-ba15-18b8386c970a"><h1 id="_6cfb388c-ac14-826b-442c-517ef579f203"><a class="anchor" href="#_a054bbc0-ad95-64c7-ba15-18b8386c970a"></a><a class="header" href="#_a054bbc0-ad95-64c7-ba15-18b8386c970a">14　附录 D（资料性） 纠错方法</a></h1><div id="_1749d7a1-8104-893a-429e-0edd389467b0"><h2 id="_729d7117-ad4e-b2ba-850d-a7c6e1a50dc9"><a class="anchor" href="#_1749d7a1-8104-893a-429e-0edd389467b0"></a><a class="header" href="#_1749d7a1-8104-893a-429e-0edd389467b0">14.1　D.1 概述</a></h2>
+
+<p id="_0011af2b-aa4f-af36-1e7d-39bf1a16e9b2">发送端和接收端的筛后密钥通常情况下会存在误码，需要通过纠正筛后密钥中的误码，形成纠错后密钥。纠错的原理是由通信中的一方计算并发送密钥校验信息，另一方根据校验信息对本地密钥进行迭代纠错。QKD 中常用的纠错方法主要包括 Cascade 纠错和 LDPC 纠错。其中，Cascade 纠错方法使用级联奇偶校验二分法对错误比特进行纠错，LDPC 纠错方法是使用稀疏矩阵进行校验纠错。</p>
+</div><div id="_e93b260c-136c-f56a-678f-91b3b8184cbf"><h2 id="_7761fd70-c7bf-3b9b-80f3-6971d5bb299d"><a class="anchor" href="#_e93b260c-136c-f56a-678f-91b3b8184cbf"></a><a class="header" href="#_e93b260c-136c-f56a-678f-91b3b8184cbf">14.2　D.2 Cascade 纠错</a></h2>
+
+<p id="_2c01a16d-df8c-2479-c555-491cc51646e4">Cascade 纠错方法需要多轮交互操作。假设通信双方的密钥长度为 l，并确定要进行纠错的轮数 R。具体步骤如下：</p>
+
+<p id="_36593d45-ab38-cd38-9463-89fb53c08ebb">步骤 1（第 1 轮操作）：在第一轮操作中，确定分组大小为 g¹ 使得每个分组内的误码个数不超过 1。通信双方将密钥分组为 K=(k₀,k₁,⋯,k_{g¹−1}),⋯,(k_{l−g¹},k₁,⋯,k_{l−1})，记分组为 {K_i¹}，0≤i≤l/g¹，计算每个分组的奇偶校验和 {B_i¹}。双方比对的奇偶校验和是否相同。如果发现某个 B_i¹ 不同，则代表对应分组 K_i¹ 中有奇数个错误，进行二分查找，纠正误码后奇偶校验和变为相同。如果所有的 {B_i¹} 被纠正至相同，那么第一轮操作结束。</p>
+
+<p id="_7fa94246-76dd-ca5a-f55b-9088ffb6eeba">步骤 2（第 m 轮操作）：在第 m（m&#x3e;1）轮操作中，双方对各自的密钥重新进行分组，分组大小为 gᵐ。分组是随机进行的，比特 k_i 被分到 K_jᵐ 是通过随机映射函数 f(i)=j，0≤i&#x3c;l，0≤j≤l/gᵐ 进行的。分组结束后，双方分别计算奇偶校验和 {B_iᵐ}。双方比对的奇偶校验和是否相同。如果发现某个 B_iᵐ 不同，则代表对应分组 K_iᵐ 中有奇数个误码，进行二分查找，假设找到的误码比特为 k_p。可推知在之前的所有 m−1 轮操作中含有 k_p 的分组 K_iᵘ，1≤u&#x3c;m 中其实含有偶数个误码未被纠正。当 k_p 被纠正后，可通过二分查找找到另一个误码并纠正。循环上面的操作，直至所有的奇偶校验和 {B_iᵐ} 均相同，则第 m 轮操作结束。</p>
+
+<p id="_6f561c6d-5a9f-7d88-f681-bcf7b0986eae">步骤 3：上述步骤进行至第 R 轮，如果此轮未纠正新的误码，则停止，否则继续下一轮直至该轮操作未纠正新的误码。</p>
+</div><div id="_0b0daa7c-87c1-aca0-0208-557ec2571662"><h2 id="_27618dde-ff70-3c91-99e3-a0d7b2ea9a81"><a class="anchor" href="#_0b0daa7c-87c1-aca0-0208-557ec2571662"></a><a class="header" href="#_0b0daa7c-87c1-aca0-0208-557ec2571662">14.3　D.3 LDPC 纠错</a></h2>
+
+<p id="_28f41360-d6ee-1810-7de5-611eb7a5a5b7">LDPC 纠错属于经典纠错码范畴，使用稀疏矩阵作为检验矩阵进行纠错。纠错时通信双方共享校验矩阵 H（n 行 k 列）和估计的量子比特误码率，并设置最大迭代次数 N。记通信双方的 n 比特筛后密钥分别为 K_A 和 K_B。具体步骤如下：</p>
+
+<p id="_64389312-424d-92e9-a990-bd8be70bf132">步骤 1：发送端计算伴随式 S_A=H*K_A，即为矩阵与列向量乘法，并通过经典信道传送给接收端。</p>
+
+<p id="_2cd8d25f-bd20-a52a-e97e-a43c0e5d33a2">步骤 2：接收端根据接收到的伴随式 S_A，对本地密钥 K_B 进行迭代解码。每一轮迭代解码为 K_B′，并计算伴随式 S_B=H*K_B′。若 S_A=S_B 相同则宣布解码成功，解码为 K_B′；否则继续迭代解码。</p>
+
+<p id="_87f744be-cb5d-fc80-6f35-077c3ccafad9">步骤 3：如果达到最大迭代次数 N 仍没有解码成功，则宣布解码失败并退出解码流程。</p>
+</div></div><div id="_48b01917-bb05-6112-9f8b-25f3517c179d"><h1 id="_195322fa-2f5a-59de-1f10-8cea25162505"><a class="anchor" href="#_48b01917-bb05-6112-9f8b-25f3517c179d"></a><a class="header" href="#_48b01917-bb05-6112-9f8b-25f3517c179d">15　附录 E（资料性） 安全增强方法</a></h1><div id="_df7b9104-8534-7b4b-69fd-b3a5e1ccc133"><h2 id="_a92807a8-52ee-14ea-11e8-e4fb301792a3"><a class="anchor" href="#_df7b9104-8534-7b4b-69fd-b3a5e1ccc133"></a><a class="header" href="#_df7b9104-8534-7b4b-69fd-b3a5e1ccc133">15.1　E.1 安全增强方法</a></h2>
+
+<p id="_b6891e0b-70ef-3de3-23ee-34d45b600a1d">假设 n,m 分别为安全增强前和安全增强后的密钥长度（n&#x3e;m）。记 A=Z₂ⁿ 和 B=Z₂ᵐ 分别为长 n 和长 m 的二元序列的集合，其中 Z₂={0,1} 表示二元 0/1 集合。一个杂凑函数类 H={h:A→B} 如果对任意的 x₁≠x₂∈A 满足</p>
+
+<p id="_6515c334-4f26-f4e9-96ea-5198288d6750">|{h∈H:h(x₁)=h(x₂)}|≤|H|/|B|</p>
+
+<p id="_528c78be-9e36-d480-1b8e-33d3a3f23427">则称 H 是泛 2 杂凑函数类。</p>
+
+<p id="_5f0f7f5c-b38e-71d8-69a8-4485045449af">安全增强是通信双方通过使用泛 2 杂凑函数类来对密钥进行压缩提取。具体步骤如下：</p>
+
+<p id="_5d39f299-db3a-671c-3f61-557f87b47ec1">步骤 1：确定安全增强前密钥长度 n 和安全增强后密钥长度 m，需满足 m/n 不超过压缩比 R。</p>
+
+<p id="_0fb96af4-9f95-200b-77b2-cbda0bd7b7e9">步骤 2：确定需要使用的杂凑函数类 H，应当从 F.2 中选取一种。</p>
+
+<p id="_5057cf08-1cb6-9783-7f6e-b7475de58dfa">步骤 3：由通信的一方产生选择杂凑函数所需要的随机数 r，并通过经典信道传送给通信的另一方。</p>
+
+<p id="_b050d976-f2eb-7677-f54f-056f9cd6570f">步骤 4：通信双方同时根据随机数 r 选择对应的杂凑函数 h_r:A→B 来对纠错后密钥 x 进行杂凑，杂凑值 h_r(x) 即为共享密钥。</p>
+</div><div id="_30e87617-0122-1957-f44d-bd0401215212"><h2 id="_819afe35-1ca3-85aa-8e2e-ab9db962d850"><a class="anchor" href="#_30e87617-0122-1957-f44d-bd0401215212"></a><a class="header" href="#_30e87617-0122-1957-f44d-bd0401215212">15.2　E.2 常用泛 2 杂凑函数类</a></h2>
+
+<div id="_3e51ad1c-37c9-c5ad-c80a-eb3e5557ce57"><h3><a class="anchor" href="#_3e51ad1c-37c9-c5ad-c80a-eb3e5557ce57"></a><a class="header" href="#_3e51ad1c-37c9-c5ad-c80a-eb3e5557ce57">15.2.1　E.2.1 基于模算术的泛 2 杂凑函数类</a></h3>
+
+<p id="_743a7ee3-7450-f48b-4dfd-142c152d6dd5">定义杂凑函数类 H¹<i>{n,m}={h</i>{a,b}|a,b∈Z₂ⁿ,a≠0} 满足</p>
+
+<p id="_18f4379d-3090-b68d-ac20-38376d96915b">h_{a,b}:A→B h_{a,b}(x):=[(a*x+b)mod2ⁿ]/2ⁿ⁻ᵐ</p>
+
+<p id="_0e94e5af-e31e-8dae-72e3-b5f62a71fc39">其中，将 0/1 二元序列等同于整数的二进制表示。具体杂凑计算步骤如下：</p>
+
+<p id="_1629df42-c661-aada-09f2-cf0200582d6c">步骤 1：获取两段长为 n 的二元随机序列 a,b，并准备好待杂凑的长为 n 的二元序列 x。</p>
+
+<p id="_14209cd6-23ff-4974-d176-2c11b07d0d73">步骤 2：将 a,b,x 等同于二进制整数并计算 a*x+b。</p>
+
+<p id="_49deb2db-4f2b-cdc8-f460-a6727a21debc">步骤 3：截取二元序列 a*x+b 中第 n 到 n−m+1 位子序列，共 m 比特即为杂凑值 h_{a,b}(x)。</p>
+</div>
+
+<div id="_2d4cdf55-a9e1-32ce-749c-8afdfee06774"><h3><a class="anchor" href="#_2d4cdf55-a9e1-32ce-749c-8afdfee06774"></a><a class="header" href="#_2d4cdf55-a9e1-32ce-749c-8afdfee06774">15.2.2　E.2.2 基本二元矩阵乘法的泛 2 杂凑函数类</a></h3>
+
+<p id="_10fb9af2-7baa-6a11-eb21-e30d84103e08">一般采用特殊形式的二元矩阵——Toeplitz 矩阵来进行二元矩阵与向量乘法。由长为 n+m−1 的二元序列 s=(s_{n+m−2},⋯,s₁,s₀)，定义对应的 Toeplitz 矩阵为</p>
+
+<figure id="_da2a8820-9d98-bc05-b992-869d4c7a942e" class="sourcecode" spellcheck="false" translation="no"><pre>          ⎡ s_{n−1}   ⋯   s₁    s₀  ⎤<br />T = T(s) =⎢ s_n       ⋱   ⋱     s₁  ⎥<br />          ⎢ ⋱         ⋱   ⋱     ⋱   ⎥<br />          ⎣ s_{n+m−2} ⋯   s_m   s_{m−1} ⎦</pre><figcaption class="SourceTitle">图1</figcaption></figure>
+
+
+<p id="_fe0f9094-531f-6410-f07c-d3c7fd28a8aa">其中，T 是 m 行 n 列矩阵，且对角线上的元素均相同，即 T_{i,j}=T_{i+1,j+1}，0≤i&#x3c;m，0≤j&#x3c;n。</p>
+
+<p id="_debdbca5-bf9c-65de-ed4a-1e4b31aa6901">定义杂凑函数类 H²_{n,m}={h_s|s∈Z₂ⁿ⁺ᵐ⁻¹,s≠0} 满足</p>
+
+<p id="_901c1412-614e-9872-254d-2f301782393b">h_s:A→B h_s(x):=T(s)*x</p>
+
+<p id="_56cda90d-7973-ea56-59ac-82e2b3c0ed22">其中，将二元序列等同于列向量。具体杂凑计算步骤如下：</p>
+
+<p id="_3151e8eb-054a-7981-8497-77f276cbd8e3">步骤 1：获取长为 n+m−1 的二元随机序列 s，并准备好待杂凑的长为 n 的二元序列 x。</p>
+
+<p id="_35d1a06b-960f-3835-2ecc-0f33a1b2d21a">步骤 2：构造 Toeplitz 矩阵 T(s)，计算 T(s)*x，即为 m 比特杂凑值 h_s(x)。</p>
+</div>
+
+<div id="_5637070d-68cb-8436-6190-93e8787fac82"><h3><a class="anchor" href="#_5637070d-68cb-8436-6190-93e8787fac82"></a><a class="header" href="#_5637070d-68cb-8436-6190-93e8787fac82">15.2.3　E.2.3 基本有限域乘法的泛 2 杂凑函数类</a></h3>
+
+<p id="_162ff588-9ac0-a913-8f1b-bd8067a7b509">取 f(t) 是 n 次二元不可约多项式，考虑商环 R=Z₂[t]/&#x3c;f(t)&#x3e;，其中，任意元素 r∈R 可以唯一表示为低于 n 次的多项式 r=a₀a₁t⋯+a_{n−1}t^{n−1}，其系数长 n 的二元序列 (a₀a₁⋯a_{n−1})∈A，这建立了集合 R 与 A 之间的一一对应。</p>
+
+<p id="_da2266a7-40e1-7828-83dd-ec2af66affd5">定义杂凑函数类 H³_{n,m}={h_r|r∈R} 满足</p>
+
+<p id="_5e88e754-833a-4f49-07e9-f3d932150915">h_r:A→B h_r(x):=r*x mod tᵐ</p>
+
+<p id="_ba1f8733-3809-99ec-de47-a383bf268820">其中将二元序列等同商环中的元素。具体杂凑计算步骤如下：</p>
+
+<p id="_f51ced14-9ae3-8866-4756-f2fb72d1df95">步骤 1：获取长 n 的二元随机序列，并准备好待杂凑的长为 n 的二元序列 x。</p>
+
+<p id="_00a5821d-44b4-24df-1288-b3e2c76442a9">步骤 2：计算商环乘法并表示为 r*x=c₀c₁t⋯+c_{n−1}t^{n−1}，并截取前 m 个系数组成的长 m 的二元序列 (c₀c₁⋯c_{m−1}) 即为杂凑值 h_r(x)。</p>
+</div>
+</div></div><div id="_1b1fb124-1bf0-c504-f5bf-b3755dcb5e50"><h1 id="_7d2b344c-681f-fc83-f28b-3f9ef59a0ef7"><a class="anchor" href="#_1b1fb124-1bf0-c504-f5bf-b3755dcb5e50"></a><a class="header" href="#_1b1fb124-1bf0-c504-f5bf-b3755dcb5e50">16　附录 F（资料性） 安全增强过程中压缩比的计算公式</a></h1><div id="_ed78bf26-23aa-8a2f-27bc-861f8b0e1db0"><h2 id="_92188fa0-b8e7-e74f-ef6f-4e432e939e2d"><a class="anchor" href="#_ed78bf26-23aa-8a2f-27bc-861f8b0e1db0"></a><a class="header" href="#_ed78bf26-23aa-8a2f-27bc-861f8b0e1db0">16.1　F.1 无限码长情况下，安全增强过程中压缩比计算公式</a></h2>
+
+<p id="_ab7438a9-157f-23f1-d9bc-4524fd4da9d8">在无限码长情况下，安全增强过程中压缩比 R 计算公式如下：</p>
+
+<p id="_8c2e6ce2-f84c-d508-a2b7-aa9f98134bb5">R≤{(μe^−μY₁/Q_μ)[1−H₂(e₁)]−I_ec}；</p>
+
+<p id="_cf4b9579-4829-3442-9031-8d8462fe7666">上式中：</p>
+
+<p id="_0997042a-26a6-fe41-4fd9-ad363d96bfb8">Y₁=μ/(μν₁−ν₁²)[Q_ν₁e<sup>ν₁−Q_μe</sup>μ(ν₁²/μ²)−Q_ν₂((μ²−ν₁²)/μ²)]；</p>
+
+<p id="_349734f3-2591-9c6c-351a-4780bb16e37f">e₁=minE_μQ_μe^μ−E_ν₂Q_ν₂)/(Y₁μ), (E_ν₁Q_ν₁e^ν₁−E_ν₂Q_ν₂)/(Y₁ν₁<a id="_744f3fd2-de54-e3e8-9316-cea49023b1ab"></a>；</p>
+
+<p id="_4d8acd77-e4da-3ce7-18b7-964dfbe0ae18">H₂(x)=−[xlog₂x+(1−x)log₂(1−x)]为自变量 x 的二元熵函数；</p>
+
+<p id="_dc1a4904-7a3d-f12e-5089-bc6906beb7c1">I_ec=leak_EC/L_CK；</p>
+
+<p id="_09bd9161-170a-b5f2-de5c-a313789fb077">Q_μ=M_μ/N_μ；</p>
+
+<p id="_31850a7a-5885-d3fe-a24d-bdd6466a4cd0">Q_ν₁=M_ν₁/N_ν₁；</p>
+
+<p id="_0b765397-3e8f-8216-ba2a-a9c4fd8c6165">Q_ν₂=M_ν₂/N_ν₂；</p>
+
+<p id="_5d43065a-0a4a-5e39-f678-0b50efa04ecc">其中，诱骗态 2 光脉冲的平均光子数 ν₂→0；N_μ、N_ν₁、N_ν₂ 为实测参数；M_μ、M_ν₁、M_ν₂ 为对基过程后统计得出；E_μ、E_ν₁、E_ν₂ 为纠错过程后统计得出，见 6.2.5.2。</p>
+</div><div id="_1d37285d-11cf-438a-1dfd-ded17331237b"><h2 id="_73fcd22a-ea4e-ead8-8f55-fc55326038f7"><a class="anchor" href="#_1d37285d-11cf-438a-1dfd-ded17331237b"></a><a class="header" href="#_1d37285d-11cf-438a-1dfd-ded17331237b">16.2　F.2 有限码长情况下，安全增强过程中压缩比计算公式</a></h2>
+
+<p id="_96c7a320-73e2-8f04-a8fc-af1e03cf9f52">有限码长情况下，安全增强过程中压缩比 R 计算公式如下：</p>
+
+<p id="_c434662a-b38a-404c-0f3a-2c0198d9541d">R≤{(μe^−μY₁ᴸ/Q_μ)[1−H₂(e₁ᵖ)]−I_ec}；</p>
+
+<p id="_0c117c57-3162-972b-7e7d-82924d756f6c">上式中：</p>
+
+<p id="_86561532-fd58-dce4-257b-dcb4cd11b4ca">Y₁ᴸ=μ/(μν₁−ν₁²)(Q_ν₁ᴸe<sup>ν₁−Q_μe</sup>μ(ν₁²/μ²)−Q_ν₂ᵁμ²−ν₁²)/μ²<a id="_ac6c7176-801d-2b97-d66d-3f709011fb11"></a></p>
+
+<p id="_b8fbb9cc-ce25-fbf8-8747-3a8a4e82f232">a) Q_ν₁ᴸ=F_L(Q_ν₁, M_ν₁ΦΦ+M_ν₁ΨΨ)，其中 Q_ν₁=M_ν₁/N_ν₁；</p>
+
+<p id="_13a0bee5-9352-3b3c-f519-fa1c3ff89024">b) Q_ν₂ᵁ=F_U(Q_ν₂, M_ν₂)，其中 Q_ν₂=M_ν₂/N_ν₂。</p>
+
+<p id="_0df10eff-3dee-fe92-1479-11fc24011e24">在计算基 Φ 单光子的相位误码率 e₁ᵖ 之前，先计算基 Ψ 单光子的量子比特误码率 e₁；</p>
+
+<p id="_338f3a70-0fcf-e127-4704-cfd76092e562">e₁=minE_μQ_μe^μ−E_ν₂Q_ν₂ᴸ)/(Y₁ᴸμ), ((E_ν₁Q_ν₁)ᵁe^ν₁−E_ν₂Q_ν₂ᴸ)/(Y₁ᴸν₁<a id="_15f9c840-62f5-1a1a-5bb2-2bd568e9b27e"></a>，其中：</p>
+
+<p id="_f63dc04c-2241-f1a9-c2f0-6034181f92e9">a) E_μ=ME_μ/M_μ，由纠错过程统计得出，见 6.2.5.2；</p>
+
+<p id="_bb41756a-5358-def1-ea6d-86eb576ad9d5">b) (E_ν₁Q_ν₁)ᵁ=F_U(E_ν₁Q_ν₁,ME_ν₁)，其中 E_ν₁=ME_ν₁/M_ν₁；</p>
+
+<p id="_7454e8fe-f157-191b-3594-7b5ea3d5f73d">c) Q_ν₂ᴸ=max[F_L(Q_ν₂,M_ν₂),0]。</p>
+
+<p id="_7b62a097-784a-a57a-eb35-4b92bf404f47">在无限码长情况下，基 Φ 单光子的量子比特误码率 e₁ 和基 Ψ 单光子的相位误码率 e₁ᵖ 是相同的，而在有限码长情况下，需要考虑统计涨落。假设失败概率为 ξ，基 Φ 单光子的数量为 n_Φ，基 Ψ 单光子的数量为 n_Ψ，那么，e₁ᵖ=e₁+θ，θ 值由以下的方程解得：</p>
+
+<p id="_d56de5cb-1402-9cba-2f8a-2c0d1711ac87">ξ=[√(n_Φ+n_Ψ)/√(e₁ᵁ(1−e₁ᵁ)n_Φn_Ψ)]2^−(n_Φ+n_Ψ)ξ(θ)；</p>
+
+<p id="_bb42c8c6-d14d-4e3d-a942-63c3c54361a5">其中，ξ(θ)=H₂(e₁ᵁ+θ−q_xθ)−q_xH₂(e₁ᵁ)−(1−q_x)H₂(e₁ᵁ+θ)，q_Φ=n_Φ/(n_Φ+n_Ψ)；</p>
+
+<p id="_b6ff7f5a-8c82-599e-072e-dcff27ba699b">H₂(x)=−[xlog₂x+(1−x)log₂(1−x)]为自变量 x 的二元熵函数；</p>
+
+<p id="_597a800b-2cd0-8b8a-4873-74aa4af28e64">I_ec=leak_EC/L_CK；</p>
+
+<p id="_468a4f6b-68e0-ec98-2103-ac20bcb870e1">Q_μ=M_μ/N_μ；</p>
+
+<p id="_a186a20c-7129-d8a8-b7b6-69da886b5b00">Q_ν₁=M_ν₁/N_ν₁；</p>
+
+<p id="_b6176561-a2fc-f8de-b509-9852ee868b6f">Q_ν₂=M_ν₂/N_ν₂；</p>
+
+<p id="_0f0910d6-cb64-e369-8bcd-bae99c8f3354">其中，诱骗态 2 光脉冲的平均光子数 ν₂→0；N_μ、N_ν₁、N_ν₂ 为实测参数；M_μ、M_ν₁、M_ν₂ 为对基过程后统计得出；M_ν₁ΦΦ 代表发送端发送诱骗态 1 光脉冲的编码基为 Φ 时，接收端测量基同样为 Φ 时探测到的光脉冲数量；M_ν₁ΨΨ 代表发送端发送诱骗态 1 光脉冲的编码基为 Ψ 时，接收端测量基同样为 Ψ 时探测到的光脉冲数量；E_μ、E_ν₁、E_ν₂ 为纠错过程后统计得出，见 6.2.5.2；函数 F_L(p,N) a max[p−½ξ(N,ε),0] 定义为 p 的下限，函数 F_U(p,N) a min[p+½ξ(N,ε),1] 定义为 p 的上限，函数 ξ(N,ε) a √2ln(1/ε)+2ln(N+1<a id="_d75544be-331d-2935-6609-b89dfaafba3b"></a>/N)，ε 代表考虑密钥有限长时统计涨落的安全参数，建议 ε 不超过 10^−10。</p>
+</div></div><br /><div><h1 class="Section3" id="_b46d058b-07a0-6d27-cdf2-be4eea24c674">参考文献</h1>
+
+<p id="_78669bbd-edef-0891-87fa-673651f07d1e">[1] Bennett C H and Brassard G. Quantum cryptography: Public key distribution and coin tossing[C]. Proceedings of the IEEE International Conference on Computers, Systems and Signal Processing, 1984:175-179.</p>
+
+<p id="_6a611be2-1f0c-c543-b059-30ae2359ea5c">[2] Brassard G, Lutkenhaus N, Mor T, et al. Limitations on practical quantum cryptography[J]. Physical Review Letters, 2000, 85(6):1330-1333.</p>
+
+<p id="_9d550054-5a93-63e4-263e-8a44786a4518">[3] Brassard G, Salvail L. Secret-key reconciliation by public discussion[C]. Advances in Cryptology-EUROCRYPT’93. Springer Berlin Heidelberg, 1994:410-423.</p>
+
+<p id="_0490dd09-26ff-48f9-6e2f-dd0c6dcc4987">[4] Chen W, Han Z F, Yin Z Q, et al. Decoy state quantum key distribution in telecom dark fiber[J]. SPIE-The International Society for Optical Engineering. 2007, 6827, 6282709-1.</p>
+
+<p id="_8eb447d9-4183-a3be-928a-e988c83ae656">[5] Gallager R G. Low density parity check codes[J]. IRE Transactions on Information Theory, 1962, 8(1):21-28.</p>
+
+<p id="_c7e57447-906c-639d-579e-70929484b5b1">[6] Gottesman D, Lo H K, Lutkenhaus N, et al. Security of quantum key distribution with imperfect devices[J]. Quantum Information and Computation, 2004, 4:325-360.</p>
+
+<p id="_4a9251b7-77ba-14ca-94f7-7987abde46ee">[7] Han Z F, Mo X F, Gui Y Z, et al. Stability of phase-modulated quantum key distribution systems[J]. Applied physics letters, 2005, 86, 221103.</p>
+
+<p id="_dd6b205c-dd2c-5787-cf4d-b273f86ae8d3">[8] Hwang W Y. Quantum key distribution with high loss: toward global secure communication[J]. Physical Review Letters, 2003, 91(5), 057901.</p>
+
+<p id="_59c9ccd0-cfa9-88c9-4efa-67cb4d4c11ab">[9] Lo H K, Ma X, Chen K. Decoy state quantum key distribution[J]. Physical Review Letters, 2005, 94(23), 230504.</p>
+
+<p id="_c3f984a1-fd93-882b-ce03-044f72a87584">[10] Lo K, Chau H F. Unconditional security of quantum key distribution over arbitrarily long distances[J]. Science, 1999, 283:2050-2056.</p>
+
+<p id="_c63ba28b-ba05-5490-c743-f48bc0174df4">[11] Ma X, Qi B, Zhao Y, et al. Practical Decoy State for Quantum Key Distribution[J]. Physical Review A, 2005, 72(1):1-127.</p>
+
+<p id="_d3616aed-e192-c6d4-c8af-90bd4e1efb2e">[12] Mo X F, Zhu B, Han Z F, et al. Faraday-Michelson system for quantum cryptography[J]. Optics Letters, 2005, 30(19):2632-2634.</p>
+
+<p id="_eb360c55-5ec3-6f90-063a-db53d8d74282">[13] Pearson D. High-speed QKD reconciliation using forward error correction[C]. Quantum Communication, Measurement and Computing. AIP Publishing, 2004, 734(1):299-302.</p>
+
+<p id="_c10271d7-b2fd-66ca-927f-27d7ac7f3ff6">[14] Wang X B. Quantum key distribution with 4 intensities of coherent light[J]. Physical Review A, 2005, 72, 012322.</p>
+
+<p id="_c73e5b97-657c-c6d5-74ee-b45d124886a7">[15] Wang X B, Yang L, Peng C Z, et al. Decoy state quantum key distribution with both source errors and statistical fluctuations[J]. New Journal of Physics, 2009, 11, 075006.</p>
+
+<p id="_4c580250-0532-78e2-d48b-2fd07f4cdfa6">[16] Yin Z Q, Han Z F, Sun F W, et al. Decoy state quantum key distribution with modified coherent state[J]. Physical Review A, 2007, 76, 014304.</p>
+</div><div id="_1214a2df-5a1f-a29e-f8cf-dcee547add88"><h1 id="_b0295430-e9b4-78ec-3233-fb6868b22c9d"><a class="anchor" href="#_1214a2df-5a1f-a29e-f8cf-dcee547add88"></a><a class="header" href="#_1214a2df-5a1f-a29e-f8cf-dcee547add88">索引</a></h1><div class="ul_wrap"><ul><li id="_e58c5f07-87a7-7c8a-a09d-6c47bed18cc8">2ln(1/ε)+2ln(N+1,  <a href="#_d75544be-331d-2935-6609-b89dfaafba3b">16.2，段20</a></li><li id="_f99a4e06-6279-e349-98b3-78468db2695e">E_μQ_μe^μ−E_ν₂Q_ν₂)/(Y₁μ), (E_ν₁Q_ν₁e^ν₁−E_ν₂Q_ν₂)/(Y₁ν₁,  <a href="#_744f3fd2-de54-e3e8-9316-cea49023b1ab">16.1，段5</a></li><li id="_5b36c4d9-c4cc-c408-8ac5-78dd3d41167d">E_μQ_μe^μ−E_ν₂Q_ν₂ᴸ)/(Y₁ᴸμ), ((E_ν₁Q_ν₁)ᵁe^ν₁−E_ν₂Q_ν₂ᴸ)/(Y₁ᴸν₁,  <a href="#_15f9c840-62f5-1a1a-5bb2-2bd568e9b27e">16.2，段8</a></li><li id="_7224b85e-53f1-d4c7-6e9d-113a99d7fcf0">μ²−ν₁²)/μ²,  <a href="#_ac6c7176-801d-2b97-d66d-3f709011fb11">16.2，段4</a></li></ul></div></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>

@@ -1,0 +1,2468 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (metanorma#base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>射频识别标签模块密码检测准则</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0040-2015/" title="Standard record page">GM/T 0040—2015</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Status: superseded by GM/T 0040-2024 (this is a translation of the GM/T 0040-2015 edition).</p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,R0lGODlhWAIxAcQQAH9/f7+/v0BAQBAQEO/v79/f3yAgIGBgYJ+fnzAwMM/Pz1BQUI+Pj6+vr3BwcAAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAABYAjEBAAX/ICSOZGmaRdAAbOu+cCzPdG3feK7vfO//rECgcCoaj0agctlDOp/QqHRKDTCvWBmVRGg4BI+weEwum8/otHrNbrvf8Lh8Tk8LAIGtvs7vywF6gYKDhFwDfoiJZ3oIC4qPkJGSk5SRAwd5hUeVnHADBJqhoqMjAJ2na1MEAIeorq+wsbJiBgikJLOyDre8vVIFrbmoUqzCxsfIyWu1vMqnRL7R0iUHzpVQAQbW29zdqAIKpN6SC9Pm0QrjkE4EDurv8PFyDKPyiZnn+aJg9nxICgn6CRzYbwEoTQTrCNDHsFCAhHOOKAgGsaJFZAmgEboYx1bDj1u0cWxjBAHFkShT/3IaEG6jymUgY0ZB8FJNkYc1c+pMxNLlTjOAZAotQkDkzzEnJh5dyrSNgYOBmo75NLQqCVNSH5ggcDKr16YJBn19ENTqUK5eTQQcy7bprqhjNZqNWS3t1bZ4mTaA+/XAXJkFxpJIl7fwTqpb2uL7y5CfXRGODUtW+ZZK24WMGeL8OoLm5M8q5UbBuzdzvrWcRRgFzdqiX8ttDZg+51kwhAatc18U/SQvvdnRiraFrLt4wsqj8SIGzgsrWwiBjUvvNwA23rLMR6EdzmC6d3mlk+flnZ2QO7wQUH9f3+21eLzuyxeKjpcA+/vdZEuR3FI+IUd54YbfgM6QZ4RkmPknyP9m1xHoIDLh9SbZYgpSEdllD2aYC3ZOTKZfhVTUltdqGpZ4SjnvFeYRiFKQaOKLMJqRoISSLceiE87FqOOOD4SVYmEc3khUVzwWqeF+nw1goJAjnGfkkyUi+Vl8TJZAH5RYOijlZ/1VSUJdWeZkgABklmnmmWimqeaabBIp3ZaTzeglBAyGydElCCxZlQKNfAfnZBRWeaGdEDGjIAEMuMjan5L5OKeAhFY0wIosFqMbo5JRyqSikdpjkJcAXfqjh1AJ2V2nCVHJJAEALjrqZEFWuB2qAsVaJZifYVpjqSDmSKs8qs6ZnqtQGBesfFf+Go+jwhoCmq6T6QkcrsrC02X/syNAKhm0CLJYZ7Xq2IrtoOi9Clqg2ZELLjc2YkvCt+UWKx2z5cG7LjfHujvstuaCpilznN5rzbX6jnCqYdx66J+IAndTXcEnJBsvjdKJO9esDXeDIsQmBPwYxca1m5mvGW9jsb7qpiavd8hlBkzJ40TIcSn8ruydtEJRC7M16HJM8nP9trYxY4Tt3E3PEP9sm83eIS1UykYf47S+SqsM8nRyWmVv1MhM7W7VH3d4379Decy1MF5jC3ZWCbf2oVUMn61M2s2uLVXbrZ2sj3Byb0O3sHY3hTdrIoMUeN+x/D3n4UsNzpre5mCMeDKKe8n4UY6zhvM0Ok8u9cwmXP5T/+ag5XuOxJ5/DvpdCActXeWkQJ26LLAzKfpOpIOWdT5bzz5L7ULerlPuoMl8mu/OAH+j8DkR/9nb+cSNPNqrs16Y85/9lg/f03ddPc2tMz1g4b4w370kylda89UDQh6K5Ofnkn6v64ut4eaaOBm/MfNXaP5L2CudOVC3P9p9TwT/U0kAQUOwW7SqgNQ7YAJTssDP7G4UvYOgK/qnoAmipIKf4eARZKfBU4hQPh4cCQgV1gvplRAWJyxPCjmywsmQTRNme2EnYpidGV6khru6hQ91OAceMmeIFQGiZNwnBfgR8RVGBA4SIaJEwyhpFPp7YuIOCIEpJqSKhjEdFQioRf9URHE2XiQIGA3TQD10roxm5GIaB7LGwlywCnCUnxzrh4QicZCEeZzEGU0zR4HUsTD02oK2AgnFPYaPfS+6YRRyyEj0OfJ6rnvQUwJxsEo2UoJ83ISRmFgCJ3qSE4McWSgPZCTyIaGQpzxDKhkDS3scUjJijFgstwjKR9rPSPgbwRt3SYlZ/qWW8rhlt6KQQWJGwphzQWY8lDmhKADSmYqAplmkCQ9qGiaRN8HmJ7/HzXd40zCSJAElxXmPS+blnIWB3glcyE5L9hKT4hvlEUxZz2e6c2K/hJIry8lObVqFoOOAp2FaNoKX9dOE/xxOJmNEnmE+FBIGrQpCvaFQwwz/TQRFuygqIwq0fEKJQtcUaR8yykV3dWpGzVQpIlja0mahakXrlCkfaFrTOaFKP/TUaTZ7SlRB0AoA3BOqIIvKVOtEagBZVKo/m0pVSEo1fjytaoWuqsOsatU/XH2hV79anrCWcKxkZY5ZNYjWtM5mrRBsq1szA9cCynWuf6nr/u6KV7PoFat9Jetfz8fXwA5lsN0rrGFlgtjpKXaxIGks8h4L2YZI1neUraw+Lju7zGr2HJxNnWc/O43Qem60pI2GaSeH2tT2YrWIa61rbwHbvsl2tvWo7dlui9tQ6Ha3vT3gb7nG2+D6ZLgwK65xjYrcnSl3uXtobnKhCzrpTpe6/xyzbsmei92Oavd13YXYdxvG3fBadbydKq95+4jedal3vaxsb7UeiwA22fe++M2vfvfL3/6yybvyZc1jNxo29gb4VwOGEoAPDKhjKniiDOZRgp+04AgXZsJGqrCF8YLhIml4w2zpMI8+DOKviHhHJC5xVk6soxSruCksjpGLX7yUGMNoxjT+iY1fhOMc62THJuqxj2sC5ChBeMgEKvKRjoxk/Cg5Q0JuMkqe/KAoS5kjVNYSk6/8nSwTyMpcroiXBwTmMCdkzPgps5kHgub7qHnN/Wgze94MZ3nIeT10rjM87uynLeu5NXz2Tp7/PI5AT2fQhD6agyns50Q3OJoPNv+po6dj6Dc1etIXJunSzotp3bx3CwTmBqI7TTlNWy2gpAbvPd956VSP5dNUCPU2Ru3qCJJzlUWoddNMXWBR6to4sJ6CrK1B61/z8ta+NLCxcxNsYuD6BMsuTrOjMGxnFDvacVw1QJWN7RDymm2t7vZOpg2Faivj2uKuBLmfYO5koDvdS9W2RCUN71d/+27hrrdK1o2jZ5tA39WUd0k5DXAY31tw+S44lg/OlHcrfKYMb1zCHy7miGNu4hQ/s8VHh/GMs3njuOu4x+MM8uGJfOR2LnnzTu6NnH4zj/x+pb9LoJfv3AHmKq+Jw90AgZTmRQHtPmnOAcjybtBpOn4J+pP/Yn4EpRtj5yTpechA4XQ/Dl2BRRc1dIwTlKpL+OoUzPqsRWDREYGvjExPwsxxIfGtM/vsWkx7Ebw+C6izwXoWxPsT5X4CusvC7qkYAT/b0iW/x4jvoVv7CBpOgk6GsQSGhxHiIa94ETBenZO5ot6JOPnNDxzVKyfBIq+TeDh2Hu7b9jXHS+Dzw/CqizgX+KZBr3MTxHQp2vO8WMH+QbET+wQPHIs8ERh7ZOOT4CrUJWnmXvzqRf4VgLdJEaIqlTs+30SnJ36yVR/yEwxex2o3Pe+TT++wM/8rH6W8+GV/am6b3AguR4merl+i7MN++/FdfRGCmhOGqh/t40dDvmdt/0jQehbhStoHgOzXa/nXfUZweyOhN/SnIfY3gZ0QfWnwBMGnE8NXegpofKxWfr2HBGSkEumEepwXgD80gOf2BNSnEuDUd823OhbICRiIBlDwfRdBNzXoIBVYeRBwef2mE3fkgXGnghZxg4swSToRTD2YZEiYRCzobjORE7mke2cVhVQ0hcgwBQYID5pXbjMIOk84CUpoBlMAgfZASvf3gc4HhEIIBRsoKa8nc+sHgqnXgO8XBSU4ECcog3f4hviXa20nBS84EB1oh25Ig3BYiFGgg/FQO2XoZFr4RVx4DHowiWNQhE03hjOjietwiU+nB/HHDcADiuvxg4MIbY4oBf/89w5XeH6LSIaNeHF6oB4CEUxGuHeVqEaiKAwLkhBs+H9HuIDgJoLkpwdfeAwIOISz+Im1qH9b0IfdkHug5ok+E40O6Eb9kIjUho1Jo417qAeQqAx/6IzFiIfzhnwCOAgTyIliGIiMuIr/1opbkFSFVgio2GW9SEe/mAua8IrIkH6ZCI4Fs4+JcIZlEAq4yA262InySIv0SHP2qAdqKAuxyG4GSTXiGHqFsIyn0IzOFpHQOJFsZ4vz4Q3DCJHPmI0muXgVGQhlNwubFAoISWn9aEj/WHeiUI6vcI4j2ZLh+JKWF5OB4HQxKAg3qWrq+Hnu55GagI/8QwpLCWw52Q//CkkGtyCQ3yBEG/k1HVl7pNCQs9BG7phHxlOSx0d7REcKFzkJGSlsebSSQgKSbcmOK3gLdokIYTgKVVkcBMkxpTiOTymWpECNnECXGglHD1M9iIlwyNiOtzCTlCCSRxlIp+d4eUiIKEkKPgkJ1uiXgRSXTEKWTsl9hCmaseCN+shID+ktubKTf+cLUtkJaSkKf2ksq7OXd8mWWOcLXKkI8EgIuWkcZjknmhmCeJmE0jCYdWBMxVkcCVCHc6IUsRmZeekLb1kHpFmQlRSYVUIAprmZrNiZvcCbbvCa1+hJ3ckc4tkaWYkU0xBSlOB/XnlKB0CdIFIA46mcvml+0kCZ/3xgma0ZSwlwnPLRAG5ClEFolKPgUJOgmLHmTEh1IwUwh9e5nFJoDnPEmqpJTFCFoH8RAALqn4XZm8GxoH0AlJoQnfhhAAfAAEIwozRaozZ6oziaozpaowCwACr6LLIZC/oQnHCQlM2Bcr+poVuYD86pBizlohQXn2KgGZAwnB+KpJL5nyOYD+g5Bup5lliajFoqpuZAn3zQnsQZpmSKmlB5DiWqBgR6pWq6pEpqiQwBoXUgoUp5FP1pbFIaBobTB3EqpzXRpXD2p1rxEZ9pBixKlUcBpUKFqDFBpGXgoeVzFKPXbZIaE006VpD6APahb5sKEtv5AFbaC5+6L/A2qv8g8YUiGg2pmpzRxqofYaZrgKa4iTmPmWq0+hFv+gBfmqsch6F+GqSwMBR4qgZ62qIXV6qE1qsfcTiDiqq2aKhcBq0NAYmhGa226Kx6hq0NIatjYKkcipLWKmXg2hBm06iwipLJWqzYyZxVkalicKrTkKqNJ27p2hApU1j4SgLEyqvGCn1mYS/gya3SCAHvOasD6wp/0TnBeqQJCwHWCa916otmITH2GRP/WgIVq2v7irBhMK33ap4j8LEF9KP4Fq8bahazsqz3uY0e26epcwCfynMNOwyMcSo1CWkTywUB6zn0cLNRx7J0OhfawK7n0LFGwAAqyzUHmoAmyqaGORdUDWCkMsG0RlAA52onA4AdRHt3OXsKsxGx7fqzN9G1UHIAohG2gWe0dvpZWusEARC06wJV5OG20ge3GCu3JvsEBcAANNspA7AA6aS3GTi2F5hanxoCADs=" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国密码行业标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0040—2015</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">射频识别标签模块密码检测准则</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Cipher test specification of radio frequency identification tag module</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    国家密码管理局
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_6d6c1f5e-fc4f-eb53-d7cc-e576167c7ea7">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_cb532393-6de2-2627-5c2a-aad05948b180">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_a95fa80c-f350-a6cc-c010-39e3991019f9">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_51ad6888-a1bf-eee3-2be3-75ab0164ec01">      
+  
+  5　术语和定义
+</a></li>
+<li class="h1"><a href="#_64e5ad3c-61ac-4700-d248-37590c514b0a">      
+  
+  6　符号和缩略语
+</a></li>
+<li class="h1"><a href="#_8bf690a7-aa64-0f7e-fbd9-0d61d7807903">      
+  
+  7　射频识别标签模块分类
+</a></li>
+<li class="h2"><a href="#_d4ddd273-1507-c4bf-3b9f-f506bf009071">      
+  
+  7.1　I 类标签模块
+</a></li>
+<li class="h2"><a href="#_91414f06-4a67-85cf-d04e-5faab45d8d4f">      
+  
+  7.2　II 类标签模块
+</a></li>
+<li class="h1"><a href="#_01050ae4-30ee-424a-1a2a-39c7e4cf5e5e">      
+  
+  8　检测要求
+</a></li>
+<li class="h2"><a href="#_39baf630-9de3-a926-1a3f-ffa033f9746d">      
+  
+  8.1　一般要求
+</a></li>
+<li class="h2"><a href="#_4b1cbfdc-999d-4f13-f64e-360e46c0970a">      
+  
+  8.2　密码算法
+</a></li>
+<li class="h2"><a href="#_5f4612ae-f4a7-1580-c8d1-e9c2219cf99a">      
+  
+  8.3　密码服务
+</a></li>
+<li class="h2"><a href="#_2f4fc58c-7790-cea2-a0dc-f3a58bfc88ed">      
+  
+  8.4　密码性能
+</a></li>
+<li class="h2"><a href="#_5656717a-4d6d-42ad-98c7-0629e24f8bad">      
+  
+  8.5　敏感信息保护
+</a></li>
+<li class="h2"><a href="#_afd9df42-e986-4bde-60d5-3f71088e7305">      
+  
+  8.6　抗抵赖
+</a></li>
+<li class="h2"><a href="#_05f77c2e-8928-5818-abf8-8814e16906d6">      
+  
+  8.7　生命周期安全
+</a></li>
+<li class="h2"><a href="#_748136e3-2798-957e-a164-d66da5bc26be">      
+  
+  8.8　审计
+</a></li>
+<li class="h2"><a href="#_16d8308d-579c-7eff-8f78-a68e502bdf66">      
+  
+  8.9　密钥管理
+</a></li>
+<li class="h2"><a href="#_35315d40-7173-1341-8cbf-b14f643c2c99">      
+  
+  8.10　开发环境保障
+</a></li>
+<li class="h1"><a href="#_29f2b9ad-236b-bf20-e618-0c408252c8c8">      
+  
+  9　附录A（规范性） 射频识别标签模块密码检测项
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_6d6c1f5e-fc4f-eb53-d7cc-e576167c7ea7"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_6d6c1f5e-fc4f-eb53-d7cc-e576167c7ea7"></a><a class="header" href="#_6d6c1f5e-fc4f-eb53-d7cc-e576167c7ea7">1　范　围</a></h1><p id="_cd89bd4f-cd19-5c4c-55c6-17e3772968e4">本标准规定了采用密码技术的射频识别标签模块产品密码检测的检测内容和要求。</p><p id="_d63b05e7-b314-0609-88db-837429ec1695">本标准适用于射频识别标签模块的密码及安全功能检测。也可用于符合 GB/T 28925—2012 和 GB/T 29768—2013 射频识别空中接口协议产品的密码检测。</p><p id="_16aaa5ce-aa9b-2ad3-8017-eabe6925ca92">本标准所描述的算法是国家密码管理主管部门认可的密码算法。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
+<p id="_08a34970-29ff-e763-4f63-cf33a49efa2e">下列文件对于本文件的应用是必不可少的。凡是注日期的引用文件，仅注日期的版本适用于本文件。凡是不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_af1383b2-56fd-1f56-287c-73e5a8f6f8f7">GB/T 28925—2012　信息技术　射频识别　2.45 GHz 空中接口协议</p>
+
+<p id="_be1c969a-ab9a-02d0-b4bf-2cde1bdbd0ed">GB/T 29768—2013　信息技术　射频识别　800/900 MHz 空中接口协议</p>
+
+<p id="_8d8b975b-2668-f609-61de-e7c2a91bc37c">GM/T 0005—2012　随机性检测规范</p>
+
+<p id="_717aa7f1-3591-4766-0c21-5529d783defd">GM/T 0008—2012　安全芯片密码检测准则</p>
+
+<p id="_a1da9d84-4262-1510-5065-f00a8c950751">GM/T 0035.1—2014　射频识别系统密码应用技术要求　第 1 部分：密码安全保护框架及安全级别</p>
+
+<p id="_42b87e1e-1e16-485f-826b-c1f5b5a13f97">GM/T 0035.2—2014　射频识别系统密码应用技术要求　第 2 部分：电子标签芯片密码应用技术要求</p>
+
+<p id="_19e99c1b-c4f7-1819-5a7c-47b262cbffd9">GM/T 0035.4—2014　射频识别系统密码应用技术要求　第 4 部分：电子标签与读写器通信密码应用技术要求</p>
+
+<p id="_237c3ea1-f941-8e81-9128-a1eeb210e13f">GM/Z 4001　密码术语</p>
+</div><div id="_cb532393-6de2-2627-5c2a-aad05948b180"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_cb532393-6de2-2627-5c2a-aad05948b180"></a><a class="header" href="#_cb532393-6de2-2627-5c2a-aad05948b180">3　目　次</a></h1><p id="_29b86762-59aa-86b6-a61a-59f48e925bef">前言 …… III 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 2 5 射频识别标签模块分类 …… 2 5.1 I 类标签模块 …… 2 5.2 II 类标签模块 …… 2 6 检测要求 …… 2 6.1 一般要求 …… 2 6.2 密码算法 …… 3 6.3 密码服务 …… 5 6.4 密码性能 …… 7 6.5 敏感信息保护 …… 8 6.6 抗抵赖 …… 8 6.7 生命周期安全 …… 9 6.8 审计 …… 10 6.9 密钥管理 …… 10 6.10 开发环境保障 …… 11 附录A（规范性附录） 射频识别标签模块密码检测项 …… 13</p></div><div id="_a95fa80c-f350-a6cc-c010-39e3991019f9"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_a95fa80c-f350-a6cc-c010-39e3991019f9"></a><a class="header" href="#_a95fa80c-f350-a6cc-c010-39e3991019f9">4　前　言</a></h1><p id="_3a05574c-9837-c5a3-f0a6-5468345a7d7b">本标准按照GB/T 1.1—2009给出的规则起草。</p><p id="_99dd7ef9-b500-6ca4-5e63-62e048832cd1">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别这些专利的责任。</p><p id="_dc8a6025-22dd-2fd7-38e6-d61eb5baa034">本标准由密码行业标准化技术委员会提出并归口。</p><p id="_91c795a2-3116-7e9f-2ef3-ffad666e795b">本标准起草单位：北京中电华大电子设计有限责任公司、国家密码管理局商用密码检测中心、上海华虹集成电路有限责任公司、北京同方微电子有限公司、上海复旦微电子集团股份有限公司、上海华申智能卡应用系统有限责任公司、航天信息股份有限公司、国民技术股份有限公司。</p><p id="_cd266e45-1bdc-ed67-8b52-7e551ba66331">本标准主要起草人：董浩然、罗鹏、周建锁、兰天、费渡、毛颖颖、莫凡、邓开勇、顾震、杨贤伟、邵波、柳逊、刘颖、岳超。</p></div><div id="_51ad6888-a1bf-eee3-2be3-75ab0164ec01"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_51ad6888-a1bf-eee3-2be3-75ab0164ec01"></a><a class="header" href="#_51ad6888-a1bf-eee3-2be3-75ab0164ec01">5　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_5e7c65d7-3531-f931-42ed-10fcd384e82e">GM/Z 4001 所界定的以及下列术语和定义适用于本文件。</p>
+
+<div id="term-对称密码算法-symmetric-cryptographic-algorithm"><h2 class="TermNum" id="_1dd6ad51-7064-3830-7763-48f705d76bc5"><a class="anchor" href="#term-对称密码算法-symmetric-cryptographic-algorithm"></a><a class="header" href="#term-对称密码算法-symmetric-cryptographic-algorithm">5.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>对称密码算法　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　symmetric cryptographic algorithm</dfn></b></p>
+<p id="_3cd81074-d92f-7ef0-91d5-36c223add506">加密和解密使用相同密钥的密码算法。</p>
+
+
+<div id="term-单向鉴别-unidirectional-authentication"><h2 class="TermNum" id="_cc917c23-96e7-5437-b975-58e5b5f0f325"><a class="anchor" href="#term-单向鉴别-unidirectional-authentication"></a><a class="header" href="#term-单向鉴别-unidirectional-authentication">5.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>单向鉴别　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　unidirectional authentication</dfn></b></p>
+<p id="_19ebe20e-36d1-abb6-1624-4952ac3ac0e2">由读写器发起对标签的身份鉴别。</p>
+
+
+<div id="term-机密性-confidentiality"><h2 class="TermNum" id="_e8269ac7-25bf-b529-0629-cbd514d3c41d"><a class="anchor" href="#term-机密性-confidentiality"></a><a class="header" href="#term-机密性-confidentiality">5.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>机密性　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　confidentiality</dfn></b></p>
+<p id="_a3118820-1b78-939e-4155-32357847f1ac">保证信息不被泄露给非授权的个人、进程等实体的性质。</p>
+
+
+<div id="term-抗原发抵赖-non-repudiation-of-origin"><h2 class="TermNum" id="_e9b47f9a-05fd-e88b-d2c8-e18a26d78e1d"><a class="anchor" href="#term-抗原发抵赖-non-repudiation-of-origin"></a><a class="header" href="#term-抗原发抵赖-non-repudiation-of-origin">5.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>抗原发抵赖　-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　non-repudiation of origin</dfn></b></p>
+<p id="_d5205464-c38f-12c5-6f19-711322a7f218">一种密码学的方法，用来防止消息的原发者否认其创建并且已经发送了该消息。</p>
+
+
+<div id="term-灭活-kill"><h2 class="TermNum" id="_b9928e6f-f026-646c-ce55-485652704a11"><a class="anchor" href="#term-灭活-kill"></a><a class="header" href="#term-灭活-kill">5.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>灭活　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　kill</dfn></b></p>
+<p id="_64b365f4-232f-2925-d0c9-d5f89992db7b">对标签模块的一种操作指令，成功执行后，标签模块不再响应任何命令。</p>
+
+
+<div id="term-射频识别-radio-frequency-identification"><h2 class="TermNum" id="_c5e6006c-be51-6c18-fc16-5d0588ca595c"><a class="anchor" href="#term-射频识别-radio-frequency-identification"></a><a class="header" href="#term-射频识别-radio-frequency-identification">5.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>射频识别　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　radio frequency identification</dfn></b></p>
+<p id="_7f2cf052-0ce5-33a8-2e81-d1c279b51c9d">利用射频信号通过空间耦合（交变磁场或电磁场）实现信息的无接触传递，并通过所传递的信息达到识别目的。</p>
+
+
+<div id="term-射频识别标签模块-RFID-tag-module"><h2 class="TermNum" id="_b466a85c-64d4-62e5-bf70-2181394f5d9f"><a class="anchor" href="#term-射频识别标签模块-RFID-tag-module"></a><a class="header" href="#term-射频识别标签模块-RFID-tag-module">5.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>射频识别标签模块　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　RFID tag module</dfn></b></p>
+<p id="_e7c2ce30-a7a2-d953-d828-33658c81648f">一种用于射频识别，载有与预期应用相关的电子识别信息的载体。每个射频识别标签模块（以下简称标签模块）具有唯一的电子编码，可由单芯片或多芯片组成。</p>
+
+
+<div id="term-随机数-random-number"><h2 class="TermNum" id="_88b00bc4-10e1-9ef7-594a-e85ea6a64d02"><a class="anchor" href="#term-随机数-random-number"></a><a class="header" href="#term-随机数-random-number">5.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>随机数　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　random number</dfn></b></p>
+<p id="_4df28eba-8722-5481-1420-e46ba6bb011b">一种数据序列，其产生不可预测，其序列没有周期性。</p>
+
+
+<div id="term-双向鉴别-bidirectional-authentication"><h2 class="TermNum" id="_1ea47993-21da-401d-bfd9-363a5ff26e78"><a class="anchor" href="#term-双向鉴别-bidirectional-authentication"></a><a class="header" href="#term-双向鉴别-bidirectional-authentication">5.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>双向鉴别　</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>　bidirectional authentication</dfn></b></p>
+<p id="_f66e4bc6-739c-7d6b-82c2-27049676317e">读写器和标签之间进行的相互身份鉴别。</p>
+
+</div><div id="_64e5ad3c-61ac-4700-d248-37590c514b0a"><h1 id="_3016c60d-45f8-9110-7a51-a52027490e0b"><a class="anchor" href="#_64e5ad3c-61ac-4700-d248-37590c514b0a"></a><a class="header" href="#_64e5ad3c-61ac-4700-d248-37590c514b0a">6　符号和缩略语</a></h1><p id="_6f7dead5-9bd6-ae50-532f-eaa598475a1f">下列缩略语适用于本文件。</p><p id="_5e71554b-deac-018b-2486-336542a4c3cf">RFID　射频识别（radio frequency identification）</p><p id="_2a95d630-f076-ed54-35c4-94e5091d28a9">UID　唯一标识符（unique identifier）</p></div><div id="_8bf690a7-aa64-0f7e-fbd9-0d61d7807903"><h1 id="_c11cbc8e-4744-bdd1-c4ec-ec13da1af400"><a class="anchor" href="#_8bf690a7-aa64-0f7e-fbd9-0d61d7807903"></a><a class="header" href="#_8bf690a7-aa64-0f7e-fbd9-0d61d7807903">7　射频识别标签模块分类</a></h1><div id="_d4ddd273-1507-c4bf-3b9f-f506bf009071"><h2 id="_148d5965-e4ee-e32e-8b05-0ea9cddf268c"><a class="anchor" href="#_d4ddd273-1507-c4bf-3b9f-f506bf009071"></a><a class="header" href="#_d4ddd273-1507-c4bf-3b9f-f506bf009071">7.1　I 类标签模块</a></h2>
+
+<p id="_63b21868-791d-c183-a58e-3ebfaa95937f">I 类标签模块规定了标签模块应具备与读写器间的单向鉴别能力。适用于仅需要认证标签模块身份真实性的应用环境。</p>
+</div><div id="_91414f06-4a67-85cf-d04e-5faab45d8d4f"><h2 id="_3cda62cc-b7eb-94ea-4031-18f145227790"><a class="anchor" href="#_91414f06-4a67-85cf-d04e-5faab45d8d4f"></a><a class="header" href="#_91414f06-4a67-85cf-d04e-5faab45d8d4f">7.2　II 类标签模块</a></h2>
+
+<p id="_56e82701-c94b-af83-af40-dbebeccd9dc9">II 类标签模块规定了标签模块应具备与读写器间的双向鉴别能力，适用于需要对标签模块与读写器进行相互认证身份真实性的应用环境。该类标签模块按是否支持传输的机密性和完整性又划分为两个子类：II-A 类和 II-B 类，其中 II-A 类标签模块不支持机密性和完整性的校验，II-B 类标签模块可支持机密性和完整性校验。</p>
+</div></div><div id="_01050ae4-30ee-424a-1a2a-39c7e4cf5e5e"><h1 id="_ead12876-70e9-81e0-1072-2752fec1ddde"><a class="anchor" href="#_01050ae4-30ee-424a-1a2a-39c7e4cf5e5e"></a><a class="header" href="#_01050ae4-30ee-424a-1a2a-39c7e4cf5e5e">8　检测要求</a></h1><div id="_39baf630-9de3-a926-1a3f-ffa033f9746d"><h2 id="_6c2f56ac-08cf-56e0-4ce3-882659733c11"><a class="anchor" href="#_39baf630-9de3-a926-1a3f-ffa033f9746d"></a><a class="header" href="#_39baf630-9de3-a926-1a3f-ffa033f9746d">8.1　一般要求</a></h2>
+
+<p id="_484973ac-479a-6a92-6f8f-ed3157dc7c0e">本标准一般性检测要求如下：</p>
+
+<p id="_c7f6ed67-6a54-c440-3459-1aa93a826308">a)　标签模块的检测按照 GM/T 0035.1—2014、GM/T 0035.2—2014 及本标准内容开展，本标准仅定义了标签模块的密码检测；</p>
+
+<p id="_bc25d677-a796-31ad-efd2-2d73839e13ec">b)　本标准按密码算法、密码服务、敏感信息保护、生命周期安全测试、审计、密钥管理和开发环境保障等方面分别提出检测要求；</p>
+
+<p id="_66f93053-db12-dd07-8d69-7460a2c39adf">c)　标签模块应明确声明产品类型及密码功能，产品各项密码功能应正确有效；</p>
+
+<p id="_7a47ce26-c1c6-a826-0093-6c5b5a1236fb">d)　标签模块检测项见附录 A。</p>
+</div><div id="_4b1cbfdc-999d-4f13-f64e-360e46c0970a"><h2 id="_8ce62b25-7adb-27b1-f0ed-b625383da960"><a class="anchor" href="#_4b1cbfdc-999d-4f13-f64e-360e46c0970a"></a><a class="header" href="#_4b1cbfdc-999d-4f13-f64e-360e46c0970a">8.2　密码算法</a></h2>
+
+<div id="_b7d439f5-2b01-8238-1f84-62649be08b2f"><h3><a class="anchor" href="#_b7d439f5-2b01-8238-1f84-62649be08b2f"></a><a class="header" href="#_b7d439f5-2b01-8238-1f84-62649be08b2f">8.2.1　算法实现正确性测试</a></h3>
+
+<div id="_cd15df2e-c8c0-3ab1-bb23-22704a63701b"><h4><a class="anchor" href="#_cd15df2e-c8c0-3ab1-bb23-22704a63701b"></a><a class="header" href="#_cd15df2e-c8c0-3ab1-bb23-22704a63701b">8.2.1.1　6.2.1.1 I 类标签模块</a></h4>
+
+<p id="_fc17859d-0ea7-afb2-78f6-5341d04f543a">I 类标签模块算法实现正确性测试方式如下：</p>
+
+<p id="_a9cba064-29f1-91e0-c03f-7d0bc1a4016e">a)　检测要求</p>
+
+<p id="_34e7a9f2-b4f0-0bc6-f181-f81522e22952">按照标签模块提供的密码算法功能进行算法调用正确性检测。</p>
+
+<p id="_486b046b-1d9b-ca9a-2d94-760bda7acd94">使用读写器发起操作指令，分别测试标签模块支持的各类密码算法及其工作模式，标签模块返回的响应数据应正确有效。</p>
+
+<p id="_40ef85ec-1650-801f-9c4d-1f0d8229146c">b)　判定准则</p>
+
+<p id="_1e8eeaca-e3de-d308-501e-b675aa3b330b">标签模块能正确实现各类密码算法功能。</p>
+</div>
+
+<div id="_77646920-f9c9-62fa-6072-3126cad31c52"><h4><a class="anchor" href="#_77646920-f9c9-62fa-6072-3126cad31c52"></a><a class="header" href="#_77646920-f9c9-62fa-6072-3126cad31c52">8.2.1.2　6.2.1.2 II 类标签模块</a></h4>
+
+<p id="_e510f31a-3eff-17da-147f-6429029721c1">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_68f06ad1-12f2-a0a8-ba4d-a7b535aa76b3"><h3><a class="anchor" href="#_68f06ad1-12f2-a0a8-ba4d-a7b535aa76b3"></a><a class="header" href="#_68f06ad1-12f2-a0a8-ba4d-a7b535aa76b3">8.2.2　随机数测试</a></h3>
+
+<div id="_4dafea20-1565-7341-60d2-7bdd8b42e31d"><h4><a class="anchor" href="#_4dafea20-1565-7341-60d2-7bdd8b42e31d"></a><a class="header" href="#_4dafea20-1565-7341-60d2-7bdd8b42e31d">8.2.2.1　6.2.2.1 I 类标签模块</a></h4>
+
+<p id="_17bb1293-30fa-f2a3-6325-07e8c4b9e449">无要求。</p>
+</div>
+
+<div id="_b07b67f0-e9bf-ca29-f6b8-9a8ae7756938"><h4><a class="anchor" href="#_b07b67f0-e9bf-ca29-f6b8-9a8ae7756938"></a><a class="header" href="#_b07b67f0-e9bf-ca29-f6b8-9a8ae7756938">8.2.2.2　6.2.2.2 II-A 类标签模块</a></h4>
+
+<p id="_41157b33-3c6d-0888-e4d4-d769aaed32a1">II-A 类标签模块随机测试方式如下：</p>
+
+<p id="_54b2a960-b843-cd45-f889-5542cfca53fa">a)　检测要求</p>
+
+<p id="_86af4532-6947-dac0-28f8-9356fba01d6e">1)　显著性水平</p>
+
+<p id="_afe05ce6-4433-e234-5cc8-55a4ab96422d">应符合 GM/T 0005—2012 的要求。</p>
+
+<p id="_1c950cd9-33d1-a464-2f97-73dd0e2edc89">2)　样本数量</p>
+
+<p id="_36b4e9bf-4edd-5997-b465-ca855bf7eea2">随机数样本数量为 1 000；</p>
+
+<p id="_4b132d7e-4a7f-f832-cec8-35e2b5b31baf">3)　样本长度</p>
+
+<p id="_3c339bb5-f466-aadc-9858-659c05e10e5e">应符合 GM/T 0005—2012 的要求。</p>
+
+<p id="_d63a7cf9-6bc9-e897-108f-b24b3c27f9e3">4)　检测项目</p>
+
+<p id="_47f4ab64-d1f2-bd34-b7d8-b00afb8772ee">检测项目见表 1，检测项目定义见 GM/T 0005—2012。</p>
+
+<table id="_86a36335-566d-ee10-c027-e7b712a686a1" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 1　检测项目要求</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">检测项目</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">单比特频数检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">扑克检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重叠子序列</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">游程分布检测</td></tr></tbody></table>
+
+<p id="_001dc693-0a91-daf1-d0d7-2e34fe1e24df">5)　检测条件</p>
+
+<p id="_7912dc01-e920-1f2e-bb20-71d7f7402042">每个检测项目的检测条件见表 2：</p>
+
+<table id="_2366380e-d6f3-6bfb-ffa9-fd5e906b98d4" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 2　检测条件要求</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">检测项目</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">检测条件要求</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">单比特频数检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">扑克检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=4，m=8</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重叠子序列</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=2，m=5</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">游程分布检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td></tr></tbody></table>
+
+<p id="_0da41fbf-2ac9-b92b-2748-5c01621a3f61">b)　判定准则</p>
+
+<p id="_39292afe-6e1e-3fb2-6069-971a62897268">如果随机数通过表 2 中规定的所有检测项目，则随机数通过本标准检测，否则，未通过本标准检测。</p>
+</div>
+
+<div id="_9006f120-eeec-c091-f39f-4cd16598f4b7"><h4><a class="anchor" href="#_9006f120-eeec-c091-f39f-4cd16598f4b7"></a><a class="header" href="#_9006f120-eeec-c091-f39f-4cd16598f4b7">8.2.2.3　6.2.2.3 II-B 类标签模块</a></h4>
+
+<p id="_e6a324ab-838c-38b1-2f31-12e4aaa6d777">II-B 类标签模块随机数测试方式如下：</p>
+
+<p id="_92c887fd-688b-9e6b-9a2c-5c9de4b158f9">a)　检测要求</p>
+
+<p id="_1f9e3b50-8dc9-07bd-cefe-49b519345c5f">1)　显著性水平</p>
+
+<p id="_78c87399-33e3-dfcc-076c-8c4d806a3b9b">应符合 GM/T 0005—2012 的要求。</p>
+
+<p id="_47cc5d72-de92-d7c1-2e23-b122495dd1f1">2)　样本数量</p>
+
+<p id="_826208b2-681a-2291-018a-428edfbd9629">随机数样本数量为 1 000。</p>
+
+<p id="_b7814a49-7081-361d-22d0-a4146c4b82c0">3)　样本长度</p>
+
+<p id="_5e36da56-af49-4124-b10a-d54a3afa5569">应符合 GM/T 0005—2012 的要求。</p>
+
+<p id="_235eb057-63c2-8d1f-58fb-6a3cf55a9f2c">4)　检测项目</p>
+
+<p id="_7c362eaf-2f37-b1fa-328a-fd68629c8b62">检测项目见表 3，检测项目定义见 GM/T 0005—2012。</p>
+
+<table id="_27369918-24ed-7ff7-3009-7898b4045569" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 3　检测项目要求</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">检测项目</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">单比特频数检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">块内频数检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">扑克检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重叠子序列</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">游程总数检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">游程分布检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">块内最大“1”游程检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">二元推导检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自相关检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">矩阵秩检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">累加和检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">近似熵检测</td></tr></tbody></table>
+
+<table id="_70d2ba2f-12ab-6ec8-0049-9035659153a1" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4　表 3　检测项目要求（续）</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">检测项目</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">线性复杂度检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Maurer 通用统计检测</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">离散傅立叶检测</td></tr></tbody></table>
+
+<p id="_858bfadf-4055-d35c-ab68-f33507894804">5)　检测条件</p>
+
+<p id="_e30644b6-8541-6f0b-d73a-68e70619537d">检测条件要求见表 4：</p>
+
+<table id="_23481660-d117-3d82-ae0d-ec6cf8df4bda" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表5　表 4　检测条件要求</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">序号</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">检测项目</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">检测条件要求</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">单比特频数检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">块内频数检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=100</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">扑克检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=4，m=8</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重叠子序列</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=2，m=5</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">游程总数检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">游程分布检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">块内最大“1”游程检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=10 000</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">二元推导检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">k=3，k=7</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">自相关检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">d=1，d=2，d=8，d=16</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">矩阵秩检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">M=Q=32</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">累加和检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">近似熵检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=5</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">线性复杂度检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m=500</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Maurer 通用统计检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">离散傅立叶检测</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td></tr></tbody></table>
+
+<p id="_fd52e08c-d002-db93-3a8d-86f9e4995e59">b)　判定准则</p>
+
+<p id="_683a44bc-655f-34f2-5def-47f9da156ea9">如果随机数通过表 4 规定的所有检测项目，则随机数通过本标准检测；否则，未通过本标准检测。</p>
+</div>
+</div>
+</div><div id="_5f4612ae-f4a7-1580-c8d1-e9c2219cf99a"><h2 id="_38546c32-1691-9f4d-a2f6-70e8e5e2919f"><a class="anchor" href="#_5f4612ae-f4a7-1580-c8d1-e9c2219cf99a"></a><a class="header" href="#_5f4612ae-f4a7-1580-c8d1-e9c2219cf99a">8.3　密码服务</a></h2>
+
+<div id="_6b2c57bf-1a4c-be1d-92e7-1732bce6b7ca"><h3><a class="anchor" href="#_6b2c57bf-1a4c-be1d-92e7-1732bce6b7ca"></a><a class="header" href="#_6b2c57bf-1a4c-be1d-92e7-1732bce6b7ca">8.3.1　身份鉴别测试</a></h3>
+
+<div id="_9c2ffbb7-d04f-9cec-57fc-1caa7f0eec4d"><h4><a class="anchor" href="#_9c2ffbb7-d04f-9cec-57fc-1caa7f0eec4d"></a><a class="header" href="#_9c2ffbb7-d04f-9cec-57fc-1caa7f0eec4d">8.3.1.1　6.3.1.1 概述</a></h4>
+
+<p id="_788b74b0-6d87-6249-610b-e15d661f7aa4">密码服务指标签模块基于算法提供的身份鉴别、机密性和完整性等安全要素。密码服务的实现与产品具有耦合性。选用 GB/T 28925—2012、GB/T 29768—2013 中的安全鉴别协议的产品应实现该标准中规定的安全命令和机制；选用 GM/T 0035.4—2014 安全鉴别协议产品应实现该标准中规定的安全机制；选用其他安全标准或自定义安全鉴别协议的产品应实现相应的安全机制。</p>
+</div>
+
+<div id="_a3b702c0-c7a3-7c4e-15a6-5f6ca02a7f1c"><h4><a class="anchor" href="#_a3b702c0-c7a3-7c4e-15a6-5f6ca02a7f1c"></a><a class="header" href="#_a3b702c0-c7a3-7c4e-15a6-5f6ca02a7f1c">8.3.1.2　6.3.1.2 I 类标签模块</a></h4>
+
+<p id="_bdd84974-beec-400b-8b4f-fa3d46d44b8e">I 类标签模块身份鉴别测试方式如下：</p>
+
+<p id="_2279fdf4-fcfc-098f-a1d8-143e891d0614">a)　检测要求</p>
+
+<p id="_6337cabf-7150-6baa-bb19-7e0bbef14016">采用单向鉴别方式，单向鉴别过程应使用密码，其密码功能应正确有效。测试环境需设计有效类和无效类测试用例，标签模块应对读写器发出的认证请求做出相应的正确应答。</p>
+
+<p id="_d4f1a8c8-041e-f987-086f-c13e2c307b3f">b)　判定准则</p>
+
+<p id="_51a4f18a-0505-8659-5a92-acb8d1ba7a24">标签模块单向鉴别机制有效。</p>
+</div>
+
+<div id="_3018dd4a-f077-8505-d7ef-ff97d4ca1f0d"><h4><a class="anchor" href="#_3018dd4a-f077-8505-d7ef-ff97d4ca1f0d"></a><a class="header" href="#_3018dd4a-f077-8505-d7ef-ff97d4ca1f0d">8.3.1.3　6.3.1.3 II 类标签模块</a></h4>
+
+<p id="_3be3415d-6840-5009-b230-0831de161787">II 类标签模块身份鉴别测试方式如下：</p>
+
+<p id="_76172734-4895-7d18-51a7-98aa105c0bd7">a)　检测要求</p>
+
+<p id="_68059b4b-7532-495f-e89b-09a025e53490">采用双向鉴别方式，双向鉴别过程应使用密码，其密码功能应正确有效。</p>
+
+<p id="_b962ccf8-da09-87c8-619d-3ac298ab9e1e">测试环境需设计有效类和无效类测试用例，标签模块应对与读写器之间的双向鉴别做出相应的正确应答。</p>
+
+<p id="_c11cf48c-251e-7fba-341e-98f074c80740">b)　判定准则</p>
+
+<p id="_9d7c418a-b914-f5dd-1fee-6133ac34500a">标签模块双向鉴别机制有效。</p>
+</div>
+</div>
+
+<div id="_818fba8e-eb7f-7f5d-ba56-85f4e4f818aa"><h3><a class="anchor" href="#_818fba8e-eb7f-7f5d-ba56-85f4e4f818aa"></a><a class="header" href="#_818fba8e-eb7f-7f5d-ba56-85f4e4f818aa">8.3.2　数据传输机密性测试</a></h3>
+
+<div id="_bae8c7fe-ed6b-1a7a-20bf-6e42c17e7ccb"><h4><a class="anchor" href="#_bae8c7fe-ed6b-1a7a-20bf-6e42c17e7ccb"></a><a class="header" href="#_bae8c7fe-ed6b-1a7a-20bf-6e42c17e7ccb">8.3.2.1　6.3.2.1 I 类标签模块</a></h4>
+
+<p id="_468687f7-863a-0a8d-71e7-e2ac491e645b">无要求。</p>
+</div>
+
+<div id="_c22f8c6f-e3b8-3aa3-1ad8-6f59af490041"><h4><a class="anchor" href="#_c22f8c6f-e3b8-3aa3-1ad8-6f59af490041"></a><a class="header" href="#_c22f8c6f-e3b8-3aa3-1ad8-6f59af490041">8.3.2.2　6.3.2.2 II-A 类标签模块</a></h4>
+
+<p id="_61f4d96b-7831-9655-7c5c-fce8204e05cd">无要求。</p>
+</div>
+
+<div id="_98bb6e9d-cae8-0326-cadb-2e8ff090397f"><h4><a class="anchor" href="#_98bb6e9d-cae8-0326-cadb-2e8ff090397f"></a><a class="header" href="#_98bb6e9d-cae8-0326-cadb-2e8ff090397f">8.3.2.3　6.3.2.3 II-B 类标签模块</a></h4>
+
+<p id="_e4cd4201-90cf-6afb-adc6-d90151d74ba5">II-B 类标签模块传输机密性测试方式如下：</p>
+
+<p id="_68f65512-c657-6c58-cdd7-75a68813fb2e">a)　检测要求</p>
+
+<p id="_6b5de47b-5391-729d-d033-7c7b397f99e5">标签模块能够根据需要，为允许传输的敏感信息提供正确有效的传输机密性服务。</p>
+
+<p id="_ed94015e-294b-dcfa-a5cd-866b4423e543">标签模块与读写器通信时，采用流加密或分组加密的方式对传输的敏感信息进行加密保护，其数据传输机密性服务应正确有效。</p>
+
+<p id="_0b686cc8-14be-6da6-31d7-c38eea2d84b1">b)　判定准则</p>
+
+<p id="_3d590698-3c64-89ca-0333-6078ba13e78d">信道传输的数据在传输过程中能够采用密码算法进行机密性保护。</p>
+</div>
+</div>
+
+<div id="_d3694137-6048-1142-dc31-2edb3928e390"><h3><a class="anchor" href="#_d3694137-6048-1142-dc31-2edb3928e390"></a><a class="header" href="#_d3694137-6048-1142-dc31-2edb3928e390">8.3.3　数据存储机密性测试（本项为可选项）</a></h3>
+
+<div id="_d983051d-55c0-6a8f-c81c-34e2b45adff3"><h4><a class="anchor" href="#_d983051d-55c0-6a8f-c81c-34e2b45adff3"></a><a class="header" href="#_d983051d-55c0-6a8f-c81c-34e2b45adff3">8.3.3.1　6.3.3.1 I 类标签模块</a></h4>
+
+<p id="_2c7aa767-b018-669f-dc46-047828bd5bc5">无要求。</p>
+</div>
+
+<div id="_ea055346-6c93-2a4a-d582-a10de64eb557"><h4><a class="anchor" href="#_ea055346-6c93-2a4a-d582-a10de64eb557"></a><a class="header" href="#_ea055346-6c93-2a4a-d582-a10de64eb557">8.3.3.2　6.3.3.2 II-A 类标签模块</a></h4>
+
+<p id="_12bacd1b-32d8-d07d-859d-ba453ceac7e0">无要求。</p>
+</div>
+
+<div id="_90dbb50e-4994-4f9f-0347-6a143c0c9202"><h4><a class="anchor" href="#_90dbb50e-4994-4f9f-0347-6a143c0c9202"></a><a class="header" href="#_90dbb50e-4994-4f9f-0347-6a143c0c9202">8.3.3.3　6.3.3.3 II-B 类标签模块</a></h4>
+
+<p id="_52894948-c17d-de70-cc02-a17ac551cb6b">II-B 类标签模块数据存储机密性测试方式如下：</p>
+
+<p id="_9ee6605e-dae8-4914-d595-d861a3f3d483">a)　检测要求</p>
+
+<p id="_2d5ae26b-fb3b-d425-0b2d-19b80528f1c4">标签模块能够根据需要，为存储的敏感信息提供正确有效的数据存储机密性服务。</p>
+
+<p id="_7b8a414b-561e-4344-2114-c40c62848bc5">标签模块对存储在标签模块内的敏感信息采用密码算法进行加密保护，确保除合法读写器外，其余任何读写器不能获得该数据。</p>
+
+<p id="_35c3f8bf-bc26-e74b-4d51-a39560395247">b)　判定准则</p>
+
+<p id="_832cf06a-a535-7084-df82-2faf8ea8a527">标签模块能够采用密码算法对存储的敏感信息数据进行机密性保护。</p>
+</div>
+</div>
+
+<div id="_3dbb9cdd-68ec-8648-a199-65600ef75ef7"><h3><a class="anchor" href="#_3dbb9cdd-68ec-8648-a199-65600ef75ef7"></a><a class="header" href="#_3dbb9cdd-68ec-8648-a199-65600ef75ef7">8.3.4　数据传输完整性测试（本项为可选项）</a></h3>
+
+<div id="_4e9e5660-46a9-b869-52b3-be154ce59bbe"><h4><a class="anchor" href="#_4e9e5660-46a9-b869-52b3-be154ce59bbe"></a><a class="header" href="#_4e9e5660-46a9-b869-52b3-be154ce59bbe">8.3.4.1　6.3.4.1 I 类标签模块</a></h4>
+
+<p id="_be739e22-d87e-8ccd-2089-69740b5a22b9">无要求。</p>
+</div>
+
+<div id="_ae9d924b-ad14-3276-9e6f-62d39c1d4a2e"><h4><a class="anchor" href="#_ae9d924b-ad14-3276-9e6f-62d39c1d4a2e"></a><a class="header" href="#_ae9d924b-ad14-3276-9e6f-62d39c1d4a2e">8.3.4.2　6.3.4.2 II-A 类标签模块</a></h4>
+
+<p id="_02b2f4f5-fd2f-7980-f31d-fcb8d5fa638c">无要求。</p>
+</div>
+
+<div id="_6ba1c0d5-9b2f-e877-88db-79a466367d17"><h4><a class="anchor" href="#_6ba1c0d5-9b2f-e877-88db-79a466367d17"></a><a class="header" href="#_6ba1c0d5-9b2f-e877-88db-79a466367d17">8.3.4.3　6.3.4.3 II-B 类标签模块</a></h4>
+
+<p id="_8a5f2c41-b011-31b6-4dac-213c74eb39b9">II-B 类标签模块数据传输完整性测试方式如下：</p>
+
+<p id="_fa547325-9924-4620-03b1-f4ac64429735">a)　检测要求</p>
+
+<p id="_962231fb-44e7-9089-1667-1c746788e1aa">标签模块能够根据需要，为允许传输的敏感信息提供正确有效的传输完整性服务。</p>
+
+<p id="_d627fd29-1225-a82d-2cf3-d03b89ce3cb9">标签模块与读写器通信时，标签模块采用密码算法对传输的数据进行校验计算，以发现数据被篡改、删除和插入等情况，达到传输过程中的数据完整性要求。</p>
+
+<p id="_687579d7-b9a2-f5f1-1017-118a49e0cbbf">b)　判定准则</p>
+
+<p id="_656b4378-8354-7eec-fe4e-939fcf844b88">信道传输的数据在传输过程中能够采用密码算法进行完整性保护。</p>
+</div>
+</div>
+
+<div id="_c92b94f4-236f-8420-b0fc-d0c704e6eb33"><h3><a class="anchor" href="#_c92b94f4-236f-8420-b0fc-d0c704e6eb33"></a><a class="header" href="#_c92b94f4-236f-8420-b0fc-d0c704e6eb33">8.3.5　数据存储完整性测试（本项为可选项）</a></h3>
+
+<div id="_1f17290c-6503-1e0c-fc68-28fa813b433b"><h4><a class="anchor" href="#_1f17290c-6503-1e0c-fc68-28fa813b433b"></a><a class="header" href="#_1f17290c-6503-1e0c-fc68-28fa813b433b">8.3.5.1　6.3.5.1 I 类标签模块</a></h4>
+
+<p id="_32c216f6-3413-4434-2696-5111d65b10d9">无要求。</p>
+</div>
+
+<div id="_2d7ab3d3-3ed3-fb9b-bad6-8c459dac021d"><h4><a class="anchor" href="#_2d7ab3d3-3ed3-fb9b-bad6-8c459dac021d"></a><a class="header" href="#_2d7ab3d3-3ed3-fb9b-bad6-8c459dac021d">8.3.5.2　6.3.5.2 II-A 类标签模块</a></h4>
+
+<p id="_f0f74dab-d751-5d41-3392-8024ad6e6efb">无要求。</p>
+</div>
+
+<div id="_1a29e769-858b-2d1c-8fc3-5adc3b618fc6"><h4><a class="anchor" href="#_1a29e769-858b-2d1c-8fc3-5adc3b618fc6"></a><a class="header" href="#_1a29e769-858b-2d1c-8fc3-5adc3b618fc6">8.3.5.3　6.3.5.3 II-B 类标签模块</a></h4>
+
+<p id="_05fde263-4ed7-5eb9-ccfb-afbf06262ec3">II-B 类标签模块数据存储完整性测试方式如下：</p>
+
+<p id="_922a494e-8b28-dd5d-58f6-70443e28b249">a)　检测要求</p>
+
+<p id="_73b643c6-cbfc-6379-d5db-b98a629bfd05">标签模块能够根据需要，为存储的敏感信息提供正确有效的数据存储完整性服务。</p>
+
+<p id="_96cc8dcc-cd61-9d6c-9230-a74ea44a0e63">标签模块采用密码算法对存储在标签模块内的敏感信息进行校验计算，以发现数据被篡改、删除和插入等情况，确保存储信息的完整性。</p>
+
+<p id="_db6521c0-3cef-98e9-efa5-1515d5b69bf5">b)　判定准则</p>
+
+<p id="_9e149e94-0fbb-c37a-83ff-113d2e4a8e39">标签模块能够采用密码算法对存储的敏感信息数据进行完整性保护。</p>
+</div>
+</div>
+</div><div id="_2f4fc58c-7790-cea2-a0dc-f3a58bfc88ed"><h2 id="_b5d54645-fcd4-bc36-135a-90fb8874764f"><a class="anchor" href="#_2f4fc58c-7790-cea2-a0dc-f3a58bfc88ed"></a><a class="header" href="#_2f4fc58c-7790-cea2-a0dc-f3a58bfc88ed">8.4　密码性能</a></h2>
+
+<div id="_348563d9-f6a7-eb5e-dd7d-c71cc7594cae"><h3><a class="anchor" href="#_348563d9-f6a7-eb5e-dd7d-c71cc7594cae"></a><a class="header" href="#_348563d9-f6a7-eb5e-dd7d-c71cc7594cae">8.4.1　鉴别性能测试</a></h3>
+
+<p id="_d581916e-9651-88c1-8a94-d2877f61552f">标签模块鉴别性能测试方式如下：</p>
+
+<p id="_11617f9c-e265-0328-683c-da261e02cf28">a)　检测要求</p>
+
+<p id="_c27e08eb-f30d-ec38-36e7-985ac683eddb">测试标签模块认证流程时长。</p>
+
+<p id="_f3641381-0dd4-1247-0b52-3d9d8d9d66cc">b)　判定准则</p>
+
+<p id="_bdccb940-7641-7a83-c967-0d087c7ba722">标签模块能够达到认证过程的时长要求。</p>
+</div>
+
+<div id="_b59e98a8-eebd-32f2-4da2-b8f17279c02f"><h3><a class="anchor" href="#_b59e98a8-eebd-32f2-4da2-b8f17279c02f"></a><a class="header" href="#_b59e98a8-eebd-32f2-4da2-b8f17279c02f">8.4.2　数据交互性能测试</a></h3>
+
+<p id="_6b74809e-a7a1-91a3-9b95-0f9c35899db5">标签模块数据交互性能测试方式如下：</p>
+
+<p id="_fcd3aa1f-4188-d709-9ba5-f005c5fbfab6">a)　检测要求</p>
+
+<p id="_a446ef56-251f-8249-6e64-c82ef1171d09">测试标签模块数据交互（数据传输、数据处理及读写）的速率。</p>
+
+<p id="_1feeb2a9-ae46-15e9-af92-8282dd43943b">b)　判定准则</p>
+
+<p id="_483aa79f-0356-627a-83bd-a1cbd2370c6c">标签模块能够达到数据交互的速率要求。</p>
+</div>
+</div><div id="_5656717a-4d6d-42ad-98c7-0629e24f8bad"><h2 id="_9b22afed-8cc4-2655-a0d7-715c4be0bb17"><a class="anchor" href="#_5656717a-4d6d-42ad-98c7-0629e24f8bad"></a><a class="header" href="#_5656717a-4d6d-42ad-98c7-0629e24f8bad">8.5　敏感信息保护</a></h2>
+
+<div id="_af480dc1-f739-40a2-5ada-9ea0e8ec5027"><h3><a class="anchor" href="#_af480dc1-f739-40a2-5ada-9ea0e8ec5027"></a><a class="header" href="#_af480dc1-f739-40a2-5ada-9ea0e8ec5027">8.5.1　口令保护测试（本项为可选项）</a></h3>
+
+<div id="_f2c0af06-3998-7d2d-bf37-b025e91bddfc"><h4><a class="anchor" href="#_f2c0af06-3998-7d2d-bf37-b025e91bddfc"></a><a class="header" href="#_f2c0af06-3998-7d2d-bf37-b025e91bddfc">8.5.1.1　6.5.1.1 I 类标签模块</a></h4>
+
+<p id="_c8c1c71e-8626-67b8-2156-a6c4b195b8b1">I 类标签模块口令保护测试方式如下：</p>
+
+<p id="_9824d3f1-6743-6886-884a-c5f4e41a7b51">a)　检测要求</p>
+
+<p id="_1072bd0b-1bf8-eae0-2a95-e858eb2b90c3">标签模块采用口令保护方式对数据的读、写以及数据的更新等操作设置控制权限，阻止非授权的访问。</p>
+
+<p id="_32459c91-7193-7304-173b-2cacedbec829">在用户应用时，读写器只能按照标签模块发行时所设置的口令权限对标签模块进行相关操作。</p>
+
+<p id="_21b7aefc-d4c4-bf8d-744e-3a6f5509a4cb">标签模块能够根据需要正确、有效地操作敏感信息。</p>
+
+<p id="_77b78979-ed27-5d47-2aa7-e239a953d7b5">b)　判定准则</p>
+
+<p id="_e3572b5b-6fd1-d83b-5d58-8093c91b733d">标签模块数据读、写及更新权限有效。</p>
+</div>
+
+<div id="_9c084bfd-4628-9790-cbd9-19cb2edb296a"><h4><a class="anchor" href="#_9c084bfd-4628-9790-cbd9-19cb2edb296a"></a><a class="header" href="#_9c084bfd-4628-9790-cbd9-19cb2edb296a">8.5.1.2　6.5.1.2 II 类标签模块</a></h4>
+
+<p id="_fe9b49fe-64c5-08ba-c28d-a3a45941837e">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_9a418261-8937-a342-d1d0-0217343f8cac"><h3><a class="anchor" href="#_9a418261-8937-a342-d1d0-0217343f8cac"></a><a class="header" href="#_9a418261-8937-a342-d1d0-0217343f8cac">8.5.2　敏感信息保护测试</a></h3>
+
+<div id="_ab6b10fe-d2b8-8fde-24d5-69b6f8592900"><h4><a class="anchor" href="#_ab6b10fe-d2b8-8fde-24d5-69b6f8592900"></a><a class="header" href="#_ab6b10fe-d2b8-8fde-24d5-69b6f8592900">8.5.2.1　6.5.2.1 I 类标签模块</a></h4>
+
+<p id="_53fa4d92-905d-d012-464f-9fb4da78d8bc">I 类标签模块敏感信息保护测试方式如下：</p>
+
+<p id="_2434103e-dbd8-76aa-ba75-abddc6def02d">a)　检测要求</p>
+
+<p id="_033842b6-3c7a-bf2a-cc49-795ec05a5673">测试标签模块对敏感信息的防非法访问功能。</p>
+
+<p id="_864be537-d406-9f46-4723-74a98d41ecaa">b)　判定准则</p>
+
+<p id="_e866d65f-8c34-eefd-beb6-5e46c31032b1">1)　标签模块具有防止存储数据被非法访问的功能；</p>
+
+<p id="_763e3ab5-6ce7-9229-730a-687761f8f3e4">2)　标签模块的关键参数和其他敏感信息不能通过物理或逻辑接口非法访问。</p>
+</div>
+
+<div id="_1d980ed7-93c1-b929-97a4-9149687dee1d"><h4><a class="anchor" href="#_1d980ed7-93c1-b929-97a4-9149687dee1d"></a><a class="header" href="#_1d980ed7-93c1-b929-97a4-9149687dee1d">8.5.2.2　6.5.2.2 II 类标签模块</a></h4>
+
+<p id="_ebbc335e-ba9c-f3d3-c8d1-ed885a9d787d">同 I 类标签模块。</p>
+</div>
+</div>
+</div><div id="_afd9df42-e986-4bde-60d5-3f71088e7305"><h2 id="_fec5c48a-4053-b99b-a75a-864c3306499f"><a class="anchor" href="#_afd9df42-e986-4bde-60d5-3f71088e7305"></a><a class="header" href="#_afd9df42-e986-4bde-60d5-3f71088e7305">8.6　抗抵赖</a></h2>
+
+<div id="_6ab1c7f2-a3a5-f09c-3c0d-be6ac7023458"><h3><a class="anchor" href="#_6ab1c7f2-a3a5-f09c-3c0d-be6ac7023458"></a><a class="header" href="#_6ab1c7f2-a3a5-f09c-3c0d-be6ac7023458">8.6.1　抗原发抵赖测试（本项为可选项）</a></h3>
+
+<div id="_7be972d7-88de-56cd-a90e-8dc18d68e810"><h4><a class="anchor" href="#_7be972d7-88de-56cd-a90e-8dc18d68e810"></a><a class="header" href="#_7be972d7-88de-56cd-a90e-8dc18d68e810">8.6.1.1　6.6.1.1 I 类标签模块</a></h4>
+
+<p id="_98332bd0-1d0c-14c0-4c6c-fb7a37064fca">无要求。</p>
+</div>
+
+<div id="_762b949e-70ee-d8d9-d1a9-818b4911ccb2"><h4><a class="anchor" href="#_762b949e-70ee-d8d9-d1a9-818b4911ccb2"></a><a class="header" href="#_762b949e-70ee-d8d9-d1a9-818b4911ccb2">8.6.1.2　6.6.1.2 II 类标签模块</a></h4>
+
+<p id="_949210a7-63d7-37e1-31af-4fad04a01643">II 类标签模块抗原发抵赖测试方式如下：</p>
+
+<p id="_c15b0e5b-d497-ea33-42fb-92049ef1cd79">a)　检测要求</p>
+
+<p id="_ec3b6f46-9887-fcdc-0997-69faa99d3672">读取标签模块内存储的签名数据原文、数字签名和公钥证书，验证数字签名的合法性。</p>
+
+<p id="_f4cb4a17-9e2e-eaf9-0f53-b807fd4c0e0e">b)　判定准则</p>
+
+<p id="_a14a69ad-090c-39d7-d99d-7fe1be9ae349">应符合 GM/T 0035.2—2014 中 5.3.1 的规定。</p>
+</div>
+</div>
+</div><div id="_05f77c2e-8928-5818-abf8-8814e16906d6"><h2 id="_241d51c9-d19e-a01b-f460-74d3e28369f6"><a class="anchor" href="#_05f77c2e-8928-5818-abf8-8814e16906d6"></a><a class="header" href="#_05f77c2e-8928-5818-abf8-8814e16906d6">8.7　生命周期安全</a></h2>
+
+<div id="_bc612885-6d7f-4c32-813e-5d36e16cc7f4"><h3><a class="anchor" href="#_bc612885-6d7f-4c32-813e-5d36e16cc7f4"></a><a class="header" href="#_bc612885-6d7f-4c32-813e-5d36e16cc7f4">8.7.1　标签模块灭活测试</a></h3>
+
+<div id="_9ae44ada-7b45-e6b0-2070-cf8670574843"><h4><a class="anchor" href="#_9ae44ada-7b45-e6b0-2070-cf8670574843"></a><a class="header" href="#_9ae44ada-7b45-e6b0-2070-cf8670574843">8.7.1.1　6.7.1.1 I 类标签模块</a></h4>
+
+<p id="_5cf90c60-2e0d-f4ce-8448-a29bf32764a6">I 类标签模块灭活测试方式如下：</p>
+
+<p id="_f326c5ec-5b75-bc53-de42-94b4671f884c">a)　检测要求</p>
+
+<p id="_07a5a108-675b-40bd-adb9-933d4728f9de">测试标签模块灭活功能的有效性。</p>
+
+<p id="_a816a738-9dcb-4929-449b-78f6163430e6">b)　判定准则</p>
+
+<p id="_e61bbde4-d1e7-e8f6-71f4-126675de003e">灭活后，被测标签模块不应有任何应答。</p>
+</div>
+
+<div id="_98d50868-93ff-f28d-cc95-08d5d59476b5"><h4><a class="anchor" href="#_98d50868-93ff-f28d-cc95-08d5d59476b5"></a><a class="header" href="#_98d50868-93ff-f28d-cc95-08d5d59476b5">8.7.1.2　6.7.1.2 II 类标签模块</a></h4>
+
+<p id="_42910534-d9df-afc4-3ab7-e63c73bb8a79">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_ba505f54-481d-3b21-8683-4f794bd33195"><h3><a class="anchor" href="#_ba505f54-481d-3b21-8683-4f794bd33195"></a><a class="header" href="#_ba505f54-481d-3b21-8683-4f794bd33195">8.7.2　防非法指令测试</a></h3>
+
+<div id="_4a28a6d2-29f8-51e1-014a-02fc49005309"><h4><a class="anchor" href="#_4a28a6d2-29f8-51e1-014a-02fc49005309"></a><a class="header" href="#_4a28a6d2-29f8-51e1-014a-02fc49005309">8.7.2.1　6.7.2.1 I 类标签模块</a></h4>
+
+<p id="_bd6b451a-ba27-7744-7f95-6aec936ab51c">I 类标签模块防非法指令测试方式如下：</p>
+
+<p id="_76810d11-c5a5-f862-a9f1-a6dc6fd63528">a)　检测要求</p>
+
+<p id="_c9820c01-0975-eeb3-a334-f0c7a06411a8">使用产品未定义或错误的指令，测试标签模块防非法指令的功能。</p>
+
+<p id="_5a29d1f7-63f1-6a05-7313-45198efb9384">b)　判定准则</p>
+
+<p id="_39eeaa7f-cd7f-c28f-144e-8e63e52bce73">向被测标签模块发送产品未定义或错误的指令，标签模块应报错或不产生响应。</p>
+</div>
+
+<div id="_1d16d126-9b33-ed4e-8b31-317d7ac2d6f9"><h4><a class="anchor" href="#_1d16d126-9b33-ed4e-8b31-317d7ac2d6f9"></a><a class="header" href="#_1d16d126-9b33-ed4e-8b31-317d7ac2d6f9">8.7.2.2　6.7.2.2 II 类标签模块</a></h4>
+
+<p id="_52d1692d-69f4-9b96-779a-338bc9a7f1fc">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_bb0d65b5-1abc-09fc-a3fc-1bfa91e93f46"><h3><a class="anchor" href="#_bb0d65b5-1abc-09fc-a3fc-1bfa91e93f46"></a><a class="header" href="#_bb0d65b5-1abc-09fc-a3fc-1bfa91e93f46">8.7.3　防初始使用权欺骗测试</a></h3>
+
+<div id="_229761b7-72b3-5299-f729-f457342a1fb8"><h4><a class="anchor" href="#_229761b7-72b3-5299-f729-f457342a1fb8"></a><a class="header" href="#_229761b7-72b3-5299-f729-f457342a1fb8">8.7.3.1　6.7.3.1 I 类标签模块</a></h4>
+
+<p id="_cb2561e4-a0f1-6bcf-8506-9cb51d9ad586">I 类标签模块防初始使用权欺骗测试方式如下：</p>
+
+<p id="_85f78e9e-747c-e7f3-7638-7c6593660c8a">a)　检测要求</p>
+
+<p id="_c9f5b6d8-8de2-d36c-291c-d758efcf8ba4">标签模块不提供初始化权限，对被测标签模块执行初始化操作，测试标签模块是否具备防初始化功能。</p>
+
+<p id="_d537c734-7ba2-0337-1807-db6d1ede2a8e">b)　判定准则</p>
+
+<p id="_3c59da5c-1157-7203-52e3-ededecbf615a">不能对被测标签模块执行初始化操作。</p>
+</div>
+
+<div id="_8049f92b-c4a0-29d8-61c8-f463b17eb8ac"><h4><a class="anchor" href="#_8049f92b-c4a0-29d8-61c8-f463b17eb8ac"></a><a class="header" href="#_8049f92b-c4a0-29d8-61c8-f463b17eb8ac">8.7.3.2　6.7.3.2 II 类标签模块</a></h4>
+
+<p id="_1df91306-4e0a-8f1c-b774-d5b11e48fc93">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_dbab150b-ad89-5db6-9c24-a3f0840804f5"><h3><a class="anchor" href="#_dbab150b-ad89-5db6-9c24-a3f0840804f5"></a><a class="header" href="#_dbab150b-ad89-5db6-9c24-a3f0840804f5">8.7.4　防生命周期越界测试</a></h3>
+
+<div id="_d92e1341-00b2-3bda-4abe-9e643ad61cbe"><h4><a class="anchor" href="#_d92e1341-00b2-3bda-4abe-9e643ad61cbe"></a><a class="header" href="#_d92e1341-00b2-3bda-4abe-9e643ad61cbe">8.7.4.1　6.7.4.1 I 类标签模块</a></h4>
+
+<p id="_f5bd6e1a-ce23-a019-0733-e4d259d9d13e">I 类标签模块防生命周期越界测试方式如下：</p>
+
+<p id="_94874795-1a7d-ee44-6af8-1f84faf796f8">a)　检测要求</p>
+
+<p id="_d317753b-97e0-f725-f02f-3451dd6cf92a">使用非当前生命周期阶段的指令，测试标签模块防生命周期越界功能。</p>
+
+<p id="_449a36b8-96d8-e12f-eb30-ede39249bc1e">b)　判定准则</p>
+
+<p id="_db2c350b-3ff2-080f-adbd-f4f1a0d657ad">向被测标签模块发送非当前生命周期阶段指令，标签模块应报错或不产生响应。</p>
+</div>
+
+<div id="_ccdb7ea0-ea05-c028-9d96-0dcdc4e8591c"><h4><a class="anchor" href="#_ccdb7ea0-ea05-c028-9d96-0dcdc4e8591c"></a><a class="header" href="#_ccdb7ea0-ea05-c028-9d96-0dcdc4e8591c">8.7.4.2　6.7.4.2 II 类标签模块</a></h4>
+
+<p id="_6e98bba8-b4fd-cc05-c876-e46177d6aa79">同 I 类标签模块。</p>
+</div>
+</div>
+</div><div id="_748136e3-2798-957e-a164-d66da5bc26be"><h2 id="_3f7d4307-d0a2-27bc-2738-de0eb20b3604"><a class="anchor" href="#_748136e3-2798-957e-a164-d66da5bc26be"></a><a class="header" href="#_748136e3-2798-957e-a164-d66da5bc26be">8.8　审计</a></h2>
+
+<div id="_3547bda1-27f7-66d9-68ff-c2a08560f4ef"><h3><a class="anchor" href="#_3547bda1-27f7-66d9-68ff-c2a08560f4ef"></a><a class="header" href="#_3547bda1-27f7-66d9-68ff-c2a08560f4ef">8.8.1　标签模块唯一标识测试</a></h3>
+
+<div id="_8dd6010a-2b0c-c3ed-6071-e69e7357c0e1"><h4><a class="anchor" href="#_8dd6010a-2b0c-c3ed-6071-e69e7357c0e1"></a><a class="header" href="#_8dd6010a-2b0c-c3ed-6071-e69e7357c0e1">8.8.1.1　6.8.1.1 I 类标签模块</a></h4>
+
+<p id="_5f093c01-11e2-3b1e-4e51-f966859b951a">I 类标签模块审计检测方式如下：</p>
+
+<p id="_7e95c5c9-22f7-b5a4-5a55-c386687473b7">a)　检测要求</p>
+
+<p id="_3bfa9030-a875-75f4-711a-680ffc8cceb5">测试标签模块标识的唯一性。见 GM/T 0035.2—2014 中 5.4.1。</p>
+
+<p id="_6ab3421f-6b77-39aa-690c-9dfe2dd1c493">b)　判定准则</p>
+
+<p id="_f04033bf-a2e4-8107-6f88-5b64bd28b4e4">被测标签模块标识应与该标签模块提供的唯一标识一致。</p>
+</div>
+
+<div id="_d2c51126-7c2c-8cdf-3dae-d6d234d1e56e"><h4><a class="anchor" href="#_d2c51126-7c2c-8cdf-3dae-d6d234d1e56e"></a><a class="header" href="#_d2c51126-7c2c-8cdf-3dae-d6d234d1e56e">8.8.1.2　6.8.1.2 II 类标签模块</a></h4>
+
+<p id="_eb2c2398-6aa3-da8b-ef6f-8ff66f3d668d">同 I 类标签模块。</p>
+</div>
+</div>
+</div><div id="_16d8308d-579c-7eff-8f78-a68e502bdf66"><h2 id="_d853cec9-f55a-d38d-7ca4-270a61da6429"><a class="anchor" href="#_16d8308d-579c-7eff-8f78-a68e502bdf66"></a><a class="header" href="#_16d8308d-579c-7eff-8f78-a68e502bdf66">8.9　密钥管理</a></h2>
+
+<div id="_e2ece04e-7722-f135-5bca-f6e5d84c80d3"><h3><a class="anchor" href="#_e2ece04e-7722-f135-5bca-f6e5d84c80d3"></a><a class="header" href="#_e2ece04e-7722-f135-5bca-f6e5d84c80d3">8.9.1　密钥生成</a></h3>
+
+<div id="_c7743ede-5b05-7f7e-ff25-e6f3015c056d"><h4><a class="anchor" href="#_c7743ede-5b05-7f7e-ff25-e6f3015c056d"></a><a class="header" href="#_c7743ede-5b05-7f7e-ff25-e6f3015c056d">8.9.1.1　6.9.1.1 I 类标签模块</a></h4>
+
+<p id="_25f4c057-0f6d-a6de-d8eb-e57bdd72f919">标签模块使用的密钥数据应由经国家密码管理主管部门审批的密码设备随机生成。</p>
+</div>
+
+<div id="_6d676f0b-3756-b95c-b474-a0445df82dea"><h4><a class="anchor" href="#_6d676f0b-3756-b95c-b474-a0445df82dea"></a><a class="header" href="#_6d676f0b-3756-b95c-b474-a0445df82dea">8.9.1.2　6.9.1.2 II 类标签模块</a></h4>
+
+<p id="_0957c10c-aac3-e408-dc72-313b104521a8">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_19a0efb2-fae1-7421-591f-88a3ac2b47ec"><h3><a class="anchor" href="#_19a0efb2-fae1-7421-591f-88a3ac2b47ec"></a><a class="header" href="#_19a0efb2-fae1-7421-591f-88a3ac2b47ec">8.9.2　密钥存储</a></h3>
+
+<div id="_ff68ce33-a902-3da2-cb1f-418ca445d4d4"><h4><a class="anchor" href="#_ff68ce33-a902-3da2-cb1f-418ca445d4d4"></a><a class="header" href="#_ff68ce33-a902-3da2-cb1f-418ca445d4d4">8.9.2.1　6.9.2.1 I 类标签模块</a></h4>
+
+<p id="_6afba986-43d3-a393-11d1-7c88cf7bdf6c">应符合 GM/T 0008—2012 中 7.2.1 的规定。</p>
+</div>
+
+<div id="_922817db-aa50-a515-0e2a-15aea79080c8"><h4><a class="anchor" href="#_922817db-aa50-a515-0e2a-15aea79080c8"></a><a class="header" href="#_922817db-aa50-a515-0e2a-15aea79080c8">8.9.2.2　6.9.2.2 II 类标签模块</a></h4>
+
+<p id="_8edb2580-0ee9-0a9e-1013-af7230c4ae7d">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_afe25e8f-ade0-a4bc-8bb9-726ae549cb73"><h3><a class="anchor" href="#_afe25e8f-ade0-a4bc-8bb9-726ae549cb73"></a><a class="header" href="#_afe25e8f-ade0-a4bc-8bb9-726ae549cb73">8.9.3　密钥使用</a></h3>
+
+<div id="_5fac17e7-3fc9-1e82-e17b-8854f6e8570a"><h4><a class="anchor" href="#_5fac17e7-3fc9-1e82-e17b-8854f6e8570a"></a><a class="header" href="#_5fac17e7-3fc9-1e82-e17b-8854f6e8570a">8.9.3.1　6.9.3.1 I 类标签模块</a></h4>
+
+<p id="_fbc9c733-aad0-d523-d62e-d5f77fdd5578">应符合 GM/T 0008—2012 中 7.3.1 的规定。</p>
+</div>
+
+<div id="_b98498a6-b4cb-86d3-e3ae-1d77dc0523b7"><h4><a class="anchor" href="#_b98498a6-b4cb-86d3-e3ae-1d77dc0523b7"></a><a class="header" href="#_b98498a6-b4cb-86d3-e3ae-1d77dc0523b7">8.9.3.2　6.9.3.2 II 类标签模块</a></h4>
+
+<p id="_035f7a0a-0b85-6424-0913-e48a5c7c030e">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_cefca3be-e19b-c94a-ea0a-89dd7edce284"><h3><a class="anchor" href="#_cefca3be-e19b-c94a-ea0a-89dd7edce284"></a><a class="header" href="#_cefca3be-e19b-c94a-ea0a-89dd7edce284">8.9.4　密钥更新</a></h3>
+
+<div id="_76acc5d5-1c57-facb-f1a9-c678f6a0beb6"><h4><a class="anchor" href="#_76acc5d5-1c57-facb-f1a9-c678f6a0beb6"></a><a class="header" href="#_76acc5d5-1c57-facb-f1a9-c678f6a0beb6">8.9.4.1　6.9.4.1 I 类标签模块</a></h4>
+
+<p id="_eaf228da-2b62-92ca-258c-26d36f7af6f3">如果标签模块具备密钥更新功能，则应符合 GM/T 0008—2012 中 7.4.1 的规定。</p>
+</div>
+
+<div id="_1917048a-e151-c930-b4d1-f20ab4d1d7fc"><h4><a class="anchor" href="#_1917048a-e151-c930-b4d1-f20ab4d1d7fc"></a><a class="header" href="#_1917048a-e151-c930-b4d1-f20ab4d1d7fc">8.9.4.2　6.9.4.2 II 类标签模块</a></h4>
+
+<p id="_4e893de3-2ee8-869b-67c4-fdd7f198f84f">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_bff87c7f-3c1d-da72-40d4-6728214bd0b4"><h3><a class="anchor" href="#_bff87c7f-3c1d-da72-40d4-6728214bd0b4"></a><a class="header" href="#_bff87c7f-3c1d-da72-40d4-6728214bd0b4">8.9.5　密钥导入</a></h3>
+
+<div id="_278fd564-8f6c-8fc5-0378-ffd858781800"><h4><a class="anchor" href="#_278fd564-8f6c-8fc5-0378-ffd858781800"></a><a class="header" href="#_278fd564-8f6c-8fc5-0378-ffd858781800">8.9.5.1　6.9.5.1 I 类标签模块</a></h4>
+
+<p id="_f3b0dea9-9b3b-29c7-2a46-7a2295946f7b">应符合 GM/T 0008—2012 中 7.5.1 的规定。</p>
+</div>
+
+<div id="_a5d76f7f-b574-aa5c-3653-5b1f14796b6f"><h4><a class="anchor" href="#_a5d76f7f-b574-aa5c-3653-5b1f14796b6f"></a><a class="header" href="#_a5d76f7f-b574-aa5c-3653-5b1f14796b6f">8.9.5.2　6.9.5.2 II 类标签模块</a></h4>
+
+<p id="_88150ba4-86e6-fb6d-8036-c335ff135925">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_53788597-c0d1-a008-611a-322aaa95a61b"><h3><a class="anchor" href="#_53788597-c0d1-a008-611a-322aaa95a61b"></a><a class="header" href="#_53788597-c0d1-a008-611a-322aaa95a61b">8.9.6　密钥清除</a></h3>
+
+<div id="_a8abf70f-9c65-5d2f-999e-81f97872c0d5"><h4><a class="anchor" href="#_a8abf70f-9c65-5d2f-999e-81f97872c0d5"></a><a class="header" href="#_a8abf70f-9c65-5d2f-999e-81f97872c0d5">8.9.6.1　6.9.6.1 I 类标签模块</a></h4>
+
+<p id="_b56d4a37-bf97-9899-97cf-3e1a5254e269">如果标签模块具备密钥清除功能，则应符合 GM/T 0008—2012 中 7.7.1 的规定。</p>
+</div>
+
+<div id="_d02cb648-7e04-e681-3fd6-e41b08e05559"><h4><a class="anchor" href="#_d02cb648-7e04-e681-3fd6-e41b08e05559"></a><a class="header" href="#_d02cb648-7e04-e681-3fd6-e41b08e05559">8.9.6.2　6.9.6.2 II 类标签模块</a></h4>
+
+<p id="_5234be8d-bab0-e73f-296c-585e0b7922a7">同 I 类标签模块。</p>
+</div>
+</div>
+</div><div id="_35315d40-7173-1341-8cbf-b14f643c2c99"><h2 id="_85f1fc14-c37e-ff32-2b5f-6db268b50463"><a class="anchor" href="#_35315d40-7173-1341-8cbf-b14f643c2c99"></a><a class="header" href="#_35315d40-7173-1341-8cbf-b14f643c2c99">8.10　开发环境保障</a></h2>
+
+<div id="_fb2948bf-049b-840a-cacc-738f3c139de5"><h3><a class="anchor" href="#_fb2948bf-049b-840a-cacc-738f3c139de5"></a><a class="header" href="#_fb2948bf-049b-840a-cacc-738f3c139de5">8.10.1　文档管理</a></h3>
+
+<div id="_d5b472f7-6b24-9ad2-50b2-07e4898804fd"><h4><a class="anchor" href="#_d5b472f7-6b24-9ad2-50b2-07e4898804fd"></a><a class="header" href="#_d5b472f7-6b24-9ad2-50b2-07e4898804fd">8.10.1.1　6.10.1.1 I 类标签模块</a></h4>
+
+<p id="_a965871c-5ecc-4d57-97b2-2d8dbda8ab30">I 类标签模块文档管理方式如下：</p>
+
+<p id="_6fc21451-0b4e-5752-e829-ee24fe3ad976">a)　标签模块的开发流程、配置管理、交付运行、算法功能开发和工具技术等各类文档齐全；</p>
+
+<p id="_b4b8ffff-f0d9-b1f7-ab33-d5d4492f7c57">b)　在生命周期的各个阶段须具有追踪记录文档；</p>
+
+<p id="_8f507572-25ba-777e-ad87-65d1f0d71aa0">c)　标签模块的开发流程的各个阶段需明确界定；</p>
+
+<p id="_e554a151-9adb-f24b-e922-08a7b1d1f630">d)　对标签模块产品开发过程中各阶段完成的任务及相应的输出须具有明确要求。</p>
+</div>
+
+<div id="_83ab8876-ac52-6277-05a4-c0419493c0f0"><h4><a class="anchor" href="#_83ab8876-ac52-6277-05a4-c0419493c0f0"></a><a class="header" href="#_83ab8876-ac52-6277-05a4-c0419493c0f0">8.10.1.2　6.10.1.2 II 类标签模块</a></h4>
+
+<p id="_6b4accf8-653b-d1e6-57cf-1f1cb1cf7f2d">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_58ed8e93-ce9a-b75a-7b58-34af25d62c79"><h3><a class="anchor" href="#_58ed8e93-ce9a-b75a-7b58-34af25d62c79"></a><a class="header" href="#_58ed8e93-ce9a-b75a-7b58-34af25d62c79">8.10.2　开发环境安全</a></h3>
+
+<div id="_447cfe23-ae6b-f6f6-9164-5e20971962f8"><h4><a class="anchor" href="#_447cfe23-ae6b-f6f6-9164-5e20971962f8"></a><a class="header" href="#_447cfe23-ae6b-f6f6-9164-5e20971962f8">8.10.2.1　6.10.2.1 I 类标签模块</a></h4>
+
+<p id="_944c2cdc-08e7-5ec6-589c-0af9f2099626">应符合 GM/T 0008—2012 中 13.3.1 的规定。</p>
+</div>
+
+<div id="_c2239434-8e6d-cd10-6119-ee6f0852442d"><h4><a class="anchor" href="#_c2239434-8e6d-cd10-6119-ee6f0852442d"></a><a class="header" href="#_c2239434-8e6d-cd10-6119-ee6f0852442d">8.10.2.2　6.10.2.2 II 类标签模块</a></h4>
+
+<p id="_105ffd54-7657-2b6e-92b0-82c3c066d087">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_21b03f19-20c1-859c-4af5-d0a1585c83fa"><h3><a class="anchor" href="#_21b03f19-20c1-859c-4af5-d0a1585c83fa"></a><a class="header" href="#_21b03f19-20c1-859c-4af5-d0a1585c83fa">8.10.3　隐蔽通道声明</a></h3>
+
+<div id="_668ab71f-e9f6-4769-3f01-6a64752e5d5e"><h4><a class="anchor" href="#_668ab71f-e9f6-4769-3f01-6a64752e5d5e"></a><a class="header" href="#_668ab71f-e9f6-4769-3f01-6a64752e5d5e">8.10.3.1　6.10.3.1 I 类标签模块</a></h4>
+
+<p id="_51f6a7ab-4940-a6c9-25ae-41b34f61bdd0">应提供标签模块中涉及密码的部分不存在隐蔽通道的声明文件。</p>
+</div>
+
+<div id="_d2d5836b-f1d6-0771-61ec-fed7004a1cad"><h4><a class="anchor" href="#_d2d5836b-f1d6-0771-61ec-fed7004a1cad"></a><a class="header" href="#_d2d5836b-f1d6-0771-61ec-fed7004a1cad">8.10.3.2　6.10.3.2 II 类标签模块</a></h4>
+
+<p id="_18d95295-6090-1003-851e-92bbaa61be37">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_12775383-9a42-d372-eb3d-3f149c7257e4"><h3><a class="anchor" href="#_12775383-9a42-d372-eb3d-3f149c7257e4"></a><a class="header" href="#_12775383-9a42-d372-eb3d-3f149c7257e4">8.10.4　人员</a></h3>
+
+<div id="_34bb05c9-67b9-67cd-edbe-255c1c26bed1"><h4><a class="anchor" href="#_34bb05c9-67b9-67cd-edbe-255c1c26bed1"></a><a class="header" href="#_34bb05c9-67b9-67cd-edbe-255c1c26bed1">8.10.4.1　6.10.4.1 I 类标签模块</a></h4>
+
+<p id="_6838c555-07eb-0419-130a-049af085e704">应符合 GM/T 0008—2012 中 13.4.1 的规定。</p>
+</div>
+
+<div id="_97a2f869-d8e6-5afc-b93f-565c8927b608"><h4><a class="anchor" href="#_97a2f869-d8e6-5afc-b93f-565c8927b608"></a><a class="header" href="#_97a2f869-d8e6-5afc-b93f-565c8927b608">8.10.4.2　6.10.4.2 II 类标签模块</a></h4>
+
+<p id="_70fc2be7-6a9b-4d8a-71e1-e36860466d0f">同 I 类标签模块。</p>
+</div>
+</div>
+
+<div id="_bb443f4a-f6a6-d027-8e35-1225becc24ee"><h3><a class="anchor" href="#_bb443f4a-f6a6-d027-8e35-1225becc24ee"></a><a class="header" href="#_bb443f4a-f6a6-d027-8e35-1225becc24ee">8.10.5　源文件</a></h3>
+
+<div id="_7e119f32-2670-8262-89e2-5a296b2c3a8c"><h4><a class="anchor" href="#_7e119f32-2670-8262-89e2-5a296b2c3a8c"></a><a class="header" href="#_7e119f32-2670-8262-89e2-5a296b2c3a8c">8.10.5.1　6.10.5.1 I 类标签模块</a></h4>
+
+<p id="_7cae0785-3faa-0c69-f3ab-ab4e4de90dc2">应符合 GM/T 0008—2012 中 13.6.1 的规定。</p>
+</div>
+
+<div id="_d9fbe2df-c912-f312-7c21-57a0c192871e"><h4><a class="anchor" href="#_d9fbe2df-c912-f312-7c21-57a0c192871e"></a><a class="header" href="#_d9fbe2df-c912-f312-7c21-57a0c192871e">8.10.5.2　6.10.5.2 II 类标签模块</a></h4>
+
+<p id="_0534704f-67f1-29fd-8e2a-cb7990eb2327">同 I 类标签模块。</p>
+</div>
+</div>
+</div></div><div id="_29f2b9ad-236b-bf20-e618-0c408252c8c8"><h1 id="_57db789e-78da-89e2-bb07-60bf8e344f15"><a class="anchor" href="#_29f2b9ad-236b-bf20-e618-0c408252c8c8"></a><a class="header" href="#_29f2b9ad-236b-bf20-e618-0c408252c8c8">9　附录A（规范性） 射频识别标签模块密码检测项</a></h1><p id="_d04ea3d5-94ec-7bac-3547-04ea7329490e">射频识别标签模块密码检测项见表 A.1。</p><table id="_a65b0ceb-8163-e05b-a571-42bbe3370039" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表6　表 A.1　射频识别标签模块密码检测项</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签模块分类</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签模块分类</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">标签模块分类</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">I 类</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">II 类</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">II 类</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块检测项</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">I 类</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">II-A 类</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">II-B 类</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">算法实现正确性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">算法实现正确性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">随机数测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">随机数测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᵃ</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᵇ</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码服务</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份鉴别测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">单向鉴别测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码服务</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份鉴别测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">双向鉴别测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码服务</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据传输机密性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据传输机密性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码服务</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据存储机密性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据存储机密性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码服务</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据传输完整性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据传输完整性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码服务</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据存储完整性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据存储完整性测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码性能测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">鉴别性能测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">鉴别性能测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码性能测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据交互性能测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据交互性能测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">敏感信息保护</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">口令保护测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">口令保护测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">敏感信息保护</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">敏感信息保护测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">敏感信息保护测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">抗抵赖</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">抗原发抵赖测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">抗原发抵赖测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√ᶜ</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">生命周期安全测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块灭活测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标签模块灭活测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">生命周期安全测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">防非法指令测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">防非法指令测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">生命周期安全测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">防初始使用权欺骗测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">防初始使用权欺骗测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">生命周期安全测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">防生命周期越界测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">防生命周期越界测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">审计</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">唯一标识测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">唯一标识测试</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">开发环境保障</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td></tr></tbody></table><p id="_66ee441e-5a7b-7b67-1192-d807e9714071">注：“√”表示不同类别的射频识别标签模块中应具备的密码检测项。</p><p id="_435a257c-2676-e0a0-27f0-5128fec83137">ᵃ　随机数检测 II-A 类检测 4 项。</p><p id="_9f2578b6-09bf-b977-8f16-90b172bef6ba">ᵇ　随机数检测 II-B 类检测 15 项。</p><p id="_550080a3-6537-f8f4-6419-6e5c504527c5">ᶜ　检测项可选。</p></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
