@@ -94,3 +94,14 @@ about-src = 文檔原始檔位於 sinocrypt/docs，歡迎透過 Pull Request 提
 
 about-community-h = 社群支持
 about-community-lead = SinoCrypt 是一個由社群支持的獨立專案，由志願者維護，致力於讓中國的商用密碼標準公開可讀、人人可用。
+std-filter-search = 搜尋標準
+std-filter-algo = 演算法
+std-filter-all-algo = 全部演算法
+std-filter-type = 類別
+std-filter-all-types = 全部類別
+std-filter-type-gm = GM/T — 行業標準
+std-filter-type-gb = GB/T — 國家標準
+std-filter-status = 狀態
+std-filter-all-status = 全部
+std-filter-reset = 重設
+std-filter-none = 沒有符合這些條件的標準。

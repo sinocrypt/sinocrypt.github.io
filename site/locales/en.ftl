@@ -94,3 +94,14 @@ about-src = The document sources live in sinocrypt/docs; corrections are welcome
 
 about-community-h = Community supported
 about-community-lead = SinoCrypt is an independent, community-supported project, maintained by volunteers who believe that Chinese commercial cryptography standards should be openly readable and accessible to everyone.
+std-filter-search = Search standards
+std-filter-algo = Algorithm
+std-filter-all-algo = All algorithms
+std-filter-type = Type
+std-filter-all-types = All types
+std-filter-type-gm = GM/T — industry standard
+std-filter-type-gb = GB/T — national standard
+std-filter-status = Status
+std-filter-all-status = All
+std-filter-reset = Reset
+std-filter-none = No standards match these filters.

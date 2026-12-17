@@ -25,9 +25,45 @@ const quickLinks = (id: string) => {
     <p class="mt-2 max-w-3xl text-sm rise rise-1" style="color: var(--text-2)" data-l10n-id="std-lead">Chinese commercial cryptography standards, published bilingually. Green marks the committee's official English text; yellow marks an unofficial translation. Superseded editions stay published for reference alongside their replacements.</p>
   </section>
 
+  <section class="max-w-6xl mx-auto px-6 pt-4 pb-2">
+    <div class="surface p-4 flex flex-wrap items-end gap-4 text-sm" role="search" aria-label="Filter standards">
+      <label class="flex flex-col gap-1">
+        <span class="t-caption" data-l10n-id="std-filter-search">Search standards</span>
+        <input id="std-search" type="search" autocomplete="off" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text); min-width: 12rem;" />
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="t-caption" data-l10n-id="std-filter-algo">Algorithm</span>
+        <select id="std-algo" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
+          <option value="" data-l10n-id="std-filter-all-algo">All algorithms</option>
+          {groups.map((g) => g.family === "related"
+            ? <option value="related" data-l10n-id="family-related">Application and management standards</option>
+            : <option value={g.family}>{g.family}</option>)}
+        </select>
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="t-caption" data-l10n-id="std-filter-type">Type</span>
+        <select id="std-type" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
+          <option value="" data-l10n-id="std-filter-all-types">All types</option>
+          <option value="GM/T" data-l10n-id="std-filter-type-gm">GM/T — industry standard</option>
+          <option value="GB/T" data-l10n-id="std-filter-type-gb">GB/T — national standard</option>
+        </select>
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="t-caption" data-l10n-id="std-filter-status">Status</span>
+        <select id="std-status" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
+          <option value="" data-l10n-id="std-filter-all-status">All</option>
+          <option value="current" data-l10n-id="status-current">Current</option>
+          <option value="superseded" data-l10n-id="status-superseded">Superseded</option>
+        </select>
+      </label>
+      <button id="std-reset" type="button" class="px-3 py-1.5 rounded-md border text-sm" style="border-color: var(--stroke-strong); color: var(--text-2);" data-l10n-id="std-filter-reset">Reset</button>
+      <p id="std-noresults" class="hidden w-full m-0 t-caption" data-l10n-id="std-filter-none">No standards match these filters.</p>
+    </div>
+  </section>
+
   {
     groups.map((group) => (
-      <section class="max-w-6xl mx-auto px-6 pt-8">
+      <section class="max-w-6xl mx-auto px-6 pt-8" data-group={group.family}>
         <h2 class="font-display t-subtitle mb-3 pb-2 border-b" style="border-color: var(--stroke-strong)" data-l10n-id={`family-${group.family}`}>
           {group.family}
         </h2>
@@ -46,7 +82,7 @@ const quickLinks = (id: string) => {
               {group.items.map((s) => {
                 const q = quickLinks(s.id);
                 return (
-                  <tr>
+                  <tr data-family={s.family} data-prefix={s.prefix} data-status={s.status} data-search={`${code(s)} ${s["title-zh"] ?? ""} ${s["title-en"] ?? ""}`.toLowerCase()}>
                     <td class="whitespace-nowrap">
                       <a href={`/standards/${s.id}/`} class="font-medium mono hover:text-[var(--accent)]">{code(s)}</a>
                     </td>
@@ -101,4 +137,50 @@ const quickLinks = (id: string) => {
   <section class="max-w-6xl mx-auto px-6 pt-8 pb-6">
     <p class="t-caption" data-l10n-id="std-status-note">Status reflects the Chinese government platforms at the time of the last catalog update.</p>
   </section>
+
+  <script is:inline>
+    (function () {
+      const search = document.getElementById("std-search");
+      const algo = document.getElementById("std-algo");
+      const type = document.getElementById("std-type");
+      const status = document.getElementById("std-status");
+      const reset = document.getElementById("std-reset");
+      const none = document.getElementById("std-noresults");
+      if (!search || !algo || !type || !status) return;
+      const rows = Array.from(document.querySelectorAll("tr[data-family]"));
+      const groups = Array.from(document.querySelectorAll("section[data-group]"));
+      function apply() {
+        const q = (search.value || "").trim().toLowerCase();
+        const f = algo.value;
+        const t = type.value;
+        const st = status.value;
+        let shown = 0;
+        for (const tr of rows) {
+          const ok =
+            (!f || tr.dataset.family === f) &&
+            (!t || tr.dataset.prefix === t) &&
+            (!st || tr.dataset.status === st) &&
+            (!q || (tr.dataset.search || "").includes(q));
+          tr.style.display = ok ? "" : "none";
+          if (ok) shown++;
+        }
+        for (const sec of groups) {
+          const any = Array.from(sec.querySelectorAll("tr[data-family]")).some(
+            (tr) => tr.style.display !== "none",
+          );
+          sec.style.display = any ? "" : "none";
+        }
+        if (none) none.classList.toggle("hidden", shown > 0);
+      }
+      for (const el of [search, algo, type, status]) el.addEventListener("input", apply);
+      if (reset)
+        reset.addEventListener("click", () => {
+          search.value = "";
+          algo.value = "";
+          type.value = "";
+          status.value = "";
+          apply();
+        });
+    })();
+  </script>
 </Base>
