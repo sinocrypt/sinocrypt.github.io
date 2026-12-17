@@ -1,0 +1,3085 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>信息安全技术 SM9标识密码算法第2部分：算法</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gbt-38635-2-2020/" title="Standard record page">GB/T 38635.2—2020</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+</div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GB" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国国家标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GB/T 38635.2—2020</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">信息安全技术 SM9标识密码算法第2部分：算法</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Information security technology — Identity-based cryptographic algorithms SM9 — Part 2: Algorithms</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    <img class="logo" src="data:image/gif;base64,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" alt="中华人民共和国国家质量监督检验检疫总局,中国国家标准化管理委员会" width="680" height="90" />
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_a92f3d93-0a54-29f1-0f44-2f4938888019">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_b03e057c-7a09-6257-506d-cf3bc5fefb44">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_f945be76-bf24-8bad-e7e9-a586f5a01611">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_033b30e2-218e-88e0-2739-1535dfe5d4ac">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_f0bb7b8b-a1e3-20af-4d1c-731fe4bb2e19">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_d974be5c-f77b-1a34-5988-9fa9c77e8caf">      
+  
+  7　符　号
+</a></li>
+<li class="h1"><a href="#_2a224e9a-c10e-f76b-e87b-23adef494355">      
+  
+  8　算法参数与辅助函数
+</a></li>
+<li class="h2"><a href="#_566ae6a8-d6f0-83b1-0419-9a4e63a36e3f">      
+  
+  8.1　概述
+</a></li>
+<li class="h2"><a href="#_e49f8842-8eed-aef7-55a0-fe1e156910c6">      
+  
+  8.2　系统参数组
+</a></li>
+<li class="h2"><a href="#_c896c329-0700-2404-8d54-2504f680798d">      
+  
+  8.3　辅助函数
+</a></li>
+<li class="h1"><a href="#_1927a893-9acb-cbed-319a-3845ae4824fa">      
+  
+  9　数字签名生成和验证算法及流程
+</a></li>
+<li class="h2"><a href="#_a3d9be09-4d85-2248-1ac1-6942225d0c29">      
+  
+  9.1　系统签名主密钥和用户签名密钥的产生
+</a></li>
+<li class="h2"><a href="#_7501556b-6203-8c22-446b-28cd05f6c78e">      
+  
+  9.2　数字签名生成算法
+</a></li>
+<li class="h2"><a href="#_d4891563-a888-82ed-633b-491c32eaf595">      
+  
+  9.3　数字签名生成算法流程
+</a></li>
+<li class="h2"><a href="#_63b8ef0b-f71b-0065-c66b-91ea89b6d531">      
+  
+  9.4　数字签名验证算法
+</a></li>
+<li class="h2"><a href="#_5691d21e-3dd5-a58e-ccb5-ea40b0210a2a">      
+  
+  9.5　数字签名验证算法流程
+</a></li>
+<li class="h1"><a href="#_651aa91a-c956-9664-a59d-fe50e27b2bff">      
+  
+  10　密钥交换协议及流程
+</a></li>
+<li class="h2"><a href="#_57808579-9fe0-d1d6-58f7-d1be552d41e4">      
+  
+  10.1　系统加密主密钥和用户加密密钥的产生
+</a></li>
+<li class="h2"><a href="#_fb7a3b48-87e3-0f9e-c9e3-957480cdfaa5">      
+  
+  10.2　密钥交换协议
+</a></li>
+<li class="h2"><a href="#_6edca8e5-7869-4dcf-5d5c-6c5069d9bec6">      
+  
+  10.3　密钥交换协议流程
+</a></li>
+<li class="h1"><a href="#_3fcd57ee-767e-964a-8bab-0a6bac7dbbe6">      
+  
+  11　密钥封装机制及流程
+</a></li>
+<li class="h2"><a href="#_f10122ce-3540-dcc8-f515-8ae319f8e5d5">      
+  
+  11.1　系统加密主密钥和用户加密密钥的产生
+</a></li>
+<li class="h2"><a href="#_f05d9df8-1549-d5ac-356c-172d1a6f272c">      
+  
+  11.2　密钥封装算法
+</a></li>
+<li class="h2"><a href="#_5804b9f8-74f4-5366-83ad-76a9764c8ca5">      
+  
+  11.3　密钥封装算法流程
+</a></li>
+<li class="h2"><a href="#_bfd2f303-3a8e-9833-693c-3d5fb903f13a">      
+  
+  11.4　解封装算法
+</a></li>
+<li class="h2"><a href="#_2e64a309-84e4-8650-8d7f-b9bc7c2c3953">      
+  
+  11.5　解封装算法流程
+</a></li>
+<li class="h1"><a href="#_f6f00e51-0285-187b-52c8-8c7609ba40c6">      
+  
+  12　加密算法及流程
+</a></li>
+<li class="h2"><a href="#_5c8f28e9-ed1b-e6f2-7044-7c01b22f98cb">      
+  
+  12.1　系统加密主密钥和用户加密密钥的产生
+</a></li>
+<li class="h2"><a href="#_b7860a6e-46ca-3ac1-29bf-c3c6b4b8eaa6">      
+  
+  12.2　加密算法
+</a></li>
+<li class="h2"><a href="#_74082dcd-a747-9559-124c-e676338b9980">      
+  
+  12.3　加密算法流程
+</a></li>
+<li class="h2"><a href="#_3ef5fdd9-2bc1-dac9-410c-4bd43748538a">      
+  
+  12.4　解密算法
+</a></li>
+<li class="h2"><a href="#_0b894583-264a-4540-2f11-552cc97c804d">      
+  
+  12.5　解密算法流程
+</a></li>
+<li class="h1"><a href="#_f722c599-7fc4-9902-8d46-62a2fdb10ed7">      
+  
+  13　附录A（资料性附录） 算法示例
+</a></li>
+<li class="h2"><a href="#_e9d1081e-ff75-814c-19e9-9322ca8699e5">      
+  
+  13.1　A.1 概述
+</a></li>
+<li class="h2"><a href="#_161d4fd2-ba6c-c439-9837-f5fd6e50d016">      
+  
+  13.2　A.2 数字签名与验证
+</a></li>
+<li class="h2"><a href="#_4184d2e3-2712-f65b-b73a-44e5812c4e1a">      
+  
+  13.3　A.3 密钥交换
+</a></li>
+<li class="h2"><a href="#_c0ae3a7f-1c62-361c-65b2-2a9ea746dc8f">      
+  
+  13.4　A.4 密钥封装
+</a></li>
+<li class="h2"><a href="#_cdb8ae43-2c82-c0f4-9cab-a782fb6237fd">      
+  
+  13.5　A.5 公钥加解密
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_a92f3d93-0a54-29f1-0f44-2f4938888019"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_a92f3d93-0a54-29f1-0f44-2f4938888019"></a><a class="header" href="#_a92f3d93-0a54-29f1-0f44-2f4938888019">1　范　围</a></h1><p id="_33e989fb-b0f0-0137-eb1c-9f584b644656">GB/T 38635 的本部分规定了 SM9 标识密码算法中数字签名算法、密钥交换协议、密钥封装机制和加密算法。</p><p id="_6c9930bb-b700-d650-27a6-85995218666b">本部分适用于 SM9 标识密码算法工程化的实现，指导 SM9 标识密码算法相关产品的研制和检测。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
+<p id="_08a34970-29ff-e763-4f63-cf33a49efa2e">下列文件对于本文件的应用是必不可少的。凡是注日期的引用文件，仅注日期的版本适用于本文件。凡是不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+
+<p id="_8f75a7e8-522e-ce1d-8584-a91a127989fb">GB/T 17964　信息安全技术　分组密码算法的工作模式</p>
+
+<p id="_74f41a2a-4a92-3f2c-e22c-bceb3fe8f044">GB/T 32905　信息安全技术　SM3 密码杂凑算法</p>
+
+<p id="_1622e307-7faf-1ff5-373e-3697a9c11c8d">GB/T 32907　信息安全技术　SM4 分组密码算法</p>
+
+<p id="_436a79f0-5abe-eb75-994e-8d2786899d9a">GB/T 32915　信息安全技术　二元序列随机性检测规范</p>
+
+<p id="_82f9bd0d-e5ce-2fed-98a1-8be4ba5edee7">GB/T 38635.1—2020　信息安全技术　SM9 标识密码算法　第 1 部分：总则</p>
+</div><div id="_b03e057c-7a09-6257-506d-cf3bc5fefb44"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_b03e057c-7a09-6257-506d-cf3bc5fefb44"></a><a class="header" href="#_b03e057c-7a09-6257-506d-cf3bc5fefb44">3　目　次</a></h1><p id="_bcfd5eb1-1af4-0908-4996-19dc76430bf3">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号 …… 2 5 算法参数与辅助函数 …… 3 5.1 概述 …… 3 5.2 系统参数组 …… 4 5.3 辅助函数 …… 4 6 数字签名生成和验证算法及流程 …… 6 6.1 系统签名主密钥和用户签名密钥的产生 …… 6 6.2 数字签名生成算法 …… 6 6.3 数字签名生成算法流程 …… 7 6.4 数字签名验证算法 …… 7 6.5 数字签名验证算法流程 …… 8 7 密钥交换协议及流程 …… 9 7.1 系统加密主密钥和用户加密密钥的产生 …… 9 7.2 密钥交换协议 …… 9 7.3 密钥交换协议流程 …… 10 8 密钥封装机制及流程 …… 11 8.1 系统加密主密钥和用户加密密钥的产生 …… 11 8.2 密钥封装算法 …… 11 8.3 密钥封装算法流程 …… 11 8.4 解封装算法 …… 12 8.5 解封装算法流程 …… 12 9 加密算法及流程 …… 13 9.1 系统加密主密钥和用户加密密钥的产生 …… 13 9.2 加密算法 …… 13 9.3 加密算法流程 …… 14 9.4 解密算法 …… 15 9.5 解密算法流程 …… 16 附录A（资料性附录） 算法示例 …… 17</p></div><div id="_f945be76-bf24-8bad-e7e9-a586f5a01611"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_f945be76-bf24-8bad-e7e9-a586f5a01611"></a><a class="header" href="#_f945be76-bf24-8bad-e7e9-a586f5a01611">4　前　言</a></h1><p id="_7ee78cc1-6f83-eed0-f022-ac71a43678b7">GB/T 38635《信息安全技术　SM9 标识密码算法》分为两个部分：</p><p id="_ad228d67-4be0-2923-31c4-9762a79c9965">——第 1 部分：总则；</p><p id="_4d6da901-84d6-2136-916c-3f1457b46709">——第 2 部分：算法。</p><p id="_1e79428f-fa72-ad1e-50d1-4efcbf6e3d74">本部分为 GB/T 38635 的第 2 部分。</p><p id="_93488992-65bf-4972-7f0e-1f0e58ba5f2d">本部分按照 GB/T 1.1—2009 给出的规则起草。</p><p id="_ffaa9550-d299-27de-d981-c0ecb2458ace">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别这些专利的责任。</p><p id="_1d82b9ec-9d72-202c-9211-3833a57c8ad9">本部分由全国信息安全标准化技术委员会（SAC/TC 260）提出并归口。</p><p id="_98e6d661-ee13-f7d6-3a91-2056215b10ac">本部分起草单位：国家信息安全工程技术研究中心、北京国脉信安科技有限公司、深圳奥联信息安全技术有限公司、中国科学院软件研究所、武汉大学、中科院信息工程研究所。</p><p id="_f7082218-ac12-df04-a35b-d57d83542e94">本部分主要起草人：陈晓、程朝辉、张振峰、叶顶峰、胡磊、陈建华、季庆光、袁文恭、刘平、马宁、袁峰、李增欣、王学进、杨恒亮、张青坡、马艳丽、蒲雨三、唐英、孙移盛、安萱、封维端、张立圆。</p></div><div id="_033b30e2-218e-88e0-2739-1535dfe5d4ac"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_033b30e2-218e-88e0-2739-1535dfe5d4ac"></a><a class="header" href="#_033b30e2-218e-88e0-2739-1535dfe5d4ac">5　引　言</a></h1><p id="_d26c8ae3-2f79-7b90-c71e-eac2f9bda5e5">A.Shamir 在 1984 年提出了标识密码（Identity-based cryptography）的概念，在标识密码系统中，用户的私钥由密钥生成中心（KGC）根据主密钥和用户标识计算得出，用户的公钥由用户标识唯一确定，由标识管理者保证标识的真实性。与基于证书的公钥密码系统相比，标识密码系统中的密钥管理环节可以得到适当简化。</p><p id="_d1dd8dad-054b-db0b-0065-936ab9fb6152">1999 年，K.Ohgishi、R.Sakai 和 M.Kasahara 在日本提出了用椭圆曲线对（pairing）构造基于标识的密钥共享方案；2001 年，D.Boneh 和 M.Franklin，以及 R.Sakai、K.Ohgishi 和 M.Kasahara 等人独立提出了用椭圆曲线对构造标识公钥加密算法。这些工作引发了标识密码的新发展，出现了一批用椭圆曲线对实现的标识密码算法，其中包括数字签名算法、密钥交换协议、密钥封装机制和公钥加密算法等。</p><p id="_28c21c34-cc26-1053-e856-52e765a6d7ec">椭圆曲线对具有双线性的性质，它在椭圆曲线的循环子群与扩域的乘法循环子群之间建立联系，构成了双线性 DH、双线性逆 DH、判定性双线性逆 DH、τ-双线性逆 DH 和 τ-Gap-双线性逆 DH 等难题，当椭圆曲线离散对数问题和扩域离散对数问题的求解难度相当时，可用椭圆曲线对构造出安全性和实现效率兼顾的标识密码。</p></div><div id="_f0bb7b8b-a1e3-20af-4d1c-731fe4bb2e19"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_f0bb7b8b-a1e3-20af-4d1c-731fe4bb2e19"></a><a class="header" href="#_f0bb7b8b-a1e3-20af-4d1c-731fe4bb2e19">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_2884e325-b64a-f536-bba0-bf6cb4b7b825">GB/T 38635.1—2020 界定的以及下列术语和定义适用于本文件。为了便于使用，以下重复列出了 GB/T 38635.1—2020 中的一些术语和定义。</p>
+
+<div id="term-加密主密钥-encryption-master-key"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-加密主密钥-encryption-master-key"></a><a class="header" href="#term-加密主密钥-encryption-master-key">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>加密主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>encryption master key</dfn></b></p>
+<p id="_9656384b-a15c-f207-7e77-9c62bfa6476d">处于标识密码密钥分层结构最顶层的密钥，内容为加密主私钥和加密主公钥，其中加密主公钥公开，加密主私钥由密钥生成中心（KGC）秘密保存。KGC 用加密主私钥和用户的标识生成用户的加密私钥。在标识密码中，加密主私钥一般由 KGC 通过随机数发生器产生，加密主公钥由加密主私钥结合系统参数产生。</p>
+
+
+<div id="term-标识-identity"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-标识-identity"></a><a class="header" href="#term-标识-identity">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>标识</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identity</dfn></b></p>
+<p id="_2bc43a6d-6954-321c-751e-ae9573aad351">由实体无法否认的信息组成，如实体的可识别名称、电子邮箱、身份证号、电话号码、街道地址等，可唯一确定一个实体的身份。</p>
+
+
+<div id="term-发起方-initiator"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-发起方-initiator"></a><a class="header" href="#term-发起方-initiator">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>发起方</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>initiator</dfn></b></p>
+<p id="_14a27432-30f4-8c6a-5807-fce740f6c150">在一个协议的操作过程中发送首轮交换信息的用户。</p>
+
+
+<div id="term-初始向量_值-initialization-vector_initialization-value_-IV"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-初始向量_值-initialization-vector_initialization-value_-IV"></a><a class="header" href="#term-初始向量_值-initialization-vector_initialization-value_-IV">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>初始向量/值/；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>/ initialization vector/initialization value; IV</dfn></b></p>
+<p id="_1a843aac-bfeb-b670-1be1-5b9f0d002d39">在密码变换中，为增加安全性或使密码设备同步而引入的用于数据变换的起始数据。</p>
+
+
+<div id="term-从-A-到-B-的密钥确认-key-confirmation-from-A-to-B"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-从-A-到-B-的密钥确认-key-confirmation-from-A-to-B"></a><a class="header" href="#term-从-A-到-B-的密钥确认-key-confirmation-from-A-to-B">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>从到的密钥确认</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>A B key confirmation from A to B</dfn></b></p>
+<p id="_e00d9289-6259-a788-8a4a-54d50377313b">使用户 B 确信用户 A 拥有特定秘密密钥的保证。</p>
+
+
+<div id="term-签名消息-signed-message"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-签名消息-signed-message"></a><a class="header" href="#term-签名消息-signed-message">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名消息</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signed message</dfn></b></p>
+<p id="_96cee813-27c0-7a3a-d8a9-54553dacf014">由消息以及该消息的数字签名部分所组成的一组数据元素。</p>
+
+
+<div id="term-签名密钥-signature-key"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-签名密钥-signature-key"></a><a class="header" href="#term-签名密钥-signature-key">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signature key</dfn></b></p>
+<p id="_1e714648-adc8-2afc-ebdf-7b3487c17253">在数字签名生成过程中由签名者专用的秘密数据元素，即签名者的私钥。</p>
+
+
+<div id="term-签名主密钥-signature-master-key"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-签名主密钥-signature-master-key"></a><a class="header" href="#term-签名主密钥-signature-master-key">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signature master key</dfn></b></p>
+<p id="_994313f1-6c25-fd65-cdb4-aa94fe4f91c1">系统的签名根密钥，内容为签名主私钥和签名主公钥，其中签名主公钥公开，签名主私钥由 KGC 秘密保存。KGC 用签名主私钥和用户的标识生成用户的签名私钥。在标识密码中，签名主私钥一般由 KGC 通过随机数发生器产生，签名主公钥由签名主私钥结合系统参数产生。</p>
+
+
+<div id="term-密钥交换-key-exchange"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-密钥交换-key-exchange"></a><a class="header" href="#term-密钥交换-key-exchange">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥交换</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key exchange</dfn></b></p>
+<p id="_492991a4-ef43-f672-40a7-388efd48159a">在通信实体之间安全地交换密钥的方案，可以使通信双方在非安全通信线路上为信息传送安全地交换密钥。</p>
+
+
+<div id="term-密钥协商-key-agreement"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-密钥协商-key-agreement"></a><a class="header" href="#term-密钥协商-key-agreement">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥协商</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key agreement</dfn></b></p>
+<p id="_2304f506-63e3-e32e-820b-337433652d39">多个用户之间建立一个共享秘密密钥的过程，其中的任何一个用户都不能预先确定该密钥的值。</p>
+
+
+<div id="term-密钥派生函数-key-derivation-function"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-密钥派生函数-key-derivation-function"></a><a class="header" href="#term-密钥派生函数-key-derivation-function">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥派生函数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key derivation function</dfn></b></p>
+<p id="_2a620e46-989f-c3f2-fa0d-91bb929f148d">通过作用于共享秘密和双方都知道的其他参数，产生一个或多个共享秘密密钥的函数。</p>
+
+
+<div id="term-响应方-responder"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-响应方-responder"></a><a class="header" href="#term-响应方-responder">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>响应方</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>responder</dfn></b></p>
+<p id="_f87d8af0-cce0-ecda-f219-b6c968742a69">在一个协议的操作过程中不是发送首轮交换信息的用户。</p>
+
+
+<div id="term-秘密密钥-secret-key"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-秘密密钥-secret-key"></a><a class="header" href="#term-秘密密钥-secret-key">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>秘密密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>secret key</dfn></b></p>
+<p id="_6cfe5f80-c963-22f7-69f8-031436dac447">在密码体制中收发双方共同拥有的而第三方不知道的一种密钥。</p>
+
+
+<div id="term-消息认证码-message-authentication-code_-MAC"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-消息认证码-message-authentication-code_-MAC"></a><a class="header" href="#term-消息认证码-message-authentication-code_-MAC">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>消息认证码；</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>message authentication code; MAC</dfn></b></p>
+<p id="_655c4545-8f02-5e4e-0e42-ba1295497830">一种认证算法作用于特定的密钥和消息比特串所得出的一段码字，用来鉴别数据的来源和检验数据的完整性。用于求取消息认证码的函数称作消息认证码函数。</p>
+
+</div><div id="_d974be5c-f77b-1a34-5988-9fa9c77e8caf"><h1 id="_6c8e39c5-5187-e03d-e3ab-056ce09a9ed1"><a class="anchor" href="#_d974be5c-f77b-1a34-5988-9fa9c77e8caf"></a><a class="header" href="#_d974be5c-f77b-1a34-5988-9fa9c77e8caf">7　符　号</a></h1><p id="_349e6e0c-d30f-2771-ae12-d32f0251726b">下列符号适用于本文件。</p><p id="_195c7159-540a-4ef3-56f9-3a0c4fbfc69a">A，B：使用标识密码系统的两个用户。</p><p id="_12f4a0bc-7c82-9802-4a98-ece8cb441cd5">cf：椭圆曲线阶相对于 N 的余因子。</p><p id="_e0d2f792-a2b7-4690-4590-3f5a9a3e2610">cid：用一个字节表示的曲线的识别符，其中 0×10 表示 F_p（素数 p&#x3e;2^191）上常曲线（即非超奇异曲线），0×11 表示 F_p 上超奇异曲线，0×12 表示 F_p 上常曲线及其扭曲线。</p><p id="_33eb02df-a709-230f-4b8f-3cbc5b35ab25">ds_A：用户 A 的签名私钥。</p><p id="_d00041a6-8b24-c2bf-ed9f-8236ae3026ac">e：从 G₁×G₂ 到 G_T 的双线性对。</p><p id="_9551408a-690b-f265-ceda-794e93bd4fa2">eid：用一个字节表示的双线性对 e 的识别符，其中 0x01 表示 Tate 对，0x02 表示 Weil 对，0x03 表示 Ate 对，0x04 表示 R-Ate 对。</p><p id="_fec63baf-99df-dc29-333f-c57cdfc92fe1">G_T：阶为素数 N 的乘法循环群。</p><p id="_6dc67763-dd02-71a2-039e-128437daf845">G₁：阶为素数 N 的加法循环群。</p><p id="_be961036-b9fa-8792-e2fd-74a87139fb8f">G₂：阶为素数 N 的加法循环群。</p><p id="_bffecb9a-324d-6a3f-7855-62fe82c2bf6b">g^u：乘法群 G_T 中元素 g 的 u 次幂，即 g^u = g·g·…·g（u 个），u 是正整数。</p><p id="_682ee970-abcf-ee27-9f53-c578cd246174">H_v( )：密码杂凑函数。</p><p id="_9b3fbdd3-453c-77b8-66b7-fb7ec0dafb7a">H₁( )，H₂( )：由密码杂凑函数派生的密码函数。</p><p id="_6d73c80b-f2b7-5901-dbdc-67aa97d7bcf6">hid：用一个字节表示的签名私钥生成函数识别符，由 KGC 选择并公开。</p><p id="_c55bb31e-09f3-d36f-290a-3b82c9548c50">(h, S)：发送的签名。</p><p id="_51165540-a0c1-3181-695f-47cdc71efc3e">(h′, S′)：收到的签名。</p><p id="_145da8d3-f98b-9e34-c1e7-919e66b8b460">ID_A：用户 A 的标识，可以唯一确定用户 A 的公钥。</p><p id="_1f42ff4f-b4c9-29d4-21e1-c3504f351f6d">ks：签名主私钥。</p><p id="_fab5646c-8e55-f5ff-94ff-cf7a0cd51404">M：待签名消息。</p><p id="_39e92588-bc2c-f734-0554-0e5f0e9f5a72">M′：待验证消息。</p><p id="_07049a02-1fbe-0bcc-804a-4bb3450500ef">mod n：模 n 运算。</p><p id="_a600846f-ee62-9c95-43ca-e72625ea1597">示例 1：23 mod 7=2。</p><p id="_8db29b23-8299-5ee1-81cd-5b6cebecd3d6">N：循环群 G₁、G₂ 和 G_T 的阶，为大于 2^191 的素数。</p><p id="_62f02cf4-ad16-e842-428c-2523463c545b">P_pub-s：签名主公钥。</p><p id="_5eb0c0c0-4d59-7948-88ea-6debb2d58569">P₁：群 G₁ 的生成元。</p><p id="_17010d40-d5a5-2f4e-f0bd-c39a0ed13341">P₂：群 G₂ 的生成元。</p><p id="_b32e6039-bf38-15a8-0409-a3007b73decc">⟨P⟩：由元素 P 生成的循环群。</p><p id="_c5f01996-686c-d3cc-bef5-c378fd6fa9cd">[u]P：加法群 G₁、G₂ 中元素 P 的 u 倍。</p><p id="_66d7f205-509c-383b-9450-1821b840eb88">⌈x⌉：顶函数，不小于 x 的最小整数。</p><p id="_1faa459e-d295-7d1e-90d2-3e8194d0742c">示例 2：⌈7⌉=7，⌈8.3⌉=9。</p><p id="_493a5311-0a23-031a-b139-141c84839f28">⌊x⌋：底函数，不大于 x 的最大整数。</p><p id="_32a6c59b-e7af-4857-791a-d1fde4d05dcc">示例 3：⌊7⌋=7，⌊8.3⌋=8。</p><p id="_cb5e274c-95f2-4a59-f48d-5f68e1a0c2be">x‖y：x 与 y 的拼接，x 和 y 是比特串或字节串。</p><p id="_e05dbe82-eabc-1525-0f06-86a9822f6ae0">[x, y]：不小于 x 且不大于 y 的整数的集合。</p><p id="_4ebfab7d-16f7-4690-3dbb-0da308d89301">β：扭曲线参数。</p></div><div id="_2a224e9a-c10e-f76b-e87b-23adef494355"><h1 id="_6472a1a3-6e06-b779-d57d-fa77926fcdb9"><a class="anchor" href="#_2a224e9a-c10e-f76b-e87b-23adef494355"></a><a class="header" href="#_2a224e9a-c10e-f76b-e87b-23adef494355">8　算法参数与辅助函数</a></h1><div id="_566ae6a8-d6f0-83b1-0419-9a4e63a36e3f"><h2 id="_cd958c48-3fb8-71de-e4d1-c78ecafefa4d"><a class="anchor" href="#_566ae6a8-d6f0-83b1-0419-9a4e63a36e3f"></a><a class="header" href="#_566ae6a8-d6f0-83b1-0419-9a4e63a36e3f">8.1　概述</a></h2>
+
+<p id="_0cd654fe-da62-537e-e2e9-dabd8bdf071b">第 6 章规定了一个用椭圆曲线对实现的基于标识的数字签名算法。该算法的签名者持有一个标识和一个相应的签名私钥，该签名私钥由密钥生成中心通过签名主私钥和签名者的标识结合产生。签名者用自身签名私钥对数据产生数字签名，验证者用签名者的标识验证签名的可靠性。</p>
+
+<p id="_43edd332-b2d6-7e48-5861-1589dcf0853b">在签名的生成和验证过程之前，应用密码杂凑函数对待签消息 M 和待验证消息 M′ 进行杂凑计算。</p>
+
+<p id="_1e235d00-87b6-781e-9988-f83cc4bc4d75">第 7 章规定了一个用椭圆曲线对实现的基于标识的密钥交换协议。参与密钥交换的发起方用户 A 和响应方用户 B 各自持有一个标识和一个相应的加密私钥，加密私钥均由密钥生成中心通过加密主私钥和用户的标识结合产生。用户 A 和 B 通过交互的信息传递，用标识和各自的加密私钥来商定一个只有他们知道的秘密密钥，用户双方可以通过可选项实现密钥确认。这个共享的秘密密钥通常用在某个对称密码算法中。该密钥交换协议能够用于密钥管理和协商。</p>
+
+<p id="_f7bdd84f-89f9-f10c-f4ca-b7df50265f37">在现代密码系统中，密钥是控制密码变换的重要参数，而且密码的安全性极大地依赖于对密钥的安全保护。密钥封装机制使得封装者可以产生和加密一个秘密密钥给目标用户，而唯有目标用户可以解封装该秘密密钥，并把它作为进一步的会话密钥。</p>
+
+<p id="_fe6df1d1-209e-d176-6e89-4c4ec700d8f8">第 8 章规定了一个用椭圆曲线对实现的基于标识的密钥封装机制。解封装用户持有一个标识和一个相应的加密私钥，该加密私钥由密钥生成中心通过加密主私钥和解封装用户的标识结合产生。封装者利用解封装用户的标识产生并加密一个秘密密钥给对方，解封装用户则用相应的加密私钥解封装该秘密密钥。</p>
+
+<p id="_cd78ee29-549a-1b92-8db3-595589bc2958">第 9 章规定了一个用椭圆曲线对实现的基于标识的公钥加密算法。该公钥加密算法是上述密钥封装机制和消息封装机制的结合，消息封装机制包括基于密钥派生函数的序列密码以及结合密钥派生函数的分组密码算法两种类型，该算法可提供消息的机密性。在基于标识的加密算法中，解密用户持有一个标识和一个相应的加密私钥，该加密私钥由密钥生成中心通过加密主私钥和解密用户的标识结合产生。加密用户用解密用户的标识加密数据，解密用户用自身加密私钥解密数据。</p>
+
+<p id="_fa616f65-8cc6-1552-c51e-b3130710a9f7">附录 A 给出了数字签名算法、密钥交换协议、密钥封装机制和公钥加密算法示例。</p>
+</div><div id="_e49f8842-8eed-aef7-55a0-fe1e156910c6"><h2 id="_1b3e31bf-f658-ddd1-3cb8-ba5e94aaa8df"><a class="anchor" href="#_e49f8842-8eed-aef7-55a0-fe1e156910c6"></a><a class="header" href="#_e49f8842-8eed-aef7-55a0-fe1e156910c6">8.2　系统参数组</a></h2>
+
+<p id="_5963a9d4-7413-7dc7-7bad-109f3cb9c0f7">系统参数组包括曲线识别符 cid；N 椭圆曲线基域 F_q 的参数；椭圆曲线方程参数 a 和 b；扭曲线参数 β（若 cid 的低 4 位为 2）；曲线阶的素因子 N 和相对于 N 的余因子 cf；曲线 E(F_q) 相对于 N 的嵌入次数 k；E(F_{q^{d1}})（d1 整除 k）的 N 阶循环子群 G1 的生成元 P1；E(F_{q^{d2}})（d2 整除 k）的 N 阶循环子群 G2 的生成元 P2；双线性对 e 的识别符 eid；（选项）G2 到 G1 的同态映射 ψ。</p>
+
+<p id="_e624cf51-0bb7-8a09-e90a-8d153be8c078">双线性对 e 的值域为 N 阶乘法循环群 G_T。</p>
+
+<p id="_33273b2e-30ea-0312-e167-ca9fc97d6205">系统参数的详细描述见 GB/T 38635.1—2020 中的附录 A。</p>
+</div><div id="_c896c329-0700-2404-8d54-2504f680798d"><h2 id="_f39342f5-6f34-0f0e-8865-b3b329fa04cf"><a class="anchor" href="#_c896c329-0700-2404-8d54-2504f680798d"></a><a class="header" href="#_c896c329-0700-2404-8d54-2504f680798d">8.3　辅助函数</a></h2>
+
+<div id="_93e9ab2c-949d-543f-c3d6-f8db09eec953"><h3><a class="anchor" href="#_93e9ab2c-949d-543f-c3d6-f8db09eec953"></a><a class="header" href="#_93e9ab2c-949d-543f-c3d6-f8db09eec953">8.3.1　概述</a></h3>
+
+<p id="_06b05c0c-9030-2011-68b0-1e6f235d8b2e">本部分规定基于标识的密码算法计算中涉及辅助函数。</p>
+</div>
+
+<div id="_faf2cd5c-10a1-d9b1-9172-45151e18c3a9"><h3><a class="anchor" href="#_faf2cd5c-10a1-d9b1-9172-45151e18c3a9"></a><a class="header" href="#_faf2cd5c-10a1-d9b1-9172-45151e18c3a9">8.3.2　密码杂凑函数</a></h3>
+
+<div id="_9915117d-aae4-7976-f83b-64944115e9c8"><h4><a class="anchor" href="#_9915117d-aae4-7976-f83b-64944115e9c8"></a><a class="header" href="#_9915117d-aae4-7976-f83b-64944115e9c8">8.3.2.1　5.3.2.1 密码杂凑函数 H_v( )</a></h4>
+
+<p id="_6cd02a22-9efe-af6c-6c93-f25c9863d127">密码杂凑函数 H_v( ) 的输出是长度恰为 v 比特的杂凑值。本部分规定使用国家密码管理部门批准的密码杂凑函数，见 GB/T 32905。</p>
+</div>
+
+<div id="_9e29f5a2-c43c-6c15-ed74-dc83fbc2d453"><h4><a class="anchor" href="#_9e29f5a2-c43c-6c15-ed74-dc83fbc2d453"></a><a class="header" href="#_9e29f5a2-c43c-6c15-ed74-dc83fbc2d453">8.3.2.2　5.3.2.2 密码函数 H₁( )</a></h4>
+
+<p id="_1b047c0e-f982-d9c4-2575-5ef8699286e4">密码函数 H₁(Z, n) 的输入为比特串 Z 和整数 n，输出为一个整数 h₁∈[1, n-1]。H₁(Z, n) 需要调用密码杂凑函数 H_v( )；关于密码杂凑函数 H_v( )，应符合 5.3.2.1 的规定。</p>
+
+<p id="_f7bd82d7-d7d6-a5d0-b8f0-79fdc1b623ef">密码函数 H₁(Z, n)：</p>
+
+<p id="_caa160ad-a10a-ca9f-d2fe-ac8ad023b3d5">输入：比特串 Z，整数 n；</p>
+
+<p id="_b8581be5-bffd-652c-dce0-844788bc403d">输出：整数 h₁∈[1, n-1]。</p>
+
+<p id="_94c1cec4-8ee2-abb8-a3e1-2689c32aacd1">计算步骤为：</p>
+
+<p id="_33b1f892-088d-0dd5-71e5-b4771c56dd99">a) 初始化一个 32 比特构成的计数器 ct=0x00000001。</p>
+
+<p id="_b5794575-caf7-c8ee-96c0-74f6924ac770">b) 计算 hlen=8×⌈(5×(log₂ n))/32⌉。</p>
+
+<p id="_8115feaa-e469-2f1e-87ca-45692771e684">c) 对 i 从 1~⌈hlen/v⌉ 执行：</p>
+
+<figure id="_cec0637a-4898-a5d7-240c-91d8353d6887" class="figure"><pre id="_e29b5153-163f-8c9a-a177-40fff5ddb7e2">1) 计算 Ha_i = H_v(0x01 || Z || ct)；</pre><figcaption>图1</figcaption></figure>
+
+<figure id="_f6b02281-3c47-10ee-608f-2139389d0c33" class="figure"><pre id="_5a172c2e-38ba-efc4-8514-f4527b6c7c0a">2) ct++。</pre><figcaption>图2</figcaption></figure>
+
+<p id="_65280034-8d7a-eb84-c95e-f05e36c75001">d) 若 hlen/v 是整数，令 Ha![⌈hlen/v⌉] = Ha[⌈hlen/v⌉]，</p>
+
+<figure id="_2dd88edc-f65f-4e05-cb20-1eff71d7c615" class="figure"><pre id="_dd715a90-4546-08c1-c51b-c868e00abff5">否则令 Ha![⌈hlen/v⌉] 为 Ha[⌈hlen/v⌉] 最左边的 (hlen - (v × ⌊hlen/v⌋)) 比特。</pre><figcaption>图3</figcaption></figure>
+
+<p id="_0706b7fe-362b-4e4e-f5d6-2ab67a640ab7">e) 令 Ha = Ha₁ || Ha₂ || … || Ha[⌈hlen/v⌉-1] || Ha![⌈hlen/v⌉]，按照 GB/T 38635.1—2020 中 7.2.4 和 7.2.3 给出的细节将 Ha 的数据类型转换为整数。</p>
+
+<p id="_115ffd2d-f959-653d-b405-aa9236f80625">f) 计算 h₁ = (Ha mod (n-1)) + 1。</p>
+</div>
+
+<div id="_ce363752-e609-5460-9fec-2913c0a65215"><h4><a class="anchor" href="#_ce363752-e609-5460-9fec-2913c0a65215"></a><a class="header" href="#_ce363752-e609-5460-9fec-2913c0a65215">8.3.2.3　5.3.2.3 密码函数 H₂( )</a></h4>
+
+<p id="_57ea5fa9-6de9-80bd-6e6c-37a670229f7e">密码函数 H₂(Z, n) 的输入为比特串 Z 和整数 n，输出为一个整数 h₂∈[1, n-1]。H₂(Z, n) 需要调用密码杂凑函数 H_v( )。关于密码杂凑函数 H_v( )，应符合 5.3.2.1 的规定。</p>
+
+<p id="_0292f9c9-0809-40e5-ea72-00dbed51d232">密码函数 H₂(Z, n)：</p>
+
+<p id="_829461dc-ba22-d178-2768-e1d54b39d5be">输入：比特串 Z，整数 n。</p>
+
+<p id="_8ff23b5b-de13-478d-db5b-a66209254dea">输出：整数 h₂∈[1, n-1]。</p>
+
+<p id="_a358d080-e762-8877-4c04-32cdb89a7607">计算步骤为：</p>
+
+<p id="_0f45bf19-0615-aa2b-e92c-ec21b15e6069">a) 初始化一个 32 比特构成的计数器 ct=0x00000001。</p>
+
+<p id="_b5a1789f-d2af-0bb1-b780-2451424e2f86">b) 计算 hlen=8×⌈(5×(log₂ n))/32⌉。</p>
+
+<p id="_e4e6b6b7-5105-909c-bc0e-f6050021ba14">c) 对 i 从 1~⌈hlen/v⌉ 执行：</p>
+
+<figure id="_9ab52f10-4499-beeb-a6ae-527f0dd1eb55" class="figure"><pre id="_b176817e-4547-df99-3e0c-64231b53f2b9">1) 计算 Ha_i = H_v(0x02 || Z || ct)；</pre><figcaption>图4</figcaption></figure>
+
+<figure id="_ecb2057b-d12b-870d-50f6-bbad24b8f2e1" class="figure"><pre id="_002bdbfd-d52c-db42-360f-cac3c10821b7">2) ct++。</pre><figcaption>图5</figcaption></figure>
+
+<p id="_847fec9a-53fd-0dd8-2c18-6c4669523450">d) 若 hlen/v 是整数，令 Ha![⌈hlen/v⌉] = Ha[⌈hlen/v⌉]，</p>
+
+<figure id="_d1775da8-3421-cdbd-3b3c-c7c8bca93215" class="figure"><pre id="_e5eb6cb1-8da3-abbc-17ba-c5a85c0202bc">否则令 Ha![⌈hlen/v⌉] 为 Ha[⌈hlen/v⌉] 最左边的 (hlen - (v × ⌊hlen/v⌋)) 比特。</pre><figcaption>图6</figcaption></figure>
+
+<p id="_bc6c13d3-84ae-6fcc-b28b-9fa328bedfec">e) 令 Ha = Ha₁ || Ha₂ || … || Ha[⌈hlen/v⌉-1] || Ha![⌈hlen/v⌉]，按照 GB/T 38635.1—2020 中 7.2.4 和 7.2.3 给出的细节将 Ha 的数据类型转换为整数。</p>
+
+<p id="_926dee41-ec5f-2471-2439-7b3280c688a8">f) 计算 h₂ = (Ha mod (n-1)) + 1。</p>
+</div>
+</div>
+
+<div id="_8d6bbd1e-1d63-8d8c-227d-15b5980ad9c1"><h3><a class="anchor" href="#_8d6bbd1e-1d63-8d8c-227d-15b5980ad9c1"></a><a class="header" href="#_8d6bbd1e-1d63-8d8c-227d-15b5980ad9c1">8.3.3　随机数发生器</a></h3>
+
+<p id="_ce851bb4-c939-1da7-45e5-575a6fd8829d">应使用符合 GB/T 32915 的随机数发生器。</p>
+</div>
+
+<div id="_a1b8732c-3056-eeb6-e244-f9e0115a8929"><h3><a class="anchor" href="#_a1b8732c-3056-eeb6-e244-f9e0115a8929"></a><a class="header" href="#_a1b8732c-3056-eeb6-e244-f9e0115a8929">8.3.4　分组密码算法</a></h3>
+
+<p id="_7890b56e-d208-5db1-7a63-df0cb2fe8888">分组密码算法包括加密算法 Enc(K₁, m) 和解密算法 Dec(K₁, c)。Enc(K₁, m) 表示用密钥 K₁ 对明文 m 进行加密，其输出为密文比特串 c；Dec(K₁, c) 表示用密钥 K₁ 对密文 c 进行解密，其输出为明文比特串 m 或“错误”。密钥 K₁ 的比特长度记为 K₁_len。</p>
+
+<p id="_c9cea195-eb63-d31e-f3e5-2b06d5f6beca">应使用符合国家密码管理部门批准的分组密码算法。</p>
+</div>
+
+<div id="_f27ce45f-020c-d7cc-7e26-6587a18767c4"><h3><a class="anchor" href="#_f27ce45f-020c-d7cc-7e26-6587a18767c4"></a><a class="header" href="#_f27ce45f-020c-d7cc-7e26-6587a18767c4">8.3.5　消息认证码函数</a></h3>
+
+<p id="_ac590b3c-fb3a-bbdc-ceda-6146fb41fe40">消息认证码函数 MAC(K₂, Z) 的作用是防止消息数据 Z 被非法篡改，它在密钥 K₂ 的控制下，产生消息数据比特串 Z 的认证码，密钥 K₂ 的比特长度记为 K₂_len。在本部分的基于标识的加密算法中，消息认证码函数使用密钥派生函数生成的密钥对密文比特串求取消息认证码，从而使解密者可以鉴别消息的来源和检验数据的完整性。</p>
+
+<p id="_58f249fe-642b-85dd-7026-4ae8879b1715">消息认证码函数需要调用密码杂凑函数。</p>
+
+<p id="_c9cdc6cf-6f11-74aa-aa67-1789f8d3da3d">设密码杂凑函数为 H_v( )，其输出是长度恰为 v 比特的杂凑值。</p>
+
+<p id="_b5776a75-e61d-818f-755b-b77a695b3381">消息认证码函数 MAC(K₂, Z)，其中：</p>
+
+<p id="_3a243e09-3df2-241d-1875-c73d084dbe9f">输入：比特串 K₂（比特长度为 K₂_len 的密钥），比特串 Z（待求取消息认证码的消息）。</p>
+
+<p id="_1c4ea4d9-6e8b-6b82-4249-dc3c9780c91b">输出：长度为 v 的消息认证码数据比特串 K。K = H_v(Z || K₂)。</p>
+</div>
+
+<div id="_c23f7783-994f-82dc-ae86-11799a83fae7"><h3><a class="anchor" href="#_c23f7783-994f-82dc-ae86-11799a83fae7"></a><a class="header" href="#_c23f7783-994f-82dc-ae86-11799a83fae7">8.3.6　密钥派生函数</a></h3>
+
+<p id="_e4b67afb-43be-f2a6-1330-9b84bbd5cc38">密钥派生函数的作用是从一个共享的秘密比特串中派生出密钥数据。在密钥协商过程中，密钥派生函数作用在密钥交换所获共享的秘密比特串上，从中产生所需的会话密钥或进一步加密所需的密钥数据。</p>
+
+<p id="_bbd4fb75-ac8d-848c-875c-ea2f9803ac6c">密钥派生函数需要调用密码杂凑函数。</p>
+
+<p id="_ded3b6fe-1803-460d-cbc4-cf3bcbf9b1dd">设密码杂凑函数为 H_v( )，其输出是长度恰为 v 比特的杂凑值。</p>
+
+<p id="_08ff291d-cc49-12fd-f94d-b1e4e4ee02c5">密钥派生函数 KDF(Z, klen)，其中：</p>
+
+<p id="_a72b27da-9394-0659-82a1-5c3a3f117509">输入：比特串 Z（双方共享的数据），整数 klen [表示要获得的密钥数据的比特长度，要求该值小于 (2^32-1)v]。</p>
+
+<p id="_9cb1d48a-7a2a-333a-5bce-be260f9aff2a">输出：长度为 klen 的密钥数据比特串 K。</p>
+
+<p id="_50181c9c-fc01-4857-c888-620c9e948ade">计算步骤为：</p>
+
+<p id="_b0c3987c-8bf4-03c8-45cb-003d2db7bdca">a) 初始化一个 32 比特构成的计数器 ct=0x00000001。</p>
+
+<p id="_88101415-df95-bda2-17bd-e7ae784a7a92">b) 对 i 从 1~⌈klen/v⌉ 执行：</p>
+
+<figure id="_eb5e5b30-784e-824e-5aea-14e4eea07e19" class="figure"><pre id="_3d45ca2e-eeab-866a-6918-2f5e5a67ea55">1) 计算 Ha_i = H_v(Z || ct)；</pre><figcaption>图7</figcaption></figure>
+
+<figure id="_c98a0069-e5eb-3f8c-5192-21ceef3e45bb" class="figure"><pre id="_bc36c316-3ac1-282e-d4ba-adf8c760f713">2) ct++。</pre><figcaption>图8</figcaption></figure>
+
+<p id="_fcca3780-2fcb-a852-a5e4-7bbf6d04c14e">c) 若 klen/v 是整数，令 Ha![⌈klen/v⌉] = Ha[⌈klen/v⌉]；</p>
+
+<figure id="_c9b4afe9-920a-51a0-b1ef-2c69ce1a262b" class="figure"><pre id="_51ab4e9f-79d1-8765-87b7-f5ce817dd789">否则令 Ha![⌈klen/v⌉] 为 Ha[⌈klen/v⌉] 最左边的 (klen - (v × ⌊klen/v⌋)) 比特。</pre><figcaption>图9</figcaption></figure>
+
+<p id="_a5048f34-f6d2-0cb8-2a4e-bcf2ca4820b7">d) 令 K = Ha₁ || Ha₂ || … || Ha[⌈klen/v⌉-1] || Ha![⌈klen/v⌉]。</p>
+</div>
+</div></div><div id="_1927a893-9acb-cbed-319a-3845ae4824fa"><h1 id="_ed6fa13e-7b46-fd8b-7fb7-df7cb8e09612"><a class="anchor" href="#_1927a893-9acb-cbed-319a-3845ae4824fa"></a><a class="header" href="#_1927a893-9acb-cbed-319a-3845ae4824fa">9　数字签名生成和验证算法及流程</a></h1><div id="_a3d9be09-4d85-2248-1ac1-6942225d0c29"><h2 id="_034885bd-dcec-830b-0bbd-b6e3a75810ba"><a class="anchor" href="#_a3d9be09-4d85-2248-1ac1-6942225d0c29"></a><a class="header" href="#_a3d9be09-4d85-2248-1ac1-6942225d0c29">9.1　系统签名主密钥和用户签名密钥的产生</a></h2>
+
+<p id="_504009ea-54b9-b8c6-0624-98a672679f3f">KGC 产生随机数 ks∈[1, N-1] 作为签名主私钥，计算 G₂ 中的元素 P_pub-s=[ks]P₂ 作为签名主公钥，则签名主密钥对为 (ks, P_pub-s)。KGC 秘密保存 ks，公开 P_pub-s。</p>
+
+<p id="_08cd2631-87d4-a845-839f-5d42298ece69">KGC 选择并公开用一个字节表示的签名私钥生成函数识别符 hid。</p>
+
+<p id="_c614404d-ec78-e340-b977-846225f89911">用户 A 的标识为 ID_A，为产生用户 A 的签名私钥 ds_A，KGC 首先在有限域 F_N 上计算 t₁=H₁(ID_A || hid, N)+ks，若 t₁=0 则需重新产生签名主私钥，计算和公开签名主公钥，并更新已有用户的签名私钥；否则计算 t₂ = k · t₁⁻¹，然后计算 ds_A=[t₂]P₁。</p>
+</div><div id="_7501556b-6203-8c22-446b-28cd05f6c78e"><h2 id="_1e887e21-86d0-63b7-b9ce-a848626b0ad5"><a class="anchor" href="#_7501556b-6203-8c22-446b-28cd05f6c78e"></a><a class="header" href="#_7501556b-6203-8c22-446b-28cd05f6c78e">9.2　数字签名生成算法</a></h2>
+
+<p id="_c506a8e0-8b58-f568-d94c-46ec1b9356d6">设待签名的消息为比特串 M，为了获取消息 M 的数字签名 (h, S)，作为签名者的用户 A 应实现以下运算步骤：</p>
+
+<p id="_5a18c4cf-b4ec-ca22-85d9-f25ed0de8e8c">A1：计算群 G_T 中的元素 g = e(P₁, P_pub-s)；</p>
+
+<p id="_23762685-a7ac-d5b8-60e9-9c7eb2c19ea6">A2：产生随机数 r∈[1, N-1]；</p>
+
+<p id="_f806f9c7-f6ca-a351-5291-fb662b2884e7">A3：计算群 G_T 中的元素 w = g^r，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 w 的数据类型转换为比特串；</p>
+
+<p id="_4be59b31-9438-1ee4-f89c-075d1254a918">A4：计算整数 h = H₂(M || w, N)；</p>
+
+<p id="_e2d40d9d-b84a-8320-836e-8346e6616a26">A5：计算整数 l = (r-h) mod N，若 l = 0 则返回 A2；</p>
+
+<p id="_1b491dc9-6e88-b2d5-bec0-388ac3330ad5">A6：计算群 G₁ 中的元素 S = [l]ds_A；</p>
+
+<p id="_e5856a87-ba92-2c07-c8d0-c68e2bf7a003">A7：按照 GB/T 38635.1—2020 中 7.2.2 给出的细节，将 h 的数据类型转换为字节串，按照 GB/T 38635.1—2020 中 7.2.8 给出的细节将 S 的数据类型转换为字节串，消息 M 的签名为 (h, S)。</p>
+</div><div id="_d4891563-a888-82ed-633b-491c32eaf595"><h2 id="_908b19b1-4ed2-d672-c2b7-9e87f65f5463"><a class="anchor" href="#_d4891563-a888-82ed-633b-491c32eaf595"></a><a class="header" href="#_d4891563-a888-82ed-633b-491c32eaf595">9.3　数字签名生成算法流程</a></h2>
+
+<p id="_75bc6c05-3651-3a53-88d3-4993802020e7">数字签名生成算法流程如图 1 所示。</p>
+
+<p id="_c90046c2-9b82-a31d-ab37-cba359755d64">[FIGURE] 图 1 数字签名生成算法流程</p>
+</div><div id="_63b8ef0b-f71b-0065-c66b-91ea89b6d531"><h2 id="_ef92ec7c-221f-c20e-3d90-d0f838476c09"><a class="anchor" href="#_63b8ef0b-f71b-0065-c66b-91ea89b6d531"></a><a class="header" href="#_63b8ef0b-f71b-0065-c66b-91ea89b6d531">9.4　数字签名验证算法</a></h2>
+
+<p id="_1a1f8511-0812-079e-6eed-17930e9560c4">为了检验收到的消息 M′ 及其数字签名 (h′, S′)，作为验证者的用户 B 应实现以下运算步骤：</p>
+
+<p id="_b5efa96b-29a5-5673-cf09-2feee16cbff0">B1：按照 GB/T 38635.1—2020 中 7.2.3 给出的细节将 h′ 的数据类型转换为整数，检验 h′∈[1, N-1] 是否成立，若不成立则验证不通过；</p>
+
+<p id="_2e94ae45-548f-de51-96ef-a5e2dc1238e8">B2：按照 GB/T 38635.1—2020 中 7.2.9 给出的细节将 S′ 的数据类型转换为椭圆曲线上的点，按 GB/T 38635.1—2020 中 5.5 给出的细节检验 S′∈G₁ 是否成立，若不成立则验证不通过；</p>
+
+<p id="_b4f2ece4-0775-df9a-8a38-818b9ffcc169">B3：计算群 G_T 中的元素 g = e(P₁, P_pub-s)；</p>
+
+<p id="_cb9ead17-3286-eeec-4c86-48b837d8d4d1">B4：计算群 G_T 中的元素 t = g^{h′}；</p>
+
+<p id="_f9ac7449-1642-482c-517f-8ea46cf0a145">B5：计算整数 h₁ = H₁(ID_A || hid, N)；</p>
+
+<p id="_b90bc7a3-0066-1597-2295-e2f82c2131d8">B6：计算群 G₂ 中的元素 P = [h₁]P₂ + P_pub-s；</p>
+
+<p id="_0020b598-161d-802f-e815-ad3fcf8d2718">B7：计算群 G_T 中的元素 u = e(S′, P)；</p>
+
+<p id="_abde831b-97de-dabc-3375-a26bbef3f2b2">B8：计算群 G_T 中的元素 w′ = u · t，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 w′ 的数据类型转换为比特串；</p>
+
+<p id="_3bb27a85-360c-e846-ac80-d73e328cdc43">B9：计算整数 h₂ = H₂(M′ || w′, N)，检验 h₂ = h′ 是否成立，若成立则验证通过；否则验证不通过。</p>
+</div><div id="_5691d21e-3dd5-a58e-ccb5-ea40b0210a2a"><h2 id="_0b880c74-c3e9-0add-8203-5b95a11cd61b"><a class="anchor" href="#_5691d21e-3dd5-a58e-ccb5-ea40b0210a2a"></a><a class="header" href="#_5691d21e-3dd5-a58e-ccb5-ea40b0210a2a">9.5　数字签名验证算法流程</a></h2>
+
+<p id="_fe28faa1-f8a2-4532-6f91-9ceb891e8683">数字签名验证算法流程如图 2 所示。</p>
+
+<p id="_19c2a2be-5497-45a9-5836-710f7a63e1cf">[FIGURE] 图 2 数字签名验证算法流程</p>
+</div></div><div id="_651aa91a-c956-9664-a59d-fe50e27b2bff"><h1 id="_7137a039-5585-0939-5ab8-e280e3653010"><a class="anchor" href="#_651aa91a-c956-9664-a59d-fe50e27b2bff"></a><a class="header" href="#_651aa91a-c956-9664-a59d-fe50e27b2bff">10　密钥交换协议及流程</a></h1><div id="_57808579-9fe0-d1d6-58f7-d1be552d41e4"><h2 id="_0f7a70ee-8eda-5975-9533-715770d18e1c"><a class="anchor" href="#_57808579-9fe0-d1d6-58f7-d1be552d41e4"></a><a class="header" href="#_57808579-9fe0-d1d6-58f7-d1be552d41e4">10.1　系统加密主密钥和用户加密密钥的产生</a></h2>
+
+<p id="_b5a5a770-4002-0830-3ee1-6b550b17a6c0">KGC 产生随机数 ke∈[1, N-1] 作为加密主私钥，计算 G₁ 中的元素 P_pub-e=[ke]P₁ 作为加密主公钥，则加密主密钥对为 (ke, P_pub-e)。KGC 秘密保存 ke，公开 P_pub-e。</p>
+
+<p id="_3fb9a4a0-4323-9f70-1795-42f79c23cf9b">KGC 选择并公开用一个字节表示的加密私钥生成函数识别符 hid。</p>
+
+<p id="_3e13e7b1-7363-b5e9-bb96-55caa44a9815">用户 A 和用户 B 的标识分别为 ID_A 和 ID_B。为产生用户 A 的加密私钥 de_A，KGC 首先在有限域 F_N 上计算 t₁ = H₁(ID_A || hid, N)+ke，若 t₁=0 则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算 t₂ = ke · t₁⁻¹，然后计算 de_A = [t₂]P₂。为产生用户 B 的加密私钥 de_B，KGC 首先在有限域 F_N 上计算 t₃ = H₁(ID_B || hid, N)+ke，若 t₃=0 则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算 t₄ = ke · t₃⁻¹，然后计算 de_B = [t₄]P₂。</p>
+</div><div id="_fb7a3b48-87e3-0f9e-c9e3-957480cdfaa5"><h2 id="_50562b47-3dee-2813-965b-cc872f518ec2"><a class="anchor" href="#_fb7a3b48-87e3-0f9e-c9e3-957480cdfaa5"></a><a class="header" href="#_fb7a3b48-87e3-0f9e-c9e3-957480cdfaa5">10.2　密钥交换协议</a></h2>
+
+<p id="_6a4d92c3-9c5a-fadd-d68f-b083a150f42f">设用户 A 和用户 B 协商获得密钥数据的长度为 klen 比特，用户 A 为发起方，用户 B 为响应方。</p>
+
+<p id="_e3f3cde5-cb7e-c55b-1537-5f2e346cb891">用户 A 和用户 B 双方为了获得相同的密钥，应实现如下运算步骤：</p>
+
+<p id="_78ec9da7-0beb-6819-0a22-705d39ba526f">用户 A：</p>
+
+<p id="_5de9f960-e21c-29a3-d462-7e557c4771dd">A1：计算群 G₁ 中的元素 Q_B=[H₁(ID_B || hid, N)]P₁+P_pub-e；</p>
+
+<p id="_3d14fcba-244c-ab4b-be19-f44d4c73a247">A2：产生随机数 r_A∈[1, N-1]；</p>
+
+<p id="_3797aff8-7f0f-2c5d-ff86-376e911e2cc5">A3：计算群 G₁ 中的元素 R_A=[r_A]Q_B；</p>
+
+<p id="_0cdac46e-01ff-f641-c3bd-8510ed436eb6">A4：将 R_A 发送给用户 B。</p>
+
+<p id="_7d609d11-0a48-138d-4f95-a4d4aaf80d6e">用户 B：</p>
+
+<p id="_2d95d3b7-4faf-7704-923f-e22b5928d659">B1：计算群 G₁ 中的元素 Q_A=[H₁(ID_A || hid, N)]P₁+P_pub-e；</p>
+
+<p id="_538b1d20-06c5-55fb-5dc0-27508ebd1e0c">B2：产生随机数 r_B∈[1, N-1]；</p>
+
+<p id="_4a00b6d8-ab17-5ac5-5083-862faa1db64c">B3：计算群 G₁ 中的元素 R_B=[r_B]Q_A；</p>
+
+<p id="_c378a0f4-8cb1-e60a-71f1-225517bdb2ba">B4：按照 GB/T 38635.1—2020 中 5.5 给出的细节验证 R_A∈G₁ 是否成立，若不成立则协商失败；否则计算群 G_T 中的元素 g₁ = e(R_A, de_B)，g₂ = e(P_pub-e, P₂)^{r_B}，g₃ = g₁^{r_B}，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 g₁、g₂、g₃ 的数据类型转换为比特串；</p>
+
+<p id="_2e037c86-c95f-9638-0245-29dd9c0fe82a">B5：按照 GB/T 38635.1—2020 中 7.2.8 和 7.2.5 给出的细节把 R_A 和 R_B 的数据类型转换为比特串，计算 SK_B = KDF(ID_A || ID_B || R_A || R_B || g₁ || g₂ || g₃, klen)；</p>
+
+<p id="_c987b512-cec3-844e-df39-e07feae7a499">B6：（选项）计算 S_B = Hash(0×82 || g₁ || Hash(g₂ || g₃ || ID_A || ID_B || R_A || R_B))；</p>
+
+<p id="_92851568-c185-50a6-5ce2-4ae2009445ca">B7：将 R_B、（选项 S_B）发送给用户 A。</p>
+
+<p id="_f612cdf6-f0e5-a8b8-77c4-42ee804dd21a">用户 A：</p>
+
+<p id="_9b873e4f-916e-edac-91e0-ca4955526c5e">A5：按照 GB/T 38635.1—2020 中 5.5 给出的细节验证 R_B∈G₁ 是否成立，若不成立则协商失败；否则计算群 G_T 中的元素 g₁′ = e(P_pub-e, P₂)^{r_A}，g₂′ = e(R_B, de_A)，g₃′ = (g₂′)^{r_A}，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 g₁′、g₂′、g₃′ 的数据类型转换为比特串；</p>
+
+<p id="_d47eb6d5-8435-73e8-878f-66947bbfeb8f">A6：按照 GB/T 38635.1—2020 中 7.2.8 和 7.2.5 给出的细节把 R_A 和 R_B 的数据类型转换为比特串，（选项）计算 S₁ = Hash(0×82 || g₁′ || Hash(g₂′ || g₃′ || ID_A || ID_B || R_A || R_B))，并检验 S₁ = S_B 是否成立，若等式不成立则从 B 到 A 的密钥确认失败；</p>
+
+<p id="_aaace3b2-32cb-795f-f9cf-a8ca518d2b6d">A7：计算 SK_A = KDF(ID_A || ID_B || R_A || R_B || g₁′ || g₂′ || g₃′, klen)；</p>
+
+<p id="_46c62d28-424a-37a6-cba6-bc6414a2c236">A8：（选项）计算 S_A = Hash(0×83 || g₁′ || Hash(g₂′ || g₃′ || ID_A || ID_B || R_A || R_B))，并将 S_A 发送给用户 B。</p>
+
+<p id="_0ca03778-da71-3498-d823-a8bdd75901bd">用户 B：</p>
+
+<p id="_dc00c42f-99c5-deb8-0ad2-b9ae32c0b828">B8：（选项）计算 S₂ = Hash(0×83 || g₁ || Hash(g₂ || g₃ || ID_A || ID_B || R_A || R_B))，并检验 S₂ = S_A 是否成立，若等式不成立则从 A 到 B 的密钥确认失败。</p>
+</div><div id="_6edca8e5-7869-4dcf-5d5c-6c5069d9bec6"><h2 id="_c59a8983-16ba-1727-5767-4368338661b8"><a class="anchor" href="#_6edca8e5-7869-4dcf-5d5c-6c5069d9bec6"></a><a class="header" href="#_6edca8e5-7869-4dcf-5d5c-6c5069d9bec6">10.3　密钥交换协议流程</a></h2>
+
+<p id="_7a81b954-047c-8958-5043-875aea49aeff">密钥交换协议流程如图 3 所示。</p>
+
+<p id="_21a2a376-d9c5-73ae-6f70-38b87e696071">[FIGURE] 图 3 密钥交换协议流程</p>
+</div></div><div id="_3fcd57ee-767e-964a-8bab-0a6bac7dbbe6"><h1 id="_ebe76368-8c95-4539-668a-c963d31be0bc"><a class="anchor" href="#_3fcd57ee-767e-964a-8bab-0a6bac7dbbe6"></a><a class="header" href="#_3fcd57ee-767e-964a-8bab-0a6bac7dbbe6">11　密钥封装机制及流程</a></h1><div id="_f10122ce-3540-dcc8-f515-8ae319f8e5d5"><h2 id="_4a2f9e1c-63b4-c60e-caf0-7499308a7cf8"><a class="anchor" href="#_f10122ce-3540-dcc8-f515-8ae319f8e5d5"></a><a class="header" href="#_f10122ce-3540-dcc8-f515-8ae319f8e5d5">11.1　系统加密主密钥和用户加密密钥的产生</a></h2>
+
+<p id="_2bd6f093-22a3-5a90-8e50-caa94f978f9b">KGC 产生随机数 ke∈[1, N-1] 作为加密主私钥，计算 G₁ 中的元素 P_pub-e=[ke]P₁ 作为加密主公钥，则加密主密钥对为 (ke, P_pub-e)。KGC 秘密保存 ke，公开 P_pub-e。</p>
+
+<p id="_3b1e6879-5124-6f18-941d-d7e33d966e46">KGC 选择并公开用一个字节表示的加密私钥生成函数识别符 hid。</p>
+
+<p id="_ace7b600-36d9-4238-c3cf-bdfb05f9f160">用户 A 和 B 的标识分别为 ID_A 和 ID_B。为产生用户 A 的加密私钥 de_A，KGC 首先在有限域 F_N 上计算 t₁ = H₁(ID_A || hid, N)+ke，若 t₁=0 则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算 t₂ = ke · t₁⁻¹，然后计算 de_A=[t₂]P₂。为产生用户 B 的加密私钥 de_B，KGC 首先在有限域 F_N 上计算 t₃ = H₁(ID_B || hid, N)+ke，若 t₃ = 0 则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算 t₄ = ke · t₃⁻¹，然后计算 de_B=[t₄]P₂。</p>
+</div><div id="_f05d9df8-1549-d5ac-356c-172d1a6f272c"><h2 id="_bf593f5c-5d6e-d559-8fcd-db778a4c2eda"><a class="anchor" href="#_f05d9df8-1549-d5ac-356c-172d1a6f272c"></a><a class="header" href="#_f05d9df8-1549-d5ac-356c-172d1a6f272c">11.2　密钥封装算法</a></h2>
+
+<p id="_fe7ec4b8-8910-2aaf-f1e9-fd09c99a7b9c">为了封装比特长度为 klen 的密钥给用户 B，作为封装者的用户 A 需要执行以下运算步骤：</p>
+
+<p id="_f7605dd7-dc2d-114b-223d-7bdffacbf0c5">A1：计算群 G₁ 中的元素 Q_B=[H₁(ID_B || hid, N)]P₁+P_pub-e；</p>
+
+<p id="_dff0b6fa-daac-25a9-ce11-6482ddc3a2d9">A2：产生随机数 r∈[1, N-1]；</p>
+
+<p id="_a2ea7c3b-68ad-d6c3-ef30-eebf7f584804">A3：计算群 G₁ 中的元素 C=[r]Q_B，按照 GB/T 38635.1—2020 中 7.2.8 和 7.2.5 给出的细节将 C 的数据类型转换为比特串；</p>
+
+<p id="_adfe566d-41af-7a72-a932-f28076d62cff">A4：计算群 G_T 中的元素 g = e(P_pub-e, P₂)；</p>
+
+<p id="_7c4ddc46-6db0-552d-aa7d-a4d5acd282cf">A5：计算群 G_T 中的元素 w = g^r，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 w 的数据类型转换为比特串；</p>
+
+<p id="_5898b911-80ad-f83d-8bc9-da71d1b09cdd">A6：计算 K = KDF(C || w || ID_B, klen)，若 K 为全 0 比特串，则返回 A2；</p>
+
+<p id="_b3f3daff-251d-7179-d475-ef3f6256bf50">A7：输出 (K, C)，其中 K 是被封装的密钥，C 是封装密文。</p>
+</div><div id="_5804b9f8-74f4-5366-83ad-76a9764c8ca5"><h2 id="_f034a004-6b50-36fa-e401-396c853ee59f"><a class="anchor" href="#_5804b9f8-74f4-5366-83ad-76a9764c8ca5"></a><a class="header" href="#_5804b9f8-74f4-5366-83ad-76a9764c8ca5">11.3　密钥封装算法流程</a></h2>
+
+<p id="_9db5eeb3-9db5-186e-7675-61e35497b645">密钥封装算法流程如图 4 所示。</p>
+
+<p id="_bcdd0c61-cf9d-d014-5520-5efba32bf39b">[FIGURE] 图 4 密钥封装算法流程</p>
+</div><div id="_bfd2f303-3a8e-9833-693c-3d5fb903f13a"><h2 id="_d6084fa9-17ad-de3f-e684-dd5fee4f8769"><a class="anchor" href="#_bfd2f303-3a8e-9833-693c-3d5fb903f13a"></a><a class="header" href="#_bfd2f303-3a8e-9833-693c-3d5fb903f13a">11.4　解封装算法</a></h2>
+
+<p id="_67bc88e2-aa51-9c7e-b51f-6288d937831c">用户 B 收到封装密文 C 后，为了对比特长度为 klen 的密钥解封装，需要执行以下运算步骤：</p>
+
+<p id="_042a8e8b-b04e-0065-f4a4-a47bfcb4fe15">B1：按照 GB/T 38635.1—2020 中 5.5 给出的细节验证 C∈G₁ 是否成立，若不成立则报错并退出；</p>
+
+<p id="_5d778493-73c7-610b-3f51-fc16bda19ef5">B2：计算群 G_T 中的元素 w′ = e(C, de_B)，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 w′ 的数据类型转换为比特串；</p>
+
+<p id="_f134c329-d403-9fff-5962-87e825346f6d">B3：按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 C 的数据类型转换为比特串，计算封装的密钥 K′ = KDF(C || w′ || ID_B, klen)，若 K′ 为全 0 比特串，则报错并退出；</p>
+
+<p id="_c090bb1c-7bd4-d1a5-46d7-9bc6779d48c1">B4：输出密钥 K′。</p>
+</div><div id="_2e64a309-84e4-8650-8d7f-b9bc7c2c3953"><h2 id="_abe93be4-27bc-d50c-aa04-57ed8f42a6ef"><a class="anchor" href="#_2e64a309-84e4-8650-8d7f-b9bc7c2c3953"></a><a class="header" href="#_2e64a309-84e4-8650-8d7f-b9bc7c2c3953">11.5　解封装算法流程</a></h2>
+
+<p id="_ac127bab-44e6-993a-2da8-480166d6ee34">解封装算法流程如图 5 所示。</p>
+
+<p id="_bd25d559-f38f-5707-9952-ad2c0b18d70c">[FIGURE] 图 5 解封装算法流程</p>
+</div></div><div id="_f6f00e51-0285-187b-52c8-8c7609ba40c6"><h1 id="_bbceb425-a935-5862-a2fe-acef600949f8"><a class="anchor" href="#_f6f00e51-0285-187b-52c8-8c7609ba40c6"></a><a class="header" href="#_f6f00e51-0285-187b-52c8-8c7609ba40c6">12　加密算法及流程</a></h1><div id="_5c8f28e9-ed1b-e6f2-7044-7c01b22f98cb"><h2 id="_d8940854-198d-a552-e10d-c0fcc55b733a"><a class="anchor" href="#_5c8f28e9-ed1b-e6f2-7044-7c01b22f98cb"></a><a class="header" href="#_5c8f28e9-ed1b-e6f2-7044-7c01b22f98cb">12.1　系统加密主密钥和用户加密密钥的产生</a></h2>
+
+<p id="_9dd015d8-04aa-c91d-910a-dfb2941a801b">KGC 产生随机数 ke∈[1, N-1] 作为加密主私钥，计算 G₁ 中的元素 P_pub-e=[ke]P₁ 作为加密主公钥，则加密主密钥对为 (ke, P_pub-e)。KGC 秘密保存 ke，公开 P_pub-e。</p>
+
+<p id="_86a3932e-c92b-4bf1-0898-d9f85e675279">KGC 选择并公开用一个字节表示的加密私钥生成函数识别符 hid。</p>
+
+<p id="_7d7eca49-a7b8-a381-9a85-c9eb07b2b7c4">用户 A 和 B 的标识分别为 ID_A 和 ID_B。为产生用户 A 的加密私钥 de_A，KGC 首先在有限域 F_N 上计算 t₁ = H₁(ID_A || hid, N)+ke，若 t₁=0 则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算 t₂ = ke · t₁⁻¹，然后计算 de_A=[t₂]P₂。为产生用户 B 的加密私钥 de_B，KGC 首先在有限域 F_N 上计算 t₃ = H₁(ID_B || hid, N)+ke，若 t₃=0 则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算 t₄ = ke · t₃⁻¹，然后计算 de_B=[t₄]P₂。</p>
+</div><div id="_b7860a6e-46ca-3ac1-29bf-c3c6b4b8eaa6"><h2 id="_878bd544-b7de-4ce6-f966-42a373fd148e"><a class="anchor" href="#_b7860a6e-46ca-3ac1-29bf-c3c6b4b8eaa6"></a><a class="header" href="#_b7860a6e-46ca-3ac1-29bf-c3c6b4b8eaa6">12.2　加密算法</a></h2>
+
+<p id="_84d7eb52-fef8-282c-4b65-a71ffa094ed3">设需要发送的消息为比特串 M，mlen 为 M 的比特长度，K₁_len 为分组密码算法中密钥 K₁ 的比特长度，K₂_len 为函数 MAC(K₂, Z) 中密钥 K₂ 的比特长度。</p>
+
+<p id="_c1a61fa6-9789-8b51-b6a1-80402bd38984">为了加密明文 M 给用户 B，作为加密者的用户 A 应实现以下运算步骤：</p>
+
+<p id="_f505d9c6-3428-c7be-41e9-8f7648fdfb0a">A1：计算群 G₁ 中的元素 Q_B = [H₁(ID_B || hid, N)]P₁ + P_pub-e。</p>
+
+<p id="_240de349-ddfc-f850-9ca6-63b20f713f37">A2：产生随机数 r∈[1, N-1]。</p>
+
+<p id="_a55e73f2-7139-f871-80ba-a09f0d533a1e">A3：计算群 G₁ 中的元素 C₁=[r]Q_B，按照 GB/T 38635.1—2020 中 7.2.8 和 7.2.5 给出的细节将 C₁ 的数据类型转换为比特串。</p>
+
+<p id="_7a89af3b-7382-32a8-967d-97244b48b9e7">A4：计算群 G_T 中的元素 g = e(P_pub-e, P₂)。</p>
+
+<p id="_7371a526-0cbe-3c89-e994-2da35115552f">A5：计算群 G_T 中的元素 w = g^r，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 w 的数据类型转换为比特串。</p>
+
+<p id="_ed1f6c1f-d376-648a-9aed-d2264c5a41b4">A6：按加密明文的方法分类进行计算：</p>
+
+<p id="_4deda947-761d-1ec1-190f-cb12360e6701">a) 如果加密明文的方法是基于密钥派生函数的序列密码算法，则：</p>
+
+<figure id="_770c8ec1-7238-9155-daf6-3926b77181c9" class="figure"><pre id="_ec1c6930-ff00-386f-9189-cf39b34135dc">1) 计算整数 klen = mlen + K₂_len，然后计算 K = KDF(C₁ || w || ID_B, klen)。令 K₁ 为 K 最左边的 mlen 比特，K₂ 为剩下的 K₂_len 比特，若 K₁ 为全 0 比特串，则返回 A2；</pre><figcaption>图10</figcaption></figure>
+
+<figure id="_ff76b2b5-195a-b90a-197a-c24ab17b589d" class="figure"><pre id="_62013443-c00f-6554-a172-34f2f49de783">2) 计算 C₂ = M ⊕ K₁。</pre><figcaption>图11</figcaption></figure>
+
+<p id="_02e356cc-57ca-8ad4-1483-740873d75c47">b) 如果加密明文的方法是结合密钥派生函数的分组密码算法，则：</p>
+
+<figure id="_a3e22ebe-a220-78fb-9d58-242e2548057b" class="figure"><pre id="_779a87da-52e4-a4fe-f1f5-f0f67fc7074d">1) 计算整数 klen = K₁_len + K₂_len，然后计算 K = KDF(C₁ || w || ID_B, klen)。令 K₁ 为 K 最左边的 K₁_len 比特，K₂ 为剩下的 K₂_len 比特，若 K₁ 为全 0 比特串，则返回 A2；</pre><figcaption>图12</figcaption></figure>
+
+<figure id="_6e4e8f1b-8e72-5f3f-593b-0ee88fd59ed2" class="figure"><pre id="_12a52fef-0f3e-99d2-18e5-761c34f07477">2) 计算 C₂ = IV || Enc(K₁, M, IV)。C₂ 的结构中前 16 个字节为 IV 值，且仅当分组密码算法模式为非 ECB（见 GB/T 17964）时初始化向量 IV 才有效，其中 Enc 分组密码算法遵循 GB/T 32907。填充方式为将密钥模长度 k−(明文长度 l mod k)值，即作为填充数，也作为填充个数。填充方式示例：</pre><figcaption>图13</figcaption></figure>
+
+<table id="_7dac3aff-7ade-bb66-d9a2-e25b7f82b626" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">填充内容</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">明文长度 l 与密钥长度 k 的计算</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">01</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">l mod k = k−1</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">02 02</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">l mod k = k−2</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">k k …… k k</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">l mod k = 0</td></tr></tbody></table>
+
+<p id="_4937f96b-1731-07d2-b8a2-6ef6c0bcb856">A7：计算 C₃ = MAC(K₂, C₂)。</p>
+
+<p id="_72ca45d0-044c-bbc7-ef7f-2d9ce4185fbf">A8：输出密文 C = C₁ || C₃ || C₂。</p>
+</div><div id="_74082dcd-a747-9559-124c-e676338b9980"><h2 id="_ed53a26c-b772-6ae8-a9b3-bae401832241"><a class="anchor" href="#_74082dcd-a747-9559-124c-e676338b9980"></a><a class="header" href="#_74082dcd-a747-9559-124c-e676338b9980">12.3　加密算法流程</a></h2>
+
+<p id="_e1a6c17d-e8c1-8038-6e12-260ab27edef7">加密算法流程如图 6 所示。</p>
+
+<p id="_b007877e-7a08-b3cf-035e-f71e049d88e4">[FIGURE] 图 6 加密算法流程</p>
+</div><div id="_3ef5fdd9-2bc1-dac9-410c-4bd43748538a"><h2 id="_835659e1-1f5d-70c6-245f-e4f4d49d6077"><a class="anchor" href="#_3ef5fdd9-2bc1-dac9-410c-4bd43748538a"></a><a class="header" href="#_3ef5fdd9-2bc1-dac9-410c-4bd43748538a">12.4　解密算法</a></h2>
+
+<p id="_a79d80e6-e109-0cb4-ff58-1eeae935712d">设 mlen 为密文 C=C₁ || C₃ || C₂ 中 C₂ 的比特长度，K₁_len 为分组密码算法中密钥 K₁ 的比特长度，K₂_len 为函数 MAC(K₂, Z) 中密钥 K₂ 的比特长度。</p>
+
+<p id="_eeb18e45-b93d-d43c-a94c-8ef93952a4c3">为了对 C 进行解密，作为解密者的用户 B 应实现以下运算步骤：</p>
+
+<p id="_caa7783b-e9aa-f215-8233-cf4594147a94">B1：从 C 中取出比特串 C₁，按照 GB/T 38635.1—2020 中 7.2.4 和 7.2.9 给出的细节将 C₁ 的数据类型转换为椭圆曲线上的点，按照 GB/T 38635.1—2020 中 5.5 给出的细节验证 C₁∈G₁ 是否成立，若不成立则报错并退出。</p>
+
+<p id="_2c93514c-92ed-c3a3-9a6d-8a1c3750a2b5">B2：计算群 G_T 中的元素 w′ = e(C₁, de_B)，按照 GB/T 38635.1—2020 中 7.2.6 和 7.2.5 给出的细节将 w′ 的数据类型转换为比特串。</p>
+
+<p id="_0e142f5b-75cc-c420-4d1f-dfe7e7d92ec3">B3：按加密明文的方法分类进行计算：</p>
+
+<p id="_9cecd39b-ef46-09b6-1be0-7f59fd0a5837">a) 如果加密明文的方法是基于密钥派生函数的序列密码算法，则：</p>
+
+<figure id="_1f618e3e-ccf5-8f3b-cddd-30cdfc7b304e" class="figure"><pre id="_84a24b91-e80c-b297-8547-3a6c1ffb59d7">1) 计算整数 klen = mlen + K₂_len，然后计算 K′ = KDF(C₁ || w′ || ID_B, klen)。令 K₁′ 为 K′ 最左边的 mlen 比特，K₂′ 为剩下的 K₂_len 比特，若 K₁′ 为全 0 比特串，则报错并退出；</pre><figcaption>图14</figcaption></figure>
+
+<figure id="_961f6eb8-907c-44c0-46e9-89f9eb0cb8c0" class="figure"><pre id="_169d92f7-a168-835d-a6b9-9a00066abe56">2) 计算 M′ = C₂ ⊕ K₁′。</pre><figcaption>图15</figcaption></figure>
+
+<p id="_0f92b9d2-aec1-ad5c-872d-b7f94fe99e6b">b) 如果加密明文的方法是结合密钥派生函数的分组密码算法，则：</p>
+
+<figure id="_09c75b77-287b-8872-4b99-5cbbdc65331d" class="figure"><pre id="_1ace9b5c-6a35-a3bb-8abd-9a71eed8fe63">1) 计算整数 klen = K₁_len + K₂_len，然后计算 K′ = KDF(C₁ || w′ || ID_B, klen)。令 K₁′ 为 K′ 最左边的 K₁_len 比特，K₂′ 为剩下的 K₂_len 比特，若 K₁′ 为全 0 比特串，则报错并退出；</pre><figcaption>图16</figcaption></figure>
+
+<figure id="_53b7e0ca-3f6b-d7a7-e7e4-12006559e371" class="figure"><pre id="_d0918821-d213-9933-f97a-f2c016db9057">2) 计算 M′ = Dec(K₁′, C₂)。</pre><figcaption>图17</figcaption></figure>
+
+<p id="_7501c06a-ba35-e4e4-f70f-d800a719489a">B4：计算 u = MAC(K₂′, C₂)，从 C 中取出比特串 C₃，若 u ≠ C₃，则报错并退出。</p>
+
+<p id="_dd33509a-b35d-9773-ce37-30e57ee820a0">B5：输出明文 M′。</p>
+</div><div id="_0b894583-264a-4540-2f11-552cc97c804d"><h2 id="_62d9568a-daf5-2430-48c7-71cb1b2dc765"><a class="anchor" href="#_0b894583-264a-4540-2f11-552cc97c804d"></a><a class="header" href="#_0b894583-264a-4540-2f11-552cc97c804d">12.5　解密算法流程</a></h2>
+
+<p id="_8af3ce4d-85ca-8979-f275-f32cd8144072">解密算法流程如图 7 所示。</p>
+
+<p id="_48c50d31-fde9-cad4-e8ee-e6afcc0c1e6d">[FIGURE] 图 7 解密算法流程</p>
+</div></div><div id="_f722c599-7fc4-9902-8d46-62a2fdb10ed7"><h1 id="_7caaf093-8613-b900-4ae2-6f313cda13ec"><a class="anchor" href="#_f722c599-7fc4-9902-8d46-62a2fdb10ed7"></a><a class="header" href="#_f722c599-7fc4-9902-8d46-62a2fdb10ed7">13　附录A（资料性附录） 算法示例</a></h1><div id="_e9d1081e-ff75-814c-19e9-9322ca8699e5"><h2 id="_08b28f55-725c-1b82-95ec-722518e1daba"><a class="anchor" href="#_e9d1081e-ff75-814c-19e9-9322ca8699e5"></a><a class="header" href="#_e9d1081e-ff75-814c-19e9-9322ca8699e5">13.1　A.1 概述</a></h2>
+
+<p id="_d3f6dd60-5159-a6a7-2149-40a8dd60384f">本附录选用 GB/T 32905 给出的密码杂凑函数，其输入是长度小于 2^64 的消息比特串，输出是长度为 256 比特的杂凑值。</p>
+
+<p id="_e70c5e77-2f37-ae66-b8b4-917384edda06">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+
+<p id="_8510a349-311c-2383-6588-35c4b8c82aec">本附录中，消息采用 GB/T 1988—1998 进行编码。</p>
+</div><div id="_161d4fd2-ba6c-c439-9837-f5fd6e50d016"><h2 id="_a688bcd2-88fb-bc4d-03b6-8d76b06e7412"><a class="anchor" href="#_161d4fd2-ba6c-c439-9837-f5fd6e50d016"></a><a class="header" href="#_161d4fd2-ba6c-c439-9837-f5fd6e50d016">13.2　A.2 数字签名与验证</a></h2>
+
+<p id="_68737732-b6e0-d3f6-4b41-53a88a52525d">椭圆曲线方程为：y² = x³ + b</p>
+
+<p id="_9d395132-fc16-6f73-1a12-d77598ed7eec">基域特征 q：B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p>
+
+<p id="_d9881348-d418-4309-9815-41ce043be1b4">方程参数 b：05</p>
+
+<p id="_e9bb47b8-e12b-65f5-a803-095d50e605fe">群 G₁，G₂ 的阶 N：B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p>
+
+<p id="_90a511d8-01ec-151f-3a8e-bea379cc4841">余因子 cf：1</p>
+
+<p id="_8a26f418-f299-0495-2350-7836fdc3a716">嵌入次数 k：12</p>
+
+<p id="_3feb658e-2726-a792-5e63-89ad7218dced">扭曲线的参数 β：√−2</p>
+
+<p id="_bab26158-cb0f-1f4a-1cd3-2375550197bc">群 G₁ 的生成元 P₁ = (x_P1, y_P1)</p>
+
+<p id="_87a1454d-177f-f080-a44e-56e647db6869">坐标 x_P1：93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p>
+
+<p id="_cf0bc895-a1f0-934f-630c-897be79cff5c">坐标 y_P1：21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p>
+
+<p id="_45831efc-d055-97bd-b030-ffb5ef72a366">群 G₂ 的生成元 P₂ = (x_P2, y_P2)</p>
+
+<p id="_d3f1dfd7-ccab-d808-d3a0-76a63d31770c">坐标 x_P2：（85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141，37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B）</p>
+
+<p id="_1c930d55-11bc-9aa4-2779-696f5e955017">坐标 y_P2：（17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96，A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7）</p>
+
+<p id="_2faf39a7-57ad-a08b-5447-3b40ea1f666e">双线性对的识别符 eid：0x04</p>
+
+<p id="_937cfce9-3b56-3ac3-f148-6ba5d654069b">签名主密钥和用户签名密钥产生过程中的相关值：</p>
+
+<p id="_6cc00657-f2d4-72ed-32e2-79ccc8d58a6a">签名主私钥 ks：0130E7 8459D785 45CB54C5 87E02CF4 80CE0B66 340F319F 348A1D5B 1F2DC5F4</p>
+
+<p id="_f6ae1806-82cd-cc4b-9ae3-1f4123cda950">签名主公钥 P_pub-s = [ks]P₂ = (x_Ppub-s, y_Ppub-s)</p>
+
+<p id="_851661f8-1f09-2955-2e94-e0b00f3005ef">坐标 x_Ppub-s：（9F64080B 3084F733 E48AFF4B 41B56501 1CE0711C 5E392CFB 0AB1B679 1B94C408，29DBA116 152D1F78 6CE843ED 24A3B573 414D2177 386A92DD 8F14D656 96EA5E32）</p>
+
+<p id="_e01fbd06-e218-d337-5f2a-ba7c2ad27568">坐标 y_Ppub-s：（69850938 ABEA0112 B57329F4 47E3A0CB AD3E2FDB 1A77F335 E89E1408 D0EF1C25，41E00A53 DDA532DA 1A7CE027 B7A46F74 1006E85F 5CDFF073 0E75C05F B4E3216D）</p>
+
+<p id="_36b9f0ea-0347-bf63-f141-33c0442022ba">签名私钥生成函数识别符 hid：0x01</p>
+
+<p id="_1043a4d6-bda7-a9be-9133-26129e8ab633">实体 A 的标识 ID_A：Alice</p>
+
+<p id="_7ac47da8-7390-be44-247a-f1339458a265">ID_A 的 16 进制表示：416C6963 65</p>
+
+<p id="_137372a2-5cb8-acef-2e2b-a48211cfe79a">在有限域 F_N 上计算 t₁ = H₁(ID_A||hid, N) + ks</p>
+
+<p id="_56f5e811-9e42-3b57-86fd-8491d2d200be">ID_A||hid：416C6963 6501</p>
+
+<p id="_9aa5a610-ae2a-20e5-e26d-a4ddcef53704">H₁(ID_A||hid, N)：2ACC468C 3926B0BD B2767E99 FF26E084 DE9CED8D BC7D5FBF 418027B6 67862FAB</p>
+
+<p id="_f6679c7d-7ad5-8729-1b8e-5129efe72ad6">t₁：2ACD7773 BD808842 F841D35F 87070D79 5F6AF8F3 F08C915E 760A4511 86B3F59F</p>
+
+<p id="_01345aa2-5748-290f-65b5-049b7b851079">在有限域 F_N 上计算 t₂ = ks · t₁⁻¹</p>
+
+<p id="_410eca05-4e6c-4b00-9ca7-47ad7835c24c">t₂：291FE3CA C8F58AD2 DC462C8D 4D578A94 DAFD5624 DDC28E32 8D293668 8A86CF1A</p>
+
+<p id="_1575f2fa-7723-bc16-9366-dee015810d87">签名私钥 ds_A = [t₂]P₁ = (x_dsA, y_dsA)</p>
+
+<p id="_c7e98e73-a720-d0b7-f31f-89bbc394097d">坐标 x_dsA：A5702F05 CF131530 5E2D6EB6 4B0DEB92 3DB1A0BC F0CAFF90 523AC875 4AA69820</p>
+
+<p id="_4fba057d-49ec-a8b3-d11f-e4bc8d91823d">坐标 y_dsA：78559A84 4411F982 5C109F5E E3F52D72 0DD01785 392A727B B1556952 B2B013D3</p>
+
+<p id="_1f38d59c-2946-3f02-7a00-69ec08ba2d78">签名步骤中的相关值：</p>
+
+<p id="_f3961c3f-f7a4-518d-0f72-fdd9d579d79a">待签名消息 M：Chinese IBS standard</p>
+
+<p id="_01afe619-e1fe-51d9-f98d-a0b03ebabe19">M 的 16 进制表示：4368696E 65736520 49425320 7374616E 64617264</p>
+
+<p id="_4359a188-9e0a-1b7e-a6ff-87e4e76ce701">计算群 G_T 中的元素 g = e(P₁, P_pub-s)：</p>
+
+<p id="_1a77f7b2-7bc2-d1e3-ec88-7a1922e00187">(4E378FB5 561CD066 8F906B73 1AC58FEE 25738EDF 09CADC7A 29C0ABC0 177AEA6D, 28B3404A 61908F5D 6198815C 99AF1990 C8AF3865 5930058C 28C21BB5 39CE0000, 38BFFE40 A22D529A 0C66124B 2C308DAC 92299126 56F62B4F ACFCED40 8E02380F, A01F2C8B EE817696 09462C69 C96AA923 FD863E20 9D3CE26D D889B55E 2E3873DB, 67E0E0C2 EED7A699 3DCE28FE 9AA2EF56 83430786 0839677F 96685F2B 44D0911F, 5A1AE172 102EFD95 DF7338DB C577C66D 8D6C15E0 A0158C75 07228EFB 078F42A6, 1604A3FC FA9783E6 67CE9FCB 1062C2A5 C6685C31 6DDA62DE 0548BAA6 BA30038B, 93634F44 FA13AF76 169F3CC8 FBEA880A DAFF8475 D5FD28A7 5DEB83C4 4362B439, B3129A75 D31D1719 4675A1BC 56947920 898FBF39 0A5BF5D9 31CE6CBB 3340F66D, 4C744E69 C4A2E1C8 ED72F796 D151A17C E2325B94 3260FC46 0B9F73CB 57C9014B, 84B87422 330D7936 EABA1109 FA5A7A71 81EE16F2 438B0AEB 2F38FD5F 7554E57A, AAB9F06A 4EEBA432 3A7833DB 202E4E35 639D93FA 3305AF73 F0F071D7 D284FCFB)</p>
+
+<p id="_3b526cea-a36a-e9ef-c058-26c19e00076e">产生随机数 r：033C86 16B06704 813203DF D0096502 2ED15975 C662337A ED648835 DC4B1CBE</p>
+
+<p id="_7151d6fa-815c-bc22-ee1d-70a3830f3990">计算群 G_T 中的元素 w = g^r：</p>
+
+<p id="_6621f02d-4e0e-291f-2e21-b002ec0159ba">(81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C 4099608F 8612C607 8ACD7563, 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8 BCA1680F, 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E, 8EAF5D17 9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58, A543D256 09AE9439 20679194 ED30328B B33FD156 60BDE485 C6B79A7B 32B01398, 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8 4F7AB1FF 33679BCA 575D6765, 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED E5440DDF, 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897, 44643CEA D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5, 898D6084 8026B7EF B8FCC1B2 442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD, 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92 CAD7D150 1BAE30F7 50B3A9BD, 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53 C8F68E42)</p>
+
+<p id="_0b11d62f-9b92-9459-0da5-d23115f3aadb">计算 h = H₂(M||w, N)</p>
+
+<p id="_f6bd2f26-f6f4-98f1-d3d4-cb4e9539786c">M||w：</p>
+
+<p id="_ddf12075-93d0-c979-30c1-be3e54450715">4368696E 65736520 49425320 7374616E 64617264 81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C</p>
+
+<p id="_7ecbcbf3-6208-f147-cab2-8695c5357f67">4099608F 8612C607 8ACD7563 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8</p>
+
+<p id="_316f920a-666e-ad53-3e7f-549c93116fb4">BCA1680F 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E 8EAF5D17</p>
+
+<p id="_36400fe6-1009-a03f-97be-5aef6e6c48e8">9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58 A543D256 09AE9439 20679194</p>
+
+<p id="_ab5a6aaf-1613-ade0-fe65-e9ef84882f43">ED30328B B33FD156 60BDE485 C6B79A7B 32B01398 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8</p>
+
+<p id="_d5c932ee-d9cf-1c2f-609c-680883adb965">4F7AB1FF 33679BCA 575D6765 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED</p>
+
+<p id="_cd7baaf4-1936-6498-e64f-fed93532222f">E5440DDF 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897 44643CEA</p>
+
+<p id="_60011733-74de-75d4-e930-621e33735845">D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5 898D6084 8026B7EF B8FCC1B2</p>
+
+<p id="_da628769-528e-4e83-0f75-3cd74a9fda42">442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92</p>
+
+<p id="_2f129a15-d7c6-b86e-67a1-7e4bd503ea82">CAD7D150 1BAE30F7 50B3A9BD 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53</p>
+
+<p id="_2029a3f2-95b2-3d73-9fdf-991124b6c389">C8F68E42</p>
+
+<p id="_3b610c94-77a8-a721-3a0c-7adb0daa7207">h：823C4B21 E4BD2DFE 1ED92C60 6653E996 66856315 2FC33F55 D7BFBB9B D9705ADB</p>
+
+<p id="_17db0617-8b98-4f64-e14a-4a558b96d10f">计算 l = (r — h) mod N：</p>
+
+<p id="_f966de2e-fc5d-1ec3-a9d4-968d993a40a2">3406F164 3496DFF8 385C82CF 5F4442B0 123E89AB AF898013 FB13AE36 D9799108</p>
+
+<p id="_a7225d68-162e-90d3-e43e-1bdc1805a325">计算群 G₁ 中的元素 S = [l]ds_A = (x_S, y_S)</p>
+
+<p id="_e0ad6a52-5b84-9918-4c3b-aebc2c50ed5e">坐标 x_S：73BF9692 3CE58B6A D0E13E96 43A406D8 EB98417C 50EF1B29 CEF9ADB4 8B6D598C</p>
+
+<p id="_0a3006db-bad0-1c52-2e77-83e63965fb8b">坐标 y_S：856712F1 C2E0968A B7769F42 A99586AE D139D5B8 B3E15891 827CC2AC ED9BAA05</p>
+
+<p id="_421840c1-2ef9-ae67-551d-26d3aa007ca5">消息 M 的签名为 (h, S)</p>
+
+<p id="_c7590874-aa07-30cc-8dde-9c67cd9cef2c">h：823C4B21 E4BD2DFE 1ED92C60 6653E996 66856315 2FC33F55 D7BFBB9B D9705ADB</p>
+
+<p id="_c94c7014-9c28-e151-4cfb-ca92a4227043">S：04 73BF9692 3CE58B6A D0E13E96 43A406D8 EB98417C 50EF1B29 CEF9ADB4 8B6D598C 856712F1 C2E0968A B7769F42 A99586AE D139D5B8 B3E15891 827CC2AC ED9BAA05</p>
+
+<p id="_4f966130-d9cb-7b7a-4eb7-473a90d7742b">验证步骤中的相关值：</p>
+
+<p id="_f0caa993-d08d-e737-64b7-9fb9329792e0">计算群 G_T 中的元素 g = e(P₁, P_pub-s)：</p>
+
+<p id="_51ab7dd6-c3a4-27b7-2597-50360e56e1f5">(4E378FB5 561CD066 8F906B73 1AC58FEE 25738EDF 09CADC7A 29C0ABC0 177AEA6D , 28B3404A 61908F5D 6198815C 99AF1990 C8AF3865 5930058C 28C21BB5 39CE0000 , 38BFFE40 A22D529A 0C66124B 2C308DAC 92299126 56F62B4F ACFCED40 8E02380F , A01F2C8B EE817696 09462C69 C96AA923 FD863E20 9D3CE26D D889B55E 2E3873DB , 67E0E0C2 EED7A699 3DCE28FE 9AA2EF56 83430786 0839677F 96685F2B 44D0911F , 5A1AE172 102EFD95 DF7338DB C577C66D 8D6C15E0 A0158C75 07228EFB 078F42A6 , 1604A3FC FA9783E6 67CE9FCB 1062C2A5 C6685C31 6DDA62DE 0548BAA6 BA30038B , 93634F44 FA13AF76 169F3CC8 FBEA880A DAFF8475 D5FD28A7 5DEB83C4 4362B439 , B3129A75 D31D1719 4675A1BC 56947920 898FBF39 0A5BF5D9 31CE6CBB 3340F66D , 4C744E69 C4A2E1C8 ED72F796 D151A17C E2325B94 3260FC46 0B9F73CB 57C9014B , 84B87422 330D7936 EABA1109 FA5A7A71 81EE16F2 438B0AEB 2F38FD5F 7554E57A , AAB9F06A 4EEBA432 3A7833DB 202E4E35 639D93FA 3305AF73 F0F071D7 D284FCFB )</p>
+
+<p id="_197d6fe5-6f3c-aa04-d757-9e915d1e67f8">计算群 G_T 中的元素 t = g^{h′}：</p>
+
+<p id="_588c4602-777c-f653-a367-b525c518a42e">(B59486D6 F3AE4649 ADF387C5 A22790E4 2B98051A 339B3403 B17B1F2B 38259EFE , 1632C30A A86001F5 2EEFED51 7AA672D7 0F03AF3E E9197017 EDA43143 6CFBDACE , 2F635B5B 0243F6F4 876A1D91 49EAFAB7 1060EA43 52DE6D4A 83B5F8F3 DF73EFF0 , 3A27F33E 024339B8 3F16E58A E524A5FA A3E7FD00 9568A9FF 23752BC8 DD85B704 , 08208E26 734BC667 31AEE530 692B3AE2 77EA70D6 BBAF8F48 5295D067 E67B3B4F , 1DBDDD78 126E962E 950CEBB3 85C3F7A3 E0A5597F 9C3B9FB3 F5DAC3DA A85FD016 , 189E64A3 C0A0D876 11A83AEC 8F3A3688 C0ABF2F6 4860CF33 1463ACB3 A4AABB04 , 6E3FA26F 762D1A23 71601BE0 0DA702B1 A726273C E843D991 CE5C2EAB AB2EAC6F , A5BCFFD5 40EE56B5 A26CCDA5 66FD8ABC 3615CB7D EA8F240E 0BF46158 16C2B23E , A074A0AA 62A26C28 3F11543C ECDEA524 2113FE2E 982CCBDA 2D495EF6 C05550A6 ,</p>
+
+<p id="_dac06265-d407-6210-c9a9-4af1a83b7e78">2E3F160C 96C16059 5A1034B5 15692066 8A7BEE5E 82E0B8BE 06963FDD BDEB5AAE , 0DCF9EA2 8617B596 5313B917 D556DA0D 3A557C41 12CE1C4A 06B327D7 DC18273D )</p>
+
+<p id="_729b45b0-b747-36b8-a12a-1491386b91a0">计算 h₁ = H₁(ID_A||hid, N)</p>
+
+<p id="_2c25675b-8892-7423-9074-cdc71e427033">ID_A|| hid：416C6963 6501</p>
+
+<p id="_2df6c304-19b6-35c7-2f1d-ae3883e244ab">h₁：2ACC468C 3926B0BD B2767E99 FF26E084 DE9CED8D BC7D5FBF 418027B6 67862FAB</p>
+
+<p id="_341217a5-6956-9656-1753-5642983e0dee">计算群 G₂ 中的元素 P = [h₁]P₂ + P_pub-s = (x_P, y_P)</p>
+
+<p id="_8cf9d953-9b27-a80d-d17a-48af1f50b948">坐标 x_P：(511F2C82 3C7484DD FC16BBC5 3AAD33B7 8D2429AF CF7F8AD8 B72261B4 E1FFCF79 , 7B234E1D 623A172A AA89164A F3E828B4 D0E49CE6 EC5C7FE9 2E657272 250CBAF6 )</p>
+
+<p id="_5a9406e6-e8c8-9723-15bc-253ca5d152ba">坐标 y_P：(4831DD31 3EC39FDA 59F3E14F EBCFF784 8D11875D 805662D2 6969CF70 5D46ED70 , 73B542A6 9058F460 1AC19F23 72036863 68FEC436 C13C2B07 61F9F9B6 E14A36E4 )</p>
+
+<p id="_a282ec9b-c631-631a-b11b-9e01b4e6bf78">计算群 G_T 中的元素 u = e(S′, P)：</p>
+
+<p id="_ea7bca3a-c383-ae57-14f1-77ec7856b778">(A97A1713 04A0316F C8BA21B9 11289C43 71E73B7D 2163AC5B 44F3B525 88EB69A1 , 1838972B F0CA86E1 7147468A 869A3261 FCC27993 AA50E367 27918ED5 ABD71C0C , 291663C4 9DF9B4A8 2B122412 B749BF14 4341F2E2 25645061 45E0B771 73496F50 , ABB3B115 E006FAE8 EC3CB133 F411DF05 B32CFA15 7716082D EEDF7BDB 188966DF , 5FCC7DBD FC714FC8 989E0331 83814227 5EAE6B63 09BAD1DE FE28263A D66E6780 , 48697F5C 62EE4342 325A9EF0 3775A52F 1C0B9D5F B08D99E8 D65A436B 8A9AF05E , 5C53DC7E 4D8A0B75 57920B21 FA5F2E75 B38C4445 F0CF9153 AC412724 0530F5D5 , 01BBD7B3 4565F80C CB452809 3CE9FAFD F6AD84FD 620F3B5B C324DA19 BB665151 , 4AE8D623 18D2BA35 F9494189 100BCD82 F1B1399B 0B148677 00D3D7A2 43D02D3A , 701409A6 6ED452DE C4586735 CF363137 9501DC75 6466F6F1 8E3BC002 722531AE , 7B9A10CE B34F1195 6A04E306 4663D87B 844B452C 3D81C91A 8223938D 1A9ABBC4 , 753A274B 8E9E35AF 503B7C2E 39ABB32B C8674FC8 EC012D8B EBDFFF2F E0985F85 )</p>
+
+<p id="_cbe4c030-3d4f-7e56-c625-5cdba29a0b37">计算群 G_T 中的元素 w′ = u · t：</p>
+
+<p id="_5a9d4800-9457-e112-fd3d-9289da1a9f61">(81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C 4099608F 8612C607 8ACD7563 , 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8 BCA1680F , 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E , 8EAF5D17 9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58 , A543D256 09AE9439 20679194 ED30328B B33FD156 60BDE485 C6B79A7B 32B01398 , 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8 4F7AB1FF 33679BCA 575D6765 , 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED E5440DDF , 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897 , 44643CEA D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5 , 898D6084 8026B7EF B8FCC1B2 442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD , 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92 CAD7D150 1BAE30F7 50B3A9BD , 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53 C8F68E42 )</p>
+
+<p id="_81e4a549-ef52-8641-ac4b-b5ec51072559">计算 h₂ = H₂(M′||w′, N)</p>
+
+<p id="_673ebcb8-a1d1-04d0-13bf-8251f1d3b47f">M′||w′：</p>
+
+<p id="_f3f561c3-f4c0-9b2f-5051-5203566f5496">4368696E 65736520 49425320 7374616E 64617264 81377B8F DBC2839B 4FA2D0E0 F8AA6853 BBBE9E9C</p>
+
+<p id="_dcebc1f8-7ba9-d11c-8b7b-c5f29ab1221b">4099608F 8612C607 8ACD7563 815AEBA2 17AD502D A0F48704 CC73CABB 3C06209B D87142E1 4CBD99E8</p>
+
+<p id="_ef8fa4c8-9150-c610-feec-ba5bb78b4d29">BCA1680F 30DADC5C D9E207AE E32209F6 C3CA3EC0 D800A1A4 2D33C731 53DED47C 70A39D2E 8EAF5D17</p>
+
+<p id="_e2572dc1-9370-f4d3-a8f9-b05b321d9efb">9A1836B3 59A9D1D9 BFC19F2E FCDB8293 28620962 BD3FDF15 F2567F58 A543D256 09AE9439 20679194</p>
+
+<p id="_97246fe3-b3c2-911b-9519-3fe8a790946a">ED30328B B33FD156 60BDE485 C6B79A7B 32B01398 3F012DB0 4BA59FE8 8DB88932 1CC2373D 4C0C35E8</p>
+
+<p id="_2ff5ddc7-68a5-ffef-44c1-e2effd99d7f3">4F7AB1FF 33679BCA 575D6765 4F8624EB 435B838C CA77B2D0 347E65D5 E4696441 2A096F41 50D8C5ED E5440DDF 0656FCB6 63D24731 E8029218 8A2471B8 B68AA993 89926849 9D23C897 55A1A897 44643CEA D40F0965 F28E1CD2 895C3D11 8E4F65C9 A0E3E741 B6DD52C0 EE2D25F5 898D6084 8026B7EF B8FCC1B2 442ECF07 95F8A81C EE99A624 8F294C82 C90D26BD 6A814AAF 475F128A EF43A128 E37F8015 4AE6CB92 CAD7D150 1BAE30F7 50B3A9BD 1F96B08E 97997363 91131470 5BFB9A9D BB97F755 53EC90FB B2DDAE53 C8F68E42</p>
+
+<p id="_7448c30e-3668-d17d-bb20-6c1b5c5b4f6e">h₂：823C4B21 E4BD2DFE 1ED92C60 6653E996 66856315 2FC33F55 D7BFBB9B D9705ADB</p>
+
+<p id="_3793e221-1878-30c7-40fd-20aeb2ae7582">h₂ = h，验证通过。</p>
+</div><div id="_4184d2e3-2712-f65b-b73a-44e5812c4e1a"><h2 id="_1e6dcaad-30a9-09c4-c638-2aace6de1f73"><a class="anchor" href="#_4184d2e3-2712-f65b-b73a-44e5812c4e1a"></a><a class="header" href="#_4184d2e3-2712-f65b-b73a-44e5812c4e1a">13.3　A.3 密钥交换</a></h2>
+
+<p id="_978ee727-9708-624a-c9d9-6b6f936abe36">椭圆曲线方程为：y² = x³ + b</p>
+
+<p id="_91c59cea-7b57-5f27-3163-9a78380fe326">基域特征 q：B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p>
+
+<p id="_b059d3e8-7d6f-0ad0-a475-f4cd607606d4">方程参数 b：05</p>
+
+<p id="_c80eb572-262a-7ebb-fa49-565b075215a9">群 G₁,G₂ 的阶 N：B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p>
+
+<p id="_3efee2c1-91e5-c56a-d993-838852a89467">余因子 cf：1</p>
+
+<p id="_6436d180-feb4-fdf0-fe0c-0be8f00cd46b">嵌入次数 k：12</p>
+
+<p id="_4be72cb2-ef47-7be9-a60c-c928cac2649b">扭曲线的参数 β：√−2</p>
+
+<p id="_301dd272-71d2-18e5-e7d0-846a5ed51158">群 G₁ 的生成元 P₁ = (x_P1, y_P1)</p>
+
+<p id="_55b1d8e7-4571-1c99-8e57-25f2b57fb895">坐标 x_P1：93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p>
+
+<p id="_eb26d28a-c1bd-803d-c635-706ec9303a3a">坐标 y_P1：21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p>
+
+<p id="_e173c1b2-79e1-fd0c-d4e0-88cfc6bd8e47">群 G₂ 的生成元 P₂ = (x_P2, y_P2)</p>
+
+<p id="_988c1c17-97db-56d0-aedd-29d536ffbc70">坐标 x_P2：(85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141 , 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B )</p>
+
+<p id="_c6835b9e-93b6-1ae9-7065-68e99da41719">坐标 y_P2：(17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96 , A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7 )</p>
+
+<p id="_c0d628b8-58ec-4190-f97f-2a7b4b9bcf66">双线性对的识别符 eid：0x04</p>
+
+<p id="_557b0d2b-f0d0-cdd8-d3a3-403700d799b1">加密主密钥和用户加密密钥产生过程中的相关值：</p>
+
+<p id="_e4e08182-670f-5df3-0377-e94f0436c23d">加密主私钥 ke：02E65B 0762D042 F51F0D23 542B13ED 8CFA2E9A 0E720636 1E013A28 3905E31F</p>
+
+<p id="_6fb6b8f7-af7c-1e97-90f9-33329d8f8c0d">加密主公钥 P_pub-e = [ke]P₁ = (x_Ppub-e , y_Ppub-e)</p>
+
+<p id="_59bbe634-565c-dbd9-8e84-b4297f3523f2">坐标 x_Ppub-e：91745426 68E8F14A B273C094 5C3690C6 6E5DD096 78B86F73 4C435056 7ED06283</p>
+
+<p id="_31afe525-8e04-0489-0b07-86a3ce60777a">坐标 y_Ppub-e：54E598C6 BF749A3D ACC9FFFE DD9DB686 6C50457C FC7AA2A4 AD65C316 8FF74210</p>
+
+<p id="_079aef2d-fbc5-1b8d-5172-b3d9f49aa54e">加密私钥生成函数识别符 hid：0x03</p>
+
+<p id="_a201b47d-c80d-f90a-485e-4fc343b02c75">实体 A 的标识 ID_A：Alice</p>
+
+<p id="_2bc9d962-35db-dc75-067c-757cd0b6ac2f">ID_A 的 16 进制表示：416C6963 65</p>
+
+<p id="_fb87481e-22d4-8ec5-9cba-a4997d6c9d85">在有限域 F_N 上计算 t₁ = H₁(ID_A||hid, N)+ke</p>
+
+<p id="_ab4aaa30-e3cf-1b73-aa15-b812f70c7ff4">ID_A||hid：416C6963 6503</p>
+
+<p id="_969b1201-533e-b4a5-f592-f3266307d23e">H₁(ID_A||hid, N)：32DEE8AA D2DF2DB7 2C087F89 AA5FDA45 1B94D31A BD03F8E3 6A057FE2 CD160014</p>
+
+<p id="_0ef519c6-6536-8306-7628-9778c17b60e7">t₁：32E1CF05 DA41FDFA 21278CAC FE8AEE32 A88F01B4 CB75FF19 8806BA0B 061BE333</p>
+
+<p id="_b4fb1b67-7116-05ab-2fbb-9a3d36ad2644">在有限域 F_N 上计算 t₂ = ke · t₁⁻¹</p>
+
+<p id="_123bccee-024e-ead4-2993-d3887f11a478">t₂：8C6C41DE ECB6FDDA 9E304420 13EF97E8 1FC55EEC 23ECDD47 500B3E30 156438EB</p>
+
+<p id="_54f112c3-ee35-338e-b9be-730fab9e97d1">计算 de_A = [t₂]P₂ = (x_deA, y_deA)：</p>
+
+<p id="_3cca21bd-782a-37dc-0e6a-a5fbbff066f8">坐标 x_deA：(4C5EC9C8 CA8DEBA2 38CC3E50 0458F514 7911F225 1A4BD0AA 903BB5F8 D5FD23B4 , 0360DBBD D69A0573 0775BB3F 8AD799CC 571DCB88 3D417B8D 239302BD 90097C6B )</p>
+
+<p id="_de357ad3-0da5-fe3b-12ab-8bb283113073">坐标 y_deA：(21F05A64 F6592874 00F2D202 72329F2A 80EB6076 7C9FF9D2 3CE8046A F5C950D0 , 68AFFFD5 03C768A7 65731F62 FC3CB7B7 705456D4 0830E868 CC17A7F9 51855678 )</p>
+
+<p id="_5c931d94-a038-76bb-9986-dcd8adcdbfdd">实体 B 的标识 ID_B：Bob</p>
+
+<p id="_b334e1e2-7f38-d47f-2efe-c7734d1cc183">ID_B 的 16 进制表示：426F62</p>
+
+<p id="_39987eb7-3052-9a43-94cd-6e43828392aa">在有限域 F_N 上计算 t₃ = H₁(ID_B|| hid, N)+ke</p>
+
+<p id="_34b52e1b-42e7-2be9-7c08-2b8d2c8c0a79">ID_B|| hid：426F6203</p>
+
+<p id="_6b5b59ef-f22b-05db-f3ac-83278ee56891">H₁(ID_B|| hid, N)：9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p>
+
+<p id="_97042733-325d-4f98-8d12-39f0a5525920">t₃：9CB4DC83 9443B553 38ED7F57 99AE13B0 8EDAD6AC B667F836 69868EA2 5DBE0A35</p>
+
+<p id="_94a3f529-3198-7d59-e075-c7dce43e6140">在有限域 F_N 上计算 t₄ = ke · t₃⁻¹</p>
+
+<p id="_19937a5e-af49-d72d-9e37-3d38c23f2f76">t₄：965F05D0 1B5E3284 145DAB2C AC0C9EF0 362FF06A 82A0ECEE A92CA016 C294946F</p>
+
+<p id="_638e83f9-a502-c632-fd6b-2a6780b2d79f">计算 de_B = [t₄]P₂ = (x_deB, y_deB)</p>
+
+<p id="_6f866377-df5b-6b8c-7085-1b21e4c5733a">坐标 x_deB：(713E27FB 1C09A61A 08626545 78D4A645 0E1493EF EC23DB0F 7C428B99 DDFDDDE8 , 0D9C3B42 2AEBB8AB FC847D8A AB1348B6 F96F103D CEDCD7A5 DC907103 6706AF22 )</p>
+
+<p id="_3dba984c-417b-719a-17c0-f74aa392d2c8">坐标 y_deB：(83F7CED7 74B11E44 D56FD481 37E97AC7 51BDF497 E442DCFE AD941199 8293A4D9 , 011D5E96 6FEDB249 E02F1A53 9E362C42 CD9E70D0 CE83F33D E494583F 6DD04276 )</p>
+
+<p id="_34f6e55d-617b-7c4a-3b5b-7504904c8f71">交换密钥的长度 klen：0×80</p>
+
+<p id="_e04acc1a-4379-3169-2ab9-ab09e23410ce">密钥交换步骤 A1～A4 中的相关值:</p>
+
+<p id="_a3260124-5037-fbdc-df7c-d9537f1a9316">计算 Q_B=[H₁(ID_B||hid, N)]P₁+P_pub-e = (x_QB, y_QB)</p>
+
+<p id="_9f3ed5ee-08e4-762c-933c-2ed3600638ac">ID_B|| hid: 426F6203</p>
+
+<p id="_e9686412-6f59-1b41-a2de-d19157514efe">H₁(ID_B||hid, N): 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p>
+
+<p id="_095d08a9-5185-5660-25f3-2bb2a74f4fc9">坐标 x_QB: 6D57AED3 264CA6E0 A1E35C94 369142B4 94504FAE E3C2C146 6B1A046D CE67FE22</p>
+
+<p id="_f950cd0e-c4cb-9443-a71c-4f7b7ebc9d32">坐标 y_QB: 2336CA2B 93CDB461 5BC395AC 9D0F158B 0160F636 C3DD3862 364A15C5 C5218B9B</p>
+
+<p id="_e266c64b-9643-817c-a79a-30093f751f59">取 r_A 为: 5879 DD1D51E1 75946F23 B1B41E93 BA31C584 AE59A426 EC1046A4 D03B06C8</p>
+
+<p id="_f8874d85-db22-c8e7-9e28-a84688874d97">计算 R_A = [r_A]Q_B = (x_RA, y_RA)</p>
+
+<p id="_3930049a-1c1e-895e-6043-83db5d7eaffc">坐标 x_RA: 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC</p>
+
+<p id="_ccd98234-883c-2e61-d2d9-de4c3840d57e">坐标 y_RA: 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726</p>
+
+<p id="_3592b4af-681d-67c0-a91c-5570824ef78d">密钥交换步骤 B1～B7 中的相关值:</p>
+
+<p id="_d2106953-383d-8021-cbd1-e952b51303bd">计算 Q_A = [H₁(ID_A|| hid, N)]P₁ + P_pub-e = (x_QA, y_QA)</p>
+
+<p id="_0323af02-2fe9-7f18-b44b-0b5764a22cd3">ID_A|| hid: 416C6963 6502</p>
+
+<p id="_bd89e194-8eec-117d-8f95-5e7bd65d8f1b">H₁(ID_A|| hid, N): 32DEE8AA D2DF2DB7 2C087F89 AA5FDA45 1B94D31A BD03F8E3 6A057FE2 CD160014</p>
+
+<p id="_83b55f73-f1a0-c772-5ba9-6946e8db2b0b">坐标 x_QA: 1CF00974 AB8AE009 7EAFFDDC B2425184 16DF388A 7DEBAF8B D1C2AE23 DA028C26</p>
+
+<p id="_b58564ab-7f66-e870-5289-415ccc4a3efb">坐标 y_QA: 97D25B78 504195C4 19600AAB B38E7D2B BACFC13D B28DC48D 371A2651 BB1820DA</p>
+
+<p id="_4acd006e-d9cc-5581-052c-8bd9cf0ea878">取 r_B 为: 018B98 C44BEF9F 8537FB7D 071B2C92 8B3BC65B D3D69E1E EE213564 905634FE</p>
+
+<p id="_1221b9cd-4420-95a3-97e8-05716a4f96cc">计算 R_B = [r_B]Q_A = (x_RB, y_RB)</p>
+
+<p id="_56d2e38c-f628-2d8c-f715-884a56a33591">坐标 x_RB: 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828</p>
+
+<p id="_9d2ddfe6-c1cd-d6d6-b385-ffea69654629">坐标 y_RB: 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p>
+
+<p id="_2071e413-c204-3f84-dc65-8f11f5107a2c">计算 g₁ = e(R_A, de_B):</p>
+
+<p id="_f5aed50b-0156-48eb-352d-5bcf51839d6c">(28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134, 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1, A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E, 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40, 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1, 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB, 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05, 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D, 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC, 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93, 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765, 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437)</p>
+
+<p id="_20e36a4f-29fc-5e85-df29-8b0446d300b0">计算 g₂ = e(P_pub-e, P₂)^{r_B}:</p>
+
+<p id="_357a222d-9daf-cf76-7630-3f9f3a6303ec">(1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492, 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7, 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612, 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38, 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D, 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D, 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5, 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857, 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E, 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859, 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79, 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6)</p>
+
+<p id="_04b17e0f-cf26-520c-5c3e-326f7a51dac7">计算 g₃ = g₁^{r_A}:</p>
+
+<p id="_6d8eb67f-4054-cccf-e3ce-5f124017e0cc">(A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7, 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2, 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204, 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2, ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01, B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795, 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851, 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827, 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F, 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133, 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D, 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148)</p>
+
+<p id="_8dfc426a-12dd-aefc-fd8f-1d1aecfb9bd2">计算 SK_B = KDF(ID_A||ID_B||R_A||R_B||g₁||g₂||g₃, klen)</p>
+
+<p id="_5972db79-530b-1bda-8cf4-9030f4b2c29c">ID_A||ID_B||R_A||R_B||g₁||g₂||g₃:</p>
+
+<p id="_97094eb0-371d-5247-5097-87bb46a6ed96">416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE 28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1 A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437</p>
+
+<p id="_7afaa9cc-6ba5-65c1-51d9-564cc1b3bd46">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04</p>
+
+<p id="_8ff87e42-bbf4-d91a-afeb-11a987fb833f">68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258</p>
+
+<p id="_45d67184-8e60-bf89-5dcd-6d8efcd35390">2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9</p>
+
+<p id="_dd79116d-3217-4f83-d8be-642cefa167ee">A17C9D11 A5A6B148</p>
+
+<p id="_edbd8d16-2168-e97a-f331-a81837e07352">SK_B: 68B20D30 77EA6E2B 82531583 6FDBC633</p>
+
+<p id="_884e22a6-970b-3371-0ce1-be403de9ed95">计算选项 S_B = Hash(0×82||g₁||Hash(g₂||g₃||ID_A||ID_B||R_A||R_B))</p>
+
+<p id="_c1e1a6b3-29b7-f269-d0ce-894c786bbc6d">g₂||g₃||ID_A||ID_B||R_A||R_B:</p>
+
+<p id="_39bdd51a-c9d0-a881-9fb0-d08830d3962b">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148 416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p>
+
+<p id="_2533bb8b-3c19-b91d-af07-1eaa09785c52">Hash(g₂||g₃||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_fa9810cd-c034-5702-721f-07531e15444a">B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p>
+
+<p id="_10c9da32-962c-debe-3173-0ff6189f9f73">0×82||g₁||Hash(g₂||g₃||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_d7f31dbc-21aa-58df-7bd3-2dbc205884e4">8228542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p>
+
+<p id="_0058eb0a-6dba-3be7-b527-d147ed0267c3">选项 S_B：E122B3BF A8965562 AA0A4A92 B671A193 352F2832 8A129BFF 45C4DD26 2EBCB9EE</p>
+
+<p id="_3e0bdd4a-380f-a5ea-066b-a92647d0556d">密钥交换步骤 A5～A8 中的相关值:</p>
+
+<p id="_44e622b5-e409-b11d-600c-ef1e5f789fa7">计算 g₁′ = e(P_pub-e, P₂)^{r_A}:</p>
+
+<p id="_33ce207b-d59a-da6e-108f-a73b8d0966a4">(28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134, 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1, A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E, 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40, 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1, 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB, 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05, 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D, 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC, 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93, 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765, 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437)</p>
+
+<p id="_4c5c2bb2-ffa5-ee87-1716-78ad828a84ca">计算 g₂′ = e(R_B, de_A):</p>
+
+<p id="_b0408468-36ac-979a-d97d-2b2bc464e381">(1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492, 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7, 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612, 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38, 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D, 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D, 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5, 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857, 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E, 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859, 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79, 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6)</p>
+
+<p id="_904e5db3-fce1-bfd3-c91d-57413d6197e9">计算 g₃′ = (g₂′)^{r_A}:</p>
+
+<p id="_d69612bc-4025-f757-f8d2-91640cb6d549">(A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7, 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2, 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204, 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2, ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01, B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795, 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851, 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827, 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F, 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133, 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D, 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148)</p>
+
+<p id="_501af218-94da-1f6a-214c-0fe82b221efe">计算选项 S₁ = Hash(0×82||g₁′||Hash(g₂′||g₃′||ID_A||ID_B||R_A||R_B))</p>
+
+<p id="_5d48d86b-c717-0d18-fa44-051069492515">g₂′||g₃′||ID_A||ID_B||R_A||R_B:</p>
+
+<p id="_0dbbac36-3f88-5aa6-f52d-d2bc1c52b251">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148 416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p>
+
+<p id="_9edc5f5c-dfa2-ec5e-4749-df9e5d901153">Hash(g₂′||g₃′||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_6fc60630-1252-ce3e-2ae7-0d0b918268fe">B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p>
+
+<p id="_651fc661-5b2f-dfe4-3152-eb26415a0514">0×82||g₁′||Hash(g₂′||g₃′||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_45470758-9ab1-f5ba-85ee-0428e1218cf8">8228542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p>
+
+<p id="_65d3febc-b145-16f7-7188-5af0f9271cdd">选项 S₁：E122B3BF A8965562 AA0A4A92 B671A193 352F2832 8A129BFF 45C4DD26 2EBCB9EE</p>
+
+<p id="_16d426ea-e077-2a1c-cc3f-ba90385e3505">计算 SK_A = KDF(ID_A||ID_B||R_A||R_B||g₁′||g₂′||g₃′, klen)</p>
+
+<p id="_74ebec0d-c231-e6b3-67cb-26d56f5dcaae">ID_A||ID_B||R_A||R_B||g₁′||g₂′||g₃′:</p>
+
+<p id="_060e2785-ec23-b77f-1ecc-532452307719">416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE 28542FB6 954C84BE 6A5F2988 A31CB681 7BA07819 66FA83D9 673A9577 D3C0C134 5E27C19F C02ED9AE 37F5BB7B E9C03C2B 87DE0275 39CCF03E 6B7D36DE 4AB45CD1 A1ABFCD3 0C57DB0F 1A838E3A 8F2BF823 479C978B D1372305 06EA6249 C891049E 34974779 13AB89F5 E2960F38 2B1B5C8E E09DE0FA 498BA95C 4409D630 D343DA40 4FEC9347 2DA33A4D B6599095 C0CF895E 3A7B993E E5E4EBE3 B9AB7D7D 5FF2A3D1 647BA154 C3E8E185 DFC33657 C1F128D4 80F3F7E3 F1680120 8029E194 34C733BB 73F21693 C66FC237 24DB2638 0C526223 C705DAF6 BA18B763 A68623C8 6A632B05 0F63A071 A6D62EA4 5B59A194 2DFF5335 D1A232C9 C5664FAD 5D6AF54C 11418B0D 8C8E9D8D 905780D5 0E779067 F2C4B1C8 F83A8B59 D735BB52 AF35F567 30BDE5AC 861CCD99 78617267 CE4AD978 9F77739E 62F2E57B 48C2FF26 D2E90A79 A1D86B93 9B1CA08F 64712E33 AEDA3F44 BD6CB633 E0F72221 1E344D73 EC9BBEBC 92142765 6BA584CE 742A2A3A B41C15D3 EF94EDEB 8EF74A2B DCDAAECC 09ABA567 981F6437 1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148</p>
+
+<p id="_d8be7f23-758e-2719-6f01-da967de37efa">SK_A: 68B20D30 77EA6E2B 82531583 6FDBC633</p>
+
+<p id="_a9ab09cf-6f2b-ec7e-35a8-f6e03392a950">计算选项 S_A = Hash(0×83||g₁′||Hash(g₂′||g₃′||ID_A||ID_B||R_A||R_B)):</p>
+
+<p id="_44e3f94c-4f65-c92c-552f-add378056928">g₂′||g₃′||ID_A||ID_B||R_A||R_B:</p>
+
+<p id="_8c8b5098-fa71-ec5c-2b05-60e255d399f2">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 8228542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F187A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p>
+
+<p id="_1822a864-2280-c8b1-417e-4ab80a85677a">Hash(g₂′||g₃′||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_8dd1805f-c259-03fd-f74f-6c4dbc3a5b79">B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p>
+
+<p id="_b765455a-72d9-d59d-2810-13b85cc04029">0×83||g₁′||Hash(g₂′||g₃′||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_c7c80583-fbde-f19f-27d9-7a17a6b96e80">8328542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB 52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p>
+
+<p id="_1561d895-d41f-0bc5-a616-7d94bc4fe450">选项 S_A：6CD52312 17E73D80 548A1A65 DED17849 3F4282E6 E471FE3E F62271EA 758470E6</p>
+
+<p id="_44f24fa5-23d8-d656-7bd3-2d331b60a8ba">密钥交换步骤 B8 中的相关值:</p>
+
+<p id="_9d1054b5-3e5d-455a-54b2-9bb2c4bc4897">计算选项 S₂ = Hash(0×83||g₁||Hash(g₂||g₃||ID_A||ID_B||R_A||R_B))</p>
+
+<p id="_c38ec806-74fe-ca05-107e-8155484f4cdf">g₂||g₃||ID_A||ID_B||R_A||R_B:</p>
+
+<p id="_86b6a031-911e-49ce-08d0-9e3338b1d9f4">1052D6E9 D13E3819 09DFF7B2 B41E13C9 87D0A906 8423B769 480DACCE 6A06F492 5FFEB92A D870F97D C0893114 DA22A44D BC9E7A8B 6CA31A0C F0467265 A1FB48C7 2C5C3B37 E4F2FF83 DB33D98C 0317BCBB BBF4AC6D F6B89ECA 58268B28 0045E612 6CED9E2D 7C9CD3D5 AD630DEF AB0B8315 06218037 EE0F861C F9B43C78 434AEC38 0AE7BF3E 1AEC0CB6 7A034409 06C7DFB3 BCD4B6EE EBB7E371 F0094AD4 A816088D 98DBC791 D0671CAC A12236CD F8F39E15 AEB96FAE B39606D5 B04AC581 746A663D 00DD2B74 16BAA911 72E89D53 09D834F7 8C1E31B4 483BB971 85931BAD 7BE1B9B5 7EBAC034 9F854446 9E60C32F 6075FB04 68A68147 FF013537 DF792FFC E024F857 10CC2B56 1A62B62D A36AEFD6 0850714F 49170FD9 4A0010C6 D4B651B6 4F3A3A5E 58C9687B EDDCD9E4 FEDAB16B 884D1FE6 DFA117B2 AB821F74 E0BF7ACD A2269859 2A430968 F1608606 1904CE20 1847934B 11CA0F9E 9528F5A9 D0CE8F01 5C9AEA79 934FDDA6 D3AB48C8 571CE235 4B79742A A498CB8C DDE6BD1F A5946345 A1A652F6 A76B6777 AD87C912 4C7D7065 F74808DB 2E80371C 70471580 B0C7C457 A79EA5E7 242FA31F F8E139FA E169A169 92F5F029 162664CE 78B33332 4B3BDB4C 682BF9B2 0626D64D CE603F33 2E9593F6 2B67A6B0 02DEB6DD 2E7D4FAD 3F33C38F 202DE204 53274906 11B2AE6F 849CF779 B9B74AD9 BA6CF397 F6132612 0777CE46 92F85DC2 ADC269D1 B6233258 2D823132 A9712754 77A0CF1D CCF4B2BF 096D9110 F74E2A01 B1ED0650 2333B2AB 1AE697EA 34F2EF8C 6E47B043 1831706C B5AFCD75 754FA795 28F65B36 51E184BC ED030661 EE4A8D67 0FBAE267 96E8CDB6 6F388ED6 644AF851 885C7F92 4CC7CB20 968AA50E 8230A3B3 9C2BB5DD 4D753D94 BE5DD9A4 272CF827 0DA649CB 8A63172F 8FB028CD 951E7621 5824A4EE 28405D3C 5E5DFDA6 C7CE293F 4A40AC8F C5B7168F A54AD3D0 B81A0F8F 50C16436 6CCDEC1C 9A40DCE9 F0A31133 35D89EAE B36F4D31 BB671306 4CDA8835 E2AA4529 F4212932 7C6F7E8A B760654D 58D17E44 8F6D5CBC A66BD7E3 3810D270 DD3B9436 B1BF46B9 A17C9D11 A5A6B148 416C6963 65426F62 767A4BED 09FFBB52 29D9CAA1 65548FFA 8284A315 B15FBA86 4887A9AF A5B755FC 02A4E503 51092133 252BA616 09779B45 5DF9C4A0 109ACE24 1485A955 D5B81726 8168903E 4A56DC41 17387217 C0AA55AB 72A5F6A7 8973E612 A58AABE2 A5BBC828 7E07CE2D 3B285A56 148D66FC 64FE0ED9 28BA902C 1FDA056C 0083AF2C B66528AE</p>
+
+<p id="_51bd0c33-373e-1444-e143-857bc0c84768">Hash(g₂||g₃||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_7718cf45-e896-0010-8b14-d71c55c3f07d">B6F6F71E FCEA0E02 DF198422 28AD50A9 EFD7A4B2 F12DAFE2 BE354AD0 107547F1</p>
+
+<p id="_12db3421-0a95-6d51-a7d7-fd26f75f86cb">0×83||g₁||Hash(g₂||g₃||ID_A||ID_B||R_A||R_B):</p>
+
+<p id="_0ffec1c5-c2a7-7435-0189-46edf44ec46d">8328542F B6954C84 BE6A5F29 88A31CB6 817BA078 1966FA83 D9673A95 77D3C0C1 345E27C1 9FC02ED9 AE37F5BB 7BE9C03C 2B87DE02 7539CCF0 3E6B7D36 DE4AB45C D1A1ABFC D30C57DB 0F1A838E 3A8F2BF8 23479C97 8BD13723 0506EA62 49C89104 9E349747 7913AB89 F5E2960F 382B1B5C 8EE09DE0 FA498BA9 5C4409D6 30D343DA 404FEC93 472DA33A 4DB65990 95C0CF89 5E3A7B99 3EE5E4EB E3B9AB7D 7D5FF2A3 D1647BA1 54C3E8E1 85DFC336 57C1F128 D480F3F7 E3F16801 208029E1 9434C733 BB73F216 93C66FC2 3724DB26 380C5262 23C705DA F6BA18B7 63A68623 C86A632B 050F63A0 71A6D62E A45B59A1 942DFF53 35D1A232 C9C5664F AD5D6AF5 4C11418B 0D8C8E9D 8D905780 D50E7790 67F2C4B1 C8F83A8B 59D735BB</p>
+
+<p id="_ff8c106e-bdaa-6998-b1de-2d96bb55f239">52AF35F5 6730BDE5 AC861CCD 99786172 67CE4AD9 789F7773 9E62F2E5 7B48C2FF 26D2E90A 79A1D86B 939B1CA0 8F64712E 33AEDA3F 44BD6CB6 33E0F722 211E344D 73EC9BBE BC921427 656BA584 CE742A2A 3AB41C15 D3EF94ED EB8EF74A 2BDCDAAE CC09ABA5 67981F64 37B6F6F7 1EFCEA0E 02DF1984 2228AD50 A9EFD7A4 B2F12DAF E2BE354A D0107547 F1</p>
+
+<p id="_ed92e9ec-2290-a734-9d63-54340046edcc">选项 S₂：6CD52312 17E73D80 548A1A65 DED17849 3F4282E6 E471FE3E F62271EA 758470E6</p>
+
+<p id="_92330d08-4f77-a79e-d087-dceee241d762">S₂=S_A，从 A 到 B 的密钥确认成功。</p>
+</div><div id="_c0ae3a7f-1c62-361c-65b2-2a9ea746dc8f"><h2 id="_ab558a32-8cf6-b29d-aa2a-5d8de35fb529"><a class="anchor" href="#_c0ae3a7f-1c62-361c-65b2-2a9ea746dc8f"></a><a class="header" href="#_c0ae3a7f-1c62-361c-65b2-2a9ea746dc8f">13.4　A.4 密钥封装</a></h2>
+
+<p id="_5375bfb3-defa-b2f1-e47e-926628a8210d">椭圆曲线方程为：y² = x³ + b</p>
+
+<p id="_eeb528d7-f163-2b9b-82f5-8657871d29c8">基域特征 q：B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p>
+
+<p id="_3134950a-fe40-9acb-2e93-58524f4739df">方程参数 b：05</p>
+
+<p id="_ce51257f-1810-a858-01eb-ca6f89e73fc0">群 G₁,G₂ 的阶 N：B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p>
+
+<p id="_396ec766-c99a-0d6b-53d2-c97dcd68abf7">余因子 cf：1</p>
+
+<p id="_50669346-20c6-dea3-aaa2-510e47fb08ad">嵌入次数 k：12</p>
+
+<p id="_b8d94e9a-620c-f9fd-c133-cebee1e831ee">扭曲线的参数 β：√−2</p>
+
+<p id="_966685c5-143d-f712-02a7-1001f29838ad">群 G₁ 的生成元 P₁ = (x_P1, y_P1)</p>
+
+<p id="_c71c3f6f-7877-bf60-e2cc-dffd98025b0d">坐标 x_P1：93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p>
+
+<p id="_12e46bb4-df36-b8b3-aea1-4355c738905e">坐标 y_P1：21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p>
+
+<p id="_1f51e516-18f1-20f3-0bd3-6bfca4058bf6">群 G₂ 的生成元 P₂ = (x_P2, y_P2)</p>
+
+<p id="_c6338ea4-dd49-57c8-9419-809d753a2c1c">坐标 x_P2：(85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141, 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B)</p>
+
+<p id="_00b51fe2-8e99-fb99-cc16-cae9094bb188">坐标 y_P2：(17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96, A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7)</p>
+
+<p id="_ffcc88c7-d45c-6e85-6760-f24b6a9e0327">双线性对的识别符 eid：0x04</p>
+
+<p id="_ba8dce09-79f1-982f-4ab4-adb9a0bf1134">加密主密钥和用户密钥产生过程中的相关值：</p>
+
+<p id="_648af26e-00c0-a4fb-ff13-563391665dba">加密主私钥 ke：01EDEE 3778F441 F8DEA3D9 FA0ACC4E 07EE36C9 3F9A0861 8AF4AD85 CEDE1C22</p>
+
+<p id="_64395375-35d6-6f85-6a1d-5a489060f3a2">加密主公钥 P_pub-e = [ke]P₁ = (x_Ppub-e , y_Ppub-e)</p>
+
+<p id="_b7099bd3-7ba7-ebba-2677-1ad8e2a39cc0">坐标 x_Ppub-e：787ED7B8 A51F3AB8 4E0A6600 3F32DA5C 720B17EC A7137D39 ABC66E3C 80A892FF</p>
+
+<p id="_0fb1f184-dda2-d575-e93f-3e9be6ac6016">坐标 y_Ppub-e：769DE617 91E5ADC4 B9FF85A3 1354900B 20287127 9A8C49DC 3F220F64 4C57A7B1</p>
+
+<p id="_ad303421-3202-ae8b-0e81-887e47ea3fc0">加密私钥生成函数识别符 hid：0x03</p>
+
+<p id="_27fe79ef-af6f-a470-54f7-41dd8592ecf7">实体 B 的标识 ID_B：Bob</p>
+
+<p id="_f5ef8037-5c03-f3a9-13f5-f4a38c1d7ff2">ID_B 的 16 进制表示：426F62</p>
+
+<p id="_70f4479c-5898-d547-aba3-33eb7aba3c1c">在有限域 F_N 上计算 t₁ = H₁(ID_B||hid, N)+ke</p>
+
+<p id="_c3668fdd-3f13-b6ad-ba61-1843f7675ebf">ID_B||hid：426F6203</p>
+
+<p id="_19c482ea-300c-d2d1-81b1-e03ce03cbe9d">H₁(ID_B||hid, N)：9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p>
+
+<p id="_815efe24-43a8-9fe4-72f1-3474d68064d3">t₁：9CB3E416 C459D952 3CAD160E 3F8DCC11 09CEDEDB E78FFA61 D67A01FF F3964338</p>
+
+<p id="_efc74161-286b-d962-1739-56b9f3ebb2cf">在有限域 F_N 上计算 t₂ = ke · t₁⁻¹</p>
+
+<p id="_a535e695-09db-247d-5e58-508cddf51b13">t₂：864E4D83 91948B37 535ECFA4 4C3F8D4E 545ADA50 2FF8229C 7C32F529 AF406E06</p>
+
+<p id="_97aa540c-dc9a-2fcc-7caf-6d874ad53fc7">计算 de_B = [t₂]P₂ = (x_deB, y_deB)：</p>
+
+<p id="_61d6826e-7c3f-5402-f905-a849766159d7">坐标 x_deB：(94736ACD 2C8C8796 CC4785E9 38301A13 9A059D35 37B64141 40B2D31E ECF41683, 115BAE85 F5D8BC6C 3DBD9E53 42979ACC CF3C2F4F 28420B1C B4F8C0B5 9A19B158)</p>
+
+<p id="_25f82784-6f51-10c6-5d95-88740245ae90">坐标 y_deB：(7AA5E475 70DA7600 CD760A0C F7BEAF71 C447F384 4753FE74 FA7BA92C A7D3B55F, 27538A62 E7F7BFB5 1DCE0870 4796D94C 9D56734F 119EA447 32B50E31 CDEB75C1)</p>
+
+<p id="_d6251c2a-5f11-15eb-021d-bccb0339bdcb">封装密钥的长度:0100</p>
+
+<p id="_a462563a-a187-9a56-2d9c-5d6ba9025a5b">密钥封装步骤 A1～A7 中的相关值:</p>
+
+<p id="_cfa2d7dd-0de3-d5e8-0e65-34aaad0fdfd4">计算 Q_B = [H₁(ID_B||hid, N)]P₁ + P_pub-e = (x_QB, y_QB)</p>
+
+<p id="_c0008265-8c6f-761b-88b4-2612742077eb">ID_B||hid: 426F6203</p>
+
+<p id="_dc52bd0e-0b6e-0db0-f0c7-989c04bde681">H₁(ID_B||hid, N): 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p>
+
+<p id="_678601a1-e736-005f-0eff-0b2a2c96d7b1">坐标 x_QB: 709D1658 08B0A43E 2574E203 FA885ABC BAB16A24 0C4C1916 552E7C43 D09763B8</p>
+
+<p id="_c53e0a8e-eeb2-34a4-9d1b-48060a19b668">坐标 y_QB: 693269A6 BE2456F4 33337582 74786B60 51FF87B7 F198DA4B A1A2C6E3 36F51FCC</p>
+
+<p id="_8c165826-e314-e932-9527-950341f81fab">产生随机数 r: 7401 5F8489C0 1EF42704 56F9E647 5BFB602B DE7F33FD 482AB4E3 684A6722</p>
+
+<p id="_15decdf5-db88-929f-fc0e-f716ce94de4f">计算 C = [r]Q_B = (x_C, y_C)</p>
+
+<p id="_a4f8477f-bab0-be1e-382e-229bedc5a2b5">坐标 x_C: 1EDEE2C3 F4659144 91DE44CE FB2CB434 AB02C308 D9DC5E20 67B4FED5 AAAC8A0F</p>
+
+<p id="_230ab91a-d823-2eb8-1060-353426d0d7f8">坐标 y_C: 1C9B4C43 5ECA35AB 83BB7341 74C0F78F DE81A533 74AFF3B3 602BBC5E 37BE9A4C</p>
+
+<p id="_427e0a56-bf09-bbab-cce5-e5e66876096d">计算 g = e(P_pub-e, P₂):</p>
+
+<p id="_f3e838f8-3adc-8d16-82ad-737f66ee25d0">(9746FC5B 231CEDF3 6F835C47 893D63C6 FF652BCB 92375CE3 C2AB256D 1FD56413, 232A2F80 CFBAE061 F196BB99 213D5030 6648AC33 CDC78E8F 8A1563FF BF3BD3EB, 68E8A16C 0AC905F6 92904ABC C004B1AC F12106BD 0A15B6E7 08D76E72 B9288EF2, 9436A60C 403F4F8B AC4DD3E3 93E25419 E634FC2B 3DAF247F 6092A802 F60D5C58, A140EAEF 3893D574 CB83C01D 951A53F5 1975760B E57F3BBD 89817498 D2158352, 95A2BCCE 25359D03 3FC654BD 6A9E462E 5BD0686F F6DDD745 5F71FFF1 5AFFD3F0, B0432019 0B1E90CE DF6AC570 147A23AE 6F0EAE45 034E6C62 124DD6E8 978F78AD, A504E3B4 3C1DD367 94217FA1 B05AC046 C4131854 C3D3E3A5 B5967A64 A861F0A2, 897F7B35 D1C0E21D 84D75CFF AC08C73E 744A16A4 7EE76E28 A0B03849 888D10FF, 24443BB4 24B12C41 EAF6D34D 92520590 1F5CBA59 CFEBA352 24660DB3 848B0BF5, 0825403F B3F681AB 2B036DBB A25483D5 CB98BD56 F3DF95F0 A7A705A2 F6FD804B, 9CE7BC68 062182CF 5D9F4A98 C5A4ED1F 3B4CE4EA 817D19ED 7EF2CE98 E6F5864D)</p>
+
+<p id="_9f991070-5f7a-90ab-b8d4-475150b1826e">计算 w = g^r:</p>
+
+<p id="_c9ab1343-4079-6fc8-9a74-840846b58668">(8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D, 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674, 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0, 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861, 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798, 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C, AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696, A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203, 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D, 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7, A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0, 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242)</p>
+
+<p id="_28e5cccb-d159-3c8a-333f-d64c0f3a9ad1">计算 K = KDF(C||w||ID_B, klen)</p>
+
+<p id="_c5d941f9-24ab-8e92-9d1d-3312a7964a0a">C||w||ID_B:</p>
+
+<p id="_e46e832f-6660-760a-bc79-6b7737ccb159">1EDEE2C3 F4659144 91DE44CE FB2CB434 AB02C308 D9DC5E20 67B4FED5 AAAC8A0F 1C9B4C43 5ECA35AB 83BB7341 74C0F78F DE81A533 74AFF3B3 602BBC5E 37BE9A4C 8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696 A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7 A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242 426F62</p>
+
+<p id="_73e92058-b7c3-2b2f-c50d-0185eb007af3">K: 4FF5CF86 D2AD40C8 F4BAC98D 76ABDBDE 0C0E2F0A 829D3F91 1EF5B2BC E0695480</p>
+
+<p id="_db76ae70-73ff-c025-f4a5-c1565fd8ab00">解封装步骤 B1～B4 中的相关值:</p>
+
+<p id="_d0f265f0-3a7a-abb5-48dc-c353067b4b97">计算 w′ = e(C, de_B):</p>
+
+<p id="_11e2ca60-3eb0-da4d-1992-167e6873f391">(8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D, 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674, 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0, 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861, 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798, 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C, AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696, A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203, 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D, 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7, A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0, 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242)</p>
+
+<p id="_96a37614-55c2-3480-0f42-6e6034e1a5b6">计算 K′ = KDF(C||w′||ID_B, klen)</p>
+
+<p id="_7482041b-ab26-8970-7391-d0f473248214">C||w′||ID_B:</p>
+
+<p id="_5dbbfd47-914d-0e76-85af-2715fc5863b4">1EDEE2C3 F4659144 91DE44CE FB2CB434 AB02C308 D9DC5E20 67B4FED5 AAAC8A0F 1C9B4C43 5ECA35AB 83BB7341 74C0F78F DE81A533 74AFF3B3 602BBC5E 37BE9A4C 8EAB0CD6 D0C95A6B BB7051AC 848FDFB9 689E5E5C 486B1294 557189B3 38B53B1D 78082BB4 0152DC35 AC774442 CC6408FF D68494D9 953D77BF 55E30E84 697F6674 5AAF5223 9E46B037 3B3168BA B75C32E0 48B5FAEB ABFA1F7F 9BA6B4C0 C90E65B0 75F6A2D9 ED54C87C DDD2EAA7 87032320 205E7AC7 D7FEAA86 95AB2BF7 F5710861 247C2034 CCF4A143 2DA1876D 023AD6D7 4FF1678F DA3AF37A 3D9F613C DE805798 8B07151B AC93AF48 D78D86C2 6EA97F24 E2DACC84 104CCE87 91FE90BA 61B2049C AAC6AB38 EA07F996 6173FD9B BF34AAB5 8EE84CD3 777A9FD0 0BBCA1DC 09CF8696 A1040465 BD723AE5 13C4BE3E F2CFDC08 8A935F0B 207DEED7 AAD5CE2F C37D4203 4D874A4C E9B3B587 65B1252A 0880952B 4FF3C97E A1A4CFDC 67A0A007 2541A03D 3924EABC 443B0503 510B93BB CD98EB70 E0192B82 1D14D69C CB2513A1 A7421EB7 A018A035 E8FB61F2 71DE1C5B 3E781C63 508C113B 3EAC5378 05EAE164 D732FAD0 56BEA27C 8624D506 4C9C278A 193D63F6 908EE558 DF5F5E07 21317FC6 E829C242 426F62</p>
+
+<p id="_233d8f4a-64dc-0a8a-505a-743254b5ab17">K′: 4FF5CF86 D2AD40C8 F4BAC98D 76ABDBDE 0C0E2F0A 829D3F91 1EF5B2BC E0695480</p>
+</div><div id="_cdb8ae43-2c82-c0f4-9cab-a782fb6237fd"><h2 id="_3e711fe9-d1f8-32d4-6cbe-350406138c8c"><a class="anchor" href="#_cdb8ae43-2c82-c0f4-9cab-a782fb6237fd"></a><a class="header" href="#_cdb8ae43-2c82-c0f4-9cab-a782fb6237fd">13.5　A.5 公钥加解密</a></h2>
+
+<p id="_c8c122bd-670d-ec8e-9903-44811ab6efd9">椭圆曲线方程为：y² = x³ + b</p>
+
+<p id="_c3aff7b1-3ac9-45d4-b4eb-a0d4863f6e65">基域特征 q：B6400000 02A3A6F1 D603AB4F F58EC745 21F2934B 1A7AEEDB E56F9B27 E351457D</p>
+
+<p id="_918ce93a-5119-8126-ff61-53bd33096488">方程参数 b：05</p>
+
+<p id="_387a5357-43d5-61d7-0531-5728166acd96">群 G₁,G₂ 的阶 N：B6400000 02A3A6F1 D603AB4F F58EC744 49F2934B 18EA8BEE E56EE19C D69ECF25</p>
+
+<p id="_0f776cb8-cc1d-fdf7-bd05-5732d9c8d415">余因子 cf：1</p>
+
+<p id="_18bb508a-846a-c895-b140-7f22e4739372">嵌入次数 k：12</p>
+
+<p id="_85dfef82-37d4-2433-b511-86fa45a20910">扭曲线的参数 β：√−2</p>
+
+<p id="_12aaf949-a41d-47f1-18c0-08949788ec2f">群 G₁ 的生成元 P₁ = (x_P1, y_P1)</p>
+
+<p id="_f4e422a1-9072-799a-1c4a-869c96221361">坐标 x_P1：93DE051D 62BF718F F5ED0704 487D01D6 E1E40869 09DC3280 E8C4E481 7C66DDDD</p>
+
+<p id="_4b3ff7f0-5aec-0f63-5e44-910d82d2c078">坐标 y_P1：21FE8DDA 4F21E607 63106512 5C395BBC 1C1C00CB FA602435 0C464CD7 0A3EA616</p>
+
+<p id="_7774a682-a7cb-41f8-aacd-11ba72710a8a">群 G₂ 的生成元 P₂ = (x_P2, y_P2)</p>
+
+<p id="_dcc3537c-c4dd-147e-51aa-f76e8507fc01">坐标 x_P2：(85AEF3D0 78640C98 597B6027 B441A01F F1DD2C19 0F5E93C4 54806C11 D8806141, 37227552 92130B08 D2AAB97F D34EC120 EE265948 D19C17AB F9B7213B AF82D65B)</p>
+
+<p id="_684495d3-885f-1db7-0208-47ebe51332f0">坐标 y_P2：(17509B09 2E845C12 66BA0D26 2CBEE6ED 0736A96F A347C8BD 856DC76B 84EBEB96, A7CF28D5 19BE3DA6 5F317015 3D278FF2 47EFBA98 A71A0811 6215BBA5 C999A7C7)</p>
+
+<p id="_62a46534-4239-172f-3894-c5d188289101">双线性对的识别符 eid：0x04</p>
+
+<p id="_0ca27a67-5e08-0d3f-347e-e52e64d4ffb0">加密主密钥和用户加密密钥产生过程中的相关值：</p>
+
+<p id="_d85430b1-f202-8304-2c34-4079b20dd1bf">加密主私钥 ke：01EDEE 3778F441 F8DEA3D9 FA0ACC4E 07EE36C9 3F9A0861 8AF4AD85 CEDE1C22</p>
+
+<p id="_d41e0510-48ee-8a73-c811-5315fb9ee069">加密主公钥 P_pub-e = [ke]P₁ = (x_Ppub-e , y_Ppub-e)</p>
+
+<p id="_da8f0f0b-3269-c92e-d835-a0792c0624b3">坐标 x_Ppub-e：787ED7B8 A51F3AB8 4E0A6600 3F32DA5C 720B17EC A7137D39 ABC66E3C 80A892FF</p>
+
+<p id="_6a244577-f712-1766-d636-50e509ae1bb8">坐标 y_Ppub-e：769DE617 91E5ADC4 B9FF85A3 1354900B 20287127 9A8C49DC 3F220F64 4C57A7B1</p>
+
+<p id="_1af45d1b-16ef-3c6e-b138-db1332bfe74b">加密私钥生成函数识别符 hid：0x03</p>
+
+<p id="_f5bf7124-1af1-34d7-7525-577d1c3c8278">实体 B 的标识 ID_B：Bob</p>
+
+<p id="_c653c8aa-fe1e-90ea-90d3-d64692f655c2">ID_B 的 16 进制表示：426F62</p>
+
+<p id="_2960d0d4-b346-380c-cc3d-0dc078697024">在有限域 F_N 上计算 t₁=H₁(ID_B||hid, N)+ke</p>
+
+<p id="_070cf7cc-9116-1a60-6e08-ee4522d8453b">ID_B||hid：426F6203</p>
+
+<p id="_48f8b64b-5de8-cee8-912b-5644d46b6052">H₁(ID_B||hid, N)：9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p>
+
+<p id="_ca37df0b-1cd7-ad9d-6164-533342cd7f1e">t₁：9CB3E416 C459D952 3CAD160E 3F8DCC11 09CEDEDB E78FFA61 D67A01FF F3964338</p>
+
+<p id="_17e20664-cf77-917a-6783-15e52d27e75a">在有限域 F_N 上计算 t₂ = ke · t₁⁻¹:</p>
+
+<p id="_c2284cae-de44-81b7-4a6e-aaa5bb24e7b5">t₂：864E4D83 91948B37 535ECFA4 4C3F8D4E 545ADA50 2FF8229C 7C32F529 AF406E06</p>
+
+<p id="_b60768d4-1c06-6202-6f9a-6a946339ea2d">计算 de_B = [t₂]P₂ = (x_deB, y_deB)</p>
+
+<p id="_dbae5a7a-4424-e4f9-6ae2-55f56e7c9943">坐标 x_deB：(94736ACD 2C8C8796 CC4785E9 38301A13 9A059D35 37B64141 40B2D31E ECF41683, 115BAE85 F5D8BC6C 3DBD9E53 42979ACC CF3C2F4F 28420B1C B4F8C0B5 9A19B158)</p>
+
+<p id="_e0cba20c-0852-d7f5-d420-1e2afe6c3378">坐标 y_deB：(7AA5E475 70DA7600 CD760A0C F7BEAF71 C447F384 4753FE74 FA7BA92C A7D3B55F, 27538A62 E7F7BFB5 1DCE0870 4796D94C 9D56734F 119EA447 32B50E31 CDEB75C1)</p>
+
+<p id="_0d790e9b-0004-b178-c0f4-eb567b6d89bc">待加密消息 M 为：Chinese IBE standard</p>
+
+<p id="_a9e69654-ad9f-74a7-cf9f-cb7e8e01203b">消息 M 的 16 进制表示为：4368696E 65736520 49424520 7374616E 64617264</p>
+
+<p id="_c0e2b07f-682f-13dc-6d26-4771a2304929">消息 M 的长度 mlen：0xA0</p>
+
+<p id="_e579f1f5-1ff0-0b37-b8ff-3beb2ac11421">K₁_len：0×80</p>
+
+<p id="_26fcf71d-80ff-1ee5-6830-e4318faaa1ab">K₂_len：0x0100</p>
+
+<p id="_39b3bd2c-ed29-c500-aab6-0d6775c1c9ec">加密算法步骤 A1～A8 中的相关值:</p>
+
+<p id="_6840ebce-71fc-a2fa-5b10-037f6ce38662">计算 Q_B = [H₁(ID_B||hid, N)]P₁ + P_pub-e = (x_QB, y_QB)</p>
+
+<p id="_da76966c-eccc-4e31-45df-2ad60aeef479">ID_B||hid: 426F6203</p>
+
+<p id="_20677fb5-78a6-102b-ed05-3bd04b3f92c5">H₁(ID_B||hid, N): 9CB1F628 8CE0E510 43CE7234 4582FFC3 01E0A812 A7F5F200 4B85547A 24B82716</p>
+
+<p id="_b8f35457-bc27-a416-627b-e61d91964a9c">坐标 x_QB: 709D1658 08B0A43E 2574E203 FA885ABC BAB16A24 0C4C1916 552E7C43 D09763B8</p>
+
+<p id="_fa7803b0-ea66-7c98-2d30-bb64338e52a3">坐标 y_QB: 693269A6 BE2456F4 33337582 74786B60 51FF87B7 F198DA4B A1A2C6E3 36F51FCC</p>
+
+<p id="_134e88db-6b02-db57-a9e2-e6e55e09000b">产生随机数 r: AAC0 541779C8 FC45E3E2 CB25C12B 5D2576B2 129AE8BB 5EE2CBE5 EC9E785C</p>
+
+<p id="_27256dad-0fd9-e155-ab26-0ce37ac3761e">计算 C₁ = [r]Q_B = (x_C1, y_C1)</p>
+
+<p id="_1f985b31-d703-aa82-a7b8-502530a5cb8a">坐标 x_C1: 24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF</p>
+
+<p id="_72041c52-8df9-7016-5757-949e53db484e">坐标 y_C1: 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0</p>
+
+<p id="_b70f85e7-f7b6-4314-0c0d-ace1571ecc5a">计算 g = e(P_pub-e, P₂):</p>
+
+<p id="_82849dbf-6d21-efc8-48ea-06a222376a60">(9746FC5B 231CEDF3 6F835C47 893D63C6 FF652BCB 92375CE3 C2AB256D 1FD56413, 232A2F80 CFBAE061 F196BB99 213D5030 6648AC33 CDC78E8F 8A1563FF BF3BD3EB, 68E8A16C 0AC905F6 92904ABC C004B1AC F12106BD 0A15B6E7 08D76E72 B9288EF2, 9436A60C 403F4F8B AC4DD3E3 93E25419 E634FC2B 3DAF247F 6092A802 F60D5C58, A140EAEF 3893D574 CB83C01D 951A53F5 1975760B E57F3BBD 89817498 D2158352, 95A2BCCE 25359D03 3FC654BD 6A9E462E 5BD0686F F6DDD745 5F71FFF1 5AFFD3F0, B0432019 0B1E90CE DF6AC570 147A23AE 6F0EAE45 034E6C62 124DD6E8 978F78AD, A504E3B4 3C1DD367 94217FA1 B05AC046 C4131854 C3D3E3A5 B5967A64 A861F0A2, 897F7B35 D1C0E21D 84D75CFF AC08C73E 744A16A4 7EE76E28 A0B03849 888D10FF, 24443BB4 24B12C41 EAF6D34D 92520590 1F5CBA59 CFEBA352 24660DB3 848B0BF5, 0825403F B3F681AB 2B036DBB A25483D5 CB98BD56 F3DF95F0 A7A705A2 F6FD804B, 9CE7BC68 062182CF 5D9F4A98 C5A4ED1F 3B4CE4EA 817D19ED 7EF2CE98 E6F5864D)</p>
+
+<p id="_8dd53d92-7ad1-3314-8fc6-85e26c1fe7c1">计算 w = g^r:</p>
+
+<p id="_6cd5ee8d-b47e-d2e5-0f91-ed7ad5c81daf">(63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D, 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904, B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3, 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4, A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25, A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA, B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E, AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5, 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA, 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176, 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF, 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED)</p>
+
+<p id="_7a781936-3a74-4737-2232-3782c4647f16">按加密明文的方法分类进行计算:</p>
+
+<p id="_a5809aea-2fba-98fd-fe14-5c37ae40ae22">a) 加密明文的方法为基于 KDF 的序列密码:</p>
+
+<p id="_b3b75506-c881-1ccf-e2f4-0ce29d152f8d">计算 klen=mlen+K₂_len: 01A0</p>
+
+<p id="_825a55f5-915e-d96c-3553-13eeac31bc6f">计算 K=KDF(C₁||w||ID_B, klen)=K₁||K₂</p>
+
+<p id="_f73368da-89d9-017f-a8d7-320aadec7c20">C₁||w||ID_B:</p>
+
+<p id="_92bfc2b7-df01-33e7-e47c-9e0423e0c7b3">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p>
+
+<p id="_fc7e3f02-75e8-6a0d-60e5-7554a1bf85f2">K=K₁||K₂: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p>
+
+<p id="_f6d60825-825a-4902-e631-9caa68ef3011">计算 C₂ = M ⊕ K₁:</p>
+
+<p id="_f9de4e3a-4425-7527-ab6c-1da4e289e583">K₁: 58373260 F067EC48 667C21C1 44F8BC33 CD304978</p>
+
+<p id="_1819809a-4fb4-c4d0-c37d-6c0c84f05823">C₂: 1B5F5B0E 95148968 2F3E64E1 378CDD5D A9513B1C</p>
+
+<p id="_c3ee3bb2-a2f9-e54a-696e-fbdc7873f769">计算 C₃ = MAC(K₂, C₂):</p>
+
+<p id="_7d86dd52-2026-0669-ac26-a3232da61cbb">K₂: 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p>
+
+<p id="_30549510-cf7a-5ba5-3ff4-78e98ff380a4">C₃: BA672387 BCD6DE50 16A158A5 2BB2E7FC 429197BC AB70B25A FEE37A2B 9DB9F367</p>
+
+<p id="_c38c7cae-b1a8-b25e-e080-d373243bb7b4">计算 C = C₁||C₃||C₂:</p>
+
+<p id="_47537ff8-83e0-c7f4-ac01-3f67601df29f">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 BA672387 BCD6DE50 16A158A5 2BB2E7FC 429197BC AB70B25A FEE37A2B 9DB9F367 1B5F5B0E 95148968 2F3E64E1 378CDD5D A9513B1C</p>
+
+<p id="_ef9e13c3-331e-9263-e30b-f6dd71519601">b) 加密明文的方法为分组密码算法:</p>
+
+<p id="_4f489c34-991d-f92e-96ac-96e85e139cd4">在此示例中，分组密码算法遵循 GB/T 32907，工作模式为 CBC，初始向量 IV 为 00000000 00000000 00000000 00000000。</p>
+
+<p id="_8bd1edd0-866f-5459-f8bf-03f4ce953158">计算 klen=K₁_len+K₂_len: 0180</p>
+
+<p id="_46b7fa4a-98b6-06da-639b-693833dd25b0">计算 K=KDF(C₁||w||ID_B, klen)=K₁||K₂</p>
+
+<p id="_4ef39a92-44ed-f653-8f47-1f339280a6af">C₁||w||ID_B:</p>
+
+<p id="_cd4e5e11-72dc-84bf-a8a0-819a90528919">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p>
+
+<p id="_a57503c1-87f6-97fe-92da-0571480e9a04">K=K₁||K₂: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p>
+
+<p id="_0aee527c-2469-195f-d28d-b40331305154">计算 C₂ = IV||Enc(K₁, M, IV):</p>
+
+<p id="_415fe410-666c-d5f8-6268-022ea9d3e06e">K₁: 58373260 F067EC48 667C21C1 44F8BC33</p>
+
+<p id="_f1eef40b-9081-22e0-25b2-d891e4d321db">M 填充为: 4368696E 65736520 49424520 7374616E 64617264 0C0C0C0C 0C0C0C0C 0C0C0C0C 0C0C0C0C</p>
+
+<p id="_346536d4-b566-005c-55d4-6826b12ed9a9">C₂: 00000000 00000000 00000000 00000000 E05B6FAC 6F11B965 268C994F 00DBA7A8 132C9574 5B2CACB3 82FBFD90 6D9BA86A</p>
+
+<p id="_79db11c0-1746-73b1-173d-9d6556338890">计算 C₃ = MAC(K₂, C₂):</p>
+
+<p id="_e5502fc0-1893-803c-2d2d-7674e645cc54">K₂: CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p>
+
+<p id="_dc77d49f-51ca-0fba-8f7a-3c930dc89704">C₃: 12AF121D E3795AA5 14D0C6E7 949CE479 807E8B03 140DCA09 D18DD075 E47EB03C</p>
+
+<p id="_f70d7d1d-f908-7fb4-9f8d-16d65eb87436">计算 C = C₁||C₃||C₂:</p>
+
+<p id="_39b48324-81c5-3c7b-4252-1657d4b3b6a3">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 12AF121D E3795AA5 14D0C6E7 949CE479 807E8B03 140DCA09 D18DD075 E47EB03C 00000000 00000000 00000000 00000000 E05B6FAC 6F11B965 268C994F 00DBA7A8 132C9574 5B2CACB3 82FBFD90 6D9BA86A</p>
+
+<p id="_44335a63-f5a7-703b-8fcb-2bf6716c1d19">解密算法步骤 B1～B5 中的相关值:</p>
+
+<p id="_30601b16-fe19-1f86-78b0-ff01e7029d3a">计算 w′ = e(C₁′, de_B):</p>
+
+<p id="_ae7813b9-33c8-4483-ccb7-62d47d6970a8">(63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D, 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904, B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3, 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4, A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25, A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA, B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E, AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5, 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA, 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176, 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF, 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED)</p>
+
+<p id="_602e7561-406b-e78f-47b1-efd2bdc7c57e">按加密明文的方法分类进行计算:</p>
+
+<p id="_c4d7a776-bbf4-d690-2c4f-ca461ce2cb03">a) 加密明文的方法为基于 KDF 的序列密码:</p>
+
+<p id="_5c67eb70-7692-af46-9716-42297951e4db">计算 klen=mlen+K₂_len: 01A0</p>
+
+<p id="_8b209fb4-2fae-6831-243a-52800d56a8cf">计算 K′ = KDF(C₁′||w′||ID_B, klen)=K₁||K₂</p>
+
+<p id="_56e9e839-08ee-59dd-8caa-f77e0a3a2a0a">C₁′||w′||ID_B:</p>
+
+<p id="_f023c309-a6c7-4361-d053-584fe22fa4a0">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p>
+
+<p id="_d7e8b8da-ec3d-d819-c7b1-cea320e2d30b">K=K₁′||K₂′: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p>
+
+<p id="_265b0cbe-e8f5-00aa-6b00-bf1d7b583a1e">计算 M′ = C₂′ ⊕ K₁′:</p>
+
+<p id="_3a18641e-b858-adf4-bf99-fd7b15512228">K₁′: 58373260 F067EC48 667C21C1 44F8BC33 CD304978</p>
+
+<p id="_e5f4225f-17fc-ad0b-8e79-c40fd4ec5514">M′: 4368696E 65736520 49424520 7374616E 64617264</p>
+
+<p id="_818bc704-69c4-13b1-333a-08b85f8e7643">计算 u = MAC(K₂′, C₂′):</p>
+
+<p id="_bfa99814-e7cb-6a7a-d186-8de802d5d325">K₂′: 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57 4F67ECE6</p>
+
+<p id="_0bc39246-8739-09d8-2417-2c177c552707">u: BA672387 BCD6DE50 16A158A5 2BB2E7FC 429197BC AB70B25A FEE37A2B 9DB9F367</p>
+
+<p id="_5c16402c-f565-03e7-20c6-41e37e6a631f">u=C₃′，明文即为：Chinese IBE standard</p>
+
+<p id="_1e68d6cf-5d0a-d298-91b7-8c39359ac39c">b) 加密明文的方法为分组密码算法:</p>
+
+<p id="_469e5ac9-37bb-d1e4-f97d-36c0a5a47f9a">计算 klen=K₁_len+K₂_len: 0180</p>
+
+<p id="_56aa2562-9214-8199-ec9e-b7468b329fe7">计算 K′=KDF(C₁′||w′||ID_B, klen)=K₁′||K₂′</p>
+
+<p id="_d21562b8-3de6-3010-d43a-fe2c78bf62b7">C₁′||w′||ID_B:</p>
+
+<p id="_2c3b6ee1-ab68-3f8c-8e3f-28f52d63af8f">24454711 64490618 E1EE2052 8FF1D545 B0F14C8B CAA44544 F03DAB5D AC07D8FF 42FFCA97 D57CDDC0 5EA405F2 E586FEB3 A6930715 532B8000 759F1305 9ED59AC0 63253798 B7535975 A90F2025 61FC5457 0FEE88BF 69E3B7A5 12697069 E59E1F5D 42D54B98 4AF01D71 0BA0030C 18738F6B 14E4DF47 2ACAF893 99228D85 AF117904 B426DFF0 40C49F9A 43BCD7FD 7D757B7D 1D8D7311 C08FC3B5 7616C5EE 137785A3 28D19396 DBDFAC50 EEE62B1C 7F994BB6 F9BD9EFB 2221A1BE 1B6EB3E8 F71485B4 A3EEF46E 1B99F614 D7BD7F57 574BA7EB B502AF0B DABA0787 C5C4DBC5 6A344A25 A06790B6 05CEA0BB AF34776D 6B1FC019 8A02D05B BAAC6F64 A555AB2C A576F0DA B405CBBF 22197B94 FD18D27D A0B0E52C 8754EE94 27963469 1FEA6E13 FFD0584E AA2A94A7 E2259B67 1896302B 4275AE3E 8CF20100 98D5BEAF 19D0A6E6 0354E1C5 5C97E64F 848B06D3 9BA8828F F59502C0 81D3DAE6 8F35F7E6 448DB96D 220A0FBA 02BE03C5 1BF062B6 F564AE0B FB42DCA3 6E71D387 512E3BCC CA3379B7 3EC47176 52BE92FB 9E78BA9E 1D80A156 06580493 5742DBD2 B9675430 11AAC533 33909FBF 5FADEC14 A2FBD152 48E77467 442A6969 8246FB03 14C7A824 6D952219 DD2144ED 426F62</p>
+
+<p id="_834954b8-a97a-c674-1029-2def51f19d9a">K′=K₁′||K₂′: 58373260 F067EC48 667C21C1 44F8BC33 CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p>
+
+<p id="_4d742c72-f3e2-fcce-64a5-2693d5114c6b">计算 M′=Dec(K₁′, C₂′):</p>
+
+<p id="_c2a1cad0-2600-7e87-cc79-4e20c2f212d8">K₁′: 58373260 F067EC48 667C21C1 44F8BC33</p>
+
+<p id="_70233b7e-2dd8-ca01-529e-a186f0f1206d">M′: 4368696E 65736520 49424520 7374616E 64617264 0C0C0C0C 0C0C0C0C 0C0C0C0C 0C0C0C0C</p>
+
+<p id="_b4bc1097-83e7-2435-7c85-eeb7d702f15e">计算 u=MAC(K₂′, C₂′):</p>
+
+<p id="_be61f237-20fd-6757-0b3d-4d6ebe945154">K₂′: CD304978 8651FFD5 F738003E 51DF3117 4D0E4E40 2FD87F45 81B612F7 4259DB57</p>
+
+<p id="_fd7d6f42-b76b-afd8-c4d0-016ba910b2fb">u: 12AF121D E3795AA5 14D0C6E7 949CE479 807E8B03 140DCA09 D18DD075 E47EB03C</p>
+
+<p id="_b60b1505-1508-fde2-a615-9a6a08061e12">u=C₃′，明文即为：Chinese IBE standard</p>
+</div></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
