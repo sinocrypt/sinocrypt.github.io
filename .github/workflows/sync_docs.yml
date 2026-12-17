@@ -61,6 +61,7 @@ jobs:
         run: node scripts/generate-docs-manifest.mjs
 
       - name: Open pull request if changed
+        working-directory: .
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
