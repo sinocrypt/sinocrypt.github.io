@@ -1,0 +1,80 @@
+name: sync_docs
+
+# Daily (and on demand) sync of the published document copies + catalog from
+# sinocrypt/docs. The docs repo's generate workflow builds and post-processes
+# every document and deploys _site to its gh-pages branch as artifact.tar;
+# this workflow pulls that artifact and opens a PR when anything changed.
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./site
+    steps:
+      - name: Checkout hub
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Checkout docs repo (catalog)
+        uses: actions/checkout@v6
+        with:
+          repository: sinocrypt/docs
+          ref: main
+          path: docs-src
+
+      - name: Checkout docs published artifact (gh-pages)
+        uses: actions/checkout@v6
+        with:
+          repository: sinocrypt/docs
+          ref: gh-pages
+          path: docs-pages
+
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: "22.x"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Extract docs artifact
+        run: |
+          rm -rf /tmp/docs-site
+          mkdir -p /tmp/docs-site
+          tar -xf ../docs-pages/artifact.tar -C /tmp/docs-site
+
+      - name: Sync documents and catalog
+        run: node scripts/sync-docs.mjs ../docs-src/catalog.yml /tmp/docs-site
+
+      - name: Regenerate docs manifest
+        run: node scripts/generate-docs-manifest.mjs
+
+      - name: Open pull request if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "no changes"
+            exit 0
+          fi
+          BR="auto-sync-docs-$(date -u +%Y%m%d)"
+          git checkout -b "$BR"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/src/data/catalog.yml site/src/data/docs-manifest.json site/public/standards
+          git commit -m "Sync documents from sinocrypt/docs"
+          git push origin "$BR"
+          gh pr create --base master --head "$BR" \
+            --title "Auto-sync documents from sinocrypt/docs" \
+            --body "Automated sync of the published document copies and catalog from the sinocrypt/docs gh-pages build artifact."
