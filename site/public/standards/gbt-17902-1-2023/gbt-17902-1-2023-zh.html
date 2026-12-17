@@ -1,0 +1,1975 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>信息技术 安全技术 带附录的数字签名 第1部分：概述</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gbt-17902-1-2023/" title="Standard record page">GB/T 17902.1—2023</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+</div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GB" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国国家标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GB/T 17902.1—2023</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">信息技术 安全技术 带附录的数字签名 第1部分：概述</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Information technology — Security techniques — Digital signatures with appendix — Part 1: General</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    <img class="logo" src="data:image/gif;base64,R0lGODlhqAJaAMQQAL+/vw8PD+/v719fX9/f3y8vL8/Pz5+fnx8fH4+Pj6+vr29vb09PTz8/P39/fwAAAP///wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAEAABAALAAAAACoAloAAAX/ICSOZGmeaKqubOu+cCzPdG3feK7vfO//wKBwSCwaj8ikcslsOp/QqHRKrVqv2Kx2y+16v+CweEwum8/otHrNbrvf8LgcdmgMDgIcYKA4LQYJBHODZwsNC31KAgmJhI6PLgIHgmcOD5cPDTcMlwgJeSMNmAWUUAcHMwsMpS8BDwUDACWXBQusMQIDDwygNKc4f7cQAJ83BwwGMQajyUYKupcDLQTCKQbVLAcOCrcEDrI0lnaoOw0Bh+AmCAEL6T0IDYExAK8M5CYJu5M82gfuQAcuNWjEQkAvKfQwSashANOlAM0giKJVwkBEGAHODdh20YWoBh1X5LvkIMbES/cg/yBw+M8FgJUPW74QFSBBDQUPS5KwFMDBQRgGXD1Y8HMFJ4pCBDwT6nChCnEySyQcgC2FpUsMdnZyUNWqwxcJbKo4qckEAYdDeySkFfXE2gcoTj5AsGMBpgAp5zkISQJap7wo6FGFYbdB2xtfbQR0uCoUpoOLxcJAm0nGxHMNMmvezBltg6Ip7D48ePSVDAJ+Heq0jImBg9ewY8uWzfRVxKuvZuvWXcBhAIIrcD84bPWwgQSlKUcDPQJ3g92wa68+YamWINwL+qIFHBzTvQEFJCkAQL78SF4pTvLF6VAy0F3CRnp/sTb7idpldcjl22IkAuAjwJTYCgn1VN6BCJInX/9aPgxIQ3LTSYQJCYsth9F2rAkE3WypDfeCcyXgFuEKAjhQG1r2mYTJhiw6IOADq+G2UYu7yZWfCMehIBxxcWVyEQAOMHCico89hclzLDpUgJGdQIBbCb3dBWB3l4wwEh9yURZej1X64RBdwXGWGUx4lVAaAghwFxgmMi3j0JQ3qVZDlA84NYKbCsFpApF8KueeDg7K0NAoJpzUnJbMnSDXiC2cxOiamOhJ3ZEhrugCakN2cggqapZYDAmG1nCSe7jx6JWFJCQApglv8WeJmn4NwACdyp3j2mvlJSqCiCw41BVuyTxJgkMNdKXjiq/JeSMECy7rWJfqKPTAnyYskqD/fCmKwNQxq7KwlkzNdpsDUyMKUECxBDqULbMOqYlCoExmoisN8MIgH0SFTghBh5hQm56cGcJIX73xLsurCgQkQGttAM4F2FG/gaqvRwVEFOqhl5gqwgIR78pmtFFBYyeFmKzr8ZcN3DreWYTKcLAKBGMMFwSlkfCWscdGMxsqDBD04qMXk8DyJQQUEMC8ECiwjwjfkoAnXfn469bHJpR2x7QxuKgmsCZAg68KtLJCp8krxGzCyzyYzcLP+V4iQJYCKYD0s1jN4OjAE7sAolYkrXDARisPM4owmMCjGa0MSggtC6KVqfjMMmvMnsBOUm1ln5grN8BPaDvd1Ay4GS7m/2ZqCxu0jCYY4G7kFKKXQH54Uq5o3iNUKI1dWa0AEwLJyOcObqic9XW6GZ9wFzUPDN/CVQi0lMtAJkyePH8nozTC0M72Snu8j6rAY8wWqSD9A4CdhPhcknIpkN2WuuQQ9ZOuz7fsCiDjbfuzRIMgrbk/DkH43sNQ0CqXMQIQhwC1kUapSNa3GXQoQp0bwVqWVC0GEOVUdUpQgnwVLxEEjU63MJe84pUON2XlLOTwy9H+1aVFjKA0gnBT90QwijwIawRRWlVvVkg8D0EADyKYnE56syX3Ze6I2avdmy73irnlb3FUStwLkicpgiHQR+qDogeJBL3a4WyLhWNfA1vwFv+NVc9g7QvKJaQmQfwNa4xgnEsvDDU+JPpvfgBQ4xG/ssAgAkwGrUkAVyoFR5u15gRH4V3OZJcClnTwjhAYFCNFoMKI+ONAfklAecYGAaMhr19j0RcnpCHJFMFkdaAkIOQgMLRGLEaRASweTrbkNVCMpIj3k98P1oKAXuywGXVY3Ru1iMEkwiwajdxeHLEmFcrMDi0DCEkANJYlMU4ylsX7EKXmN8TPpWAtjHLj4240QLqJS2JQ7CMh54LBdNQGficwgAMC0phFPgqcJqhQ8rgTwT1ZLn4zu9hieDiC8X1tAKLLDFMSmhlp5KMWLRPaHCcknwQMtBe2Yw7VbkjAZZH/iVoR+ZYAhBIeoTRipJ3gC2zAsZb8cAMf8CzBc5qhC5Bc7xKJQGkmcKa2+RkzmXsM6p92GCjUfOlTFXmAE7NkRrrFQoMaXJBMvKGbkyBANmQJEmXYiM//+YSGhSQLOlc5VncNUJ3zI1v1WPolXERpZGcr3OgaQCeGmgMtAQCoXcXkSAzG8VlzFRNBDtCIk8BpaJgICWL7NBHgCChNxstm0GByC31Clm6M1WX1hvITOuGlpY75KiUvodbIzmUBuuEEZhrwIuWZNqieAeQ/h+nDZjIjVa+QXkGTU0jtzARDKtIUZxZ2uL52bXSPxeqRdtMWfApgJfgSp1jppr62nHW2/9XrnjpJGtMSpGZ1ztmN1WgE0Ftt6HhO2lxcuxQqlmUHAE4UwUo88TgAZGYv3m0PCwbIMriODwHtaKNkH1LQ3j7uIbGwbW23SFARPBeaS3twpLa5r4doRklzUxeNXPTHdykTBRUqLVAXTFuZvOUgCAzPW5y0kloogE6PYtkXDyxFj4hTcBEtIwz2JrMZQkpgpYGIdCkMSZlil7p4BKh2Lac6QSRgRjQSDQftucimaqUmLRjAIQRRoH+YTl922ZLRBlOQrxgKOySQHhsDRDtd9BKRRJLFWpoxkfx8BAVXRMufcOMelk2pjg1cEI+vUoDypCbDH37mLubV01R9YwbGff8iiZnmIHNtacX+mKiBRUg+G9PCNMG9Ji97sZYAzPiM6/QxeIYrV7wOWbPljKN1aYfWHrfzBCXaxiYp0w6oco+V633ARQjQXQfPQKfWk9lfUdoMPfo4afMxFGLBIeHCIbUEklzlSF07gmrnJA9rwaH86GHqExBbetOsmht1UVopH4kSiB20LnGTvhE0Oo7PvjcOIl3iqWGiFFoGxYrbJkepCIiCLGDKROKLb1YRmVkOuPbyHt5PFbj7qQeST4Sm+1dFp0MB7rluNlNdUNGq0lT6HEp8HIfBkgTgP9pZ3BXRIzQobxg6cLuNvs7MzOrBtQSiWUioBKQTfo3CDiXQ7Qj/7LI6PU5PwJDbpiim9OBTPIQv5LpTZVSQmpFdZnL5EU1+OFq2RBM832ZHwQDYcWoI8NveR9Yx0wypTLms9q5o6W5TXCHMs5vlLjrgcXZDLepXb73jBGdrExG/ViXjiBagqPUJpNe8eAplhryaCMbpdKC6dkSQNw+9yWv2uJH2j82kBVvyQJEYKaPiKjVRDimAPqBl9P0AUXKPfOBeGXqotTQHyAfZYrcaus6LAEdxVi6oAlowjj3ttP2tgSUN1erjpidTPLLb4/52SivT6ETKKwviLYrTN+rG2ycmDtXLAsGr8tmSLnxYiRzr+kaSKVsS+aTfLwLPBkv7dyIduEYr/z83eGQRWHRFLH7DcJ4WUP/2GSbgblHBMunAQVcUHiMBgSknbCbAP3gwAAWoHciBRuwEVnUiEcVic6/hbg+gAAYAGgsCYMSGSyiwDAWgMIfRfIoTI0XSAvp2N2VHEqKnZy7Qfem3f3LncMr0FpgDf29RP24DA0BYAkwRGrQQU+5XcT/WW11FN+LXcbylJKyFFlmhf7IgHGgBD4ijCZKXZkIRACKjbmjRckXmb/tUNmzXAuaShyzkgOoHbehXOe7xPiJgQBV2WSJwAExhMovlCh0jPvNBSGUxNCUBgaC3IW2RHG81Lzr1U953eIklM4mQMGz0g4EYfTHwJcVmhN2XhP8Kpm3zZAAvhjkMoDHC4Q3J1oCMchIygW7ClIWnCFD6o2Ab5yChIgDk4VQalAxmyDTpICPLeHIpYDsEICB24m4FME8pUBp9cDEI9RyNoIMjhoCa8SIhOHSJ9hZJhAAjIxA/UgCI6DQTIQwpF2IKsFcKBXgkwGll0YX79iYwER7nMlcvsmZ7sE3s0S3XtwB0gnCSJn3X5E9/OGLwZ4L7d4QmZoQD94nsgIwa1HY0A3js4ZD7tVyzQScq+BpDAj/AWEiHgTiOSGb+eGBjpT7zhAgEt04yISLPAERJVi3QYBgVtkQ/dCQ8wouQJBdgIo4eljGdVzJPSWDqY5EqkHWpMyL/8/QTBxASa6dexAZnXyEgx1F9CGIm27QWQjJ7NjA+xKAQqkOWuVIC3gAelFEW0EAQaIgW4QR9dIN2VeIAQplfJneEFXmEsNUnUcFLdJd6OiAgJwSABIckslEahgGXyVgwJHcoNIdtlOEAUVImMykXNaloe3GFo8k6weYT0IWX2PUSmQAO8lEAOyQJpnl+xXMxckEOTPlaRhaFdKMnEwEmZtM48fUQmkSWKhQV2VYlfmFlS1c4r8EvjxhJHXEc2NAh5PFwMMCEfqEJ/VUCG8gYvKmL2vOXAoFJg8N7EdmUF9mK+jWAtrGYb5YDiEUOQuGJY8UoE5QDLSk7E1QUG7gN/ywRmsb4YXfjNaXQjKlZlCOHVgJgF9GkRGxxJBn0hSV5Ccw4MZQJdfgZKAOElMfSMSTlNxIXhPhYjkoCYs7ENYlYFN6gUjkhG44pNJ32LBdEhWgBAEPjFAAEntzxFv6wIiL0cxwje3xBLOSoGVZ5TMmjSp2BPx0WhO3JfamEN4cXT/G1IKAAfORZLVNmA/2pE94GSy/UmRCAfwSaN/V3N2vhFApKcpK0KmiVMJDRGpzmmzV6oX4IOTy2mxIJI7FBdIEKmUBCCXVwo3hWbMPkY8LBHzQhIKzkCtmCABVDSAXgkyVXFGcWEb2RDp7lHotRGrKgC7iUD3nBMnz4idIgRP/wqCcGUAuI5pSWCQAwVp5sSDt3ERFRyqTl9lpRsUNr9mPGFBTchgJ00j8V0mB9+Ch0EqwSlJKvcRJ3N4YaolV4RaOdYCnJkaaLs6aWgj1IhpqZOSBtKKECw4KJwFou8JmI5xcp4qf7qBqDKoSwISDEgSokMl/1tqhRlER+doxa+XRlGow1uQDzaRfz6UyOYRhUE0J8t5hQtEbVowB9AF/G+hD1Fig6qj7Bipaq9EQ3sqsp4GbUY4T/QwPw2kkxwQKxcw+IZX42iQJSdk5WIXqhh1tzwSsLUiHFqKYG2j4KEa6Nt6BnihTSiAL+IQt1ZB+60HfpVxa4iT+KiU1k9aH/kThih7loRTh9MpNEdpEdQbMA9zAouCSt1NQklqATV1ESsROYrLR6TZOI2XKXTIRMJICILMoJ68BX7RKEeeEKnvATYjcv+ER2RCayNWCyNQCvaChMfiEutOKsU5hUkPlF8gSSKAATQPKto8Ctq+StDWQI7FeHbXgwdWA/Q4tt0HBBTrdN+aCspmUfUYtTUEdWSghFVsu1JvhUdOIPfjEetLKK1Ypz9TJSFBQ0utAIR5EihOg9gJkZ60NueZCQgOiboyVnTHaCfrR6PrcCl6EOddq5K6AAg5R0haNYOOM7HztMDom49AKZ+YRaLPK4u7GSKVCf4Alcy5oCj6UC9sAC/8AaIpr0AuyhQO1zugZkeJ/7s3AEckJ7tJnJNJ8ieQawEugSSS9CJ493pbgWiRfDFCGlNm8ho8hSrwTbPpp3MrJbpbbKIqJ5Nr0aNDjRq7ghCOCaOgdgCEfyNtErsTWMOjclFmtBEK4gpij8b7pTN2Zyeo+lKwaBMefQf3fxE/lAZmqnL4abN+4LafCLbRsmrzRSFY9bLSeyOpO7TuvZEPAkHIUmQVHyv967eBHkuafZm7LjJrP3ptwUgHPxfyMXSYWRDnc6TTcEEyGIYw9ACceoj59ou6/IGQq3GdsShDoxEWrbQCDqg7qrSo4Mc4zHMv0ISmuRFwtSMtqCTLd0cv+lcRHIAXXTMY+nXIIw4YlDAxgBcclXqyNOgRsUtCCSQQB5ECWICiVK7Cix4SBbLFt/vAP69k3dl5fdc8bXk2e5qBUrEDt5IwBBNpiG9DVzLFeSXKDqB4TIBhF6bGuR5H/qVMFWnM7vtr4QIGWbab4lWLRdYjsQ20M9S1bPm7GY3EBrK2vZt54y48gHMUChCFrME2wYy3sl4RcnN8vYRmpudBULwRSCECl+04P7KKnq2H5KVT0C90eo9T/n66W0W19RCTnZ5rQDfZGIwZcqUG2Pgmzv7HeFSL5jSL7662CuMNMvonJdo4qKMjzfzBbo6bNV8jqQDM5BDQ+0xiZ1wBn/jzUmeFWuhfiZxTcxiMVyfMO8+vK7+aW93mOxdpw658Bo/0w5AW1/W0vQm6WnT1QSoAUNI/IWaonINsF5sCdJh6FxfCN+AoKMTbICcXgC0okznEAON5RtkpGN1eNarwRYtJc40uOcTArTNtDMYLkLKlDKQrqPApIZiFNPpQ0KIvRTyeHVxNy3JJMSQIyzHCwco2mz89SMl3hz2gCAACAU9SRfedMhAGbWiqOrTRKn+4IZCxAWiqpo2BYlNCiRlQzQa63ZIOvCPRU0kuSdoDSb98GYdSsLA5oRQQpqdDiwM5NI7NJzKKBTE3giprISucNRooFwZyGm+GeWeUq+/pJH/2OVyGnTxVw8kSzgF9FNcHhFZqCtJO7QuskzAAYrlYitJPBj0y24E3nhfk6KxnUcMDpZA+V6FW7LkUIzJPO5fd0yEa83Hwawdr7RzvvIIvZ6IMlxyEfM1tVtRiZJvNAXNM33OvZht13D2iobhW94EFfxi24UKgaQMsmgC7Cbv56NZ60lD58tlWTn3yOgC6uRHI0AyqDjGz3wnmMu0xMu5AiTKSkNaHeYT5kjE6kxzFvIvcUUbMuiR+Rk5s79k2G+zKz0ES1RjQ83PtPBHimBjDFEZA/KazqCgJEcWEw63ThOOZlcnoya3XmDJyaTEIJQIu4gAPGhj1MNHKJAsxGsOP8WymY6AXKgAV3YkABqDgvfUB7AlBhkJ+VOIWhbnjwztgDyiziHPOBwnbh63m2f6dKIbJTxymuJogBqjuaj1QlmxIKHoeG4AbMG1BH114AfHg7/VCJwyApFulVuXs2H2N6fKQwVDE0eju6VZ1qSjsuS7iFrJ0wES9txDEWiWxSWQErC/BOHEK3elEyoQKyMgjb2NeIOxr2v1BGLMSX29SWZQ9dirkp8YVRI/LZU4yb7yjTgh9mZXZiTUew/5IjcnA2u3dpsMX5w86XanBO48CLVrp251vHjlKSBVYXzM5A4Lyb2iuGgUTR4BRoB8Sd+Bp8CWy2IA5Lb7q7wDkbyLmv/8jG60h1FjnzWLiAkeZAalerGyiEps/Q/TDHP/NcCOEHxKY9Sm66UfcCCObpZ842k4ayXz0nWvYHsBUaGDUKw70vgFfERJeoSriA1UibydVAroLDuV8WAjcyS2mlNNnDOOybghVgbzqoVP+ear9AV1AzgrDQ39ceEJfGVJhjvJzPvijjwfwpbck0z8gsdAZCNeUmSNLYkG1J+nokiJIcc2C3weScCoyQ0qkIsKUGryrEa+gQO4Mcn06HlyY33sr14PJBtIv/SMGBAjG8WejJLzX09yLFDqAvrfHADQRdFIiZ9qR4DybdO3Y+zCNB2aPYCxvsTAAAxl4/ntZu1fUIX/2wOAo84kqU5BpC6rqPDwqozNnHcjCrg8L3/Ax2HmIGEMEAMwaUPAJuJXgIm1SeAzBIQwmGBQDEOBBtEwSiNV4PoKnF6PxBp2wBJvrMCj8Diiv+TCeg9NMwBHq58FSggNjriOT1KTrIcaP0JDCxEUrIoOCQYTgJwrig5iEqS+jUKIDCUHjoUsKp8BYQ5GjAM1Hb+Av81NDj4EjkopNosiAwFk4kEFD+vAOjRUhMcQQAMEzsAKNtwMQSkYDJ4q683DBwYU6sYxMabwtfj5+vv8/f7/wMyYAcgwYKdDIijdoAeNQEMDUKMWI/AQ4kWL2LMqHEjx44eP4IMyQ8KA1Qi8f8IGPhR5T8CehD0uYgs4UcF71Y4GFDx5L6UPH8eoqkvmSObEgnEcXfPnxsUBh0gmNaJ2QChjx7U+VUEwU58ClBY3TcIgbNGChgZ/PKgQKg1Dxgs5SeAmK9d4CCugcmy0tpQQDseKIDVIA5Yh4oQ2usPCg20BRE3exrN8aOv0S49GxFTkqsRDMJmHjHAIo49iu8ghlvQhCAR2Awe8HyTG4kFBQW7kIcZAjPRLADEfUbAJIQCZe+4KtB1n4EFg0SMJlh6LTt2zwcXVFs7IgmIjOGAf1MjdPjyJQKABoY7DmkR4xEJWF/gtCQF7RzshSxCi1vsBfuzQdsIx/UjAAmFQND/2WvyzRHbNj0JFgASrilAioUXArBeLwQB4MUb0f0zHYYjkgIgAgXFdl568XQnWYCTfGcbee9NYsSKwjw03Tk2nMVPaTRCcAAVZ5CA3jOWQQcDkg+glaIIweFzXVU60IBilSoQGYcBBrrGCmQS7tObaSMg4I0Rw5Twwj4EfDIdeATuM50sZEIZj5sP5MQAdzm4iGcrpTAm44yOhMPCCAVECeITvtkAwH5xugdDN9VRiuAzTb2IBZnVkLBcPI5uymmkBPVXkgNiuuakqTyst1YwB5S5znm5qXBoGkbU6YgDaJoXgDeC9iMnIN8VBOqhZTywG0AtFsSYmofg0IAfzrI4/+ohsQXg2JXUuCHNEoMs8C2j+PzY0XOIbgFBls8a+4AdBgSwYZgkHGcskP0MQswXq/ZA5AAO+AtEPYzBYiFkz47AyYH5kOjHdHpKJOwfxEpXpB1fUPYPswRRO2c0SHQ86GHPObNtMPC6V6nKDVwnLbnWaqQjBAm88NwcSLm2Am7z7aPdib+Z3E+KAVwBBWU4g3gLnPEwljGtECTcQtD+TJexGgXc6IjEeFD8T7sPlNUtfY8I8cfGMCww5cAuAPAvFajuoWmmwFTpNhWtMgk1zFo9R0lrJGQtzKgLYI2RmHqShbN/KhzQThqogolPuwTaSxCRkYC6IwRrKNpf4B4/EP/L01HXOnWwpCs5GaQigP4AQdot3loAS0vi3lJnr4Dks89QS7MPbhZQndx+UlPlDj8UWd0QpnN2HSVf8fE5IOUOLf3JwwQAQGxcHLqyCT/X0x+6QO+djqeO4Pwsptov8JWiw+++tgiiv4j6wgWJGINL9Ooz3crDwO58v8CUqxY1txpFgwkkEBcNcjWsp7GAMZozIPFEFgP+QWNvlPgOxBwxAF+pJh4OYcGPUNaljTQAUVnSiYUARCIAjG0Sf3NXDCq3AjEBKxjM6ODwEDICXzBGWUxDXekqaD/mSYIAwVvZc+zWgzvR8GXze+GFABTDYOzvhDDojAi48gsSONEHYFz/QgmEuEEI4kQzdwhZMJiHO0NpEEadegSmaPcLvMHBjBApgm2eszvGvI8fTooD5ba1pLVYbwWCeA3jclYcEfAwSCNI5BqJqDcjzk9qcXxehTAEtxHAi4oWcmAjtnaHzFktH1kyUqNK0IDZXMWSmgxdBh9FDTam8YC5rGAbN/lGTd5rEvBCgE6uyIIsRmYfNvzIGgywpD+ikR94y5gNTVgk3jGyDQlwGJ8qgYyRWNI8rizQdbpDTIMw4gyzQ8Q8SEkJTEWODJ8kBDKMWURa2mCO+ewm76IJv0rqkhJu5OcFN/kLAMFhieyIXz2cFMyABOBB+DDQiQAEzYBKzgQ1rNIM/w+lx0fchCalAV+zorbNIrLQWCldz0OpkaW1rIc3i/MHIR/hCmm4UxeDiOcd8IjEgmZyn0EFquuGqEtcRtCfAvUlQWHwU2pYcw9qM4U9O8GYliJnPR+16gP6uMCkvmhLq8OdveJzHjt2ogH0SRFD1RCArZ5xfjPAxuhe5D9+EJAWcsJZCP0xlir8YD3rzIdZEYmSBgDHpzw1myzv+ZBfxpWXu3zWDMqC1E4MlHXyCAAjnxoMLkLSGK1pq522RYA6wS2QwPiCM/cAwY5Br6qNyBxZD4W3xVLDV1QYwDeCUKqcNmoMgapSXSt4V320SzXC6s1gT5ey/w0DbwIspRbvUP+aYuBxuvok6mOb+ovLdkylMlAqAglRy6I+0rCXxOpnBZtKCExHtdTQDh8Y8TVxapYa0FMXnl6bmyziFhg4mF1txQPcBxICutWBXeGA8Z0THEyTzzouPqw5YT6Btr6UJIMpt0CKVo4rHm6RLwsI+Bk3kfi83R2qU39oVD9pr4qiIQXsRnPZpZqXAAnAUKc6VKQxeLYThXVtDse7nXwozgjvjS+JZDu9tyCFAUjq7a5oUGWwfGqKBTYBaYPBmE4ACLEvLoXiEGbXID/ChF5cgcSiWgK0SqLDjCmAoto13UOsYXZTqIIJEJWAQdxouy1mMRwJ/d3//kBHlPpn8Ublux7/kECh6mAEmjmzniuPr5HjzMch+6Pa0mR6Tc1wAHqu+jsrA2HDtgCbgPIrqgM5uREAmllYhpMGcxwg1gjGJ5Xqd2aDPg9cvtiam9eiazzI+Zqv5vUz1mCpBdwHsDxwBgEGkGIVY1uozHawP68KUMl+kamGBqY+TPiZQYLImg1QwIEBAbck76Vc/uiNS17Axhvfsqu9drUKltRcfRhBb1O1gQkXUO12T4yIxjKzcSHLmd5Yyh6mNADsEIBwDjd1kLWws53eipExBgHkQBA0t49KgyIYh4Jdrp24Q1eAeImi0o1oipjdzAgTDlwfsHPduqBdFnnjaw+BMTIv8X0y/7RL/1Lnujgg+IffI++DMaWwF6Td0wPYKeQLOU+QOQYhRAGICa6U6LCxSNrqbX+XklM4sMiRJxrfkvzQJo+UWxhp9FiaV9sw/Fih2fsIAhQmEjPsDVdeInYsajSIIx3Cj7ggSPdUiOgXBXc86Ew+Vz/Y7zoUgYyeGnf5MZvqPEA1VBzeiF3AkoKsJgMBvKBqGJA9aBz3yBp4xvJxXxLtZ78z17pdJcWB6O6OyCwtiUQ0cusXJnMobLZ0ZPAM/YOArBsalxL2o6+otX+cB2vRyRsMZSU9QSOVeScIMAfPexf0Ux+QhNkcDTg/Y4YI2Kozx7rRvc2eI0gKMGNx//kvvR54Xf+JdkxWteQddw0PZpAfHohCYR3Bd6CLo/DeI+BG3wQJKuhHMZSLWxweIhyAAvTH5ImgCsRHxDFMdyiAHiDWMq0GsOXeYhAR2BFDoT0LRUygHPEdcmgd091AUyHJ++SfRnTUvx1CvtzD52EBXYBeW3kbfHWT8DUC8TlByCwgIihRaOmHCNyK5pUf55kSpqhJufzNtc1cmnDfCG5ODp6gZmBFGrAgQaAfv+WD1CVIArgMUK2cXDwHXGVJNj1Dss1NED6DpCmYN+DRBAGCfWwVEkad740KkbwHFCKCFAoIK61XuemBx4EW+0EAxvADM1icKRkfN+Wdk5AhIliDf2UKtfj/27H9Qbuc1uW1VHwAXBfxWfq9GMAIXS3tjhLwoAo8WqIt0NuUQKgFQ4f1BzUxIiXE2IigmyhdiCvewTLOoSPmnQB84Bka4EPpk/YYQhX+QVPIi0/JSJ794hbpgROY0iBc2AFqx3tJAhhy39MdYD2EnyyeEhfiXVRQgVP0w4PZnlA9i1nxX300QLj4wEsJIwoEQQdSlxyuhygIoo+UgBxIBDXigwDCzJ9dgiQeAiWqgEvcITiyXrRwAoDw1qikiB/2Uxjyk2VYnPvlFzz9Yojdm/dlVFO9YQSd4u2xVzpkRbkRTgn0lUDeEApIo+AkiSKV0w1qDUEpDiJO5FCcR/bt/wnuNeLcHaCxwIVHNl3LcUIFTogLtgKp6QQLAIgWyFv1seQvCEIHbc3lkFA36Qf8IcJIaWMBcsiWtVQB5CGOaR5vOSVqnMDuMABCilEXmUmk7QM8GcJ3ZA9AmBIg3R9WxgMyqRdvtE8LWmY1RsEIcZ9ykMJ1FICY/GUURkqhFFqylIjFkCQMdIEoiI8d5MsK9GFSHhMjSQxfwR4/gdF8gZJeSl5J6STzIMVp3p5oipKGTNR5ZMwnjBx0vBBujsMeskAWwqMUPcDyvWM5HGQCCMRrwkerZNPQbF0+YOQSdhR+heA2yhQ99hdZ+s26KNK2fE1QamcaxeRcutr9AEOSYf/GTWKUZ8rhTqoA59TiHvxPq1BnHhyKPeEkPvShag6ZvlXMHsyBBCUIqaEAAgRkP6CkDQwScmJWY4HTgCYcig6ffE4ji6YZbnwGX8AMFLFFfnId2m3NdDgkJHyVCphmXjIOAzRoDHTNqwUTqBijBZ2SeNpAaRRl/5Fos9EAHOwnQMyCkJpCj27oeUiFPmQC1MUAqvQkjuneiVIeInhl/+mjUK0pIvwZIdDDdOwOZsZBdk6CsGSBDvgBMnlCdf1Cu7Rj94XVZehDke7bth2AzeRkPZKBgQIDM0TpJTHUYFbGS5FAGJxjK5wLEdyWnTJjq8BZq0TqinZmRkbot41qizL/Kt616R8AHlbYwXA8EQk8JxhlqgrsVbzIAxzAwDyI0HNwgpzm5SbKy4uh17KFR6ryKFk6qlvGGhqBoqc+AwDsHJfeKh4YgGAphgBYqoXqF974ZRW81PElaLL0CZVJ26mpKGrGQbqSkYsOy/z5QoaYACJK0kyVFuvsAitgY7X6g6yWAhQ9nbJ+27EeaniMKSp6VrNCBARNTj90Q5EcAEL5KT+k4IPiAcWe4yGVBy4kQKvsKKmeaVbSk7su5MjeHj+abGKu6kFklRk2SsI+QocpUqvYa4jMGDSOyK0a6hbgF6XGwP4taKgARBi5XcmySglIq001TpFIRcSWkT9A7R50/2lPlQDQOmh4EJMYHOWplhfKEijBBpF7lmjL6gMyJalk4qLPeq12Eqyximh5IMDS6sqh6Cw8FQR0ruwPqJpDXBkNnBQMvCmTBkLT2mKuWNPNdkK3uoY7KMPDIhkGEURTNJgwIQAf1EMm2uUdMINVAkRvPGlB9AacDdjb/oKOagSmFBkJitKQpk4yYSskYe1fYAnLkMl9AAcDxleF/W1pxpqTmG4MDFJpshsg7NS1HmgD5AJEmJ9IzC7z4kdGEIWr5q5FdMPyasSHfYQA0Mzr0S5E+I73csN3UqodBm8McGv7kJIBKK/rfu/7wm/8yu/80m/92u/94m/+6u/+8m//+ifv/wJwAAvwABNwARvwASNwAivwAjNwAzvwA0NwBEvwBFNwBRNwCAAAOw==" alt="中华人民共和国国家质量监督检验检疫总局,中国国家标准化管理委员会" width="680" height="90" />
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_04296320-f79b-40bb-f351-abe0a29eb9b1">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_6449531d-adc2-71f4-9060-a9801b349cf8">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_f09dc527-46d7-727a-14c3-1ec588f369b9">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_badf10d5-ef5f-48b2-78fb-b723cd349606">      
+  
+  5　引　言
+</a></li>
+<li class="h1"><a href="#_fda04375-1d00-5b13-2b18-42a39a64f4cd">      
+  
+  6　术语和定义
+</a></li>
+<li class="h1"><a href="#_4486b986-fb9d-7633-5083-62cbde41167d">      
+  
+  7　符号、惯例和图例
+</a></li>
+<li class="h2"><a href="#_d1bd2b4f-ed74-6943-6bd0-54ba8c7b7b88">      
+  
+  7.1　符号
+</a></li>
+<li class="h2"><a href="#_6eae29b3-0f4f-a5ce-320e-f712cefcf7f7">      
+  
+  7.2　惯例
+</a></li>
+<li class="h2"><a href="#_71132183-62ae-d725-7df1-567a48e01814">      
+  
+  7.3　图例
+</a></li>
+<li class="h1"><a href="#_0a281a04-f58a-e0b6-4e4c-b0accaecbadb">      
+  
+  8　通　则
+</a></li>
+<li class="h1"><a href="#_ec7de7d1-12de-fc7a-dc5b-3e83bb8063a8">      
+  
+  9　通用模型
+</a></li>
+<li class="h1"><a href="#_331ca5dd-21f4-8e4a-6f62-f54b6556842f">      
+  
+  10　签名机制和杂凑函数绑定方式的选项
+</a></li>
+<li class="h1"><a href="#_2260f557-4498-d34f-0185-3060bd59d5ee">      
+  
+  11　密钥生成
+</a></li>
+<li class="h1"><a href="#_bf98347f-bfa9-eea4-d085-8081c5485057">      
+  
+  12　签名过程
+</a></li>
+<li class="h2"><a href="#_632f9cd4-cea2-8601-6e1f-ef03c547769f">      
+  
+  12.1　通则
+</a></li>
+<li class="h2"><a href="#_9ee7eaab-2240-aac7-6779-88d8e6fcff89">      
+  
+  12.2　计算签名
+</a></li>
+<li class="h2"><a href="#_f975ec5a-1590-574d-1d78-a4b37905bb14">      
+  
+  12.3　构建附录
+</a></li>
+<li class="h2"><a href="#_398835de-228b-4fa4-898e-6bc9634ee10f">      
+  
+  12.4　构建已签消息
+</a></li>
+<li class="h1"><a href="#_170fc396-3982-8cc7-5048-c4a81a452fea">      
+  
+  13　验证过程
+</a></li>
+<li class="h1"><a href="#_0ae79317-6d38-a4bc-1652-e261c8b2ff60">      
+  
+  14　附录A（资料性） 关于杂凑函数标识符
+</a></li>
+<li class="h1"><a href="#_1a456657-0dca-bf90-ce4c-7385eff04eed">      参考文献</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_04296320-f79b-40bb-f351-abe0a29eb9b1"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_04296320-f79b-40bb-f351-abe0a29eb9b1"></a><a class="header" href="#_04296320-f79b-40bb-f351-abe0a29eb9b1">1　范　围</a></h1><p id="_b04bcbc2-27d1-3e07-ce3d-89584c272ba8">GB/T 17902规定了几种对任意长度消息进行签名的带附录的数字签名机制。</p><p id="_b25426c5-8ef8-453b-ba6d-12b7a14e583f">本文件包括带附录的数字签名的一般原理与要求，同时也包括GB/T 17902各部分用到的定义与符号。</p><p id="_5e054a75-b3b5-5142-da50-e01990bbe3bf">证书和密钥管理等相关技术不在本文件的规范范围内。更多此类信息见GB/T 16264.8—2005[5]、ISO/IEC 11770-3[6]以及ISO/IEC 15945:2002[7]。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
+<p id="_e062b4f3-77fa-22a6-1e70-b1904dec0fe2">本文件没有规范性引用文件。</p>
+</div><div id="_6449531d-adc2-71f4-9060-a9801b349cf8"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_6449531d-adc2-71f4-9060-a9801b349cf8"></a><a class="header" href="#_6449531d-adc2-71f4-9060-a9801b349cf8">3　目　次</a></h1><p id="_7e1d2741-176e-f895-714f-914a9faaab5b">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号、惯例和图例 …… 3 5 通则 …… 4 6 通用模型 …… 4 7 签名机制和杂凑函数绑定方式的选项 …… 5 8 密钥生成 …… 5 9 签名过程 …… 5 10 验证过程 …… 7 附录A（资料性） 关于杂凑函数标识符 …… 8 参考文献 …… 9</p></div><div id="_f09dc527-46d7-727a-14c3-1ec588f369b9"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_f09dc527-46d7-727a-14c3-1ec588f369b9"></a><a class="header" href="#_f09dc527-46d7-727a-14c3-1ec588f369b9">4　前　言</a></h1><p id="_33fdb228-fc4a-db0f-5a75-d536cab23154">本文件按照GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_1d9f95f5-eb9a-5d78-acf9-713a2cdfc3fd">本文件是GB/T 17902《信息技术 安全技术 带附录的数字签名》的第1部分。GB/T 17902已经发布了以下部分：</p><p id="_ea4b5204-3cc3-3ad9-6ca2-dd60de8f5643">——第1部分：概述；</p><p id="_d45b55b9-fd39-0619-ffa2-36f6dd898a51">——第2部分：基于身份的机制；</p><p id="_61167062-b7e6-a667-acaa-5de248bde978">——第3部分：基于证书的机制。</p><p id="_5a606999-4e58-2549-1d83-f61833d0142d">本文件代替GB/T 17902.1—1999《信息技术 安全技术 带附录的数字签名 第1部分：概述》，与GB/T 17902.1—1999相比，除结构调整和编辑性改动外，主要技术变化如下：</p><p id="_8b93eee1-a631-5b20-2eb0-18e0ce5113be">——将原“概述”部分调整至第5章（见第5章，1999年版的第3章）；</p><p id="_0d5db79c-d2a0-9b5e-76b6-964c901ade40">——删除了“赋值”“无碰撞散列函数”“确定性的”“散列权标”“散列代码”“预签名”“随机化”“随机值”“签名方程”“签名函数”及“赋值”等术语（见1999年版的第4章），增加了“抗碰撞杂凑函数”“数据元”“域”“杂凑码”“密钥对”及“消息”等术语（见第3章）；</p><p id="_f5de0a3e-51c4-baf5-2da9-ade7eeaea974">——删除了“重新计算的散列权标”“准备好的部分消息”“赋值”“预签名”“重新计算的预签名”等符号以及“比较”的图例（见1999年版的第5章），增加了“可选数据”的图例（见4.3），并增加了“惯例”内容（见4.2）；</p><p id="_ace53aa1-70e1-4bae-6e48-36d974086dc5">——增加了“签名机制和杂凑函数的绑定选项”一章，描述了签名机制和杂凑函数绑定的几类选项（见第7章）；</p><p id="_7b7bcdd1-0661-2075-206c-f22b83d33fe4">——将签名过程内容合并至第9章，并用通用模型，统一描述现有机制，较原内容更具有普适性（见第9章，1999年版的第8章、第9章）；</p><p id="_d4ad5951-a29a-1860-321c-c318bac75cab">——将验证过程合并至第10章，并更新了通用模型描述现有机制，较原内容更具有普适性（见第10章，1999年版的第9章）。</p><p id="_7ef3b9c8-5749-78ef-cfbe-d37fd8be5229">本文件等同采用ISO/IEC 14888-1:2008《信息技术 安全技术 带附录的数字签名 第1部分：概述》。</p><p id="_4a38247b-5b09-c7ee-a688-69cb3d098bfa">本文件做了下列最小限度的编辑性改动：</p><p id="_27280ea6-fb49-c1b2-eee3-aaa276c790fc">——第10章验证签名部分增加了注，便于理解。</p><p id="_6cbd8119-3915-7c46-34cb-0ad4315a84df">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_01687b08-04ae-c95b-e87f-dbabd3131503">本文件由全国信息安全标准化技术委员会（SAC/TC 260）提出并归口。</p><p id="_a054fccc-50d1-d5fa-47c2-d4e9ed8d1d68">本文件起草单位：中国科学院软件研究所、成都卫士通信息产业股份有限公司、北京数字认证股份有限公司、中国电子技术标准化研究院、中国信息通信研究院。</p><p id="_5cdff2a6-b033-24dc-f546-03db63868666">本文件主要起草人：张振峰、何双羽、张严、白琨鹏、郝春亮、张立廷、王现方、傅大鹏、王惠莅、王榕。</p><p id="_061b7c5c-f6fa-b9dd-43ca-4b5e01fd224b">本文件及其所代替文件的历次版本发布情况为：</p><p id="_63a47d2c-ae43-7a2e-55de-dd3d7671ce74">——1999年首次发布为GB/T 17902.1—1999；</p><p id="_c3b8f7c2-3a28-1d90-e3bd-a2c5da1e59e8">——本次为第一次修订。</p></div><div id="_badf10d5-ef5f-48b2-78fb-b723cd349606"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_badf10d5-ef5f-48b2-78fb-b723cd349606"></a><a class="header" href="#_badf10d5-ef5f-48b2-78fb-b723cd349606">5　引　言</a></h1><p id="_c2f08edb-aad4-3f49-bc82-d790b9994cec">数字签名机制是一类非对称密码机制，被广泛用于实体鉴别、数据来源鉴别、数据完整性和抗抵赖服务。有两种数字签名机制：</p><p id="_0f295c4b-72d4-20f9-f0aa-ec81ea46ce15">——若在验证过程中，需要消息作为输入的一部分，则此类机制称为“带附录的数字签名”，附录计算需要使用杂凑函数；</p><p id="_c5798d39-e9e1-0ce0-d357-5b1fc558ec53">——若在验证过程中，披露全部或是部分消息，则此类机制称为“带消息恢复的数字签名”，签名生成和验证也会使用到杂凑函数。</p><p id="_57e8c3ef-282d-f3f2-130c-3c885e4866fd">带附录的数字签名在GB/T 17902中进行了规范，带消息恢复的数字签名在ISO 10118中进行了规范，杂凑函数则是在GB/T 18238（所有部分）中进行了规范。</p><p id="_3fd6d34b-dd0b-2d38-c56f-dd8d9304cbc9">GB/T 17902《信息技术 安全技术 带附录的数字签名》由三个部分组成。</p><p id="_8c8849aa-add6-387e-024b-f99504c3d498">——第1部分：概述。目的在于规范通用的带附录数字签名的整体框架和通用模型。</p><p id="_90d4a2b1-4d79-507b-8c4c-a9f45380fc5d">——第2部分：基于身份的机制。目的在于规范基于身份的带附录数字签名机制。</p><p id="_3b2cd89c-1256-b0d9-5c59-36b80184f535">——第3部分：基于证书的机制。目的在于规范基于证书的数字签名机制。</p></div><div id="_fda04375-1d00-5b13-2b18-42a39a64f4cd"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_fda04375-1d00-5b13-2b18-42a39a64f4cd"></a><a class="header" href="#_fda04375-1d00-5b13-2b18-42a39a64f4cd">6　术语和定义</a></h1>
+<p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
+<p id="_1e3edb7a-0eed-be44-7091-e02d318ce6a2">下列术语和定义适用于本文件。</p>
+
+<div id="term-附录-appendix"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-附录-appendix"></a><a class="header" href="#term-附录-appendix">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>附录</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>appendix</dfn></b></p>
+<p id="_92305fde-e38f-aafd-af94-235e08a49e83">由签名和一个可选文本字段构成的比特串。</p>
+
+
+<div id="term-抗碰撞杂凑函数-collision-resistant-hash-function"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-抗碰撞杂凑函数-collision-resistant-hash-function"></a><a class="header" href="#term-抗碰撞杂凑函数-collision-resistant-hash-function">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>抗碰撞杂凑函数⸺</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>collision-resistant hash-function</dfn></b></p>
+<p id="_2d896c9a-9b7f-ab99-29a1-8f65a035b10d">抗碰撞散列函数</p><p id="_59600e7e-3141-6176-08c3-86e3945329cd">满足如下性质的杂凑函数：找出映射到同一输出的任何两个不同输入在计算上不可行。</p><p id="_4996288f-6154-79f8-00be-4db966457007">注：计算是否可行依赖于具体的安全需求和环境。</p>
+
+
+
+
+
+
+<div id="term-数据元-data-element"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-数据元-data-element"></a><a class="header" href="#term-数据元-data-element">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>数据元</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>data element</dfn></b></p>
+<p id="_69124811-a008-e5b0-9481-6415de13edc5">整数、比特串、整数集合或比特串集合。</p>
+
+
+<div id="term-域-domain"><h2 class="TermNum" id="_e432a3cb-ef27-9f6d-b695-62b51851951b"><a class="anchor" href="#term-域-domain"></a><a class="header" href="#term-域-domain">6.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>域</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>domain</dfn></b></p>
+<p id="_4184e167-15b1-5edb-6dac-84121c8881bc">在单一安全策略下运行的一组实体。</p><p id="_bd2f7b5e-b433-891f-655f-e3fc97f618da">示例：由单一机构或一组采用同一安全策略的机构创建的公开证书。</p>
+
+
+
+
+<div id="term-域参数-domain-parameter"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-域参数-domain-parameter"></a><a class="header" href="#term-域参数-domain-parameter">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>域参数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>domain parameter</dfn></b></p>
+<p id="_87aa91bd-be78-106a-0bb6-34e2eb403160">对域中所有实体都是公共的且已知或可访问的数据元。</p>
+
+
+<div id="term-杂凑码-hash-code"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-杂凑码-hash-code"></a><a class="header" href="#term-杂凑码-hash-code">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>杂凑码-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>hash-code</dfn></b></p>
+<p id="_903b4506-ea8c-7652-1271-2f900b1cf0b4">散列码</p><p id="_147eea44-9e2b-6963-edae-ba23507bd1b5">杂凑函数输出的比特串。</p>
+
+
+
+
+<div id="term-杂凑函数-hash-function"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-杂凑函数-hash-function"></a><a class="header" href="#term-杂凑函数-hash-function">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>杂凑函数-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>hash-function</dfn></b></p>
+<p id="_15f63c90-bdec-46ef-ad56-9afb85c1d1ed">散列函数</p><p id="_b8f26ae0-4037-90d1-57e0-97b5d31bb7f2">将任意比特串映射到固定长度比特串的函数，满足下面两个特征：</p><p id="_4800770e-9f94-8631-ddfe-b1b30f07f93e">——对于给定输出，找出映射为该输出的输入，在计算上是不可行的；</p><p id="_24a045bf-3153-e418-5c2f-69462901157e">——对于给定输入，找出映射为同一输出的第二个输入，在计算上是不可行的。</p><p id="_330b40df-73e9-6eff-3c5b-352a065e07d9">注1：计算上的可行性取决于特定安全要求和环境。</p><p id="_8432f9f7-bf2d-75ba-93f9-3ee253d9e0bd">注2：该杂凑函数的定义也被称为单向杂凑函数。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="term-标识数据-identification-data"><h2 class="TermNum" id="_4e0c8f1c-1bb5-765e-0c01-37136a4b7414"><a class="anchor" href="#term-标识数据-identification-data"></a><a class="header" href="#term-标识数据-identification-data">6.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>标识数据</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identification data</dfn></b></p>
+<p id="_9b6f5ce7-85bc-038d-0aa8-ca1907edf875">分配给某一实体，用于对其标识的数据元序列（包括实体的可区分标识符）。</p><p id="_83dd956a-7bcd-dde9-84b3-9e290052d76a">注：标识数据能额外包含数据元，例如，签名过程标识符、签名密钥标识符、签名密钥有效期、对密钥用法的限制、关联的安全策略参数、密钥系列号或域参数。</p>
+
+
+
+
+<div id="term-密钥对-key-pair"><h2 class="TermNum" id="_3ac17b88-5c8c-b884-0ab1-7540a10d78a1"><a class="anchor" href="#term-密钥对-key-pair"></a><a class="header" href="#term-密钥对-key-pair">6.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密钥对</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key pair</dfn></b></p>
+<p id="_619e2a11-1bdc-69de-2fe4-d1e2f6f17c69">由一个签名密钥和一个验证密钥组成的对，即：</p><p id="_06479403-8332-94ee-020e-49df6760583b">——签名密钥是完全或部分保密的、只由被签名者使用的数据元集合；</p><p id="_ac78ef3e-ac19-90e7-6b0e-591583dfb245">——验证密钥是能够完全公开、供任何验证者使用的数据元集合。</p>
+
+
+
+
+
+
+<div id="term-消息-message"><h2 class="TermNum" id="_7b6398b0-b120-b5c8-cb86-84fff720f100"><a class="anchor" href="#term-消息-message"></a><a class="header" href="#term-消息-message">6.10</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>消息</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>message</dfn></b></p>
+<p id="_b7694f72-43a9-638d-0bdf-11cdb1a2b97a">任意长度的比特串。</p>
+
+
+<div id="term-参数-parameter"><h2 class="TermNum" id="_d163bb96-fd46-5b02-cb40-b9a699df4dc0"><a class="anchor" href="#term-参数-parameter"></a><a class="header" href="#term-参数-parameter">6.11</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>参数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>parameter</dfn></b></p>
+<p id="_fe3ff7fb-11c1-c095-f4f1-7d851a3c0cfd">整数、比特串或杂凑函数。</p>
+
+
+<div id="term-签名-signature"><h2 class="TermNum" id="_0125556d-1b0e-858f-f22f-b63a0dae186d"><a class="anchor" href="#term-签名-signature"></a><a class="header" href="#term-签名-signature">6.12</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signature</dfn></b></p>
+<p id="_90ac58b7-a09b-9cde-e35c-b20ab809d4f0">签名过程产生的一个或多个数据元。</p>
+
+
+<div id="term-签名密钥-signature-key"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-签名密钥-signature-key"></a><a class="header" href="#term-签名密钥-signature-key">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signature key</dfn></b></p>
+<p id="_d8cdc105-f725-47ac-3bdd-6ae066d95d44">签名过程中实体所特有的且只能由该实体使用的私有数据元集合。</p><p id="_98fac555-38a3-fa31-41c9-c41e2a30b439">注：有时在其他标准中也被称为“私有签名密钥”，例如ISO/IEC 9796-2、GB/T 15851.3和ISO/IEC 9798-3。</p>
+
+
+
+
+<div id="term-签名过程-signature-process"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-签名过程-signature-process"></a><a class="header" href="#term-签名过程-signature-process">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>签名过程</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signature process</dfn></b></p>
+<p id="_81f44ba5-d8f4-ce57-16fb-34fa75f2fc8e">以消息、签名密钥和域参数作为输入，给出签名作为输出的过程。</p>
+
+
+<div id="term-已签消息-signed-message"><h2 class="TermNum" id="_5893a3cd-98a9-2c7f-f364-c28d5ed2292c"><a class="anchor" href="#term-已签消息-signed-message"></a><a class="header" href="#term-已签消息-signed-message">6.15</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>已签消息</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>signed message</dfn></b></p>
+<p id="_5f8433a1-49b0-34b2-3865-4dbf8cbfe075">由签名、无法从签名恢复的消息部分和一个可选文本字段组成的一组数据元。</p><p id="_e0c86012-c4f4-8fea-f1e4-627ef7b31487">注：在本文件中，整个消息被包含在已签消息中并且消息的任何部分都不能从签名中恢复。</p>
+
+
+
+
+<div id="term-验证密钥-verification-key"><h2 class="TermNum" id="_ac022e5d-2e20-dc09-cf0a-86d533e58d0a"><a class="anchor" href="#term-验证密钥-verification-key"></a><a class="header" href="#term-验证密钥-verification-key">6.16</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>验证密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>verification key</dfn></b></p>
+<p id="_8ba56b06-217d-c370-d8c2-08cf6b9ab1dc">在数学上与实体的签名密钥相关，并由验证方在验证过程中使用的公开数据元集合。</p><p id="_c8920aaa-435c-fbd9-b3fe-40bad8eebf1a">注：在其他标准中也被称为“公开验证密钥”，例如ISO/IEC 9796-2、GB/T 15851.3、ISO/IEC 9798-3。</p>
+
+
+
+
+<div id="term-验证过程-verification-process"><h2 class="TermNum" id="_9a1874b8-47fc-2e4e-49da-70a70765bbf1"><a class="anchor" href="#term-验证过程-verification-process"></a><a class="header" href="#term-验证过程-verification-process">6.17</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>验证过程</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>verification process</dfn></b></p>
+<p id="_e75b3757-c1bf-9360-77e0-ee1daef6dc24">输入签名消息、验证密钥和域参数，输出签名验证结果（有效或无效）的过程。</p>
+
+</div><div id="_4486b986-fb9d-7633-5083-62cbde41167d"><h1 id="_1fc8d363-e502-979e-f237-9612a93cc865"><a class="anchor" href="#_4486b986-fb9d-7633-5083-62cbde41167d"></a><a class="header" href="#_4486b986-fb9d-7633-5083-62cbde41167d">7　符号、惯例和图例</a></h1><div id="_d1bd2b4f-ed74-6943-6bd0-54ba8c7b7b88"><h2 id="_42087ab5-eeae-854a-e8be-dd8a66195267"><a class="anchor" href="#_d1bd2b4f-ed74-6943-6bd0-54ba8c7b7b88"></a><a class="header" href="#_d1bd2b4f-ed74-6943-6bd0-54ba8c7b7b88">7.1　符号</a></h2>
+
+<p id="_df79d151-8a07-f2af-cfb2-7180881cc8ed">下列符号适用于GB/T 17902的所有部分。</p>
+
+<table id="_9c2a58d3-a874-b62a-a821-7f25d6dae0ed" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">H</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">杂凑码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">K</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">随机数发生器</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">M</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">R</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">签名的第一部分</td></tr></tbody></table>
+
+<p id="_634b593f-a135-011d-912e-a8f73e654127">注：R也被称为证据。</p>
+
+<table id="_9d0897a2-13ec-78e8-055f-4458e2fd2429" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">R̄</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">重新计算的签名第一部分</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">S</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">签名的第二部分</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">X</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">签名密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Y</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">验证密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Z</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">域参数集合</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Σ</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">签名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">A mod N</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">在0到N−1中的唯一整数B，使得N能整除A−B</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">A≡B(mod N)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">整数A与整数B模N相等，即(A−B) mod N=0</td></tr></tbody></table>
+</div><div id="_6eae29b3-0f4f-a5ce-320e-f712cefcf7f7"><h2 id="_bdcee682-d5a9-4cdf-d7c6-0636a193ea15"><a class="anchor" href="#_6eae29b3-0f4f-a5ce-320e-f712cefcf7f7"></a><a class="header" href="#_6eae29b3-0f4f-a5ce-320e-f712cefcf7f7">7.2　惯例</a></h2>
+
+<p id="_1f87d185-a19b-1f5c-fc50-08f6582ab17e">在GB/T 17902所有部分中的整数（或位、字节）以最左侧为最高有效位。</p>
+</div><div id="_71132183-62ae-d725-7df1-567a48e01814"><h2 id="_aa99a24d-a4e2-d79c-db98-2c095347bb15"><a class="anchor" href="#_71132183-62ae-d725-7df1-567a48e01814"></a><a class="header" href="#_71132183-62ae-d725-7df1-567a48e01814">7.3　图例</a></h2>
+
+<p id="_93608ec5-d259-195d-7051-64f2de12fbec">下列图例适用于GB/T 17902的所有部分。</p>
+
+<p id="_87fb18da-1077-ad5e-2a4e-0676d27af57f">数据</p>
+
+<p id="_9316685b-f7be-a894-84a2-152168030867">可选数据</p>
+
+<p id="_e421d96e-394d-e8d3-5899-2df8a46509cf">过程</p>
+
+<p id="_a0f38786-ce90-ca8d-13a1-46e703166fea">主过程</p>
+
+<p id="_9a8f5ae2-9e86-95e4-d025-bcc989aafb45">可选主过程</p>
+
+<p id="_6acf7b19-4548-ca4c-f700-20d7863cae17">数据流</p>
+
+<p id="_abfcaa75-b882-0f37-e9c7-82ce2250ee68">可选数据流</p>
+
+<p id="_4213aa47-9415-0adb-a11e-3b9a2a4bb130">另一个可选数据流</p>
+
+<p id="_5ada5031-c87b-c5a9-f82a-42b3646e72fc">两条数据流，其中至少一条是必备的</p>
+</div></div><div id="_0a281a04-f58a-e0b6-4e4c-b0accaecbadb"><h1 id="_2de398a8-0985-0d97-416f-14de88eb2118"><a class="anchor" href="#_0a281a04-f58a-e0b6-4e4c-b0accaecbadb"></a><a class="header" href="#_0a281a04-f58a-e0b6-4e4c-b0accaecbadb">8　通　则</a></h1><p id="_4daaa84c-9802-3129-f6a6-411ec2233b9e">GB/T 17902描述的机制基于非对称密码技术。非对称数字签名机制由以下三个基本操作组成。</p><p id="_fdba177f-d096-0506-a8bd-2f2873388a50">a) 生成密钥对的过程，称为密钥生成过程。每一个密钥对都由一个签名密钥和对应的一个验证密钥组成。</p><p id="_f2d1adf6-ee31-2933-4423-1528d971ba3d">b) 使用签名密钥签名的过程，也被称为签名过程：</p><p id="_3984ea82-733f-50be-cb21-cec19ba436a3">1) 对一个给定消息和签名密钥，若获得两个相同签名的概率是可忽略的，则称运算是概率性的；</p><p id="_5e2a38c1-0478-6971-efce-9f6785d2e77b">2) 对一个给定消息和签名密钥，生成的所有签名都相同，则称运算是确定性的；</p><p id="_ef3de715-2dac-6a6a-75c1-ee057ce86ca0">c) 使用验证密钥验证签名的过程，也被称为验证过程。</p><p id="_e3b73fdc-34ef-3784-0961-c5678c4547bf">验证一个数字签名需要使用签名者的验证密钥。因此，验证者要能将正确的验证密钥与签名者关联起来，或是要和签名者的（部分）标识数据关联起来。这种关联由验证密钥自身提供的，称这种机制是“基于身份的”。这种关联由包含验证密钥的证书提供，这种机制被称为“基于证书的”。</p></div><div id="_ec7de7d1-12de-fc7a-dc5b-3e83bb8063a8"><h1 id="_8c97a619-70bf-e2ed-e89f-a6f3b026e0ce"><a class="anchor" href="#_ec7de7d1-12de-fc7a-dc5b-3e83bb8063a8"></a><a class="header" href="#_ec7de7d1-12de-fc7a-dc5b-3e83bb8063a8">9　通用模型</a></h1><p id="_5cd698ac-ee82-df09-d737-1adcb5570614">带附录的数字签名机制包含以下过程：</p><p id="_4f5556c3-c636-cbf0-26a9-354221a499e8">——密钥生成过程；</p><p id="_c8da366c-5f89-63a7-ea79-c76cfcc98904">——签名过程；</p><p id="_3fc35804-162d-6af2-d56a-892f244d5f60">——验证过程。</p><p id="_fd7a903d-294f-0320-091d-74b13d5ae095">在签名过程中，签名者对一个给定的消息计算数字签名。这个数字签名和一个可选的文本字段构成附录，附录附加在消息上形成已签消息，如图 1 所示。</p><p id="_caa7738f-4f08-14f8-dd28-278d0ce0ffe6">[FIGURE] 图 1 已签消息</p><p id="_89a7fd8a-8eb6-691b-6227-7ab4fa89f8ac">根据实际应用，有多种生成附录并附加在消息上的方法。这些方法能使验证者将消息和正确签名关联起来。</p><p id="_8fe2f202-a78d-c55c-4ca2-75bbd1d27659">验证者在验证签名之前，获得签名对应的正确的签名验证密钥。这对于成功验证签名非常重要。可选的文本字段可用于向验证者传递签名者的标识数据，或是用于鉴别验证密钥信息的数据。某些情况下，签名者的标识数据可作为消息 M 的一部分，以获得签名的保护。</p><p id="_93d5ab00-6c1e-72b1-4e9b-f7c5ecde2968">数字签名机制应满足以下的要求：</p><p id="_8d7f2205-37b3-3399-1da2-6ddf2c3a8e0d">a) 只给定验证密钥，而不给定签名密钥，产生任一消息的有效签名在计算上是不可行的；</p><p id="_b810be6e-69f3-7cf7-c320-f67f29e3e938">b) 签名者产生的签名不能用于生成新消息及其对应的有效签名，也不可用来恢复签名密钥；</p><p id="_258dc548-2d8f-0286-f220-08889a7eb115">c) 找到签名相同但内容不同的两个消息在计算上是不可行的，即使对签名者在计算上也是不可行的。</p><p id="_9bf40e31-d362-48c5-b68f-60df1f23048e">注：计算上的可行性依赖于用户的具体安全要求和环境</p></div><div id="_331ca5dd-21f4-8e4a-6f62-f54b6556842f"><h1 id="_5109b7df-29f9-185e-4e7d-308862f2e2d2"><a class="anchor" href="#_331ca5dd-21f4-8e4a-6f62-f54b6556842f"></a><a class="header" href="#_331ca5dd-21f4-8e4a-6f62-f54b6556842f">10　签名机制和杂凑函数绑定方式的选项</a></h1><p id="_51d81a0c-7466-e63f-65e8-9f68fc58cd89">使用本文件中的数字签名机制需要选择一个抗碰撞杂凑函数。在使用中应将杂凑函数与签名机制绑定使用。否则，攻击者可使用一个弱杂凑函数（不是实际使用的）伪造签名。</p><p id="_98abc89e-6136-5a8f-5768-32514d0ac24f">已有一系列方式实现此类绑定。以下方法按照伪造签名风险从低到高排列。</p><p id="_567d4e46-9d75-d7f2-6f2b-d8f450b5c22d">a) 当使用特定签名机制时要求使用特定的杂凑函数。在签名验证过程中应只使用此杂凑函数。</p><p id="_73c66457-090b-40e3-5730-b0067b2e791f">b) 允许使用一套杂凑函数，在证书的域参数里明确指定使用的杂凑函数。在证书管理域内，验证者在签名验证过程中只使用证书指定的杂凑函数进行签名验证。但是在域外，会因为证书机构不遵循用户的策略而产生风险。例如，域外的证书机构签发一个允许使用其他杂凑函数的证书，签名伪造的问题可能出现。在这种情况下，一个被误导的验证者将无法确定采用何种杂凑函数进行验证。</p><p id="_9e2fcbc4-a2d2-287c-a7ce-74879c577bea">c) 允许使用一组可选的杂凑函数，并通过除 b) 之外的方式指定使用哪一个杂凑函数。例如，通过消息或是双方协商指定杂凑函数。验证过程应只使用由该方式指定的杂凑函数。然而，存在攻击者通过使用其他杂凑函数伪造签名的风险（具体攻击方法见附录 A）。</p><p id="_caef3190-3e66-43ac-e622-becccc787575">注：在 c) 中提及的“除 b) 之外的方式”包括通过杂凑函数标识符的方式。杂凑函数标识符与杂凑码拼接成杂凑令牌包含在签名中。在此方式下，即使验证者接受的签名使用了弱杂凑函数（能够通过杂凑码找到对应输入的杂凑函数），对于不同的消息，攻击者也不能重用这个签名。但是，正如参考文献[9]中所述（见附录 A），使用该类弱杂凑函数，攻击者依然能够通过针对包含此弱杂凑函数标识符的签名，找到对应的消息。</p><p id="_ab0a4af2-5b9f-c2e9-5c37-7ecada8a8c47">数字签名机制的用户宜综合考虑不同绑定方式的技术优势和开销，进行风险评估。风险评估还宜考虑伪造签名的开销。</p></div><div id="_2260f557-4498-d34f-0185-3060bd59d5ee"><h1 id="_68105a78-af18-6319-3a7b-af2faf6fbb50"><a class="anchor" href="#_2260f557-4498-d34f-0185-3060bd59d5ee"></a><a class="header" href="#_2260f557-4498-d34f-0185-3060bd59d5ee">11　密钥生成</a></h1><p id="_33283aaf-7e12-c4f7-d102-00017f59a10e">数字签名机制的密钥生成过程包括以下两个步骤：</p><p id="_54345009-0b9a-23bd-5485-d604daadcf78">a) 生成域参数；</p><p id="_382781ae-01f0-e1b2-280f-3594bc3d0bed">b) 生成签名密钥和验证密钥。</p><p id="_75a6b252-8c8d-7b1f-af39-b4027fe418e3">第一个步骤只在建立域时执行一次。第二个步骤，针对域内的每个签名者分别执行，密钥生成过程的输出是签名密钥 X 和验证密钥 Y。对于一组指定的域参数，避免 X 的值与之前使用的值相同。</p><p id="_08e769b0-f549-15be-5521-5209762f3b2b">注：域参数和密钥的有效性验证不在本文件的规定范畴内。</p></div><div id="_bf98347f-bfa9-eea4-d085-8081c5485057"><h1 id="_c6ff67d5-168b-adb2-1152-2ac9610c16e7"><a class="anchor" href="#_bf98347f-bfa9-eea4-d085-8081c5485057"></a><a class="header" href="#_bf98347f-bfa9-eea4-d085-8081c5485057">12　签名过程</a></h1><div id="_632f9cd4-cea2-8601-6e1f-ef03c547769f"><h2 id="_a3424d74-cfb9-96c7-aa9e-0854d632bf45"><a class="anchor" href="#_632f9cd4-cea2-8601-6e1f-ef03c547769f"></a><a class="header" href="#_632f9cd4-cea2-8601-6e1f-ef03c547769f">12.1　通则</a></h2>
+
+<p id="_442231b3-018e-a709-b5d6-9a7afaa7b946">签名过程需要以下数据元：</p>
+
+<p id="_84fa1399-b684-8a2e-e486-020f59fdb3fb">——域参数集合 Z；</p>
+
+<p id="_4fb671e6-9fde-cc4b-da97-ec2e2d0fe313">——签名密钥 X；</p>
+
+<p id="_dfdb29d6-d058-0371-c031-051a1ab82f5e">——消息 M；</p>
+
+<p id="_7ffd7478-e8a9-2ae3-59cb-cca4f1feafed">——杂凑函数标识符 hid(可选)；</p>
+
+<p id="_4684f755-9124-9d29-729d-fc2edd2ca60d">——其他文本 t(可选)。</p>
+
+<p id="_315e4004-35a6-1daf-4e19-530368414814">杂凑函数的标识符能够用于绑定签名机制和杂凑函数，具体内容见第7章。</p>
+
+<p id="_e62951a3-9473-a9d5-2b61-45cb30342f29">带附录的数字签名机制的签名过程由以下步骤组成：</p>
+
+<p id="_d6f81ea9-9522-663d-0d60-43f8566ad22c">——计算签名；</p>
+
+<p id="_6e2cdabf-a5fa-5bdf-b241-91fc78241f21">——构建附录；</p>
+
+<p id="_41c21173-3084-1320-e17e-aa396018f15c">——构建已签消息。</p>
+</div><div id="_9ee7eaab-2240-aac7-6779-88d8e6fcff89"><h2 id="_9c398eb7-699b-0d80-a2c3-5d541e64551d"><a class="anchor" href="#_9ee7eaab-2240-aac7-6779-88d8e6fcff89"></a><a class="header" href="#_9ee7eaab-2240-aac7-6779-88d8e6fcff89">12.2　计算签名</a></h2>
+
+<p id="_67d532d8-ea1f-28eb-4dd3-dcc7934e5a11">该过程的输入为消息 M、签名密钥 X 以及域参数集合 Z。输出为签名 Σ，Σ 由第一部分 R 和第二部分 S 组成，第二部分是否存在取决于签名机制，见图 2。</p>
+</div><div id="_f975ec5a-1590-574d-1d78-a4b37905bb14"><h2 id="_8bee953d-3126-f5b9-e28a-482f631f8179"><a class="anchor" href="#_f975ec5a-1590-574d-1d78-a4b37905bb14"></a><a class="header" href="#_f975ec5a-1590-574d-1d78-a4b37905bb14">12.3　构建附录</a></h2>
+
+<p id="_eebe1a07-9b83-20ac-cd20-16114934247d">附录由签名和可选文本字段构成，记为(Σ,t)。文本字段可包含一个证书，该证书的作用是用密码机制关联验证密钥和签名者的标识数据。</p>
+
+<p id="_e33c495f-d454-a8e6-823a-bbd0b7d167db">注：根据应用的不同，附录有多种不同的生成并将其附加在消息上的方式。附录确保验证者能够关联正确的消息和对应签名。验证者能够关联签名的正确验证密钥是成功完成验证的前提。</p>
+</div><div id="_398835de-228b-4fa4-898e-6bc9634ee10f"><h2 id="_c70759df-8563-55a0-9138-70f83707334e"><a class="anchor" href="#_398835de-228b-4fa4-898e-6bc9634ee10f"></a><a class="header" href="#_398835de-228b-4fa4-898e-6bc9634ee10f">12.4　构建已签消息</a></h2>
+
+<p id="_51d36f12-0567-54f6-44ca-427b4e7c9388">已签消息由消息 M 和附录构成，即 M,(Σ,t)。</p>
+
+<p id="_a1eeb3bf-955f-b3e1-98d1-ad74031180a9">[FIGURE] 图 2 签名过程</p>
+</div></div><div id="_170fc396-3982-8cc7-5048-c4a81a452fea"><h1 id="_b5725afe-24fc-41cc-737a-73a560c4c721"><a class="anchor" href="#_170fc396-3982-8cc7-5048-c4a81a452fea"></a><a class="header" href="#_170fc396-3982-8cc7-5048-c4a81a452fea">13　验证过程</a></h1><p id="_12890a79-6c08-0298-f901-503e6bb37828">验证过程需包含以下数据元：</p><p id="_5e287ff0-9ad6-2f8f-f933-70e00d51d602">——域参数集合 Z；</p><p id="_c1ab55f2-4a11-59ce-6c26-6103b7008ac6">——验证密钥 Y；</p><p id="_b481ded2-0f66-8586-db5f-e996010189b9">——消息 M；</p><p id="_92cc364a-b209-6fad-758a-d1a19836b350">——签名 Σ；</p><p id="_e9a1d21f-10b2-d361-f952-f2f6d52dd416">——标识数据 Id(可选)；</p><p id="_868eefbf-9370-5d14-9c2a-c49d82c3f66d">——使用中的杂凑函数标识符 hid[若没有使用其他方式确定（见第7章）]；</p><p id="_6008e831-484a-8689-ba73-10b525c2cfa9">——其他文本 t(可选)。</p><p id="_a5b603c7-09d5-9c17-7a6c-6f6c6301dcdc">验证过程的输入为消息 M、域参数 Z、验证密钥 Y、签名 Σ 以及与签名机制对应的标识数据 Id。验证过程的输出是验证签名结果的布尔值：是（接受）/否（拒绝）。整个过程见图 3。整个验证过程由以下函数组合之一构成：</p><p id="_15486462-0772-9260-e510-a7965fd84ea7">a) 签名打开、计算杂凑值并比较；</p><p id="_173cf26b-21bb-d4a5-a3c3-9a0f286670b7">b) 签名打开、恢复消息代表和验证恢复的消息代表；</p><p id="_aec68649-e94a-d99a-d7d3-b1e94dc05c8f">注1：消息代表是指由消息转化生成的比特串，用于与签名密钥结合产生签名。</p><p id="_80fd252f-c808-7a6b-ac78-02f7b3b250dd">c) 恢复证据、恢复赋值、重新计算预签名、重新计算证据、验证证据。</p><p id="_a4dfc115-0a66-6f8d-758b-ca08eb699a96">注2：证据是预签名和部分消息的值经过证据函数计算后的输出，是签名的第一部分。</p><p id="_91249ffe-c203-0fb3-fbd4-055ebbdf30fb">注3：赋值是证据和部分消息经过赋值函数计算后的一组数据元。</p><p id="_4d80a7a9-1fe0-5765-7a71-4d51d5a70623">注4：预签名是对签名过程中生成的随机数进行运算的结果，与消息无关。</p><p id="_9556f9ca-bce6-a931-00d9-26d4496bb5d3">[FIGURE] 图 3 验证过程</p></div><div id="_0ae79317-6d38-a4bc-1652-e261c8b2ff60"><h1 id="_007df5db-cdaf-aecf-91bb-79012f163c87"><a class="anchor" href="#_0ae79317-6d38-a4bc-1652-e261c8b2ff60"></a><a class="header" href="#_0ae79317-6d38-a4bc-1652-e261c8b2ff60">14　附录A（资料性） 关于杂凑函数标识符</a></h1><p id="_aa7b2269-bccc-e49a-729e-554d22fbe68c">如第7章所述，使用GB/T 17902中描述的数字签名机制宜选择抗碰撞杂凑函数。为保证验证过程能够被安全执行，对验证者而言，确定签名生成时采用的杂凑函数非常重要。如果恶意的第三方使验证者相信在生成签名时使用了一个“弱”杂凑函数（例如，缺乏单向性的杂凑函数），此第三方能够欺骗验证者接受一个“错误”消息的合法签名。</p><p id="_a9792b3f-f4b4-7fba-0136-9b039383c377">GB/T 17902允许通过“杂凑令牌”指定一个签名所使用的杂凑函数。该令牌由一个杂凑函数标识符与一个杂凑码拼接组成，用于绑定杂凑函数与数字签名机制。如果杂凑函数标识符通过此类方式包含在杂凑令牌中，对于不同的消息，攻击者无法重用一个已存在的合法签名，即便验证者接受的签名使用了弱到能够找到原象的杂凑函数，此类攻击也不起效。这被认为是解决上段中提到攻击的有效手段。</p><p id="_ac3c8b2b-1ee7-da51-593e-d612ece7aced">然而，正如在参考文献[10]中详细讨论的，如果一个验证者被欺骗并相信签名生成时采用了某个“弱”杂凑函数，即使将杂凑函数标识符用“杂凑令牌”的方式包含在签名中，依然可能存在其他攻击。此处的“弱”的是指杂凑函数缺乏单向性，即找到一个输入使其输出是某个给定的杂凑码在计算上是可行的。（缺乏单向性的杂凑函数可能引起的安全风险，促使将杂凑函数标识符以杂凑令牌的形式包含在签名中予以保护。）</p><p id="_a512ffc8-78c0-1e5f-8f22-54bfca3ee431">在参考文献[10]中描述了两类攻击方法。</p><p id="_eb1d0a83-da14-4a32-2a6b-ec21322081cf">a) 在攻击者能够完全控制签名中的杂凑令牌值的情况下，攻击者在某个随机生成的签名中嵌入弱杂凑函数的杂凑函数标识符。攻击者通过弱杂凑函数反向计算获得消息 M，从而形成消息 M 和它的签名。在此种情况中，即使弱杂凑函数只是对一部分杂凑码存在脆弱性，依然有可能伪造该部分杂凑码对应消息的签名。</p><p id="_7dddbaa7-45b9-bee0-204e-0420a6caae55">b) 在某些允许使用长杂凑函数标识符的情况下，攻击者生成一个随机签名并尝试计算信息代表 T（正常情况下，信息代表 T 是利用验证密钥从签名中计算出的比特串）。如果攻击者找到一个满足条件的 T，使得 T 的形式满足 T=Pad||HID||H（其中 Pad 是一个常量的比特串，HID 是随机生成的杂凑函数标识符但是在结构上与杂凑函数标识符相同，H 是消息输出的杂凑码）。攻击者通过攻击弱杂凑函数，从 H 中反算出某个消息 M。当 Pad 的长度不足且签名机制允许长 HID 存在时，攻击者通过尝试不同 Pad 值找到符合条件 T 的概率就是不可忽略的。在此类攻击中，攻击成功的前提是攻击者能够使验证者相信签名使用了某个新随机生成但符合语法结构的杂凑函数标识符。</p><p id="_d7bd5598-2e86-c2cb-ec41-6dbd28057341">给定这样一个“签名”，攻击者获得嵌在签名中或是嵌在恢复出的消息代表中的杂凑码，并利用弱杂凑函数找到一个对应此杂凑码的消息。由此，攻击者成功伪造了一个新签名。因此除了拼接杂凑函数标识符和杂凑码的方式外，有时验证者也需要有安全独立的途径知晓签名验证时使用的杂凑函数。</p><p id="_99564374-5b6f-fc78-fba6-49c9a646dc45">在GB/T 17902中的大多数的数字签名机制需要在域参数中指定所使用的杂凑函数[如第7章 a)项中所描述]，或者签名机制自身指定可供选择的杂凑函数[如第7章 b)项中所描述]。数字签名机制的使用者宜综合考虑不同方式的开销和优势，进行风险评估。此项评估包含评估伪造签名的开销。</p></div><br /><div><h1 class="Section3" id="_1a456657-0dca-bf90-ce4c-7385eff04eed">参考文献</h1>
+
+<p id="_e247a851-90d4-be6d-0e06-c5f3ff341bf7">[1] GB/T 15851.3 信息技术 安全技术 带消息恢复的数字签名方案 第3部分：基于离散对数的机制（GB/T 15851.3—2018，ISO 9796-3:2006，MOD）</p>
+
+<p id="_2306afaa-4137-d627-93a8-a0e40fd67806">[2] GB/T 16264.8—2005 信息技术 开放系统互连 目录 第8部分：公钥和属性证书框架（ISO/IEC 9594-8:2001，IDT）</p>
+
+<p id="_aa6b0d60-32f2-a0b8-a4d4-f88b59cf0b91">[4] GB/T 25069—2022 信息安全技术 术语</p>
+
+<p id="_dcbce0bf-9395-d49f-b607-65a8f2fe1bcc">[5] ISO/IEC 9796-2:2010 Information technology—Security techniques—Digital signature schemes giving message recovery—Part 2: Integer factorization based mechanisms</p>
+
+<p id="_ac6984da-33e2-7b3f-2e0f-a79d70ea389f">[6] ISO/IEC 9798-3 IT Security techniques—Entity authentication—Part 3: Mechanisms using digital signature techniques</p>
+
+<p id="_ab5eeb70-c660-0fd8-4aa3-4a0f6ee1e3da">[7] ISO/IEC 10118-1:2016 Information technology—Security techniques—Hash-functions—Part 1: General</p>
+
+<p id="_16f7aa15-e90a-2b95-0f45-f67c99463a11">[8] ISO/IEC 11770-3 Information security—Key management—Part 3: Mechanisms using asymmetric techniques</p>
+
+<p id="_5ed0aa45-dc83-ecce-0bdf-5a0a160f38ac">[9] ISO/IEC 15945:2002 Information technology—Security techniques—Specification of TTP services to support the application of digital signatures</p>
+
+<p id="_3d8f03c6-6ad3-4b76-e006-9d2f178c869b">[10] B. Kaliski. On hash function firewalls in signature scheme. in Proc. Cryptographers Track RSA Conference 2002. Preneel, Ed. Lecture Notes in Computer Science. Vol. 2271. pp.1-16. Berlin Springer-verlag,2002.</p>
+</div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
