@@ -1,0 +1,2073 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="zh" xml:lang="zh"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>信息技术 安全技术 抗抵赖 第3部分: 采用非对称技术的机制</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="zh" xml:lang="zh">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gbt-17903-3-2008/" title="Standard record page">GB/T 17903.3—2008</a>
+    </nav>
+    <span class="sn-gap"></span>
+    
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+</div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">推荐性标准</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GB" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">中华人民共和国国家标准</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GB/T 17903.3—2008</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">信息技术 安全技术 抗抵赖 第3部分: 采用非对称技术的机制</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Information technology — Security techniques — Non-repudiation — Part 3: Mechanisms using asymmetric techniques</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="zh" xml:lang="zh">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">XXX 发布</span>
+                          <span class="date-active">XXX 实施</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    <img class="logo" src="data:image/gif;base64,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" alt="中华人民共和国国家质量监督检验检疫总局,中国国家标准化管理委员会" width="680" height="90" />
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a></h1><ul><li class="h1"><a href="#_409c1815-9176-379a-b776-6e2689e7410a">      
+  
+  前  　  言
+</a></li>
+<li class="h1"><a href="#_db8d91d9-18f6-0968-c4c2-e341212c2ee4">      
+  
+  1　范　围
+</a></li>
+<li class="h1"><a href="#_bcf070b3-19dc-e8b2-d869-dcb24f091d94">      2　规范性引用文件</a></li>
+<li class="h1"><a href="#_75b85231-43cd-2a77-4319-00e5a74cd105">      
+  
+  3　目　次
+</a></li>
+<li class="h1"><a href="#_da55d987-9ff7-e907-3b34-b12b158d2803">      
+  
+  4　前　言
+</a></li>
+<li class="h1"><a href="#_beb31fa5-f6e8-6020-960c-67c74edfb173">      
+  
+  5　术语和定义
+</a></li>
+<li class="h1"><a href="#_a21da101-35ec-d01f-a8c2-36df0c3df095">      
+  
+  6　符号和缩略语
+</a></li>
+<li class="h2"><a href="#_698284e6-ea8c-4ab2-06a1-545290886f7e">      
+  
+  6.1　符号
+</a></li>
+<li class="h2"><a href="#_3323b2d0-8dc9-59b1-1fbb-3831ee553ed2">      
+  
+  6.2　缩略语
+</a></li>
+<li class="h1"><a href="#_7a1e2799-2f77-1388-e3cf-3b8141b3e06b">      
+  
+  7　要　求
+</a></li>
+<li class="h1"><a href="#_5cd9e063-7cda-c757-b450-f49bc3c34a14">      
+  
+  8　可信第三方的参与
+</a></li>
+<li class="h1"><a href="#_98715732-4ddd-b655-0630-defb50d60c33">      
+  
+  9　数字签名
+</a></li>
+<li class="h1"><a href="#_4ef69e7c-f42d-622e-0f75-fbc22587084a">      
+  
+  10　抗抵赖权标
+</a></li>
+<li class="h2"><a href="#_dcda7820-33aa-9820-f504-016d57f18f87">      
+  
+  10.1　原发抗抵赖(NRO)权标
+</a></li>
+<li class="h2"><a href="#_23509b19-6969-9e36-991e-2864cca6f2d4">      
+  
+  10.2　交付抗抵赖(NRD)权标
+</a></li>
+<li class="h2"><a href="#_914db451-c130-7ad7-a7b3-82c53e0c4f7f">      
+  
+  10.3　提交抗抵赖(NRS)权标
+</a></li>
+<li class="h2"><a href="#_3713a4c8-9893-b6ad-527f-596a9b185094">      
+  
+  10.4　传输抗抵赖(NRT)权标
+</a></li>
+<li class="h1"><a href="#_39b8ebf0-36a9-1129-6fee-e63e4e435e08">      
+  
+  11　不使用交付机构的机制
+</a></li>
+<li class="h2"><a href="#_15aacb3f-f7dc-0e0b-39d1-c494caf01c34">      
+  
+  11.1　原发抗抵赖机制
+</a></li>
+<li class="h2"><a href="#_8beca6bb-1a0b-e7c5-bc96-8e799ccf3f66">      
+  
+  11.2　交付抗抵赖机制
+</a></li>
+<li class="h1"><a href="#_e2e7fa75-4cd2-c383-3b9b-2a2e7a9a318e">      
+  
+  12　使用交付机构的机制
+</a></li>
+<li class="h2"><a href="#_d5ba3419-cc7c-9ec3-bd0e-f4fbf26590d7">      
+  
+  12.1　提交抗抵赖机制
+</a></li>
+<li class="h2"><a href="#_ffcac0e3-0bf3-225f-3dd2-2d98ec2f4d57">      
+  
+  12.2　传输抗抵赖机制
+</a></li>
+<li class="h1"><a href="#_db9824c0-5b81-4382-b26c-d417d21ee395">      
+  
+  13　附录A（资料性附录） 其他抗抵赖服务机制
+</a></li>
+<li class="h2"><a href="#_defab4b8-64ed-8c3a-cbd5-f800cc488e40">      
+  
+  13.1　A.1 时间戳服务机制
+</a></li>
+<li class="h2"><a href="#_6d39a46b-a967-af2f-6f64-7d9b6e26ed73">      
+  
+  13.2　A.2 公证服务机制
+</a></li>
+<li class="h2"><a href="#_c0884b3a-cff7-7fbc-fb9c-44cd304c8029">      
+  
+  13.3　A.3 证据记录服务机制
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_db8d91d9-18f6-0968-c4c2-e341212c2ee4"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_db8d91d9-18f6-0968-c4c2-e341212c2ee4"></a><a class="header" href="#_db8d91d9-18f6-0968-c4c2-e341212c2ee4">1　范　围</a></h1><p id="_e98cfa6d-de32-0c0a-dcc3-fde0a8d88971">抗抵赖服务旨在生成、收集、维护、利用和验证有关已声称事件或动作的证据，以解决有关该事件或动作的已发生或未发生的争议。本部分使用非对称技术规定了用于提供一些特定的、与通信有关的抗抵赖服务机制。</p><p id="_f3f6a8ae-641f-8a98-4d5b-df228d99b174">抗抵赖机制可以提供以下四种抗抵赖服务：</p><p id="_6e2b55cd-1a64-0e31-7294-fbe1f4624214">a) 原发抗抵赖；</p><p id="_bd7c89ee-9bff-b176-6d99-8d8806a8b4a4">b) 交付抗抵赖；</p><p id="_8e365e9b-5076-574a-6e6b-8a764024f552">c) 提交抗抵赖；</p><p id="_3cb32106-e953-ae53-ff10-d7a608bd9591">d) 传输抗抵赖。</p><p id="_0b68dd86-a686-8b06-f3cd-6c7c1f232e01">抗抵赖机制涉及到各种抗抵赖服务所规定的抗抵赖权标的交换。抗抵赖权标由数字签名和附加数据组成。抗抵赖权标可作为抗抵赖信息予以存储，以备之后发生争议时使用。</p><p id="_29cb1f90-78a9-62dc-afed-f8ef187037ad">依据特定应用下有效的抗抵赖策略以及该应用操作所处的法律环境，抗抵赖信息可能包括以下附加信息：</p><p id="_355b9082-5c1b-2ec4-6e0d-7035488b30bf">a) 包括时间戳机构提供的可信时间戳在内的证据；</p><p id="_4825036e-6ba4-3439-7a04-cd5735ff221d">b) 公证人提供的证据，以确保动作或事件是由一个或多个实体执行或参与的。</p><p id="_ba3fd6be-dbca-5220-7f8b-d3af35d03a9a">抗抵赖只能在特定应用及其法律环境下、有明确定义的安全策略的范围内才可生效。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
+<p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
+<p id="_ee1ce611-73ee-41ae-7d45-a540402478d6">下列文件中的条款通过 GB/T 17903 的本部分的引用而成为本部分的条款。凡是注日期的引用文件，其随后所有的修改单（不包括勘误的内容）或修订版均不适用于本部分，然而，鼓励根据本部分达成协议的各方研究是否可使用这些文件的最新版本。凡是不注日期的引用文件，其最新版本适用于本部分。</p>
+
+<p id="_298efe8b-2610-959e-a548-5bb971e4432b">GB 15851—1995　信息技术　安全技术　带消息恢复的数字签名方案（idt ISO/IEC 9796:1991）</p>
+
+<p id="_6f0495bf-5dca-1c94-dff1-9cb1424303ce">GB/T 9387.2—1995　信息处理系统　开放系统互连　基本参考模型　第 2 部分：安全体系结构（idt ISO 7498-2:1989）</p>
+
+<p id="_95dee5c3-abf3-c257-d26e-32560ee3507e">GB/T 16264.8—2005　信息技术　开放系统互连　目录　第 8 部分：鉴别框架（ISO/IEC 9594-8:2001，IDT）</p>
+
+<p id="_a46a36ec-01a3-3cd9-2c87-f991ed22a2d0">GB/T 17902（所有部分）　信息技术　安全技术　带附录的数字签名（idt ISO/IEC 14888）</p>
+
+<p id="_93494907-da6e-4b36-6ed1-5f6f0e34870e">GB/T 18794.1—2002　信息技术　开放系统互连　开放系统安全框架　第 1 部分：概述（idt ISO/IEC 10181-1:1996）</p>
+
+<p id="_df1fc04c-1201-6d22-2de7-d1af3964d421">GB/T 18794.4—2003　信息技术　开放系统互连　开放系统安全框架　第 4 部分：抗抵赖框架（ISO/IEC 10181-4:1997，IDT）</p>
+
+<p id="_3c32caf8-4740-b42d-f0b1-1b864fc45dd0">GB/T 17903.1—2008　信息技术　安全技术　抗抵赖　第 1 部分：概述（ISO/IEC 13888-1:2004，IDT）</p>
+</div><div id="_75b85231-43cd-2a77-4319-00e5a74cd105"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_75b85231-43cd-2a77-4319-00e5a74cd105"></a><a class="header" href="#_75b85231-43cd-2a77-4319-00e5a74cd105">3　目　次</a></h1><p id="_d1d51a66-d027-2c2e-0f3b-28651bf2c886">前言 …… I</p><p id="_d9b7c623-a89e-6092-260d-2c19d6bb7a83">1 范围 …… 1</p><p id="_26e6ac07-eb05-e07e-550b-ef092adf0f07">2 规范性引用文件 …… 1</p><p id="_238d835a-c16f-090b-014d-4490ed8e24d1">3 术语和定义 …… 1</p><p id="_41500e77-12b4-c5ed-bdc3-d086dc0da620">4 符号和缩略语 …… 2</p><p id="_18189a57-519c-34dc-96e2-f908e7e516df">5 要求 …… 2</p><p id="_eae98e59-15e3-42ff-1109-0988f72efb6b">6 可信第三方的参与 …… 2</p><p id="_c237d5b5-4267-a964-25c5-9479b9dc00be">7 数字签名 …… 3</p><p id="_b2d90ff1-38e5-4821-93e3-7e186ab68501">8 抗抵赖权标 …… 3</p><p id="_7a4bfaf9-f476-851c-e3a6-905a3191a91c">8.1 原发抗抵赖(NRO)权标 …… 3</p><p id="_81056de7-0d09-89d7-2478-bb07021116d2">8.2 交付抗抵赖(NRD)权标 …… 4</p><p id="_4683a6af-987e-f9b8-bc6c-1e7f56a3eb3b">8.3 提交抗抵赖(NRS)权标 …… 4</p><p id="_63528d8b-2ef7-89e3-8435-91775c97abed">8.4 传输抗抵赖(NRT)权标 …… 5</p><p id="_1c5eb273-e286-3ff1-925e-c5d85846dfa8">9 不使用交付机构的机制 …… 5</p><p id="_ba425ac3-c1e0-1aca-df9d-00afca3a9fb9">9.1 原发抗抵赖机制 …… 6</p><p id="_c9d954a2-db12-ed61-0fa1-75c00169fb46">9.2 交付抗抵赖机制 …… 6</p><p id="_cc118dc2-f1b1-6b4b-777e-dacb0c9ae3ab">10 使用交付机构的机制 …… 6</p><p id="_fc28ed49-3cbb-a3fb-5bc3-b7571c1a478f">10.1 提交抗抵赖机制 …… 6</p><p id="_2ce08995-99cf-0f74-2de4-37dd08936091">10.2 传输抗抵赖机制 …… 6</p><p id="_32e5d9e5-7f01-0960-8b8d-5eeb0195aabc">附录A（资料性附录） 其他抗抵赖服务机制 …… 8</p></div><div id="_da55d987-9ff7-e907-3b34-b12b158d2803"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_da55d987-9ff7-e907-3b34-b12b158d2803"></a><a class="header" href="#_da55d987-9ff7-e907-3b34-b12b158d2803">4　前　言</a></h1><p id="_7766e3eb-57c8-679b-11e4-848b2b287ad9">GB/T 17903 在总标题《信息技术　安全技术　抗抵赖》下，由以下几部分组成：</p><p id="_10d082f0-33cd-68bb-abdc-ae55b50b97fc">——第 1 部分：概述；</p><p id="_a49423e7-1158-1dd4-64f1-ac5173e2fe66">——第 2 部分：采用对称技术的机制；</p><p id="_953d6fd5-dfc8-3d0a-3124-c07b061dcf89">——第 3 部分：采用非对称技术的机制。</p><p id="_dacccb87-155c-b6df-7d57-16c9de9c4041">本部分为 GB/T 17903 的第 3 部分，等同采用 ISO/IEC 13888-3:1997《信息技术　安全技术　抗抵赖　第 3 部分：采用非对称技术的机制》，仅有编辑性修改。ISO/IEC 13888-3:1997 是由联合技术委员会 ISO/IEC JTC1（信息技术）分技术委员会 SC 27（IT 安全技术）提出的。</p><p id="_67489da7-ec39-cfd8-1f09-a4689a6db81a">本部分代替 GB/T 17903.3—1999《信息技术　安全技术　抗抵赖　第 3 部分：采用非对称技术的机制》。本部分与 GB/T 17903.2—1999 相比，主要差异如下：</p><p id="_dbe2209f-c40b-f329-4e29-cd420b7b9103">——本部分根据第 1 部分的修订，更改部分术语。</p><p id="_e983bf91-1679-4576-c448-308a691b2862">——本部分对部分叙述进行了文字修订，修正了 9.2 中的“NROT”。</p><p id="_34c5b77a-fd93-4635-9740-1a29b9af39cf">本部分的附录 A 是资料性附录。</p><p id="_889efa6b-58c2-24ba-74e5-34814f94a12f">本部分由全国信息安全标准化技术委员会提出并归口。</p><p id="_12b6f013-eb24-2cdb-9b72-0d0fee79c6b8">本部分主要起草单位：中国科学院软件研究所、信息安全国家重点实验室。</p><p id="_668c3d8f-bbfa-7747-ad42-97e34bf3460b">本部分主要起草人：张振峰、冯登国。</p><p id="_deb9f52e-9be1-1bc4-2e69-bfae92ad812d">本部分所代替标准的历次版本发布情况为：</p><p id="_02e5eff7-b6fc-a7ce-deb7-fd21cc488b6f">——GB/T 17903.3—1999。</p></div><div id="_beb31fa5-f6e8-6020-960c-67c74edfb173"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_beb31fa5-f6e8-6020-960c-67c74edfb173"></a><a class="header" href="#_beb31fa5-f6e8-6020-960c-67c74edfb173">5　术语和定义</a></h1>
+<p id="_bfb598b0-3706-39f5-541d-10d5ce1da914">本文件不提供术语和定义。</p>
+<p id="_7b683416-eba3-b1a9-9003-4507ae62bba4">GB/T 17903.1—2008 的术语和定义适用于本部分。</p>
+</div><div id="_a21da101-35ec-d01f-a8c2-36df0c3df095"><h1 id="_3016c60d-45f8-9110-7a51-a52027490e0b"><a class="anchor" href="#_a21da101-35ec-d01f-a8c2-36df0c3df095"></a><a class="header" href="#_a21da101-35ec-d01f-a8c2-36df0c3df095">6　符号和缩略语</a></h1><div id="_698284e6-ea8c-4ab2-06a1-545290886f7e"><h2 id="_a6397d95-ee64-3af4-da0c-ea1a4fadfc66"><a class="anchor" href="#_698284e6-ea8c-4ab2-06a1-545290886f7e"></a><a class="header" href="#_698284e6-ea8c-4ab2-06a1-545290886f7e">6.1　符号</a></h2>
+
+<table id="_ba6fe1ea-6c19-203c-c19b-fe6aa90240f8" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">A</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">消息原发者 A 的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息接收者 B 的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">f_i</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标明抗抵赖服务类型的数据项（标记）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Imp(y)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">数据串 y 的印迹，或者是数据串 y 的散列码，或者是数据串 y</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">m</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">实体 A 发送给实体 B 的消息，抗抵赖服务针对该消息提供</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Pol</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">适用于证据的抗抵赖策略的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">包含附加信息的可选数据项，如消息 m、签名机制或散列函数的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">S_X</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">使用签名算法和实体 X 的私有密钥的签名操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_i</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">事件或动作发生的日期和时间</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_g</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证据生成的日期和时间</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">text</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">包含附加信息的可选数据项，例如密钥标识符和（或）消息标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">y ||</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">y 和 z 按顺序的连接</td></tr></tbody></table>
+</div><div id="_3323b2d0-8dc9-59b1-1fbb-3831ee553ed2"><h2 id="_9a8eba26-6b09-cbd9-53c5-d2f3586a4c6f"><a class="anchor" href="#_3323b2d0-8dc9-59b1-1fbb-3831ee553ed2"></a><a class="header" href="#_3323b2d0-8dc9-59b1-1fbb-3831ee553ed2">6.2　缩略语</a></h2>
+
+<table id="_0fa74c7a-f21c-b635-a875-5a96f1de5ef1" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">DA</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Delivery Authority 交付机构，一个可信第三方</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NRD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Delivery 交付抗抵赖</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NRDT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Delivery Token 交付抗抵赖权标</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NRO</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Origin 原发抗抵赖</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NROT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Origin Token 原发抗抵赖权标</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NRS</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Submission 提交抗抵赖</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NRST</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Submission Token 提交抗抵赖权标</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NRT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Transport 传输抗抵赖</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NRTT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Non-Repudiation of Transport Token 传输抗抵赖权标</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TSA</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Time-Stamping Authority 时间戳机构</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">TST</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Time-Stamping Token 时间戳权标</td></tr></tbody></table>
+</div></div><div id="_7a1e2799-2f77-1388-e3cf-3b8141b3e06b"><h1 id="_96bce113-4efc-9dc0-f911-d0014b217c3d"><a class="anchor" href="#_7a1e2799-2f77-1388-e3cf-3b8141b3e06b"></a><a class="header" href="#_7a1e2799-2f77-1388-e3cf-3b8141b3e06b">7　要　求</a></h1><p id="_cac4e5f5-8c19-837d-87f0-ea36b904d11a">下列要求适用于本部分中抗抵赖交换所涉及的实体，这些要求与生成抗抵赖权标的基本机制有关，与抗抵赖机制所支持的抗抵赖服务无关。</p><p id="_17eb72a3-898a-ab02-6418-fc4ac37fb216">5.1　抗抵赖交换中的实体应信任同一个可信第三方（TTP），在抗抵赖协议许可下，该 TTP 可以由若干独立的 TTP 组成。</p><p id="_1c0b721f-c829-20e8-1db9-42f0848fc194">5.2　实体的签名密钥必须由该实体秘密持有。</p><p id="_e96cf0ef-44f7-3a67-8756-9a22c5617ebc">5.3　所用数字签名机制应该满足策略所规定的安全要求。</p><p id="_a1995804-f6a7-4e3d-d708-74b1895bbea2">5.4　在生成证据之前，证据生成者必须知道证据的生成所应该遵循的抗抵赖策略、证据的类型以及证据的验证机制。</p><p id="_30e96a25-0bc0-80cd-5696-19c963848de1">5.5　特定抗抵赖交换中的实体可得到生成或验证证据的机制，或者存在一个可信机构来提供这些机制。</p><p id="_2e52c5fa-5611-9fe0-f637-23f931553193">5.6　证据生成者和证据验证者可能需要访问可信时间戳或者公证设施。</p></div><div id="_5cd9e063-7cda-c757-b450-f49bc3c34a14"><h1 id="_ce251b4e-3f79-b45f-6c17-eb42554daf45"><a class="anchor" href="#_5cd9e063-7cda-c757-b450-f49bc3c34a14"></a><a class="header" href="#_5cd9e063-7cda-c757-b450-f49bc3c34a14">8　可信第三方的参与</a></h1><p id="_762fa7a2-b13f-f5c7-c169-9cb65ecbd278">根据所使用的机制和有效的抗抵赖策略，抗抵赖服务的提供可能需要可信第三方的参与。一个可信第三方可能会担当一个或多个角色。</p><p id="_0e12cc61-e930-a8f8-a3e0-fc6bbd9e949f">a) 交付机构(DA)可信赖地将消息交付给预定的接收者，并提供提交抗抵赖权标或者传输抗抵赖权标；</p><p id="_f7211e8e-a462-501b-fb5c-08641d789b70">b) 使用非对称密码技术时至少需要一个可信第三方的参与，以确保公开验证密钥的真实性，正如 GB/T 16264.8—2005 所指出的那样；</p><p id="_3580d55f-8271-3886-25d9-7b6470cd5334">c) 有效的抗抵赖策略可能要求部分或全部证据由可信第三方生成；</p><p id="_68c190cf-534c-f07b-2d68-e6146d2e4668">d) 时间戳机构(TSA)用于提供可信时间戳。TSA 也可用于保证抗抵赖权标在签署该权标的密钥泄漏或者撤消之后仍然是有效的；</p><p id="_412b97d4-e9a4-7904-92a6-e1b1a403752e">e) 公证机构用于证实所涉及的实体、证实所传输的数据，或者用于将现有权标的生命周期延长到期满和撤消之后；</p><p id="_c16bcd6a-19f4-d8cb-a3bb-70afdc8f1a93">f) 证据记录机构用于记录证据，供将来解决争议时进行证据提取。</p><p id="_5ae654ab-e9c1-e4a0-295e-0bccff2126ef">可信第三方可以不同身份参与到抗抵赖的各个过程中。当交换证据时，双方必须都知道或者同意适用于证据的抗抵赖策略。</p></div><div id="_98715732-4ddd-b655-0630-defb50d60c33"><h1 id="_447767d0-4efe-7609-87b7-a9f682ec9610"><a class="anchor" href="#_98715732-4ddd-b655-0630-defb50d60c33"></a><a class="header" href="#_98715732-4ddd-b655-0630-defb50d60c33">9　数字签名</a></h1><p id="_7b12f2ae-bfd9-85e8-568d-7a3adaa33710">抗抵赖权标是使用数字签名创建的。GB 15851—1995 和 GB/T 17902 规定了两种数字签名，即：</p><p id="_2abb2531-3670-ec10-688b-3d744ff370eb">a) 带消息恢复的签名，其中验证过程可以恢复消息以及特定的冗余信息。</p><p id="_f3d22277-6355-6e5c-b21b-ba16403398c3">b) 带附录的签名，其中验证过程需要把消息作为其输入的一部分。</p><p id="_03197f14-72fa-cfed-6fac-d38d8e4ae7c6">签名机制的选取由采用的策略来决定，本部分不予考虑。</p><p id="_fc47947f-1d9d-bab7-51fc-c8e04518a0e0">签名算法和密钥有事先定义的生命周期，在证书机构颁发的密钥证书中规定。因此，本部分所定义的权标也有明确的、由抗抵赖策略规定的生命周期。A.2 中描述的机制可用于延长权标的生命周期。</p></div><div id="_4ef69e7c-f42d-622e-0f75-fbc22587084a"><h1 id="_9f98edbe-9a71-0e60-f0dd-f18345400455"><a class="anchor" href="#_4ef69e7c-f42d-622e-0f75-fbc22587084a"></a><a class="header" href="#_4ef69e7c-f42d-622e-0f75-fbc22587084a">10　抗抵赖权标</a></h1><p id="_2fea6000-92c7-6ab0-c6a1-f94e5ebaed02">各种抗抵赖权标的使用方法如图 1 所示。</p><p id="_6fecbeb2-8837-7e99-d843-611b6fa0e8b6">[FIGURE] 图 1 抗抵赖权标及其应用</p><div id="_dcda7820-33aa-9820-f504-016d57f18f87"><h2 id="_773d6a72-0dfc-49c3-5f87-fcb3ccc39381"><a class="anchor" href="#_dcda7820-33aa-9820-f504-016d57f18f87"></a><a class="header" href="#_dcda7820-33aa-9820-f504-016d57f18f87">10.1　原发抗抵赖(NRO)权标</a></h2>
+
+<p id="_d3dfbc2c-0b5a-fb48-ad54-48be32054af6">NRO 权标用于防止原发者否认其已经发送的消息。</p>
+
+<p id="_bde4628c-ef1d-6776-f5eb-c2c84bf7b555">NRO 权标：</p>
+
+<p id="_100be43f-ee9a-0b64-1415-4e603a59c8c8">a) 由消息 m 的原发者 A 或机构 C 生成；</p>
+
+<p id="_9b63a0c0-0142-33e0-d934-2586dc0ee280">b) 由 A 发送给接收者 B；</p>
+
+<p id="_5f9ba805-2083-e39a-6201-d56977649a6b">c) 验证后由接收者 B 存储。</p>
+
+<p id="_568a4069-42b2-449b-f41e-8812d0bfdcd2">NRO 权标的结构为：</p>
+
+<div id="_8e698d15-c0da-8da2-95d9-a84bc9ca8ac2"><div class="formula">　</div></div>
+
+<p id="_9a7cb14d-e124-a7be-40de-6016f2188988">其中</p>
+
+<div id="_a0d158c4-8b51-c5ba-e612-b00a950c5f2b"><div class="formula">　</div></div>
+
+<p id="_4b0f4068-c093-d94e-8d26-1860c8d1a5da">NRO 权标所需信息 z_1 包括以下数据项：</p>
+
+<table id="_dcd40903-b911-43f9-b286-c858b5c8564a" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Pol</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">适用于证据的抗抵赖策略的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">f_1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标明原发抗抵赖的标记</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 的原发者的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 的预定接收者的可区分标识符（可选项）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">C</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">所涉及机构的可区分标识符（可选项）。如果权标由机构 C 生成，那么本数据项是强制的，而且 NRO 权标中的签名 S_A(z_1) 应替换为 S_C(z_1)</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_g</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">权标生成的日期和时间，取决于权标的生成者</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 发送的日期和时间，取决于原发者（可选项）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">包含附加信息的可选数据项，如消息 m、签名机制或散列函数的可区分标识符，以及有关证书和公开密钥合法性的信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Imp(m)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">消息 m 的印迹，由消息 m 或者 m 的散列码构成</td></tr></tbody></table>
+</div><div id="_23509b19-6969-9e36-991e-2864cca6f2d4"><h2 id="_f549aed7-6df7-82a2-a4d6-8336715e0e1e"><a class="anchor" href="#_23509b19-6969-9e36-991e-2864cca6f2d4"></a><a class="header" href="#_23509b19-6969-9e36-991e-2864cca6f2d4">10.2　交付抗抵赖(NRD)权标</a></h2>
+
+<p id="_04612ae6-1d99-a983-c504-f2691bd49c8f">NRD 权标用于防止接收者否认其已经接收到消息 m 并认可消息的内容。</p>
+
+<p id="_9f40db74-c29c-2635-3d1d-101250bf565e">NRD 权标：</p>
+
+<p id="_55bedab2-e310-fb4d-c89c-12f240b2e166">a) 由接收者 B(或机构 C)生成；</p>
+
+<p id="_6cb747b1-866a-3c46-7766-b38bed01bcc3">b) 由 B 发送给包括消息的原发者 A 在内的一个或多个实体；</p>
+
+<p id="_ea08bfac-06f0-d55f-a343-f4105798e805">c) 验证后由这些实体存储。</p>
+
+<p id="_16bcd689-7bb3-bab7-de9b-9c86ad7c6277">NRD 权标的结构为：</p>
+
+<div id="_9debdc7f-9cca-3313-e17c-7b68580afcf4"><div class="formula">　</div></div>
+
+<p id="_e88fbd76-0200-8e76-5380-59a73315381b">其中</p>
+
+<div id="_4a49a3c8-e3c7-7ff1-410e-62ffb65679ab"><div class="formula">　</div></div>
+
+<p id="_4c6b400e-6e32-5140-f5b8-35465c6a2f6c">NRD 权标所需信息 z_2 包括以下数据项：</p>
+
+<table id="_a12722ab-fdb8-c9fe-7be1-a6e2c9618ef9" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Pol</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">适用于证据的抗抵赖策略的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">f_2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标明交付抗抵赖的标记</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">B 声称的消息 m 的原发者的可区分标识符（可选项）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 的接收者的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">C</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">所涉及机构的可区分标识符（可选项）。如果权标由机构 C 生成，那么本数据项是强制的，并且 NRD 权标中的签名 S_B(z_2) 应替换为 S_C(z_2)</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_g</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">权标生成的日期和时间，取决于权标的生成者</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 接收的日期和时间，取决于接收者（可选项）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">包含附加信息的可选数据项，如消息 m、签名机制或散列函数的可区分标识符，以及有关证书和公开密钥合法性的信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Imp(m)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">消息 m 的印迹，由消息 m 或者 m 的散列码构成</td></tr></tbody></table>
+</div><div id="_914db451-c130-7ad7-a7b3-82c53e0c4f7f"><h2 id="_6b020037-c9e3-5614-a85d-175e2850174b"><a class="anchor" href="#_914db451-c130-7ad7-a7b3-82c53e0c4f7f"></a><a class="header" href="#_914db451-c130-7ad7-a7b3-82c53e0c4f7f">10.3　提交抗抵赖(NRS)权标</a></h2>
+
+<p id="_b6c953c1-80a5-cfa1-5806-11630607d869">NRS 权标由交付机构创建。此时证据生成者是交付机构 DA。原发者 A 或前一个交付机构 X 发送消息 m 给交付机构 DA。交付机构 DA 接收消息 m，并发送 NRS 权标给原发者 A 或前一个传输代理 X，从而提供证据表明消息已经提交以向前递送。</p>
+
+<p id="_5c5ba576-bd23-acbc-32ba-90ba20b4f598">NRS 权标：</p>
+
+<p id="_a56da363-3d27-1b3f-2b1a-cfda111322e5">a) 由交付机构 DA 生成；</p>
+
+<p id="_0b153423-9a82-3079-599f-7a7e606f5672">b) 由 DA 发送给消息的原发者 A 或前一个交付机构 X；</p>
+
+<p id="_ecc9997c-336b-637b-9514-c19154127014">c) 验证后由 A 或 X 存储。</p>
+
+<p id="_b47703db-704a-1a0d-6347-28d278b15745">NRS 权标的结构为：</p>
+
+<div id="_5311e7bf-f4fd-f105-d61b-3871ce860dd0"><div class="formula">　</div></div>
+
+<p id="_e4dd6a61-73ea-f019-3a52-e1a34e93791d">其中</p>
+
+<div id="_32dd0c88-1a1c-0da5-01c0-8df68263d0b8"><div class="formula">　</div></div>
+
+<p id="_735c854d-a08f-69d6-d5fd-32a124204781">NRS 权标所需信息 z_3 包括以下数据项：</p>
+
+<table id="_8535efbf-1d73-2963-17fb-1ba721f046b5" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表5</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Pol</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">适用于证据的抗抵赖策略的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">f_3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标明提交抗抵赖的标记</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 的原发者的可区分标识符（可选项），DA 可能验证过标识符 A 的合法性，也可能没有验证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 的预定接收者的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">C</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交付机构(DA)的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">D</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交付机构 X 的可区分标识符（如果存在）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">E</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交付机构 Y 的可区分标识符（如果存在）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_g</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">权标生成的日期和时间，取决于权标的生成者</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 提交的日期和时间，取决于权标的生成者</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">包含附加信息的可选数据项，如消息 m、签名机制或散列函数的可区分标识符，以及有关证书和公开密钥合法性的信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Imp(m)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">消息 m 的印迹，由消息 m 或者 m 的散列码构成</td></tr></tbody></table>
+</div><div id="_3713a4c8-9893-b6ad-527f-596a9b185094"><h2 id="_22004f8a-1f18-57a6-d137-89f8f2eb8b07"><a class="anchor" href="#_3713a4c8-9893-b6ad-527f-596a9b185094"></a><a class="header" href="#_3713a4c8-9893-b6ad-527f-596a9b185094">10.4　传输抗抵赖(NRT)权标</a></h2>
+
+<p id="_9e58ce8c-8115-1044-bbc9-b36de2057cf1">NRT 权标是由消息的原发者使用的证据，以证明消息 m 已经由交付机构 DA 递送给 B。此时，证据的生成者是交付机构 DA。原发者 A 或前一个交付机构 X 发送消息 m 给交付机构 DA。交付机构 DA 把消息 m 递送给接收者 B 或下一个交付机构。将消息 m 递送给接收者 B 的交付机构 DA 发送 NRT 权标给消息 m 的原发者 A，从而提供证据以表明消息 m 已被递送给 B。</p>
+
+<p id="_18f6e938-d8a0-6b49-f5c6-a17d20b6a8d4">NRT 权标：</p>
+
+<p id="_bdde1f41-5b62-a66c-697d-baffbe357e55">a) 由交付机构 DA 生成；</p>
+
+<p id="_7d8268cb-43dd-0748-ab7e-69a40b97a696">b) 由 DA 发送给消息的原发者 A；</p>
+
+<p id="_3c9d3a45-44be-53ed-cf3c-1963f8374016">c) 验证后由 A 存储。</p>
+
+<p id="_bd957f26-7c5e-a269-3960-6e7f358a6128">NRT 权标的结构为：</p>
+
+<div id="_b7ba113f-b88d-bd55-901a-4602cf6b9e4b"><div class="formula">　</div></div>
+
+<p id="_dc712ebd-3b28-e4ee-2732-37ffc6b8ad3c">其中</p>
+
+<div id="_e9dc3a76-0f58-3dbf-bf1a-0686b81a3efb"><div class="formula">　</div></div>
+
+<p id="_d654b1ba-c0e9-6563-671d-e5e673d2331a">NRT 权标所需信息 z_4 包括以下数据项：</p>
+
+<table id="_483907a1-8f0e-bc79-5b88-069685b66a0a" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表6</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Pol</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">适用于证据的抗抵赖策略的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">f_4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标明传输抗抵赖的标记</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 的原发者的可区分标识符（可选项），DA 可能验证过标识符 A 的合法性，也可能没有验证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">B</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息 m 的预定接收者的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">C</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交付机构 DA 的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">D</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">交付机构 X 的可区分标识符，如果存在（可选项）</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_g</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">权标生成的日期和时间，取决于权标的生成者</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">消息交付的日期和时间，取决于权标的生成者</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">包含附加信息的可选数据项，如消息 m、签名机制或散列函数的可区分标识符，以及有关证书和公开密钥合法性的信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Imp(m)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">消息 m 的印迹，由消息 m 或者 m 的散列码构成</td></tr></tbody></table>
+</div></div><div id="_39b8ebf0-36a9-1129-6fee-e63e4e435e08"><h1 id="_8bfda8b0-facc-0b9a-e7b2-9241df3aa20b"><a class="anchor" href="#_39b8ebf0-36a9-1129-6fee-e63e4e435e08"></a><a class="header" href="#_39b8ebf0-36a9-1129-6fee-e63e4e435e08">11　不使用交付机构的机制</a></h1><p id="_14445420-1315-e7a3-f47c-aa4fe712b881">本章的抗抵赖机制允许在没有交付机构参与的情况下生成原发抗抵赖(NRO)和交付抗抵赖(NRD)证据。实体 A 欲发送消息 m 给实体 B，于是实体 A 就成为抗抵赖传输的原发者，实体 B 为接收者。</p><p id="_251ba7bc-3ec9-3b5b-dff4-4c60cbc11d00">假定实体 A 知道自己的签名密钥，实体 B 也知道自己的签名密钥，并且所有相关实体都知道对应的验证密钥。</p><p id="_e1a17fc2-fb88-beea-3566-7e66aff8301c">下面描述两种抗抵赖机制。</p><div id="_15aacb3f-f7dc-0e0b-39d1-c494caf01c34"><h2 id="_71cea43f-a7fb-5d77-ac0d-a48820e60f4e"><a class="anchor" href="#_15aacb3f-f7dc-0e0b-39d1-c494caf01c34"></a><a class="header" href="#_15aacb3f-f7dc-0e0b-39d1-c494caf01c34">11.1　原发抗抵赖机制</a></h2>
+
+<p id="_d23ebfb2-beb7-54ba-2fbf-af981389082c">原发抗抵赖(NRO)权标由消息的原发者 A 生成，并发送给消息的接收者 B。</p>
+
+<p id="_14ddb93b-da42-d1e8-d0b2-7d183f4c1700">步骤：从实体 A 到实体 B</p>
+
+<p id="_069b4a7a-def0-c2a6-f437-257e7bfdf24c">a) 实体 A 生成 8.1 规定的 NRO 权标；</p>
+
+<p id="_53c19a0e-c790-2564-cd6e-03ffda4bf70c">b) 实体 A 发送 NRO 权标（与消息 m 一起）给实体 B。</p>
+
+<p id="_a205bdad-264d-0f7e-376e-70de0a73cd10">实体 B 检验 NRO 权标及其内容的有效性。如果是有效的，则存储 NRO 权标作为原发抗抵赖的证据；如果是无效的，实体 B 要求 A 重新发送 NRO 权标。</p>
+</div><div id="_8beca6bb-1a0b-e7c5-bc96-8e799ccf3f66"><h2 id="_0af0151f-9014-3570-c0d6-f88720eb32b2"><a class="anchor" href="#_8beca6bb-1a0b-e7c5-bc96-8e799ccf3f66"></a><a class="header" href="#_8beca6bb-1a0b-e7c5-bc96-8e799ccf3f66">11.2　交付抗抵赖机制</a></h2>
+
+<p id="_986d1b96-c483-e03b-335e-55e6ddc0e4f8">交付抗抵赖(NRD)权标由消息的接收者 B 生成，B 在收到消息 m 后把 NRD 权标发送给原发者 A。</p>
+
+<p id="_a38cad00-1260-feee-787b-334d439fd29a">步骤 1：从消息的原发者 A 到消息的接收者 B</p>
+
+<p id="_ca557098-f974-4cc8-a107-2e41a0e5007e">实体 A 向 B 发送消息 m 并请求 NRD 权标。</p>
+
+<p id="_45e2e14c-d3c1-b299-f5d8-2d6281f782b7">步骤 2：从实体 B 到实体 A</p>
+
+<p id="_cd98cb4f-879c-8f6c-7f8a-8e37cef0b3c3">a) 实体 B 接收消息 m 并验证该 NRD 权标请求的有效性；</p>
+
+<p id="_6ab49173-ec84-6af4-5c06-1eb4ed5cc1d8">b) 实体 B 生成 8.2 规定的 NRD 权标；</p>
+
+<p id="_113de7c1-0826-e756-eb16-8ebcd4558706">c) 实体 B 发送 NRD 权标给实体 A；</p>
+
+<p id="_e690878d-8725-10b2-248e-9617fa22a871">d) 实体 A 检验 NRD 权标及其内容的有效性。如果是有效的，则存储 NRD 权标作为 B 已经接收到消息 m 的证据；如果是无效的，实体 A 要求 B 重新发送 NRD 权标。</p>
+</div></div><div id="_e2e7fa75-4cd2-c383-3b9b-2a2e7a9a318e"><h1 id="_04fe5c6a-cef6-5244-e94d-c8b9fe95cab0"><a class="anchor" href="#_e2e7fa75-4cd2-c383-3b9b-2a2e7a9a318e"></a><a class="header" href="#_e2e7fa75-4cd2-c383-3b9b-2a2e7a9a318e">12　使用交付机构的机制</a></h1><p id="_a013116d-0865-09a4-fefb-2a17f5312c77">在抗抵赖过程中有许多其他机制可使用可信第三方。这些机制结合第 9 章的基本机制，可满足安全策略的要求。</p><p id="_5fc49d8b-87df-b207-305c-d84094712cd4">交付机构在发布抗抵赖(NRS/NRT)权标时，使用术语“提交”或“传输”。</p><p id="_2715b23c-1301-7b81-1d5b-12add18ccf56">a) NRS 权标允许原发者或前一个交付机构得到证据，证明消息在一个存储与传送系统中已经提交以便进行传递；</p><p id="_da58ebb8-d5bd-b217-2908-6a21ed4e909b">b) NRT 权标允许原发者得到证据，证明消息已经由交付机构交付给了预定的接收者。</p><div id="_d5ba3419-cc7c-9ec3-bd0e-f4fbf26590d7"><h2 id="_6823070f-4382-3e4a-e171-b96daac2696e"><a class="anchor" href="#_d5ba3419-cc7c-9ec3-bd0e-f4fbf26590d7"></a><a class="header" href="#_d5ba3419-cc7c-9ec3-bd0e-f4fbf26590d7">12.1　提交抗抵赖机制</a></h2>
+
+<p id="_48e84578-3ff1-176a-c8db-555b8427f7b0">本机制的第一步，发送实体 X 把消息发送给交付机构 DA 以向前传递。第二步，交付机构发送 NRS 权标给实体 X。提交抗抵赖在第二步建立。</p>
+
+<p id="_50e93b2b-53d2-f8dc-0426-9ece2a2cc7c4">步骤 1：从实体 X 到交付机构 DA</p>
+
+<p id="_dbee0a74-4ead-42e2-dd44-de64e08f7681">实体 X 发送消息 m 给 DA 并向 DA 请求 NRS 权标。</p>
+
+<p id="_7743043d-5423-606b-6c21-a3ea8fe5c769">步骤 2：从 DA 到实体 X</p>
+
+<p id="_336aaa11-c4d6-8207-a09e-af014ffcced2">a) DA 生成 8.3 规定的 NRS 权标；</p>
+
+<p id="_56963d41-da46-b135-4e1d-96906418f4de">b) DA 向实体 X 发送 NRS 权标；</p>
+
+<p id="_13ae2540-9fc2-f922-ab4c-bda9522ae1af">c) 实体 X 检验 NRS 权标及其内容。如果是有效的，则存储 NRS 权标作为提交抗抵赖(即消息已经提交)的证据。</p>
+</div><div id="_ffcac0e3-0bf3-225f-3dd2-2d98ec2f4d57"><h2 id="_ee455f40-2843-55c2-9fab-03581f861d35"><a class="anchor" href="#_ffcac0e3-0bf3-225f-3dd2-2d98ec2f4d57"></a><a class="header" href="#_ffcac0e3-0bf3-225f-3dd2-2d98ec2f4d57">12.2　传输抗抵赖机制</a></h2>
+
+<p id="_cf6bb8a4-b5b2-6166-fe95-f36689c1fe9d">本机制的第一步，发送实体 X 把消息发送给交付机构以向前传递。第二步，DA 发送消息给接收者 B。第三步，DA 生成 NRT 权标并发送给消息 m 的原发者，即实体 A。传输抗抵赖在第三步建立。</p>
+
+<p id="_15ab4e1f-6331-c579-72f0-b430342e7dee">步骤 1：从实体 X 到交付机构 DA</p>
+
+<p id="_82418092-48a2-4140-9d69-4b997302ea97">实体 X 发送消息 m 给 DA。</p>
+
+<p id="_0e9e2006-a9d9-2885-72ef-92e95b77dc77">步骤 2：从交付机构 DA 到实体 B</p>
+
+<p id="_c54a1c28-fc4c-f4d8-e64a-3e6fb0956b9d">DA 发送消息 m 给实体 B。</p>
+
+<p id="_0ec5ceaf-8806-1bc5-6f34-f02073ba12ee">步骤 3：从交付机构 DA 到实体 A</p>
+
+<p id="_bf4b37a6-5317-e226-a4e7-740ee4a55ed3">a) DA 生成 8.4 规定的 NRT 权标；</p>
+
+<p id="_cbf3ce02-2e38-010f-a720-9b4e08cfe258">b) DA 发送 NRT 权标给实体 A；</p>
+
+<p id="_d616aac1-055f-0844-1c62-2532c072e793">c) 实体 A 验证 NRT 权标及其内容。如果是有效的，则存储 NRT 权标作为传输抗抵赖(即消息已经交付给预定的接收者 B)的证据。</p>
+</div></div><div id="_db9824c0-5b81-4382-b26c-d417d21ee395"><h1 id="_9aa61dec-0233-fb2c-ef67-0fdef5db7b6c"><a class="anchor" href="#_db9824c0-5b81-4382-b26c-d417d21ee395"></a><a class="header" href="#_db9824c0-5b81-4382-b26c-d417d21ee395">13　附录A（资料性附录） 其他抗抵赖服务机制</a></h1><p id="_fb1f5571-82c1-2b9b-7725-5f9b3a547ec8">根据特定应用的有效抗抵赖策略和该应用操作所处的法律环境，可能需要以下机制来完成抗抵赖服务：</p><p id="_df120323-5918-0100-e1af-cff1ef891e7e">a) 时间戳服务机制，提供包含可信时间戳（由时间戳机构生成）在内的证据；</p><p id="_00bf03b9-99db-dfa9-8c92-9bcb83637330">b) 公证服务机制，提供证据以确保所执行的事件或动作；</p><p id="_cb3bbc1d-8149-bee0-d448-c3706155571c">c) 证据记录服务机制，以维护某操作的记录，供将来解决争执时恢复证据。</p><div id="_defab4b8-64ed-8c3a-cbd5-f800cc488e40"><h2 id="_346fad06-733d-b4c2-ad47-13c0b7dc6950"><a class="anchor" href="#_defab4b8-64ed-8c3a-cbd5-f800cc488e40"></a><a class="header" href="#_defab4b8-64ed-8c3a-cbd5-f800cc488e40">13.1　A.1 时间戳服务机制</a></h2>
+
+<p id="_5338e3a3-ba62-ead8-d7ef-42e56438fa7d">本章中，TTP 通过生成时间戳权标(TST)的方式提供时间戳服务。如果需要可信的时间参照，而权标生成者提供的时钟又不可信，就需要依赖一个可信第三方，即时间戳机构(TSA)，其职责是对消息进行会签，建立进一步的证据以表明签名是何时生成的。</p>
+
+<p id="_6d0e1e0a-04bb-9718-45a5-5a9225a0a271">时间戳服务也可用于保证，即使用于签署权标的密钥已经泄漏或撤消，抗抵赖权标依然是有效的。</p>
+
+<p id="_0caf0f5c-463f-af4c-c0b1-466550c02277">本机制的第一步，请求实体 X 发送数据 y 请求时间戳服务，希望对数据 y 和时间戳进行会签，其中数据 y 可以是消息、抗抵赖权标、消息的散列码、权标的散列码，或者用户希望与时间戳进行会签的任何数据。第二步，时间戳机构响应第一步的请求，发送对数据 y 的时间戳的会签。</p>
+
+<p id="_e66e96bb-cd70-2abd-2e42-6acf7b715ac2">步骤 1：从实体 X 到时间戳机构 TSA</p>
+
+<p id="_4afab66c-2bb4-a1d6-07fc-9e68c9b525de">a) 实体 X 形成请求 R：</p>
+
+<div id="_8bc3ca19-993d-dd25-9fc1-8088ee56aed3"><div class="formula">　</div></div>
+
+<p id="_9af2689c-7ca3-f9d9-1701-f28ffc3361ab">其中 text 包括：标明 R 为时间戳服务请求的标记、请求者 X 的可区分标识符、TSA 的可区分标识符、请求策略；</p>
+
+<p id="_f11812d4-ab18-6f75-e24c-8fe2f68b7554">b) 实体 X 把该请求发送给 TSA。</p>
+
+<p id="_dde9e2a4-6ede-327b-99e9-8716b2dd7d11">步骤 2：从 TSA 到实体 X</p>
+
+<p id="_93745d35-7435-2dd9-a984-36a23e006c6e">a) TSA 生成时间戳权标(TST)</p>
+
+<div id="_6d7ac25e-f918-ab99-ba26-d96e7c883c28"><div class="formula">　</div></div>
+
+<p id="_1237e118-9976-5a59-b01d-6dc8633c6651">其中，</p>
+
+<div id="_a66550ca-b634-d596-4116-f5b470ffb3ff"><div class="formula">　</div></div>
+
+<p id="_93ce73f3-61a9-cb37-3df0-d48b599ca323">数据元 w 包括以下数据项：</p>
+
+<table id="_cd567527-d208-2672-6af8-3403068923ef" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表7</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Pol</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">适用于证据的抗抵赖策略的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">f</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标明时间戳权标的标记</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">TSA</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">时间戳机构的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_g</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证据生成的日期和时间</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">需要保护的可选信息，如数据 y、签名机制或者散列函数的可区分标识符，以及有关证书和公开密钥有效性的信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Imp(y)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">数据 y 的印迹，由数据 y 或者 y 的散列码构成；</td></tr></tbody></table>
+
+<p id="_046c6041-3447-2987-c58e-9f687d5ff2c9">b) TSA 发送 TST 给实体 X；</p>
+
+<p id="_d699873d-a41e-beca-0e5b-11ebf90ded00">c) 实体 X 验证 TST。</p>
+</div><div id="_6d39a46b-a967-af2f-6f64-7d9b6e26ed73"><h2 id="_6afd6af1-81be-5d28-8ccd-998e2efbfbab"><a class="anchor" href="#_6d39a46b-a967-af2f-6f64-7d9b6e26ed73"></a><a class="header" href="#_6d39a46b-a967-af2f-6f64-7d9b6e26ed73">13.2　A.2 公证服务机制</a></h2>
+
+<p id="_844b861d-43f4-4825-7525-9db77d2a28ac">公证服务是由公证机构提供的证据，以证实有关实体和通信数据的性质，并且将现有权标的生命期延长到期满和撤消之后。</p>
+
+<p id="_57d9056c-f8ba-6de3-dc34-27e0f40eeaf0">本机制的第一步，请求实体 X 发送想要证实的数据 y，请求公证证明，其中数据 y 可以是消息、抗抵赖权标、消息的散列码、权标的散列码，或者用户希望得到公证机构证实的任何数据。第二步，公证机构响应第一步的请求，返回已证实的数据。</p>
+
+<p id="_08a806d4-4258-0fbf-60f1-b2c0102a8bd6">步骤 1：从实体 X 到公证机构</p>
+
+<p id="_8cff20c0-fe0e-9dc3-b8a1-bac1872de5e4">a) 实体 X 形成请求 R：</p>
+
+<div id="_8af4337d-3e25-1b63-0824-1dae1b738bdc"><div class="formula">　</div></div>
+
+<p id="_9f483708-e315-46f5-70e5-32c27f6023e6">这里 text 可包括：标明 R 为公证服务请求的标记、实体 X 的可区分标识符、公证机构的可区分标识符、以及请求生成的日期和时间；</p>
+
+<p id="_39537661-31f6-cf90-68fa-64caf30b0cd7">b) 实体 X 向公证机构发送请求 R 和已签名的请求 S_X®。</p>
+
+<p id="_da83741f-7967-c34f-eaad-eb770e3a3ab1">步骤 2：从公证机构到实体 X</p>
+
+<p id="_0973ef2e-495d-a961-192c-b7d137465d25">a) 公证机构检查该请求的有效性；</p>
+
+<p id="_b782f94d-b18d-369f-b7fd-5a38bf3fa3d2">b) 公证机构向实体 X 发送已证实数据的公证权标(NT)</p>
+
+<div id="_8c3a8638-71b7-500f-b245-35cb7f389d5b"><div class="formula">　</div></div>
+
+<div id="_5d5c408b-0af6-aa2c-ba17-3601f10bfd62"><div class="formula">　</div></div>
+
+<p id="_5dae11c7-f8af-5eea-d5e9-aad0488e941a">数据元 w 包括以下数据项：</p>
+
+<table id="_df51275c-5a7c-da5e-0787-c30fd5c60d40" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表8</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">Pol</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">适用于证据的抗抵赖策略的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">f</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">标明公证服务的标记</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">X</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">实体 X 的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">NA</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">公证机构的可区分标识符</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">T_g</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证据生成的日期和时间</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Q</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">需要保护的可选数据，如数据 y、签名机制或者散列函数的可区分标识符，以及有关证书和公开密钥有效性的信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">Imp(y)</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">数据 y 的印迹，由数据 y 或者数据 y 的散列码构成；</td></tr></tbody></table>
+
+<p id="_d468f185-8722-3b0e-c669-ba2972bec564">c) 实体 X 检查已证实的数据并存储这些数据。</p>
+</div><div id="_c0884b3a-cff7-7fbc-fb9c-44cd304c8029"><h2 id="_a5803183-608c-8f24-0589-8719cdef16df"><a class="anchor" href="#_c0884b3a-cff7-7fbc-fb9c-44cd304c8029"></a><a class="header" href="#_c0884b3a-cff7-7fbc-fb9c-44cd304c8029">13.3　A.3 证据记录服务机制</a></h2>
+
+<p id="_49e6d36a-7ec5-4ce5-3ae5-ce4c1af1d528">证据记录服务可保存操作的记录，用于将来解决争议时恢复数据。证据所有者信任证据记录机构能够记录并安全地保存数据。</p>
+
+<p id="_6df99ab9-3348-9029-44b9-9e0411dd1df0">本机制的第一步，请求实体 X 发送希望记录的证据 y（可以是消息或者抗抵赖权标）请求证据记录服务。第二步，证据记录机构响应第一步的请求，返回确认信息。</p>
+
+<p id="_6fc709a4-e454-9f98-c7f1-2d3277a42553">步骤 1：从实体 X 到证据记录机构</p>
+
+<p id="_ab536055-7c7b-62b1-d9ca-328166e6682e">a) 实体 X 生成请求 R：</p>
+
+<div id="_92ff7543-286f-b504-8c21-98f59293df96"><div class="formula">　</div></div>
+
+<p id="_2dd75464-6a2c-5f6c-e208-5628959fea9f">其中 text 包括：R 为证据记录服务请求的标记、证据生成者的可区分标识符、请求者 X 的可区分标识符、证据记录机构的可区分标识符，以及请求生成的日期和时间；</p>
+
+<p id="_27354f9f-225c-2a95-cc63-024784b65d93">b) 实体 X 向证据记录机构发送请求 R 和已签名的请求 S_X®。</p>
+
+<p id="_ad4f3670-1ba8-60bf-9b14-dbb06732e0bd">步骤 2：从证据记录机构到实体 X</p>
+
+<p id="_0096b056-d613-24b8-c7b2-a603effe6ffb">a) 证据记录机构检查请求的有效性，然后安全地保存正确的时间参照和 R；</p>
+
+<p id="_6a3fedc4-a734-360c-edf7-16c5cea51beb">b) 证据记录机构向实体 X 发送确认信息；</p>
+
+<div id="_d7ec86fc-733c-c3f4-ef74-b21fc7324cb9"><div class="formula">　</div></div>
+
+<p id="_25718c26-352f-6b72-bcd6-340d11e49961">其中 text 包括：标明数据是证据记录服务的确认信息的数据项、请求 R 的全部或部分信息、适用于证据的策略、证据记录的日期和时间、证据记录机构的签名。</p>
+</div></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
