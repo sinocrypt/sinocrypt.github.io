@@ -26,8 +26,10 @@ export interface Standard {
   };
 }
 
+// On sinocrypt.org we display all GM/T standards plus only the GB/T standards
+// that relate to the SM algorithm families (SM2/SM3/SM4/SM9/ZUC).
 export const standards = (load(catalogRaw) as { standards: Standard[] }).standards.filter(
-  (s) => !s.id.includes("placeholder-"),
+  (s) => !s.id.includes("placeholder-") && (s.prefix === "GM/T" || s.family !== "related"),
 );
 
 export const manifest = manifestRaw as Record<string, string[]>;
