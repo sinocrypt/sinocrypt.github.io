@@ -1640,7 +1640,7 @@ pre.sourcecode .gr {
   
   10　个人可信确认密码应用需求
 </a></li>
-<li class="h1"><a href="#_e29252ae-a263-e53e-8525-95b24cb814c0">      
+<li class="h1"><a href="#_199de9b3-41ec-172b-ecee-870b1b8e0075">      
   
   11　个人可信确认密码应用技术要求
 </a></li>
@@ -1652,11 +1652,11 @@ pre.sourcecode .gr {
   
   11.2　密钥管理安全要求
 </a></li>
-<li class="h2"><a href="#_e83d727a-6ac6-cd8b-9af5-d0d60e40c3ba">      
+<li class="h2"><a href="#_ef5e7d63-9520-1a67-5ba1-b6320822d2d7">      
   
   11.3　个人可信确认服务系统与个人可信确认设备通信安全要求
 </a></li>
-<li class="h2"><a href="#_22e7baea-21a8-b631-314a-023c100068fa">      
+<li class="h2"><a href="#_5052e68b-c913-31b2-3d02-e9ba9f1df4ab">      
   
   11.4　个人可信确认服务系统与支付系统通信安全要求
 </a></li>
@@ -1719,7 +1719,7 @@ pre.sourcecode .gr {
 <div id="term-密码协议-cryptographic-protocol"><h2 class="TermNum" id="_fbd7b21c-7e3f-fc19-855a-36295dea5e30"><a class="anchor" href="#term-密码协议-cryptographic-protocol"></a><a class="header" href="#term-密码协议-cryptographic-protocol">6.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>密码协议</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>cryptographic protocol</dfn></b></p>
 <p id="_8ffabf74-3a94-1785-d798-29bf7e6b0e68">两个或两个以上参与者使用密码算法，为达到某种特定目的，采取的一系列步骤而形成的约定规则。</p>
 
-</div><div id="_063eda69-1e05-6bc7-feed-a8c80f619aad"><h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566"><a class="anchor" href="#_063eda69-1e05-6bc7-feed-a8c80f619aad"></a><a class="header" href="#_063eda69-1e05-6bc7-feed-a8c80f619aad">7　缩略语</a></h1><p id="_1826ab40-8d89-fe71-5c9b-eeed30ee270d">下列缩略语适用于本文件。</p><p id="_b9fad01e-d3dd-40e1-a060-46d4856f745e">MAC：消息认证码（Message Authentication Code）</p><p id="_7e882081-bf45-5072-3fd5-4f0d45d99770">PTCS：个人可信确认系统（Personal Trusted Confirmation System）</p><p id="_8cd4a98c-4636-9fb1-33cc-a31add5c6cec">SSPTCS：个人可信确认服务系统（Service System of PTCS）</p><p id="_851e5158-caab-d4d1-521e-2c4011464659">UDPTCS：个人可信确认设备（User Device of PTCS）</p></div><div id="_2c066050-5c5f-f330-a76a-cb155f09bbfa"><h1 id="_c12efd36-1617-c3d0-b68f-c8e1baf98732"><a class="anchor" href="#_2c066050-5c5f-f330-a76a-cb155f09bbfa"></a><a class="header" href="#_2c066050-5c5f-f330-a76a-cb155f09bbfa">8　个人可信确认系统组成</a></h1><p id="_fdd7e4f7-1958-f4fb-926a-89eebec60a6b">个人可信确认系统是个人用户的一种支付风险控制解决方案，由个人可信确认服务系统和个人可信确认设备构成，个人可信确认系统模型的示意图见图 1。</p><p id="_ca2a1092-ac5b-d360-a2cd-25ddcec0ede5">[FIGURE] 图 1 个人可信确认系统模型</p><p id="_b8fe52aa-7f21-8f2d-0311-789d91c33ce7">个人可信确认系统主要包括：</p><p id="_9cffd491-1a13-74e3-ec89-fc0cd3b96e08">a) 个人可信确认服务系统：用于对个人相关业务进行可信确认处理的 PTCS 的服务器端或服务端系统；</p><p id="_b4ff6821-1cdf-a999-60e8-c4bee0a122f6">b) 个人可信确认设备：用于用户进行个人策略设置、支付确认等业务处理的 PTCS 的终端设备。</p><p id="_3acd0f23-637e-208c-5a2f-c438a85359b6">其中，证书认证系统为个人可信确认系统和支付系统提供生命周期内的数字证书管理，包括证书签发、证书更新、证书冻结与解冻、证书恢复与撤销等功能。支付系统根据个人可信确认策略设置与 PTCS 进行交互，包括签到支付系统、接收支付确认消息和响应支付确认消息。支付终端向支付系统发起的支付业务需要个人可信确认设备最终确认，通过个人可信确认服务系统与支付系统交互实现可信确认信息传递。</p><p id="_fd004900-665f-db05-dd42-09bba722767a">支付系统、支付终端、证书认证系统是支付业务的构成元素，是个人可信确认系统的相关外部系统。外部系统的密码应用与密钥管理不在本文件内定义，但本文件规定个人可信确认系统与外部系统的交互报文格式。</p></div><div id="_1ec55238-1d98-4408-d1eb-c9de11e104b1"><h1 id="_ba7f579a-8064-857d-ff48-5232754667ad"><a class="anchor" href="#_1ec55238-1d98-4408-d1eb-c9de11e104b1"></a><a class="header" href="#_1ec55238-1d98-4408-d1eb-c9de11e104b1">9　个人可信确认业务流程</a></h1><p id="_6b2832fa-4f02-cca8-a01f-c8f9f59abcab">[FIGURE] 图 2 个人可信确认流程</p><p id="_e1a265d4-a486-676a-f8d0-6abdcb8e5c57">个人可信确认流程的示意图见图 2，个人可信确认基本过程具体如下。</p><p id="_dbb7c619-4948-e2d3-fdbf-1f80f0fe69ae">a) 个人用户在支付终端发起支付业务后，支付系统进行支付业务识别及其请求合规及支付业务内容正确合理性判断。</p><p id="_d57d6993-43dc-f817-0a8c-a1dd6dc3442f">b) 支付系统完成相关判断后，将是否进行支付确认请求发送 SSPTCS。</p><p id="_a2a7f893-07d1-f086-d85d-eadee4fa1686">c) PTCS 的服务系统 SSPTCS 根据用户个人设置的个人可信确认策略进行相关处理，包括：</p><p id="_9b524c9d-9712-0c74-1b46-c88814acfe02">1) 若用户个人设置需要由个人进行最终确认，SSPTCS 向 UDPTCS 发送带有 SSPTCS 签名的支付确认请求；UDPTCS 接收相关请求后，经用户确认支付与否，将带有 UDPTCS 签名的确认支付或不支付的个人可信确认响应返回；SSPTCS 向支付系统返回个人可信确认结果；</p><p id="_d2784ba5-42f9-799c-34b2-46d487446565">2) 若用户个人设置不需要由个人进行最终确认，SSPTCS 向支付系统发出该项支付不需用户确认支付的信息。</p><p id="_e9b2cc57-5108-41a9-4d11-6e95fface2ac">d) 支付系统收到 SSPTCS 返回的信息后，执行或中止该项支付。结果返回个人用户支付终端。</p></div><div id="_ac16ff8b-1231-9e97-4083-a3c7b2c532f7"><h1 id="_9d4b3af4-8525-9c00-3537-3a7b36db3d80"><a class="anchor" href="#_ac16ff8b-1231-9e97-4083-a3c7b2c532f7"></a><a class="header" href="#_ac16ff8b-1231-9e97-4083-a3c7b2c532f7">10　个人可信确认密码应用需求</a></h1><p id="_f4c01385-a28e-cf40-32d6-0d940578a72a">SSPTCS 与 UDPTCS 之间传输数据时，PTCS 应通过密码模块保障数据机密性、完整性、真实性和不可否认性。PTCS 功能说明如下。</p><p id="_92f599cd-9267-dbfc-c75d-07bfa8ea619b">a) 密钥管理</p><p id="_ac191757-b0d8-6429-8d87-d90b7668801a">在支付系统个人可信确认过程中，确保密钥在整个生命周期的安全管理，包括密钥的生成、分发、存储、备份、使用、更新、销毁等，涉及对 PTCS 的安全功能要求，对 PTCS、支付系统和证书认证系统等机构实体的管理职责要求，以及贯穿整体过程的流程控制要求。</p><p id="_8a73affa-b195-7160-3136-79f2aa7e7fc1">b) 身份鉴别</p><p id="_39abfd53-945d-305a-8449-61a16edc3729">在个人可信确认过程中，为了防止个人用户可能存在欺骗行为应对个人身份进行鉴别，应采用确认数据结构、数字证书、加密和签名等技术方法。</p><p id="_06e7fdc9-7f72-ca95-0f77-6ada2542f4c2">c) 信源鉴别</p><p id="_b1358cc9-751f-7e16-0519-a14b164cf1d0">SSPTCS 与 UDPTCS 之间传输用户鉴别数据、用户个人敏感数据、业务数据时，应采用数字签名算法计算和校验数据真实性。</p><p id="_c727921c-19f8-d0a0-9e88-3ef191da9510">d) 数据加密</p><p id="_c1c04218-a2fe-e09b-60b7-629fcb89845f">为确保数据保密，应对资金账号、用户口令、支付金额、支付期限等网络支付隐私信息的资金流数据进行加密操作，如需要对用户登录过程进行签名验签，交易确认信息的加密传输，正常和异常支付报告的加密传输等。传输用户或系统鉴别数据时，应以非明文（密文或杂凑值）形式传输，应采用密码杂凑算法、对称密码算法或非对称密码算法。传输用户个人敏感数据时，应以密文形式传输，应采用对称密码算法或非对称密码算法。传输业务数据时，应以密文形式传输，应采用对称密码算法或非对称密码算法。</p><p id="_7c41bdf6-5753-6663-b534-67d01aad7c0e">e) 数据审计</p><p id="_9271df9c-1e31-f97c-b3dd-f8610cd8e25f">考虑数据的伪造、篡改问题，如各关联方数据收到未经许可的修改和伪造，应保护数据的完整性。为保证数据的完整性，需要对数据（亦称报文）进行验证。在 SSPTCS 与 SSPTCS 进行传输用户鉴别数据、用户个人敏感数据、业务数据时，应计算和校验数据的完整性，应采用密码杂凑算法。</p><p id="_aaef06ac-72e7-9231-b53e-85805fa69ada">f) 数据查验</p><p id="_ad390bf6-6f9d-2a30-87de-2bee1f69fdec">为保证数据的不可否认性，防止各关联方对数据否认和抵赖，应对数据进行数字签名和签名验证，借助私钥的机密性确保该数据传输过程具有抗抵赖效力。应记录和保存事后可查验的日志记录，提供追溯、仲裁和责任认定的依据。</p></div><div id="_e29252ae-a263-e53e-8525-95b24cb814c0"><h1 id="_ca7d15b8-4827-1c72-24c3-a8c510820648"><a class="anchor" href="#_e29252ae-a263-e53e-8525-95b24cb814c0"></a><a class="header" href="#_e29252ae-a263-e53e-8525-95b24cb814c0">11　个人可信确认密码应用技术要求</a></h1><div id="_01450033-10ce-bbc5-3f55-245cb89fa48c"><h2 id="_1ae36261-0629-6ea4-4fb1-a09003fa7ba1"><a class="anchor" href="#_01450033-10ce-bbc5-3f55-245cb89fa48c"></a><a class="header" href="#_01450033-10ce-bbc5-3f55-245cb89fa48c">11.1　密码应用总体要求</a></h2>
+</div><div id="_063eda69-1e05-6bc7-feed-a8c80f619aad"><h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566"><a class="anchor" href="#_063eda69-1e05-6bc7-feed-a8c80f619aad"></a><a class="header" href="#_063eda69-1e05-6bc7-feed-a8c80f619aad">7　缩略语</a></h1><p id="_1826ab40-8d89-fe71-5c9b-eeed30ee270d">下列缩略语适用于本文件。</p><p id="_b9fad01e-d3dd-40e1-a060-46d4856f745e">MAC：消息认证码（Message Authentication Code）</p><p id="_7e882081-bf45-5072-3fd5-4f0d45d99770">PTCS：个人可信确认系统（Personal Trusted Confirmation System）</p><p id="_8cd4a98c-4636-9fb1-33cc-a31add5c6cec">SSPTCS：个人可信确认服务系统（Service System of PTCS）</p><p id="_851e5158-caab-d4d1-521e-2c4011464659">UDPTCS：个人可信确认设备（User Device of PTCS）</p></div><div id="_2c066050-5c5f-f330-a76a-cb155f09bbfa"><h1 id="_c12efd36-1617-c3d0-b68f-c8e1baf98732"><a class="anchor" href="#_2c066050-5c5f-f330-a76a-cb155f09bbfa"></a><a class="header" href="#_2c066050-5c5f-f330-a76a-cb155f09bbfa">8　个人可信确认系统组成</a></h1><p id="_fdd7e4f7-1958-f4fb-926a-89eebec60a6b">个人可信确认系统是个人用户的一种支付风险控制解决方案，由个人可信确认服务系统和个人可信确认设备构成，个人可信确认系统模型的示意图见图 1。</p><p id="_ca2a1092-ac5b-d360-a2cd-25ddcec0ede5">[FIGURE] 图 1 个人可信确认系统模型</p><p id="_b8fe52aa-7f21-8f2d-0311-789d91c33ce7">个人可信确认系统主要包括：</p><p id="_9cffd491-1a13-74e3-ec89-fc0cd3b96e08">a) 个人可信确认服务系统：用于对个人相关业务进行可信确认处理的 PTCS 的服务器端或服务端系统；</p><p id="_b4ff6821-1cdf-a999-60e8-c4bee0a122f6">b) 个人可信确认设备：用于用户进行个人策略设置、支付确认等业务处理的 PTCS 的终端设备。</p><p id="_3acd0f23-637e-208c-5a2f-c438a85359b6">其中，证书认证系统为个人可信确认系统和支付系统提供生命周期内的数字证书管理，包括证书签发、证书更新、证书冻结与解冻、证书恢复与撤销等功能。支付系统根据个人可信确认策略设置与 PTCS 进行交互，包括签到支付系统、接收支付确认消息和响应支付确认消息。支付终端向支付系统发起的支付业务需要个人可信确认设备最终确认，通过个人可信确认服务系统与支付系统交互实现可信确认信息传递。</p><p id="_fd004900-665f-db05-dd42-09bba722767a">支付系统、支付终端、证书认证系统是支付业务的构成元素，是个人可信确认系统的相关外部系统。外部系统的密码应用与密钥管理不在本文件内定义，但本文件规定个人可信确认系统与外部系统的交互报文格式。</p></div><div id="_1ec55238-1d98-4408-d1eb-c9de11e104b1"><h1 id="_ba7f579a-8064-857d-ff48-5232754667ad"><a class="anchor" href="#_1ec55238-1d98-4408-d1eb-c9de11e104b1"></a><a class="header" href="#_1ec55238-1d98-4408-d1eb-c9de11e104b1">9　个人可信确认业务流程</a></h1><p id="_6b2832fa-4f02-cca8-a01f-c8f9f59abcab">[FIGURE] 图 2 个人可信确认流程</p><p id="_e1a265d4-a486-676a-f8d0-6abdcb8e5c57">个人可信确认流程的示意图见图 2，个人可信确认基本过程具体如下。</p><p id="_dbb7c619-4948-e2d3-fdbf-1f80f0fe69ae">a) 个人用户在支付终端发起支付业务后，支付系统进行支付业务识别及其请求合规及支付业务内容正确合理性判断。</p><p id="_d57d6993-43dc-f817-0a8c-a1dd6dc3442f">b) 支付系统完成相关判断后，将是否进行支付确认请求发送 SSPTCS。</p><p id="_a2a7f893-07d1-f086-d85d-eadee4fa1686">c) PTCS 的服务系统 SSPTCS 根据用户个人设置的个人可信确认策略进行相关处理，包括：</p><p id="_9b524c9d-9712-0c74-1b46-c88814acfe02">1) 若用户个人设置需要由个人进行最终确认，SSPTCS 向 UDPTCS 发送带有 SSPTCS 签名的支付确认请求；UDPTCS 接收相关请求后，经用户确认支付与否，将带有 UDPTCS 签名的确认支付或不支付的个人可信确认响应返回；SSPTCS 向支付系统返回个人可信确认结果；</p><p id="_d2784ba5-42f9-799c-34b2-46d487446565">2) 若用户个人设置不需要由个人进行最终确认，SSPTCS 向支付系统发出该项支付不需用户确认支付的信息。</p><p id="_e9b2cc57-5108-41a9-4d11-6e95fface2ac">d) 支付系统收到 SSPTCS 返回的信息后，执行或中止该项支付。结果返回个人用户支付终端。</p></div><div id="_ac16ff8b-1231-9e97-4083-a3c7b2c532f7"><h1 id="_9d4b3af4-8525-9c00-3537-3a7b36db3d80"><a class="anchor" href="#_ac16ff8b-1231-9e97-4083-a3c7b2c532f7"></a><a class="header" href="#_ac16ff8b-1231-9e97-4083-a3c7b2c532f7">10　个人可信确认密码应用需求</a></h1><p id="_f4c01385-a28e-cf40-32d6-0d940578a72a">SSPTCS 与 UDPTCS 之间传输数据时，PTCS 应通过密码模块保障数据机密性、完整性、真实性和不可否认性。PTCS 功能说明如下。</p><p id="_92f599cd-9267-dbfc-c75d-07bfa8ea619b">a) 密钥管理</p><p id="_ac191757-b0d8-6429-8d87-d90b7668801a">在支付系统个人可信确认过程中，确保密钥在整个生命周期的安全管理，包括密钥的生成、分发、存储、备份、使用、更新、销毁等，涉及对 PTCS 的安全功能要求，对 PTCS、支付系统和证书认证系统等机构实体的管理职责要求，以及贯穿整体过程的流程控制要求。</p><p id="_8a73affa-b195-7160-3136-79f2aa7e7fc1">b) 身份鉴别</p><p id="_39abfd53-945d-305a-8449-61a16edc3729">在个人可信确认过程中，为了防止个人用户可能存在欺骗行为应对个人身份进行鉴别，应采用确认数据结构、数字证书、加密和签名等技术方法。</p><p id="_06e7fdc9-7f72-ca95-0f77-6ada2542f4c2">c) 信源鉴别</p><p id="_b1358cc9-751f-7e16-0519-a14b164cf1d0">SSPTCS 与 UDPTCS 之间传输用户鉴别数据、用户个人敏感数据、业务数据时，应采用数字签名算法计算和校验数据真实性。</p><p id="_c727921c-19f8-d0a0-9e88-3ef191da9510">d) 数据加密</p><p id="_c1c04218-a2fe-e09b-60b7-629fcb89845f">为确保数据保密，应对资金账号、用户口令、支付金额、支付期限等网络支付隐私信息的资金流数据进行加密操作，如需要对用户登录过程进行签名验签，交易确认信息的加密传输，正常和异常支付报告的加密传输等。传输用户或系统鉴别数据时，应以非明文（密文或杂凑值）形式传输，应采用密码杂凑算法、对称密码算法或非对称密码算法。传输用户个人敏感数据时，应以密文形式传输，应采用对称密码算法或非对称密码算法。传输业务数据时，应以密文形式传输，应采用对称密码算法或非对称密码算法。</p><p id="_7c41bdf6-5753-6663-b534-67d01aad7c0e">e) 数据审计</p><p id="_9271df9c-1e31-f97c-b3dd-f8610cd8e25f">考虑数据的伪造、篡改问题，如各关联方数据收到未经许可的修改和伪造，应保护数据的完整性。为保证数据的完整性，需要对数据（亦称报文）进行验证。在 SSPTCS 与 SSPTCS 进行传输用户鉴别数据、用户个人敏感数据、业务数据时，应计算和校验数据的完整性，应采用密码杂凑算法。</p><p id="_aaef06ac-72e7-9231-b53e-85805fa69ada">f) 数据查验</p><p id="_ad390bf6-6f9d-2a30-87de-2bee1f69fdec">为保证数据的不可否认性，防止各关联方对数据否认和抵赖，应对数据进行数字签名和签名验证，借助私钥的机密性确保该数据传输过程具有抗抵赖效力。应记录和保存事后可查验的日志记录，提供追溯、仲裁和责任认定的依据。</p></div><div id="_199de9b3-41ec-172b-ecee-870b1b8e0075"><h1 id="_ca7d15b8-4827-1c72-24c3-a8c510820648"><a class="anchor" href="#_199de9b3-41ec-172b-ecee-870b1b8e0075"></a><a class="header" href="#_199de9b3-41ec-172b-ecee-870b1b8e0075">11　个人可信确认密码应用技术要求</a></h1><div id="_01450033-10ce-bbc5-3f55-245cb89fa48c"><h2 id="_1ae36261-0629-6ea4-4fb1-a09003fa7ba1"><a class="anchor" href="#_01450033-10ce-bbc5-3f55-245cb89fa48c"></a><a class="header" href="#_01450033-10ce-bbc5-3f55-245cb89fa48c">11.1　密码应用总体要求</a></h2>
 
 <p id="_ae00689e-bfe8-6245-49ba-c0e32d94686f">PTCS 中的 SSPTCS、UDPTCS 需要分别部署密码模块，提供密钥生成、存储、分发、导入与导出、使用、备份与恢复、归档、销毁等环节的密钥安全管理和密码运算服务。SSPTCS 和 UDPTCS 应分别采用支持 SM2、SM3、SM4 密码算法的密码模块。采用证书认证系统作为各密码模块的证书管理中心。</p>
 </div><div id="_72c1a7e7-9ae8-76ad-94dd-1db9289f3d00"><h2 id="_06f82398-794f-fce9-4914-386fc11902ef"><a class="anchor" href="#_72c1a7e7-9ae8-76ad-94dd-1db9289f3d00"></a><a class="header" href="#_72c1a7e7-9ae8-76ad-94dd-1db9289f3d00">11.2　密钥管理安全要求</a></h2>
@@ -1803,7 +1803,7 @@ pre.sourcecode .gr {
 
 <p id="_d70097db-7b2f-78df-364b-c2ad138b8866">4) 用户端加密公钥（证书）存储在 SSPTCS。</p>
 </div>
-</div><div id="_e83d727a-6ac6-cd8b-9af5-d0d60e40c3ba"><h2 id="_db45a885-cea1-2e67-5d44-94bb736f902b"><a class="anchor" href="#_e83d727a-6ac6-cd8b-9af5-d0d60e40c3ba"></a><a class="header" href="#_e83d727a-6ac6-cd8b-9af5-d0d60e40c3ba">11.3　个人可信确认服务系统与个人可信确认设备通信安全要求</a></h2>
+</div><div id="_ef5e7d63-9520-1a67-5ba1-b6320822d2d7"><h2 id="_db45a885-cea1-2e67-5d44-94bb736f902b"><a class="anchor" href="#_ef5e7d63-9520-1a67-5ba1-b6320822d2d7"></a><a class="header" href="#_ef5e7d63-9520-1a67-5ba1-b6320822d2d7">11.3　个人可信确认服务系统与个人可信确认设备通信安全要求</a></h2>
 
 <div id="_32969a4b-4037-db4c-4b90-ecf020550887"><h3><a class="anchor" href="#_32969a4b-4037-db4c-4b90-ecf020550887"></a><a class="header" href="#_32969a4b-4037-db4c-4b90-ecf020550887">11.3.1　通信协议流程</a></h3>
 
@@ -1822,7 +1822,7 @@ pre.sourcecode .gr {
 <p id="_933709f7-92fe-c33a-91f2-e775af175062">SSPTCS 与 UDPTCS 之间的密码应用协议，主要包含发送个人可信确认信息和接收个人可信确认结果。</p>
 </div>
 
-<div id="_9f1d2540-73cd-d222-2a37-acfb094c28aa"><h3><a class="anchor" href="#_9f1d2540-73cd-d222-2a37-acfb094c28aa"></a><a class="header" href="#_9f1d2540-73cd-d222-2a37-acfb094c28aa">11.3.2　报文协议内容</a></h3>
+<div id="_6b648037-f174-a510-9bbd-37d984cfb88b"><h3><a class="anchor" href="#_6b648037-f174-a510-9bbd-37d984cfb88b"></a><a class="header" href="#_6b648037-f174-a510-9bbd-37d984cfb88b">11.3.2　报文协议内容</a></h3>
 
 <div id="_723a8c55-1406-7423-eec7-1258f5306e24"><h4><a class="anchor" href="#_723a8c55-1406-7423-eec7-1258f5306e24"></a><a class="header" href="#_723a8c55-1406-7423-eec7-1258f5306e24">11.3.2.1　8.3.2.1 个人可信确认信息</a></h4>
 
@@ -1859,7 +1859,7 @@ pre.sourcecode .gr {
 
 </div>
 
-<div id="_977ba79f-ca60-8a36-af1a-018efb89659d"><h4><a class="anchor" href="#_977ba79f-ca60-8a36-af1a-018efb89659d"></a><a class="header" href="#_977ba79f-ca60-8a36-af1a-018efb89659d">11.3.2.2　8.3.2.2 个人可信确认结果</a></h4>
+<div id="_dc190a07-efc2-4a42-15b7-ab4a4ecc9d62"><h4><a class="anchor" href="#_dc190a07-efc2-4a42-15b7-ab4a4ecc9d62"></a><a class="header" href="#_dc190a07-efc2-4a42-15b7-ab4a4ecc9d62">11.3.2.2　8.3.2.2 个人可信确认结果</a></h4>
 
 <p id="_eed8a3c4-357d-c9b7-e381-aed2d5898362">UDPTCS 需将设备唯一标识、用户唯一标识、确认结果信息、风险等级按顺序串联得到个人可信确认结果明文。SSPTCS 接收 UDPTCS 的个人可信确认结果的报文定义为：</p>
 
@@ -1870,7 +1870,24 @@ pre.sourcecode .gr {
 
 <p id="_6b5b5927-957e-fe54-78fc-63a8b821c1af">a) 确认响应签名值</p>
 
-<p id="_2c00b955-c44c-e21b-f360-0e6ccabd1b2b">confirmResInfo：如果对当次支付不确认，则 confirmResInfo=0；如果确认，则计算签名，原文为 extDatas 全部报文。</p>
+<p id="_48ec70b9-3f16-352e-1ad1-5544b43c055d">confirmResInfo：如果对当次支付不确认，则 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>c</mi>
+  <mi>o</mi>
+  <mi>n</mi>
+  <mi>f</mi>
+  <mi>i</mi>
+  <mrow mathvariant="normal">
+    <mi>R</mi>
+  </mrow>
+  <mi>e</mi>
+  <mi>s</mi>
+  <mi>I</mi>
+  <mi>n</mi>
+  <mi>f</mi>
+  <mi>o</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>；如果确认，则计算签名，原文为 extDatas 全部报文。</p>
 
 <p id="_8df933ee-9bc2-cc8d-8280-0c7b379c4c29">b) 签名数据</p>
 
@@ -1880,7 +1897,7 @@ pre.sourcecode .gr {
 
 </div>
 </div>
-</div><div id="_22e7baea-21a8-b631-314a-023c100068fa"><h2 id="_f9fe8311-2865-e55e-a375-c6b8e022d5fb"><a class="anchor" href="#_22e7baea-21a8-b631-314a-023c100068fa"></a><a class="header" href="#_22e7baea-21a8-b631-314a-023c100068fa">11.4　个人可信确认服务系统与支付系统通信安全要求</a></h2>
+</div><div id="_5052e68b-c913-31b2-3d02-e9ba9f1df4ab"><h2 id="_f9fe8311-2865-e55e-a375-c6b8e022d5fb"><a class="anchor" href="#_5052e68b-c913-31b2-3d02-e9ba9f1df4ab"></a><a class="header" href="#_5052e68b-c913-31b2-3d02-e9ba9f1df4ab">11.4　个人可信确认服务系统与支付系统通信安全要求</a></h2>
 
 <div id="_e018a5f6-cc83-c50d-bfbc-ba736402b90f"><h3><a class="anchor" href="#_e018a5f6-cc83-c50d-bfbc-ba736402b90f"></a><a class="header" href="#_e018a5f6-cc83-c50d-bfbc-ba736402b90f">11.4.1　通信协议流程</a></h3>
 
@@ -1889,7 +1906,7 @@ pre.sourcecode .gr {
 <p id="_c01c7801-850f-449a-9ea4-74da0da45a90">SSPTCS 与支付系统之间的密码应用协议的示意图见图 6，主要包含签到支付系统、接收支付确认消息以及响应支付确认消息。</p>
 </div>
 
-<div id="_2a4e1dac-cead-9380-7716-efc945f4b26a"><h3><a class="anchor" href="#_2a4e1dac-cead-9380-7716-efc945f4b26a"></a><a class="header" href="#_2a4e1dac-cead-9380-7716-efc945f4b26a">11.4.2　报文协议内容</a></h3>
+<div id="_b347c76a-013d-8518-b799-2cd4bbec1a95"><h3><a class="anchor" href="#_b347c76a-013d-8518-b799-2cd4bbec1a95"></a><a class="header" href="#_b347c76a-013d-8518-b799-2cd4bbec1a95">11.4.2　报文协议内容</a></h3>
 
 <div id="_b4f4f18a-af15-772b-3427-5ae868079908"><h4><a class="anchor" href="#_b4f4f18a-af15-772b-3427-5ae868079908"></a><a class="header" href="#_b4f4f18a-af15-772b-3427-5ae868079908">11.4.2.1　8.4.2.1 签到支付系统</a></h4>
 
@@ -1907,7 +1924,7 @@ pre.sourcecode .gr {
 
 </div>
 
-<div id="_93fa1547-90f2-ef90-4970-0f4abc19bd31"><h4><a class="anchor" href="#_93fa1547-90f2-ef90-4970-0f4abc19bd31"></a><a class="header" href="#_93fa1547-90f2-ef90-4970-0f4abc19bd31">11.4.2.3　8.4.2.3 响应确认消息</a></h4>
+<div id="_b5005837-0e29-9df9-02ea-af0c8be90e3d"><h4><a class="anchor" href="#_b5005837-0e29-9df9-02ea-af0c8be90e3d"></a><a class="header" href="#_b5005837-0e29-9df9-02ea-af0c8be90e3d">11.4.2.3　8.4.2.3 响应确认消息</a></h4>
 
 <p id="_5c6796d3-9d71-fa16-5ba2-6824d2e89bfa">SSPTCS 响应确认消息报文定义为：</p>
 
@@ -1916,9 +1933,48 @@ pre.sourcecode .gr {
 
 <p id="_49ac96a1-8e57-0f9a-4ef7-5b5c441d1234">其中：</p>
 
-<p id="_072800da-665e-dfa6-d6ca-2eea0126a12b">a) PTCSResNo：PTCSResNo=PTCSPayNo；</p>
+<p id="_d490a007-d00b-074d-f89f-b9b36b990325">a) PTCSResNo：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>P</mi>
+  <mi>T</mi>
+  <mi>C</mi>
+  <mi>S</mi>
+  <mi>R</mi>
+  <mi>e</mi>
+  <mi>s</mi>
+  <mi>N</mi>
+  <mi>o</mi>
+  <mo>=</mo>
+  <mi>P</mi>
+  <mi>T</mi>
+  <mi>C</mi>
+  <mi>S</mi>
+  <mi>P</mi>
+  <mi>a</mi>
+  <mi>y</mi>
+  <mi>N</mi>
+  <mi>o</mi>
+</math></span>；</p>
 
-<p id="_f90fb69d-bde3-6f47-772f-583c4ac04a8b">b) PTCSResSignature：如果对当次支付不确认，则 PTCSResSignature=0；如果确认，则计算签名，原文为 PTCSJudge 全部报文。</p>
+<p id="_61dfaf9f-2b2c-b06a-2430-0d5420a1d814">b) PTCSResSignature：如果对当次支付不确认，则 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>P</mi>
+  <mi>T</mi>
+  <mi>C</mi>
+  <mi>S</mi>
+  <mi>R</mi>
+  <mi>e</mi>
+  <mi>s</mi>
+  <mi>S</mi>
+  <mi>i</mi>
+  <mi>g</mi>
+  <mi>n</mi>
+  <mi>a</mi>
+  <mi>t</mi>
+  <mi>u</mi>
+  <mi>r</mi>
+  <mi>e</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>；如果确认，则计算签名，原文为 PTCSJudge 全部报文。</p>
 </div>
 </div>
 </div><div id="_f80280b3-309c-8811-ecd7-9715d705e5d1"><h2 id="_a3f86558-3b57-bfb8-62f5-ea9d225ee63d"><a class="anchor" href="#_f80280b3-309c-8811-ecd7-9715d705e5d1"></a><a class="header" href="#_f80280b3-309c-8811-ecd7-9715d705e5d1">11.5　个人可信确认服务系统与证书认证系统通信安全要求</a></h2>

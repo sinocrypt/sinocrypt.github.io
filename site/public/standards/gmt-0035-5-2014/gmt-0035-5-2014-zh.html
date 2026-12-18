@@ -1664,17 +1664,14 @@ pre.sourcecode .gr {
   
   10.4　完整性
 </a></li>
-<li class="h1"><a href="#_79f88d19-26bc-3362-5e2d-d317c72a86fd">      
+<li class="h1"><a href="#_7968368f-e42f-f044-0fa1-02976e379a3f">      附录A　射频识别系统的密钥管理示例</a></li>
+<li class="h2"><a href="#_292b713b-7730-7d32-cf1c-cb2ae68e26d9">      
   
-  11　附录A（资料性附录） 射频识别系统的密钥管理示例
+  A.1　系统的应用要求
 </a></li>
-<li class="h2"><a href="#_afd9ba73-d0b1-bcca-4b4c-71a7fdfd0982">      
+<li class="h2"><a href="#_5b595206-0d32-cced-4368-b07e8f387e0d">      
   
-  11.1　A.1 系统的应用要求
-</a></li>
-<li class="h2"><a href="#_1f40206f-b76a-b32e-cdd6-cff78cf74046">      
-  
-  11.2　A.2 密钥管理设计实现
+  A.2　密钥管理设计实现
 </a></li></ul></div>
 
 </nav>
@@ -1753,176 +1750,495 @@ pre.sourcecode .gr {
 <p id="_aca5cb07-108a-183c-5534-3b90d6c3fae6">用于存储完整性保护的密钥的使用要求同 8.3.1 中的存储加密要求。</p>
 
 <p id="_b2186a46-1231-4d12-b6f3-59e5ea4c6668">用于传输完整性保护的密钥的使用要求同 8.3.2 中的传输加密要求。</p>
-</div></div><div id="_79f88d19-26bc-3362-5e2d-d317c72a86fd"><h1 id="_89de9328-b3f5-5487-4f8e-9bda99c7f707"><a class="anchor" href="#_79f88d19-26bc-3362-5e2d-d317c72a86fd"></a><a class="header" href="#_79f88d19-26bc-3362-5e2d-d317c72a86fd">11　附录A（资料性附录） 射频识别系统的密钥管理示例</a></h1><p id="_249e5661-1547-8dc6-624b-9926670a9798">本附录描述了一个密钥管理示例，该示例适用于安全级别为三级的射频识别系统。</p><div id="_afd9ba73-d0b1-bcca-4b4c-71a7fdfd0982"><h2 id="_1e1094a2-49d4-00d5-6f1a-9ec6bf3675cc"><a class="anchor" href="#_afd9ba73-d0b1-bcca-4b4c-71a7fdfd0982"></a><a class="header" href="#_afd9ba73-d0b1-bcca-4b4c-71a7fdfd0982">11.1　A.1 系统的应用要求</a></h2>
+</div></div><br /><div id="_7968368f-e42f-f044-0fa1-02976e379a3f" class="Section3"><h1 class="Annex" id="_ef004596-5318-2d32-630e-8e2705e2ccc1"><a class="anchor" href="#_7968368f-e42f-f044-0fa1-02976e379a3f"></a><a class="header" href="#_7968368f-e42f-f044-0fa1-02976e379a3f"><b>附  录  A</b><br />（资料性）<br /><br /><b>射频识别系统的密钥管理示例</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　射频识别系统的密钥管理示例</p><p id="_23112a72-1de4-f434-8b1a-1e6b64a4a7f7">本附录描述了一个密钥管理示例，该示例适用于安全级别为三级的射频识别系统。</p><div id="_292b713b-7730-7d32-cf1c-cb2ae68e26d9"><h2 id="_645ceae7-c76a-6fe6-eddf-3894edee527c"><a class="anchor" href="#_292b713b-7730-7d32-cf1c-cb2ae68e26d9"></a><a class="header" href="#_292b713b-7730-7d32-cf1c-cb2ae68e26d9">A.1　系统的应用要求</a></h2>
 
-<p id="_0071ba4f-6011-463c-710b-01f8b2d6ae91">此应用的密钥管理要求基于以下基本条件：</p>
+<p id="_955b44a5-4467-6933-1952-669f23a293ee">此应用的密钥管理要求基于以下基本条件：</p>
 
-<p id="_be046df2-a8de-ac0c-52db-5f308c93b2ed">a) 系统涉及多个电子标签发行者（指电子标签信息的原发者），每个发行者有一个唯一编码以区别（厂商 ID）；</p>
+<p id="_91f09842-f39a-221d-8d3c-36ca17e44940">a) 系统涉及多个电子标签发行者（指电子标签信息的原发者），每个发行者有一个唯一编码以区别（厂商 ID）；</p>
 
-<p id="_509ad6b6-84ca-7be1-00b7-4adcf27ade25">b) 每个电子标签出厂时都具有唯一标识符（芯片 UID）；</p>
+<p id="_1f98b01f-59b3-9e96-e3cb-28cea91b6040">b) 每个电子标签出厂时都具有唯一标识符（芯片 UID）；</p>
 
-<p id="_0b864e81-ab70-e496-df3f-79d735b01b1c">c) 对电子标签中划分的两个信息存储区（用标签信息区 1 和标签信息区 2 加以区别）进行安全访问控制，每个信息存储区需要有独立的访问控制权限，并对读写加以区分；</p>
+<p id="_6b341606-fe81-40f1-371f-15dcc9bfe2ac">c) 对电子标签中划分的两个信息存储区（用标签信息区 1 和标签信息区 2 加以区别）进行安全访问控制，每个信息存储区需要有独立的访问控制权限，并对读写加以区分；</p>
 
-<p id="_ee455d6b-e211-6fe0-cddf-f89de9f297ad">d) 电子标签具有专用的密钥存储区，对密钥存储区一次性写入且不能改写；</p>
+<p id="_fb8170bb-1047-9a59-d4e8-5591a5cc62ce">d) 电子标签具有专用的密钥存储区，对密钥存储区一次性写入且不能改写；</p>
 
-<p id="_5fee5b0d-846a-ecf5-2678-1eba2d56984e">e) 电子标签的信息存储区中保存的数据使用专用密钥进行加密；</p>
+<p id="_f89230dc-3888-e2e2-0411-9411891db939">e) 电子标签的信息存储区中保存的数据使用专用密钥进行加密；</p>
 
-<p id="_1b8562b4-8a03-aede-4376-bd1a8b5845c5">f) 读写器中的算法有：</p>
+<p id="_e6f4de63-8bde-e7f9-b37b-052dc4853cb5">f) 读写器中的算法有：</p>
 
-<p id="_e45c8700-6ac8-fa06-e656-a5f774a75c63">1) 对称密码算法 SM7，用于与电子标签进行双向身份鉴别、访问控制及传输过程中的信息加密；</p>
+<p id="_164024f8-8831-187e-9234-8b01b8e46447">1) 对称密码算法 SM7，用于与电子标签进行双向身份鉴别、访问控制及传输过程中的信息加密；</p>
 
-<p id="_f6bd1e3d-8e8f-8219-1bf8-ab1d16dca848">2) 对称密码算法 SM1/SM4，用于信息存储加密和密钥分散；</p>
+<p id="_a7ac6fdf-12de-5bb6-1690-3976502d2b93">2) 对称密码算法 SM1/SM4，用于信息存储加密和密钥分散；</p>
 
-<p id="_b07ae86d-4f8b-c41e-4fe5-deed0ec41ef1">3) 非对称密码算法 SM2，用于产生信息的数字签名及对签名进行验证；</p>
+<p id="_8b54c674-6408-e151-9a9d-7069db241794">3) 非对称密码算法 SM2，用于产生信息的数字签名及对签名进行验证；</p>
 
-<p id="_f148cd2d-bdd0-ff41-cc6f-cf37d781c861">4) 密码杂凑函数 SM3，用于产生信息摘要。</p>
+<p id="_87e75575-9c5b-b47c-e07f-cf22df4ac5f3">4) 密码杂凑函数 SM3，用于产生信息摘要。</p>
 
-<p id="_0a17acea-a4a2-4f2b-a3a7-501337e60b3d">g) 标签中的算法是对称密码算法 SM7，用于与读写器进行双向身份鉴别、访问控制及传输过程中的信息加密；</p>
+<p id="_34306bd6-5cbb-8b73-183b-2dcad8dc0dd2">g) 标签中的算法是对称密码算法 SM7，用于与读写器进行双向身份鉴别、访问控制及传输过程中的信息加密；</p>
 
-<p id="_0dd234f7-aca7-d07e-222f-dd6e38ef92d5">h) 读写器可生成自己的公私钥对；</p>
+<p id="_1a01f1b0-ee88-0a22-b392-9f348814a7b5">h) 读写器可生成自己的公私钥对；</p>
 
-<div class="ol_wrap"><ol type="a" id="_97e04dce-4785-ad8d-6a41-39a62d9dd2b5"><li id="_c565faf3-d030-5967-28cf-80c566172cc3"><p id="_f375f929-8487-35b5-cf6f-59b7ee12e434">仅电子标签的发行者具有对电子标签信息的写入权限，且具有写权限的发行者应具有读取权限；</p>
+<div class="ol_wrap"><ol type="a" id="_edd62b40-4d67-90a6-d29f-b045a3a4dbf4"><li id="_11b5ca6c-99c5-202f-97c4-a7e36e470b2c"><p id="_5306704a-c65c-3177-944b-9b24f5bf2331">仅电子标签的发行者具有对电子标签信息的写入权限，且具有写权限的发行者应具有读取权限；</p>
 </li>
 </ol></div>
 
-<p id="_c29ad455-ca1a-b1f1-d7e2-78446e99e729">j) 电子标签的使用者只具有对电子标签信息区 1 和信息区 2 的读取权限，不具有写入权限，并可以根据电子标签使用目的限定使用者对电子标签信息区的读取权限（如只允许读取电子标签信息区 1 或只允许读取电子标签信息区 2）；</p>
+<p id="_f76209b2-b957-bd9f-c824-5324f1938b79">j) 电子标签的使用者只具有对电子标签信息区 1 和信息区 2 的读取权限，不具有写入权限，并可以根据电子标签使用目的限定使用者对电子标签信息区的读取权限（如只允许读取电子标签信息区 1 或只允许读取电子标签信息区 2）；</p>
 
-<p id="_9d4138eb-4477-42b0-15ac-ed64e58eff61">k) 读写器与电子标签之间传输的信息需要进行加密保护；</p>
+<p id="_b5bc6b02-eefa-2832-65ca-9a64d0c1d753">k) 读写器与电子标签之间传输的信息需要进行加密保护；</p>
 
-<p id="_bd8cf51d-1f33-5a38-b466-1e945d9c3317">l) 读写器具有抗电子标签原发抵赖功能。</p>
-</div><div id="_1f40206f-b76a-b32e-cdd6-cff78cf74046"><h2 id="_5a60643a-ec6e-ca67-c435-30843decdde3"><a class="anchor" href="#_1f40206f-b76a-b32e-cdd6-cff78cf74046"></a><a class="header" href="#_1f40206f-b76a-b32e-cdd6-cff78cf74046">11.2　A.2 密钥管理设计实现</a></h2>
+<p id="_0bcf0068-f216-ab2c-f7af-e0f23431f9d4">l) 读写器具有抗电子标签原发抵赖功能。</p>
+</div><div id="_5b595206-0d32-cced-4368-b07e8f387e0d"><h2 id="_a14cde56-8d94-7e91-8ba3-43f4ed5fa441"><a class="anchor" href="#_5b595206-0d32-cced-4368-b07e8f387e0d"></a><a class="header" href="#_5b595206-0d32-cced-4368-b07e8f387e0d">A.2　密钥管理设计实现</a></h2>
 
-<div id="_5e38a242-69e2-4526-7bba-0aba0efd1faa"><h3><a class="anchor" href="#_5e38a242-69e2-4526-7bba-0aba0efd1faa"></a><a class="header" href="#_5e38a242-69e2-4526-7bba-0aba0efd1faa">11.2.1　A.2.1 密钥生成</a></h3>
+<div id="_2b710efe-8d44-8745-61f3-cd7f7806de0f"><h3><a class="anchor" href="#_2b710efe-8d44-8745-61f3-cd7f7806de0f"></a><a class="header" href="#_2b710efe-8d44-8745-61f3-cd7f7806de0f">A.2.1　密钥生成</a></h3>
 
-<p id="_016fe410-57b3-2de6-ffd9-9ed0b2991df4">需针对该应用系统建立密钥管理中心，除各读写器的公私钥对外，系统其他密钥在密钥管理中心的密钥生成设备中产生，要保证密钥管理中心的物理环境安全，在密钥生成、存储时不会泄露密钥，且生成过程需记录审计信息。</p>
+<p id="_7f4f21ec-bae8-6412-2606-6c9f0857f6c8">需针对该应用系统建立密钥管理中心，除各读写器的公私钥对外，系统其他密钥在密钥管理中心的密钥生成设备中产生，要保证密钥管理中心的物理环境安全，在密钥生成、存储时不会泄露密钥，且生成过程需记录审计信息。</p>
 
-<p id="_e197a3f7-29ca-1fc0-acda-efd0b3167525">在密钥管理中心生成的密钥包括：</p>
+<p id="_14ce2a75-a94d-c40f-9f49-096bd4b130ba">在密钥管理中心生成的密钥包括：</p>
 
-<p id="_6f654969-94b2-d542-7afc-7f8e448a341c">a) 电子标签信息区 1 的读取根密钥 K_R1；</p>
+<p id="_32b3aa4b-885e-cacd-85e4-309f0d452e14">a) 电子标签信息区 1 的读取根密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>；</p>
 
-<p id="_b71ba026-24f6-8e02-da55-fada3bcee56e">b) 电子标签信息区 1 的写入根密钥 K_W1；</p>
+<p id="_d5dfbad1-18be-8339-639b-6def01f5c92c">b) 电子标签信息区 1 的写入根密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>；</p>
 
-<p id="_fca8e73d-ceef-bd73-dc88-5747595574b2">c) 电子标签信息区 2 的读取根密钥 K_R2；</p>
+<p id="_e24fc2b8-ee6c-729d-58c8-2b6d133851d4">c) 电子标签信息区 2 的读取根密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+</math></span>；</p>
 
-<p id="_1f9fc89c-a276-74bf-b720-0d71b98d0c0e">d) 电子标签信息区 2 的写入根密钥 K_W2；</p>
+<p id="_90432377-76ae-8080-917c-42fdb7baf5ad">d) 电子标签信息区 2 的写入根密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+</math></span>；</p>
 
-<p id="_76e759cd-bb2e-809f-d099-f785a0522399">e) 电子标签数据存储加密根密钥 K_D；</p>
+<p id="_c4d2ccc8-85d9-3905-8d40-41d0d5f06254">e) 电子标签数据存储加密根密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+</math></span>；</p>
 
-<p id="_ec705370-af5e-a24d-ceea-e290c63c9756">f) 根公私密钥对，根公钥以证书（PubCert）的形式存储。</p>
+<p id="_0118b7d4-d795-0d57-bea7-528a48159734">f) 根公私密钥对，根公钥以证书（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>PubCert</mtext>
+</math></span>）的形式存储。</p>
 
-<p id="_7021c789-c770-2309-8fe5-8f6273abb474">在读写器中生成的密钥包括：读写器自身的公私钥对（PKi 和 SKi）。此密钥对在读写器中生成，生成后私钥在读写器中安全存储，公钥上传给密钥管理中心的密码设备，由根私钥签名得到其公钥证书，再注入到读写器中，即读写器的公钥以证书（PubCerti）的形式存储。</p>
+<p id="_dc42fe0d-c070-6c66-883c-cba00dcfe595">在读写器中生成的密钥包括：读写器自身的公私钥对（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mi>i</mi>
+  </msub>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mi>i</mi>
+  </msub>
+</math></span>）。此密钥对在读写器中生成，生成后私钥在读写器中安全存储，公钥上传给密钥管理中心的密码设备，由根私钥签名得到其公钥证书，再注入到读写器中，即读写器的公钥以证书（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PubCert</mtext>
+    <mi>i</mi>
+  </msub>
+</math></span>）的形式存储。</p>
 </div>
 
-<div id="_05f42987-9d73-c575-591c-3ab7d6152e10"><h3><a class="anchor" href="#_05f42987-9d73-c575-591c-3ab7d6152e10"></a><a class="header" href="#_05f42987-9d73-c575-591c-3ab7d6152e10">11.2.2　A.2.2 密钥分散</a></h3>
+<div id="_28bca550-4808-980f-5bf9-b75b613563d2"><h3><a class="anchor" href="#_28bca550-4808-980f-5bf9-b75b613563d2"></a><a class="header" href="#_28bca550-4808-980f-5bf9-b75b613563d2">A.2.2　密钥分散</a></h3>
 
-<p id="_ffa9c8f8-48a9-586f-5ecf-8cb1fdabdcf8">采用密钥分散方法产生注入电子标签中的全部密钥和注入读写器中的部分密钥（具有写权限的密钥）。</p>
+<p id="_ede36621-b86d-d9ab-c906-4d62adab4d17">采用密钥分散方法产生注入电子标签中的全部密钥和注入读写器中的部分密钥（具有写权限的密钥）。</p>
 
-<p id="_935e317d-d836-01a5-ea7a-ffd5f6ed798c">由于 K_W1 和 K_W2 分别具有对电子标签信息区 1 和信息区 2 的写入权限，且对于写入权限的使用仅限于各标签的发行者，因此需要对这两个密钥进行两级分散。第一级分散在密钥管理中心进行，利用厂商 ID 对根密钥进行分散，并将分散后的密钥派发给各电子标签发行者。第二级分散在各标签发行者向电子标签内写入密钥时进行，利用芯片 UID 对第一级分散后的密钥再次分散产生电子标签的个性化密钥，并写入电子标签的密钥区。</p>
+<p id="_a28b8067-028c-3990-2b68-80291b4ae184">由于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+</math></span> 分别具有对电子标签信息区 1 和信息区 2 的写入权限，且对于写入权限的使用仅限于各标签的发行者，因此需要对这两个密钥进行两级分散。第一级分散在密钥管理中心进行，利用厂商 ID 对根密钥进行分散，并将分散后的密钥派发给各电子标签发行者。第二级分散在各标签发行者向电子标签内写入密钥时进行，利用芯片 UID 对第一级分散后的密钥再次分散产生电子标签的个性化密钥，并写入电子标签的密钥区。</p>
 
-<p id="_96ed5a0f-29be-b896-ea87-a71d18703f82">由于使用者可以读取任意标签发行者所发行电子标签的信息，因此，对于 K_R1、K_R2 和 K_D 可以只利用芯片 UID 对根密钥进行一次分散即可。</p>
+<p id="_01a839eb-492f-a666-5277-1e048abd8655">由于使用者可以读取任意标签发行者所发行电子标签的信息，因此，对于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+</math></span> 可以只利用芯片 UID 对根密钥进行一次分散即可。</p>
 
-<p id="_ed0c108c-aab1-3d6c-a9af-9c8ddf446418">采用 SM1/SM4 密码算法进行密钥分散。</p>
+<p id="_a41764c3-a2d0-37b1-875f-c5f1e789d722">采用 SM1/SM4 密码算法进行密钥分散。</p>
 
-<p id="_c0cca237-1a2d-2bf6-93ff-f090711b7d1f">一次分散的方法如下：</p>
+<p id="_251ae397-c02a-42a8-49c7-1e8fe175adc9">一次分散的方法如下：</p>
 
-<p id="_d254baaa-dcb8-59ff-724a-386941475fd5">K_W1′ = Enc(厂商 ID, K_W1)；</p>
+<p id="_45606848-fdbe-003b-8199-618eb252e484"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span> = Enc(厂商 ID, <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>)；</p>
 
-<p id="_dc25fd2c-4791-b54e-1e7f-70f706920e77">K_W2′ = Enc(厂商 ID, K_W2)；</p>
+<p id="_4d8c2307-c576-b2f9-01c8-070b31b12399"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span> = Enc(厂商 ID, <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+</math></span>)；</p>
 
-<p id="_b719dc63-20ff-ed23-e320-d46b5d2a341e">K_R1′ = Enc(标签 UID, K_R1)；</p>
+<p id="_6571b0ae-0a40-c0d3-58ff-d47d09ab8829"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span> = Enc(标签 UID, <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>)；</p>
 
-<p id="_25fc1bcc-d5ab-e8ed-7727-a48c17cd2a17">K_R2′ = Enc(标签 UID, K_R2)；</p>
+<p id="_12a9592a-aa72-721d-5b1a-609965ccda8c"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span> = Enc(标签 UID, <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+</math></span>)；</p>
 
-<p id="_020cf9c7-f24f-02c4-48e9-e8bee05d857c">K_D′ = Enc(标签 UID, K_D)。</p>
+<p id="_5f1bc56b-84af-7965-a6a3-ac2ee417d773"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+  <mi>′</mi>
+</math></span> = Enc(标签 UID, <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+</math></span>)。</p>
 
-<p id="_e0feae44-5253-43dc-6a42-f2e43a511fc2">对 K_W1′ 和 K_W2′ 还需进行二次分散，方法如下：</p>
+<p id="_d98041e5-08b8-b0e4-3576-86a02b1d7d8c">对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span> 还需进行二次分散，方法如下：</p>
 
-<p id="_c78530e3-91d2-cebd-a132-12f1b73854d5">K_W1″ = Enc(标签 UID, K_W1′)；</p>
+<p id="_5d083d20-4182-438c-b92a-6dc78a87324b"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>″</mi>
+</math></span> = Enc(标签 UID, <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span>)；</p>
 
-<p id="_9bfbfc7c-84cb-5f56-e750-1555164692e6">K_W2″ = Enc(标签 UID, K_W2′)。</p>
+<p id="_2875146c-fc7a-ec98-d21d-fb836c794961"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>″</mi>
+</math></span> = Enc(标签 UID, <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span>)。</p>
 
-<p id="_284fecdf-a05f-2e3d-e3ec-8b49ce0a1175">其中，用以区分各发行厂商或芯片的唯一标识的厂商 ID 或芯片 UID 作为分散因子，长度固定为 16 字节。对长度不足或超过 16 字节的厂商 ID 或芯片 UID，应采用以下方式进行处理：</p>
+<p id="_32e772b6-866d-c89a-1cbf-e66e3394ce9f">其中，用以区分各发行厂商或芯片的唯一标识的厂商 ID 或芯片 UID 作为分散因子，长度固定为 16 字节。对长度不足或超过 16 字节的厂商 ID 或芯片 UID，应采用以下方式进行处理：</p>
 
-<p id="_9ab4979b-5864-9243-2181-4831a2bb0683">a) 长度不足 16 字节时，通过在右边填充 0x00 补齐到 16 字节；</p>
+<p id="_f0506f07-9c89-0cfd-3412-58f097f50ad4">a) 长度不足 16 字节时，通过在右边填充 0x00 补齐到 16 字节；</p>
 
-<p id="_63915801-607c-008a-edcf-801049f69970">b) 长度超过 16 字节时，截取其中变化率最大的 16 字节作为分散因子，所截取部分应能够保证唯一性。</p>
+<p id="_def06ff7-8d8a-691a-03b6-d63a766b6642">b) 长度超过 16 字节时，截取其中变化率最大的 16 字节作为分散因子，所截取部分应能够保证唯一性。</p>
 </div>
 
-<div id="_1528d265-b00a-6a91-04c8-f6971b47ff88"><h3><a class="anchor" href="#_1528d265-b00a-6a91-04c8-f6971b47ff88"></a><a class="header" href="#_1528d265-b00a-6a91-04c8-f6971b47ff88">11.2.3　A.2.3 密钥分发和注入</a></h3>
+<div id="_bd31626b-bd8c-ff1c-610e-af5b2dd6806a"><h3><a class="anchor" href="#_bd31626b-bd8c-ff1c-610e-af5b2dd6806a"></a><a class="header" href="#_bd31626b-bd8c-ff1c-610e-af5b2dd6806a">A.2.3　密钥分发和注入</a></h3>
 
-<p id="_d8c2de44-b885-0751-ee82-b8348f5d6cfb">密钥的分发和注入包括对读写器的密钥分发注入和对电子标签的密钥分发注入。</p>
+<p id="_058e273d-60a5-c018-5f5c-777ea6c89a80">密钥的分发和注入包括对读写器的密钥分发注入和对电子标签的密钥分发注入。</p>
 
-<p id="_cfa7235a-dafc-619b-2fc9-2071e4a91b84">在分发和注入前应先检验密钥的完整性，在确保密钥未被篡改后，直接从安全密码设备中将密钥注入到读写器和电子标签中。</p>
+<p id="_8733efa1-4994-ada6-2de9-09fef14b01af">在分发和注入前应先检验密钥的完整性，在确保密钥未被篡改后，直接从安全密码设备中将密钥注入到读写器和电子标签中。</p>
 
-<p id="_51249421-5467-29c2-9021-2198bfd3ec9a">a) 读写器的密钥分发与注入</p>
+<p id="_f8ae2ff9-b05a-5994-0c33-4e727d9fea05">a) 读写器的密钥分发与注入</p>
 
-<p id="_a1a354e4-a651-86b3-587b-a392a7b4ff71">读写器密钥的分发和注入在密钥管理中心进行。首先读写器生成自身的公私钥对，私钥安全存储在读写器中，公钥上传给密钥管理中心的密码设备，由密钥管理中心的密码设备使用根私钥为其签名，得到读写器的公钥证书，然后根据读写器的不同应用，向读写器内注入不同的对称密钥、根公钥证书和读写器的公钥证书。密钥的完整性检验利用 SM3 算法，在密钥分发前计算对所有要注入的密钥一并计算验证码，并将验证码随密钥一同分发，读写器在接收到密钥后要对验证码进行验证。</p>
+<p id="_a4a448dd-8545-8cba-54bb-7238e82f2325">读写器密钥的分发和注入在密钥管理中心进行。首先读写器生成自身的公私钥对，私钥安全存储在读写器中，公钥上传给密钥管理中心的密码设备，由密钥管理中心的密码设备使用根私钥为其签名，得到读写器的公钥证书，然后根据读写器的不同应用，向读写器内注入不同的对称密钥、根公钥证书和读写器的公钥证书。密钥的完整性检验利用 SM3 算法，在密钥分发前计算对所有要注入的密钥一并计算验证码，并将验证码随密钥一同分发，读写器在接收到密钥后要对验证码进行验证。</p>
 
-<p id="_5c09abd5-b683-7f45-f902-7dc688add2b6">依据读写器的使用功能，各读写器使用的密钥见表 A.1。</p>
+<p id="_358a1e6c-98a8-a861-7f5c-7a0e2af07e92">依据读写器的使用功能，各读写器使用的密钥见表 A.1。</p>
 
-<table id="_0144f0f3-4504-db09-07a3-8b40a361ad4c" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 A.1　不同功能读写器的密钥列表</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">读写器</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密钥</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">K_W1′</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">K_W2′</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">K_R1</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">K_R2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">K_D</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">PubCert</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">PubCerti</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SKi</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">具有电子标签密钥写入功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">具有电子标签信息写入功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">*</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">*</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">具有电子标签信息区 1 读功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">具有电子标签信息区 2 读功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td></tr></tbody><tfoot><tr><td colspan="9" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><table id="_0e52d3db-bad8-f0a3-e9fc-5667567d05bc" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_e781aa0a-4e09-89c9-71ad-104a903f9915" class="Note">注：“√”表示在该功能的读写器内注入此密钥；</p>
+<table id="_e1ffec3b-5452-dc06-e0eb-bfab384f0384" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。1　表 A.1　不同功能读写器的密钥列表</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">读写器</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密钥</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>PubCert</mtext>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PubCert</mtext>
+    <mi>i</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mi>i</mi>
+  </msub>
+</math></span></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">具有电子标签密钥写入功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">具有电子标签信息写入功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">△</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">*</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">*</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">具有电子标签信息区 1 读功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">具有电子标签信息区 2 读功能</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"></td></tr></tbody><tfoot><tr><td colspan="9" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><table id="_3b7209c4-56e8-ab50-5a24-29d8310122a9" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_5dd01faa-8e22-3dc9-c144-785d5054f27d" class="Note">注：“√”表示在该功能的读写器内注入此密钥；</p>
 
-<p id="_3319bb8b-bb39-514d-0dc2-933afb1cad48" class="Note">“△”表示各电子标签发行者所使用的读写器内只注入各自的写密钥；</p>
+<p id="_6d8615ba-6b4e-b519-ef4f-5590e4b0fdae" class="Note">“△”表示各电子标签发行者所使用的读写器内只注入各自的写密钥；</p>
 
-<p id="_e4e5887b-93a1-6ce2-590d-26d26c727bd7" class="Note">“*”表示此密钥的公私钥对由读写器自己产生，私钥由该读写器安全存储，读写器的公钥证书由密钥管理中心签发。</p>
+<p id="_60f44a73-34fb-00ef-038a-48aa338ce36f" class="Note">“*”表示此密钥的公私钥对由读写器自己产生，私钥由该读写器安全存储，读写器的公钥证书由密钥管理中心签发。</p>
 </td></tr></table></td></tr></tfoot></table>
 
 
 
-<p id="_da276572-6261-cf09-30d1-bf8590dbf2e7">b) 电子标签的密钥分发与注入</p>
+<p id="_890d8597-f844-eaff-7d8c-12f55a62a402">b) 电子标签的密钥分发与注入</p>
 
-<p id="_527b70cc-1678-c0bc-3879-dfe6b6e488e8">对于电子标签，先由密钥管理中心将密钥分发给用于密钥写入的读写器，再由读写器根据芯片 UID 对密钥进行分散后注入到电子标签内。</p>
+<p id="_77f0caa8-5aae-6ac0-c880-f1df7b07d03a">对于电子标签，先由密钥管理中心将密钥分发给用于密钥写入的读写器，再由读写器根据芯片 UID 对密钥进行分散后注入到电子标签内。</p>
 
-<p id="_8c97c452-90f2-09b9-d62c-9872c55ba906">对注入电子标签的密钥的正确性验证，采用已经注入的密钥逐一进行身份鉴别的方式进行。如果身份鉴别通过，则对应的密钥注入正确。</p>
+<p id="_841cbbc0-e1b8-880a-3af5-10018bc2c5f8">对注入电子标签的密钥的正确性验证，采用已经注入的密钥逐一进行身份鉴别的方式进行。如果身份鉴别通过，则对应的密钥注入正确。</p>
 
-<p id="_ed56ed2a-58ef-8c6d-0d0c-f6dc734344ed">注入到标签中的密钥有：K_W1″、K_R1′、K_W2″、K_R2′。</p>
+<p id="_850a19af-9ced-5296-530a-120ecfc72209">注入到标签中的密钥有：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>″</mi>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>W</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>″</mi>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>2</mn>
+    </mrow>
+  </msub>
+  <mi>′</mi>
+</math></span>。</p>
 </div>
 
-<div id="_a8aac05b-5fc6-df1b-6d73-91803368e2ab"><h3><a class="anchor" href="#_a8aac05b-5fc6-df1b-6d73-91803368e2ab"></a><a class="header" href="#_a8aac05b-5fc6-df1b-6d73-91803368e2ab">11.2.4　A.2.4 密钥存储</a></h3>
+<div id="_b8281d22-a1a2-1337-41fc-c12783aa6e0a"><h3><a class="anchor" href="#_b8281d22-a1a2-1337-41fc-c12783aa6e0a"></a><a class="header" href="#_b8281d22-a1a2-1337-41fc-c12783aa6e0a">A.2.4　密钥存储</a></h3>
 
-<p id="_f7410662-b9f9-f370-6731-106a80fac016">密钥管理中心的密钥采用加密的密钥组件的方式保存，使用密钥分割技术把密钥分割成至少两个部分。每一部分采用不同的密钥加密密钥进行加密，密钥加密密钥由不同的人保存。应在两人同时操作的情况下才能解密得到密钥明文，并且该明文只能出现在安全密码设备中，断电即消失。</p>
+<p id="_7b7da4a1-ed28-4846-b296-3778da47670e">密钥管理中心的密钥采用加密的密钥组件的方式保存，使用密钥分割技术把密钥分割成至少两个部分。每一部分采用不同的密钥加密密钥进行加密，密钥加密密钥由不同的人保存。应在两人同时操作的情况下才能解密得到密钥明文，并且该明文只能出现在安全密码设备中，断电即消失。</p>
 
-<p id="_94c49572-3d6d-d20e-09b9-59d39c010bcc">读写器中的对称密钥和读写器的私钥安全存储在读写器的安全存取模块内，并确保不能以任何方式导出，根公钥和读写器公钥均以证书的形式存储。</p>
+<p id="_5b045fac-a1d7-6735-223c-c3924265b934">读写器中的对称密钥和读写器的私钥安全存储在读写器的安全存取模块内，并确保不能以任何方式导出，根公钥和读写器公钥均以证书的形式存储。</p>
 
-<p id="_621c1a0a-81f0-fc23-5e97-cf95f438e5e2">电子标签上安全存储经电子标签 UID 分散后的密钥，并确保不能以任何方式导出。</p>
+<p id="_f0165908-a6c7-9223-1996-4e8334d96711">电子标签上安全存储经电子标签 UID 分散后的密钥，并确保不能以任何方式导出。</p>
 </div>
 
-<div id="_2b691b4d-af2a-1f8c-d1e4-c5875e5e528e"><h3><a class="anchor" href="#_2b691b4d-af2a-1f8c-d1e4-c5875e5e528e"></a><a class="header" href="#_2b691b4d-af2a-1f8c-d1e4-c5875e5e528e">11.2.5　A.2.5 根密钥备份</a></h3>
+<div id="_46e0f921-4a09-c3c0-6b2e-af0aed8b97b2"><h3><a class="anchor" href="#_46e0f921-4a09-c3c0-6b2e-af0aed8b97b2"></a><a class="header" href="#_46e0f921-4a09-c3c0-6b2e-af0aed8b97b2">A.2.5　根密钥备份</a></h3>
 
-<p id="_78d754a4-a1f9-3aae-96aa-0bcaa737f2a4">密钥管理中心生成的根密钥的副本采用以下两种方式之一脱机保存：</p>
+<p id="_d6fd8f9a-5f43-19a8-b950-09c6d703dab1">密钥管理中心生成的根密钥的副本采用以下两种方式之一脱机保存：</p>
 
-<p id="_29d7fdc3-af48-b829-62ed-9e5c134845ae">a) 加密保存在光盘、IC 卡或磁带上，密钥密文和其密钥加密密钥由两个人员分别保存，实现双重控制；</p>
+<p id="_8f8c3920-f282-ff3c-bb70-f96ec0424d48">a) 加密保存在光盘、IC 卡或磁带上，密钥密文和其密钥加密密钥由两个人员分别保存，实现双重控制；</p>
 
-<p id="_4063df09-8f03-9ad5-5c64-ba02002d86df">b) 采用密钥分割的方式，将密钥分成几个部分，每个有关人员保管一个部分，缺少任何一部分都不能正确恢复出密钥。</p>
+<p id="_f84de4f5-0460-af72-6712-d6d1846cde9d">b) 采用密钥分割的方式，将密钥分成几个部分，每个有关人员保管一个部分，缺少任何一部分都不能正确恢复出密钥。</p>
 </div>
 
-<div id="_ca6ddbc2-c13b-e080-5877-b5467280e8f7"><h3><a class="anchor" href="#_ca6ddbc2-c13b-e080-5877-b5467280e8f7"></a><a class="header" href="#_ca6ddbc2-c13b-e080-5877-b5467280e8f7">11.2.6　A.2.6 密钥验证</a></h3>
+<div id="_b83ec813-c1b3-595b-2a18-497ec8a07ca7"><h3><a class="anchor" href="#_b83ec813-c1b3-595b-2a18-497ec8a07ca7"></a><a class="header" href="#_b83ec813-c1b3-595b-2a18-497ec8a07ca7">A.2.6　密钥验证</a></h3>
 
-<p id="_dd47c1fc-00cf-db4c-a078-206e83bb45a4">存储和备份的密钥定期检验。不管是采用了加密存储或密钥组件存储，每个密钥或组件都需要有验证码同时存储。每次检验时，应通过检查此验证码校验密钥完整性。</p>
+<p id="_7d56b83a-c653-9e85-2c11-c44f2113bfd2">存储和备份的密钥定期检验。不管是采用了加密存储或密钥组件存储，每个密钥或组件都需要有验证码同时存储。每次检验时，应通过检查此验证码校验密钥完整性。</p>
 </div>
 
-<div id="_6c4a0b80-2dfb-2cbe-0e90-e1566c7544dd"><h3><a class="anchor" href="#_6c4a0b80-2dfb-2cbe-0e90-e1566c7544dd"></a><a class="header" href="#_6c4a0b80-2dfb-2cbe-0e90-e1566c7544dd">11.2.7　A.2.7 密钥更新与销毁</a></h3>
+<div id="_3c038584-0ce8-e87b-d685-1b24bc1ed8f2"><h3><a class="anchor" href="#_3c038584-0ce8-e87b-d685-1b24bc1ed8f2"></a><a class="header" href="#_3c038584-0ce8-e87b-d685-1b24bc1ed8f2">A.2.7　密钥更新与销毁</a></h3>
 
-<p id="_a28ed049-6f6e-dddf-afa4-19fa89f4a117">如果根密钥被泄露，重新生成新的根密钥，并将所有读写器的密钥更新，此后发行的电子标签也应注入更新后的密钥。</p>
+<p id="_d00c0276-2ca6-ef82-e75c-6d72354e7b01">如果根密钥被泄露，重新生成新的根密钥，并将所有读写器的密钥更新，此后发行的电子标签也应注入更新后的密钥。</p>
 
-<p id="_62cb1df6-4440-b65e-ad89-15627cfc2f42">对于只具有读功能的读写器，需保留原有的读根密钥，以便支持对更新前的电子标签进行操作。</p>
+<p id="_6e9e6e50-17be-66d7-64c9-4b7edb4349bd">对于只具有读功能的读写器，需保留原有的读根密钥，以便支持对更新前的电子标签进行操作。</p>
 
-<p id="_f0b57fce-771f-9a58-5fd4-067e7e4dea26">密钥更新后，旧的密钥应被归档，以备必要时验证以前交易的合法性。</p>
+<p id="_32f151b2-5e4a-5827-dc23-e6a8b8c29d7f">密钥更新后，旧的密钥应被归档，以备必要时验证以前交易的合法性。</p>
 </div>
 
-<div id="_994bfb3f-c656-5e48-e006-901e8c08698b"><h3><a class="anchor" href="#_994bfb3f-c656-5e48-e006-901e8c08698b"></a><a class="header" href="#_994bfb3f-c656-5e48-e006-901e8c08698b">11.2.8　A.2.8 密钥的使用</a></h3>
+<div id="_fb4c5d58-670c-445f-ccf6-a63b0ffbec8e"><h3><a class="anchor" href="#_fb4c5d58-670c-445f-ccf6-a63b0ffbec8e"></a><a class="header" href="#_fb4c5d58-670c-445f-ccf6-a63b0ffbec8e">A.2.8　密钥的使用</a></h3>
 
-<p id="_43587906-de6a-c827-8e0e-901ac815e4d5">在读写器与电子标签采用对称密钥进行身份鉴别、访问控制等操作时，读写器应先采用 SM1/SM4 密码算法，根据读取的电子标签的 UID 对相应操作权限的根密钥（如 K_R1）进行分散，以获得与电子标签共享的对称密钥。</p>
+<p id="_066a471f-c3ea-3c75-a56f-77291b8deb69">在读写器与电子标签采用对称密钥进行身份鉴别、访问控制等操作时，读写器应先采用 SM1/SM4 密码算法，根据读取的电子标签的 UID 对相应操作权限的根密钥（如 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mrow>
+      <mi>R</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>）进行分散，以获得与电子标签共享的对称密钥。</p>
 
-<p id="_91e08e14-6e3b-259d-1c9f-bc3ce930b1be">采用抗读写器抵赖功能时，先由读写器利用自己的私钥对写入电子标签的信息进行签名，并将电子标签信息、数字签名连同产生签名的读写器的信息一同写入电子标签。在读取验证时，验证的读写器先利用根公钥验证产生签名的读写器的公钥证书，再用产生签名的读写器的公钥验证数字签名。</p>
+<p id="_92378b2f-dc39-b775-c577-1b2852365b33">采用抗读写器抵赖功能时，先由读写器利用自己的私钥对写入电子标签的信息进行签名，并将电子标签信息、数字签名连同产生签名的读写器的信息一同写入电子标签。在读取验证时，验证的读写器先利用根公钥验证产生签名的读写器的公钥证书，再用产生签名的读写器的公钥验证数字签名。</p>
 
-<p id="_66283260-dc43-21bc-1aba-1597bb34de64">其中，验证读写器在密钥管理中心下载密钥时已经下载了根公钥证书，对产生签名的读写器的公钥证书的获取，根据系统的具体应用情况，可以采用以下的方式。</p>
+<p id="_348a5bb0-667a-68b6-2318-313ca90159f1">其中，验证读写器在密钥管理中心下载密钥时已经下载了根公钥证书，对产生签名的读写器的公钥证书的获取，根据系统的具体应用情况，可以采用以下的方式。</p>
 
-<p id="_ec89bbe8-8539-ddad-51c8-38ffa1e0351e">a) 若读写器能实时与后台管理系统连接，可以根据从电子标签内读取的产生签名的读写器信息从后台系统实时地获得相应读写器的公钥证书；</p>
+<p id="_9d1b0973-ef56-024d-a114-22f5723782a2">a) 若读写器能实时与后台管理系统连接，可以根据从电子标签内读取的产生签名的读写器信息从后台系统实时地获得相应读写器的公钥证书；</p>
 
-<p id="_04e6b84f-08d6-89d0-692c-70b0c94468fa">b) 若读写器不能实时与后台管理系统连接，根据系统规模大小，可在读写器内存储系统内所有公钥证书（必要时可定期更新）；</p>
+<p id="_ed57d004-31c7-c8d9-938a-4e720eddef47">b) 若读写器不能实时与后台管理系统连接，根据系统规模大小，可在读写器内存储系统内所有公钥证书（必要时可定期更新）；</p>
 
-<p id="_3e69425d-eb8a-c09b-71ee-29b27f6b916d">c) 若电子标签存储空间允许，可以将产生数字签名的读写器的公钥证书在写入数字签名的同时一同写入电子标签，当需要进行数字签名验证时，可直接由读写器从电子标签内读取获得该公钥证书。</p>
+<p id="_f3f3f87a-3c7e-a5eb-dff7-9b46e3e9924e">c) 若电子标签存储空间允许，可以将产生数字签名的读写器的公钥证书在写入数字签名的同时一同写入电子标签，当需要进行数字签名验证时，可直接由读写器从电子标签内读取获得该公钥证书。</p>
 </div>
 </div></div></main><script type="text/x-mathjax-config">
   MathJax.Hub.Config({

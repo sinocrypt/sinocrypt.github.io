@@ -1624,19 +1624,19 @@ pre.sourcecode .gr {
   
   6　缩略语
 </a></li>
-<li class="h1"><a href="#_be5a26e3-843c-fa92-f70d-5c3d688968a6">      
+<li class="h1"><a href="#_c923f178-1ed9-acd2-c62d-3681ed7f567d">      
   
   7　实现方式
 </a></li>
-<li class="h2"><a href="#_a2e28d45-708a-9830-10f9-d9974636fe52">      
+<li class="h2"><a href="#_99494b5c-33cc-e586-79b6-3fe7ac4a2777">      
   
   7.1　概述
 </a></li>
-<li class="h2"><a href="#_49ef33a0-3842-d86e-106b-68ca5604d474">      
+<li class="h2"><a href="#_87cdb896-eec6-a801-ea96-a20f0e1a85f8">      
   
   7.2　代理身份鉴别模式
 </a></li>
-<li class="h2"><a href="#_638d6829-a3e2-3d1d-0932-7ec62dff093b">      
+<li class="h2"><a href="#_856e6b07-9d6e-08c6-5b6a-ac8c8ea67302">      
   
   7.3　调用模式
 </a></li>
@@ -1672,21 +1672,15 @@ pre.sourcecode .gr {
   
   9.4　函数接口定义
 </a></li>
-<li class="h1"><a href="#_4b15c178-3aa4-7a04-be7e-2b62044bb69e">      
+<li class="h1"><a href="#_403e0031-790e-aca9-637b-509155ee22da">      附录A　错误代码定义和说明</a></li>
+<li class="h1"><a href="#_5db918fc-708c-a122-dd45-765aefd83dff">      附录B　身份鉴别应用流程示例</a></li>
+<li class="h2"><a href="#_5347217d-4986-66b3-c536-824a9425d288">      
   
-  10　附录A（规范性） 错误代码定义和说明
+  B.1　使用证书和浏览器访问远程 B/S 应用
 </a></li>
-<li class="h1"><a href="#_5f533c12-5b0f-3645-74f6-f444ae9aceb6">      
+<li class="h2"><a href="#_0ab4aa92-7630-5379-f701-886d2d8a2d70">      
   
-  11　附录B（资料性） 身份鉴别应用流程示例
-</a></li>
-<li class="h2"><a href="#_aa001db8-144e-a2ab-fbc6-00f0e831adc9">      
-  
-  11.1　B.1 使用证书和浏览器访问远程 B/S 应用
-</a></li>
-<li class="h2"><a href="#_9d898ae2-0e3d-efb8-1f88-f3f2a021aa0c">      
-  
-  11.2　B.2 使用证书客户端访问远程应用
+  B.2　使用证书客户端访问远程应用
 </a></li>
 <li class="h1"><a href="#_14e63367-9906-2bc2-2ac9-cff85700f801">      参考文献</a></li></ul></div>
 
@@ -1740,63 +1734,187 @@ pre.sourcecode .gr {
 <div id="term-SM3-算法-SM3-algorithm"><h2 class="TermNum" id="_1ea47993-21da-401d-bfd9-363a5ff26e78"><a class="anchor" href="#term-SM3-算法-SM3-algorithm"></a><a class="header" href="#term-SM3-算法-SM3-algorithm">5.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>3算法　3</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>SM3　SM3 algorithm</dfn></b></p>
 <p id="_295229e4-7495-4474-47f3-701eefe4444f">一种密码杂凑算法，其输出为 256 比特。</p>
 
-</div><div id="_c6c85f8d-7054-6023-c9ec-849a9f192aa8"><h1 id="_c05ba96f-ed2f-7e97-149a-11fd85bdc712"><a class="anchor" href="#_c6c85f8d-7054-6023-c9ec-849a9f192aa8"></a><a class="header" href="#_c6c85f8d-7054-6023-c9ec-849a9f192aa8">6　缩略语</a></h1><p id="_6f7dead5-9bd6-ae50-532f-eaa598475a1f">下列缩略语适用于本文件。</p><p id="_525fb961-6a5f-844e-7b08-440e6242cb38">CA　　证书认证机构(certificate authority)</p><p id="_31b0dc4c-1045-936b-63fa-bfec8cd58e1b">CN　　通用名(common name)</p><p id="_7b821e71-5643-edc8-cb5a-b4cd94bb198d">CRL　　证书撤销列表(certificate revocation list)</p><p id="_d64812d7-eae8-7f07-4a2b-cdec5fd44d34">DN　　可识别名(distinguished name)</p><p id="_9ae3f8ac-89c5-30ca-34dd-492fba2d5b6c">LDAP　　轻量级目录访问协议(lightweight directory access protocol)</p><p id="_3304f92c-c4a5-6e2b-ac05-7604b1bd4bb0">OID　　对象标识符(object identifier)</p><p id="_8a9d9b19-09db-7069-b13f-1b9abe6a2a4c">PKI　　公钥密码基础设施(public key infrastructure)</p></div><div id="_be5a26e3-843c-fa92-f70d-5c3d688968a6"><h1 id="_7297d193-7ff1-e136-9fbd-81c90f6378a2"><a class="anchor" href="#_be5a26e3-843c-fa92-f70d-5c3d688968a6"></a><a class="header" href="#_be5a26e3-843c-fa92-f70d-5c3d688968a6">7　实现方式</a></h1><div id="_a2e28d45-708a-9830-10f9-d9974636fe52"><h2 id="_2c7b3f5b-a70b-3a2d-f3df-978519519828"><a class="anchor" href="#_a2e28d45-708a-9830-10f9-d9974636fe52"></a><a class="header" href="#_a2e28d45-708a-9830-10f9-d9974636fe52">7.1　概述</a></h2>
+</div><div id="_c6c85f8d-7054-6023-c9ec-849a9f192aa8"><h1 id="_c05ba96f-ed2f-7e97-149a-11fd85bdc712"><a class="anchor" href="#_c6c85f8d-7054-6023-c9ec-849a9f192aa8"></a><a class="header" href="#_c6c85f8d-7054-6023-c9ec-849a9f192aa8">6　缩略语</a></h1><p id="_6f7dead5-9bd6-ae50-532f-eaa598475a1f">下列缩略语适用于本文件。</p><p id="_525fb961-6a5f-844e-7b08-440e6242cb38">CA　　证书认证机构(certificate authority)</p><p id="_31b0dc4c-1045-936b-63fa-bfec8cd58e1b">CN　　通用名(common name)</p><p id="_7b821e71-5643-edc8-cb5a-b4cd94bb198d">CRL　　证书撤销列表(certificate revocation list)</p><p id="_d64812d7-eae8-7f07-4a2b-cdec5fd44d34">DN　　可识别名(distinguished name)</p><p id="_9ae3f8ac-89c5-30ca-34dd-492fba2d5b6c">LDAP　　轻量级目录访问协议(lightweight directory access protocol)</p><p id="_3304f92c-c4a5-6e2b-ac05-7604b1bd4bb0">OID　　对象标识符(object identifier)</p><p id="_8a9d9b19-09db-7069-b13f-1b9abe6a2a4c">PKI　　公钥密码基础设施(public key infrastructure)</p></div><div id="_c923f178-1ed9-acd2-c62d-3681ed7f567d"><h1 id="_7297d193-7ff1-e136-9fbd-81c90f6378a2"><a class="anchor" href="#_c923f178-1ed9-acd2-c62d-3681ed7f567d"></a><a class="header" href="#_c923f178-1ed9-acd2-c62d-3681ed7f567d">7　实现方式</a></h1><div id="_99494b5c-33cc-e586-79b6-3fe7ac4a2777"><h2 id="_2c7b3f5b-a70b-3a2d-f3df-978519519828"><a class="anchor" href="#_99494b5c-33cc-e586-79b6-3fe7ac4a2777"></a><a class="header" href="#_99494b5c-33cc-e586-79b6-3fe7ac4a2777">7.1　概述</a></h2>
 
-<p id="_bf728d72-f020-bdc1-229f-c214995bb628">身份鉴别实现方式包括代理身份鉴别模式和调用模式，身份鉴别 T 与应用 B 是相互信任的整体，这两种模式下使用的身份鉴别机制遵循 GB/T 15843.3—2016。</p>
-</div><div id="_49ef33a0-3842-d86e-106b-68ca5604d474"><h2 id="_9e138af2-a801-99fb-51e5-6fefdc11991d"><a class="anchor" href="#_49ef33a0-3842-d86e-106b-68ca5604d474"></a><a class="header" href="#_49ef33a0-3842-d86e-106b-68ca5604d474">7.2　代理身份鉴别模式</a></h2>
+<p id="_3c60151a-0422-ab0c-997f-64109a9805e6">身份鉴别实现方式包括代理身份鉴别模式和调用模式，身份鉴别 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 与应用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 是相互信任的整体，这两种模式下使用的身份鉴别机制遵循 GB/T 15843.3—2016。</p>
+</div><div id="_87cdb896-eec6-a801-ea96-a20f0e1a85f8"><h2 id="_9e138af2-a801-99fb-51e5-6fefdc11991d"><a class="anchor" href="#_87cdb896-eec6-a801-ea96-a20f0e1a85f8"></a><a class="header" href="#_87cdb896-eec6-a801-ea96-a20f0e1a85f8">7.2　代理身份鉴别模式</a></h2>
 
-<p id="_aec82c2d-1fe0-b254-5044-1838705ae147">在这种模式下，由代理身份鉴别服务 T 对用户 A 的身份进行鉴别，然后把鉴别的结果传递给应用 B，这种身份鉴别模式称为代理身份模式，一般采用消息方式来实现。</p>
+<p id="_f70d1427-4790-358b-4ae6-55fff75c97dc">在这种模式下，由代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 对用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的身份进行鉴别，然后把鉴别的结果传递给应用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>，这种身份鉴别模式称为代理身份模式，一般采用消息方式来实现。</p>
 
-<p id="_75c515a1-e6b3-0176-cb75-4885cf22bfac">鉴别协议在用户 A 和代理身份鉴别服务 T 间进行，这种模式下，用户 A 启动过程并由代理身份鉴别服务 T 对它进行鉴别，唯一性和时效性是通过产生并检验时间戳或序号（见 GB/T 15843.1—2017 的附录 B）来控制的。</p>
+<p id="_db5fe951-10ed-0795-42f9-47db41369b66">鉴别协议在用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 和代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 间进行，这种模式下，用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 启动过程并由代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 对它进行鉴别，唯一性和时效性是通过产生并检验时间戳或序号（见 GB/T 15843.1—2017 的附录 B）来控制的。</p>
 
 <p id="_b8286864-6681-abed-9576-2308999b3b96">代理模式下的单向身份鉴别机制如图 1 所示。</p>
 
 <p id="_e6c00f32-1801-a6e5-0acc-93b9cc9a5b6a">[FIGURE] 图 1　代理模式下单向身份鉴别机制</p>
 
-<p id="_31624637-738d-b65b-82d8-3d624ccfe5ee">a) 用户 A 发送证书和 TokenAT（TokenAT 为用户 A 向代理身份鉴别服务 T 发的凭证，其形式参见 GB/T 15843.3—2016 中的 5.2.2）给代理身份鉴别服务 T；</p>
+<p id="_403702d4-2a3b-6c43-baaa-67d17c31a33f">a) 用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 发送证书和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span>（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span> 为用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 向代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 发的凭证，其形式参见 GB/T 15843.3—2016 中的 5.2.2）给代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>；</p>
 
-<p id="_d7de381c-6761-6e78-9169-b26bf3436a23">b) 代理身份鉴别服务 T 在接收到含有 TokenAT 的消息时，执行下列步骤：</p>
+<p id="_0eafa72d-7844-a3f3-6b37-c99c81794b9a">b) 代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 在接收到含有 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span> 的消息时，执行下列步骤：</p>
 
-<p id="_cccc96e2-9e34-b589-582c-3a8d9adba871">1) 验证 A 的证书有效性，包括有效期、是否可信机构颁发、证书状态，以及证书密钥用法验证；</p>
+<p id="_df93bf6b-9f85-646f-8bfa-bf0e0c211a0f">1) 验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的证书有效性，包括有效期、是否可信机构颁发、证书状态，以及证书密钥用法验证；</p>
 
-<p id="_cce4c47b-0cbf-f80b-6b33-70104a76f74e">2) 验证 TokenAT。</p>
+<p id="_6c75697b-cf8f-d601-fdf1-99221fc8da51">2) 验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span>。</p>
 
-<p id="_258f1b78-2836-28e0-6277-f131b53e7bbe">c) 代理身份鉴别服务 T 将验证通过的 A 的身份传递给应用 B。</p>
+<p id="_9802f4eb-a192-57bc-3224-63e248805f8a">c) 代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 将验证通过的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的身份传递给应用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>。</p>
 
 <p id="_f0925d1a-51b0-3054-1cc5-aa885b50381c">代理身份鉴别模式下的双向身份鉴别机制如图 2 所示。</p>
 
 <p id="_354433ee-e1ae-b3f0-7189-fdfc598f0882">[FIGURE] 图 2　代理模式下双向身份鉴别机制</p>
 
-<p id="_fcbf495a-09f4-09b3-9f40-cdf457911637">a) 用户 A 发送证书和 TokenAT（TokenAT 的形式参见 GB/T 15843.3 中的 5.2.2）给代理身份鉴别服务 T；</p>
+<p id="_40e4dece-e51f-11a1-2966-51e26a5bcfe1">a) 用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 发送证书和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span>（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span> 的形式参见 GB/T 15843.3 中的 5.2.2）给代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>；</p>
 
-<p id="_4be05c4c-437d-125f-46b8-3e57df5a0730">b) 代理身份鉴别服务 T 在接收到含有 TokenAT 的消息时，执行下列步骤：</p>
+<p id="_08a2c432-6892-a6f9-e4a6-3b7b1b47f592">b) 代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 在接收到含有 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span> 的消息时，执行下列步骤：</p>
 
-<p id="_4cdeade5-e0cb-c990-2f25-b0537710e57a">1) 验证 A 的证书有效性，包括有效期，是否可信机构颁发、证书状态，以及证书密钥用法验证；</p>
+<p id="_bf57df76-4218-a1de-1632-0d20f9ef3c01">1) 验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的证书有效性，包括有效期，是否可信机构颁发、证书状态，以及证书密钥用法验证；</p>
 
-<p id="_32bdb550-04b5-fd5f-41bb-0b8c9d91bf62">2) 验证 TokenAT。</p>
+<p id="_59741b38-0f98-3180-b31d-7a070ad6e28d">2) 验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAT</mtext>
+</math></span>。</p>
 
-<p id="_32ef3f36-8be4-f16e-2603-07214f695883">c) 代理身份鉴别服务 T 向 A 发送 T 的证书和 TokenTA（TokenTA 的形式参见 GB 15843.3—2016 中的 5.3.2）；</p>
+<p id="_b28047ea-6c12-3497-1957-e7da3aadf6df">c) 代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 向 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 发送 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 的证书和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenTA</mtext>
+</math></span>（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenTA</mtext>
+</math></span> 的形式参见 GB 15843.3—2016 中的 5.3.2）；</p>
 
-<p id="_149d6cd2-58d8-6bfb-3f82-56b1a57db58e">d) 在接收到含有 TokenTA 的消息时，用户 A 执行下列步骤：</p>
+<p id="_bae9f315-4132-ee15-4d49-f38cf253e4a3">d) 在接收到含有 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenTA</mtext>
+</math></span> 的消息时，用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 执行下列步骤：</p>
 
-<p id="_4a467a04-a380-bc57-5950-a9ebd322cb82">1) 验证 T 的证书有效性，包括有效期，是否可信机构颁发，是否在黑名单内，以及证书密钥用法验证；</p>
+<p id="_1e90f833-a8b9-2272-bc83-69133dfcb4cc">1) 验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 的证书有效性，包括有效期，是否可信机构颁发，是否在黑名单内，以及证书密钥用法验证；</p>
 
-<p id="_6365b33f-75d9-f7b4-f5c8-b3cd976a81c9">2) 验证 TokenTA。</p>
+<p id="_f038667e-c615-1605-3816-897686662f22">2) 验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenTA</mtext>
+</math></span>。</p>
 
-<p id="_d2f07c26-6f6d-9447-7f0c-9a2f6d7544f8">e) 代理身份鉴别服务 T 将验证通过的 A 的身份传递给应用 B。</p>
-</div><div id="_638d6829-a3e2-3d1d-0932-7ec62dff093b"><h2 id="_ec626558-2986-2dee-5016-62365c92f3e7"><a class="anchor" href="#_638d6829-a3e2-3d1d-0932-7ec62dff093b"></a><a class="header" href="#_638d6829-a3e2-3d1d-0932-7ec62dff093b">7.3　调用模式</a></h2>
+<p id="_c2516507-7d15-e5c1-3af6-2911bdc592c6">e) 代理身份鉴别服务 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 将验证通过的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的身份传递给应用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>。</p>
+</div><div id="_856e6b07-9d6e-08c6-5b6a-ac8c8ea67302"><h2 id="_ec626558-2986-2dee-5016-62365c92f3e7"><a class="anchor" href="#_856e6b07-9d6e-08c6-5b6a-ac8c8ea67302"></a><a class="header" href="#_856e6b07-9d6e-08c6-5b6a-ac8c8ea67302">7.3　调用模式</a></h2>
 
 <p id="_806af055-5a14-4995-65c0-662e0e1597b2">对于应用获取到用户身份后，主动调用身份鉴别服务的对外服务接口进行身份鉴别以获取身份鉴别结果的模式，称为调用模式，一般采用接口函数实现。</p>
 
-<p id="_e1df261c-01e6-9098-1006-e9fd1351b442">这种模式中，应用 B 启动验证过程并对用户 A 进行鉴别，通过产生并检验随机数 R_B（见 GB/T 15843.1—2017 的附录 B）来控制鉴别协议的唯一性和时效性。验证机制如图 3 所示：</p>
+<p id="_1ea9ad75-06e2-aa81-8239-2c9f203afaf2">这种模式中，应用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 启动验证过程并对用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 进行鉴别，通过产生并检验随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>（见 GB/T 15843.1—2017 的附录 B）来控制鉴别协议的唯一性和时效性。验证机制如图 3 所示：</p>
 
 <p id="_af57f0eb-98a4-9ff6-a4ca-f21fcb28114d">[FIGURE] 图 3　调用模式下的身份鉴别机制</p>
 
-<p id="_df206e24-f833-7caf-062c-8c2e4e2849c2">a) 应用 B 向 A 发送随机数 R_B，并可选择地发送一个文本字段 Text；</p>
+<p id="_8c15ea77-384f-b652-f6f5-1a07f0a2316b">a) 应用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 向 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 发送随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>，并可选择地发送一个文本字段 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Text</mtext>
+</math></span>；</p>
 
-<p id="_4d0b6925-f600-9d6a-78bd-418f1764b8e4">b) A 向 B 发送 A 的证书和 TokenAB(TokenAB 的形式参见 GB/T 15843.3—2016 的 5.3.2)；</p>
+<p id="_61dbcea0-6185-679b-6e5a-679e436e97b4">b) <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 向 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 发送 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的证书和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAB</mtext>
+</math></span>(<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAB</mtext>
+</math></span> 的形式参见 GB/T 15843.3—2016 的 5.3.2)；</p>
 
-<p id="_5f2cf754-f261-0718-8002-b679b97f8726">c) 接收到 A 的证书和 TokenAB 后，应用 B 通过调用身份鉴别 T 来对 A 的身份进行验证。</p>
+<p id="_c20e5c2c-bc1d-d243-da5c-c49f782ea44d">c) 接收到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的证书和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TokenAB</mtext>
+</math></span> 后，应用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 通过调用身份鉴别 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span> 来对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的身份进行验证。</p>
 </div></div><div id="_c17f8782-4f68-a427-0cff-5be0aec8283d"><h1 id="_d7679225-f755-3d19-fa99-05455e6d3aad"><a class="anchor" href="#_c17f8782-4f68-a427-0cff-5be0aec8283d"></a><a class="header" href="#_c17f8782-4f68-a427-0cff-5be0aec8283d">8　算法标识与数据结构</a></h1><div id="_b534d28c-d433-d95d-1d0f-f7b377d10d6b"><h2 id="_43b225b8-73e0-bee5-77b9-cc94b0c71b9d"><a class="anchor" href="#_b534d28c-d433-d95d-1d0f-f7b377d10d6b"></a><a class="header" href="#_b534d28c-d433-d95d-1d0f-f7b377d10d6b">8.1　算法标识定义</a></h2>
 
 <div id="_140cd38a-3d1b-5415-2748-a5507752ed9a"><h3><a class="anchor" href="#_140cd38a-3d1b-5415-2748-a5507752ed9a"></a><a class="header" href="#_140cd38a-3d1b-5415-2748-a5507752ed9a">8.1.1　数据类型定义</a></h3>
@@ -2021,24 +2139,24 @@ pre.sourcecode .gr {
 <table id="_3a02a00d-1aca-bfcf-fbc9-8caf6959cb23" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_43b828d3-d5da-c374-7950-9044ba25f18e" class="Note">只在代理模式的实现中使用。</p>
 </td></tr></table>
 </div>
-</div></div><div id="_4b15c178-3aa4-7a04-be7e-2b62044bb69e"><h1 id="_5f080e2d-4ab2-b1eb-9129-5f201dd9257e"><a class="anchor" href="#_4b15c178-3aa4-7a04-be7e-2b62044bb69e"></a><a class="header" href="#_4b15c178-3aa4-7a04-be7e-2b62044bb69e">10　附录A（规范性） 错误代码定义和说明</a></h1><p id="_ffdbbe07-2e90-08ea-3922-718bd92b68e7">错误代码定义和说明如表 A.1 所示。</p><table id="_0ad18336-980a-792b-a8b5-abd40fd74ed4" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表6　表 A.1　错误代码定义和说明</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">错误代码标识</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">错误代码标识</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">错误代码标识</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">宏描述</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">预定义值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">说明</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_OK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X00000000</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">成功</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_UnknownErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000001</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">异常错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_NotInitialize</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未初始化</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_NotConnection</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000003</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">网络连接未成功</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_MemoryErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000004</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">内存不足或内存出错</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_TimeoutErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000005</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">超时错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_VersionErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000006</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">版本错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_NotSupport</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000007</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">服务不支持</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_TrustCertNotFound</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000100</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">信任证书未找到</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CRLNotFound</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000101</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无法获取 CRL</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_OCSPConnectErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">连接 OCSP 出错</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_TokenVerifyErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000200</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">验证凭证出错</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CertInvalid</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000201</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证书有效期错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CertNotTrust</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000202</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证书不受信任</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CertInCRL</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000203</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证书已经作废</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"># define SIR_NoUserInfo</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0X05000300</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">无法获取指定信息</td></tr></tbody></table></div><div id="_5f533c12-5b0f-3645-74f6-f444ae9aceb6"><h1 id="_d11147ec-e7cc-3cf3-b4e2-81e13790b048"><a class="anchor" href="#_5f533c12-5b0f-3645-74f6-f444ae9aceb6"></a><a class="header" href="#_5f533c12-5b0f-3645-74f6-f444ae9aceb6">11　附录B（资料性） 身份鉴别应用流程示例</a></h1><div id="_aa001db8-144e-a2ab-fbc6-00f0e831adc9"><h2 id="_0a2ef578-e5cf-9f97-311e-977cc27233a3"><a class="anchor" href="#_aa001db8-144e-a2ab-fbc6-00f0e831adc9"></a><a class="header" href="#_aa001db8-144e-a2ab-fbc6-00f0e831adc9">11.1　B.1 使用证书和浏览器访问远程 B/S 应用</a></h2>
+</div></div><br /><div id="_403e0031-790e-aca9-637b-509155ee22da" class="Section3"><h1 class="Annex" id="_3acf2c31-1aef-d7f4-9b3b-a1384475a7b8"><a class="anchor" href="#_403e0031-790e-aca9-637b-509155ee22da"></a><a class="header" href="#_403e0031-790e-aca9-637b-509155ee22da"><b>附  录  A</b><br />（规范性）<br /><br /><b>错误代码定义和说明</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　错误代码定义和说明</p><p id="_b45d9814-8261-7a35-1fb4-d5366b761d7b">错误代码定义和说明如表 A.1 所示。</p><table id="_766473f0-39de-689c-7eb5-e7e346f178d5" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。1　表 A.1　错误代码定义和说明</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">错误代码标识</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">错误代码标识</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">错误代码标识</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">宏描述</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">预定义值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">说明</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_OK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X00000000</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">成功</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_UnknownErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000001</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">异常错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_NotInitialize</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未初始化</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_NotConnection</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000003</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">网络连接未成功</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_MemoryErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000004</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">内存不足或内存出错</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_TimeoutErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000005</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">超时错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_VersionErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000006</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">版本错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_NotSupport</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000007</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">服务不支持</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_TrustCertNotFound</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000100</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">信任证书未找到</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CRLNotFound</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000101</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无法获取 CRL</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_OCSPConnectErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">连接 OCSP 出错</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_TokenVerifyErr</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000200</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">验证凭证出错</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CertInvalid</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000201</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证书有效期错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CertNotTrust</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000202</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证书不受信任</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"># define SIR_CertInCRL</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0X05000203</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">证书已经作废</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"># define SIR_NoUserInfo</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0X05000300</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">无法获取指定信息</td></tr></tbody></table></div><br /><div id="_5db918fc-708c-a122-dd45-765aefd83dff" class="Section3"><h1 class="Annex" id="_92e0d84f-9fbf-5c77-a16c-68a1a7b5cec8"><a class="anchor" href="#_5db918fc-708c-a122-dd45-765aefd83dff"></a><a class="header" href="#_5db918fc-708c-a122-dd45-765aefd83dff"><b>附  录  B</b><br />（资料性）<br /><br /><b>身份鉴别应用流程示例</b></a></h1><p style="display:none;" class="variant-title-toc">附录B　身份鉴别应用流程示例</p><div id="_5347217d-4986-66b3-c536-824a9425d288"><h2 id="_dc3b4e5d-b071-8a7c-71c8-4715623940c7"><a class="anchor" href="#_5347217d-4986-66b3-c536-824a9425d288"></a><a class="header" href="#_5347217d-4986-66b3-c536-824a9425d288">B.1　使用证书和浏览器访问远程 B/S 应用</a></h2>
 
-<p id="_903acd55-cd44-46f2-71f8-416eb027bcec">[FIGURE] 图 B.1　证书和浏览器访问远程 B/S 应用</p>
+<p id="_a827651e-18b3-3aa0-d471-197c6db41687">[FIGURE] 图 B.1　证书和浏览器访问远程 B/S 应用</p>
 
-<p id="_fab0e08f-6d92-997f-4a54-0f1c6e4e1964">图 B.1 的场景中，用户远程利用证书和浏览器登录身份鉴别代理网关，通过身份鉴别后，安全访问后端的 B/S 应用，其流程见图 B.2。</p>
+<p id="_c81c840e-a544-c9ef-bb2d-5479024eeaef">图 B.1 的场景中，用户远程利用证书和浏览器登录身份鉴别代理网关，通过身份鉴别后，安全访问后端的 B/S 应用，其流程见图 B.2。</p>
 
-<p id="_f19ecd48-29a1-d6d0-f6cf-e721bcd3c9c0">[FIGURE] 图 B.2　证书和浏览器访问远程 B/S 应用流程图</p>
+<p id="_810f6e0a-484b-5e2f-a5e2-49e0e3971366">[FIGURE] 图 B.2　证书和浏览器访问远程 B/S 应用流程图</p>
 
-<p id="_886a8d6b-d576-cc2d-9f16-8526f04f7069">在此模式中应用仅需要通过脚本从 HTTP 头信息中获取用户信息就可以确认用户，如本示例在 ASP 应用中可以采用 Request.cookies(CERT_DN)获取到用户证书的 DN 信息。</p>
-</div><div id="_9d898ae2-0e3d-efb8-1f88-f3f2a021aa0c"><h2 id="_fe0938d3-1871-b285-2cc0-2ec6f02f7c1f"><a class="anchor" href="#_9d898ae2-0e3d-efb8-1f88-f3f2a021aa0c"></a><a class="header" href="#_9d898ae2-0e3d-efb8-1f88-f3f2a021aa0c">11.2　B.2 使用证书客户端访问远程应用</a></h2>
+<p id="_bcc01f43-e036-dafc-dc33-744990dee349">在此模式中应用仅需要通过脚本从 HTTP 头信息中获取用户信息就可以确认用户，如本示例在 ASP 应用中可以采用 Request.cookies(CERT_DN)获取到用户证书的 DN 信息。</p>
+</div><div id="_0ab4aa92-7630-5379-f701-886d2d8a2d70"><h2 id="_5093838a-0788-af8d-3a9a-224d89f6c6cc"><a class="anchor" href="#_0ab4aa92-7630-5379-f701-886d2d8a2d70"></a><a class="header" href="#_0ab4aa92-7630-5379-f701-886d2d8a2d70">B.2　使用证书客户端访问远程应用</a></h2>
 
-<p id="_17f93b9d-c724-6472-8f8b-a48f474f84af">[FIGURE] 图 B.3　证书客户端访问远程应用</p>
+<p id="_a7e71cf5-800b-91c7-d357-25b11aeeb757">[FIGURE] 图 B.3　证书客户端访问远程应用</p>
 
-<p id="_ef36e222-97cc-eec8-1d60-fa6e98defa26">图 B.3 的场景中，用户端安装有专用的应用客户端，它读取用户端的证书凭证，发送到服务端，服务端调用身份鉴别服务提供者提供的身份鉴别接口进行身份鉴别，其流程如图 B.4 所示。</p>
+<p id="_5af78a7e-d131-e2f4-e13e-cfeadbd12066">图 B.3 的场景中，用户端安装有专用的应用客户端，它读取用户端的证书凭证，发送到服务端，服务端调用身份鉴别服务提供者提供的身份鉴别接口进行身份鉴别，其流程如图 B.4 所示。</p>
 
-<p id="_ed82b633-c0ae-b9e5-dd56-21168f3dcb48">[FIGURE] 图 B.4　证书客户端访问远程应用流程图</p>
+<p id="_b8b628d6-7be5-e02b-a3b6-a57b479027ac">[FIGURE] 图 B.4　证书客户端访问远程应用流程图</p>
 
-<p id="_f30d7293-37ac-6bdc-7677-f2ebd03ec0e8">本示例采用调用模式，在该模式中，整个鉴别流程都是由应用系统发起并控制的，由应用系统调用身份鉴别服务提供的各项服务。</p>
+<p id="_3293b9f5-7919-f4f6-5122-6aa9c9a47beb">本示例采用调用模式，在该模式中，整个鉴别流程都是由应用系统发起并控制的，由应用系统调用身份鉴别服务提供的各项服务。</p>
 </div></div><br /><div><h1 class="Section3" id="_14e63367-9906-2bc2-2ac9-cff85700f801">参考文献</h1>
 
 <p id="_649b9b8c-a011-9b90-9055-d4dd6643aacc">[1]　GB/T 20518—2018　信息安全技术　公钥基础设施　数字证书格式</p>

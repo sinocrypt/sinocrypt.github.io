@@ -1771,7 +1771,45 @@ pre.sourcecode .gr {
 
 <p id="_bda34d2e-f10f-7a16-6dc4-e804a34fed61">认证机构通过对信息集合的签名来生成用户证书，信息集合包括可辨别的用户名、公钥以及一个可 选的包含用户附加信息的唯一性标识符(unique identifier)。唯一性标识符内容的确切格式本章未做规 定，而留给认证机构(CA)去定义。唯一性标识符可以是诸如对象标识符、证书、日期或是说明有关可辨 别用户名的有效性的证书的其他形式。具体地说，如果一个用户证书的可辨别名为A，唯一性标识符为 UA，并且该证书是由名为CA，其唯一性标识符为UCA的认证机构生成的，则用户证书具有下列的 形式：</p>
 
-<div id="_34a24e8d-517c-44b4-4a4a-576bdf129bf7"><div class="formula">　</div></div>
+<div id="_34a24e8d-517c-44b4-4a4a-576bdf129bf7"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>C</mi>
+  <mi>A</mi>
+  <mi>〈</mi>
+  <mi>A</mi>
+  <mi>〉</mi>
+  <mo>=</mo>
+  <mi>C</mi>
+  <mi>A</mi>
+  <mrow>
+    <mo>{</mo>
+    <mi>V</mi>
+    <mi>，</mi>
+    <mi>S</mi>
+    <mi>N</mi>
+    <mi>，</mi>
+    <mi>A</mi>
+    <mi>I</mi>
+    <mi>，</mi>
+    <mi>C</mi>
+    <mi>A</mi>
+    <mi>，</mi>
+    <mi>U</mi>
+    <mi>C</mi>
+    <mi>A</mi>
+    <mi>，</mi>
+    <mi>A</mi>
+    <mi>，</mi>
+    <mi>U</mi>
+    <mi>A</mi>
+    <mi>，</mi>
+    <mi>A</mi>
+    <mi>p</mi>
+    <mi>，</mi>
+    <mi>T</mi>
+    <mi>A</mi>
+    <mo>}</mo>
+  </mrow>
+</math></span>　（1）</div></div>
 
 <p id="_4fdf364f-ccbc-0649-ec40-4065a9e5caf6">这里V为证书版本;SN为证书序列号;AI为用来签署证书的算法标识符；UCA为CA的可选的唯一性标识符；UA为用户A的可选的唯一性标识符；Ap为用户A的公钥；TA表示证书的有效期，由两个日期组成，两者之间的时间段即是证书的有效期。证书有效期是一个时间区间，在这个时间区间里，CA必须保证维护该证书的状态信息，也就是发布有关撤销的信息数据。由于假定TA在不小于24 h的 周期内变化，要求系统以格林威治时间（Coordinated Universal Time) 为基准时间。证书上的签名可被 任何知道CA公钥CAp的用户用来验证证书的有效性。</p>
 

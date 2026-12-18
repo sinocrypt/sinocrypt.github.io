@@ -1628,7 +1628,7 @@ pre.sourcecode .gr {
   
   7　检测环境
 </a></li>
-<li class="h1"><a href="#_a5d73ea7-ed3d-27f2-3494-650763078f06">      
+<li class="h1"><a href="#_29758433-bf8e-751b-d70d-37e4ac237e7a">      
   
   8　检测内容
 </a></li>
@@ -1640,7 +1640,7 @@ pre.sourcecode .gr {
   
   8.2　功能检测
 </a></li>
-<li class="h2"><a href="#_abf8a51c-14a2-925b-2ad5-a16d0063df6a">      
+<li class="h2"><a href="#_f06b953c-f130-dafb-a5dd-d71ffa026d05">      
   
   8.3　性能检测
 </a></li>
@@ -1741,7 +1741,7 @@ pre.sourcecode .gr {
 <div id="term-智能-IC-卡-smart-card"><h2 class="TermNum" id="_1ea47993-21da-401d-bfd9-363a5ff26e78"><a class="anchor" href="#term-智能-IC-卡-smart-card"></a><a class="header" href="#term-智能-IC-卡-smart-card">5.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>智能卡</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>IC smart card</dfn></b></p>
 <p id="_96c5129e-8911-1b41-5815-cb9050b6ee2d">实现密码运算和密钥管理的含 CPU（中央处理器）的集成电路卡。</p>
 
-</div><div id="_bde62e66-ae0c-ded2-0e40-0a716c5889d6"><h1 id="_c05ba96f-ed2f-7e97-149a-11fd85bdc712"><a class="anchor" href="#_bde62e66-ae0c-ded2-0e40-0a716c5889d6"></a><a class="header" href="#_bde62e66-ae0c-ded2-0e40-0a716c5889d6">6　缩略语</a></h1><p id="_6f7dead5-9bd6-ae50-532f-eaa598475a1f">下列缩略语适用于本文件。</p><p id="_5eeef13e-ab6d-c7bb-fc0b-ea9b3a2b7cce">API：应用程序编程接口（Application Programming Interface）</p><p id="_e0a002f0-1154-fbcb-e913-b4316fe35d68">CBC：密文分组链接工作模式（Cipher Block Chaining Operation Mode）</p><p id="_8d049892-778e-739d-1800-c849f808c4ce">CFB：密文反馈工作模式（Cipher Feedback Operation Mode）</p><p id="_3fe3302f-dfb7-b965-c3d0-b487cdb4df16">CPCI：紧凑型外设部件互连（Compact Peripheral Component Interconnect）</p><p id="_9a0c069a-3d14-d51c-0f0d-d40becfe5d3e">CTR：计数器工作模式（Counter Operation Mode）</p><p id="_39701429-7aca-4f62-64db-009f861b653e">ECB：电码本工作模式（Electronic Codebook Operation Mode）</p><p id="_8ba2f6d7-2958-6436-bc07-7eade5a45b94">HMAC：带密钥的杂凑算法（keyed-Hash Message Authentication Code）</p><p id="_06591880-110b-29b1-ca19-45bd51205673">Mini PCI-E：微型高性能外设部件互连（Mini Peripheral Component Interconnection Express）</p><p id="_ca0eb87e-b0e3-9d98-320f-f657e2af3f0c">OFB：输出反馈工作模式（Output Feedback Operation Mode）</p><p id="_fb824c22-113c-1ada-b2d2-06eab761309b">PCI：外设部件互连（Peripheral Component Interconnection）</p><p id="_608f39a1-2c0b-86fb-5ebb-c586a6c8ccc6">PCI-E：高性能外设部件互连（Peripheral Component Interconnection Express）</p><p id="_888c8fb9-a7d0-045f-b50e-4aaaa5e9bb56">SATA：串行 ATA（Serial Advanced Technology Attachment）</p><p id="_29a94ac6-22ce-725c-23cc-24ece00723d1">USB：通用串行总线（Universal Serial Bus）</p></div><div id="_a9b0d9d8-9484-245e-ee28-2a40e8bdf18f"><h1 id="_6774e942-3590-7b48-5111-d06e8d1a8b1b"><a class="anchor" href="#_a9b0d9d8-9484-245e-ee28-2a40e8bdf18f"></a><a class="header" href="#_a9b0d9d8-9484-245e-ee28-2a40e8bdf18f">7　检测环境</a></h1><p id="_4bb82137-9910-2efa-073e-81016c14a3a2">密码卡常规检测平台由检测控制台和运行测试程序的检测服务器组成，用于检测密码卡的功能、性能，通过服务器提供的 PCI、PCI-E、USB 等接口或转接卡连接密码卡，并在服务器上安装密码设备应用接口 API 库文件及对应的驱动程序（若密码卡无需驱动程序，则无需在服务器上进行安装）。检测控制台向服务器上运行的测试程序发送测试指令，测试程序根据测试指令调用密码卡的 API 接口对密码卡功能及性能进行测试。检测环境见图 1。</p><p id="_bf8b1f2c-7ecb-a7f5-a648-8e23d74729a9">[FIGURE] 图 1 密码卡常规检测环境拓扑图</p></div><div id="_a5d73ea7-ed3d-27f2-3494-650763078f06"><h1 id="_86437805-fed8-3fb7-d9ba-ff82694dee70"><a class="anchor" href="#_a5d73ea7-ed3d-27f2-3494-650763078f06"></a><a class="header" href="#_a5d73ea7-ed3d-27f2-3494-650763078f06">8　检测内容</a></h1><div id="_3d955358-363c-b8df-e2a6-1726c3bd02d8"><h2 id="_cd958c48-3fb8-71de-e4d1-c78ecafefa4d"><a class="anchor" href="#_3d955358-363c-b8df-e2a6-1726c3bd02d8"></a><a class="header" href="#_3d955358-363c-b8df-e2a6-1726c3bd02d8">8.1　概述</a></h2>
+</div><div id="_bde62e66-ae0c-ded2-0e40-0a716c5889d6"><h1 id="_c05ba96f-ed2f-7e97-149a-11fd85bdc712"><a class="anchor" href="#_bde62e66-ae0c-ded2-0e40-0a716c5889d6"></a><a class="header" href="#_bde62e66-ae0c-ded2-0e40-0a716c5889d6">6　缩略语</a></h1><p id="_6f7dead5-9bd6-ae50-532f-eaa598475a1f">下列缩略语适用于本文件。</p><p id="_5eeef13e-ab6d-c7bb-fc0b-ea9b3a2b7cce">API：应用程序编程接口（Application Programming Interface）</p><p id="_e0a002f0-1154-fbcb-e913-b4316fe35d68">CBC：密文分组链接工作模式（Cipher Block Chaining Operation Mode）</p><p id="_8d049892-778e-739d-1800-c849f808c4ce">CFB：密文反馈工作模式（Cipher Feedback Operation Mode）</p><p id="_3fe3302f-dfb7-b965-c3d0-b487cdb4df16">CPCI：紧凑型外设部件互连（Compact Peripheral Component Interconnect）</p><p id="_9a0c069a-3d14-d51c-0f0d-d40becfe5d3e">CTR：计数器工作模式（Counter Operation Mode）</p><p id="_39701429-7aca-4f62-64db-009f861b653e">ECB：电码本工作模式（Electronic Codebook Operation Mode）</p><p id="_8ba2f6d7-2958-6436-bc07-7eade5a45b94">HMAC：带密钥的杂凑算法（keyed-Hash Message Authentication Code）</p><p id="_06591880-110b-29b1-ca19-45bd51205673">Mini PCI-E：微型高性能外设部件互连（Mini Peripheral Component Interconnection Express）</p><p id="_ca0eb87e-b0e3-9d98-320f-f657e2af3f0c">OFB：输出反馈工作模式（Output Feedback Operation Mode）</p><p id="_fb824c22-113c-1ada-b2d2-06eab761309b">PCI：外设部件互连（Peripheral Component Interconnection）</p><p id="_608f39a1-2c0b-86fb-5ebb-c586a6c8ccc6">PCI-E：高性能外设部件互连（Peripheral Component Interconnection Express）</p><p id="_888c8fb9-a7d0-045f-b50e-4aaaa5e9bb56">SATA：串行 ATA（Serial Advanced Technology Attachment）</p><p id="_29a94ac6-22ce-725c-23cc-24ece00723d1">USB：通用串行总线（Universal Serial Bus）</p></div><div id="_a9b0d9d8-9484-245e-ee28-2a40e8bdf18f"><h1 id="_6774e942-3590-7b48-5111-d06e8d1a8b1b"><a class="anchor" href="#_a9b0d9d8-9484-245e-ee28-2a40e8bdf18f"></a><a class="header" href="#_a9b0d9d8-9484-245e-ee28-2a40e8bdf18f">7　检测环境</a></h1><p id="_4bb82137-9910-2efa-073e-81016c14a3a2">密码卡常规检测平台由检测控制台和运行测试程序的检测服务器组成，用于检测密码卡的功能、性能，通过服务器提供的 PCI、PCI-E、USB 等接口或转接卡连接密码卡，并在服务器上安装密码设备应用接口 API 库文件及对应的驱动程序（若密码卡无需驱动程序，则无需在服务器上进行安装）。检测控制台向服务器上运行的测试程序发送测试指令，测试程序根据测试指令调用密码卡的 API 接口对密码卡功能及性能进行测试。检测环境见图 1。</p><p id="_bf8b1f2c-7ecb-a7f5-a648-8e23d74729a9">[FIGURE] 图 1 密码卡常规检测环境拓扑图</p></div><div id="_29758433-bf8e-751b-d70d-37e4ac237e7a"><h1 id="_86437805-fed8-3fb7-d9ba-ff82694dee70"><a class="anchor" href="#_29758433-bf8e-751b-d70d-37e4ac237e7a"></a><a class="header" href="#_29758433-bf8e-751b-d70d-37e4ac237e7a">8　检测内容</a></h1><div id="_3d955358-363c-b8df-e2a6-1726c3bd02d8"><h2 id="_cd958c48-3fb8-71de-e4d1-c78ecafefa4d"><a class="anchor" href="#_3d955358-363c-b8df-e2a6-1726c3bd02d8"></a><a class="header" href="#_3d955358-363c-b8df-e2a6-1726c3bd02d8">8.1　概述</a></h2>
 
 <p id="_315ef049-52db-4a64-8dcd-9ae761f92dba">密码卡检测项目可包括：</p>
 
@@ -2039,23 +2039,176 @@ pre.sourcecode .gr {
 <p id="_60b89d4f-e585-267c-bb9c-4f1e8ba4204f">密码卡如支持远程配置管理功能，宜符合 GM/T 0050 设备管理技术要求，支持或通过管理代理向上层管理应用提供设备管理应用接口。</p>
 </div>
 </div>
-</div><div id="_abf8a51c-14a2-925b-2ad5-a16d0063df6a"><h2 id="_ae40169f-8ea5-2c07-0784-613e371b0f99"><a class="anchor" href="#_abf8a51c-14a2-925b-2ad5-a16d0063df6a"></a><a class="header" href="#_abf8a51c-14a2-925b-2ad5-a16d0063df6a">8.3　性能检测</a></h2>
+</div><div id="_f06b953c-f130-dafb-a5dd-d71ffa026d05"><h2 id="_ae40169f-8ea5-2c07-0784-613e371b0f99"><a class="anchor" href="#_f06b953c-f130-dafb-a5dd-d71ffa026d05"></a><a class="header" href="#_f06b953c-f130-dafb-a5dd-d71ffa026d05">8.3　性能检测</a></h2>
 
 <p id="_1e8102d9-2635-8d4b-e0f9-6522d99b0af0">密码卡的性能检测应包括：密码卡随机数产生性能、对称密钥产生性能、非对称密钥对产生性能、对称算法的加解密性能、非对称算法的加解密性能、非对称算法签名及验证性能、杂凑算法运算性能。</p>
 
-<p id="_6c5342d2-799d-6a59-e9e8-aa5386ff044b">a)　随机数产生性能检测：密码卡生成并输出长度为 L（字节）的符合随机特性的随机序列，多线程（线程数 X）并行，连续执行 N 次，测量其完成时间 T（秒）。性能指标公式为： S=8 * L * X * N/(1 024 * 1 024 * T)； 单位为 Mb/s。</p>
+<p id="_97ca9f0b-5347-a74f-c748-343a2fcab641">a)　随机数产生性能检测：密码卡生成并输出长度为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>L</mi>
+</math></span>（字节）的符合随机特性的随机序列，多线程（线程数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>）并行，连续执行 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 次，测量其完成时间 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>（秒）。性能指标公式为： <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>8</mn>
+  <mo>⋅</mo>
+  <mi>L</mi>
+  <mo>⋅</mo>
+  <mi>X</mi>
+  <mo>⋅</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mrow>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mi>T</mi>
+    </mrow>
+  </mfrac>
+</math></span>； 单位为 Mb/s。</p>
 
-<p id="_fa42577d-9221-2a12-42d6-b5b5bc56f3ca">b)　对称密钥产生性能检测：密码卡生成并输出密钥，多线程（线程数 X）并行，连续执行 N 次，测量其完成时间 T（秒）。性能指标公式为： S=X * N/T； 单位为（组/秒）。</p>
+<p id="_8bafacc3-5d4f-3455-ff90-e18770b6409e">b)　对称密钥产生性能检测：密码卡生成并输出密钥，多线程（线程数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>）并行，连续执行 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 次，测量其完成时间 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>（秒）。性能指标公式为： <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mi>X</mi>
+  <mo>⋅</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mi>T</mi>
+  </mfrac>
+</math></span>； 单位为（组/秒）。</p>
 
-<p id="_d758990d-f801-8e35-f58e-0e838e5df3eb">c)　非对称密钥对产生性能检测：密码卡生成并输出密钥对，多线程（线程数 X）并行，连续执行 N 次，测量其完成时间 T（秒）。性能指标公式为： S=X * N/T； 单位为（对/秒）。</p>
+<p id="_64685314-92c7-c90f-05e9-8a20277300e3">c)　非对称密钥对产生性能检测：密码卡生成并输出密钥对，多线程（线程数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>）并行，连续执行 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 次，测量其完成时间 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>（秒）。性能指标公式为： <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mi>X</mi>
+  <mo>⋅</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mi>T</mi>
+  </mfrac>
+</math></span>； 单位为（对/秒）。</p>
 
-<p id="_0ae56de7-c4f5-c741-64d6-d8334bd805a1">d)　对称算法加解密性能检测：将一个长度为 L（字节）的数据报文，发送给密码卡进行加/解密操作，多线程（线程数 X）并行，连续执行 N 次，测量其完成时间 T（秒）。需分别测对称算法所支持的各种工作模式的性能，性能指标公式为： S=8 * L * X * N/(1 024 * 1 024 * T)； 单位为 Mbps。</p>
+<p id="_2154160f-9ea7-f232-b915-1f0521eb41b5">d)　对称算法加解密性能检测：将一个长度为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>L</mi>
+</math></span>（字节）的数据报文，发送给密码卡进行加/解密操作，多线程（线程数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>）并行，连续执行 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 次，测量其完成时间 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>（秒）。需分别测对称算法所支持的各种工作模式的性能，性能指标公式为： <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>8</mn>
+  <mo>⋅</mo>
+  <mi>L</mi>
+  <mo>⋅</mo>
+  <mi>X</mi>
+  <mo>⋅</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mrow>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mi>T</mi>
+    </mrow>
+  </mfrac>
+</math></span>； 单位为 Mbps。</p>
 
-<p id="_e4ca4462-3af3-907a-6d1f-cbf418600bb6">e)　非对称算法加密/解密性能检测：将一个长度为 L 字节的数据报文，发送给密码卡进行加密/解密操作，多线程（线程数 X）并行，连续执行 N 次，测量其完成时间 T（秒）。性能指标公式为： S=8 * L * X * N/(1 024 * 1 024 * T)； 单位为 Mbps。</p>
+<p id="_3ed6cb2f-9f36-3859-81a5-8b3e3af75313">e)　非对称算法加密/解密性能检测：将一个长度为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>L</mi>
+</math></span> 字节的数据报文，发送给密码卡进行加密/解密操作，多线程（线程数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>）并行，连续执行 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 次，测量其完成时间 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>（秒）。性能指标公式为： <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>8</mn>
+  <mo>⋅</mo>
+  <mi>L</mi>
+  <mo>⋅</mo>
+  <mi>X</mi>
+  <mo>⋅</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mrow>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mi>T</mi>
+    </mrow>
+  </mfrac>
+</math></span>； 单位为 Mbps。</p>
 
-<p id="_defa8b68-d26a-c805-db34-eff5f47d8d96">f)　非对称算法签名/验证性能检测：将一个定长的数据报文，发送给密码卡进行签名/验证操作，多线程（线程数 X）并行，连续执行 N 次，测量其完成时间 T（秒）。性能指标公式为： S=X * N/T； 单位为（次/秒）。</p>
+<p id="_a47d2c30-8e2f-3239-37ba-2d6adfc1a23c">f)　非对称算法签名/验证性能检测：将一个定长的数据报文，发送给密码卡进行签名/验证操作，多线程（线程数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>）并行，连续执行 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 次，测量其完成时间 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>（秒）。性能指标公式为： <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mi>X</mi>
+  <mo>⋅</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mi>T</mi>
+  </mfrac>
+</math></span>； 单位为（次/秒）。</p>
 
-<p id="_1f21181f-c735-965a-b330-73354f6731d7">g)　杂凑算法运算性能检测：将一个长度为 L（字节）的数据报文，发送给密码卡进行摘要运算，多线程（线程数 X）并行，连续执行 N 次，测量其完成时间 T（秒）。性能指标公式为： S=8 * L * X * N/(1 024 * 1 024 * T)； 单位为 Mb/s。</p>
+<p id="_8257fa3f-fcb9-5fae-ddc0-50abec1a2ce3">g)　杂凑算法运算性能检测：将一个长度为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>L</mi>
+</math></span>（字节）的数据报文，发送给密码卡进行摘要运算，多线程（线程数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>）并行，连续执行 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 次，测量其完成时间 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>T</mi>
+</math></span>（秒）。性能指标公式为： <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>8</mn>
+  <mo>⋅</mo>
+  <mi>L</mi>
+  <mo>⋅</mo>
+  <mi>X</mi>
+  <mo>⋅</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mrow>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mn>1 024</mn>
+      <mo>⋅</mo>
+      <mi>T</mi>
+    </mrow>
+  </mfrac>
+</math></span>； 单位为 Mb/s。</p>
 </div><div id="_52d788a6-007f-b646-9207-cbb081a505d4"><h2 id="_c9a12095-36c1-a3c2-89a1-83181d2b0e28"><a class="anchor" href="#_52d788a6-007f-b646-9207-cbb081a505d4"></a><a class="header" href="#_52d788a6-007f-b646-9207-cbb081a505d4">8.4　安全性检测</a></h2>
 
 <p id="_cbaf8df9-ed30-02af-b36f-984cf9bca3fb">密码卡安全性检测应符合 GM/T 0039。</p>

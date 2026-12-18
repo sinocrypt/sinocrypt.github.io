@@ -1672,7 +1672,7 @@ pre.sourcecode .gr {
   
   10.2　基本数据类型
 </a></li>
-<li class="h1"><a href="#_05f704f3-38a1-8c1b-f20b-00075387a10d">      
+<li class="h1"><a href="#_48305510-de91-00f2-bfbe-487076625f90">      
   
   11　传输层协议
 </a></li>
@@ -1688,11 +1688,11 @@ pre.sourcecode .gr {
   
   11.3　协议版本
 </a></li>
-<li class="h2"><a href="#_c3e151de-4099-65f7-b145-55a0a7d72cf0">      
+<li class="h2"><a href="#_215e0289-592b-7106-3046-52c962ef5ac7">      
   
   11.4　数据包
 </a></li>
-<li class="h2"><a href="#_34f52626-c317-b83e-0786-40d0646045ac">      
+<li class="h2"><a href="#_0608bdfd-42d8-d09e-19e6-955aadec39b9">      
   
   11.5　密钥协商
 </a></li>
@@ -1832,7 +1832,7 @@ pre.sourcecode .gr {
 <p id="_4f6484cf-d6e8-8897-39f1-dfd958fb6ffd">本文件中的 uint 32 和 uint 64 均为高位字节在前（Big-Endian）方式存储和交换。基本数据类型定义见表 1。</p>
 
 <table id="_98e4079e-14a5-c38b-2c15-344f3af428c0" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 1　基本数据类型</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">类型名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">描述</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">定义</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">int8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">有符号 8 位整数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 个字节</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">uint8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无符号 8 位整数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 个字节</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">uint32</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无符号 32 位整数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4 个字节</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">uint64</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">无符号 64 位整数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8 个字节</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">bool</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">布尔类型，取值为 TRUE 或 FALSE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 为 TRUE，0 为 FALSE</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">byte</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">字节类型，无符号 8 位整数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 个字节</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">string</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">任意长度的二进制字符串。前 4 个字节为 uint32，表示字符串的长度，当为 0 时表示空字符串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">字节串</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">mpint</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">表示二进制补码格式的多精度整数，存储为一个字符串</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">字节串</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">name-list</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">一个包含以逗号分隔的名称列表的字符串。字符编码为 ASCII</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">字节串</td></tr></tbody></table>
-</div></div><div id="_05f704f3-38a1-8c1b-f20b-00075387a10d"><h1 id="_1ca2ca8c-71d6-c9da-b28c-af2e2de1cb4c"><a class="anchor" href="#_05f704f3-38a1-8c1b-f20b-00075387a10d"></a><a class="header" href="#_05f704f3-38a1-8c1b-f20b-00075387a10d">11　传输层协议</a></h1><div id="_dbcd3565-9166-ad65-3130-38cc3e5ad10a"><h2 id="_471d1af9-1010-98f3-d051-6cc9efa86cc5"><a class="anchor" href="#_dbcd3565-9166-ad65-3130-38cc3e5ad10a"></a><a class="header" href="#_dbcd3565-9166-ad65-3130-38cc3e5ad10a">11.1　协议概述</a></h2>
+</div></div><div id="_48305510-de91-00f2-bfbe-487076625f90"><h1 id="_1ca2ca8c-71d6-c9da-b28c-af2e2de1cb4c"><a class="anchor" href="#_48305510-de91-00f2-bfbe-487076625f90"></a><a class="header" href="#_48305510-de91-00f2-bfbe-487076625f90">11　传输层协议</a></h1><div id="_dbcd3565-9166-ad65-3130-38cc3e5ad10a"><h2 id="_471d1af9-1010-98f3-d051-6cc9efa86cc5"><a class="anchor" href="#_dbcd3565-9166-ad65-3130-38cc3e5ad10a"></a><a class="header" href="#_dbcd3565-9166-ad65-3130-38cc3e5ad10a">11.1　协议概述</a></h2>
 
 <p id="_ce5a40e3-5c5b-9b40-a92f-6f3b4214aa0f">传输层协议运行在 TCP/IP 协议之上，或者其他可靠的数据流之上。协议可被用作多个安全网络服务的基础。传输层协议提供加密、服务端鉴别和完整性保护，也可提供压缩。传输层的密钥交换方法、密码算法、消息鉴别算法和密码杂凑算法都通过协商完成。</p>
 
@@ -1868,7 +1868,7 @@ pre.sourcecode .gr {
 <p id="_87e76475-a875-767c-ea31-a0364be21874">服务端可在发送版本标识字符串之前发送其他数据行，用于在断开前显示错误信息。每个数据行字符串的字符集为 UTF-8，应使用 CR LF 结束。客户端应能够处理这些数据行，可忽略或者显示给用户。</p>
 
 <p id="_08c4b159-2a67-fa60-61cf-b4bcecd89ed6">密钥交换在发送版本标识字符串后立即开始。</p>
-</div><div id="_c3e151de-4099-65f7-b145-55a0a7d72cf0"><h2 id="_47da8cb5-184b-7faf-1c8f-e1267636122b"><a class="anchor" href="#_c3e151de-4099-65f7-b145-55a0a7d72cf0"></a><a class="header" href="#_c3e151de-4099-65f7-b145-55a0a7d72cf0">11.4　数据包</a></h2>
+</div><div id="_215e0289-592b-7106-3046-52c962ef5ac7"><h2 id="_47da8cb5-184b-7faf-1c8f-e1267636122b"><a class="anchor" href="#_215e0289-592b-7106-3046-52c962ef5ac7"></a><a class="header" href="#_215e0289-592b-7106-3046-52c962ef5ac7">11.4　数据包</a></h2>
 
 <div id="_77a34f00-2293-d647-3729-73399394db3b"><h3><a class="anchor" href="#_77a34f00-2293-d647-3729-73399394db3b"></a><a class="header" href="#_77a34f00-2293-d647-3729-73399394db3b">11.4.1　数据包格式</a></h3>
 
@@ -1891,9 +1891,14 @@ pre.sourcecode .gr {
 <p id="_7dd4f244-9686-e10b-0641-9fc342e33c8f">当双方协商的 mac 算法为“none”时，mac 字段忽略。</p>
 </div>
 
-<div id="_8fef464d-a0ec-bc58-be54-654170e0d155"><h3><a class="anchor" href="#_8fef464d-a0ec-bc58-be54-654170e0d155"></a><a class="header" href="#_8fef464d-a0ec-bc58-be54-654170e0d155">11.4.2　最大数据包长度</a></h3>
+<div id="_5dbc0a52-db73-0dad-e77e-7d57eca2bd3f"><h3><a class="anchor" href="#_5dbc0a52-db73-0dad-e77e-7d57eca2bd3f"></a><a class="header" href="#_5dbc0a52-db73-0dad-e77e-7d57eca2bd3f">11.4.2　最大数据包长度</a></h3>
 
-<p id="_ad6b89df-7e41-b545-de31-65cdda178e0c">客户端和服务端应能够处理含有 2¹⁶ 字节或以下的非压缩有效载荷的数据包。</p>
+<p id="_eaae5676-ea47-e303-bff4-7be800c35d89">客户端和服务端应能够处理含有 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>16</mn>
+  </msup>
+</math></span> 字节或以下的非压缩有效载荷的数据包。</p>
 </div>
 
 <div id="_22bbe8c3-3217-7bf9-d0c5-22a8317bf859"><h3><a class="anchor" href="#_22bbe8c3-3217-7bf9-d0c5-22a8317bf859"></a><a class="header" href="#_22bbe8c3-3217-7bf9-d0c5-22a8317bf859">11.4.3　数据压缩</a></h3>
@@ -1943,7 +1948,7 @@ pre.sourcecode .gr {
 
 <p id="_a7d761be-9731-a1bd-9f6e-de7c42b43c39">公钥的数据格式应符合 GB/T 35276 的规定，传输时使用 DER 编码。数字证书的数据格式应符合 GM/T 0015 的规定，传输时使用 DER 编码。数字证书未指明为签名证书或者加密证书时，均为签名证书和加密证书二者按顺序拼接。</p>
 </div>
-</div><div id="_34f52626-c317-b83e-0786-40d0646045ac"><h2 id="_2a2b88fe-9326-0e18-bea9-7049d7a14e92"><a class="anchor" href="#_34f52626-c317-b83e-0786-40d0646045ac"></a><a class="header" href="#_34f52626-c317-b83e-0786-40d0646045ac">11.5　密钥协商</a></h2>
+</div><div id="_0608bdfd-42d8-d09e-19e6-955aadec39b9"><h2 id="_2a2b88fe-9326-0e18-bea9-7049d7a14e92"><a class="anchor" href="#_0608bdfd-42d8-d09e-19e6-955aadec39b9"></a><a class="header" href="#_0608bdfd-42d8-d09e-19e6-955aadec39b9">11.5　密钥协商</a></h2>
 
 <div id="_87ffdfc2-da8e-bb3b-0808-b8f4252bc444"><h3><a class="anchor" href="#_87ffdfc2-da8e-bb3b-0808-b8f4252bc444"></a><a class="header" href="#_87ffdfc2-da8e-bb3b-0808-b8f4252bc444">11.5.1　密钥协商过程</a></h3>
 
@@ -1983,7 +1988,7 @@ pre.sourcecode .gr {
 <p id="_1d5d01cd-cea6-f2cf-4478-8d23e1a3bc58">在 SSH_MSG_KEXINIT 消息交换后，密钥协商算法开始执行。根据协商算法的规定，可能需要几个数据包交换。</p>
 </div>
 
-<div id="_4d22c4ed-0b8b-939c-417e-36faa2286eaf"><h3><a class="anchor" href="#_4d22c4ed-0b8b-939c-417e-36faa2286eaf"></a><a class="header" href="#_4d22c4ed-0b8b-939c-417e-36faa2286eaf">11.5.3　密钥协商计算</a></h3>
+<div id="_f59fda73-0f66-01bc-f850-7852a92e4b4a"><h3><a class="anchor" href="#_f59fda73-0f66-01bc-f850-7852a92e4b4a"></a><a class="header" href="#_f59fda73-0f66-01bc-f850-7852a92e4b4a">11.5.3　密钥协商计算</a></h3>
 
 <p id="_77ce7f72-10d4-09ec-6235-5a2dd62e1429">客户端-服务端密钥协商算法达成一致后，开始进行密钥协商计算。</p>
 
@@ -2003,42 +2008,296 @@ pre.sourcecode .gr {
 
 <p id="_a750f0ef-9a35-f355-0fca-74b535532f74">协商会话密钥的密钥交换算法应符合 GB/T 35276 的要求。</p>
 
-<p id="_398dc19b-f13b-3e54-77cc-a452a1724cfe">客户端在接收到服务端发送的 SSH_MSG_KEX_REPLY 并验证签名之后，产生 32 字节随机数作为密钥 K。对 K 使用服务端加密证书公钥对其进行加密得到 enc(K)。客户端发送消息：</p>
+<p id="_d3cd93aa-4ae1-dff1-7ba4-f701fbe5f5ad">客户端在接收到服务端发送的 SSH_MSG_KEX_REPLY 并验证签名之后，产生 32 字节随机数作为密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span>。对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 使用服务端加密证书公钥对其进行加密得到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>enc</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>。客户端发送消息：</p>
 
 <figure id="_d47954dc-0bf5-b1f9-590f-8c6f447862d7" class="sourcecode" spellcheck="false" translation="no"><pre>SSH_MSG_KEX||enc(K)</pre><figcaption class="SourceTitle">图6</figcaption></figure>
 
 
-<p id="_e86b74ca-5b3e-d616-2cdd-4e128493fd01">双方各自计算会话杂凑值 H：</p>
+<p id="_ff9cb0db-9a15-7d0e-5a8c-494536e5ca9e">双方各自计算会话杂凑值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+</math></span>：</p>
 
-<div id="_45329371-fa4e-0ef2-feab-46878776b59d"><div class="formula">　</div></div>
+<div id="_45329371-fa4e-0ef2-feab-46878776b59d"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>H</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>r</mi>
+    <mi>a</mi>
+    <mi>n</mi>
+    <mi>d</mi>
+    <mi>o</mi>
+    <mi>m</mi>
+    <mo>−</mo>
+    <mi>c</mi>
+    <mi>l</mi>
+    <mi>i</mi>
+    <mi>e</mi>
+    <mi>n</mi>
+    <mi>t</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>r</mi>
+    <mi>a</mi>
+    <mi>n</mi>
+    <mi>d</mi>
+    <mi>o</mi>
+    <mi>m</mi>
+    <mo>−</mo>
+    <mi>s</mi>
+    <mi>e</mi>
+    <mi>r</mi>
+    <mi>v</mi>
+    <mi>e</mi>
+    <mi>r</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>c</mi>
+    <mi>e</mi>
+    <mi>r</mi>
+    <mi>t</mi>
+    <mo>if</mo>
+    <mi>i</mi>
+    <mi>c</mi>
+    <mi>a</mi>
+    <mi>t</mi>
+    <mi>e</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>K</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（1）</div></div>
 
-<p id="_27812f16-d6dd-9310-291e-05a1937914cd">密钥协商产生两个结果：一个会话密钥 K 和一个会话杂凑值 H，分别用于加密和鉴别。第一次密钥协商的会话杂凑 H 也被用于会话标识 session_id，用于标识一个会话连接。会话标识一旦建立，除非断开连接，不应改变。</p>
+<p id="_5465dc16-aa78-adf8-f204-167e89fcb850">密钥协商产生两个结果：一个会话密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 和一个会话杂凑值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+</math></span>，分别用于加密和鉴别。第一次密钥协商的会话杂凑 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+</math></span> 也被用于会话标识 session_id，用于标识一个会话连接。会话标识一旦建立，除非断开连接，不应改变。</p>
 
 <p id="_58efe2eb-fa7c-8149-936f-9eb14a519556">客户端到服务端的初始 IV 为：</p>
 
-<div id="_420a0ecb-6b30-e6fa-ef8f-9409ee480c1e"><div class="formula">　</div></div>
+<div id="_420a0ecb-6b30-e6fa-ef8f-9409ee480c1e"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>I</mi>
+  <mi>V</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>H</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>A</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>s</mi>
+    <mi>e</mi>
+    <mi>s</mi>
+    <mi>s</mi>
+    <mi>i</mi>
+    <mi>o</mi>
+    <msub>
+      <mi>n</mi>
+      <mi>i</mi>
+    </msub>
+    <mi>d</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（2）</div></div>
 
-<p id="_78e572f7-b54b-1bf9-cf9e-51c695e40f0b">其中 K 为 mpint 格式，“A”为 byte 格式，session_id 为原始数据。</p>
+<p id="_7edfb498-6c51-bdc1-feb2-c1b55daaa6ca">其中 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 为 mpint 格式，“A”为 byte 格式，session_id 为原始数据。</p>
 
 <p id="_d995f4de-dfa8-462c-4f01-48d69a8410cb">服务端到客户端的初始 IV 为：</p>
 
-<div id="_acdd9f93-6b19-9324-9f15-c5ab1837fd9d"><div class="formula">　</div></div>
+<div id="_acdd9f93-6b19-9324-9f15-c5ab1837fd9d"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>I</mi>
+  <mi>V</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>H</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>B</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>s</mi>
+    <mi>e</mi>
+    <mi>s</mi>
+    <mi>s</mi>
+    <mi>i</mi>
+    <mi>o</mi>
+    <msub>
+      <mi>n</mi>
+      <mi>i</mi>
+    </msub>
+    <mi>d</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（3）</div></div>
 
 <p id="_c8476b4c-1ca3-8064-c193-60a0c59dde12">客户端到服务端的加密密钥为：</p>
 
-<div id="_b5ef19ac-350c-8f64-a412-f7e291759211"><div class="formula">　</div></div>
+<div id="_b5ef19ac-350c-8f64-a412-f7e291759211"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>K</mi>
+  <mi>c</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>H</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>C</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>s</mi>
+    <mi>e</mi>
+    <mi>s</mi>
+    <mi>s</mi>
+    <mi>i</mi>
+    <mi>o</mi>
+    <msub>
+      <mi>n</mi>
+      <mi>i</mi>
+    </msub>
+    <mi>d</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（4）</div></div>
 
 <p id="_5a8785a4-ada9-e717-0468-e05be3547eb1">服务端到客户端的加密密钥为：</p>
 
-<div id="_b7e72cc5-838b-d90b-bd98-0797e8af8aff"><div class="formula">　</div></div>
+<div id="_b7e72cc5-838b-d90b-bd98-0797e8af8aff"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>K</mi>
+  <mi>s</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>H</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>D</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>s</mi>
+    <mi>e</mi>
+    <mi>s</mi>
+    <mi>s</mi>
+    <mi>i</mi>
+    <mi>o</mi>
+    <msub>
+      <mi>n</mi>
+      <mi>i</mi>
+    </msub>
+    <mi>d</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（5）</div></div>
 
 <p id="_e13139ec-5024-0503-bb99-aa498aa17d07">客户端到服务端的完整性密钥为：</p>
 
-<div id="_2c89dbfb-2104-0d68-1a11-0d91b47296e5"><div class="formula">　</div></div>
+<div id="_2c89dbfb-2104-0d68-1a11-0d91b47296e5"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>K</mi>
+  <mi>m</mi>
+  <mi>a</mi>
+  <mi>c</mi>
+  <mo>−</mo>
+  <mi>c</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>H</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>E</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>s</mi>
+    <mi>e</mi>
+    <mi>s</mi>
+    <mi>s</mi>
+    <mi>i</mi>
+    <mi>o</mi>
+    <msub>
+      <mi>n</mi>
+      <mi>i</mi>
+    </msub>
+    <mi>d</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（6）</div></div>
 
 <p id="_57bb776a-3b28-7ed8-a17b-e179da8380f0">服务端到客户端的完整性密钥为：</p>
 
-<div id="_e4e5bfc7-b7a8-f34f-0183-d7949fea535b"><div class="formula">　</div></div>
+<div id="_e4e5bfc7-b7a8-f34f-0183-d7949fea535b"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>K</mi>
+  <mi>m</mi>
+  <mi>a</mi>
+  <mi>c</mi>
+  <mo>−</mo>
+  <mi>s</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>H</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>F</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>s</mi>
+    <mi>e</mi>
+    <mi>s</mi>
+    <mi>s</mi>
+    <mi>i</mi>
+    <mi>o</mi>
+    <msub>
+      <mi>n</mi>
+      <mi>i</mi>
+    </msub>
+    <mi>d</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（7）</div></div>
 </div>
 
 <div id="_d33e3e75-41eb-ce04-8af0-b1a1d4c3b037"><h3><a class="anchor" href="#_d33e3e75-41eb-ce04-8af0-b1a1d4c3b037"></a><a class="header" href="#_d33e3e75-41eb-ce04-8af0-b1a1d4c3b037">11.5.4　密钥交付</a></h3>
@@ -2193,7 +2452,49 @@ pre.sourcecode .gr {
 
 <p id="_109bc86a-bedc-899b-421b-51a231d510e8">response 的计算方法为：</p>
 
-<div id="_60b60a88-4e47-8a6c-400f-f49590af9148"><div class="formula">　</div></div>
+<div id="_60b60a88-4e47-8a6c-400f-f49590af9148"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>r</mi>
+  <mi>e</mi>
+  <mi>s</mi>
+  <mi>p</mi>
+  <mi>o</mi>
+  <mi>n</mi>
+  <mi>s</mi>
+  <mi>e</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>c</mi>
+    <mi>h</mi>
+    <mi>a</mi>
+    <mi>≪</mi>
+    <mi>e</mi>
+    <mi>n</mi>
+    <mi>≥</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>SM3</mtext>
+    <mrow>
+      <mo>(</mo>
+      <mi>p</mi>
+      <mi>a</mi>
+      <mi>s</mi>
+      <mi>s</mi>
+      <mi>w</mi>
+      <mi>o</mi>
+      <mi>r</mi>
+      <mi>d</mi>
+      <mo>|</mo>
+      <mo>|</mo>
+      <mi>s</mi>
+      <mi>a</mi>
+      <mo>&#x3c;</mo>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>　（8）</div></div>
 </div><div id="_25980899-dc85-ef9b-b00c-0d91db99451e"><h2 id="_ba50d634-2302-718e-6132-38db0ca769d8"><a class="anchor" href="#_25980899-dc85-ef9b-b00c-0d91db99451e"></a><a class="header" href="#_25980899-dc85-ef9b-b00c-0d91db99451e">12.5　基于非对称密钥的鉴别方法</a></h2>
 
 <p id="_47077b29-1ebd-3161-6c62-c8b65e53ee03">此方法为可选方法。</p>

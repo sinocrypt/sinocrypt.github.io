@@ -1558,7 +1558,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 .mn-labeled-list > li > .li-label + p { display: inline; }
 </style>
 </head>
-<body lang="zh" xml:lang="zh" class="sc-view-both">
+<body lang="zh" xml:lang="zh" class="sc-view-zh">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
   <div class="sn-inner">
     <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
@@ -1779,21 +1779,18 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
   
   10.4　VPN 设备的监察设备告警消息
 </a></li>
-<li class="h1"><a href="#_8009979f-885b-dbb8-49cd-09361f12d22b">      
+<li class="h1"><a href="#_710c2c9d-ae2e-683f-21a7-487bdf56eeea">      附录A　消息的 XML 定义举例</a></li>
+<li class="h2"><a href="#_f53d9cbe-b016-fea3-a5c0-535086a4a5ae">      
   
-  11　附录 A（资料性附录）消息的 XML 定义举例
+  A.1　VPN 设备的监察设备配置消息的 XML 定义
 </a></li>
-<li class="h2"><a href="#_7cc6ab74-cd67-29a1-9bbe-539a615936b4">      
+<li class="h2"><a href="#_eeb3301a-00c5-e6b2-e931-9b10b9cc9e66">      
   
-  11.1　A.1 VPN 设备的监察设备配置消息的 XML 定义
+  A.2　VPN 设备的监察设备过滤规则消息的 XML 定义
 </a></li>
-<li class="h2"><a href="#_a8a530a4-208a-9e8f-86ac-c42fa66eb947">      
+<li class="h2"><a href="#_8cff6608-5929-35a5-6a1a-edc21f39914b">      
   
-  11.2　A.2 VPN 设备的监察设备过滤规则消息的 XML 定义
-</a></li>
-<li class="h2"><a href="#_a0722795-1296-5532-db00-0b146c263a8c">      
-  
-  11.3　A.3 VPN 设备的监察设备告警消息的 XML 定义
+  A.3　VPN 设备的监察设备告警消息的 XML 定义
 </a></li>
 <li class="h1"><a href="#_14e63367-9906-2bc2-2ac9-cff85700f801">      参考文献</a></li>
 </ul>
@@ -1801,7 +1798,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 </nav>
 </div>
-<br><main class="main-section"><div class="sc-bar" id="sc-bar" data-mode="pair">
+<br><main class="main-section"><div class="sc-bar" id="sc-bar" data-mode="toggle">
   <div class="sc-bar-row">
     <span class="sc-brand">
       <svg viewbox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="8.5" height="16" rx="1.5"></rect><rect x="13.5" y="4" width="8.5" height="16" rx="1.5" opacity=".55"></rect></svg>
@@ -1809,7 +1806,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
       <span class="sc-brand-en">Bilingual edition</span>
     </span>
     <div class="sc-seg" role="group" aria-label="Language view 语言视图">
-      <button type="button" data-view="both" aria-pressed="true" title="Side by side · 对照 (1)">对照</button>
+      
       <button type="button" data-view="zh" aria-pressed="false" title="中文 (2)">中文</button>
       <button type="button" data-view="en" aria-pressed="false" title="English (3)">EN</button>
     </div>
@@ -1818,28 +1815,10 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <span>中文 · Chinese</span><span>English</span>
 </div>
 </div>
-<div class="sc-pair" id="myBtn">
-<div class="sc-lang sc-lang-zh" lang="zh"><button onclick="topFunction()" title="Go to top">Top</button></div>
-<div class="sc-lang sc-lang-en" lang="en"><button onclick="topFunction()" id="en-myBtn" title="Go to top">Top</button></div>
-</div>
-<div class="sc-pair">
-<div class="sc-lang sc-lang-zh" lang="zh"><div class="authority">
+<button onclick="topFunction()" id="myBtn" title="Go to top" data-sc-lang="zh">Top</button><div class="authority" data-sc-lang="zh">
 
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div class="authority">
-
-</div></div>
 </div>
-<div class="sc-pair">
-<div class="sc-lang sc-lang-zh" lang="zh"><br></div>
-<div class="sc-lang sc-lang-en" lang="en"><br></div>
-</div>
-<div class="sc-pair">
-<div class="sc-lang sc-lang-zh" lang="zh"><br></div>
-<div class="sc-lang sc-lang-en" lang="en"><br></div>
-</div>
-<div class="sc-pair sc-pair-solo sc-solo-zh" data-sc-solo="zh">
-<div class="sc-lang sc-lang-zh" lang="zh"><div id="_409c1815-9176-379a-b776-6e2689e7410a">
+<br data-sc-lang="zh"><br data-sc-lang="zh"><div id="_409c1815-9176-379a-b776-6e2689e7410a" data-sc-lang="zh">
 <h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626">
 <a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a>
 </h1>
@@ -1849,41 +1828,15 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
 </td>
 </tr></table>
-</div></div>
-<div class="sc-solo-tag">中文 only</div>
 </div>
-<div class="sc-pair sc-pair-solo sc-solo-en" data-sc-solo="en">
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_847e9b36-27d2-7700-0ca4-c47b00c0569d">
-<h1 class="ForewordTitle" id="en-_2adb7617-6ce6-f697-be3c-11238e74dbf7">
-<a class="anchor" href="en-#_847e9b36-27d2-7700-0ca4-c47b00c0569d"></a><a class="header" href="en-#_847e9b36-27d2-7700-0ca4-c47b00c0569d">Foreword</a>
-</h1>
-<table id="en-_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr>
-<td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">NOTE: </td>
-<td style="vertical-align:top;" class="Note">
-<p id="en-_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-</td>
-</tr></table>
-</div></div>
-<div class="sc-solo-tag">EN only</div>
-</div>
-<div class="sc-pair" id="_2aaddc3b-d746-54cb-4919-6a78293d7a67">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div id="_2aaddc3b-d746-54cb-4919-6a78293d7a67" data-sc-lang="zh">
 <h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a">
 <a class="anchor" href="#_2aaddc3b-d746-54cb-4919-6a78293d7a67"></a><a class="header" href="#_2aaddc3b-d746-54cb-4919-6a78293d7a67">1　范　围</a>
 </h1>
 <p id="_9542196a-6bb7-c1dc-1909-107a037ce2f6">本标准规定了重要信息系统与网络中的 VPN 设备的监察管理，以发现和定位网络中的非法 VPN 设备，并检测合法设备在使用过程中的违规操作。</p>
 <p id="_68275541-4fc7-0045-b59c-779f10f9fada">本标准适用于 VPN 设备监察管理系统及监察设备的研发与应用，也可用于指导检测该类监察设备。</p>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_f45bd8d1-ce0c-0ce4-97b6-9926ddd942df">
-<h1 id="en-_db82c8a5-bd5c-f7f6-0288-6ac1059c51c5">
-<a class="anchor" href="en-#_f45bd8d1-ce0c-0ce4-97b6-9926ddd942df"></a><a class="header" href="en-#_f45bd8d1-ce0c-0ce4-97b6-9926ddd942df">1　Scope</a>
-</h1>
-<p id="en-_d67d4819-ad22-f61b-e8a7-bdee5ebfec28">This standard specifies the monitoring management of VPN equipment in important information systems and networks, so as to discover and locate illegal VPN equipment in networks and to detect violations by legitimate equipment during use.</p>
-<p id="en-_eeb842d6-63de-ec39-4a87-46037cc904fe">This standard applies to the development and application of VPN equipment monitoring management systems and compliance monitoring devices, and may also be used to guide the testing of such compliance monitoring devices.</p>
-</div></div>
 </div>
-<div class="sc-pair">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div data-sc-lang="zh">
 <h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
 <p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
 <p id="_3657160b-116d-3a1f-b58d-1d6897793cfb">下列文件对于本文件的应用是必不可少的。凡是注日期的引用文件，仅注日期的版本适用于本文件。凡是不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
@@ -1895,37 +1848,14 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="_cd0eef41-ed73-a9a2-92fa-a0ae370d39df">GM/T 0050—2016　密码设备管理　设备管理技术规范</p>
 
 <p id="_88a61a54-9a7b-8fbb-3349-c0f377250d6f">GM/T 0053—2016　密码设备管理　远程监控与合规性检验接口数据规范</p>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div>
-<h1 id="en-_20822494-ecc9-9169-859d-22944779a3e2">2　Normative references</h1>
-<p id="en-_a6fdff30-00b4-3e56-d92a-a8d15322a761">There are no normative references in this document.</p>
-<p id="en-_f7ee6f6c-a06c-9bb6-d95b-8e2a52928815">The following documents are indispensable for the application of this document. For dated references, only the dated edition applies to this document. For undated references, the latest edition (including all amendments) applies to this document.</p>
-
-<p id="en-_b41e41ce-7139-b368-00da-4d735abafc68">GM/T 0022—2014　IPSec VPN technical specification</p>
-
-<p id="en-_b02ea654-88d0-52ea-dba9-75d9276af351">GM/T 0024—2014　SSL VPN technical specification</p>
-
-<p id="en-_88b973db-3fb7-7720-582f-eda6d6fd153b">GM/T 0050—2016　Cryptographic equipment management — Technical specification for equipment management</p>
-
-<p id="en-_7d9de2d1-e8f4-12a3-17fb-34cb7ab2036f">GM/T 0053—2016　Cryptographic equipment management — Interface data specification for remote monitoring and compliance testing</p>
-</div></div>
 </div>
-<div class="sc-pair" id="_71788d55-f84b-8b20-9b01-4427c2df5194">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div id="_71788d55-f84b-8b20-9b01-4427c2df5194" data-sc-lang="zh">
 <h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02">
 <a class="anchor" href="#_71788d55-f84b-8b20-9b01-4427c2df5194"></a><a class="header" href="#_71788d55-f84b-8b20-9b01-4427c2df5194">3　目　次</a>
 </h1>
 <p id="_e08bc535-17f4-d20d-480e-e3854b5e2cf3">前言引言 1 范围 2 规范性引用文件 3 术语和定义 4 缩略语 5 VPN 设备的监察管理体系 5.1 体系结构 5.2 功能要求 5.3 管理应用层 5.4 管理平台层 5.5 VPN 设备的监察设备层 5.6 安全通信 5.7 VPN 设备的监察管理流程 6 VPN 设备的监察数据采集规则 6.1 过滤规则 6.2 基于 IPSec VPN 协议的检测规则 6.3 基于 SSL VPN 协议的检测规则 7 VPN 设备的监察管理消息定义 7.1 概述 7.2 VPN 设备的监察设备配置消息 7.3 过滤规则消息 7.4 VPN 设备的监察设备告警消息附录 A（资料性附录）　消息的 XML 定义举例 A.1　VPN 设备的监察设备配置消息的 XML 定义 A.2　VPN 设备的监察设备过滤规则消息的 XML 定义 A.3　VPN 设备的监察设备告警消息的 XML 定义参考文献</p>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_9440886b-ff93-ab49-fccc-a146811583c2">
-<h1 id="en-_62a3bb81-e18a-8993-5183-801f28c84915">
-<a class="anchor" href="en-#_9440886b-ff93-ab49-fccc-a146811583c2"></a><a class="header" href="en-#_9440886b-ff93-ab49-fccc-a146811583c2">3　Table of contents</a>
-</h1>
-<p id="en-_cbf68711-773b-72de-1b0a-46fcf59d7b2c">Foreword Introduction 1 Scope 2 Normative references 3 Terms and definitions 4 Abbreviated terms 5 Monitoring management system for VPN equipment 5.1 Architecture 5.2 Functional requirements 5.3 Management application layer 5.4 Management platform layer 5.5 Compliance monitoring device layer for VPN equipment 5.6 Secure communication 5.7 Monitoring management process for VPN equipment 6 Monitoring data collection rules for VPN equipment 6.1 Filtering rules 6.2 Detection rules based on the IPSec VPN protocol 6.3 Detection rules based on the SSL VPN protocol 7 Message definitions for monitoring management of VPN equipment 7.1 Overview 7.2 Configuration message of the VPN compliance monitoring device 7.3 Filtering rule message 7.4 Alert message of the VPN compliance monitoring device Annex A (informative) Examples of XML definitions of messages A.1 XML definition of the configuration message of the VPN compliance monitoring device A.2 XML definition of the filtering rule message of the VPN compliance monitoring device A.3 XML definition of the alert message of the VPN compliance monitoring device Bibliography</p>
-</div></div>
 </div>
-<div class="sc-pair" id="_374e5db8-91db-bc48-d76e-29a575fc28d4">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div id="_374e5db8-91db-bc48-d76e-29a575fc28d4" data-sc-lang="zh">
 <h1 id="_54d8849f-2768-1326-2917-ed952a68ad67">
 <a class="anchor" href="#_374e5db8-91db-bc48-d76e-29a575fc28d4"></a><a class="header" href="#_374e5db8-91db-bc48-d76e-29a575fc28d4">4　前　言</a>
 </h1>
@@ -1939,39 +1869,14 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="_1e1f7020-f8d5-e830-b11b-ce472e060a8f">本标准由密码行业标准化技术委员会提出并归口。</p>
 <p id="_fdd904dd-dd5e-0263-fba4-4fc870291b34">本标准起草单位：上海信息安全工程技术研究中心、上海交通大学信息安全学院、上海鹏越惊虹信息技术发展有限公司、上海华堂网络有限公司、卫士通信息产业股份有限公司、上海天融信网络安全技术有限公司、上海信昊信息科技有限公司。</p>
 <p id="_14e5791f-c44c-c5d2-5ce3-babc6f21c5b3">本标准主要起草人：王隽、田立、周志洪、黄志荣、廖烨、邹铷、袁峰、潘淑媛、王贺刚、李俊山、张元臣、吕明忠、潘利民、李高健。</p>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_ce19d1d1-94f3-78e7-5c71-6ebead8588f3">
-<h1 id="en-_eea8dc29-d836-01d1-3605-ec966b5215a2">
-<a class="anchor" href="en-#_ce19d1d1-94f3-78e7-5c71-6ebead8588f3"></a><a class="header" href="en-#_ce19d1d1-94f3-78e7-5c71-6ebead8588f3">4　Foreword</a>
-</h1>
-<p id="en-_522c086b-f5a7-25f4-8e50-ce74a7b1ef09">This standard was drafted in accordance with the rules given in GB/T 1.1—2009.</p>
-<p id="en-_1af57aeb-5ef7-a928-54d7-752fc82ff63e">GM/T 0052 “Cryptographic equipment management — Monitoring management specification of VPN equipment” is one of the specifications for the management of cryptographic equipment. This class of specifications consists of one basic specification and a series of management application specifications, which currently include:</p>
-<p id="en-_f4ba8507-50d4-99cc-dac7-66dac3fcf39c">——Basic specification: GM/T 0050 Cryptographic equipment management — Technical specification for equipment management;</p>
-<p id="en-_704c56fb-728d-6bf6-8e15-ab7003fc6e11">——Management application specification: GM/T 0051 Cryptographic equipment management — Symmetric key management specification;</p>
-<p id="en-_432eed21-0784-1326-39be-e60097672b2a">——Management application specification: GM/T 0052 Cryptographic equipment management — Monitoring management specification of VPN equipment;</p>
-<p id="en-_5bd6ad6b-59b8-2f09-6934-3e2c56ebd519">——Management application specification: GM/T 0053 Cryptographic equipment management — Interface data specification for remote monitoring and compliance testing.</p>
-<p id="en-_5e47da56-edc1-089f-dcbc-22cb424d7a4a">Any content of this standard involving cryptographic algorithms shall be implemented in accordance with the relevant national regulations.</p>
-<p id="en-_7a7d6893-533f-d98c-e62d-7d081fbc77d1">This standard was proposed by and is under the jurisdiction of the Cryptography Industry Standardization Technical Committee.</p>
-<p id="en-_eaccc844-7de9-bbdd-0317-f199431e51c3">Drafting organizations of this standard: Shanghai Information Security Engineering Technology Research Center, School of Information Security of Shanghai Jiao Tong University, Shanghai Pengyue Jinghong Information Technology Development Co., Ltd., Shanghai Huatang Network Co., Ltd., Westone Information Industry Inc., Shanghai Topsec Network Security Technology Co., Ltd., Shanghai Xinhao Information Technology Co., Ltd.</p>
-<p id="en-_2cbd1aac-d291-1c86-4794-94e5d35fb0b2">Main drafters of this standard: Wang Jun, Tian Li, Zhou Zhihong, Huang Zhirong, Liao Ye, Zou Ru, Yuan Feng, Pan Shuyuan, Wang Hegang, Li Junshan, Zhang Yuanchen, Lü Mingzhong, Pan Limin, Li Gaojian.</p>
-</div></div>
 </div>
-<div class="sc-pair" id="_90391c8d-c3de-17f4-22ed-84b99eba2fb4">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div id="_90391c8d-c3de-17f4-22ed-84b99eba2fb4" data-sc-lang="zh">
 <h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d">
 <a class="anchor" href="#_90391c8d-c3de-17f4-22ed-84b99eba2fb4"></a><a class="header" href="#_90391c8d-c3de-17f4-22ed-84b99eba2fb4">5　引　言</a>
 </h1>
 <p id="_a7992385-39d3-919e-c75c-9537672c43b4">本标准依据 GM/T 0050《密码设备管理　设备管理技术规范》中密码设备管理平台架构，提出针对重要信息系统与网络中 VPN 设备的监察管理规范，包括管理体系、管理流程、管理消息格式等。本标准采用的安全通道，依据 GM/T 0050 中的管理应用接口建立，相关内容请参考 GM/T 0050。</p>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_584afc04-9ee2-432e-055f-0e9920a5e81a">
-<h1 id="en-_bcd72b1d-2ef2-818d-fbe7-80986c003b80">
-<a class="anchor" href="en-#_584afc04-9ee2-432e-055f-0e9920a5e81a"></a><a class="header" href="en-#_584afc04-9ee2-432e-055f-0e9920a5e81a">5　Introduction</a>
-</h1>
-<p id="en-_868127cf-b204-e50a-7305-3ade65ba834c">This standard is based on the cryptographic equipment management platform architecture in GM/T 0050 “Cryptographic equipment management — Technical specification for equipment management”, and proposes monitoring management specifications for VPN equipment in important information systems and networks, including the management system, management process, and management message formats. The secure channel adopted in this standard is established in accordance with the management application interface in GM/T 0050; for related content, please refer to GM/T 0050.</p>
-</div></div>
 </div>
-<div class="sc-pair" id="_e8bc0082-5a91-c425-e806-296aca475981">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div id="_e8bc0082-5a91-c425-e806-296aca475981" data-sc-lang="zh">
 <h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674">
 <a class="anchor" href="#_e8bc0082-5a91-c425-e806-296aca475981"></a><a class="header" href="#_e8bc0082-5a91-c425-e806-296aca475981">6　术语和定义</a>
 </h1>
@@ -2005,45 +1910,8 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p class="Terms" style="text-align:left;"><b><dfn>　white list</dfn></b></p>
 <p id="_a13a82e2-5ca0-61be-bdb7-450b11344c0e">对已在国家密码管理主管部门备过案，并且“已知为良好“的 VPN 设备名单，管理应用层用来标识安全可信的合规设备列表。白名单中的信息包括：设备的注册 IP 地址、设备的密码算法标识等信息。</p>
 
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_614d7556-c498-8d3f-79f3-fe2ae73a73a6">
-<h1 id="en-_957eb4c7-6124-7b2d-1b5f-8e65c617ec0f">
-<a class="anchor" href="en-#_614d7556-c498-8d3f-79f3-fe2ae73a73a6"></a><a class="header" href="en-#_614d7556-c498-8d3f-79f3-fe2ae73a73a6">6　Terms and definitions</a>
-</h1>
-<p id="en-_dcc01114-4d03-3550-1347-4ba901bda94c">For the purposes of this document, the following terms and definitions apply.</p>
-<p id="en-_5802479d-627b-5d43-1389-8d920b00bdc7">The following terms and definitions apply to this document.</p>
-
-<div id="en-term-VPN-device"><h2 class="TermNum" id="en-_172005d4-2a7a-8cc8-c42c-58573fb3db5f">
-<a class="anchor" href="en-#term-VPN-device"></a><a class="header" href="en-#term-VPN-device">6.1</a>
-</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
-<p class="Terms" style="text-align:left;"><b><dfn>VPN device</dfn></b></p>
-<p id="en-_0f2e939f-1a7a-5eb2-5390-68a1ad2743da">Equipment that uses VPN technology to provide secure communication services in a network. In this standard, VPN devices refer to IPsec VPN and SSL VPN devices, including network cryptographic machines that use the IPsec and SSL protocols and conform to national standards.</p>
-
-
-<div id="en-term-VPN-compliance-monitoring-device"><h2 class="TermNum" id="en-_acc82356-78ac-97d8-f97a-6f65551a7063">
-<a class="anchor" href="en-#term-VPN-compliance-monitoring-device"></a><a class="header" href="en-#term-VPN-compliance-monitoring-device">6.2</a>
-</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
-<p class="Terms" style="text-align:left;"><b><dfn>VPN compliance monitoring device</dfn></b></p>
-<p id="en-_f1897470-b3d2-28c2-49bf-10ccbdf31c8f">A network device that, in accordance with the monitoring management application rules, filters and analyzes target packets in the monitored network and reports key information.</p>
-
-
-<div id="en-term-Berkeley-packet-filter"><h2 class="TermNum" id="en-_39a0cfd4-7703-3aa1-deaa-ce94b40c0912">
-<a class="anchor" href="en-#term-Berkeley-packet-filter"></a><a class="header" href="en-#term-Berkeley-packet-filter">6.3</a>
-</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
-<p class="Terms" style="text-align:left;"><b><dfn>Berkeley packet filter</dfn></b></p>
-<p id="en-_877892a0-f57d-64c8-1fa3-848144f962a2">A packet capture mechanism that operates in the operating system kernel; it first captures link-layer packets, then filters them, and finally provides specific filtered packets to the application layer.</p>
-
-
-<div id="en-term-white-list"><h2 class="TermNum" id="en-_e432a3cb-ef27-9f6d-b695-62b51851951b">
-<a class="anchor" href="en-#term-white-list"></a><a class="header" href="en-#term-white-list">6.4</a>
-</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
-<p class="Terms" style="text-align:left;"><b><dfn>white list</dfn></b></p>
-<p id="en-_8ebed518-e20c-e4ce-b47c-5580381dc29d">A list of VPN devices that have been filed with the competent national cryptographic administration and are “known to be good”, used by the management application layer to identify a list of secure and trusted compliant devices. Information in the white list includes the registered IP address of the device, the cryptographic algorithm identifier of the device, and other information.</p>
-
-</div></div>
 </div>
-<div class="sc-pair" id="_9f0ce546-885b-8425-b2e4-da38e77d8aed">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div id="_9f0ce546-885b-8425-b2e4-da38e77d8aed" data-sc-lang="zh">
 <h1 id="_0dc61ad3-fefe-12ce-fd0b-259fb01fd566">
 <a class="anchor" href="#_9f0ce546-885b-8425-b2e4-da38e77d8aed"></a><a class="header" href="#_9f0ce546-885b-8425-b2e4-da38e77d8aed">7　缩略语</a>
 </h1>
@@ -2054,22 +1922,8 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="_1db00231-3413-ba9f-1e43-d197ed1dc5a0">PDU：分包数据单元（Package Data Unit）</p>
 <p id="_83c30ea3-93d0-c0e6-9090-bf691920cf4d">SSL：安全套接层（Secure Socket Layer）</p>
 <p id="_f1aad536-3a18-f978-4a9d-90e737aafd07">VPN：虚拟专用网（Virtual Private Network）</p>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_9e3d1559-2ef7-6c72-aef1-8e6fe37e9248" class="Symbols">
-<h1 id="en-_d4fcd623-4aef-7154-00ba-1a1963593863">
-<a class="anchor" href="en-#_9e3d1559-2ef7-6c72-aef1-8e6fe37e9248"></a><a class="header" href="en-#_9e3d1559-2ef7-6c72-aef1-8e6fe37e9248">7　Abbreviated terms</a>
-</h1>
-<p id="en-_9341b5f8-d199-98d3-782c-1b92ae039d71">The following abbreviations apply to this document.</p>
-<p id="en-_41097f52-abb5-68c3-1497-2a2d7af90396">BPF: Berkeley Packet Filter</p>
-<p id="en-_bde77d23-4185-ae68-be11-0c29cadd9927">IPSec: Internet Protocol Security</p>
-<p id="en-_d6611709-b554-73f0-ca4f-bfdcf6403d8f">ISAKMP: Internet Security Association and Key Management Protocol</p>
-<p id="en-_d667813c-64cf-1c0f-1123-4cfdaae66ff8">PDU: Package Data Unit</p>
-<p id="en-_6f52dbe1-fd75-a7b9-354e-fedb094189b9">SSL: Secure Socket Layer</p>
-<p id="en-_fa85ec96-b10e-390f-acd5-d6664ae7269d">VPN: Virtual Private Network</p>
-</div></div>
 </div>
-<div class="sc-pair" id="_dc739df5-e5d0-bd89-c861-c67ce0160fb7">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
+<div id="_dc739df5-e5d0-bd89-c861-c67ce0160fb7" data-sc-lang="zh">
 <h1 id="_475f1679-5418-da2d-44a8-3fc7196937f3">
 <a class="anchor" href="#_dc739df5-e5d0-bd89-c861-c67ce0160fb7"></a><a class="header" href="#_dc739df5-e5d0-bd89-c861-c67ce0160fb7">8　VPN 设备的监察管理体系</a>
 </h1>
@@ -2196,8 +2050,348 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <p id="_f2f2f2f0-5dfe-3ea5-8157-778ebbcce3d4">[FIGURE] 图 3 监察管理系统工作流程图</p>
 </div>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_57d17bb7-74ef-f9d5-7956-7440722ac765">
+</div>
+<div id="_95be78b0-8abe-5332-132a-bcf4c7d45da4" data-sc-lang="zh">
+<h1 id="_341cbc0d-d7d1-0932-89a3-9598cacadc61">
+<a class="anchor" href="#_95be78b0-8abe-5332-132a-bcf4c7d45da4"></a><a class="header" href="#_95be78b0-8abe-5332-132a-bcf4c7d45da4">9　VPN 设备的监察数据采集规则</a>
+</h1>
+<div id="_03ecba6f-d2d4-216b-20a3-c3e54be98885">
+<h2 id="_70090aa7-67a4-cc1a-d350-62d5b94a5f3d">
+<a class="anchor" href="#_03ecba6f-d2d4-216b-20a3-c3e54be98885"></a><a class="header" href="#_03ecba6f-d2d4-216b-20a3-c3e54be98885">9.1　过滤规则</a>
+</h2>
+
+<p id="_e544a6ec-3e2a-38f5-1093-a67b180bc69f">对采用私有协议加密的 VPN 设备，应在国家密码管理主管部门备案，备过案的 VPN 设备，只要通过设备合规性检验，就认定是合规的，设备合规性检验遵循 GM/T 0053—2016 的 6.2。对于其他 VPN 设备，则根据本章的数据采集规则来监察其应用的合规性。</p>
+
+<p id="_f8555aab-8494-e11c-6535-3da28ea0fd10">管理应用层向 VPN 设备的监察设备下发数据包的过滤规则，监察设备接收到包过滤规则消息后，根据过滤规则库在 VPN 网络通信的出入口节点进行数据包过滤和数据包内容分析，并将采集信息实时提交到管理应用层。</p>
+
+<p id="_88043494-0a71-ccee-dfc4-9bfa083bf814">管理应用层下发的默认报文过滤规则，是 TCP 协议的 443 端口、UDP 协议的 500 和 4500 端口。其中：</p>
+
+<p id="_97b18fb1-b382-3cc8-6535-9e6212129d0f">TCP 协议的 443 端口对应于 SSL VPN 协议。</p>
+
+<p id="_46e9053d-cb07-163e-84f6-faa0277848fb">UDP 协议的 500 端口对应于 IPSec VPN 的 ISAKMP 协议。</p>
+
+<p id="_67f2939c-2c38-11a5-e295-d3b3c52d17ca">UDP 协议的 4500 端口对应于与 IPSec VPN 存在 NAT 穿越并进行 UDP 封装的情况。</p>
+
+<p id="_4309ca6e-011f-8c84-ca30-838617288d22">默认规则可写为：</p>
+
+<p id="_700ed51f-be64-520f-0546-432e86d78d51">tcp port 443 or udp port 500 or udp port 4500</p>
+
+<p id="_36c6ee6d-39dc-d36f-5160-8625c1b016fc">针对厂家可能会对标准的网络端口进行修改的情况，报文过滤规则的端口范围可以放宽至 TCP 和 UDP 的所有端口。</p>
+
+<p id="_c30258b9-1757-5b4d-2393-04d196fe333c">报文过滤规则语言符合 BPF 语法，详细的 BPF 过滤器规则语言描述参见参考文献[1]。</p>
+</div>
+<div id="_f515fddd-cc94-bbac-05d2-688197221ce7">
+<h2 id="_a5cc5842-ab9f-dcbd-da7a-af7b0bacdec8">
+<a class="anchor" href="#_f515fddd-cc94-bbac-05d2-688197221ce7"></a><a class="header" href="#_f515fddd-cc94-bbac-05d2-688197221ce7">9.2　基于 IPSec VPN 协议的检测规则</a>
+</h2>
+
+<p id="_05db70fc-d196-2370-7e65-559bade51203">对 IPSec VPN 的监察管理包括设备监察和设备所用算法的监察，具体监察步骤为：</p>
+
+<p id="_9f3f07d1-752a-9248-de07-bdc8012d6e65">a）提取密码算法属性值，包括对称算法属性值、非对称算法属性值、杂凑算法属性值。若提取不到，则转到 d）；</p>
+
+<p id="_92a81889-14f7-55d4-3f33-abd751c79903">b）将提取的算法属性值，对照国家密码管理局发布的 GM/T 0022—2014 中关于算法属性值的定义；</p>
+
+<p id="_43b45505-9129-9b4a-68f9-fdb926713d19">c）若提取的算法属性值符合规范中定义的，则 IPSec VPN 合规；否则，继续下一步；</p>
+
+<p id="_f6fa9792-62af-fcd9-1d9c-ec96dba0a058">d）VPN 监察设备将采集到的“违规“VPN 信息转换成统一格式，上报管理应用层。</p>
+
+<p id="_1f63a8d0-f76a-5327-5665-4e54f60261d6">其算法监察流程如图 4 所示。</p>
+
+<p id="_f0dc1ee7-652a-1015-ac79-96eb860dd60e">[FIGURE] 图 4 基于 IPSec VPN 协议的检测流程图</p>
+
+<p id="_f06cc38a-248e-326c-ab64-14fa0193ecc0">IPSec VPN 监察规则可支持野蛮模式。</p>
+</div>
+<div id="_43da5efe-5d54-4bd4-5d14-a180dc54a6bc">
+<h2 id="_fb09dfab-6b22-5eba-31e4-64f63d074ecf">
+<a class="anchor" href="#_43da5efe-5d54-4bd4-5d14-a180dc54a6bc"></a><a class="header" href="#_43da5efe-5d54-4bd4-5d14-a180dc54a6bc">9.3　基于 SSL VPN 协议的检测规则</a>
+</h2>
+
+<p id="_78fa3ba6-3381-ad7c-1b36-f0da5c468393">对 SSL VPN 的监察管理包括对设备的监察和对设备所用算法的监察，具体步骤为：</p>
+
+<p id="_32607094-6496-b81f-f294-04fcb4635f52">a）提取密码算法属性值，包括对称算法属性值、非对称算法属性值、杂凑算法属性值。若提取不到，则转到 d）；</p>
+
+<p id="_f2357567-e77b-0d62-b691-ae7ce538e859">b）将提取的算法属性值，对照 GM/T 0024—2014 中规定的密码算法套件；</p>
+
+<p id="_22f9848c-e87d-1c6c-5b0e-3cc506a03211">c）若提取的算法属性值符合规范中定义的，则 SSL VPN 合规；否则，继续下一步；</p>
+
+<p id="_90de9b7a-2182-a10b-4a58-c999f0575e9d">d）VPN 监察设备将采集到的“违规“VPN 信息转换成统一格式，上报管理应用层。</p>
+
+<p id="_39bbe5f5-5555-4c75-bf1c-ce8402787a89">其检测流程如图 5 所示。</p>
+
+<p id="_d1f9a8df-e654-e6a5-2a38-d72c9dfb45e4">[FIGURE] 图 5 基于 SSL VPN 协议的检测流程图</p>
+</div>
+</div>
+<div id="_d55c842a-6048-7b33-936c-67dfb835b0b6" data-sc-lang="zh">
+<h1 id="_23704747-7e46-045d-0d61-3eff4d0c7171">
+<a class="anchor" href="#_d55c842a-6048-7b33-936c-67dfb835b0b6"></a><a class="header" href="#_d55c842a-6048-7b33-936c-67dfb835b0b6">10　VPN 设备的监察管理消息定义</a>
+</h1>
+<div id="_650875db-2908-69b6-3c09-05aa8c904f26">
+<h2 id="_bbd61fe6-df90-6ec6-a1af-c9d819e60388">
+<a class="anchor" href="#_650875db-2908-69b6-3c09-05aa8c904f26"></a><a class="header" href="#_650875db-2908-69b6-3c09-05aa8c904f26">10.1　概述</a>
+</h2>
+
+<p id="_78226648-b86c-774b-f376-167c330ae79d">VPN 设备的监察管理的通信过程主要是管理应用层与监察设备之间的网络通信，所有消息都通过安全通道实行保密传输。</p>
+
+<p id="_2ef1242c-f2bd-619b-fec4-6a566d187a9e">VPN 设备的监察管理消息调用 GM/T 0050—2016 中 9.4.1 SMF_SecTunnelSendData 函数，将管理消息指令填充在设备管理平台指令的消息 PDU 中，管理消息赋值在 sendData 字段，如图 6 所示。</p>
+
+<p id="_19244a92-8f57-dd3a-9c88-8cba1e3275af">[FIGURE] 图 6 监察管理消息格式</p>
+
+<table id="_a7634a2f-a125-bdb2-ef21-09ce5a487651" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;">
+<caption>表1</caption>
+<colgroup>
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3333%;">
+<col style="width: 8.3337%;">
+</colgroup>
+<tbody>
+<tr>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">2 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">8 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">4 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">32 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">32 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">2 字节</td>
+<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td>
+</tr>
+<tr>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">版本号</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">安全模式</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">保留</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">消息 ID</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">PDU 长度</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">目的方 ID</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">发送方 ID</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">操作类型 0xA3</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">管理应用 0xC5</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备应用合规性管理消息</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">签名长度</td>
+<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">HMAC</td>
+</tr>
+</tbody>
+</table>
+
+<p id="_4433db0a-e6b4-28ea-248d-fa9f7762ed5b">消息头（版本号 ～ 管理应用 0xC5）；合规性管理消息 PDU（设备应用合规性管理消息）；消息尾（签名长度 ～ HMAC）。</p>
+
+<p id="_a21cb685-b8ce-c659-ddaf-83372fc920fc">其中：</p>
+
+<p id="_f74b9b90-77fe-edec-912b-5b8c27392004">操作类型 0xA3 标识安全通道发送数据消息。</p>
+
+<p id="_4f6f6258-187a-5226-8991-0bcb01cf1010">管理应用标识 0xC5 指设备监察管理。</p>
+
+<p id="_cb51ff72-644a-b3cf-d1be-1ccd91be131f">本章对管理应用标识 0xC5 后面的管理消息 PDU 做出规范。</p>
+
+<p id="_f16c7932-7ded-28c6-2fb2-12d9d280888f">消息格式采用 XML 定义，本标准定义了最基本的数据结构，可在此基础上按实际需要拓展，所有消息的最高层类是 agent，每一种类型的消息都是该类的子类，agent 中定义了 VPN 设备的监察设备的唯一 ID 标识、IP 地址及其他描述信息，由管理应用层给监察设备分配 ID，作为监察设备接入网络的授权标识之一，管理应用层收到 VPN 设备的监察设备消息，需要鉴别消息格式，根据监察设备 ID 等条件判别其合法性，若格式有误，则拒绝处理并指示监察设备重发。</p>
+
+<p id="_e27de2b4-bb0a-d314-d03f-ecb376133fd8">VPN 设备监察管理的操作类型有 agent-config（VPN 设备的监察设备配置消息）、agent-rule（VPN 设备的监察设备规则消息）和 agent-alert（VPN 设备的监察设备告警）等。</p>
+</div>
+<div id="_af73c3d8-ee72-56b6-f78b-ac127b761219">
+<h2 id="_66e139d0-e0e8-c567-62d1-db2372a2c665">
+<a class="anchor" href="#_af73c3d8-ee72-56b6-f78b-ac127b761219"></a><a class="header" href="#_af73c3d8-ee72-56b6-f78b-ac127b761219">10.2　VPN 设备的监察设备配置消息</a>
+</h2>
+
+<p id="_ee605971-7f58-29b5-f584-432a2d4d85fc">VPN 设备的监察设备配置消息 agent-config 是管理应用层向监察设备下发的配置，直接作为 agent 的子类，主要涉及监察管理应用层对多个监察设备的管理、配置维护、策略规则下发等，定义了上联设备（servers 类）、心跳间隔、信息报告时间窗、时间戳等子类，servers 类中应包含多项 server 子类，通过 server 的元素值决定用于主用服务器还是其他用途，其消息格式定义如下：</p>
+
+<p id="_3264e37e-07f4-983e-7eda-288dfbd1189d">Agent-config＝\{更新时间（YYYY-MM-DD HH:MM:SS 格式）||上联设备配置（名称、ID、IP、端口）||VPN 设备的监察设备配置（VPN 设备的监察设备名称、ID、IP、端口）||心跳间隔||采样时间\}。</p>
+
+<figure id="_0d39382d-b493-f9a6-2ac8-e1bc813bb18c" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-config"</span> <span class="na">name=</span><span class="s">"VPN 设备的监察设备名称"</span> <span class="na">id=</span><span class="s">"VPN 设备的监察设备 id"</span> <span class="na">ip=</span><span class="s">"VPN 设备的监察设备 IP"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-config&gt;</span><br>    <span class="nt">&lt;update-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/update-time&gt;</span><br>    <span class="nt">&lt;servers&gt;</span><br>      <span class="nt">&lt;server</span> <span class="na">name=</span><span class="s">"上联设备名称"</span> <span class="na">ip=</span><span class="s">"上联设备 IP"</span> <span class="na">status=</span><span class="s">"1"</span> <span class="na">default=</span><span class="s">"yes"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/servers&gt;</span><br>    <span class="nt">&lt;client</span> <span class="na">name=</span><span class="s">"VPN 设备的监察设备名称"</span> <span class="na">id=</span><span class="s">"VPN 设备的监察设备 id"</span> <span class="na">ip=</span><span class="s">"VPN 设备的监察设备端 IP"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;interface&gt;</span>eth0<span class="nt">&lt;/interface&gt;</span><br>    <span class="nt">&lt;/client&gt;</span><br>    <span class="nt">&lt;global-sets&gt;</span><br>      <span class="nt">&lt;time-interval&gt;</span><br>        <span class="nt">&lt;heartbeat&gt;</span>30<span class="nt">&lt;/heartbeat&gt;</span><br>        <span class="nt">&lt;sample&gt;</span>120<span class="nt">&lt;/sample&gt;</span><br>      <span class="nt">&lt;/time-interval&gt;</span><br>    <span class="nt">&lt;/global-sets&gt;</span><br>  <span class="nt">&lt;/agent-config&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
+<figcaption class="SourceTitle">图1</figcaption></figure>
+
+
+<p id="_0c53ffa1-4525-7343-2577-e28512403882">详细消息定义参见 A.1。</p>
+</div>
+<div id="_bdbbe723-566f-81a0-3985-e79413c28091">
+<h2 id="_0fdb74a1-a089-8e99-fc85-7e2279571d2b">
+<a class="anchor" href="#_bdbbe723-566f-81a0-3985-e79413c28091"></a><a class="header" href="#_bdbbe723-566f-81a0-3985-e79413c28091">10.3　过滤规则消息</a>
+</h2>
+
+<p id="_0d4f3989-37b3-c436-0ea9-e0f25f4348d6">VPN 设备的监察设备过滤规则消息 agent-rule 直接作为 agent 的子类，是针对 IPSec 和 SSL 的 VPN 协议配置的抓包规则，定义了 VPN 设备的监察设备采集信息的一系列过滤规则，监察设备根据过滤规则决定采集哪些类型信息、无需采集哪些信息。目前规则为 TCP 443 端口，UDP 500 和 4 500 端口，而且，若抓到的算法属性值在过滤规则中已经定义，则认为属于合规的 VPN 连接，不需要上报到管理应用层。其消息格式定义如下：</p>
+
+<p id="_a6cd7d4f-8bd1-2320-60ce-d230c822683a">Agent-rule＝\{更新时间（YYYY-MM-DD HH:MM:SS 格式）||过滤规则表达式||IPSec/SSL 标识位||对称算法属性值||哈希算法属性值||认证算法属性值\}</p>
+
+<figure id="_fad4b090-eb98-9b31-bfc0-d873018d3acb" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-rule"</span> <span class="na">description=</span><span class="s">"agent config xml"</span> <span class="na">name=</span><span class="s">"*"</span> <span class="na">id=</span><span class="s">"*"</span> <span class="na">ip=</span><span class="s">"*"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-rule&gt;</span><br>    <span class="nt">&lt;update-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/update-time&gt;</span><br>    <span class="nt">&lt;localfilters&gt;</span><br>      <span class="nt">&lt;localfilter&gt;</span>过滤表达式<span class="nt">&lt;/localfilter&gt;</span><br>    <span class="nt">&lt;/localfilters&gt;</span><br>    <span class="nt">&lt;filters&gt;</span><br>      <span class="nt">&lt;filter&gt;</span><br>        <span class="nt">&lt;filter-name&gt;</span>VPNPROTOCOL<span class="nt">&lt;/filter-name&gt;</span><br>        <span class="nt">&lt;init-param&gt;</span><br>          <span class="nt">&lt;param-value&gt;</span>IPSEC<span class="nt">&lt;/param-value&gt;</span><br>          <span class="nt">&lt;param-value&gt;</span>SSL<span class="nt">&lt;/param-value&gt;</span><br>        <span class="nt">&lt;/init-param&gt;</span><br>      <span class="nt">&lt;/filter&gt;</span><br>    <span class="nt">&lt;/filters&gt;</span><br>    <span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"IPSEC"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>128<span class="nt">&lt;/sn&gt;</span><br>      <span class="nt">&lt;/arithmetic&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"HASH"</span><span class="nt">&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>2<span class="nt">&lt;/sn&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>20<span class="nt">&lt;/sn&gt;</span><br>      <span class="nt">&lt;/arithmetic&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"AUTH"</span><span class="nt">&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>10<span class="nt">&lt;/sn&gt;</span><br>      <span class="nt">&lt;/arithmetic&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"GROUP"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br>    <span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"SSL"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br>  <span class="nt">&lt;/agent-rule&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
+<figcaption class="SourceTitle">图2</figcaption></figure>
+
+
+<p id="_d327bebc-b008-c79b-c98a-c93c729ff2a6">详细消息定义参见 A.2。</p>
+</div>
+<div id="_97417f55-a995-a9e6-7a4f-8b03aba06357">
+<h2 id="_4353aa9c-040d-e140-c0e6-5c5756de6e8c">
+<a class="anchor" href="#_97417f55-a995-a9e6-7a4f-8b03aba06357"></a><a class="header" href="#_97417f55-a995-a9e6-7a4f-8b03aba06357">10.4　VPN 设备的监察设备告警消息</a>
+</h2>
+
+<p id="_115c2918-6d57-bcc8-1dd2-5b4bc8e559bd">VPN 设备的监察设备告警消息 agent-alert 是 alert-reports 的子类，监察设备将违规 VPN 设备信息以告警信息上传到管理应用层，告警信息的格式定义如下：</p>
+
+<p id="_0a0daff0-7ca5-9641-baa1-315098ffdb89">Agent-report＝\{VPN 设备的监察设备探测起始时间（YYYY-MM-DD HH:MM:SS 格式）||探测结束时间（YYYY-MM-DD HH:MM:SS 格式）||IPSec/SSL 标识位||对称算法属性值||哈希算法属性值||认证算法属性值||组算法属性值||VPN 设备的监察设备 IP||上联设备 IP||VPN 设备的监察设备端口||上联设备端口||是否合法||是否为密码设备</p>
+
+<figure id="_171ba8d5-8a9d-37cf-9640-10b69f51979a" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">ip=</span><span class="s">"VPN 设备的监察设备 IP"</span> <span class="na">id=</span><span class="s">"VPN 设备的监察设备 id"</span> <span class="na">name=</span><span class="s">"VPN 设备的监察设备名称"</span> <span class="na">description=</span><span class="s">"agent.xml"</span> <span class="na">xmltype=</span><span class="s">"alert-report"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-reports&gt;</span><br>    <span class="nt">&lt;agent-report</span> <span class="na">type=</span><span class="s">"alert-report"</span> <span class="na">description=</span><span class="s">"report commu-alert"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;vpn&gt;</span><br>        <span class="nt">&lt;detecting-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/detecting-time&gt;</span><br>        <span class="nt">&lt;end-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/end-time&gt;</span><br>        <span class="nt">&lt;protocol&gt;</span>IPSEC<span class="nt">&lt;/protocol&gt;</span><br>        <span class="nt">&lt;arithmetic-enc&gt;</span>加密算法属性值<span class="nt">&lt;/arithmetic-enc&gt;</span><br>        <span class="nt">&lt;arithmetic-hash&gt;</span>杂凑算法属性值<span class="nt">&lt;/arithmetic-hash&gt;</span><br>        <span class="nt">&lt;arithmetic-auth&gt;</span>公钥算法属性值<span class="nt">&lt;/arithmetic-auth&gt;</span><br>        <span class="nt">&lt;arithmetic-group&gt;</span>组算法属性值<span class="nt">&lt;/arithmetic-group&gt;</span><br>        <span class="nt">&lt;sourceAddress&gt;</span>VPN 设备的监察设备 IP<span class="nt">&lt;/sourceAddress&gt;</span><br>        <span class="nt">&lt;destAddress&gt;</span>上联设备 IP<span class="nt">&lt;/destAddress&gt;</span><br>        <span class="nt">&lt;sourcePort&gt;</span>VPN 设备的监察设备端口<span class="nt">&lt;/sourcePort&gt;</span><br>        <span class="nt">&lt;destPort&gt;</span>上联设备端口<span class="nt">&lt;/destPort&gt;</span><br>        <span class="nt">&lt;isillegal&gt;</span>unknown<span class="nt">&lt;/isillegal&gt;</span><br>        <span class="nt">&lt;isdevice&gt;</span>unknown<span class="nt">&lt;/isdevice&gt;</span><br>      <span class="nt">&lt;/vpn&gt;</span><br>    <span class="nt">&lt;/agent-report&gt;</span><br>  <span class="nt">&lt;/agent-reports&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
+<figcaption class="SourceTitle">图3</figcaption></figure>
+
+
+<p id="_f2b6b4ba-a3bd-2c96-fc6a-63cc8ba4aa15">注：若 IPSec、SSL 协议标识位为 SSL，则算法属性值字段应为 SSL 算法套件 ID。</p>
+</div>
+</div>
+<br data-sc-lang="zh"><div id="_710c2c9d-ae2e-683f-21a7-487bdf56eeea" class="Section3" data-sc-lang="zh">
+<h1 class="Annex" id="_74fece82-49e2-8557-0788-e8b17357b51d">
+<a class="anchor" href="#_710c2c9d-ae2e-683f-21a7-487bdf56eeea"></a><a class="header" href="#_710c2c9d-ae2e-683f-21a7-487bdf56eeea"><b>附  录  A</b><br>（资料性）<br><br><b>消息的 XML 定义举例</b></a>
+</h1>
+<p style="display:none;" class="variant-title-toc">附录A　消息的 XML 定义举例</p>
+<div id="_f53d9cbe-b016-fea3-a5c0-535086a4a5ae">
+<h2 id="_ae02d43f-ec85-3191-00e1-8c1524e724cd">
+<a class="anchor" href="#_f53d9cbe-b016-fea3-a5c0-535086a4a5ae"></a><a class="header" href="#_f53d9cbe-b016-fea3-a5c0-535086a4a5ae">A.1　VPN 设备的监察设备配置消息的 XML 定义</a>
+</h2>
+
+<figure id="_5f85e835-eea2-9414-fc53-fbf3c0f21951" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-config"</span> <span class="na">name=</span><span class="s">"agent200801"</span> <span class="na">id=</span><span class="s">"agent200801"</span> <span class="na">ip=</span><span class="s">"192.168.47.221"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-config&gt;</span><br>    <span class="nt">&lt;update-time&gt;</span>2007-12-21 02:29:17<span class="nt">&lt;/update-time&gt;</span><br>    <span class="nt">&lt;servers&gt;</span><br>      <span class="nt">&lt;server</span> <span class="na">name=</span><span class="s">"www.bss.org"</span> <span class="na">ip=</span><span class="s">"127.0.0.1"</span> <span class="na">status=</span><span class="s">"1"</span> <span class="na">default=</span><span class="s">"yes"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">/&gt;</span><br>      <span class="nt">&lt;server</span> <span class="na">name=</span><span class="s">"www.infosec"</span> <span class="na">ip=</span><span class="s">"127.0.0.1"</span> <span class="na">status=</span><span class="s">"0"</span> <span class="na">default=</span><span class="s">"no"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/servers&gt;</span><br>    <span class="nt">&lt;client</span> <span class="na">name=</span><span class="s">"agent200801"</span> <span class="na">id=</span><span class="s">"agent200801"</span> <span class="na">ip=</span><span class="s">"127.0.0.1"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;interface&gt;</span>eth0<span class="nt">&lt;/interface&gt;</span><br>    <span class="nt">&lt;/client&gt;</span><br>    <span class="nt">&lt;global-sets&gt;</span><br>      <span class="nt">&lt;time-interval&gt;</span><br>        <span class="nt">&lt;heartbeat&gt;</span>30<span class="nt">&lt;/heartbeat&gt;</span><br>        <span class="nt">&lt;sample&gt;</span>120<span class="nt">&lt;/sample&gt;</span><br>      <span class="nt">&lt;/time-interval&gt;</span><br>    <span class="nt">&lt;/global-sets&gt;</span><br>  <span class="nt">&lt;/agent-config&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
+<figcaption class="SourceTitle">图A。1</figcaption></figure>
+
+</div>
+<div id="_eeb3301a-00c5-e6b2-e931-9b10b9cc9e66">
+<h2 id="_84f73327-8e30-7d31-6f06-2a444236616a">
+<a class="anchor" href="#_eeb3301a-00c5-e6b2-e931-9b10b9cc9e66"></a><a class="header" href="#_eeb3301a-00c5-e6b2-e931-9b10b9cc9e66">A.2　VPN 设备的监察设备过滤规则消息的 XML 定义</a>
+</h2>
+
+<p id="_42d5c35c-0bc7-7385-3e4c-92f5691f4f15">过滤规则为 TCP 443 端口，UDP 500 和 4500 端口。</p>
+
+<figure id="_f78dddcc-e39a-a7c5-ee67-f98cf78b9c04" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-rule"</span> <span class="na">description=</span><span class="s">"agent config xml"</span> <span class="na">name=</span><span class="s">"*"</span> <span class="na">id=</span><span class="s">"*"</span> <span class="na">ip=</span><span class="s">"*"</span><span class="nt">&gt;</span><br><span class="nt">&lt;agent-rule&gt;</span><br><span class="nt">&lt;update-time&gt;</span>2007-12-20 16:37:05<span class="nt">&lt;/update-time&gt;</span><br><span class="nt">&lt;localfilters&gt;</span><br><span class="nt">&lt;localfilter&gt;</span>(udp and port 500) or(tcp and port 443) or(udp and port 4 500)<span class="nt">&lt;/localfilter&gt;</span><br><span class="nt">&lt;/localfilters&gt;</span><br><span class="nt">&lt;filters&gt;</span><br><span class="nt">&lt;filter&gt;</span><br><span class="nt">&lt;filter-name&gt;</span>VPNPROTOCOL<span class="nt">&lt;/filter-name&gt;</span><br><span class="nt">&lt;init-param&gt;</span><br><span class="nt">&lt;param-value&gt;</span>IPSEC<span class="nt">&lt;/param-value&gt;</span><br><span class="nt">&lt;param-value&gt;</span>SSL<span class="nt">&lt;/param-value&gt;</span><br><span class="nt">&lt;/init-param&gt;</span><br><span class="nt">&lt;/filter&gt;</span><br><span class="nt">&lt;/filters&gt;</span><br><span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"IPSEC"</span><span class="nt">&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">&gt;</span><br><span class="nt">&lt;sn&gt;</span>128<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;/arithmetic&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"HASH"</span><span class="nt">&gt;</span><br><span class="nt">&lt;sn&gt;</span>2<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;sn&gt;</span>20<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;/arithmetic&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"AUTH"</span><span class="nt">&gt;</span><br><span class="nt">&lt;sn&gt;</span>10<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;/arithmetic&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"GROUP"</span><span class="nt">/&gt;</span><br><span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br><span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"SSL"</span><span class="nt">&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">/&gt;</span><br><span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br><span class="nt">&lt;/agent-rule&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
+<figcaption class="SourceTitle">图A。2</figcaption></figure>
+
+</div>
+<div id="_8cff6608-5929-35a5-6a1a-edc21f39914b">
+<h2 id="_59509c52-1cc7-85fd-d803-97f658762203">
+<a class="anchor" href="#_8cff6608-5929-35a5-6a1a-edc21f39914b"></a><a class="header" href="#_8cff6608-5929-35a5-6a1a-edc21f39914b">A.3　VPN 设备的监察设备告警消息的 XML 定义</a>
+</h2>
+
+<figure id="_0c7e5725-4411-2822-a0ae-e5b2593972d0" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">ip=</span><span class="s">"*"</span> <span class="na">id=</span><span class="s">"*"</span> <span class="na">name=</span><span class="s">"*"</span> <span class="na">description=</span><span class="s">"agent xml"</span> <span class="na">xmltype=</span><span class="s">"alert-report"</span><span class="nt">&gt;</span><br><span class="nt">&lt;agent-reports&gt;</span><br><span class="nt">&lt;agent-report</span> <span class="na">type=</span><span class="s">"alert-report"</span> <span class="na">description=</span><span class="s">"report commu-alert"</span><span class="nt">&gt;</span><br><span class="nt">&lt;vpn&gt;</span><br><span class="nt">&lt;detecting-time&gt;</span>2013-12-02 13:49:14<span class="nt">&lt;/detecting-time&gt;</span><br><span class="nt">&lt;end-time&gt;</span>2013-12-02 13:49:35<span class="nt">&lt;/end-time&gt;</span><br><span class="nt">&lt;protocol&gt;</span>IPSEC<span class="nt">&lt;/protocol&gt;</span><br><span class="nt">&lt;arithmetic-enc&gt;</span>5<span class="nt">&lt;/arithmetic-enc&gt;</span><br><span class="nt">&lt;arithmetic-hash&gt;</span>2<span class="nt">&lt;/arithmetic-hash&gt;</span><br><span class="nt">&lt;arithmetic-auth&gt;</span>3<span class="nt">&lt;/arithmetic-auth&gt;</span><br><span class="nt">&lt;arithmetic-group&gt;</span>2<span class="nt">&lt;/arithmetic-group&gt;</span><br><span class="nt">&lt;sourceAddress&gt;</span>*<span class="nt">&lt;/sourceAddress&gt;</span><br><span class="nt">&lt;destAddress&gt;</span>*<span class="nt">&lt;/destAddress&gt;</span><br><span class="nt">&lt;sourcePort&gt;</span>500<span class="nt">&lt;/sourcePort&gt;</span><br><span class="nt">&lt;destPort&gt;</span>500<span class="nt">&lt;/destPort&gt;</span><br><span class="nt">&lt;isillegal&gt;</span>unknown<span class="nt">&lt;/isillegal&gt;</span><br><span class="nt">&lt;isdevice&gt;</span>unknown<span class="nt">&lt;/isdevice&gt;</span><br><span class="nt">&lt;/vpn&gt;</span><br><span class="nt">&lt;/agent-report&gt;</span><br><span class="nt">&lt;/agent-reports&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
+<figcaption class="SourceTitle">图A。3</figcaption></figure>
+
+</div>
+</div>
+<br data-sc-lang="zh"><div data-sc-lang="zh">
+<h1 class="Section3" id="_14e63367-9906-2bc2-2ac9-cff85700f801">参考文献</h1>
+
+</div>
+<button onclick="topFunction()" id="en-myBtn" title="Go to top" data-sc-lang="en">Top</button><div class="authority" data-sc-lang="en">
+
+</div>
+<br data-sc-lang="en"><br data-sc-lang="en"><div id="en-_847e9b36-27d2-7700-0ca4-c47b00c0569d" data-sc-lang="en">
+<h1 class="ForewordTitle" id="en-_2adb7617-6ce6-f697-be3c-11238e74dbf7">
+<a class="anchor" href="en-#_847e9b36-27d2-7700-0ca4-c47b00c0569d"></a><a class="header" href="en-#_847e9b36-27d2-7700-0ca4-c47b00c0569d">Foreword</a>
+</h1>
+<table id="en-_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr>
+<td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">NOTE: </td>
+<td style="vertical-align:top;" class="Note">
+<p id="en-_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td>
+</tr></table>
+</div>
+<div id="en-_f45bd8d1-ce0c-0ce4-97b6-9926ddd942df" data-sc-lang="en">
+<h1 id="en-_db82c8a5-bd5c-f7f6-0288-6ac1059c51c5">
+<a class="anchor" href="en-#_f45bd8d1-ce0c-0ce4-97b6-9926ddd942df"></a><a class="header" href="en-#_f45bd8d1-ce0c-0ce4-97b6-9926ddd942df">1　Scope</a>
+</h1>
+<p id="en-_d67d4819-ad22-f61b-e8a7-bdee5ebfec28">This standard specifies the monitoring management of VPN equipment in important information systems and networks, so as to discover and locate illegal VPN equipment in networks and to detect violations by legitimate equipment during use.</p>
+<p id="en-_eeb842d6-63de-ec39-4a87-46037cc904fe">This standard applies to the development and application of VPN equipment monitoring management systems and compliance monitoring devices, and may also be used to guide the testing of such compliance monitoring devices.</p>
+</div>
+<div data-sc-lang="en">
+<h1 id="en-_20822494-ecc9-9169-859d-22944779a3e2">2　Normative references</h1>
+<p id="en-_a6fdff30-00b4-3e56-d92a-a8d15322a761">There are no normative references in this document.</p>
+<p id="en-_f7ee6f6c-a06c-9bb6-d95b-8e2a52928815">The following documents are indispensable for the application of this document. For dated references, only the dated edition applies to this document. For undated references, the latest edition (including all amendments) applies to this document.</p>
+
+<p id="en-_b41e41ce-7139-b368-00da-4d735abafc68">GM/T 0022—2014　IPSec VPN technical specification</p>
+
+<p id="en-_b02ea654-88d0-52ea-dba9-75d9276af351">GM/T 0024—2014　SSL VPN technical specification</p>
+
+<p id="en-_88b973db-3fb7-7720-582f-eda6d6fd153b">GM/T 0050—2016　Cryptographic equipment management — Technical specification for equipment management</p>
+
+<p id="en-_7d9de2d1-e8f4-12a3-17fb-34cb7ab2036f">GM/T 0053—2016　Cryptographic equipment management — Interface data specification for remote monitoring and compliance testing</p>
+</div>
+<div id="en-_9440886b-ff93-ab49-fccc-a146811583c2" data-sc-lang="en">
+<h1 id="en-_62a3bb81-e18a-8993-5183-801f28c84915">
+<a class="anchor" href="en-#_9440886b-ff93-ab49-fccc-a146811583c2"></a><a class="header" href="en-#_9440886b-ff93-ab49-fccc-a146811583c2">3　Table of contents</a>
+</h1>
+<p id="en-_cbf68711-773b-72de-1b0a-46fcf59d7b2c">Foreword Introduction 1 Scope 2 Normative references 3 Terms and definitions 4 Abbreviated terms 5 Monitoring management system for VPN equipment 5.1 Architecture 5.2 Functional requirements 5.3 Management application layer 5.4 Management platform layer 5.5 Compliance monitoring device layer for VPN equipment 5.6 Secure communication 5.7 Monitoring management process for VPN equipment 6 Monitoring data collection rules for VPN equipment 6.1 Filtering rules 6.2 Detection rules based on the IPSec VPN protocol 6.3 Detection rules based on the SSL VPN protocol 7 Message definitions for monitoring management of VPN equipment 7.1 Overview 7.2 Configuration message of the VPN compliance monitoring device 7.3 Filtering rule message 7.4 Alert message of the VPN compliance monitoring device Annex A (informative) Examples of XML definitions of messages A.1 XML definition of the configuration message of the VPN compliance monitoring device A.2 XML definition of the filtering rule message of the VPN compliance monitoring device A.3 XML definition of the alert message of the VPN compliance monitoring device Bibliography</p>
+</div>
+<div id="en-_ce19d1d1-94f3-78e7-5c71-6ebead8588f3" data-sc-lang="en">
+<h1 id="en-_eea8dc29-d836-01d1-3605-ec966b5215a2">
+<a class="anchor" href="en-#_ce19d1d1-94f3-78e7-5c71-6ebead8588f3"></a><a class="header" href="en-#_ce19d1d1-94f3-78e7-5c71-6ebead8588f3">4　Foreword</a>
+</h1>
+<p id="en-_522c086b-f5a7-25f4-8e50-ce74a7b1ef09">This standard was drafted in accordance with the rules given in GB/T 1.1—2009.</p>
+<p id="en-_1af57aeb-5ef7-a928-54d7-752fc82ff63e">GM/T 0052 “Cryptographic equipment management — Monitoring management specification of VPN equipment” is one of the specifications for the management of cryptographic equipment. This class of specifications consists of one basic specification and a series of management application specifications, which currently include:</p>
+<p id="en-_f4ba8507-50d4-99cc-dac7-66dac3fcf39c">——Basic specification: GM/T 0050 Cryptographic equipment management — Technical specification for equipment management;</p>
+<p id="en-_704c56fb-728d-6bf6-8e15-ab7003fc6e11">——Management application specification: GM/T 0051 Cryptographic equipment management — Symmetric key management specification;</p>
+<p id="en-_432eed21-0784-1326-39be-e60097672b2a">——Management application specification: GM/T 0052 Cryptographic equipment management — Monitoring management specification of VPN equipment;</p>
+<p id="en-_5bd6ad6b-59b8-2f09-6934-3e2c56ebd519">——Management application specification: GM/T 0053 Cryptographic equipment management — Interface data specification for remote monitoring and compliance testing.</p>
+<p id="en-_5e47da56-edc1-089f-dcbc-22cb424d7a4a">Any content of this standard involving cryptographic algorithms shall be implemented in accordance with the relevant national regulations.</p>
+<p id="en-_7a7d6893-533f-d98c-e62d-7d081fbc77d1">This standard was proposed by and is under the jurisdiction of the Cryptography Industry Standardization Technical Committee.</p>
+<p id="en-_eaccc844-7de9-bbdd-0317-f199431e51c3">Drafting organizations of this standard: Shanghai Information Security Engineering Technology Research Center, School of Information Security of Shanghai Jiao Tong University, Shanghai Pengyue Jinghong Information Technology Development Co., Ltd., Shanghai Huatang Network Co., Ltd., Westone Information Industry Inc., Shanghai Topsec Network Security Technology Co., Ltd., Shanghai Xinhao Information Technology Co., Ltd.</p>
+<p id="en-_2cbd1aac-d291-1c86-4794-94e5d35fb0b2">Main drafters of this standard: Wang Jun, Tian Li, Zhou Zhihong, Huang Zhirong, Liao Ye, Zou Ru, Yuan Feng, Pan Shuyuan, Wang Hegang, Li Junshan, Zhang Yuanchen, Lü Mingzhong, Pan Limin, Li Gaojian.</p>
+</div>
+<div id="en-_584afc04-9ee2-432e-055f-0e9920a5e81a" data-sc-lang="en">
+<h1 id="en-_bcd72b1d-2ef2-818d-fbe7-80986c003b80">
+<a class="anchor" href="en-#_584afc04-9ee2-432e-055f-0e9920a5e81a"></a><a class="header" href="en-#_584afc04-9ee2-432e-055f-0e9920a5e81a">5　Introduction</a>
+</h1>
+<p id="en-_868127cf-b204-e50a-7305-3ade65ba834c">This standard is based on the cryptographic equipment management platform architecture in GM/T 0050 “Cryptographic equipment management — Technical specification for equipment management”, and proposes monitoring management specifications for VPN equipment in important information systems and networks, including the management system, management process, and management message formats. The secure channel adopted in this standard is established in accordance with the management application interface in GM/T 0050; for related content, please refer to GM/T 0050.</p>
+</div>
+<div id="en-_614d7556-c498-8d3f-79f3-fe2ae73a73a6" data-sc-lang="en">
+<h1 id="en-_957eb4c7-6124-7b2d-1b5f-8e65c617ec0f">
+<a class="anchor" href="en-#_614d7556-c498-8d3f-79f3-fe2ae73a73a6"></a><a class="header" href="en-#_614d7556-c498-8d3f-79f3-fe2ae73a73a6">6　Terms and definitions</a>
+</h1>
+<p id="en-_dcc01114-4d03-3550-1347-4ba901bda94c">For the purposes of this document, the following terms and definitions apply.</p>
+<p id="en-_5802479d-627b-5d43-1389-8d920b00bdc7">The following terms and definitions apply to this document.</p>
+
+<div id="en-term-VPN-device"><h2 class="TermNum" id="en-_172005d4-2a7a-8cc8-c42c-58573fb3db5f">
+<a class="anchor" href="en-#term-VPN-device"></a><a class="header" href="en-#term-VPN-device">6.1</a>
+</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
+<p class="Terms" style="text-align:left;"><b><dfn>VPN device</dfn></b></p>
+<p id="en-_0f2e939f-1a7a-5eb2-5390-68a1ad2743da">Equipment that uses VPN technology to provide secure communication services in a network. In this standard, VPN devices refer to IPsec VPN and SSL VPN devices, including network cryptographic machines that use the IPsec and SSL protocols and conform to national standards.</p>
+
+
+<div id="en-term-VPN-compliance-monitoring-device"><h2 class="TermNum" id="en-_acc82356-78ac-97d8-f97a-6f65551a7063">
+<a class="anchor" href="en-#term-VPN-compliance-monitoring-device"></a><a class="header" href="en-#term-VPN-compliance-monitoring-device">6.2</a>
+</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
+<p class="Terms" style="text-align:left;"><b><dfn>VPN compliance monitoring device</dfn></b></p>
+<p id="en-_f1897470-b3d2-28c2-49bf-10ccbdf31c8f">A network device that, in accordance with the monitoring management application rules, filters and analyzes target packets in the monitored network and reports key information.</p>
+
+
+<div id="en-term-Berkeley-packet-filter"><h2 class="TermNum" id="en-_39a0cfd4-7703-3aa1-deaa-ce94b40c0912">
+<a class="anchor" href="en-#term-Berkeley-packet-filter"></a><a class="header" href="en-#term-Berkeley-packet-filter">6.3</a>
+</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
+<p class="Terms" style="text-align:left;"><b><dfn>Berkeley packet filter</dfn></b></p>
+<p id="en-_877892a0-f57d-64c8-1fa3-848144f962a2">A packet capture mechanism that operates in the operating system kernel; it first captures link-layer packets, then filters them, and finally provides specific filtered packets to the application layer.</p>
+
+
+<div id="en-term-white-list"><h2 class="TermNum" id="en-_e432a3cb-ef27-9f6d-b695-62b51851951b">
+<a class="anchor" href="en-#term-white-list"></a><a class="header" href="en-#term-white-list">6.4</a>
+</h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p>
+<p class="Terms" style="text-align:left;"><b><dfn>white list</dfn></b></p>
+<p id="en-_8ebed518-e20c-e4ce-b47c-5580381dc29d">A list of VPN devices that have been filed with the competent national cryptographic administration and are “known to be good”, used by the management application layer to identify a list of secure and trusted compliant devices. Information in the white list includes the registered IP address of the device, the cryptographic algorithm identifier of the device, and other information.</p>
+
+</div>
+<div id="en-_9e3d1559-2ef7-6c72-aef1-8e6fe37e9248" class="Symbols" data-sc-lang="en">
+<h1 id="en-_d4fcd623-4aef-7154-00ba-1a1963593863">
+<a class="anchor" href="en-#_9e3d1559-2ef7-6c72-aef1-8e6fe37e9248"></a><a class="header" href="en-#_9e3d1559-2ef7-6c72-aef1-8e6fe37e9248">7　Abbreviated terms</a>
+</h1>
+<p id="en-_9341b5f8-d199-98d3-782c-1b92ae039d71">The following abbreviations apply to this document.</p>
+<p id="en-_41097f52-abb5-68c3-1497-2a2d7af90396">BPF: Berkeley Packet Filter</p>
+<p id="en-_bde77d23-4185-ae68-be11-0c29cadd9927">IPSec: Internet Protocol Security</p>
+<p id="en-_d6611709-b554-73f0-ca4f-bfdcf6403d8f">ISAKMP: Internet Security Association and Key Management Protocol</p>
+<p id="en-_d667813c-64cf-1c0f-1123-4cfdaae66ff8">PDU: Package Data Unit</p>
+<p id="en-_6f52dbe1-fd75-a7b9-354e-fedb094189b9">SSL: Secure Socket Layer</p>
+<p id="en-_fa85ec96-b10e-390f-acd5-d6664ae7269d">VPN: Virtual Private Network</p>
+</div>
+<div id="en-_57d17bb7-74ef-f9d5-7956-7440722ac765" data-sc-lang="en">
 <h1 id="en-_46f1d1a1-7621-1267-abe9-3bb7a4cb9f8e">
 <a class="anchor" href="en-#_57d17bb7-74ef-f9d5-7956-7440722ac765"></a><a class="header" href="en-#_57d17bb7-74ef-f9d5-7956-7440722ac765">8　Monitoring management system for VPN equipment</a>
 </h1>
@@ -2328,80 +2522,8 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <p id="en-_20647b59-6fb6-79ee-593d-24d3074ab88b">[FIGURE] Figure 3 Workflow of the monitoring management system</p>
 </div>
-</div></div>
 </div>
-<div class="sc-pair" id="_95be78b0-8abe-5332-132a-bcf4c7d45da4">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
-<h1 id="_341cbc0d-d7d1-0932-89a3-9598cacadc61">
-<a class="anchor" href="#_95be78b0-8abe-5332-132a-bcf4c7d45da4"></a><a class="header" href="#_95be78b0-8abe-5332-132a-bcf4c7d45da4">9　VPN 设备的监察数据采集规则</a>
-</h1>
-<div id="_03ecba6f-d2d4-216b-20a3-c3e54be98885">
-<h2 id="_70090aa7-67a4-cc1a-d350-62d5b94a5f3d">
-<a class="anchor" href="#_03ecba6f-d2d4-216b-20a3-c3e54be98885"></a><a class="header" href="#_03ecba6f-d2d4-216b-20a3-c3e54be98885">9.1　过滤规则</a>
-</h2>
-
-<p id="_e544a6ec-3e2a-38f5-1093-a67b180bc69f">对采用私有协议加密的 VPN 设备，应在国家密码管理主管部门备案，备过案的 VPN 设备，只要通过设备合规性检验，就认定是合规的，设备合规性检验遵循 GM/T 0053—2016 的 6.2。对于其他 VPN 设备，则根据本章的数据采集规则来监察其应用的合规性。</p>
-
-<p id="_f8555aab-8494-e11c-6535-3da28ea0fd10">管理应用层向 VPN 设备的监察设备下发数据包的过滤规则，监察设备接收到包过滤规则消息后，根据过滤规则库在 VPN 网络通信的出入口节点进行数据包过滤和数据包内容分析，并将采集信息实时提交到管理应用层。</p>
-
-<p id="_88043494-0a71-ccee-dfc4-9bfa083bf814">管理应用层下发的默认报文过滤规则，是 TCP 协议的 443 端口、UDP 协议的 500 和 4500 端口。其中：</p>
-
-<p id="_97b18fb1-b382-3cc8-6535-9e6212129d0f">TCP 协议的 443 端口对应于 SSL VPN 协议。</p>
-
-<p id="_46e9053d-cb07-163e-84f6-faa0277848fb">UDP 协议的 500 端口对应于 IPSec VPN 的 ISAKMP 协议。</p>
-
-<p id="_67f2939c-2c38-11a5-e295-d3b3c52d17ca">UDP 协议的 4500 端口对应于与 IPSec VPN 存在 NAT 穿越并进行 UDP 封装的情况。</p>
-
-<p id="_4309ca6e-011f-8c84-ca30-838617288d22">默认规则可写为：</p>
-
-<p id="_700ed51f-be64-520f-0546-432e86d78d51">tcp port 443 or udp port 500 or udp port 4500</p>
-
-<p id="_36c6ee6d-39dc-d36f-5160-8625c1b016fc">针对厂家可能会对标准的网络端口进行修改的情况，报文过滤规则的端口范围可以放宽至 TCP 和 UDP 的所有端口。</p>
-
-<p id="_c30258b9-1757-5b4d-2393-04d196fe333c">报文过滤规则语言符合 BPF 语法，详细的 BPF 过滤器规则语言描述参见参考文献[1]。</p>
-</div>
-<div id="_f515fddd-cc94-bbac-05d2-688197221ce7">
-<h2 id="_a5cc5842-ab9f-dcbd-da7a-af7b0bacdec8">
-<a class="anchor" href="#_f515fddd-cc94-bbac-05d2-688197221ce7"></a><a class="header" href="#_f515fddd-cc94-bbac-05d2-688197221ce7">9.2　基于 IPSec VPN 协议的检测规则</a>
-</h2>
-
-<p id="_05db70fc-d196-2370-7e65-559bade51203">对 IPSec VPN 的监察管理包括设备监察和设备所用算法的监察，具体监察步骤为：</p>
-
-<p id="_9f3f07d1-752a-9248-de07-bdc8012d6e65">a）提取密码算法属性值，包括对称算法属性值、非对称算法属性值、杂凑算法属性值。若提取不到，则转到 d）；</p>
-
-<p id="_92a81889-14f7-55d4-3f33-abd751c79903">b）将提取的算法属性值，对照国家密码管理局发布的 GM/T 0022—2014 中关于算法属性值的定义；</p>
-
-<p id="_43b45505-9129-9b4a-68f9-fdb926713d19">c）若提取的算法属性值符合规范中定义的，则 IPSec VPN 合规；否则，继续下一步；</p>
-
-<p id="_f6fa9792-62af-fcd9-1d9c-ec96dba0a058">d）VPN 监察设备将采集到的“违规“VPN 信息转换成统一格式，上报管理应用层。</p>
-
-<p id="_1f63a8d0-f76a-5327-5665-4e54f60261d6">其算法监察流程如图 4 所示。</p>
-
-<p id="_f0dc1ee7-652a-1015-ac79-96eb860dd60e">[FIGURE] 图 4 基于 IPSec VPN 协议的检测流程图</p>
-
-<p id="_f06cc38a-248e-326c-ab64-14fa0193ecc0">IPSec VPN 监察规则可支持野蛮模式。</p>
-</div>
-<div id="_43da5efe-5d54-4bd4-5d14-a180dc54a6bc">
-<h2 id="_fb09dfab-6b22-5eba-31e4-64f63d074ecf">
-<a class="anchor" href="#_43da5efe-5d54-4bd4-5d14-a180dc54a6bc"></a><a class="header" href="#_43da5efe-5d54-4bd4-5d14-a180dc54a6bc">9.3　基于 SSL VPN 协议的检测规则</a>
-</h2>
-
-<p id="_78fa3ba6-3381-ad7c-1b36-f0da5c468393">对 SSL VPN 的监察管理包括对设备的监察和对设备所用算法的监察，具体步骤为：</p>
-
-<p id="_32607094-6496-b81f-f294-04fcb4635f52">a）提取密码算法属性值，包括对称算法属性值、非对称算法属性值、杂凑算法属性值。若提取不到，则转到 d）；</p>
-
-<p id="_f2357567-e77b-0d62-b691-ae7ce538e859">b）将提取的算法属性值，对照 GM/T 0024—2014 中规定的密码算法套件；</p>
-
-<p id="_22f9848c-e87d-1c6c-5b0e-3cc506a03211">c）若提取的算法属性值符合规范中定义的，则 SSL VPN 合规；否则，继续下一步；</p>
-
-<p id="_90de9b7a-2182-a10b-4a58-c999f0575e9d">d）VPN 监察设备将采集到的“违规“VPN 信息转换成统一格式，上报管理应用层。</p>
-
-<p id="_39bbe5f5-5555-4c75-bf1c-ce8402787a89">其检测流程如图 5 所示。</p>
-
-<p id="_d1f9a8df-e654-e6a5-2a38-d72c9dfb45e4">[FIGURE] 图 5 基于 SSL VPN 协议的检测流程图</p>
-</div>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_59f11b42-90d1-d774-03be-0b68efe93d75">
+<div id="en-_59f11b42-90d1-d774-03be-0b68efe93d75" data-sc-lang="en">
 <h1 id="en-_e08cf1bc-fc7b-8b28-29ec-7f96cded349b">
 <a class="anchor" href="en-#_59f11b42-90d1-d774-03be-0b68efe93d75"></a><a class="header" href="en-#_59f11b42-90d1-d774-03be-0b68efe93d75">9　Monitoring data collection rules for VPN equipment</a>
 </h1>
@@ -2470,133 +2592,8 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <p id="en-_f76e36e8-dc80-330c-ca3c-af10e7d99ec7">[FIGURE] Figure 5 Detection flowchart based on the SSL VPN protocol</p>
 </div>
-</div></div>
 </div>
-<div class="sc-pair" id="_d55c842a-6048-7b33-936c-67dfb835b0b6">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
-<h1 id="_23704747-7e46-045d-0d61-3eff4d0c7171">
-<a class="anchor" href="#_d55c842a-6048-7b33-936c-67dfb835b0b6"></a><a class="header" href="#_d55c842a-6048-7b33-936c-67dfb835b0b6">10　VPN 设备的监察管理消息定义</a>
-</h1>
-<div id="_650875db-2908-69b6-3c09-05aa8c904f26">
-<h2 id="_bbd61fe6-df90-6ec6-a1af-c9d819e60388">
-<a class="anchor" href="#_650875db-2908-69b6-3c09-05aa8c904f26"></a><a class="header" href="#_650875db-2908-69b6-3c09-05aa8c904f26">10.1　概述</a>
-</h2>
-
-<p id="_78226648-b86c-774b-f376-167c330ae79d">VPN 设备的监察管理的通信过程主要是管理应用层与监察设备之间的网络通信，所有消息都通过安全通道实行保密传输。</p>
-
-<p id="_2ef1242c-f2bd-619b-fec4-6a566d187a9e">VPN 设备的监察管理消息调用 GM/T 0050—2016 中 9.4.1 SMF_SecTunnelSendData 函数，将管理消息指令填充在设备管理平台指令的消息 PDU 中，管理消息赋值在 sendData 字段，如图 6 所示。</p>
-
-<p id="_19244a92-8f57-dd3a-9c88-8cba1e3275af">[FIGURE] 图 6 监察管理消息格式</p>
-
-<table id="_a7634a2f-a125-bdb2-ef21-09ce5a487651" class="MsoISOTable" style="border-width:1px;border-spacing:0;table-layout:fixed;">
-<caption>表1</caption>
-<colgroup>
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3333%;">
-<col style="width: 8.3337%;">
-</colgroup>
-<tbody>
-<tr>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">2 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">8 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">4 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">32 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">32 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">2 字节</td>
-<td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"></td>
-</tr>
-<tr>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">版本号</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">安全模式</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">保留</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">消息 ID</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">PDU 长度</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">目的方 ID</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">发送方 ID</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">操作类型 0xA3</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">管理应用 0xC5</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">设备应用合规性管理消息</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">签名长度</td>
-<td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">HMAC</td>
-</tr>
-</tbody>
-</table>
-
-<p id="_4433db0a-e6b4-28ea-248d-fa9f7762ed5b">消息头（版本号 ～ 管理应用 0xC5）；合规性管理消息 PDU（设备应用合规性管理消息）；消息尾（签名长度 ～ HMAC）。</p>
-
-<p id="_a21cb685-b8ce-c659-ddaf-83372fc920fc">其中：</p>
-
-<p id="_f74b9b90-77fe-edec-912b-5b8c27392004">操作类型 0xA3 标识安全通道发送数据消息。</p>
-
-<p id="_4f6f6258-187a-5226-8991-0bcb01cf1010">管理应用标识 0xC5 指设备监察管理。</p>
-
-<p id="_cb51ff72-644a-b3cf-d1be-1ccd91be131f">本章对管理应用标识 0xC5 后面的管理消息 PDU 做出规范。</p>
-
-<p id="_f16c7932-7ded-28c6-2fb2-12d9d280888f">消息格式采用 XML 定义，本标准定义了最基本的数据结构，可在此基础上按实际需要拓展，所有消息的最高层类是 agent，每一种类型的消息都是该类的子类，agent 中定义了 VPN 设备的监察设备的唯一 ID 标识、IP 地址及其他描述信息，由管理应用层给监察设备分配 ID，作为监察设备接入网络的授权标识之一，管理应用层收到 VPN 设备的监察设备消息，需要鉴别消息格式，根据监察设备 ID 等条件判别其合法性，若格式有误，则拒绝处理并指示监察设备重发。</p>
-
-<p id="_e27de2b4-bb0a-d314-d03f-ecb376133fd8">VPN 设备监察管理的操作类型有 agent-config（VPN 设备的监察设备配置消息）、agent-rule（VPN 设备的监察设备规则消息）和 agent-alert（VPN 设备的监察设备告警）等。</p>
-</div>
-<div id="_af73c3d8-ee72-56b6-f78b-ac127b761219">
-<h2 id="_66e139d0-e0e8-c567-62d1-db2372a2c665">
-<a class="anchor" href="#_af73c3d8-ee72-56b6-f78b-ac127b761219"></a><a class="header" href="#_af73c3d8-ee72-56b6-f78b-ac127b761219">10.2　VPN 设备的监察设备配置消息</a>
-</h2>
-
-<p id="_ee605971-7f58-29b5-f584-432a2d4d85fc">VPN 设备的监察设备配置消息 agent-config 是管理应用层向监察设备下发的配置，直接作为 agent 的子类，主要涉及监察管理应用层对多个监察设备的管理、配置维护、策略规则下发等，定义了上联设备（servers 类）、心跳间隔、信息报告时间窗、时间戳等子类，servers 类中应包含多项 server 子类，通过 server 的元素值决定用于主用服务器还是其他用途，其消息格式定义如下：</p>
-
-<p id="_3264e37e-07f4-983e-7eda-288dfbd1189d">Agent-config＝\{更新时间（YYYY-MM-DD HH:MM:SS 格式）||上联设备配置（名称、ID、IP、端口）||VPN 设备的监察设备配置（VPN 设备的监察设备名称、ID、IP、端口）||心跳间隔||采样时间\}。</p>
-
-<figure id="_0d39382d-b493-f9a6-2ac8-e1bc813bb18c" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-config"</span> <span class="na">name=</span><span class="s">"VPN 设备的监察设备名称"</span> <span class="na">id=</span><span class="s">"VPN 设备的监察设备 id"</span> <span class="na">ip=</span><span class="s">"VPN 设备的监察设备 IP"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-config&gt;</span><br>    <span class="nt">&lt;update-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/update-time&gt;</span><br>    <span class="nt">&lt;servers&gt;</span><br>      <span class="nt">&lt;server</span> <span class="na">name=</span><span class="s">"上联设备名称"</span> <span class="na">ip=</span><span class="s">"上联设备 IP"</span> <span class="na">status=</span><span class="s">"1"</span> <span class="na">default=</span><span class="s">"yes"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/servers&gt;</span><br>    <span class="nt">&lt;client</span> <span class="na">name=</span><span class="s">"VPN 设备的监察设备名称"</span> <span class="na">id=</span><span class="s">"VPN 设备的监察设备 id"</span> <span class="na">ip=</span><span class="s">"VPN 设备的监察设备端 IP"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;interface&gt;</span>eth0<span class="nt">&lt;/interface&gt;</span><br>    <span class="nt">&lt;/client&gt;</span><br>    <span class="nt">&lt;global-sets&gt;</span><br>      <span class="nt">&lt;time-interval&gt;</span><br>        <span class="nt">&lt;heartbeat&gt;</span>30<span class="nt">&lt;/heartbeat&gt;</span><br>        <span class="nt">&lt;sample&gt;</span>120<span class="nt">&lt;/sample&gt;</span><br>      <span class="nt">&lt;/time-interval&gt;</span><br>    <span class="nt">&lt;/global-sets&gt;</span><br>  <span class="nt">&lt;/agent-config&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
-<figcaption class="SourceTitle">图1</figcaption></figure>
-
-
-<p id="_0c53ffa1-4525-7343-2577-e28512403882">详细消息定义参见 A.1。</p>
-</div>
-<div id="_bdbbe723-566f-81a0-3985-e79413c28091">
-<h2 id="_0fdb74a1-a089-8e99-fc85-7e2279571d2b">
-<a class="anchor" href="#_bdbbe723-566f-81a0-3985-e79413c28091"></a><a class="header" href="#_bdbbe723-566f-81a0-3985-e79413c28091">10.3　过滤规则消息</a>
-</h2>
-
-<p id="_0d4f3989-37b3-c436-0ea9-e0f25f4348d6">VPN 设备的监察设备过滤规则消息 agent-rule 直接作为 agent 的子类，是针对 IPSec 和 SSL 的 VPN 协议配置的抓包规则，定义了 VPN 设备的监察设备采集信息的一系列过滤规则，监察设备根据过滤规则决定采集哪些类型信息、无需采集哪些信息。目前规则为 TCP 443 端口，UDP 500 和 4 500 端口，而且，若抓到的算法属性值在过滤规则中已经定义，则认为属于合规的 VPN 连接，不需要上报到管理应用层。其消息格式定义如下：</p>
-
-<p id="_a6cd7d4f-8bd1-2320-60ce-d230c822683a">Agent-rule＝\{更新时间（YYYY-MM-DD HH:MM:SS 格式）||过滤规则表达式||IPSec/SSL 标识位||对称算法属性值||哈希算法属性值||认证算法属性值\}</p>
-
-<figure id="_fad4b090-eb98-9b31-bfc0-d873018d3acb" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-rule"</span> <span class="na">description=</span><span class="s">"agent config xml"</span> <span class="na">name=</span><span class="s">"*"</span> <span class="na">id=</span><span class="s">"*"</span> <span class="na">ip=</span><span class="s">"*"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-rule&gt;</span><br>    <span class="nt">&lt;update-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/update-time&gt;</span><br>    <span class="nt">&lt;localfilters&gt;</span><br>      <span class="nt">&lt;localfilter&gt;</span>过滤表达式<span class="nt">&lt;/localfilter&gt;</span><br>    <span class="nt">&lt;/localfilters&gt;</span><br>    <span class="nt">&lt;filters&gt;</span><br>      <span class="nt">&lt;filter&gt;</span><br>        <span class="nt">&lt;filter-name&gt;</span>VPNPROTOCOL<span class="nt">&lt;/filter-name&gt;</span><br>        <span class="nt">&lt;init-param&gt;</span><br>          <span class="nt">&lt;param-value&gt;</span>IPSEC<span class="nt">&lt;/param-value&gt;</span><br>          <span class="nt">&lt;param-value&gt;</span>SSL<span class="nt">&lt;/param-value&gt;</span><br>        <span class="nt">&lt;/init-param&gt;</span><br>      <span class="nt">&lt;/filter&gt;</span><br>    <span class="nt">&lt;/filters&gt;</span><br>    <span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"IPSEC"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>128<span class="nt">&lt;/sn&gt;</span><br>      <span class="nt">&lt;/arithmetic&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"HASH"</span><span class="nt">&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>2<span class="nt">&lt;/sn&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>20<span class="nt">&lt;/sn&gt;</span><br>      <span class="nt">&lt;/arithmetic&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"AUTH"</span><span class="nt">&gt;</span><br>        <span class="nt">&lt;sn&gt;</span>10<span class="nt">&lt;/sn&gt;</span><br>      <span class="nt">&lt;/arithmetic&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"GROUP"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br>    <span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"SSL"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br>  <span class="nt">&lt;/agent-rule&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
-<figcaption class="SourceTitle">图2</figcaption></figure>
-
-
-<p id="_d327bebc-b008-c79b-c98a-c93c729ff2a6">详细消息定义参见 A.2。</p>
-</div>
-<div id="_97417f55-a995-a9e6-7a4f-8b03aba06357">
-<h2 id="_4353aa9c-040d-e140-c0e6-5c5756de6e8c">
-<a class="anchor" href="#_97417f55-a995-a9e6-7a4f-8b03aba06357"></a><a class="header" href="#_97417f55-a995-a9e6-7a4f-8b03aba06357">10.4　VPN 设备的监察设备告警消息</a>
-</h2>
-
-<p id="_115c2918-6d57-bcc8-1dd2-5b4bc8e559bd">VPN 设备的监察设备告警消息 agent-alert 是 alert-reports 的子类，监察设备将违规 VPN 设备信息以告警信息上传到管理应用层，告警信息的格式定义如下：</p>
-
-<p id="_0a0daff0-7ca5-9641-baa1-315098ffdb89">Agent-report＝\{VPN 设备的监察设备探测起始时间（YYYY-MM-DD HH:MM:SS 格式）||探测结束时间（YYYY-MM-DD HH:MM:SS 格式）||IPSec/SSL 标识位||对称算法属性值||哈希算法属性值||认证算法属性值||组算法属性值||VPN 设备的监察设备 IP||上联设备 IP||VPN 设备的监察设备端口||上联设备端口||是否合法||是否为密码设备</p>
-
-<figure id="_171ba8d5-8a9d-37cf-9640-10b69f51979a" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">ip=</span><span class="s">"VPN 设备的监察设备 IP"</span> <span class="na">id=</span><span class="s">"VPN 设备的监察设备 id"</span> <span class="na">name=</span><span class="s">"VPN 设备的监察设备名称"</span> <span class="na">description=</span><span class="s">"agent.xml"</span> <span class="na">xmltype=</span><span class="s">"alert-report"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-reports&gt;</span><br>    <span class="nt">&lt;agent-report</span> <span class="na">type=</span><span class="s">"alert-report"</span> <span class="na">description=</span><span class="s">"report commu-alert"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;vpn&gt;</span><br>        <span class="nt">&lt;detecting-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/detecting-time&gt;</span><br>        <span class="nt">&lt;end-time&gt;</span>YYYY-MM-DD HH:MM:SS<span class="nt">&lt;/end-time&gt;</span><br>        <span class="nt">&lt;protocol&gt;</span>IPSEC<span class="nt">&lt;/protocol&gt;</span><br>        <span class="nt">&lt;arithmetic-enc&gt;</span>加密算法属性值<span class="nt">&lt;/arithmetic-enc&gt;</span><br>        <span class="nt">&lt;arithmetic-hash&gt;</span>杂凑算法属性值<span class="nt">&lt;/arithmetic-hash&gt;</span><br>        <span class="nt">&lt;arithmetic-auth&gt;</span>公钥算法属性值<span class="nt">&lt;/arithmetic-auth&gt;</span><br>        <span class="nt">&lt;arithmetic-group&gt;</span>组算法属性值<span class="nt">&lt;/arithmetic-group&gt;</span><br>        <span class="nt">&lt;sourceAddress&gt;</span>VPN 设备的监察设备 IP<span class="nt">&lt;/sourceAddress&gt;</span><br>        <span class="nt">&lt;destAddress&gt;</span>上联设备 IP<span class="nt">&lt;/destAddress&gt;</span><br>        <span class="nt">&lt;sourcePort&gt;</span>VPN 设备的监察设备端口<span class="nt">&lt;/sourcePort&gt;</span><br>        <span class="nt">&lt;destPort&gt;</span>上联设备端口<span class="nt">&lt;/destPort&gt;</span><br>        <span class="nt">&lt;isillegal&gt;</span>unknown<span class="nt">&lt;/isillegal&gt;</span><br>        <span class="nt">&lt;isdevice&gt;</span>unknown<span class="nt">&lt;/isdevice&gt;</span><br>      <span class="nt">&lt;/vpn&gt;</span><br>    <span class="nt">&lt;/agent-report&gt;</span><br>  <span class="nt">&lt;/agent-reports&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
-<figcaption class="SourceTitle">图3</figcaption></figure>
-
-
-<p id="_f2b6b4ba-a3bd-2c96-fc6a-63cc8ba4aa15">注：若 IPSec、SSL 协议标识位为 SSL，则算法属性值字段应为 SSL 算法套件 ID。</p>
-</div>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_0dffa562-1d77-bdcc-186d-9bbe82f10ab4">
+<div id="en-_0dffa562-1d77-bdcc-186d-9bbe82f10ab4" data-sc-lang="en">
 <h1 id="en-_c886b65f-0a93-3a0f-8415-61a6179ddc05">
 <a class="anchor" href="en-#_0dffa562-1d77-bdcc-186d-9bbe82f10ab4"></a><a class="header" href="en-#_0dffa562-1d77-bdcc-186d-9bbe82f10ab4">10　Message definitions for monitoring management of VPN equipment</a>
 </h1>
@@ -2723,44 +2720,8 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 </td>
 </tr></table>
 </div>
-</div></div>
 </div>
-<div class="sc-pair" id="_8009979f-885b-dbb8-49cd-09361f12d22b">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
-<h1 id="_89d3a931-8f0f-b77e-9bba-55328ec97b5a">
-<a class="anchor" href="#_8009979f-885b-dbb8-49cd-09361f12d22b"></a><a class="header" href="#_8009979f-885b-dbb8-49cd-09361f12d22b">11　附录 A（资料性附录）消息的 XML 定义举例</a>
-</h1>
-<div id="_7cc6ab74-cd67-29a1-9bbe-539a615936b4">
-<h2 id="_12a28a4c-99c7-07f9-c2c1-68dd9078fed9">
-<a class="anchor" href="#_7cc6ab74-cd67-29a1-9bbe-539a615936b4"></a><a class="header" href="#_7cc6ab74-cd67-29a1-9bbe-539a615936b4">11.1　A.1 VPN 设备的监察设备配置消息的 XML 定义</a>
-</h2>
-
-<figure id="_6a91b9c8-e699-f210-24db-2ad931b787fc" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-config"</span> <span class="na">name=</span><span class="s">"agent200801"</span> <span class="na">id=</span><span class="s">"agent200801"</span> <span class="na">ip=</span><span class="s">"192.168.47.221"</span><span class="nt">&gt;</span><br>  <span class="nt">&lt;agent-config&gt;</span><br>    <span class="nt">&lt;update-time&gt;</span>2007-12-21 02:29:17<span class="nt">&lt;/update-time&gt;</span><br>    <span class="nt">&lt;servers&gt;</span><br>      <span class="nt">&lt;server</span> <span class="na">name=</span><span class="s">"www.bss.org"</span> <span class="na">ip=</span><span class="s">"127.0.0.1"</span> <span class="na">status=</span><span class="s">"1"</span> <span class="na">default=</span><span class="s">"yes"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">/&gt;</span><br>      <span class="nt">&lt;server</span> <span class="na">name=</span><span class="s">"www.infosec"</span> <span class="na">ip=</span><span class="s">"127.0.0.1"</span> <span class="na">status=</span><span class="s">"0"</span> <span class="na">default=</span><span class="s">"no"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">/&gt;</span><br>    <span class="nt">&lt;/servers&gt;</span><br>    <span class="nt">&lt;client</span> <span class="na">name=</span><span class="s">"agent200801"</span> <span class="na">id=</span><span class="s">"agent200801"</span> <span class="na">ip=</span><span class="s">"127.0.0.1"</span> <span class="na">port=</span><span class="s">"1070"</span><span class="nt">&gt;</span><br>      <span class="nt">&lt;interface&gt;</span>eth0<span class="nt">&lt;/interface&gt;</span><br>    <span class="nt">&lt;/client&gt;</span><br>    <span class="nt">&lt;global-sets&gt;</span><br>      <span class="nt">&lt;time-interval&gt;</span><br>        <span class="nt">&lt;heartbeat&gt;</span>30<span class="nt">&lt;/heartbeat&gt;</span><br>        <span class="nt">&lt;sample&gt;</span>120<span class="nt">&lt;/sample&gt;</span><br>      <span class="nt">&lt;/time-interval&gt;</span><br>    <span class="nt">&lt;/global-sets&gt;</span><br>  <span class="nt">&lt;/agent-config&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
-<figcaption class="SourceTitle">图4</figcaption></figure>
-
-</div>
-<div id="_a8a530a4-208a-9e8f-86ac-c42fa66eb947">
-<h2 id="_2877934c-d29d-73a4-6bd4-cab4d4fa6a8f">
-<a class="anchor" href="#_a8a530a4-208a-9e8f-86ac-c42fa66eb947"></a><a class="header" href="#_a8a530a4-208a-9e8f-86ac-c42fa66eb947">11.2　A.2 VPN 设备的监察设备过滤规则消息的 XML 定义</a>
-</h2>
-
-<p id="_06de96db-3939-d4b2-27e0-ff98b6fc7864">过滤规则为 TCP 443 端口，UDP 500 和 4500 端口。</p>
-
-<figure id="_ee272e22-211f-ed79-f39b-e9e7954d75db" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">xmltype=</span><span class="s">"agent-rule"</span> <span class="na">description=</span><span class="s">"agent config xml"</span> <span class="na">name=</span><span class="s">"*"</span> <span class="na">id=</span><span class="s">"*"</span> <span class="na">ip=</span><span class="s">"*"</span><span class="nt">&gt;</span><br><span class="nt">&lt;agent-rule&gt;</span><br><span class="nt">&lt;update-time&gt;</span>2007-12-20 16:37:05<span class="nt">&lt;/update-time&gt;</span><br><span class="nt">&lt;localfilters&gt;</span><br><span class="nt">&lt;localfilter&gt;</span>(udp and port 500) or(tcp and port 443) or(udp and port 4 500)<span class="nt">&lt;/localfilter&gt;</span><br><span class="nt">&lt;/localfilters&gt;</span><br><span class="nt">&lt;filters&gt;</span><br><span class="nt">&lt;filter&gt;</span><br><span class="nt">&lt;filter-name&gt;</span>VPNPROTOCOL<span class="nt">&lt;/filter-name&gt;</span><br><span class="nt">&lt;init-param&gt;</span><br><span class="nt">&lt;param-value&gt;</span>IPSEC<span class="nt">&lt;/param-value&gt;</span><br><span class="nt">&lt;param-value&gt;</span>SSL<span class="nt">&lt;/param-value&gt;</span><br><span class="nt">&lt;/init-param&gt;</span><br><span class="nt">&lt;/filter&gt;</span><br><span class="nt">&lt;/filters&gt;</span><br><span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"IPSEC"</span><span class="nt">&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">&gt;</span><br><span class="nt">&lt;sn&gt;</span>128<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;/arithmetic&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"HASH"</span><span class="nt">&gt;</span><br><span class="nt">&lt;sn&gt;</span>2<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;sn&gt;</span>20<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;/arithmetic&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"AUTH"</span><span class="nt">&gt;</span><br><span class="nt">&lt;sn&gt;</span>10<span class="nt">&lt;/sn&gt;</span><br><span class="nt">&lt;/arithmetic&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"GROUP"</span><span class="nt">/&gt;</span><br><span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br><span class="nt">&lt;auth-arithmetic-mappings</span> <span class="na">type=</span><span class="s">"SSL"</span><span class="nt">&gt;</span><br><span class="nt">&lt;arithmetic</span> <span class="na">type=</span><span class="s">"ENC"</span><span class="nt">/&gt;</span><br><span class="nt">&lt;/auth-arithmetic-mappings&gt;</span><br><span class="nt">&lt;/agent-rule&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
-<figcaption class="SourceTitle">图5</figcaption></figure>
-
-</div>
-<div id="_a0722795-1296-5532-db00-0b146c263a8c">
-<h2 id="_49d2bf44-2b8c-4b1d-b40b-2d7343d914a2">
-<a class="anchor" href="#_a0722795-1296-5532-db00-0b146c263a8c"></a><a class="header" href="#_a0722795-1296-5532-db00-0b146c263a8c">11.3　A.3 VPN 设备的监察设备告警消息的 XML 定义</a>
-</h2>
-
-<figure id="_bf4a7817-7d8c-8bef-cb6c-42eaa0bd5840" class="sourcecode" spellcheck="false" translation="no"><pre><span class="cp">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span><br><span class="nt">&lt;agent</span> <span class="na">ip=</span><span class="s">"*"</span> <span class="na">id=</span><span class="s">"*"</span> <span class="na">name=</span><span class="s">"*"</span> <span class="na">description=</span><span class="s">"agent xml"</span> <span class="na">xmltype=</span><span class="s">"alert-report"</span><span class="nt">&gt;</span><br><span class="nt">&lt;agent-reports&gt;</span><br><span class="nt">&lt;agent-report</span> <span class="na">type=</span><span class="s">"alert-report"</span> <span class="na">description=</span><span class="s">"report commu-alert"</span><span class="nt">&gt;</span><br><span class="nt">&lt;vpn&gt;</span><br><span class="nt">&lt;detecting-time&gt;</span>2013-12-02 13:49:14<span class="nt">&lt;/detecting-time&gt;</span><br><span class="nt">&lt;end-time&gt;</span>2013-12-02 13:49:35<span class="nt">&lt;/end-time&gt;</span><br><span class="nt">&lt;protocol&gt;</span>IPSEC<span class="nt">&lt;/protocol&gt;</span><br><span class="nt">&lt;arithmetic-enc&gt;</span>5<span class="nt">&lt;/arithmetic-enc&gt;</span><br><span class="nt">&lt;arithmetic-hash&gt;</span>2<span class="nt">&lt;/arithmetic-hash&gt;</span><br><span class="nt">&lt;arithmetic-auth&gt;</span>3<span class="nt">&lt;/arithmetic-auth&gt;</span><br><span class="nt">&lt;arithmetic-group&gt;</span>2<span class="nt">&lt;/arithmetic-group&gt;</span><br><span class="nt">&lt;sourceAddress&gt;</span>*<span class="nt">&lt;/sourceAddress&gt;</span><br><span class="nt">&lt;destAddress&gt;</span>*<span class="nt">&lt;/destAddress&gt;</span><br><span class="nt">&lt;sourcePort&gt;</span>500<span class="nt">&lt;/sourcePort&gt;</span><br><span class="nt">&lt;destPort&gt;</span>500<span class="nt">&lt;/destPort&gt;</span><br><span class="nt">&lt;isillegal&gt;</span>unknown<span class="nt">&lt;/isillegal&gt;</span><br><span class="nt">&lt;isdevice&gt;</span>unknown<span class="nt">&lt;/isdevice&gt;</span><br><span class="nt">&lt;/vpn&gt;</span><br><span class="nt">&lt;/agent-report&gt;</span><br><span class="nt">&lt;/agent-reports&gt;</span><br><span class="nt">&lt;/agent&gt;</span></pre>
-<figcaption class="SourceTitle">图6</figcaption></figure>
-
-</div>
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div id="en-_9b8324d3-4b02-d75e-a629-ab3a56af8fd1">
+<div id="en-_9b8324d3-4b02-d75e-a629-ab3a56af8fd1" data-sc-lang="en">
 <h1 id="en-_e0145667-4153-4606-62e1-427e2bfb8848">
 <a class="anchor" href="en-#_9b8324d3-4b02-d75e-a629-ab3a56af8fd1"></a><a class="header" href="en-#_9b8324d3-4b02-d75e-a629-ab3a56af8fd1">11　Annex A (informative) Examples of XML definitions of messages</a>
 </h1>
@@ -2793,21 +2754,10 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <figcaption class="SourceTitle">Figure 6</figcaption></figure>
 
 </div>
-</div></div>
 </div>
-<div class="sc-pair">
-<div class="sc-lang sc-lang-zh" lang="zh"><br></div>
-<div class="sc-lang sc-lang-en" lang="en"><br></div>
-</div>
-<div class="sc-pair">
-<div class="sc-lang sc-lang-zh" lang="zh"><div>
-<h1 class="Section3" id="_14e63367-9906-2bc2-2ac9-cff85700f801">参考文献</h1>
-
-</div></div>
-<div class="sc-lang sc-lang-en" lang="en"><div>
+<br data-sc-lang="en"><div data-sc-lang="en">
 <h1 class="Section3" id="en-_e1736925-af68-36ef-104b-a2e7690b25a3">Bibliography</h1>
 
-</div></div>
 </div></main><script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     "HTML-CSS": {

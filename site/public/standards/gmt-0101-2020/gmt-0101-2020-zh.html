@@ -1680,15 +1680,15 @@ pre.sourcecode .gr {
   
   10.5　随机数测试方法
 </a></li>
-<li class="h1"><a href="#_67eec569-e595-755d-e6c2-86457b0b4f73">      
+<li class="h1"><a href="#_ecc46540-9918-2c28-d419-848d5a33f37c">      
   
   11　NEAU 协议实现的一致性和互操作性测试方法
 </a></li>
-<li class="h2"><a href="#_f0b8354b-1cb9-9ec4-1891-038ffa2712ae">      
+<li class="h2"><a href="#_7ca77098-9b23-cb3e-fab0-4e51cdfec2a8">      
   
   11.1　NEAU-A 测试方法
 </a></li>
-<li class="h2"><a href="#_98a16335-8959-8faa-9f64-4a585b4c645f">      
+<li class="h2"><a href="#_ca2149a5-f349-f79c-d33c-e3afe8fe0c6d">      
   
   11.2　NEAU-S 测试方法
 </a></li></ul></div>
@@ -1837,20 +1837,119 @@ pre.sourcecode .gr {
 <p id="_acc4d84d-c8ce-45eb-4447-b973b36ba85e">b) 测试平台获取随机数测试相关数据，包括被测设备执行 GB/T 33746.2—2017 中附录 C.3 或附录 C.4 或附录 D.3 中 NEAU 协议时所涉及的随机数及被测设备通过随机数测试接口按照 GB/T 32915 要求所采集的随机数样本，建议样本数量 1 000。</p>
 
 <p id="_320d8682-6058-95ac-aa4e-1a9cf44dffdc">c) 测试平台利用这些数据按照 GB/T 32915 的相关要求进行检测。</p>
-</div></div><div id="_67eec569-e595-755d-e6c2-86457b0b4f73"><h1 id="_3c529b4d-211d-90a8-3462-814b480d52c7"><a class="anchor" href="#_67eec569-e595-755d-e6c2-86457b0b4f73"></a><a class="header" href="#_67eec569-e595-755d-e6c2-86457b0b4f73">11　NEAU 协议实现的一致性和互操作性测试方法</a></h1><div id="_f0b8354b-1cb9-9ec4-1891-038ffa2712ae"><h2 id="_1abc2ca0-c096-29f7-8229-588f73cdfa7b"><a class="anchor" href="#_f0b8354b-1cb9-9ec4-1891-038ffa2712ae"></a><a class="header" href="#_f0b8354b-1cb9-9ec4-1891-038ffa2712ae">11.1　NEAU-A 测试方法</a></h2>
+</div></div><div id="_ecc46540-9918-2c28-d419-848d5a33f37c"><h1 id="_3c529b4d-211d-90a8-3462-814b480d52c7"><a class="anchor" href="#_ecc46540-9918-2c28-d419-848d5a33f37c"></a><a class="header" href="#_ecc46540-9918-2c28-d419-848d5a33f37c">11　NEAU 协议实现的一致性和互操作性测试方法</a></h1><div id="_7ca77098-9b23-cb3e-fab0-4e51cdfec2a8"><h2 id="_1abc2ca0-c096-29f7-8229-588f73cdfa7b"><a class="anchor" href="#_7ca77098-9b23-cb3e-fab0-4e51cdfec2a8"></a><a class="header" href="#_7ca77098-9b23-cb3e-fab0-4e51cdfec2a8">11.1　NEAU-A 测试方法</a></h2>
 
 <div id="_c330b592-ede4-a7ba-ed54-37fce160ca2e"><h3><a class="anchor" href="#_c330b592-ede4-a7ba-ed54-37fce160ca2e"></a><a class="header" href="#_c330b592-ede4-a7ba-ed54-37fce160ca2e">11.1.1　概述</a></h3>
 
 <p id="_3feead47-55ab-3384-8abb-18b899947a51">该项测试针对发送者（A）和接收者（B）。</p>
 </div>
 
-<div id="_27966ddc-13cd-5c99-966c-ef2391067bed"><h3><a class="anchor" href="#_27966ddc-13cd-5c99-966c-ef2391067bed"></a><a class="header" href="#_27966ddc-13cd-5c99-966c-ef2391067bed">11.1.2　发送者（A）测试方法</a></h3>
+<div id="_a39f177c-4f53-d60e-a8fb-3ed18ef239c0"><h3><a class="anchor" href="#_a39f177c-4f53-d60e-a8fb-3ed18ef239c0"></a><a class="header" href="#_a39f177c-4f53-d60e-a8fb-3ed18ef239c0">11.1.2　发送者（A）测试方法</a></h3>
 
 <p id="_b7070348-ad3d-9534-8e3f-62513c83384a">当支持 TTP 时，测试拓扑见图 1，需要基准设备接收者（B）、辅助设备 TTP 开展测试：</p>
 
 <p id="_c6234a5b-1475-0b51-5e37-8ad9ecd9d0f6">a) 搭建测试网络，被测设备、基准设备和辅助设备执行 NEAU-A 协议交互；</p>
 
-<p id="_83a581bc-4e3a-d307-73e2-fa3b06a0c311">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 ACT_REQ(TTP||N_A||Cert_A)、TAEP_REQ(N_A||N_B||Cert_A||Cert_B)和 VFY_REQ(N_A||N_B||Q_A||Res_A||Res_B||Sig_TTP||Sig_A||MacTag_A)等；</p>
+<p id="_39a85461-31b3-f603-c3c5-ca8bf3a8e839">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>ACT_REQ</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>TTP</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Cert</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>TAEP_REQ</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Cert</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Cert</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>VFY_REQ</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>Q</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Res</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Res</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Sig</mtext>
+      <mtext>TTP</mtext>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Sig</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>MacTag</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>等；</p>
 
 <p id="_a55fd06e-9fd6-639f-620e-bcf0ce3d51bd">c) 检查所获取的被测设备交互的数据是否符合 GB/T 33746.2—2017 中附录 C.3 中规定的发送者（A）应发送的数据。</p>
 
@@ -1858,18 +1957,118 @@ pre.sourcecode .gr {
 
 <p id="_446ff7e7-77c9-004e-11dc-6769bdeae9ee">a) 搭建测试网络，被测设备和基准设备执行 NEAU 协议交互；</p>
 
-<p id="_148c599f-5965-4d86-6fd7-946c25597bbc">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 ACT_REQ(TTP||N_A||Cert_A)和 VFY_REQ(N_A||N_B||Q_A||Sig_A||MacTag_A)等；</p>
+<p id="_c968c843-fdbe-8670-16dc-703886d90596">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>ACT_REQ</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>TTP</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Cert</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>VFY_REQ</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>Q</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Sig</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>MacTag</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>等；</p>
 
 <p id="_d5ff3387-d36e-ca72-54ee-3cc45cb7c78e">c) 检查所获取的被测设备交互的数据是否符合 GB/T 33746.2—2017 中附录 C.4 中规定的发送者（A）应发送的数据。</p>
 </div>
 
-<div id="_c8d4e2b6-272d-5793-0a4a-eb8d855dff0a"><h3><a class="anchor" href="#_c8d4e2b6-272d-5793-0a4a-eb8d855dff0a"></a><a class="header" href="#_c8d4e2b6-272d-5793-0a4a-eb8d855dff0a">11.1.3　接收者（B）测试方法</a></h3>
+<div id="_2899fddf-2808-b60c-cd2d-8531b0a9904d"><h3><a class="anchor" href="#_2899fddf-2808-b60c-cd2d-8531b0a9904d"></a><a class="header" href="#_2899fddf-2808-b60c-cd2d-8531b0a9904d">11.1.3　接收者（B）测试方法</a></h3>
 
 <p id="_f8b33bc8-365a-ff36-9cec-e8955b70c381">当支持 TTP 时，测试拓扑见图 3，需要基准设备发送者（A）、辅助设备 TTP 开展测试：</p>
 
 <p id="_7837103d-d8e9-5112-fc5a-fcf65b6e5eae">a) 搭建测试网络，被测设备、基准设备和辅助设备执行 NEAU 协议交互；</p>
 
-<p id="_af33ec1b-b4b2-2718-c8ea-40900df0d874">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 ACT_RES(TTP||N_B||N_A||Cert_B||Q_B||Sig_B)和 VFY_RES(MacTag_B)等；</p>
+<p id="_565a1337-74e9-232c-a02e-9ecff992205c">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>ACT_RES</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>TTP</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Cert</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>Q</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Sig</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>VFY_RES</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>MacTag</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>等；</p>
 
 <p id="_1b3047f3-3517-b42b-1b91-41484cc3e1bc">c) 检查所获取的被测设备交互的数据是否符合 GB/T 33746.2—2017 中附录 C.3 中规定的接收者（B）应发送的数据。</p>
 
@@ -1877,35 +2076,164 @@ pre.sourcecode .gr {
 
 <p id="_598c6155-c61b-14e4-e17e-fba0bda40f68">a) 搭建测试网络，被测设备和基准设备执行 NEAU 协议交互；</p>
 
-<p id="_b5e7ca50-ef5f-39d5-be88-047c3adcffa9">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 ACT_RES(TTP||N_B||N_A||Cert_B||Q_B||Sig_B)和 VFY_RES(MacTag_B)等；</p>
+<p id="_0f4bc355-33b8-d1ad-a856-bd1997dac44d">b) 获取被测设备执行 NEAU-A 协议交互过程中的数据，包括 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>ACT_RES</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>TTP</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Cert</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>Q</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>Sig</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>VFY_RES</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>MacTag</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>等；</p>
 
 <p id="_b6b6ab9f-b0ca-f00a-35ed-f1deee796563">c) 检查所获取的被测设备交互的数据是否符合 GB/T 33746.2—2017 中附录 C.4 中规定的接收者（B）应发送的数据。</p>
 </div>
-</div><div id="_98a16335-8959-8faa-9f64-4a585b4c645f"><h2 id="_58bde046-bb1f-d6a8-825a-ef98a3d8b85b"><a class="anchor" href="#_98a16335-8959-8faa-9f64-4a585b4c645f"></a><a class="header" href="#_98a16335-8959-8faa-9f64-4a585b4c645f">11.2　NEAU-S 测试方法</a></h2>
+</div><div id="_ca2149a5-f349-f79c-d33c-e3afe8fe0c6d"><h2 id="_58bde046-bb1f-d6a8-825a-ef98a3d8b85b"><a class="anchor" href="#_ca2149a5-f349-f79c-d33c-e3afe8fe0c6d"></a><a class="header" href="#_ca2149a5-f349-f79c-d33c-e3afe8fe0c6d">11.2　NEAU-S 测试方法</a></h2>
 
 <div id="_0b61e613-0932-e7df-2366-c4e68c2252e5"><h3><a class="anchor" href="#_0b61e613-0932-e7df-2366-c4e68c2252e5"></a><a class="header" href="#_0b61e613-0932-e7df-2366-c4e68c2252e5">11.2.1　概述</a></h3>
 
 <p id="_d00dde08-cede-ce8b-4b29-af197bcc68b9">该项测试针对发送者（A）和接收者（B）。</p>
 </div>
 
-<div id="_7f627506-cf9b-f094-7266-a6ef733e1213"><h3><a class="anchor" href="#_7f627506-cf9b-f094-7266-a6ef733e1213"></a><a class="header" href="#_7f627506-cf9b-f094-7266-a6ef733e1213">11.2.2　发送者（A）测试方法</a></h3>
+<div id="_7d071e4a-b4c6-0dcd-8d64-2114937e7690"><h3><a class="anchor" href="#_7d071e4a-b4c6-0dcd-8d64-2114937e7690"></a><a class="header" href="#_7d071e4a-b4c6-0dcd-8d64-2114937e7690">11.2.2　发送者（A）测试方法</a></h3>
 
 <p id="_ce80e4dc-1d02-80f2-327e-977d962f35ee">测试拓扑见图 2，需要基准设备接收者（B）开展测试：</p>
 
 <p id="_2e0b8ef4-e2a3-0beb-2bb7-d0082cb9535d">a) 搭建测试网络，被测设备和基准设备执行 NEAU 协议交互；</p>
 
-<p id="_3bbc88a3-ef74-add4-67ec-03d2f8dd0a5d">b) 获取被测设备执行 NEAU-S 协议交互过程中的数据，包括 ACT_REQ(N_A)和 VFY_REQ(N_A||N_B||EncData_A||MAC_A||MacTag_A)等；</p>
+<p id="_37d4478a-f2b8-40f6-bff3-6b8788dbc908">b) 获取被测设备执行 NEAU-S 协议交互过程中的数据，包括 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>ACT_REQ</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>VFY_REQ</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>EncData</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>MAC</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>MacTag</mtext>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>等；</p>
 
 <p id="_a88d2cd4-971f-6296-97fe-1dfb0be7cb7b">c) 检查所获取的被测设备交互的数据是否符合 GB/T 33746.2—2017 中附录 D.3 中规定的发送者（A）应发送的数据。</p>
 </div>
 
-<div id="_8e9fc0cc-8975-40d4-bc28-9e29b993b002"><h3><a class="anchor" href="#_8e9fc0cc-8975-40d4-bc28-9e29b993b002"></a><a class="header" href="#_8e9fc0cc-8975-40d4-bc28-9e29b993b002">11.2.3　接收者（B）测试方法</a></h3>
+<div id="_ab8be3f3-43c9-acd8-be63-78633714bad0"><h3><a class="anchor" href="#_ab8be3f3-43c9-acd8-be63-78633714bad0"></a><a class="header" href="#_ab8be3f3-43c9-acd8-be63-78633714bad0">11.2.3　接收者（B）测试方法</a></h3>
 
 <p id="_a7cfae7e-6311-9337-ac6c-2b17c2613bc2">测试拓扑见图 4，需要基准设备发送者（A）开展测试：</p>
 
 <p id="_485c9ffc-591a-6b05-ac38-7bd4cd775a16">a) 搭建测试网络，被测设备和基准设备执行 NEAU 协议交互；</p>
 
-<p id="_6cfd3954-2e06-91f7-85ee-64916a29947a">b) 获取被测设备执行 NEAU-S 协议交互过程中的数据，包括 ACT_RES(N_B||N_A||EncData_B||MAC_B)和 VFY_RES(MacTag_B)等；</p>
+<p id="_ce6ddc40-d3aa-18e4-c510-198122c57f1d">b) 获取被测设备执行 NEAU-S 协议交互过程中的数据，包括 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>ACT_RES</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>N</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>EncData</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>MAC</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>VFY_RES</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>MacTag</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>等；</p>
 
 <p id="_b958bb5a-b546-0db2-6401-df52cc52cc16">c) 检查所获取的被测设备交互的数据是否符合 GB/T 33746.2—2017 中附录 D.3 中规定的接收者（B）应发送的数据。</p>
 </div>

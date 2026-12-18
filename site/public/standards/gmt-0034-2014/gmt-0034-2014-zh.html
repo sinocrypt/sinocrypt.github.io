@@ -1832,25 +1832,22 @@ pre.sourcecode .gr {
   
   14.7　解除证书挂起流程
 </a></li>
-<li class="h1"><a href="#_eb6aaf4c-ca74-de31-00e3-6055a97e21f0">      
+<li class="h1"><a href="#_288240b3-02b8-7e9f-2fbd-1f35609630d6">      附录A　证书认证系统网络结构图</a></li>
+<li class="h2"><a href="#_ade5206d-4571-7b8a-9666-0b436178b78d">      
   
-  15　附录 A（资料性附录）证书认证系统网络结构图
+  A.1　当 RA 采用 C/S 模式时 CA 的网络结构
 </a></li>
-<li class="h2"><a href="#_ab46e328-60d4-50d5-3975-2424e7f71a1c">      
+<li class="h2"><a href="#_0b2a8b15-6db8-37df-ba53-e795234659ea">      
   
-  15.1　A.1 当 RA 采用 C/S 模式时 CA 的网络结构
+  A.2　当 RA 采用 B/S 模式时 CA 的网络结构
 </a></li>
-<li class="h2"><a href="#_ec75d1d3-89d1-6bb4-d9a3-da2a303ce5a0">      
+<li class="h2"><a href="#_b37a6548-69d4-7e6f-dabc-c88c5b144ecb">      
   
-  15.2　A.2 当 RA 采用 B/S 模式时 CA 的网络结构
+  A.3　CA 与远程 RA 的连接
 </a></li>
-<li class="h2"><a href="#_e2c67979-7e5b-9f1b-3465-bb2d1b1a0b0c">      
+<li class="h2"><a href="#_6b542dd9-4b7b-f18f-f479-dda07956085c">      
   
-  15.3　A.3 CA 与远程 RA 的连接
-</a></li>
-<li class="h2"><a href="#_4266642b-cc6e-3607-2e97-3294c9f0f058">      
-  
-  15.4　A.4 KMC 与多个 CA 的网络连接
+  A.4　KMC 与多个 CA 的网络连接
 </a></li>
 <li class="h1"><a href="#_0f3c1023-f412-0981-c386-4a6e525a969d">      参考文献</a></li></ul></div>
 
@@ -3427,26 +3424,26 @@ pre.sourcecode .gr {
 </div><div id="_9dfa369e-edef-eaee-1440-595f85f967ac"><h2 id="_28d3fafc-f5cd-9d48-c00a-a7d8bfe41bde"><a class="anchor" href="#_9dfa369e-edef-eaee-1440-595f85f967ac"></a><a class="header" href="#_9dfa369e-edef-eaee-1440-595f85f967ac">14.7　解除证书挂起流程</a></h2>
 
 <p id="_2389daf0-d649-cab1-309d-6f7ee113e3f5">证书挂起的提出者向 RA 提出解除证书挂起请求，RA 业务操作员审核解除挂起请求，若拒绝则告知失败原因，若通过则 RA 业务操作员将要解除挂起的数字证书和解除挂起请求发送 CA 系统，CA 系统将该证书信息从 CRL 列表中移除，并在 OCSP 响应服务器上将该证书的状态修改为“有效“。</p>
-</div></div><div id="_eb6aaf4c-ca74-de31-00e3-6055a97e21f0"><h1 id="_8f814b1f-2cbd-30c5-7d1c-d3560e8934f9"><a class="anchor" href="#_eb6aaf4c-ca74-de31-00e3-6055a97e21f0"></a><a class="header" href="#_eb6aaf4c-ca74-de31-00e3-6055a97e21f0">15　附录 A（资料性附录）证书认证系统网络结构图</a></h1><div id="_ab46e328-60d4-50d5-3975-2424e7f71a1c"><h2 id="_b4c0c02d-b17b-c163-b028-e275947ec797"><a class="anchor" href="#_ab46e328-60d4-50d5-3975-2424e7f71a1c"></a><a class="header" href="#_ab46e328-60d4-50d5-3975-2424e7f71a1c">15.1　A.1 当 RA 采用 C/S 模式时 CA 的网络结构</a></h2>
+</div></div><br /><div id="_288240b3-02b8-7e9f-2fbd-1f35609630d6" class="Section3"><h1 class="Annex" id="_1fa5d0ef-8b6c-9d0e-9958-74ccb5989d39"><a class="anchor" href="#_288240b3-02b8-7e9f-2fbd-1f35609630d6"></a><a class="header" href="#_288240b3-02b8-7e9f-2fbd-1f35609630d6"><b>附  录  A</b><br />（资料性）<br /><br /><b>证书认证系统网络结构图</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　证书认证系统网络结构图</p><div id="_ade5206d-4571-7b8a-9666-0b436178b78d"><h2 id="_6ba63a73-dfbc-b37d-5d33-b822169000d2"><a class="anchor" href="#_ade5206d-4571-7b8a-9666-0b436178b78d"></a><a class="header" href="#_ade5206d-4571-7b8a-9666-0b436178b78d">A.1　当 RA 采用 C/S 模式时 CA 的网络结构</a></h2>
 
-<p id="_5d703b94-d9d8-cf51-bdea-217254704d11">见图 A.1。</p>
+<p id="_19ed5677-f36c-a7f4-a790-169753d0631f">见图 A.1。</p>
 
-<p id="_ed7ff9c2-3053-a024-3dac-98bbae6d5020">[FIGURE] 图 A.1 RA 采用 C/S 模式时 CA 的网络结构示意图</p>
-</div><div id="_ec75d1d3-89d1-6bb4-d9a3-da2a303ce5a0"><h2 id="_7169aaea-6db3-3d05-2ee8-d44a8428f00a"><a class="anchor" href="#_ec75d1d3-89d1-6bb4-d9a3-da2a303ce5a0"></a><a class="header" href="#_ec75d1d3-89d1-6bb4-d9a3-da2a303ce5a0">15.2　A.2 当 RA 采用 B/S 模式时 CA 的网络结构</a></h2>
+<p id="_c79e0dad-9a0d-63e4-5917-fbd625a17fe4">[FIGURE] 图 A.1 RA 采用 C/S 模式时 CA 的网络结构示意图</p>
+</div><div id="_0b2a8b15-6db8-37df-ba53-e795234659ea"><h2 id="_c6537097-bb6b-25b1-6671-7730d46af137"><a class="anchor" href="#_0b2a8b15-6db8-37df-ba53-e795234659ea"></a><a class="header" href="#_0b2a8b15-6db8-37df-ba53-e795234659ea">A.2　当 RA 采用 B/S 模式时 CA 的网络结构</a></h2>
 
-<p id="_bac657aa-b7c8-0774-8350-7e09837e8ca9">见图 A.2。</p>
+<p id="_0f682595-e008-ea02-cf40-a46049026719">见图 A.2。</p>
 
-<p id="_d54ba884-e4d9-4e7c-468c-a7cef9092c61">[FIGURE] 图 A.2 RA 采用 B/S 模式时 CA 的网络结构示意图</p>
-</div><div id="_e2c67979-7e5b-9f1b-3465-bb2d1b1a0b0c"><h2 id="_8a4a0746-73b8-fb4a-87b0-796e32f07448"><a class="anchor" href="#_e2c67979-7e5b-9f1b-3465-bb2d1b1a0b0c"></a><a class="header" href="#_e2c67979-7e5b-9f1b-3465-bb2d1b1a0b0c">15.3　A.3 CA 与远程 RA 的连接</a></h2>
+<p id="_faa8e9d4-9385-eea4-52ba-612ebe59817e">[FIGURE] 图 A.2 RA 采用 B/S 模式时 CA 的网络结构示意图</p>
+</div><div id="_b37a6548-69d4-7e6f-dabc-c88c5b144ecb"><h2 id="_9b0278d1-413c-931f-d611-140f6f003a00"><a class="anchor" href="#_b37a6548-69d4-7e6f-dabc-c88c5b144ecb"></a><a class="header" href="#_b37a6548-69d4-7e6f-dabc-c88c5b144ecb">A.3　CA 与远程 RA 的连接</a></h2>
 
-<p id="_a7291992-be42-03bb-e2c2-cc6467f3d13d">见图 A.3。</p>
+<p id="_7a2f58cf-ce05-fe73-976a-10a766748e91">见图 A.3。</p>
 
-<p id="_73cbd96f-66ff-15a4-c39a-222c8d39c6ff">[FIGURE] 图 A.3 CA 与远程 RA 的连接示意图</p>
-</div><div id="_4266642b-cc6e-3607-2e97-3294c9f0f058"><h2 id="_a33001e3-6581-4fe0-a247-d87a44eba2a3"><a class="anchor" href="#_4266642b-cc6e-3607-2e97-3294c9f0f058"></a><a class="header" href="#_4266642b-cc6e-3607-2e97-3294c9f0f058">15.4　A.4 KMC 与多个 CA 的网络连接</a></h2>
+<p id="_bc3c19b5-e0cc-58ce-e699-e90bc848070c">[FIGURE] 图 A.3 CA 与远程 RA 的连接示意图</p>
+</div><div id="_6b542dd9-4b7b-f18f-f479-dda07956085c"><h2 id="_8719dc2f-c94d-cde8-48c9-a66efdfb822b"><a class="anchor" href="#_6b542dd9-4b7b-f18f-f479-dda07956085c"></a><a class="header" href="#_6b542dd9-4b7b-f18f-f479-dda07956085c">A.4　KMC 与多个 CA 的网络连接</a></h2>
 
-<p id="_ff03fe4f-750a-aefc-2b77-efaccbcd1ebb">见图 A.4。</p>
+<p id="_dfcdfc42-ee36-040e-255b-33f06cb8360a">见图 A.4。</p>
 
-<p id="_db4416bf-7154-7fcc-6675-4e42224d4372">[FIGURE] 图 A.4 KMC 与多个 CA 的网络连接示意图</p>
+<p id="_c106f64c-fad0-1f64-379e-69d11b48f218">[FIGURE] 图 A.4 KMC 与多个 CA 的网络连接示意图</p>
 </div></div><br /><div><h1 class="Section3" id="_0f3c1023-f412-0981-c386-4a6e525a969d">参考文献</h1>
 
 <p id="_3328f555-e5f4-aceb-6cea-72a7345c272c">[1]　GB/T 25056—2010　信息安全技术　证书认证系统密码及其相关安全技术规范.</p>

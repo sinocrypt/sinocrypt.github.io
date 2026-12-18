@@ -1698,49 +1698,36 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
   
   3　前　言
 </a></li>
-<li class="h1"><a href="#_2265ff12-83b7-228a-fc37-11852be25ad1">      
+<li class="h1"><a href="#_73ebb46e-37ca-32aa-045e-df8195292c2b">      
   
   4　参数定义
 </a></li>
-<li class="h1"><a href="#_aa42daf7-c1ad-a453-4b39-eb0fe9622990">      
+<li class="h1"><a href="#_b696bc59-1faa-7490-2bd5-4c21cb073f26">      附录A　数字签名与验证示例</a></li>
+<li class="h2"><a href="#_5c914cf9-fe5b-b1c6-1748-a65969ee80c3">      
   
-  5　附录 A（资料性）数字签名与验证示例
+  A.1　一般要求
 </a></li>
-<li class="h2"><a href="#_f21ee217-f441-7ff6-5993-1b26fef91cdd">      
+<li class="h2"><a href="#_8559bf4a-c202-1850-660c-88cadb0dc8c6">      
   
-  5.1　A.1 一般要求
+  A.2　SM2 椭圆曲线数字签名
 </a></li>
-<li class="h2"><a href="#_84ae5375-cfed-5f9b-12d5-f7e5cb48d665">      
+<li class="h1"><a href="#_0437498d-6a8f-65ad-ccc8-191dc3da8d3d">      附录B　密钥交换及验证示例</a></li>
+<li class="h2"><a href="#_57f5bb78-a950-e070-232d-93c8fc96ee1b">      
   
-  5.2　A.2 SM2 椭圆曲线数字签名
+  B.1　一般要求
 </a></li>
-<li class="h1"><a href="#_6ffeac7b-2f38-f320-abce-1ab90d696df8">      
+<li class="h2"><a href="#_c85300be-1c37-07ed-448e-6dadffe2ef8d">      
   
-  6　附录 B（资料性）密钥交换及验证示例
+  B.2　SM2 椭圆曲线密钥交换协议
 </a></li>
-<li class="h2"><a href="#_81848637-1465-52bc-a6d5-5a60b81c22f3">      
+<li class="h1"><a href="#_9f563715-461b-de9c-f002-8e2052e7bb30">      附录C　消息加解密示例</a></li>
+<li class="h2"><a href="#_e78e85f5-f11d-b915-49a5-06d9065351ef">      
   
-  6.1　B.1 一般要求
+  C.1　一般要求
 </a></li>
-<li class="h2"><a href="#_1f1a457d-dc2c-76fa-b6b8-7c42c0a9caa6">      
+<li class="h2"><a href="#_35653777-ea02-cece-fa4c-95610e90d71b">      
   
-  6.2　B.2 SM2 椭圆曲线密钥交换协议
-</a></li>
-<li class="h1"><a href="#_1233675d-91f5-bf3c-530e-b2998abf4638">      
-  
-  7　附录 C（资料性）消息加解密示例
-</a></li>
-<li class="h2"><a href="#_56b0acd0-02f5-cad1-8dbd-82610bd68979">      
-  
-  7.1　C.1 一般要求
-</a></li>
-<li class="h2"><a href="#_329b2818-10c6-aba8-f464-2f8b4eacca6f">      
-  
-  7.2　C.2 SM2 椭圆曲线消息加解密
-</a></li>
-<li class="h1"><a href="#_ae924cb3-2773-da8f-bb40-94ceb29dba22">      
-  
-  索引
+  C.2　SM2 椭圆曲线消息加解密
 </a></li>
 </ul>
 </div>
@@ -1868,535 +1855,3118 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="_8fc0d2f9-bb4f-3916-8977-f96dd0dc59a7">本部分起草单位：北京华大信安科技有限公司、中国人民解放军信息工程大学、中国科学院数据与通信保护研究教育中心。</p>
 <p id="_6a86bf19-c117-5a8b-db41-997d95923a06">本部分主要起草人：陈建华、祝跃飞、叶顶峰、胡磊、裴定一、彭国华、张亚娟、张振峰。</p>
 </div>
-<div id="_2265ff12-83b7-228a-fc37-11852be25ad1" data-sc-lang="zh">
+<div id="_73ebb46e-37ca-32aa-045e-df8195292c2b" data-sc-lang="zh">
 <h1 id="_73882346-3b18-b374-7dab-b3ec70417bd1">
-<a class="anchor" href="#_2265ff12-83b7-228a-fc37-11852be25ad1"></a><a class="header" href="#_2265ff12-83b7-228a-fc37-11852be25ad1">4　参数定义</a>
+<a class="anchor" href="#_73ebb46e-37ca-32aa-045e-df8195292c2b"></a><a class="header" href="#_73ebb46e-37ca-32aa-045e-df8195292c2b">4　参数定义</a>
 </h1>
 <p id="_c8a6f47f-0035-abf4-4c59-fffd61498ec8">SM2 使用素域 256 位椭圆曲线。</p>
-<p id="_fb57dfbc-9c1e-1581-dc05-0939dda2a71f">椭圆曲线方程：y^2 = x^3 + ax + b</p>
+<p id="_21085aee-93ed-4df9-c8a5-89f18782016d">椭圆曲线方程：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p>
 <p id="_6d7e4cb7-8e94-c2fa-8686-a6cd1eca07f2">曲线参数：</p>
-<p id="_416f54d1-a721-8c83-50d4-e467f72b07f1">p = FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
-<p id="_43e1751c-bf9f-a24e-7ea2-922bc4991e30">a = FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
-<p id="_0f981eac-4541-6e35-c6fa-8ee624bbcd7d">b = 28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
-<p id="_9d3ea8fe-ad8b-68c1-9b45-f6c7086bd119">n = FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
-<p id="_547f5882-57b3-5adf-50e3-bc7a123c64da">x_G = 32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
-<p id="_b309011a-3300-5223-3962-681659c6c2b3">y_G = BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
+<p id="_a588c936-f0d2-8981-6265-4e7416144b14"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>p</mi>
+</math></span> = FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
+<p id="_d63797f5-b59c-a65e-9f4c-fd24dcbcc3c7"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>a</mi>
+</math></span> = FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
+<p id="_2ae8c3d3-15ac-048e-aa07-7ff938d59c71"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>b</mi>
+</math></span> = 28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
+<p id="_3988fbba-2b67-6da4-f3d4-2bfd528fa3d7"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span> = FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
+<p id="_63668cae-bab8-490f-e9e7-31b9219e1659"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>G</mi>
+  </msub>
+</math></span> = 32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
+<p id="_f07432f9-fd34-ff27-a6cd-8dbd1bb96271"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>G</mi>
+  </msub>
+</math></span> = BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
 </div>
-<div id="_aa42daf7-c1ad-a453-4b39-eb0fe9622990" data-sc-lang="zh">
-<h1 id="_7e691791-6c77-c3b7-4493-910a18866816">
-<a class="anchor" href="#_aa42daf7-c1ad-a453-4b39-eb0fe9622990"></a><a class="header" href="#_aa42daf7-c1ad-a453-4b39-eb0fe9622990">5　附录 A（资料性）数字签名与验证示例</a>
+<br data-sc-lang="zh"><div id="_b696bc59-1faa-7490-2bd5-4c21cb073f26" class="Section3" data-sc-lang="zh">
+<h1 class="Annex" id="_9d9a3835-2c22-8233-4f48-10836c34c387">
+<a class="anchor" href="#_b696bc59-1faa-7490-2bd5-4c21cb073f26"></a><a class="header" href="#_b696bc59-1faa-7490-2bd5-4c21cb073f26"><b>附  录  A</b><br>（资料性）<br><br><b>数字签名与验证示例</b></a>
 </h1>
-<div id="_f21ee217-f441-7ff6-5993-1b26fef91cdd">
-<h2 id="_03d3739f-60e0-cd6a-7dc4-cc129ff50be5">
-<a class="anchor" href="#_f21ee217-f441-7ff6-5993-1b26fef91cdd"></a><a class="header" href="#_f21ee217-f441-7ff6-5993-1b26fef91cdd">5.1　A.1 一般要求</a>
+<p style="display:none;" class="variant-title-toc">附录A　数字签名与验证示例</p>
+<div id="_5c914cf9-fe5b-b1c6-1748-a65969ee80c3">
+<h2 id="_cf2d0457-dab8-6ecb-73bc-a653872ccff1">
+<a class="anchor" href="#_5c914cf9-fe5b-b1c6-1748-a65969ee80c3"></a><a class="header" href="#_5c914cf9-fe5b-b1c6-1748-a65969ee80c3">A.1　一般要求</a>
 </h2>
 
-<p id="_5aee90cd-5140-342b-7ea3-272728f5812c">本附录选用 GM/T 0004—2012《SM3 密码杂凑算法》给出的密码杂凑函数，其输入是长度小于 2^24 的消息比特串，输出是长度为 256 比特的杂凑值，记为 H_256(·)。</p>
+<p id="_8d98f333-58b0-ab7b-e03d-679fa95e21b4">本附录选用 GM/T 0004—2012《SM3 密码杂凑算法》给出的密码杂凑函数，其输入是长度小于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>24</mn>
+  </msup>
+</math></span> 的消息比特串，输出是长度为 256 比特的杂凑值，记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mi>·</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>。</p>
 
-<p id="_973b5c88-e94e-f6b4-0d93-9b1b3d333daa">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+<p id="_65757070-b430-078b-371c-f0e72cd4910e">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
 
-<p id="_f2786af4-4ff2-0dd7-064f-ebec04d58ef7">本附录中，消息采用 ASCII 编码。</p>
+<p id="_08210978-4ae7-0ba7-621a-3ee377a1e22e">本附录中，消息采用 ASCII 编码。</p>
 
-<p id="_9c97b213-763a-6b50-90da-2c1e459385ac">设 ID_A 的 ASCII 编码为：31323334 35363738 31323334 35363738，ENTL_A = 0080。</p>
+<p id="_7991df57-7f44-de32-f424-5c4110a06d1e">设 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>A</mi>
+  </msub>
+</math></span> 的 ASCII 编码为：31323334 35363738 31323334 35363738，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ENTL</mtext>
+    <mi>A</mi>
+  </msub>
+</math></span> = 0080。</p>
 </div>
-<div id="_84ae5375-cfed-5f9b-12d5-f7e5cb48d665">
-<h2 id="_42870799-1a0c-67a3-4c89-eafe81ef9dab">
-<a class="anchor" href="#_84ae5375-cfed-5f9b-12d5-f7e5cb48d665"></a><a class="header" href="#_84ae5375-cfed-5f9b-12d5-f7e5cb48d665">5.2　A.2 SM2 椭圆曲线数字签名</a>
+<div id="_8559bf4a-c202-1850-660c-88cadb0dc8c6">
+<h2 id="_675396ed-726f-718a-953b-cc6acfdc7517">
+<a class="anchor" href="#_8559bf4a-c202-1850-660c-88cadb0dc8c6"></a><a class="header" href="#_8559bf4a-c202-1850-660c-88cadb0dc8c6">A.2　SM2 椭圆曲线数字签名</a>
 </h2>
 
-<p id="_e649aec7-8598-1e4c-48d1-65638172d7f2">椭圆曲线方程为：y^2 = x^3 + ax + b</p>
+<p id="_904c57b6-26e6-884b-3229-d88b2a2e294d">椭圆曲线方程为：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p>
 
-<p id="_39f5e415-b3c0-d6ea-757d-12272fc048b9">示例：F_p—256</p>
+<p id="_effde1ac-7d5a-1c14-c8ad-a70f142d3f5b">示例：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+</math></span>—256</p>
 
-<p id="_2ace2f1e-98da-0964-5021-202ad30852e5">素数 p：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
+<p id="_3da147a7-4f37-d364-8576-30a509e225c9">素数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>p</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
 
-<p id="_bbb93947-c0b0-23d6-c117-29b3174dfc8f">系数 a：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
+<p id="_8942e918-2d44-e438-afe5-0919a4e40323">系数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>a</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
 
-<p id="_91146a6e-fed0-ec30-308c-c96c48396247">系数 b：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
+<p id="_b9ddcb49-566d-d1e3-5693-66c6340500bd">系数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>b</mi>
+</math></span>：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
 
-<p id="_d8ec4c21-e177-81bc-6885-7a80bf932fef">基点 G = (x_G, y_G)，其阶记为 n。</p>
+<p id="_515661b8-b3a9-1b0e-9604-895966437b47">基点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>G</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>G</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>G</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>，其阶记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>。</p>
 
-<p id="_c5fa74fa-8932-ebc2-b04e-77c028d7505d">坐标 x_G：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
+<p id="_87b6f6be-448c-ab4e-a0b5-86969f1f5a5b">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
 
-<p id="_778d52c9-0f53-14a7-64fd-42fb7be758c4">坐标 y_G：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
+<p id="_9c97e847-0888-8d03-f1b8-f0fb53f9ba09">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
 
-<p id="_8c563d55-b4bd-8692-f324-bc1cc660723b">阶 n：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
+<p id="_9579435a-338c-b6fe-cb91-49f82935a8d9">阶 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
 
-<p id="_ff71f0de-ccf4-6dc4-5d6b-c69f8dcbff49">待签名的消息 M：message digest</p>
+<p id="_5081be6d-1c7f-59af-6a20-bdd119bd2b2d">待签名的消息 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span>：message digest</p>
 
-<p id="_92a8f8b6-d8e5-f5ee-887f-afd1eeb920f3">M 的 ASCII 码表示为：6D657373 61676520 64696765 7374</p>
+<p id="_8757ce5e-511f-d5e8-9675-d1ded5a3def1"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> 的 ASCII 码表示为：6D657373 61676520 64696765 7374</p>
 
-<p id="_0af746a2-706f-67a6-3f43-c80ef3edcf9d">私钥 d_A：3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8</p>
+<p id="_927037b6-7e7a-a2e2-48d1-289744761e9c">私钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>d</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8</p>
 
-<p id="_1be40be0-760e-3070-26ff-3f9ecad7c4ff">公钥 P_A = (x_A, y_A)：</p>
+<p id="_fb65e2a2-dcc4-5a97-ace7-2d19dadfe278">公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_3025180e-0be4-2d2f-ecef-43ca924607bd">坐标 x_A：09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020</p>
+<p id="_d9f41424-946b-d527-3a0e-49a11cd34629">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020</p>
 
-<p id="_5cdb7597-a8c4-84d4-0323-2ff1ad7e51f9">坐标 y_A：CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13</p>
+<p id="_16c5533c-9ee1-e1e1-e81e-6dba120dbf6a">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13</p>
 
-<p id="_c833c93d-5e80-b34c-be9d-5cfce8e9cc1d">杂凑值 Z_A：H_256(ENTL_A || ID_A || a || b || x_G || y_G || x_A || y_A)：</p>
+<p id="_89521319-85d4-85e4-72f9-2fe87588bf09">杂凑值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>ENTL</mtext>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <mi>a</mi>
+    <mi>‖</mi>
+    <mi>b</mi>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mi>G</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>G</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_967111a5-b8c4-123c-fe37-ce4df90784a4">Z_A = B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3</p>
+<p id="_94970430-570c-4fcb-791e-538e9a2388e4"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+</math></span> = B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3</p>
 
-<p id="_32f6c07b-d83a-e793-06ea-c7d265185ced">签名各步骤中的有关值：</p>
+<p id="_7daef3d4-4a06-1e4d-d2d9-610351e7a2b2">签名各步骤中的有关值：</p>
 
-<p id="_d2e64b65-6987-ddaa-c1ab-a8862df6e5c1">M̄ = Z_A || M：</p>
+<p id="_cceedcdc-1c65-9f3c-a9d8-4ba54f0c537f"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mover>
+    <mi>M</mi>
+    <mo>¯</mo>
+  </mover>
+  <mo>=</mo>
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+  <mi>‖</mi>
+  <mi>M</mi>
+</math></span>：</p>
 
-<p id="_1a5ab0b2-6601-3c7d-36c2-2f05c5f6bd99">B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3</p>
+<p id="_42f041c9-ba2a-a08e-01b6-78b7518d063e">B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3</p>
 
-<p id="_58f9bd84-f059-e684-7f5c-40003f7ed62c">6D657373 61676520 64696765 7374</p>
+<p id="_2a9970ba-e3c5-19ad-0b83-5a9ee0a98711">6D657373 61676520 64696765 7374</p>
 
-<p id="_6403e6d4-eedc-24c3-15a3-5a5911f751ed">密码杂凑函数值 e：H_256(M̄)：F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31 F4486FDF C0D28640</p>
+<p id="_fb83a4b6-f209-085c-178c-b6f58ce87c26">密码杂凑函数值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>e</mi>
+</math></span>：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mover>
+      <mi>M</mi>
+      <mo>¯</mo>
+    </mover>
+    <mo>)</mo>
+  </mrow>
+</math></span>：F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31 F4486FDF C0D28640</p>
 
-<p id="_28a463ed-4758-74b5-69e0-27fa3c2bdc8d">产生随机数 k：59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D EAC1BC21</p>
+<p id="_ce06c6da-7eab-ab05-eb3e-a31314eec63f">产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+</math></span>：59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D EAC1BC21</p>
 
-<p id="_6bcb6ff7-8e12-08e9-57cd-62ac0037dd72">计算椭圆曲线点 (x_1, y_1) = [k]G：</p>
+<p id="_2f6a49ac-477d-1644-59a7-fce168b5875c">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>k</mi>
+    <mo>]</mo>
+  </mrow>
+  <mi>G</mi>
+</math></span>：</p>
 
-<p id="_90989a19-90d9-0352-54ef-f873e7a7b035">坐标 x_1：04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
+<p id="_62b17b75-bee9-b0bf-940c-342ec0212e24">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>：04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
 
-<p id="_a8393963-af85-a125-1078-d35d1079a346">坐标 y_1：E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
+<p id="_edf363f3-281c-c3d2-a685-c9596dacea8a">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>：E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
 
-<p id="_f99e5f77-d572-1f76-4416-634dc285c22f">计算 r = (e + x_1) mod n：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3</p>
+<p id="_955b4c97-ce4f-6e0a-dd63-dda52841dc18">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>r</mi>
+  <mo>=</mo>
+  <mrow>
+    <mrow>
+      <mo>(</mo>
+      <mi>e</mi>
+      <mo>+</mo>
+      <msub>
+        <mi>x</mi>
+        <mn>1</mn>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mi>mod</mi>
+    <mi>n</mi>
+  </mrow>
+</math></span>：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3</p>
 
-<p id="_44bafbbe-2f28-e20f-d4a3-50efe6abbe44">(1 + d_A)^-1：4DFE9D9C 1F5901D4 E6F58E4E C3D04567 822D2550 F9B88E82 6D1B5B3A B9CD0FE0</p>
+<p id="_7f00bd3b-f9fc-c89e-8a94-04d53613ae1e"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mrow>
+      <mo>(</mo>
+      <mn>1</mn>
+      <mo>+</mo>
+      <msub>
+        <mi>d</mi>
+        <mi>A</mi>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mrow>
+      <mo>−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span>：4DFE9D9C 1F5901D4 E6F58E4E C3D04567 822D2550 F9B88E82 6D1B5B3A B9CD0FE0</p>
 
-<p id="_7a775908-b41d-8abf-be6c-88da12b11275">计算 s = 1 + d_A)^-1 · (k − r·d_A<a id="_22078d1f-a2fe-2b2b-050a-009c86e26ecb"></a> mod n：B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD 1F7F42D4 840B69C4 85BBC1AA</p>
+<p id="_aa65fb94-f5dd-74df-f9ee-15e5a96f9db0">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>s</mi>
+  <mo>=</mo>
+  <mrow>
+    <mrow>
+      <mo>(</mo>
+      <msup>
+        <mrow>
+          <mo>(</mo>
+          <mn>1</mn>
+          <mo>+</mo>
+          <msub>
+            <mi>d</mi>
+            <mi>A</mi>
+          </msub>
+          <mo>)</mo>
+        </mrow>
+        <mrow>
+          <mo>−</mo>
+          <mn>1</mn>
+        </mrow>
+      </msup>
+      <mi>·</mi>
+      <mrow>
+        <mo>(</mo>
+        <mi>k</mi>
+        <mo>−</mo>
+        <mi>r</mi>
+        <mi>·</mi>
+        <msub>
+          <mi>d</mi>
+          <mi>A</mi>
+        </msub>
+        <mo>)</mo>
+      </mrow>
+      <mo>)</mo>
+    </mrow>
+    <mi>mod</mi>
+    <mi>n</mi>
+  </mrow>
+</math></span>：B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD 1F7F42D4 840B69C4 85BBC1AA</p>
 
-<p id="_c458a8ae-19a8-a3bc-335f-fc1c0cffbe18">消息 M 的签名为 (r, s)：</p>
+<p id="_a944db60-af23-3859-de49-e479037ac6e3">消息 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> 的签名为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>(</mo>
+    <mi>r</mi>
+    <mo>,</mo>
+    <mi>s</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_86a6f269-92c0-48c0-2d03-b5672d7816a3">值 r：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3</p>
+<p id="_da616f1e-8f85-4670-08f6-7d04c5ea4f93">值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>r</mi>
+</math></span>：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3</p>
 
-<p id="_7bb9c2dc-c6c5-84c7-f84e-301639804fe7">值 s：B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD 1F7F42D4 840B69C4 85BBC1AA</p>
+<p id="_48f783db-a764-a307-5506-a62714bade32">值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>s</mi>
+</math></span>：B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD 1F7F42D4 840B69C4 85BBC1AA</p>
 
-<p id="_f46c8e0f-37e7-09d8-cbcd-f445719191ef">验证签名步骤中的有关值：</p>
+<p id="_9827ac25-55cf-c5ae-498a-c5ec7f0731c5">验证签名步骤中的有关值：</p>
 
-<p id="_85c68009-82f6-3ecc-8c3c-f50d65c2afbc">密码杂凑函数值 e′：H_256(M̄)：F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31 F4486FDF C0D28640</p>
+<p id="_db1dd67f-ebe9-6d9b-2489-0bd79e68efcd">密码杂凑函数值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>e</mi>
+  <mo>′</mo>
+</math></span>：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mover>
+      <mi>M</mi>
+      <mo>¯</mo>
+    </mover>
+    <mo>)</mo>
+  </mrow>
+</math></span>：F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31 F4486FDF C0D28640</p>
 
-<p id="_ac08f969-80d3-3f47-469b-9293f5da3f38">计算 t = (r′ + s′) mod n：A756E531 27F3F43B 851C47CF EEFD9E43 A2D133CA 258EF4EA 73FBF468 3ACDA13A</p>
+<p id="_29ef627f-d9d4-2667-f74a-461a1b283dd5">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>t</mi>
+  <mo>=</mo>
+  <mrow>
+    <mrow>
+      <mo>(</mo>
+      <mi>r</mi>
+      <mo>′</mo>
+      <mo>+</mo>
+      <mi>s</mi>
+      <mo>′</mo>
+      <mo>)</mo>
+    </mrow>
+    <mi>mod</mi>
+    <mi>n</mi>
+  </mrow>
+</math></span>：A756E531 27F3F43B 851C47CF EEFD9E43 A2D133CA 258EF4EA 73FBF468 3ACDA13A</p>
 
-<p id="_cc82bfaf-d93d-59fd-ff2c-3a1a2b29597f">计算椭圆曲线点 (x_1′, y_1′) = [s′]G + [t]P_A：</p>
+<p id="_84771ba0-827c-a9bb-5379-901f3173c840">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>′</mo>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>′</mo>
+    <mo>)</mo>
+  </mrow>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>s</mi>
+    <mo>′</mo>
+    <mo>]</mo>
+  </mrow>
+  <mi>G</mi>
+  <mo>+</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>t</mi>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：</p>
 
-<p id="_7cde4e09-1d8b-e243-e985-8ab50c0a153a">坐标 x_1′：04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
+<p id="_470e6423-a407-35b7-73b1-3156c5f88543">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>′</mo>
+</math></span>：04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
 
-<p id="_5b9b6b6b-66e1-7aec-d48b-40911b8c4186">坐标 y_1′：E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
+<p id="_05e644ab-fe83-7092-6065-7c3d4b75bd8f">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>′</mo>
+</math></span>：E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
 
-<p id="_ac8351e2-1652-e531-5f6e-16cbf4d6fde5">计算 R = (e′ + x_1′) mod n：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3</p>
+<p id="_55d89182-f7bd-48c9-62d0-4d973d21a1eb">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>R</mi>
+  <mo>=</mo>
+  <mrow>
+    <mrow>
+      <mo>(</mo>
+      <mi>e</mi>
+      <mo>′</mo>
+      <mo>+</mo>
+      <msub>
+        <mi>x</mi>
+        <mn>1</mn>
+      </msub>
+      <mo>′</mo>
+      <mo>)</mo>
+    </mrow>
+    <mi>mod</mi>
+    <mi>n</mi>
+  </mrow>
+</math></span>：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3</p>
 </div>
 </div>
-<div id="_6ffeac7b-2f38-f320-abce-1ab90d696df8" data-sc-lang="zh">
-<h1 id="_d19dc2b0-13e0-b5f5-4541-773d1eace613">
-<a class="anchor" href="#_6ffeac7b-2f38-f320-abce-1ab90d696df8"></a><a class="header" href="#_6ffeac7b-2f38-f320-abce-1ab90d696df8">6　附录 B（资料性）密钥交换及验证示例</a>
+<br data-sc-lang="zh"><div id="_0437498d-6a8f-65ad-ccc8-191dc3da8d3d" class="Section3" data-sc-lang="zh">
+<h1 class="Annex" id="_74f03531-007b-d4da-509c-c6bbb29c6345">
+<a class="anchor" href="#_0437498d-6a8f-65ad-ccc8-191dc3da8d3d"></a><a class="header" href="#_0437498d-6a8f-65ad-ccc8-191dc3da8d3d"><b>附  录  B</b><br>（资料性）<br><br><b>密钥交换及验证示例</b></a>
 </h1>
-<div id="_81848637-1465-52bc-a6d5-5a60b81c22f3">
-<h2 id="_b1cf95ee-ff4e-797d-e4b7-5433fd77e252">
-<a class="anchor" href="#_81848637-1465-52bc-a6d5-5a60b81c22f3"></a><a class="header" href="#_81848637-1465-52bc-a6d5-5a60b81c22f3">6.1　B.1 一般要求</a>
+<p style="display:none;" class="variant-title-toc">附录B　密钥交换及验证示例</p>
+<div id="_57f5bb78-a950-e070-232d-93c8fc96ee1b">
+<h2 id="_776f8061-2363-90f8-7e52-d1de440fc179">
+<a class="anchor" href="#_57f5bb78-a950-e070-232d-93c8fc96ee1b"></a><a class="header" href="#_57f5bb78-a950-e070-232d-93c8fc96ee1b">B.1　一般要求</a>
 </h2>
 
-<p id="_18ef513d-fd03-0b09-a362-4bb3da0dc0cd">本附录选用 GM/T 0004—2012《SM3 密码杂凑算法》给出的密码杂凑函数，其输入是长度小于 2^24 的消息比特串，输出是长度为 256 比特的杂凑值，记为 H_256(·)。</p>
+<p id="_f5cda267-f698-30a6-fa90-84475e76c7c5">本附录选用 GM/T 0004—2012《SM3 密码杂凑算法》给出的密码杂凑函数，其输入是长度小于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>24</mn>
+  </msup>
+</math></span> 的消息比特串，输出是长度为 256 比特的杂凑值，记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mi>·</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>。</p>
 
-<p id="_be6ff39b-e0d9-d030-3b1d-eca59b4570ba">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+<p id="_bc63815c-f1b7-ab05-b9cf-6378fd8da83d">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
 
-<p id="_4d09c6b7-60cd-f1b6-7225-08e45b25beb7">设 ID_A 的 ASCII 编码为：31323334 35363738 31323334 35363738，ENTL_A = 0080。</p>
+<p id="_e3e0f8d2-5064-6d56-f0ba-2548e9960a81">设 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>A</mi>
+  </msub>
+</math></span> 的 ASCII 编码为：31323334 35363738 31323334 35363738，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ENTL</mtext>
+    <mi>A</mi>
+  </msub>
+</math></span> = 0080。</p>
 
-<p id="_ee5b1814-a93c-c771-7bd2-c7737ab7ae95">设 ID_B 的 ASCII 编码为：31323334 35363738 31323334 35363738，ENTL_B = 0080。</p>
+<p id="_4405b693-711c-9078-932c-b95c435c968c">设 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> 的 ASCII 编码为：31323334 35363738 31323334 35363738，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ENTL</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> = 0080。</p>
 </div>
-<div id="_1f1a457d-dc2c-76fa-b6b8-7c42c0a9caa6">
-<h2 id="_24628ef9-778a-76c1-92d5-304cb6ed6a66">
-<a class="anchor" href="#_1f1a457d-dc2c-76fa-b6b8-7c42c0a9caa6"></a><a class="header" href="#_1f1a457d-dc2c-76fa-b6b8-7c42c0a9caa6">6.2　B.2 SM2 椭圆曲线密钥交换协议</a>
+<div id="_c85300be-1c37-07ed-448e-6dadffe2ef8d">
+<h2 id="_e0132895-5848-e558-c30b-ff15481c311f">
+<a class="anchor" href="#_c85300be-1c37-07ed-448e-6dadffe2ef8d"></a><a class="header" href="#_c85300be-1c37-07ed-448e-6dadffe2ef8d">B.2　SM2 椭圆曲线密钥交换协议</a>
 </h2>
 
-<p id="_983de9ed-60e9-cdfe-2fd5-801d045367b4">椭圆曲线方程为：y^2 = x^3 + ax + b</p>
-
-<p id="_b02ccc7d-d338-967d-33cd-aa243ca6c34b">示例：F_p—256</p>
-
-<p id="_e02be211-3b95-e9b1-6932-d3b0866b84be">素数 p：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
-
-<p id="_5ab0c4a6-cc00-b0fc-19ac-70440be91ca8">系数 a：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
-
-<p id="_13343664-cb29-82f2-2b1d-cefc0d695971">系数 b：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
-
-<p id="_ee15107a-6981-b27e-a469-bab3f705d8d1">余因子 h = 1</p>
-
-<p id="_460569e5-5d9e-724d-7c95-c61409e034de">基点 G = (x_G, y_G)，其阶记为 n。</p>
-
-<p id="_c67e2371-6b47-f4c9-5b34-6dfb7a79f0aa">坐标 x_G：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
-
-<p id="_455a3cfc-40fc-05cf-7755-47c911199ca6">坐标 y_G：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
-
-<p id="_e2f83a2d-f36a-0764-0ec8-38453bbe7480">阶 n：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
-
-<p id="_bb7b0464-3bca-53a0-a86d-c7288a7cec4f">用户 A 的私钥 d_A：81EB26E9 41BB5AF1 6DF11649 5F906952 72AE2CD6 3D6C4AE1 678418BE 48230029</p>
-
-<p id="_b9f815b3-8a34-4b63-14bd-e72e4e19745c">用户 A 的公钥 P_A = (x_A, y_A)：</p>
-
-<p id="_c7b729b4-bdc4-f4d1-e0a7-7ba9517a87ab">坐标 x_A：160E1289 7DF4EDB6 1DD812FE B96748FB D3CCF4FF E26AA6F6 DB9540AF 49C94232</p>
-
-<p id="_faa73188-7502-a912-cfed-0cdbb70afa2f">坐标 y_A：4A7DAD08 BB9A4595 31694BEB 20AA489D 6649975E 1BFCF8C4 741B78B4 B223007F</p>
-
-<p id="_e4fed74c-5046-2a08-7575-2dd8162d65fd">用户 B 的私钥 d_B：78512991 7D45A9EA 5437A593 56B82338 EAADDA6C EB199088 F14AE10D EFA229B5</p>
-
-<p id="_8038f2d6-92f7-7812-63af-05484acc6763">用户 B 的公钥 P_B = (x_B, y_B)：</p>
-
-<p id="_1c3f6dd0-dfd0-3870-40c0-1e4d836af5bd">坐标 x_B：6AE848C5 7C53C7B1 B5FA99EB 2286AF07 8BA64C64 591B8B56 6F7357D5 76F16DFB</p>
-
-<p id="_7cc04075-ec0e-c8d8-af89-e04c47875a9a">坐标 y_B：EE489D77 1621A27B 36C5C799 2062E9CD 09A92643 86F3FBEA 54DFF693 05621C4D</p>
-
-<p id="_3a3a7309-5e8c-a797-fa73-86a54e643521">杂凑值 Z_A：H_256(ENTL_A || ID_A || a || b || x_G || y_G || x_A || y_A)：</p>
-
-<p id="_71a07f77-7012-3dff-b834-f95a85c00924">Z_A：3B85A571 79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1</p>
-
-<p id="_4a7ddda9-64a9-e484-80ab-d1af783034ff">杂凑值 Z_B：H_256(ENTL_B || ID_B || a || b || x_G || y_G || x_B || y_B)：</p>
-
-<p id="_da84cd39-9227-00a8-59f9-dada25ee4e63">Z_B：79C988D6 3229D97E F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7</p>
-
-<p id="_367348d1-0358-bcc9-fd6a-0f529b29c738">密钥交换 A1—A3 步骤中的有关值：</p>
-
-<p id="_20894aeb-8956-8ec7-7f4c-d1bd95b9ce72">产生随机数 r_A：D4DE1547 4DB74D06 491C440D 305E0124 00990F3E 390C7E87 153C12DB 2EA60BB3</p>
-
-<p id="_6dc10351-222d-f415-aa98-95c24c337674">计算椭圆曲线点 R_A = [r_A]G = (x_1, y_1)：</p>
-
-<p id="_d054462d-c6d0-47b3-f765-0834fb10f255">坐标 x_1：64CED1BD BC99D590 049B434D 0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E</p>
-
-<p id="_13b912e0-fcad-2e42-d807-9afcb8b909c0">坐标 y_1：376629C7 AB21E7DB 26092249 9DDB118F 07CE8EAA E3E7720A FEF6A5CC 062070C0</p>
-
-<p id="_d91e26bf-514a-c91f-cf68-f2c6d06b9ce8">密钥交换 B1—B9 步骤中的有关值：</p>
-
-<p id="_7443c362-8044-6ea3-8f29-77518189e361">产生随机数 r_B：7E071248 14B30948 9125EAED 10111316 4EBF0F34 58C5BD88 335C1F9D 596243D6</p>
-
-<p id="_5d2999ee-6801-3a1a-bc6c-8f5f745893ba">计算椭圆曲线点 R_B = [r_B]G = (x_2, y_2)：</p>
-
-<p id="_4863ed97-bb37-72a7-cb5a-760e1a07e416">坐标 x_2：ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C DB14CCCC DB0A9047 1F9BD707</p>
-
-<p id="_49f45a35-e735-d2f1-41f4-938e556a8e2d">坐标 y_2：2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39 FC87181E 1A1B46FE</p>
-
-<p id="_34098adc-b08d-8194-1239-922429a23b87">取 x̄_2 = 2^127 + (x_2 &amp; (2^127−1))：FDC2802C DB14CCCC DB0A9047 1F9BD707</p>
-
-<p id="_c8b1a609-382f-2b52-7a01-68db95069659">计算 t_B = (d_B + x̄_2 · r_B) mod n：</p>
-
-<p id="_0757bee6-1077-eedf-efcc-380f2c5c3030">D0429637 F5A6D5D1 E6C54523 5169DF85 23116306 0A654ECB A0F657FD 629E8DD9</p>
-
-<p id="_ed2202f3-efdc-176a-59e5-37f7a24f9026">取 x̄_1 = 2^127 + (x_1 &amp; (2^127−1))：CF608A5D B8FE5CE0 7F150269 40BAE40E</p>
-
-<p id="_4e9059c8-1d23-2638-5afb-e6ba4ab187eb">计算椭圆曲线点 [x̄_1]R_A = (x_A0, y_A0)：</p>
-
-<p id="_b56e7ba8-1b84-6463-86d4-00866d2c86af">坐标 x_A0：8D62DAF7 DC084E4A 85D32214 68605854 5837BDC2 2D6E9AFE 015828A8 E1094EC2</p>
-
-<p id="_7591d036-615d-9573-a908-0ffceb58a6b3">坐标 y_A0：564DC0FA 639B2967 E65F3448 CA06627E F3FE67C2 1561C5BE BB399552 29A84760</p>
-
-<p id="_625df52d-df98-fb19-3dfe-09ac8c60c82d">计算椭圆曲线点 P_A + [x̄_1]R_A = (x_A1, y_A1)：</p>
-
-<p id="_05a852d1-023a-7aa1-cc23-38b3c1f5ba48">坐标 x_A1：85C40F88 CECA80E3 8172093F C4BA4581 88E7C58A F81CF2AF 454EC431 43E55615</p>
-
-<p id="_7dd2d628-9987-4fd6-cbf4-7736743890e2">坐标 y_A1：8C152CB0 A131C958 C279DEBE CC6AB739 6A7BC875 FC801BB2 94C284F4 7F65F6ED</p>
-
-<p id="_f2cdb1e9-5fa6-4d74-efa4-99bd8425a790">计算 V = [h · t_B](P_A + [x̄_1]R_A) = (x_V, y_V)：</p>
-
-<p id="_a9e66a25-d866-5556-b943-62f22440226a">坐标 x_V：C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F</p>
-
-<p id="_abbdce1e-54ec-2dcc-5cc4-328a497fb99a">坐标 y_V：3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
-
-<p id="_7886c5c3-db5c-56fb-97c5-887d5c901fce">计算 K_B = KDF(x_V || y_V || Z_A || Z_B, klen)：</p>
-
-<p id="_07c626a8-311d-d3cc-ad6e-33277add665d">x_V || y_V || Z_A || Z_B：</p>
-
-<p id="_ccdee29a-7530-2003-acc3-847647735a3d">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B</p>
-
-<p id="_0e7767a4-8923-f1c1-377f-8dc4959947d3">191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E</p>
-
-<p id="_bc39846d-97a1-371a-e468-e7824ce93897">513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C</p>
-
-<p id="_4e61a19a-36b6-4eb2-a4a3-40faf4b2d948">A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7</p>
-
-<p id="_84eb667d-f5f4-56c8-564b-b6750aae5f29">klen 128</p>
-
-<p id="_60949636-eae8-1687-41e8-76cb2cb67689">共享密钥 K_B：6C893473 54DE2484 C60B4AB1 FDE4C6E5</p>
-
-<p id="_3c8b1577-f85c-6ab0-ed08-ea571ef5cb87">计算选项 S_B = Hash(0x02 || y_V || Hash(x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2))：</p>
-
-<p id="_0588b25f-b3ae-d7a3-084c-ba9895ef57c4">x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2：</p>
-
-<p id="_3d1935f4-4436-24b4-e5b6-29dc417413f5">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
-
-<p id="_679107f3-dc75-6ee7-aece-dec214d83e30">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
-
-<p id="_d0016918-d0ff-d872-3d6f-95cae2ad1c57">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
-
-<p id="_070a9089-218a-3d26-17af-422d4fe0764a">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
-
-<p id="_8d0c4417-28fe-6cdb-4e01-54eb8c50a10d">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
-
-<p id="_6b7c5ec5-b8ed-baaa-2a2b-18c6d6b6eeb1">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
-
-<p id="_86ca5660-8cc0-1e9c-646a-0b0d92d561bc">FC87181E 1A1B46FE</p>
-
-<p id="_fa1ed3b5-0250-bdcc-1e9f-96e18a678e3d">Hash(x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
-
-<p id="_92a7d0e4-5524-7786-c9ae-f08b8cc41319">627D4F4D D047B7F6</p>
-
-<p id="_e52cb5a5-4bf4-e5e3-d13d-78be4c9e78a5">0x02 || y_V || Hash(x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：</p>
-
-<p id="_a8d7c03c-deae-40b3-5297-a5e116785611">02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
-
-<p id="_41aa2a40-6b2f-2893-99ac-115ee60271f8">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
-
-<p id="_bd9f9e09-0388-a11b-78b6-0a1ff5876406">选项 S_B：D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB</p>
-
-<p id="_96cbc795-325b-495e-c71f-13386ff182fc">密钥交换 A4—A10 步骤中的有关值：</p>
-
-<p id="_046180ae-f365-e4d2-c6da-827446695352">取 x̄_1 = 2^127 + (x_1 &amp; (2^127−1))：CF608A5D B8FE5CE0 7F150269 40BAE40E</p>
-
-<p id="_6da52aec-ad4b-90ff-0f46-addfa490d76c">计算 t_A = (d_A + x̄_1 · r_A) mod n：3D68C0C0 6DC40F17 B9DDFE00 93D3C0E4 969ED112 4A187FA8 AD02F81E 3C11CCE6</p>
-
-<p id="_f5ed0d1d-f358-9cd3-90ed-c6e1b181cdac">取 x̄_2 = 2^127 + (x_2 &amp; (2^127−1))：FDC2802C DB14CCCC DB0A9047 1F9BD707</p>
-
-<p id="_596d09bd-a8fe-0bdf-8da9-c3f4db7c16ad">计算椭圆曲线点 [x̄_2]R_B = (x_B0, y_B0)：</p>
-
-<p id="_98cec4e1-a8d1-ea79-e9c5-7a67bb1ad362">坐标 x_B0：DA68EF84 FE616D92 438BBE69 BCC52DB9 CE5CBEA9 93944CBC 331BA26D 6082E912</p>
-
-<p id="_252ac1cc-a84e-de45-330c-78a4b2b9b094">坐标 y_B0：4831E862 898B4356 32D8FFA0 1869CD65 645822BD D3B4E9E0 46BCAB85 6F02F110</p>
-
-<p id="_fc126a24-cebb-1a91-70f5-39e2192f444b">计算椭圆曲线点 P_B + [x̄_2]R_B = (x_B1, y_B1)：</p>
-
-<p id="_3ee8c50f-34a3-239d-5e1a-0f46d8319ef8">坐标 x_B1：FE7C111C C3E628E3 FE709DF2 E6E331CD C2A3A30E EA0CDC3C D10C0759 EAB15199</p>
-
-<p id="_7c927ad0-7186-bb0d-aafe-0215dc3f0802">坐标 y_B1：12D6F496 361948C9 EC67E603 DF93C008 86EFAEEA C591C2D5 D16B67F2 FE1AD77E</p>
-
-<p id="_ac9aa532-7046-5b08-f0b8-329d32657362">计算 U = [h · t_A](P_B + [x̄_2]R_B) = (x_U, y_U)：</p>
-
-<p id="_f76a7f04-8ab6-5e32-45b8-88b5b84ecfd5">坐标 x_U：C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F</p>
-
-<p id="_fa258d41-6ebe-fbb0-c1ed-6485b99f681b">坐标 y_U：3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
-
-<p id="_702456f6-528c-1c34-1d3b-62b8b09e0b24">计算 K_A = KDF(x_U || y_U || Z_A || Z_B, klen)：</p>
-
-<p id="_31c823cc-0202-bb45-297f-bdf7b9c611c8">x_U || y_U || Z_A || Z_B：</p>
-
-<p id="_b564dcae-ae8c-70f2-4b86-e803e993cee3">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B</p>
-
-<p id="_b7498a3a-f81f-5ca8-8f1b-9df74684e9be">191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E</p>
-
-<p id="_8ea18e68-7a4d-ef1b-c64d-ef92da6b9aab">513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C</p>
-
-<p id="_e5891253-1802-4ee8-2442-e2c63b0b6a72">A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7</p>
-
-<p id="_ab5257bc-8393-0b0f-d0d0-66a8680d3123">klen 128</p>
-
-<p id="_7557c246-bbb4-e3bc-1902-22779de08a5b">共享密钥 K_A：6C893473 54DE2484 C60B4AB1 FDE4C6E5</p>
-
-<p id="_bfafea2c-6887-15c5-518f-faa9429ff017">计算选项 S_1 = Hash(0x02 || y_U || Hash(x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2))：</p>
-
-<p id="_1d24e4aa-ad7b-106e-3cc9-9c18f8b05786">x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2：</p>
-
-<p id="_86f39771-81b0-3ed8-0081-3a9560e4c8a3">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
-
-<p id="_2e514a89-e9ca-d086-df1b-6481cecc6894">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
-
-<p id="_b329ed72-1284-55bc-5ea7-f03ccea5bdbd">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
-
-<p id="_b3d20c7b-d7dd-964d-8ff1-fce63bfee57f">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
-
-<p id="_2ed52e73-c7ea-14eb-af42-8d1ed850ed64">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
-
-<p id="_d2c698ce-6a7d-15c3-e278-2908264fa091">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
-
-<p id="_9e82d848-1dda-816c-185d-438ad9df24d4">FC87181E 1A1B46FE</p>
-
-<p id="_414fcf85-405f-f232-2269-cd059d2e8299">Hash(x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
-
-<p id="_06c2c1c9-9dc6-a6d5-3596-08deacc4bed0">627D4F4D D047B7F6</p>
-
-<p id="_44cb24f3-9c5d-e1c1-1ec7-77f2f6d421c0">0x02 || y_U || Hash(x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：</p>
-
-<p id="_2698deda-5ac2-9180-239d-703fc5e90c47">02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
-
-<p id="_dcf0a899-3f31-e28c-2fa6-ddc143f7934f">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
-
-<p id="_f510f1e0-79e4-b1db-51cf-82f63ef54672">选项 S_1：D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB</p>
-
-<p id="_cbd0400b-87f6-734b-0ef5-d8a19e6c244c">计算选项 S_A = Hash(0x03 || y_U || Hash(x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2))：</p>
-
-<p id="_fd4e217e-a13b-8fdd-836d-f5b9d1a14bdb">x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2：</p>
-
-<p id="_b5ba3fee-adb6-0492-d662-654112cc7142">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
-
-<p id="_917f8317-1da2-6ed7-8e2e-b1e52d8b1446">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
-
-<p id="_b78a8595-5d06-7fcd-b6b5-e359080e2c91">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
-
-<p id="_c3085004-f896-1085-4bb1-57e0ae1ef97d">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
-
-<p id="_3a557551-3eb0-77f6-332c-ba2b090bf092">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
-
-<p id="_8d44f098-6ab3-525f-505c-74e2ebf840d1">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
-
-<p id="_e88cf2a5-6d11-01aa-58bc-bdf15c7c0650">FC87181E 1A1B46FE</p>
-
-<p id="_3638c0b9-d747-134f-9355-7126b7c7e0fd">Hash(x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
-
-<p id="_60a2f4c7-ed26-b7da-bea7-1efa1d00401b">627D4F4D D047B7F6</p>
-
-<p id="_60e2b979-6455-55ac-a20b-d284edff4e30">0x03 || y_U || Hash(x_U || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：</p>
-
-<p id="_a18b6d42-5bde-e501-5011-8bf66d07d82d">03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
-
-<p id="_d8493ca0-eb85-b54b-685e-aa7a2f163965">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
-
-<p id="_bee4c7e4-bffa-de24-cd87-ffb4cc977263">选项 S_A：18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88</p>
-
-<p id="_a27cb249-f6b1-3db5-f35d-8f90ea52d2be">密钥交换 B10 步骤中的有关值：</p>
-
-<p id="_e973fd1a-0382-5b4f-53b0-9f316c3c5059">计算选项 S_2 = Hash(0x03 || y_V || Hash(x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2))：</p>
-
-<p id="_ce0dbc1c-e7cb-3d89-4982-5e7667741cf4">x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2：</p>
-
-<p id="_f00e989f-b7c7-62b0-558b-d1ff4479ea25">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
-
-<p id="_18b2eb1b-0244-2392-833a-09069e1b2792">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
-
-<p id="_3fb3ca26-b511-acbd-fd39-036a9840fc10">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
-
-<p id="_1379325d-152d-bc74-bee9-b0d29e4ca0b6">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
-
-<p id="_5206f16e-2316-6dae-9ffd-e5ecf2ffced9">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
-
-<p id="_c1e6a05b-c710-b8aa-3438-c434bffedd3f">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
-
-<p id="_bd41f95a-24a1-43c9-6141-cc05de308f77">FC87181E 1A1B46FE</p>
-
-<p id="_466210fd-9c46-3ca0-5294-4d3e42415a9b">Hash(x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
-
-<p id="_69cedcb6-5ea2-af71-cd53-9138a9e522aa">627D4F4D D047B7F6</p>
-
-<p id="_72eea892-8978-3882-33a5-4ac509fddb9d">0x03 || y_V || Hash(x_V || Z_A || Z_B || x_1 || y_1 || x_2 || y_2)：</p>
-
-<p id="_9522931d-7b43-7292-ead9-ab77687091af">03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
-
-<p id="_959d9319-6d65-2895-fe1a-96b8f14e53bc">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
-
-<p id="_0c336153-ce8f-a789-1ebf-cfd6cd27af5a">选项 S_2：18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88</p>
+<p id="_9f0d0bce-f377-0772-62c5-e1c30c3ccc06">椭圆曲线方程为：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p>
+
+<p id="_38978136-7ab5-a462-b7ac-71e08173efa2">示例：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+</math></span>—256</p>
+
+<p id="_8763b1af-3719-0b20-a5a9-b848cf6cdf7f">素数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>p</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
+
+<p id="_1a9cf792-16ff-dd34-3095-2403c0e97fcf">系数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>a</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
+
+<p id="_5f4ba896-65e2-0eb6-2311-28f7236f8885">系数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>b</mi>
+</math></span>：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
+
+<p id="_1df9376b-ee9d-278d-71cd-89d78a9f460e">余因子 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>h</mi>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span></p>
+
+<p id="_95fa8d1a-89ee-0968-645a-975aff4b8467">基点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>G</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>G</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>G</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>，其阶记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>。</p>
+
+<p id="_7a4495fe-3274-e215-d25f-d1182a5e1893">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
+
+<p id="_b0036c76-f8c2-075c-1879-34b853d3ce0f">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
+
+<p id="_659737d0-b204-80e0-5cce-f06f3d16f501">阶 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
+
+<p id="_156b37ab-401b-e6b7-68f2-2d59335e1a25">用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的私钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>d</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：81EB26E9 41BB5AF1 6DF11649 5F906952 72AE2CD6 3D6C4AE1 678418BE 48230029</p>
+
+<p id="_cc9edf23-1501-6dbd-6d34-afcf96df38d3">用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_62e6ca6c-6ecd-2d47-7180-ca759045321c">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：160E1289 7DF4EDB6 1DD812FE B96748FB D3CCF4FF E26AA6F6 DB9540AF 49C94232</p>
+
+<p id="_f795a866-f985-f2ab-fa27-09279811351d">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：4A7DAD08 BB9A4595 31694BEB 20AA489D 6649975E 1BFCF8C4 741B78B4 B223007F</p>
+
+<p id="_bc9e2995-c0b9-b1bd-ae77-abb223c56ae7">用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 的私钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>d</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：78512991 7D45A9EA 5437A593 56B82338 EAADDA6C EB199088 F14AE10D EFA229B5</p>
+
+<p id="_f8c2fc73-2dcd-c78d-a534-abd5e6700ae2">用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 的公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_e16358e2-4d68-84f6-0f09-49ad1b8abbdd">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：6AE848C5 7C53C7B1 B5FA99EB 2286AF07 8BA64C64 591B8B56 6F7357D5 76F16DFB</p>
+
+<p id="_19c98379-15e7-b328-d9b5-b7c018dc5afb">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：EE489D77 1621A27B 36C5C799 2062E9CD 09A92643 86F3FBEA 54DFF693 05621C4D</p>
+
+<p id="_c405426c-9bdf-8721-224c-540742a6232d">杂凑值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>ENTL</mtext>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <mi>a</mi>
+    <mi>‖</mi>
+    <mi>b</mi>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mi>G</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>G</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_4bef2c5e-1fdb-aa82-b34d-9aa24b9acac5"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：3B85A571 79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1</p>
+
+<p id="_8caaa9af-9721-f4ac-563b-381981d38039">杂凑值 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>ENTL</mtext>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <mi>a</mi>
+    <mi>‖</mi>
+    <mi>b</mi>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mi>G</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>G</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_2084fd7c-2910-cee6-00bc-32cb70897ac8"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：79C988D6 3229D97E F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7</p>
+
+<p id="_0d05cbf1-6de7-5df8-4dff-3662733c8b39">密钥交换 A1—A3 步骤中的有关值：</p>
+
+<p id="_331dfa0b-82d7-246c-ac14-a9f430494658">产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>r</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：D4DE1547 4DB74D06 491C440D 305E0124 00990F3E 390C7E87 153C12DB 2EA60BB3</p>
+
+<p id="_9d215dfc-3dd3-f216-3ea8-6e209dbb56ff">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>r</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <mi>G</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_b1176e9c-c807-6474-365f-422dc73a5eab">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>：64CED1BD BC99D590 049B434D 0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E</p>
+
+<p id="_80e45d13-ad2f-d9af-568d-486471ef91f1">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>：376629C7 AB21E7DB 26092249 9DDB118F 07CE8EAA E3E7720A FEF6A5CC 062070C0</p>
+
+<p id="_c83d781f-0308-dc95-df97-99f9e750ea84">密钥交换 B1—B9 步骤中的有关值：</p>
+
+<p id="_44e44e99-fd9a-2f1e-e5bb-95b12dfa5bab">产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>r</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：7E071248 14B30948 9125EAED 10111316 4EBF0F34 58C5BD88 335C1F9D 596243D6</p>
+
+<p id="_3340cee9-564f-4590-1fbb-3072bfb07be1">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>r</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <mi>G</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_a93dc2be-b509-05d8-6890-b609247f704d">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C DB14CCCC DB0A9047 1F9BD707</p>
+
+<p id="_b52d0443-7dca-6286-5fc8-ba61dfb8abb9">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39 FC87181E 1A1B46FE</p>
+
+<p id="_c48e470f-1327-a654-205f-233234c58b16">取 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mover>
+      <mi>x</mi>
+      <mo>¯</mo>
+    </mover>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <msup>
+    <mn>2</mn>
+    <mn>127</mn>
+  </msup>
+  <mo>+</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mo></mo>
+    <mrow>
+      <mo>(</mo>
+      <msup>
+        <mn>2</mn>
+        <mn>127</mn>
+      </msup>
+      <mo>−</mo>
+      <mn>1</mn>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：FDC2802C DB14CCCC DB0A9047 1F9BD707</p>
+
+<p id="_5735d12c-1dca-b937-2aa6-f43ae89f413a">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>t</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mi>d</mi>
+        <mi>B</mi>
+      </msub>
+      <mo>+</mo>
+      <msub>
+        <mover>
+          <mi>x</mi>
+          <mo>¯</mo>
+        </mover>
+        <mn>2</mn>
+      </msub>
+      <mi>·</mi>
+      <msub>
+        <mi>r</mi>
+        <mi>B</mi>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mi>mod</mi>
+    <mi>n</mi>
+  </mrow>
+</math></span>：</p>
+
+<p id="_297afd13-b853-0b6d-7182-dafac563cb7a">D0429637 F5A6D5D1 E6C54523 5169DF85 23116306 0A654ECB A0F657FD 629E8DD9</p>
+
+<p id="_c83172af-e44f-8b51-435c-9c3f3a1d1e4d">取 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mover>
+      <mi>x</mi>
+      <mo>¯</mo>
+    </mover>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <msup>
+    <mn>2</mn>
+    <mn>127</mn>
+  </msup>
+  <mo>+</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mo></mo>
+    <mrow>
+      <mo>(</mo>
+      <msup>
+        <mn>2</mn>
+        <mn>127</mn>
+      </msup>
+      <mo>−</mo>
+      <mn>1</mn>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：CF608A5D B8FE5CE0 7F150269 40BAE40E</p>
+
+<p id="_9292087c-09cc-3df3-ac01-ada92cebe5f0">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mover>
+        <mi>x</mi>
+        <mo>¯</mo>
+      </mover>
+      <mn>1</mn>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>R</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mrow>
+        <mi>A</mi>
+        <mn>0</mn>
+      </mrow>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mrow>
+        <mi>A</mi>
+        <mn>0</mn>
+      </mrow>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_07bc3fce-1fdb-a06f-d463-4b9f361b0a6c">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mrow>
+      <mi>A</mi>
+      <mn>0</mn>
+    </mrow>
+  </msub>
+</math></span>：8D62DAF7 DC084E4A 85D32214 68605854 5837BDC2 2D6E9AFE 015828A8 E1094EC2</p>
+
+<p id="_ee298c2e-0c5c-692f-3bb1-5960a386aa86">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mrow>
+      <mi>A</mi>
+      <mn>0</mn>
+    </mrow>
+  </msub>
+</math></span>：564DC0FA 639B2967 E65F3448 CA06627E F3FE67C2 1561C5BE BB399552 29A84760</p>
+
+<p id="_6b14aec5-7482-3d42-9cef-758ddc0c19fe">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>+</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mover>
+        <mi>x</mi>
+        <mo>¯</mo>
+      </mover>
+      <mn>1</mn>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>R</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mrow>
+        <mi>A</mi>
+        <mn>1</mn>
+      </mrow>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mrow>
+        <mi>A</mi>
+        <mn>1</mn>
+      </mrow>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_ead4d6e0-ceed-fac0-f58e-d1129e40cb23">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mrow>
+      <mi>A</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>：85C40F88 CECA80E3 8172093F C4BA4581 88E7C58A F81CF2AF 454EC431 43E55615</p>
+
+<p id="_16d4d338-2bc3-38a7-694f-a0f2bc121510">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mrow>
+      <mi>A</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>：8C152CB0 A131C958 C279DEBE CC6AB739 6A7BC875 FC801BB2 94C284F4 7F65F6ED</p>
+
+<p id="_caea5c2c-6db9-54f1-8e82-25c500bc81e1">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>V</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>h</mi>
+    <mi>·</mi>
+    <msub>
+      <mi>t</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>P</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>+</mo>
+    <mrow>
+      <mo>[</mo>
+      <msub>
+        <mover>
+          <mi>x</mi>
+          <mo>¯</mo>
+        </mover>
+        <mn>1</mn>
+      </msub>
+      <mo>]</mo>
+    </mrow>
+    <msub>
+      <mi>R</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>V</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>V</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_c2dd4f2c-1f85-f770-25fa-ff4f5d2d4fbe">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>V</mi>
+  </msub>
+</math></span>：C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F</p>
+
+<p id="_848df543-3d42-6893-ca80-ed4c925af836">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>V</mi>
+  </msub>
+</math></span>：3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
+
+<p id="_857b1d12-ee72-40b3-8079-e3f850d61514">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_09dbe05a-5f8a-6fc6-5144-202516026ea6"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>V</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mi>V</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：</p>
+
+<p id="_afb9c8f8-c60d-7106-d008-a811984ebf5e">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B</p>
+
+<p id="_d567e638-f4b0-7f7b-449d-60da5ec1d1cf">191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E</p>
+
+<p id="_9f01f8f8-e44d-c762-3983-439b0f397e2c">513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C</p>
+
+<p id="_05dd5f71-c189-d60b-a68d-e9df2290d124">A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7</p>
+
+<p id="_eb147303-133a-674c-a5be-28dad45094a2"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+</math></span> 128</p>
+
+<p id="_75f38133-618b-48ab-eb5e-7d99e8c9107c">共享密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：6C893473 54DE2484 C60B4AB1 FDE4C6E5</p>
+
+<p id="_8db69eb5-e5ab-9c1c-21d6-be8a1af462b2">计算选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>0x02</mtext>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <mtext>Hash</mtext>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mi>x</mi>
+        <mi>V</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>A</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>B</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>2</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>2</mn>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_c9ab9377-3b2b-c135-8e92-7f09bbf06dd7"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>V</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：</p>
+
+<p id="_f66fee97-ddf2-62bb-7375-f3dfa33cc479">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
+
+<p id="_0b8bb4e4-43f7-9e3c-b792-d6ca790e6cfd">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
+
+<p id="_d3384630-19e8-6dfc-c64c-7701b6919a6f">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
+
+<p id="_11218e69-126e-123c-fbe5-49daf81bf5c0">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
+
+<p id="_72d4c6a5-be5e-fc16-0aa3-9afd0aaf596a">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
+
+<p id="_58140635-4e66-8037-0379-6dfd2b1cd108">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
+
+<p id="_b1005e13-a3b1-00c0-3f0b-1adc22295cc8">FC87181E 1A1B46FE</p>
+
+<p id="_348e0f95-ba09-4825-642e-a3a10404a842"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
+
+<p id="_fc7fe0fc-e170-789e-5716-3af02a486966">627D4F4D D047B7F6</p>
+
+<p id="_27c3fdcc-dcee-4003-6000-5179f21ed1d8"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>0x02</mtext>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mi>V</mi>
+  </msub>
+  <mi>‖</mi>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_7a331d71-cf74-cd10-d1cd-8da782da72f8">02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
+
+<p id="_d8e23aa1-7092-4d94-1a5b-c402b2fe5b02">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
+
+<p id="_fc2489b4-4aa7-361a-d071-649e3fdcdb58">选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB</p>
+
+<p id="_2dfecc8f-a2c0-f47d-d49b-993502d1f8ed">密钥交换 A4—A10 步骤中的有关值：</p>
+
+<p id="_d17b6e9f-3959-a251-9e24-8e1fa5982490">取 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mover>
+      <mi>x</mi>
+      <mo>¯</mo>
+    </mover>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <msup>
+    <mn>2</mn>
+    <mn>127</mn>
+  </msup>
+  <mo>+</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mo></mo>
+    <mrow>
+      <mo>(</mo>
+      <msup>
+        <mn>2</mn>
+        <mn>127</mn>
+      </msup>
+      <mo>−</mo>
+      <mn>1</mn>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：CF608A5D B8FE5CE0 7F150269 40BAE40E</p>
+
+<p id="_c8f2ed7f-cce5-b582-92c0-8f2a4cac90c8">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>t</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mi>d</mi>
+        <mi>A</mi>
+      </msub>
+      <mo>+</mo>
+      <msub>
+        <mover>
+          <mi>x</mi>
+          <mo>¯</mo>
+        </mover>
+        <mn>1</mn>
+      </msub>
+      <mi>·</mi>
+      <msub>
+        <mi>r</mi>
+        <mi>A</mi>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mi>mod</mi>
+    <mi>n</mi>
+  </mrow>
+</math></span>：3D68C0C0 6DC40F17 B9DDFE00 93D3C0E4 969ED112 4A187FA8 AD02F81E 3C11CCE6</p>
+
+<p id="_0d952bb3-1205-91f3-c6e7-5eeee60b4b50">取 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mover>
+      <mi>x</mi>
+      <mo>¯</mo>
+    </mover>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <msup>
+    <mn>2</mn>
+    <mn>127</mn>
+  </msup>
+  <mo>+</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mo></mo>
+    <mrow>
+      <mo>(</mo>
+      <msup>
+        <mn>2</mn>
+        <mn>127</mn>
+      </msup>
+      <mo>−</mo>
+      <mn>1</mn>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：FDC2802C DB14CCCC DB0A9047 1F9BD707</p>
+
+<p id="_2e6f995a-3e2e-afa9-048b-94f46c97b006">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mover>
+        <mi>x</mi>
+        <mo>¯</mo>
+      </mover>
+      <mn>2</mn>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>R</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mrow>
+        <mi>B</mi>
+        <mn>0</mn>
+      </mrow>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mrow>
+        <mi>B</mi>
+        <mn>0</mn>
+      </mrow>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_b2369251-16ab-3cf6-fbd9-651f8108a0cf">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mrow>
+      <mi>B</mi>
+      <mn>0</mn>
+    </mrow>
+  </msub>
+</math></span>：DA68EF84 FE616D92 438BBE69 BCC52DB9 CE5CBEA9 93944CBC 331BA26D 6082E912</p>
+
+<p id="_4e915510-258e-fa86-3938-d1e7871a051b">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mrow>
+      <mi>B</mi>
+      <mn>0</mn>
+    </mrow>
+  </msub>
+</math></span>：4831E862 898B4356 32D8FFA0 1869CD65 645822BD D3B4E9E0 46BCAB85 6F02F110</p>
+
+<p id="_7f8af8a1-38e5-f17e-c1ec-f7af55eee135">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>+</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mover>
+        <mi>x</mi>
+        <mo>¯</mo>
+      </mover>
+      <mn>2</mn>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>R</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mrow>
+        <mi>B</mi>
+        <mn>1</mn>
+      </mrow>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mrow>
+        <mi>B</mi>
+        <mn>1</mn>
+      </mrow>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_aa254053-aff0-737f-2b2f-23bca0014de4">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mrow>
+      <mi>B</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>：FE7C111C C3E628E3 FE709DF2 E6E331CD C2A3A30E EA0CDC3C D10C0759 EAB15199</p>
+
+<p id="_d91c8ecf-7689-171a-8638-121a052235a4">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mrow>
+      <mi>B</mi>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+</math></span>：12D6F496 361948C9 EC67E603 DF93C008 86EFAEEA C591C2D5 D16B67F2 FE1AD77E</p>
+
+<p id="_9e741c82-0adf-f7bc-e019-7471b6a6013b">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>U</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>h</mi>
+    <mi>·</mi>
+    <msub>
+      <mi>t</mi>
+      <mi>A</mi>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>P</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>+</mo>
+    <mrow>
+      <mo>[</mo>
+      <msub>
+        <mover>
+          <mi>x</mi>
+          <mo>¯</mo>
+        </mover>
+        <mn>2</mn>
+      </msub>
+      <mo>]</mo>
+    </mrow>
+    <msub>
+      <mi>R</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>U</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>U</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_b6f390dc-64a7-2cc7-4706-0c08bae59569">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>U</mi>
+  </msub>
+</math></span>：C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F</p>
+
+<p id="_c64f5920-4fdd-63cb-cda1-a65b47c2692e">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>U</mi>
+  </msub>
+</math></span>：3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
+
+<p id="_dcb121f3-2963-61a8-5649-377af85ec7c1">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_fdf996e6-7198-028e-3273-5eebf7f53dd6"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>U</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mi>U</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：</p>
+
+<p id="_5352f588-9e8a-ccbb-4bf3-53eb8efa073d">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B</p>
+
+<p id="_6c08f44e-6111-70de-926b-52eaa06061f6">191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E</p>
+
+<p id="_107505de-6218-ee75-a324-96370cc4a005">513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C</p>
+
+<p id="_1af95b99-a499-ca7f-b6fc-87ff8c30b76a">A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7</p>
+
+<p id="_91807218-6991-218f-e36f-54224e6acc4e"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+</math></span> 128</p>
+
+<p id="_796063df-b9aa-0c3a-af28-f50f68a5079d">共享密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：6C893473 54DE2484 C60B4AB1 FDE4C6E5</p>
+
+<p id="_fb92bd68-b01e-d951-1e93-c0286976dce6">计算选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>0x02</mtext>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <mtext>Hash</mtext>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mi>x</mi>
+        <mi>U</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>A</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>B</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>2</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>2</mn>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_46953086-ce56-c567-4ca1-a74303e42df2"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>U</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：</p>
+
+<p id="_036d18a4-7acf-c2db-afaf-5a0ab9ab2607">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
+
+<p id="_801d7471-ca07-5e56-7d95-fc7f2e37c9b1">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
+
+<p id="_9001a889-ffa4-c767-bf44-3c6faae40d40">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
+
+<p id="_5a2b26af-1ca5-71db-8d25-aea60a76900f">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
+
+<p id="_731693ed-70e0-393a-c8ec-de00657aef89">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
+
+<p id="_90e31a9b-2e0a-00f4-8406-fce003358418">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
+
+<p id="_befb6e31-fd54-d6d0-8812-31fd117e822d">FC87181E 1A1B46FE</p>
+
+<p id="_6ec5b4f7-57d2-729e-44bb-51fba6bb3c93"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
+
+<p id="_472ca4bd-a744-cc3c-967f-e3f49d9b5a3c">627D4F4D D047B7F6</p>
+
+<p id="_6f418507-9e35-c4f8-68c2-d4c0490907f8"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>0x02</mtext>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mi>U</mi>
+  </msub>
+  <mi>‖</mi>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_07f085dc-5297-28ed-f676-af9560dab45e">02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
+
+<p id="_0024247a-f390-fe16-f0e7-94e566cc515f">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
+
+<p id="_a38a170a-1ce4-300c-2ef2-1cedd6d6cd0d">选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>：D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB</p>
+
+<p id="_e9a7384b-b064-d119-6282-9d07d7941374">计算选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>0x03</mtext>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <mtext>Hash</mtext>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mi>x</mi>
+        <mi>U</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>A</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>B</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>2</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>2</mn>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_87b349af-dc48-b8c6-8595-ce84b2fa97b0"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>U</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：</p>
+
+<p id="_f46058dc-7a36-d89a-cd4d-73708ed02bff">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
+
+<p id="_6b13dfde-60ef-d722-54fa-db3b4220bbab">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
+
+<p id="_dab74061-3d1f-5100-5937-7f69e03fc6fc">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
+
+<p id="_6ffb7871-91cd-c7e2-cb73-9b662e8ea135">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
+
+<p id="_eb0c3bc4-2cbe-6614-388d-e8ce0362f32d">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
+
+<p id="_f2ec273c-051c-9de9-97bc-a5d31e53894a">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
+
+<p id="_fe5bbaa5-6b3b-d429-159f-4872c7a84bf1">FC87181E 1A1B46FE</p>
+
+<p id="_1c9db631-9ac4-ec86-6153-9c3372f62248"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
+
+<p id="_f46f10d3-0beb-e9a7-562f-0414416c77f5">627D4F4D D047B7F6</p>
+
+<p id="_474d0578-9323-008c-19aa-b63c19bff5dd"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>0x03</mtext>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mi>U</mi>
+  </msub>
+  <mi>‖</mi>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>U</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_895022de-f2fc-c0e8-4d13-76933868ae83">03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
+
+<p id="_52345c85-f8d7-5db2-b8c7-be1c54c5e315">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
+
+<p id="_228209b0-e4f9-5a1d-1b70-1fb96b30c4b9">选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>：18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88</p>
+
+<p id="_283b7f5e-3fec-27d7-c099-c514629940c3">密钥交换 B10 步骤中的有关值：</p>
+
+<p id="_2de59d24-d6eb-4998-754c-118090eda8ea">计算选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>0x03</mtext>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <mtext>Hash</mtext>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mi>x</mi>
+        <mi>V</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>A</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>Z</mi>
+        <mi>B</mi>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>1</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>x</mi>
+        <mn>2</mn>
+      </msub>
+      <mi>‖</mi>
+      <msub>
+        <mi>y</mi>
+        <mn>2</mn>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_0fcf57ce-f8a9-4253-c6f4-549d00281f0b"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>V</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>A</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>Z</mi>
+    <mi>B</mi>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：</p>
+
+<p id="_503f0c66-5c1d-9e75-813c-26266d10703b">C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571</p>
+
+<p id="_60eeeb5b-2c8f-7870-69db-3985184af2c9">79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E</p>
+
+<p id="_6b579dad-7724-b220-92ab-b6c4fdf718e8">F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D</p>
+
+<p id="_9214eb27-6b19-0c04-7056-9ec07a3a94a3">0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F</p>
+
+<p id="_c7a98666-e031-d2c4-8f8c-9ff94fbe062a">07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C</p>
+
+<p id="_0e4fb904-82cd-03e2-4679-b6d6538d24c6">DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39</p>
+
+<p id="_5a6dea6b-aefc-0a37-9bac-b42938ed8755">FC87181E 1A1B46FE</p>
+
+<p id="_d78e5b7c-f3f1-5870-e745-cd81883778b0"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B</p>
+
+<p id="_72223671-061e-1f24-7a34-b8b42db432e2">627D4F4D D047B7F6</p>
+
+<p id="_efe9de69-4dd5-6a73-9b0f-bc4dc68cbcfa"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>0x03</mtext>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mi>V</mi>
+  </msub>
+  <mi>‖</mi>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>V</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>A</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>Z</mi>
+      <mi>B</mi>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
+
+<p id="_a04e5917-6ae7-268e-7f1a-38f616010656">03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7</p>
+
+<p id="_98901b5c-1c3f-180e-17ac-b9528f40e1c0">90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</p>
+
+<p id="_7f6db6b6-2fc4-c4c1-24fe-7dec1bdfdfac">选项 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88</p>
 </div>
 </div>
-<div id="_1233675d-91f5-bf3c-530e-b2998abf4638" data-sc-lang="zh">
-<h1 id="_27665808-8399-b287-f376-73b369862980">
-<a class="anchor" href="#_1233675d-91f5-bf3c-530e-b2998abf4638"></a><a class="header" href="#_1233675d-91f5-bf3c-530e-b2998abf4638">7　附录 C（资料性）消息加解密示例</a>
+<br data-sc-lang="zh"><div id="_9f563715-461b-de9c-f002-8e2052e7bb30" class="Section3" data-sc-lang="zh">
+<h1 class="Annex" id="_f6f55537-ad07-7e9c-6ed6-f43f7a0e75be">
+<a class="anchor" href="#_9f563715-461b-de9c-f002-8e2052e7bb30"></a><a class="header" href="#_9f563715-461b-de9c-f002-8e2052e7bb30"><b>附  录  C</b><br>（资料性）<br><br><b>消息加解密示例</b></a>
 </h1>
-<div id="_56b0acd0-02f5-cad1-8dbd-82610bd68979">
-<h2 id="_6a336cd8-c845-b20d-0440-d8a6798c1824">
-<a class="anchor" href="#_56b0acd0-02f5-cad1-8dbd-82610bd68979"></a><a class="header" href="#_56b0acd0-02f5-cad1-8dbd-82610bd68979">7.1　C.1 一般要求</a>
+<p style="display:none;" class="variant-title-toc">附录C　消息加解密示例</p>
+<div id="_e78e85f5-f11d-b915-49a5-06d9065351ef">
+<h2 id="_2a6e64e8-e98b-3ecf-e550-a74f4756d158">
+<a class="anchor" href="#_e78e85f5-f11d-b915-49a5-06d9065351ef"></a><a class="header" href="#_e78e85f5-f11d-b915-49a5-06d9065351ef">C.1　一般要求</a>
 </h2>
 
-<p id="_c990592d-e7dc-7ab3-5716-7cacc08c3ae0">本附录选用 GM/T 0004—2012《SM3 密码杂凑算法》给出的密码杂凑函数，其输入是长度小于 2^24 的消息比特串，输出是长度为 256 比特的杂凑值，记为 H_256(·)。</p>
+<p id="_4473988c-ab4e-b0f5-29c0-687f08066f84">本附录选用 GM/T 0004—2012《SM3 密码杂凑算法》给出的密码杂凑函数，其输入是长度小于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>24</mn>
+  </msup>
+</math></span> 的消息比特串，输出是长度为 256 比特的杂凑值，记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mi>·</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>。</p>
 
-<p id="_dd405484-0788-7188-80ab-c2c050f7c5a2">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+<p id="_add15b35-14f2-2d6c-508d-8916b75d6691">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
 
-<p id="_01c39d9e-b877-e4fa-5a39-170bb05fd81c">本附录中，明文采用 ASCII 编码。</p>
+<p id="_f920a38c-838b-d50c-9a4e-4191b8c36542">本附录中，明文采用 ASCII 编码。</p>
 </div>
-<div id="_329b2818-10c6-aba8-f464-2f8b4eacca6f">
-<h2 id="_42a6f93c-9604-f81e-728a-f79926d1bfdb">
-<a class="anchor" href="#_329b2818-10c6-aba8-f464-2f8b4eacca6f"></a><a class="header" href="#_329b2818-10c6-aba8-f464-2f8b4eacca6f">7.2　C.2 SM2 椭圆曲线消息加解密</a>
+<div id="_35653777-ea02-cece-fa4c-95610e90d71b">
+<h2 id="_2fc667ec-027f-2bb2-eb3d-cd6413a3f73b">
+<a class="anchor" href="#_35653777-ea02-cece-fa4c-95610e90d71b"></a><a class="header" href="#_35653777-ea02-cece-fa4c-95610e90d71b">C.2　SM2 椭圆曲线消息加解密</a>
 </h2>
 
-<p id="_102a8753-b608-aa35-d6aa-89fe880847de">椭圆曲线方程为：y^2 = x^3 + ax + b</p>
+<p id="_60363257-3c55-aaf9-6e3a-a140194dbf68">椭圆曲线方程为：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p>
 
-<p id="_e1e06172-1a03-a3f4-1ced-87381aa19128">示例：F_p—256</p>
+<p id="_36597070-81a1-c0a8-b699-2c994d8d0cd7">示例：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+</math></span>—256</p>
 
-<p id="_ac43d3a2-e74a-344c-70a9-aa5042f4111a">素数 p：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
+<p id="_562d83a2-f4ac-d0fd-05b1-77cd65a16588">素数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>p</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF</p>
 
-<p id="_41488bf5-caa0-794f-f2c0-12a5f3f041db">系数 a：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
+<p id="_ad24f249-f458-855c-81e3-c3c0313c667a">系数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>a</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC</p>
 
-<p id="_a9169608-3e9d-f81c-60b2-16f07df5861c">系数 b：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
+<p id="_ab5d5843-3781-ce1b-8ce7-202dea54102b">系数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>b</mi>
+</math></span>：28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F3978F51 5AB8F92D DDBCBD41 4D940E93</p>
 
-<p id="_1a55e719-bdba-1e18-43b9-538b7566a1d4">基点 G = (x_G, y_G)，其阶记为 n。</p>
+<p id="_8c2997f5-e35b-bae5-2133-390d5648e3b8">基点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>G</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>G</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>G</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>，其阶记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>。</p>
 
-<p id="_84124e7c-8040-9b78-610e-47497a65d39d">坐标 x_G：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
+<p id="_8d7c2d25-a9d8-efa9-3983-1c58f5b637ed">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>：32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7</p>
 
-<p id="_13712cb4-0dff-c013-f504-11218c7f7482">坐标 y_G：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
+<p id="_186757b6-8d10-3363-ad49-885ad86a8867">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>：BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</p>
 
-<p id="_1ccd83f0-bcd3-ba40-d4a3-985d29b05756">阶 n：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
+<p id="_93534e26-e773-672e-3dc1-fa0fa1722aba">阶 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>：FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123</p>
 
-<p id="_d02f413e-2f03-7bd5-19e2-2d142168b3d6">待加密的消息 M：encryption standard</p>
+<p id="_2629e95d-5f08-bc0f-7c49-a9ffddc4017e">待加密的消息 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span>：encryption standard</p>
 
-<p id="_fa58f480-df70-6580-4555-d60e58b72bcf">消息 M 的 16 进制表示为：656E63 72797074 696F6E20 7374616E 64617264</p>
+<p id="_37d53bce-aaab-b5b6-14e9-c98037b58feb">消息 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> 的 16 进制表示为：656E63 72797074 696F6E20 7374616E 64617264</p>
 
-<p id="_9fed842a-b0ee-bd51-b5a5-d8446a44754e">私钥 d_B：3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8</p>
+<p id="_e7612a9b-39cd-ef4e-5992-7cface43749d">私钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>d</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8</p>
 
-<p id="_5a4762ac-2785-3e35-9295-1e90572b9371">公钥 P_B = (x_B, y_B)：</p>
+<p id="_430da972-964a-7ea1-cb4f-cdd1bbe90f38">公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_53939266-b563-2445-1b38-15906e2c005b">坐标 x_B：09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020</p>
+<p id="_38ca7503-f6cd-39f9-e6a4-077077108e47">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020</p>
 
-<p id="_f0591c0d-579d-bc34-879f-d71c8346903f">坐标 y_B：CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13</p>
+<p id="_ea9d9f41-eac6-250a-9899-91f473bdb930">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>：CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13</p>
 
-<p id="_e7624d0e-07b4-fe95-fe8c-70af93f54164">加密各步骤中的有关值：</p>
+<p id="_f04f8f8f-3ffe-f91f-f8c4-cfcab4e07c97">加密各步骤中的有关值：</p>
 
-<p id="_f9a0b430-f7b2-bb07-864f-6087cdd32e97">产生随机数 k：59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D EAC1BC21</p>
+<p id="_4c0f46ff-ce2a-bdaf-611f-6020ed4f0ad5">产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+</math></span>：59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D EAC1BC21</p>
 
-<p id="_504a68a3-2626-fdfc-d437-c153d17d4a3a">计算椭圆曲线点 C_1 = [k]G = (x_1, y_1)：</p>
+<p id="_05ba2e0a-822e-4c92-6585-4f1dc99ebc61">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>k</mi>
+    <mo>]</mo>
+  </mrow>
+  <mi>G</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_8e9f83db-3e2e-d0e9-8a89-89f428b7f1e9">坐标 x_1：04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
+<p id="_9eef2315-4140-ada8-c4de-e2830280324d">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>：04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
 
-<p id="_bbb27f0d-0458-f811-4e11-93c27862a685">坐标 y_1：E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
+<p id="_d15ed8ae-870c-6b17-107a-c712deb47a12">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>：E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
 
-<p id="_23188602-5240-327f-2044-802a8e18c8c7">在此 C_1 选用未压缩的表示形式，点转换成字节串的形式为 PC || x_1 || y_1，其中 PC 为单一字节且 PC = 04，仍记为 C_1。</p>
+<p id="_fba042a9-0184-3aaa-0d3f-2feb8c28a4d3">在此 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 选用未压缩的表示形式，点转换成字节串的形式为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>PC</mtext>
+  <mi>‖</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>，其中 PC 为单一字节且 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>PC</mtext>
+  <mo>=</mo>
+  <mn>4</mn>
+</math></span>，仍记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>。</p>
 
-<p id="_7120e993-e0ec-ac51-157a-e5851781f6a5">计算椭圆曲线点 [k]P_B = (x_2, y_2)：</p>
+<p id="_b33f5226-39ef-3692-7c48-57b0b8241b9a">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>[</mo>
+    <mi>k</mi>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_acafbdbc-ee68-20b0-554b-90f629541ca2">坐标 x_2：335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D</p>
+<p id="_81457928-f6d6-3ef0-4cc5-ac30977311dc">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D</p>
 
-<p id="_8fa0ece2-825e-aacf-cc71-2b3e4ea4e876">坐标 y_2：AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9</p>
+<p id="_bec805f7-500d-a55c-6368-a80aecbb7fc2">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9</p>
 
-<p id="_37f0a35b-2351-bc6b-fbd2-3d29e6da6292">消息 M 的比特长度 klen  152</p>
+<p id="_84cbd028-2f15-13f0-6386-377c3d9274d8">消息 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> 的比特长度 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+</math></span>  152</p>
 
-<p id="_9d75e55f-7e4c-9818-81a7-b36c98bdd009">计算 t = KDF(x_2 || y_2, klen)：44E60F DBF0BAE8 14376653 74BEF267 49046C9E</p>
+<p id="_560e8d32-cde9-82d1-50fc-8ef67f67b400">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>t</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>：44E60F DBF0BAE8 14376653 74BEF267 49046C9E</p>
 
-<p id="_a6cd0d95-1c66-fd08-01e9-05ed5614cc9f">计算 C_2 = M ⊕ t：21886CA9 89CA9C7D 58087307 CA93092D 651EFA</p>
+<p id="_d9a36554-75d3-f492-c406-42bef2be9a9b">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mi>M</mi>
+  <mi>⊕</mi>
+  <mi>t</mi>
+</math></span>：21886CA9 89CA9C7D 58087307 CA93092D 651EFA</p>
 
-<p id="_7082ccd6-1de9-32a2-aa11-bae7249c8ff1">计算 C_3 = Hash(x_2 || M || y_2)：</p>
+<p id="_f05ee06f-048d-3d42-1631-5008054fe92e">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <mi>M</mi>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_b8ff9462-1a72-5b7f-eaa3-f6a45fcc63fa">x_2 || M || y_2：</p>
+<p id="_47ffdde6-aa94-82ab-99b6-6819c1efc2bf"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>‖</mi>
+  <mi>M</mi>
+  <mi>‖</mi>
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：</p>
 
-<p id="_87d04015-b4f8-84a4-a02c-26f9bf573357">335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D</p>
+<p id="_0a9e8ea4-151d-9b9a-3960-a0b1a6dbf065">335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D</p>
 
-<p id="_9cbd4075-9d2d-2e8d-0926-2c0a69a8d17f">656E6372 79707469 6F6E2073 74616E64 617264AB 743EBCFB 22D64F7B 6AB791F7</p>
+<p id="_93c15f20-342f-15c8-326d-6a274a58ecc5">656E6372 79707469 6F6E2073 74616E64 617264AB 743EBCFB 22D64F7B 6AB791F7</p>
 
-<p id="_52bc463f-8dd0-076a-5c05-9a4070793b57">0658F25B 48FA93E 54064FDB FBED3F0B D847AC9</p>
+<p id="_2d144993-0bb2-7a17-f50f-1a32029d21c2">0658F25B 48FA93E 54064FDB FBED3F0B D847AC9</p>
 
-<p id="_ea7d083c-73ab-ffa6-0c72-5334ec1be4a9">C_3：59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766</p>
+<p id="_b050fbe5-7c5f-aa43-56d9-75d0d9785a1f"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+</math></span>：59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766</p>
 
-<p id="_7dd1b1ec-73d5-14a5-6a89-b060b4e037d9">输出密文 M̃ = C_1 || C_3 || C_2：</p>
+<p id="_1a329d13-2a84-8811-0701-e327c1c974ad">输出密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mover>
+    <mi>M</mi>
+    <mo>~</mo>
+  </mover>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mi>‖</mi>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：</p>
 
-<p id="_b8a5b48a-2730-f9dd-1d74-ee121abb8ff2">04 04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
+<p id="_790f2e47-8c59-93ff-6a34-508d4c09bcf0">04 04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73</p>
 
-<p id="_5f9aaa46-5e6c-388a-c2b2-4f70fe737e1c">E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
+<p id="_9946e409-0cea-3088-21f0-50f34ec4e114">E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</p>
 
-<p id="_4ee50c84-b550-c74b-6de0-bd6d9f311aa5">59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766</p>
+<p id="_9fd804d9-8dc0-1fcf-17ba-1b7606515627">59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766</p>
 
-<p id="_39440499-43b1-7b1b-c32b-2b3aa3e6389f">21886CA9 89CA9C7D 58087307 CA93092D 651EFA</p>
+<p id="_f37adeaf-b7d1-a07e-e137-60009831c7b7">21886CA9 89CA9C7D 58087307 CA93092D 651EFA</p>
 
-<p id="_c862fd82-e7cf-edeb-a5dd-7b2fa0f4feb2">解密各步骤中的有关值：</p>
+<p id="_4c329b21-1f52-fdf7-f7c7-7b0101c15251">解密各步骤中的有关值：</p>
 
-<p id="_8a2c7381-fb42-019c-5dd7-c8adbd3faad0">计算椭圆曲线点 [d_B]C_1 = (x_2, y_2)：</p>
+<p id="_b949d0f0-dc2d-b38a-3787-0dc3bf8af909">计算椭圆曲线点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>d</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_a9899fec-cbee-c8bf-bee0-197c40677b6c">坐标 x_2：335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D</p>
+<p id="_418c8b7c-1e68-3958-8dc3-be0b5388c144">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D</p>
 
-<p id="_991ef256-5b1a-9559-f270-0a8dd0683188">坐标 y_2：AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9</p>
+<p id="_15af64cb-d378-881d-202d-d5fa6cc702aa">坐标 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>：AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9</p>
 
-<p id="_d9d525df-d8c0-b501-d412-9a30dc106fd4">计算 t = KDF(x_2 || y_2, klen)：44E60F DBF0BAE8 14376653 74BEF267 49046C9E</p>
+<p id="_0a42534e-3a89-fd69-8b29-281c0ad63c84">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>t</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>：44E60F DBF0BAE8 14376653 74BEF267 49046C9E</p>
 
-<p id="_c28d6ac3-608f-b8db-2fb0-a0e5d93d69a9">计算 M′ = C_2 ⊕ t：656E63 72797074 696F6E20 7374616E 64617264</p>
+<p id="_a4ac36d7-7f6b-270d-8d41-94a0f1c0835d">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mo>′</mo>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>⊕</mi>
+  <mi>t</mi>
+</math></span>：656E63 72797074 696F6E20 7374616E 64617264</p>
 
-<p id="_0c1ebd56-45af-9498-e29a-ed9536514fff">计算 u = Hash(x_2 || M′ || y_2)：</p>
+<p id="_10d08596-0425-dc54-5a89-5d0edb0c584f">计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+  <mo>=</mo>
+  <mtext>Hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>x</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>‖</mi>
+    <mi>M</mi>
+    <mo>′</mo>
+    <mi>‖</mi>
+    <msub>
+      <mi>y</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>：</p>
 
-<p id="_92ee17a8-166c-bfbf-a20a-74b032d7c825">59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766</p>
+<p id="_daff7231-cb21-2715-5df5-1a8a96cd0521">59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766</p>
 
-<p id="_a2b8a22a-a63c-6eb5-83b8-424a337834ad">明文 M′：656E63 72797074 696F6E20 7374616E 64617264，即为：encryption standard</p>
+<p id="_52684696-1998-10c1-bc6a-2c03e287a2b4">明文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mo>′</mo>
+</math></span>：656E63 72797074 696F6E20 7374616E 64617264，即为：encryption standard</p>
 </div>
-</div>
-<div id="_ae924cb3-2773-da8f-bb40-94ceb29dba22" data-sc-lang="zh">
-<h1 id="_41106e19-58c0-2543-56d8-fc0aa00d4f70">
-<a class="anchor" href="#_ae924cb3-2773-da8f-bb40-94ceb29dba22"></a><a class="header" href="#_ae924cb3-2773-da8f-bb40-94ceb29dba22">索引</a>
-</h1>
-<div class="ul_wrap"><ul><li id="_ac8dfa39-9aaf-94bc-59d0-11df236cdadc">1 + d_A)^-1 · (k − r·d_A,  <a href="#_22078d1f-a2fe-2b2b-050a-009c86e26ecb">5.2，段29</a>
-</li></ul></div>
 </div>
 <button onclick="topFunction()" id="en-myBtn" title="Go to top" data-sc-lang="en">Top</button><div class="authority" data-sc-lang="en">
 

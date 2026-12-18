@@ -1660,7 +1660,7 @@ pre.sourcecode .gr {
   
   7.8　设备自检
 </a></li>
-<li class="h1"><a href="#_ae2ed73f-7f08-e628-fad4-827df9325171">      
+<li class="h1"><a href="#_c768058f-c947-42a4-337f-37115801721d">      
   
   8　服务器密码机的硬件要求
 </a></li>
@@ -1668,7 +1668,7 @@ pre.sourcecode .gr {
   
   8.1　对外接口
 </a></li>
-<li class="h2"><a href="#_24eadcdd-9022-4f65-c758-eef4f6d36adf">      
+<li class="h2"><a href="#_f05b06bf-eac1-c163-e3f1-8637d3c7dfa5">      
   
   8.2　随机数发生器
 </a></li>
@@ -1960,12 +1960,12 @@ pre.sourcecode .gr {
 <p id="_53189182-c212-5827-2f5f-e7f9be2c4da5">服务器密码机应具有上电时自检和接收自检指令时自检的功能。</p>
 
 <p id="_a1f0ca7d-d7b8-6c32-ccbc-775f2715f4cd">设备自检功能应包括密码算法正确性检查、随机数发生器检查、存储密钥和数据的完整性检查等。</p>
-</div></div><div id="_ae2ed73f-7f08-e628-fad4-827df9325171"><h1 id="_56d2811b-bb08-1f56-fac6-d7baf84741bf"><a class="anchor" href="#_ae2ed73f-7f08-e628-fad4-827df9325171"></a><a class="header" href="#_ae2ed73f-7f08-e628-fad4-827df9325171">8　服务器密码机的硬件要求</a></h1><div id="_50908522-20b6-3d8f-d481-b4689b71aa9c"><h2 id="_94fa9422-8cdc-f2ba-1409-8316a50ab49e"><a class="anchor" href="#_50908522-20b6-3d8f-d481-b4689b71aa9c"></a><a class="header" href="#_50908522-20b6-3d8f-d481-b4689b71aa9c">8.1　对外接口</a></h2>
+</div></div><div id="_c768058f-c947-42a4-337f-37115801721d"><h1 id="_56d2811b-bb08-1f56-fac6-d7baf84741bf"><a class="anchor" href="#_c768058f-c947-42a4-337f-37115801721d"></a><a class="header" href="#_c768058f-c947-42a4-337f-37115801721d">8　服务器密码机的硬件要求</a></h1><div id="_50908522-20b6-3d8f-d481-b4689b71aa9c"><h2 id="_94fa9422-8cdc-f2ba-1409-8316a50ab49e"><a class="anchor" href="#_50908522-20b6-3d8f-d481-b4689b71aa9c"></a><a class="header" href="#_50908522-20b6-3d8f-d481-b4689b71aa9c">8.1　对外接口</a></h2>
 
 <p id="_28057ace-a75d-90c9-03cb-609c16421712">服务器密码机应分别提供服务接口和管理接口。</p>
 
 <p id="_ff63877c-c634-1788-d849-dd6ad2fca11e">支持目前主流服务器对外的 RJ-45 以太网接口、串口、光纤通道、USB 等硬件接口协议，可以通过 TCP/IP 网络（100M/1000M/10G）、USB 或者其他接口形式与服务器和管理设备连接。</p>
-</div><div id="_24eadcdd-9022-4f65-c758-eef4f6d36adf"><h2 id="_682901db-7bcd-a178-c907-d3dd8b440062"><a class="anchor" href="#_24eadcdd-9022-4f65-c758-eef4f6d36adf"></a><a class="header" href="#_24eadcdd-9022-4f65-c758-eef4f6d36adf">8.2　随机数发生器</a></h2>
+</div><div id="_f05b06bf-eac1-c163-e3f1-8637d3c7dfa5"><h2 id="_682901db-7bcd-a178-c907-d3dd8b440062"><a class="anchor" href="#_f05b06bf-eac1-c163-e3f1-8637d3c7dfa5"></a><a class="header" href="#_f05b06bf-eac1-c163-e3f1-8637d3c7dfa5">8.2　随机数发生器</a></h2>
 
 <p id="_acdacbf2-872b-b6c4-854b-fafed8c15a52">服务器密码机的随机数发生器应采用国家密码管理主管部门批准的物理噪声源芯片，应提供多路随机源，至少采用两个独立的物理噪声源芯片实现。</p>
 
@@ -1973,7 +1973,19 @@ pre.sourcecode .gr {
 
 <p id="_009a5fa1-2b0f-91df-4b72-40e732744cee">a) 出厂检测：</p>
 
-<div class="ul_wrap"><ul id="_8ad7325c-a24e-c7bf-1755-c194398fbcc8"><li id="_26707dcf-773c-fd84-4c59-bb9b71349dd7"><p id="_5fe0c6a7-0e27-d2ec-22d1-1cbdeafd1b73">检测量：采集 50×10⁶ 比特随机数，分成 50 组，每组 10⁶ 比特；</p>
+<div class="ul_wrap"><ul id="_5d9a966a-64b1-716c-d9e9-c756a683bc4e"><li id="_be6008d7-785d-68be-0d49-de0af49176dc"><p id="_1495079a-4cc8-63bb-79e9-c21a2b9d6ec2">检测量：采集 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mn>50</mn>
+  <mi>×</mi>
+  <msup>
+    <mn>10</mn>
+    <mn>6</mn>
+  </msup>
+</math></span> 比特随机数，分成 50 组，每组 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>10</mn>
+    <mn>6</mn>
+  </msup>
+</math></span> 比特；</p>
 </li>
 <li id="_a0381171-f190-d191-96ce-8d74c839c7d2"><p id="_b8c6d84b-532c-f1f6-1d29-2c863d9eb6bc">检测项目：依据 GM/T 0005 进行检测；</p>
 </li>
@@ -1983,7 +1995,19 @@ pre.sourcecode .gr {
 
 <p id="_8535b616-b580-3f82-9279-fdf22ab8db4b">b) 上电检测：</p>
 
-<div class="ul_wrap"><ul id="_f1d375c8-db6b-dfaf-9f18-77e2015ffe5d"><li id="_833435ed-34fd-b073-ea2a-d99c10542ec2"><p id="_52c04d05-6d1b-c418-61b8-c945c4ab7896">检测量：采集 20×10⁶ 比特随机数，分成 20 组，每组 10⁶ 比特；</p>
+<div class="ul_wrap"><ul id="_458478bb-fb85-44bf-cb32-460fbe0d53a4"><li id="_32bd4703-ff03-9723-958b-118d088f96c3"><p id="_e59782f8-0dc8-852c-c38b-5de154e12c26">检测量：采集 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mn>20</mn>
+  <mi>×</mi>
+  <msup>
+    <mn>10</mn>
+    <mn>6</mn>
+  </msup>
+</math></span> 比特随机数，分成 20 组，每组 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>10</mn>
+    <mn>6</mn>
+  </msup>
+</math></span> 比特；</p>
 </li>
 <li id="_4a474770-098d-5f2b-d28a-b3e66a35600c"><p id="_a166cc31-3b11-5459-0a14-8ca54b1fd1db">检测项目：依据 GM/T 0005 进行检测；</p>
 </li>
@@ -1995,7 +2019,14 @@ pre.sourcecode .gr {
 
 <p id="_2620aa82-6d9d-3cb8-7c21-e6f455e8f90c">1) 周期检测：</p>
 
-<div class="ul_wrap"><ul id="_20910bc0-6c16-1583-9ab3-520d65fad673"><li id="_63ca5de9-37bb-2102-0b6c-8814c99fb9e3"><p id="_0a7d3720-016e-cded-7cb3-5823bf591403">检测量：采集 4×10⁵ 比特随机数，分成 20 组，每组 20000 比特。</p>
+<div class="ul_wrap"><ul id="_2ac2d89a-11a5-0c46-6348-6e2f5676993d"><li id="_5ec59818-5e48-96c9-2594-268d3c73a190"><p id="_a44c633d-8190-e6ce-7b7d-4e1ec692a984">检测量：采集 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mn>4</mn>
+  <mi>×</mi>
+  <msup>
+    <mn>10</mn>
+    <mn>5</mn>
+  </msup>
+</math></span> 比特随机数，分成 20 组，每组 20000 比特。</p>
 </li>
 <li id="_7a6cd276-14c5-f792-25d1-05cb5066b0e3"><p id="_c88068cc-d082-e517-7b49-46bd316028d8">检测项目：对采集随机数按照 GM/T 0005 中除离散傅立叶检测、线性复杂度检测、通用统计检测外的 12 项项目检测。</p>
 </li>
@@ -2007,9 +2038,13 @@ pre.sourcecode .gr {
 
 <p id="_a065e405-a32e-6ad4-1089-9142f596512b">2) 单次检测：</p>
 
-<div class="ul_wrap"><ul id="_007d6fa8-5937-3466-0a27-4523114f6ca0"><li id="_c07802ea-2c64-0bb4-00f8-ce025567dc90"><p id="_322dbea2-e1cd-1644-7886-0629470add0f">检测量：根据实际应用时每次所采随机数大小确定，但长度不应小于 128 比特，且已通过检测的未用序列可继续用。</p>
+<div class="ul_wrap"><ul id="_86e77227-1e80-b98e-21c2-69cd2c65b0cb"><li id="_c07802ea-2c64-0bb4-00f8-ce025567dc90"><p id="_322dbea2-e1cd-1644-7886-0629470add0f">检测量：根据实际应用时每次所采随机数大小确定，但长度不应小于 128 比特，且已通过检测的未用序列可继续用。</p>
 </li>
-<li id="_b7b93101-49b7-f6dc-7c0e-9b033478c61b"><p id="_e19da094-d4b3-f0c5-5e28-f3c837930207">检测项目：扑克检测。当样本长度小于 320 比特时，参数 m=2。</p>
+<li id="_08482b27-0815-e7e7-54e3-d84a44800df2"><p id="_92e992d4-f113-50a1-9180-cb6b638b2fa9">检测项目：扑克检测。当样本长度小于 320 比特时，参数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>m</mi>
+  <mo>=</mo>
+  <mn>2</mn>
+</math></span>。</p>
 </li>
 <li id="_757e0586-8bfe-7187-1c74-e0152c551302"><p id="_ae1d2f93-12a1-4eba-d1f4-361a256d0603">检测通过标准：检测中如果不通过检测标准，则告警检测不合格。允许重复 1 次随机数采集与检测，如果重复检测仍不合格，则判定为产品的随机数发生器失效。</p>
 </li>
@@ -2169,13 +2204,36 @@ pre.sourcecode .gr {
 
 <p id="_3c6d77c7-c4de-5eb5-4ad2-6ca3d84f72bc">在 9.4.1、9.4.3 和 9.4.4 中包含的各个测试项的速度性能的计算如下式所示：</p>
 
-<div id="_848a9b97-12ea-1d9c-f29d-6f55565da4d5"><div class="formula">　</div></div>
+<div id="_848a9b97-12ea-1d9c-f29d-6f55565da4d5"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mfrac>
+    <mrow>
+      <mn>8</mn>
+      <mi>L</mi>
+      <mi>N</mi>
+    </mrow>
+    <mrow>
+      <mn>1024</mn>
+      <mo>×</mo>
+      <mn>1024</mn>
+      <mi>T</mi>
+    </mrow>
+  </mfrac>
+</math></span>　（1）</div></div>
 
 <p id="_bf479b4e-5aa3-3564-d25b-58b50dadf691">式中：S 为速度，单位为 Mbit/s（兆比特每秒）；L 为数据报文的长度，单位为字节；N 为测试次数；T 为测量所耗费的时间，单位为秒。</p>
 
 <p id="_212fda85-c6ff-f5b3-e62d-0953f4d55bf3">在 9.4.2 中包含的各个测试项的速度性能的计算如下式所示：</p>
 
-<div id="_5d607357-5453-75c2-85c6-b4697085df3f"><div class="formula">　</div></div>
+<div id="_5d607357-5453-75c2-85c6-b4697085df3f"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mfrac>
+    <mi>N</mi>
+    <mi>T</mi>
+  </mfrac>
+</math></span>　（2）</div></div>
 
 <p id="_7492081f-e433-2786-ea7a-5b395042c020">式中，S 为速度，单位为 tps（次/秒）；N 为测试次数；T 为测量所耗费的时间，单位为秒。</p>
 
