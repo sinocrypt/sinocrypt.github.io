@@ -26,14 +26,14 @@ const quickLinks = (id: string) => {
   </section>
 
   <section class="max-w-6xl mx-auto px-6 pt-4 pb-2">
-    <div class="surface p-4 flex flex-wrap items-end gap-4 text-sm" role="search" aria-label="Filter standards">
+    <div class="surface p-4 flex flex-wrap items-end gap-4 text-sm" role="search" aria-label="Filter standards" data-l10n-aria-id="std-filter-region">
       <label class="flex flex-col gap-1">
         <span class="t-caption" data-l10n-id="std-filter-search">Search standards</span>
-        <input id="std-search" type="search" autocomplete="off" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text); min-width: 12rem;" />
+        <input id="std-search" type="search" autocomplete="off" aria-label="Search standards" data-l10n-aria-id="std-filter-search" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text); min-width: 12rem;" />
       </label>
       <label class="flex flex-col gap-1">
         <span class="t-caption" data-l10n-id="std-filter-algo">Algorithm</span>
-        <select id="std-algo" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
+        <select id="std-algo" aria-label="Algorithm" data-l10n-aria-id="std-filter-algo" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
           <option value="" data-l10n-id="std-filter-all-algo">All algorithms</option>
           {groups.map((g) => g.family === "related"
             ? <option value="related" data-l10n-id="family-related">Application and management standards</option>
@@ -42,7 +42,7 @@ const quickLinks = (id: string) => {
       </label>
       <label class="flex flex-col gap-1">
         <span class="t-caption" data-l10n-id="std-filter-type">Type</span>
-        <select id="std-type" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
+        <select id="std-type" aria-label="Type" data-l10n-aria-id="std-filter-type" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
           <option value="" data-l10n-id="std-filter-all-types">All types</option>
           <option value="GM/T" data-l10n-id="std-filter-type-gm">GM/T — industry standard</option>
           <option value="GB/T" data-l10n-id="std-filter-type-gb">GB/T — national standard</option>
@@ -50,14 +50,14 @@ const quickLinks = (id: string) => {
       </label>
       <label class="flex flex-col gap-1">
         <span class="t-caption" data-l10n-id="std-filter-status">Status</span>
-        <select id="std-status" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
+        <select id="std-status" aria-label="Status" data-l10n-aria-id="std-filter-status" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
           <option value="" data-l10n-id="std-filter-all-status">All</option>
           <option value="current" data-l10n-id="status-current">Current</option>
           <option value="superseded" data-l10n-id="status-superseded">Superseded</option>
         </select>
       </label>
       <button id="std-reset" type="button" class="px-3 py-1.5 rounded-md border text-sm" style="border-color: var(--stroke-strong); color: var(--text-2);" data-l10n-id="std-filter-reset">Reset</button>
-      <p id="std-noresults" class="hidden w-full m-0 t-caption" data-l10n-id="std-filter-none">No standards match these filters.</p>
+      <p id="std-noresults" class="hidden w-full m-0 t-caption" data-l10n-id="std-filter-none" role="status" aria-live="polite">No standards match these filters.</p>
     </div>
   </section>
 
@@ -71,11 +71,11 @@ const quickLinks = (id: string) => {
           <table class="fluent-table">
             <thead>
               <tr>
-                <th data-l10n-id="std-th-code">Standard</th>
-                <th data-l10n-id="std-th-zh">中文标题</th>
-                <th data-l10n-id="std-th-en">English title</th>
-                <th data-l10n-id="std-th-status">Status</th>
-                <th data-l10n-id="std-th-read">Read</th>
+                <th scope="col" data-l10n-id="std-th-code">Standard</th>
+                <th scope="col" data-l10n-id="std-th-zh">中文标题</th>
+                <th scope="col" data-l10n-id="std-th-en">English title</th>
+                <th scope="col" data-l10n-id="std-th-status">Status</th>
+                <th scope="col" data-l10n-id="std-th-read">Read</th>
               </tr>
             </thead>
             <tbody>

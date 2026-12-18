@@ -8,9 +8,16 @@ interface Props {
   active?: "home" | "standards" | "about";
   page?: "home" | "standards" | "about";
   staticTitle?: boolean;
+  jsonLd?: string | null;
 }
 
-const { title, description = "Bilingual reference publications of Chinese commercial cryptography standards — SM2, SM3, SM4, SM9 and related GM/T standards.", active = "", page = "home", staticTitle = false } = Astro.props;
+const { title, description = "Bilingual reference publications of Chinese commercial cryptography standards — SM2, SM3, SM4, SM9 and related GM/T standards.", active = "", page = "home", staticTitle = false, jsonLd = null } = Astro.props;
+
+const site = Astro.site ?? new URL("https://www.sinocrypt.org");
+const rawPath = Astro.url.pathname.replace(/\/index\.html$/, "/");
+const canonicalPath = rawPath.endsWith("/") ? rawPath : `${rawPath}/`;
+const canonicalUrl = new URL(canonicalPath, site).href;
+const feedUrl = new URL("/feed.xml", site).href;
 ---
 
 <!doctype html>
@@ -20,6 +27,9 @@ const { title, description = "Bilingual reference publications of Chinese commer
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" type="application/rss+xml" title="SinoCrypt — standards feed" href={feedUrl} />
+    {jsonLd && <script is:inline type="application/ld+json" set:html={jsonLd}></script>}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
@@ -110,6 +120,10 @@ const { title, description = "Bilingual reference publications of Chinese commer
         document.querySelectorAll<HTMLElement>("[data-l10n-id]").forEach((el) => {
           const id = el.dataset.l10nId!;
           if (id in msgs) el.textContent = msgs[id];
+        });
+        document.querySelectorAll<HTMLElement>("[data-l10n-aria-id]").forEach((el) => {
+          const id = el.dataset.l10nAriaId!;
+          if (id in msgs) el.setAttribute("aria-label", msgs[id]);
         });
         const title = msgs[`title-${page}`];
         if (title && !document.body.dataset.staticTitle) document.title = title;

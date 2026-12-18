@@ -94,6 +94,7 @@ about-src = 文档源文件位于 sinocrypt/docs，欢迎通过 Pull Request 提
 
 about-community-h = 社区支持
 about-community-lead = SinoCrypt 是一个由社区支持的独立项目，由志愿者维护，致力于让中国的商用密码标准公开可读、人人可用。
+std-filter-region = 筛选标准
 std-filter-search = 搜索标准
 std-filter-algo = 算法
 std-filter-all-algo = 全部算法

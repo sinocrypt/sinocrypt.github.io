@@ -10,7 +10,7 @@ const { kind, bilingual = false, link = null } = Astro.props;
 {
   kind === "official" ? (
     <div class="notice notice-official" role="note">
-      <p><span data-l10n-id="notice-official">✓ Official English text. The English on this page is the translation published by the Cryptography Industry Standardization Technical Committee (密码行业标准化技术委员会). SinoCrypt is not the authoritative site; in case of doubt the official Chinese text prevails.</span>
+      <p><span data-l10n-id="notice-official">✓ Official English text. The English on this page is the translation published by the Cryptography Standardization Technical Committee (CSTC, 密码行业标准化技术委员会). SinoCrypt is not the authoritative site; in case of doubt the official Chinese text prevails.</span>
         {link && <> <a class="underline font-medium" href={link} data-l10n-id="notice-official-link">Source 发布通知</a></>}
       </p>
       {bilingual && <p class="mt-1 opacity-80" data-l10n-id="notice-official-bi">The Chinese column is an unofficial machine transcription for reference only.</p>}
