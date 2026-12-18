@@ -1616,7 +1616,7 @@ pre.sourcecode .gr {
   
   4　前　言
 </a></li>
-<li class="h1"><a href="#_627b4431-ac97-eb0e-a860-51076746892e">      
+<li class="h1"><a href="#_f2e82edc-7c7c-0be7-8df4-e5311f67f984">      
   
   5　术语和定义
 </a></li>
@@ -1652,21 +1652,16 @@ pre.sourcecode .gr {
 
 </div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
 </td></tr></table></div><div id="_06ee2490-8907-6ef1-57b9-8735d8a0fbdd"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_06ee2490-8907-6ef1-57b9-8735d8a0fbdd"></a><a class="header" href="#_06ee2490-8907-6ef1-57b9-8735d8a0fbdd">1　范　围</a></h1><p id="_f4729535-2ea5-cb58-d557-58a2378a7972">本文件是随机数发生器设计的总体上位标准，规定了随机数发生器设计总体框架。</p><p id="_f1868906-dc8e-f89f-47ce-c8a6f8280550">本文件适用于随机数发生器的研制、开发、检测，亦可推动随机数发生器相关标准的制定。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
-<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
-<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+<p id="_4130b33b-9c5e-86bb-7593-00fa5115e94c">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
 
-<p id="_78ed2961-fdfb-8b01-7836-78c1a9fac03e">GB/T 25069　信息安全技术　术语</p>
 
-<p id="_59df7440-4b42-8369-4c34-aef16710ee20">GB/T 32915　信息安全技术　二元序列随机性检测方法</p>
-
-<p id="_18a50a39-9ad6-47ae-30c3-fcf00fe2c6b2">GM/T 0062　密码产品随机数检测要求</p>
-
-<p id="_be6ed49b-e7cb-60ee-3a5e-58dead141f23">GM/T 0078—2020　密码随机数生成模块设计指南</p>
-
-<p id="_1e4d404a-11f8-027f-7546-3a9e75f7e32d">GM/T 0105　软件随机数发生器设计指南</p>
-
-<p id="_f4e40e2c-9251-6d7f-c79f-e4b40e81eab3">GM/Z 4001　密码术语</p>
-</div><div id="_14127b78-d018-80ce-a5a9-c63f278a7928"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_14127b78-d018-80ce-a5a9-c63f278a7928"></a><a class="header" href="#_14127b78-d018-80ce-a5a9-c63f278a7928">3　目　次</a></h1><p id="_50692c9b-b8ca-9950-8d36-18fc839bc985">前言 …… I 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 随机数发生器设计总体框架 …… 2 4.1 概述 …… 2 4.2 熵源 …… 3 4.3 熵评估 …… 3 4.4 后处理 …… 4 4.5 检测 …… 4 附录 A（资料性） 随机数发生器标准体系框架 …… 5 参考文献 …… 6</p></div><div id="_d693436b-c122-5db7-d010-c5176895630e"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_d693436b-c122-5db7-d010-c5176895630e"></a><a class="header" href="#_d693436b-c122-5db7-d010-c5176895630e">4　前　言</a></h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_2471dab5-6921-3d7f-3476-580be211e18e">本文件起草单位：北京宏思电子技术有限责任公司、北京智芯微电子科技有限公司、中国科学院数据与通信保护研究教育中心、太原理工大学、科大国盾量子技术股份有限公司、安徽问天量子科技股份有限公司、中国电子科技集团公司第三十研究所、国家密码管理局商用密码检测中心。</p><p id="_3c3d0805-c04a-2eb4-5093-3743803a7ba4">本文件主要起草人：唐晓柯、甘杰、胡晓波、于艳艳、张文婧、马原、王云才、张建国、赵梅生、刘婧婧、徐兵杰、罗鹏、毛颖颖。</p></div><div id="_627b4431-ac97-eb0e-a860-51076746892e"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_627b4431-ac97-eb0e-a860-51076746892e"></a><a class="header" href="#_627b4431-ac97-eb0e-a860-51076746892e">5　术语和定义</a></h1>
+<p id="GBT25069" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25069</span>-<span class="stddocPartNumber">2010</span>　 Chinese Standard GB/T 25069-2010 信息安全技术 术语 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2010.</p>
+<p id="GBT32915" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">32915</span>-<span class="stddocPartNumber">2016</span>　 Chinese Standard GB/T 32915-2016 信息安全技术 二元序列随机性检测方法 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2016.</p>
+<p id="GMT0062" class="NormRef"><span class="stdpublisher">GM</span>/T <span class="stddocNumber">0062</span>　 　密码产品随机数检测要求</p>
+<p id="GMT0078" class="NormRef"><span class="stdpublisher">GM/T</span> <span class="stddocNumber">0078</span>—2020　 　密码随机数生成模块设计指南</p>
+<p id="GMT0105" class="NormRef"><span class="stdpublisher">GM/T</span> <span class="stddocNumber">0105</span>—2021　 　软件随机数发生器设计指南</p>
+<p id="GMZ4001" class="NormRef"><span class="stdpublisher">GM</span>/Z <span class="stddocNumber">4001</span>　 　密码术语</p>
+</div><div id="_14127b78-d018-80ce-a5a9-c63f278a7928"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_14127b78-d018-80ce-a5a9-c63f278a7928"></a><a class="header" href="#_14127b78-d018-80ce-a5a9-c63f278a7928">3　目　次</a></h1><p id="_50692c9b-b8ca-9950-8d36-18fc839bc985">前言 …… I 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 随机数发生器设计总体框架 …… 2 4.1 概述 …… 2 4.2 熵源 …… 3 4.3 熵评估 …… 3 4.4 后处理 …… 4 4.5 检测 …… 4 附录 A（资料性） 随机数发生器标准体系框架 …… 5 参考文献 …… 6</p></div><div id="_d693436b-c122-5db7-d010-c5176895630e"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_d693436b-c122-5db7-d010-c5176895630e"></a><a class="header" href="#_d693436b-c122-5db7-d010-c5176895630e">4　前　言</a></h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_2471dab5-6921-3d7f-3476-580be211e18e">本文件起草单位：北京宏思电子技术有限责任公司、北京智芯微电子科技有限公司、中国科学院数据与通信保护研究教育中心、太原理工大学、科大国盾量子技术股份有限公司、安徽问天量子科技股份有限公司、中国电子科技集团公司第三十研究所、国家密码管理局商用密码检测中心。</p><p id="_3c3d0805-c04a-2eb4-5093-3743803a7ba4">本文件主要起草人：唐晓柯、甘杰、胡晓波、于艳艳、张文婧、马原、王云才、张建国、赵梅生、刘婧婧、徐兵杰、罗鹏、毛颖颖。</p></div><div id="_f2e82edc-7c7c-0be7-8df4-e5311f67f984"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_f2e82edc-7c7c-0be7-8df4-e5311f67f984"></a><a class="header" href="#_f2e82edc-7c7c-0be7-8df4-e5311f67f984">5　术语和定义</a></h1>
 <p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
 <p id="_cb9edeb6-3cfd-a403-5d83-7894207f603d">GB/T 25069、GB/T 32915、GM/T 0062、GM/T 0078、GM/T 0105 和 GM/Z 4001 界定的以及下列术语和定义适用于本文件。</p>
 
@@ -1674,11 +1669,15 @@ pre.sourcecode .gr {
 <p id="_9ca62fba-07be-fbb6-2b80-593ade857f2f">产生输出的部件、设备或事件。当该输出以某种方法捕获和处理时，产生包含熵的比特串。</p>
 
 
+ <p>［来源：<a href="#GBT25069"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25069</span>-<span class="stddocPartNumber">2010</span>，  <span class="citesec">2.1.31</span></a>］</p>
+
 <div id="term-热噪声-thermal-noise"><h2 class="TermNum" id="_cc917c23-96e7-5437-b975-58e5b5f0f325"><a class="anchor" href="#term-热噪声-thermal-noise"></a><a class="header" href="#term-热噪声-thermal-noise">5.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>热噪声</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>thermal noise</dfn></b></p>
 <p id="_41308a32-f02d-7f36-a3ae-4756c223eca1">在元器件（例如运算放大器、反向偏压二极管或电阻器）中，通常情况下不希望出现的，但却内在产生的杂散电子信号（又称“白噪声”）。</p><p id="_3888a000-c5d8-dbf8-d29f-ac8843f7b8f1">注：通常都会尽力将这一现象最小化，然而由此现象的不可预测性，在随机比特流生成中，可将其作为一种熵源加以利用。</p>
 
 
 
+
+ <p>［来源：<a href="#GBT25069"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25069</span>-<span class="stddocPartNumber">2010</span>，  <span class="citesec">2.2.4.8</span></a>］</p>
 
 <div id="term-混沌振荡-chaotic-oscillation"><h2 class="TermNum" id="_e8269ac7-25bf-b529-0629-cbd514d3c41d"><a class="anchor" href="#term-混沌振荡-chaotic-oscillation"></a><a class="header" href="#term-混沌振荡-chaotic-oscillation">5.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>混沌振荡</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>chaotic oscillation</dfn></b></p>
 <p id="_2ab608cc-c0e1-0bd4-f42c-609fae56d2e0">非线性系统复杂、无序的振荡状态。</p><p id="_361e3f2a-75d6-6947-28a7-322d75c18f02">注：根源于系统的局部非稳定性，表现为初值敏感性和内在随机性。</p>
@@ -1700,9 +1699,13 @@ pre.sourcecode .gr {
 <p id="_beb00407-7018-0acd-0d1d-6572abd83558">产生随机二元序列的器件或程序。</p>
 
 
+ <p>［来源：<a href="#GBT32915"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">32915</span>-<span class="stddocPartNumber">2016</span>，  <span class="citesec">2.2</span></a>］</p>
+
 <div id="term-软件随机数发生器-software-based-RNG"><h2 class="TermNum" id="_b466a85c-64d4-62e5-bf70-2181394f5d9f"><a class="anchor" href="#term-软件随机数发生器-software-based-RNG"></a><a class="header" href="#term-软件随机数发生器-software-based-RNG">5.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>软件随机数发生器-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>software-based RNG</dfn></b></p>
 <p id="_452a2386-877a-1724-6802-67df75020ac5">软件密码模块（或混合密码模块的软件部件）中的随机数发生器部件，可以单独作为软件密码模块，也可以作为软件密码模块（或混合密码模块的软件部分）的一部分。</p>
 
+
+ <p>［来源：GM/T 0105—2021 [S].，  <span class="citesec">3.13</span>］</p>
 
 <div id="term-随机源序列-raw-random-number-sequence"><h2 class="TermNum" id="_88b00bc4-10e1-9ef7-594a-e85ea6a64d02"><a class="anchor" href="#term-随机源序列-raw-random-number-sequence"></a><a class="header" href="#term-随机源序列-raw-random-number-sequence">5.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>随机源序列</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>raw random number sequence</dfn></b></p>
 <p id="_d21837ab-9e6f-408a-6bea-51ee8ad57358">熵源输出经数字化得到的离散随机值序列。</p>
@@ -1711,6 +1714,8 @@ pre.sourcecode .gr {
 <div id="term-随机数序列-random-number-sequence"><h2 class="TermNum" id="_1ea47993-21da-401d-bfd9-363a5ff26e78"><a class="anchor" href="#term-随机数序列-random-number-sequence"></a><a class="header" href="#term-随机数序列-random-number-sequence">5.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>随机数序列</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>random number sequence</dfn></b></p>
 <p id="_86511d44-b640-462d-7aa2-b87314cc2c7f">数列中的每一项在已知其他项的情况下都无法被推断的一种数列。</p>
 
+
+ <p>［来源：<a href="#GBT25069"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25069</span>-<span class="stddocPartNumber">2010</span>，  <span class="citesec">2.2.2.184</span></a>］</p>
 </div><div id="_4fe84d88-4f1e-4c04-ed27-718a8a799453"><h1 id="_7ec534fe-1fa6-8374-05e4-684d480c3113"><a class="anchor" href="#_4fe84d88-4f1e-4c04-ed27-718a8a799453"></a><a class="header" href="#_4fe84d88-4f1e-4c04-ed27-718a8a799453">6　随机数发生器设计总体框架</a></h1><div id="_f2471470-0a38-3820-f3d2-bea59766f9e2"><h2 id="_e94cedb9-7d63-2ec6-e17e-11259f4c5341"><a class="anchor" href="#_f2471470-0a38-3820-f3d2-bea59766f9e2"></a><a class="header" href="#_f2471470-0a38-3820-f3d2-bea59766f9e2">6.1　概述</a></h2>
 
 <p id="_1905893b-4e89-ce17-a257-baff8d16c824">随机数发生器设计框架如图 1 所示，随机数发生器通常包括熵源、后处理及检测。在设计阶段对熵源或随机源序列进行熵评估，在产品检测及使用阶段对随机源序列或随机数序列进行有效性检验或随机性检验。</p>

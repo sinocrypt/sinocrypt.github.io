@@ -1616,7 +1616,7 @@ pre.sourcecode .gr {
   
   4　前　言
 </a></li>
-<li class="h1"><a href="#_b2cded71-5e4a-df1e-bf80-e429303ddb02">      
+<li class="h1"><a href="#_d6ebf6ea-ece8-2c0c-7e32-70db987d34f2">      
   
   5　术语和定义
 </a></li>
@@ -1694,19 +1694,15 @@ pre.sourcecode .gr {
 
 </div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
 </td></tr></table></div><div id="_4b9580d4-59cb-42c9-924f-64fe7ba2bb28"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_4b9580d4-59cb-42c9-924f-64fe7ba2bb28"></a><a class="header" href="#_4b9580d4-59cb-42c9-924f-64fe7ba2bb28">1　范　围</a></h1><p id="_4d4d7d39-26ff-ae2c-55ae-43f3ffd2f84e">本文件规定了基于口令的密钥派生规范，包括基于口令的密钥派生函数、基于口令的加密方案、基于口令的消息鉴别码。</p><p id="_9e6f1b97-2547-fbfd-47f3-303ec62cb287">本文件适用于证书与密钥迁移时利用口令来保护被迁移的密钥。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
-<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
-<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+<p id="_4130b33b-9c5e-86bb-7593-00fa5115e94c">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
 
-<p id="_54895e1f-9a8b-fc6d-e7a0-2a4c7957150f">GB/T 15852.2　信息技术　安全技术　消息鉴别码　第 2 部分：采用专用杂凑函数的机制</p>
 
-<p id="_def92ac5-4273-8cff-89cc-9dac74173437">GB/T 25069—2010　信息安全技术　术语</p>
-
-<p id="_8dcc71ea-3da7-a7a2-f780-22cda57b7d03">GB/T 32905—2016　信息安全技术　SM3 密码杂凑算法</p>
-
-<p id="_696dce96-75af-d757-0472-a324eb489270">GB/T 32907—2016　信息安全技术　SM4 分组密码算法</p>
-
-<p id="_370dde0a-22c0-2077-c498-65211a011ad9">GM/Z 4001　密码术语</p>
-</div><div id="_bd5efb7e-57a9-6d90-5699-9a0ef276a5f1"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_bd5efb7e-57a9-6d90-5699-9a0ef276a5f1"></a><a class="header" href="#_bd5efb7e-57a9-6d90-5699-9a0ef276a5f1">3　目　次</a></h1><p id="_f5ce895d-a1bf-3025-a5a0-0c38429cf0fe">前言 …… I 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 1 5 OID 定义 …… 2 6 基于口令的密钥派生函数 …… 2 7 基于口令的加密方案 …… 4 7.1 加密操作 …… 4 7.2 解密操作 …… 4 8 基于口令的消息鉴别码 …… 4 8.1 MAC 的生成 …… 4 8.2 MAC 的验证 …… 5 附录A（资料性）辅助技术 …… 6 附录B（规范性）ASN.1 语法 …… 9 附录C（规范性）ASN.1 结构定义 …… 12 参考文献 …… 14</p></div><div id="_13dd6669-9644-b33c-dda3-6ea901613818"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_13dd6669-9644-b33c-dda3-6ea901613818"></a><a class="header" href="#_13dd6669-9644-b33c-dda3-6ea901613818">4　前　言</a></h1><p id="_0d367e75-5a48-ea5e-74eb-2b3a6730a864">本文件按照 GB/T 1.1—2020《标准化工作导则 第 1 部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_9de90f75-04a7-9473-1d2f-0e4b68665d54">请注意本标准的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_3ea8ff23-8c73-b96b-0c29-f44f6c603d95">本文件起草单位：北京信安世纪科技股份有限公司、格尔软件股份有限公司、北京数字认证股份有限公司、长春吉大正元信息技术股份有限公司、兴唐通信科技有限公司、卫士通信息产业股份有限公司、国家信息安全工程技术研究中心、山东得安信息技术有限公司、北京创原天地科技有限公司。</p><p id="_e802b7d2-5e9a-e75a-e7d1-5d752dac04c8">本文件主要起草人：汪宗斌、刘婷、郑强、傅大鹏、赵丽丽、王妮娜、赵闪、罗俊、张旭、周淑静、张庆勇、焦靖伟、史晓峰、马洪富。</p></div><div id="_b2cded71-5e4a-df1e-bf80-e429303ddb02"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_b2cded71-5e4a-df1e-bf80-e429303ddb02"></a><a class="header" href="#_b2cded71-5e4a-df1e-bf80-e429303ddb02">5　术语和定义</a></h1>
+<p id="GBT15852_2" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">15852</span>.2　 Chinese Standard GB/T 15852.2 网络安全技术 消息鉴别码 第2部分：采用专门设计的杂凑函数的机制 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会.</p>
+<p id="GBT25069" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25069</span>-<span class="stddocPartNumber">2010</span>　 Chinese Standard GB/T 25069-2010 信息安全技术 术语 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2010.</p>
+<p id="GBT32905" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">32905</span>-<span class="stddocPartNumber">2016</span>　 Chinese Standard GB/T 32905-2016 信息安全技术 SM3密码杂凑算法 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2016.</p>
+<p id="GBT32907" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">32907</span>-<span class="stddocPartNumber">2016</span>　 Chinese Standard GB/T 32907-2016 信息安全技术 SM4分组密码算法 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2016.</p>
+<p id="GMZ4001" class="NormRef"><span class="stdpublisher">GM</span>/Z <span class="stddocNumber">4001</span>　 　密码术语</p>
+</div><div id="_bd5efb7e-57a9-6d90-5699-9a0ef276a5f1"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_bd5efb7e-57a9-6d90-5699-9a0ef276a5f1"></a><a class="header" href="#_bd5efb7e-57a9-6d90-5699-9a0ef276a5f1">3　目　次</a></h1><p id="_f5ce895d-a1bf-3025-a5a0-0c38429cf0fe">前言 …… I 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 1 5 OID 定义 …… 2 6 基于口令的密钥派生函数 …… 2 7 基于口令的加密方案 …… 4 7.1 加密操作 …… 4 7.2 解密操作 …… 4 8 基于口令的消息鉴别码 …… 4 8.1 MAC 的生成 …… 4 8.2 MAC 的验证 …… 5 附录A（资料性）辅助技术 …… 6 附录B（规范性）ASN.1 语法 …… 9 附录C（规范性）ASN.1 结构定义 …… 12 参考文献 …… 14</p></div><div id="_13dd6669-9644-b33c-dda3-6ea901613818"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_13dd6669-9644-b33c-dda3-6ea901613818"></a><a class="header" href="#_13dd6669-9644-b33c-dda3-6ea901613818">4　前　言</a></h1><p id="_0d367e75-5a48-ea5e-74eb-2b3a6730a864">本文件按照 GB/T 1.1—2020《标准化工作导则 第 1 部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_9de90f75-04a7-9473-1d2f-0e4b68665d54">请注意本标准的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_3ea8ff23-8c73-b96b-0c29-f44f6c603d95">本文件起草单位：北京信安世纪科技股份有限公司、格尔软件股份有限公司、北京数字认证股份有限公司、长春吉大正元信息技术股份有限公司、兴唐通信科技有限公司、卫士通信息产业股份有限公司、国家信息安全工程技术研究中心、山东得安信息技术有限公司、北京创原天地科技有限公司。</p><p id="_e802b7d2-5e9a-e75a-e7d1-5d752dac04c8">本文件主要起草人：汪宗斌、刘婷、郑强、傅大鹏、赵丽丽、王妮娜、赵闪、罗俊、张旭、周淑静、张庆勇、焦靖伟、史晓峰、马洪富。</p></div><div id="_d6ebf6ea-ece8-2c0c-7e32-70db987d34f2"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_d6ebf6ea-ece8-2c0c-7e32-70db987d34f2"></a><a class="header" href="#_d6ebf6ea-ece8-2c0c-7e32-70db987d34f2">5　术语和定义</a></h1>
 <p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
 <p id="_8a781e10-b3ce-0d2a-2819-a06e5901c92a">GB/T 25069—2010 和 GM/Z 4001 界定的以及下列术语和定义适用于本文件。</p>
 
@@ -1718,6 +1714,8 @@ pre.sourcecode .gr {
 <p id="_963b2146-feef-8b3c-7f75-4a82dd50feef">通过作用于共享秘密和双方都知道的其他参数，产生一个或多个共享秘密密钥的函数。</p>
 
 
+ <p>［来源：<a href="#GBT25069"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25069</span>-<span class="stddocPartNumber">2010</span>，  <span class="citesec">2.2.2.124</span></a>］</p>
+
 <div id="term-伪随机函数-pseudo-random-function"><h2 class="TermNum" id="_e8269ac7-25bf-b529-0629-cbd514d3c41d"><a class="anchor" href="#term-伪随机函数-pseudo-random-function"></a><a class="header" href="#term-伪随机函数-pseudo-random-function">5.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>伪随机函数</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>pseudo random function</dfn></b></p>
 <p id="_4bbbe744-0ea4-8e27-4e4b-9cea8d6a466a">产生伪随机数的函数。</p>
 
@@ -1727,6 +1725,8 @@ pre.sourcecode .gr {
 
 
 
+
+ <p>［来源：<a href="#GBT25069"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25069</span>-<span class="stddocPartNumber">2010</span>，  <span class="citesec">2.2.2.186</span></a>］</p>
 </div><div id="_40b1c09a-e9ab-0b13-0ed5-33ba8efdf22c"><h1 id="_3016c60d-45f8-9110-7a51-a52027490e0b"><a class="anchor" href="#_40b1c09a-e9ab-0b13-0ed5-33ba8efdf22c"></a><a class="header" href="#_40b1c09a-e9ab-0b13-0ed5-33ba8efdf22c">6　符号和缩略语</a></h1><p id="_91863d96-5299-7d7d-79b2-ff40419f58d5">下列符号和缩略语适用于本文件。</p><p id="_d12d0e35-e391-cf6e-a9af-01c6db18c79c"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>C</mi>
 </math></span>：密文，字节串。</p><p id="_d1160e9a-fcc5-27e2-ad43-5f462022af12"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
