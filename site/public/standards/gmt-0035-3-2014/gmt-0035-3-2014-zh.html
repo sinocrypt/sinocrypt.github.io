@@ -1628,11 +1628,11 @@ pre.sourcecode .gr {
   
   7　读写器基本结构
 </a></li>
-<li class="h1"><a href="#_a6dacacc-d8cb-25b7-8e75-b6239ca6060d">      
+<li class="h1"><a href="#_6026cfca-2179-5c88-61b5-f33ddf99df48">      
   
   8　密码安全要素
 </a></li>
-<li class="h2"><a href="#_70a07bd8-c234-10b0-ef9f-e84d7b696372">      
+<li class="h2"><a href="#_1858d5ec-3584-1f0f-694a-6b474577d9c6">      
   
   8.1　机密性
 </a></li>
@@ -1676,69 +1676,38 @@ pre.sourcecode .gr {
   
   9　密码安全技术要求
 </a></li>
-<li class="h1"><a href="#_713b1210-4b3b-243f-4a1e-fc761564c344">      
+<li class="h1"><a href="#_604d5f45-94c9-ca8b-d737-3868e3e2c459">      附录A　读写器密码安全应用实例</a></li>
+<li class="h2"><a href="#_e9cf342d-758e-b1f2-ffc0-a3ed6312eefe">      
   
-  10　附录A（资料性附录） 读写器密码安全应用实例
+  A.1　读写器安全需求
 </a></li>
-<li class="h2"><a href="#_50c34c47-86a3-151b-de3c-42e8fefa15e2">      
+<li class="h2"><a href="#_fa3a7271-25e9-0d97-9c09-940b7e01c855">      
   
-  10.1　A.1 读写器安全需求
+  A.2　SAM 命令集
 </a></li>
-<li class="h2"><a href="#_957741a9-35b8-1593-392f-6c221c273c81">      
+<li class="h2"><a href="#_d9536f68-f1ff-36c1-15fd-7da3b91d7b4c">      
   
-  10.2　A.2 SAM 命令集
+  A.3　密钥管理
 </a></li>
-<li class="h2"><a href="#_e3043a69-5adf-c561-ad9d-aed865d7304b">      
+<li class="h2"><a href="#_2840b8f1-5d2b-eff9-b851-b1a605a38140">      
   
-  10.3　A.3 密钥管理
+  A.4　访问控制
 </a></li>
-<li class="h2"><a href="#_f4a10bc4-4e67-1e88-d31f-c4432848f239">      
+<li class="h2"><a href="#_44e43ef5-d028-6ac1-f5ef-89fefeb63c10">      
   
-  10.4　A.3.3 密钥注入
+  A.5　读写器与电子标签的双向身份鉴别
 </a></li>
-<li class="h2"><a href="#_9c126261-0f86-9ec3-90f9-d8df60fadf6b">      
+<li class="h2"><a href="#_94b3fd7c-aa96-6e2e-c319-77d2098381b0">      
   
-  10.5　A.3.4 密钥存储
+  A.6　机密性和完整性
 </a></li>
-<li class="h2"><a href="#_9734fddc-4fad-1acb-de8b-c75127c84d76">      
+<li class="h2"><a href="#_e2efd5f1-7901-83ee-48b6-bf8eee5b7370">      
   
-  10.6　A.3.5 密钥分散
+  A.7　抗抵赖
 </a></li>
-<li class="h2"><a href="#_78ce06cb-38f6-e571-2c17-0d7662e10cca">      
+<li class="h2"><a href="#_448b6847-cf4e-ef6e-a6b1-e2097fbe65ce">      
   
-  10.7　A.3.6 密钥使用
-</a></li>
-<li class="h2"><a href="#_dbf91f57-dffa-8db3-d3ef-a90cbffd7624">      
-  
-  10.8　A.4 访问控制
-</a></li>
-<li class="h2"><a href="#_227c2e64-ab25-8a2a-9697-090d90c5ee45">      
-  
-  10.9　A.4.2 访问控制策略
-</a></li>
-<li class="h2"><a href="#_a847d5e4-5ca7-95f2-2934-3330ebe61300">      
-  
-  10.10　A.5 读写器与电子标签的双向身份鉴别
-</a></li>
-<li class="h1"><a href="#_c6abfc7f-5df5-0e47-efa9-b2e955d14292">      
-  
-  11　A.6 机密性和完整性
-</a></li>
-<li class="h2"><a href="#_c487b462-2074-cdc9-35fa-c03874955586">      
-  
-  11.1　A.6.1 存储信息的机密性和完整性
-</a></li>
-<li class="h2"><a href="#_8ea02647-f284-e5ea-28f8-30e48b774407">      
-  
-  11.2　A.6.2 与电子标签传输信息的机密性
-</a></li>
-<li class="h2"><a href="#_a8f29aae-8a47-1700-6c35-cbb23555c520">      
-  
-  11.3　A.7 抗抵赖
-</a></li>
-<li class="h2"><a href="#_68828302-3da8-3461-b15a-d82fb3cb84d7">      
-  
-  11.4　A.8 读写器与上位机通信安全
+  A.8　读写器与上位机通信安全
 </a></li></ul></div>
 
 </nav>
@@ -1759,15 +1728,30 @@ pre.sourcecode .gr {
 </div><div id="_1384a782-0467-09db-b6e1-5fec2015f91b"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_1384a782-0467-09db-b6e1-5fec2015f91b"></a><a class="header" href="#_1384a782-0467-09db-b6e1-5fec2015f91b">3　目　次</a></h1><p id="_3e802734-b3ed-6afc-cfe4-0bb4542d2ede">前言 …… III 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 1 5 读写器基本结构 …… 1 6 密码安全要素 …… 2 6.1 机密性 …… 2 6.2 完整性 …… 2 6.3 抗抵赖 …… 2 6.4 身份鉴别 …… 3 6.5 访问控制 …… 3 6.6 审计记录 …… 3 6.7 密码配置 …… 3 6.8 其他安全措施 …… 4 7 密码安全技术要求 …… 4 附录 A（资料性附录） 读写器密码安全应用实例 …… 5 A.1 读写器安全需求 …… 5 A.2 SAM 命令集 …… 6 A.3 密钥管理 …… 7 A.4 访问控制 …… 9 A.5 读写器与电子标签的双向身份鉴别 …… 10 A.6 机密性和完整性 …… 11 A.7 抗抵赖 …… 12 A.8 读写器与上位机通信安全 …… 12</p></div><div id="_f70a1b80-d6ad-823f-572d-807df79e1932"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_f70a1b80-d6ad-823f-572d-807df79e1932"></a><a class="header" href="#_f70a1b80-d6ad-823f-572d-807df79e1932">4　前　言</a></h1><p id="_4f55601b-0a50-9a2b-5cfb-326a6f27434f">GM/T 0035《射频识别系统密码应用技术要求》分为五个部分：</p><p id="_2db4ac7f-2a20-5764-b444-13e161618e75">——第 1 部分：密码安全保护框架及安全级别；</p><p id="_7459ad86-34c2-2127-bae1-b748f92567b3">——第 2 部分：电子标签芯片密码应用技术要求；</p><p id="_470a8008-a6bd-27f5-e642-57c3ca9eec54">——第 3 部分：读写器密码应用技术要求；</p><p id="_bc9396b0-12a1-0209-7338-fa405149f5c8">——第 4 部分：电子标签与读写器通信密码应用技术要求；</p><p id="_a8e35e5d-1b03-0d20-0c25-6427c128cfe3">——第 5 部分：密钥管理技术要求。</p><p id="_bff863ba-5575-8109-fb41-f0fcc7e8f204">本部分为 GM/T 0035 的第 3 部分。</p><p id="_aa2ba251-587d-5de0-4fe6-953294097607">本部分按照 GB/T 1.1—2009 给出的规则起草。</p><p id="_aba79685-7ba9-6b21-8f48-01ec754db1d0">本部分由密码行业标准化技术委员会提出并归口。</p><p id="_df192311-13f8-051a-d7ac-a7b3ffc64116">本部分起草单位：北京中电华大电子设计有限责任公司、上海华申智能卡应用系统有限公司、航天信息股份有限公司、上海复旦微电子集团股份有限公司、兴唐通信科技有限公司、复旦大学、北京同方微电子有限公司、上海华虹集成电路有限责任公司、北京华大智宝电子系统有限公司。</p><p id="_9a73d797-3ca5-b701-7142-effa0caaa1a0">本部分主要起草人：董浩然、周建锁、王云松、徐树民、陈跃、顾震、俞军、吴行军、王俊峰、谢文录、梁少峰、范楠迪、王俊宇、柳逊、王会波。</p></div><div id="_08a030a1-09a0-6d0b-9114-6da18b1cbacd"><h1 id="_d114f881-c10e-bd96-745d-5b9740c58a26"><a class="anchor" href="#_08a030a1-09a0-6d0b-9114-6da18b1cbacd"></a><a class="header" href="#_08a030a1-09a0-6d0b-9114-6da18b1cbacd">5　术语和定义</a></h1>
 <p id="_bfb598b0-3706-39f5-541d-10d5ce1da914">本文件不提供术语和定义。</p>
 <p id="_882b5758-6db4-1b6b-f122-99c6d755dd99">GM/T 0035.1—2014 界定的术语和定义适用于本文件。</p>
-</div><div id="_c1d96cee-2db6-3e9f-d494-8b3c1a1866ab"><h1 id="_3016c60d-45f8-9110-7a51-a52027490e0b"><a class="anchor" href="#_c1d96cee-2db6-3e9f-d494-8b3c1a1866ab"></a><a class="header" href="#_c1d96cee-2db6-3e9f-d494-8b3c1a1866ab">6　符号和缩略语</a></h1><p id="_1575ca6f-720d-48bf-11c6-a00f0dd26e15">GM/T 0035.1—2014 界定的符号和缩略语适用于本文件。</p></div><div id="_276bbecc-101b-5542-5df5-d49858f3f484"><h1 id="_9b2a0721-60d4-e3ca-96ec-f942b2bcbcf6"><a class="anchor" href="#_276bbecc-101b-5542-5df5-d49858f3f484"></a><a class="header" href="#_276bbecc-101b-5542-5df5-d49858f3f484">7　读写器基本结构</a></h1><p id="_686396ff-7b96-43a4-494c-333ec79df314">读写器的基本结构包括通信模块、安全存取模块(SAM)、处理器模块和射频模块。读写器结构框图如图 1 所示。</p><p id="_4beff675-1b5a-2ea6-4288-b1e5d9730f57">[FIGURE] 图 1 读写器基本结构</p><p id="_0582eadc-6306-ed15-9ffd-0bb0d8f508dc">通信模块是读写器与系统之间的通信接口；射频模块是读写器与电子标签之间的物理接口；安全存取模块负责读写器的安全保护；处理器模块负责对来自于电子标签或系统的指令解析、数据处理和数据转发。</p></div><div id="_a6dacacc-d8cb-25b7-8e75-b6239ca6060d"><h1 id="_5a0a4055-5cd1-0787-62d1-df55fbde4f24"><a class="anchor" href="#_a6dacacc-d8cb-25b7-8e75-b6239ca6060d"></a><a class="header" href="#_a6dacacc-d8cb-25b7-8e75-b6239ca6060d">8　密码安全要素</a></h1><div id="_70a07bd8-c234-10b0-ef9f-e84d7b696372"><h2 id="_b5d5948c-841f-977b-cdd7-58bc7f5a9d15"><a class="anchor" href="#_70a07bd8-c234-10b0-ef9f-e84d7b696372"></a><a class="header" href="#_70a07bd8-c234-10b0-ef9f-e84d7b696372">8.1　机密性</a></h2>
+</div><div id="_c1d96cee-2db6-3e9f-d494-8b3c1a1866ab"><h1 id="_3016c60d-45f8-9110-7a51-a52027490e0b"><a class="anchor" href="#_c1d96cee-2db6-3e9f-d494-8b3c1a1866ab"></a><a class="header" href="#_c1d96cee-2db6-3e9f-d494-8b3c1a1866ab">6　符号和缩略语</a></h1><p id="_1575ca6f-720d-48bf-11c6-a00f0dd26e15">GM/T 0035.1—2014 界定的符号和缩略语适用于本文件。</p></div><div id="_276bbecc-101b-5542-5df5-d49858f3f484"><h1 id="_9b2a0721-60d4-e3ca-96ec-f942b2bcbcf6"><a class="anchor" href="#_276bbecc-101b-5542-5df5-d49858f3f484"></a><a class="header" href="#_276bbecc-101b-5542-5df5-d49858f3f484">7　读写器基本结构</a></h1><p id="_686396ff-7b96-43a4-494c-333ec79df314">读写器的基本结构包括通信模块、安全存取模块(SAM)、处理器模块和射频模块。读写器结构框图如图 1 所示。</p><p id="_4beff675-1b5a-2ea6-4288-b1e5d9730f57">[FIGURE] 图 1 读写器基本结构</p><p id="_0582eadc-6306-ed15-9ffd-0bb0d8f508dc">通信模块是读写器与系统之间的通信接口；射频模块是读写器与电子标签之间的物理接口；安全存取模块负责读写器的安全保护；处理器模块负责对来自于电子标签或系统的指令解析、数据处理和数据转发。</p></div><div id="_6026cfca-2179-5c88-61b5-f33ddf99df48"><h1 id="_5a0a4055-5cd1-0787-62d1-df55fbde4f24"><a class="anchor" href="#_6026cfca-2179-5c88-61b5-f33ddf99df48"></a><a class="header" href="#_6026cfca-2179-5c88-61b5-f33ddf99df48">8　密码安全要素</a></h1><div id="_1858d5ec-3584-1f0f-694a-6b474577d9c6"><h2 id="_b5d5948c-841f-977b-cdd7-58bc7f5a9d15"><a class="anchor" href="#_1858d5ec-3584-1f0f-694a-6b474577d9c6"></a><a class="header" href="#_1858d5ec-3584-1f0f-694a-6b474577d9c6">8.1　机密性</a></h2>
 
-<div id="_81222de9-5fbf-ccae-2657-3fdd3e7ba9a7"><h3><a class="anchor" href="#_81222de9-5fbf-ccae-2657-3fdd3e7ba9a7"></a><a class="header" href="#_81222de9-5fbf-ccae-2657-3fdd3e7ba9a7">8.1.1　存储信息的机密性</a></h3>
+<div id="_dc030f28-f947-afb8-6c5c-0d33ff371692"><h3><a class="anchor" href="#_dc030f28-f947-afb8-6c5c-0d33ff371692"></a><a class="header" href="#_dc030f28-f947-afb8-6c5c-0d33ff371692">8.1.1　存储信息的机密性</a></h3>
 
 <p id="_0fbd1fcc-ea7b-c2a3-d9d9-7ec43ee88998">读写器对存储在读写器内的敏感信息采用密码算法进行加密保护，使得读写器的任何部分损坏或失效，以及非授权访问等都不会导致敏感信息的泄露，以保证读写器数据存储的机密性。</p>
 
 <p id="_9ed2c97a-85a2-1db0-ad04-96c1551a97ac">存储信息的机密性保护应采用密码算法加密完成。</p>
 
-<p id="_56ca36c1-0801-4027-0884-80c59afc2547">采用对称密码算法分组加密方式时，用 L_D 表示明文数据的长度，在明文数据前加上 L_D 产生新的数据块，并将该数据块按照密码算法分组长度要求进行分组，如果最后一组数据长度小于密码算法分组长度，则应进行填充补齐。填充方式为在最后一组数据后填充一个字节十六进制“80”，如果仍小于密码算法分组长度，则填充“00”至分组长度。在数据分组完成后，采用密码算法和加密密钥对该数据逐组加密后存储。在读取该数据时，对于存储的密文数据，采用同样的密码算法和加密密钥对其进行解密，并根据明文数据长度 L_D 截取得到完整的明文数据。</p>
+<p id="_4c98e31f-8e0c-8e64-7fa4-1ec193da33c8">采用对称密码算法分组加密方式时，用 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>L</mi>
+    <mi>D</mi>
+  </msub>
+</math></span> 表示明文数据的长度，在明文数据前加上 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>L</mi>
+    <mi>D</mi>
+  </msub>
+</math></span> 产生新的数据块，并将该数据块按照密码算法分组长度要求进行分组，如果最后一组数据长度小于密码算法分组长度，则应进行填充补齐。填充方式为在最后一组数据后填充一个字节十六进制“80”，如果仍小于密码算法分组长度，则填充“00”至分组长度。在数据分组完成后，采用密码算法和加密密钥对该数据逐组加密后存储。在读取该数据时，对于存储的密文数据，采用同样的密码算法和加密密钥对其进行解密，并根据明文数据长度 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>L</mi>
+    <mi>D</mi>
+  </msub>
+</math></span> 截取得到完整的明文数据。</p>
 </div>
 
 <div id="_6c121095-5283-a5d3-a056-8f5311e82209"><h3><a class="anchor" href="#_6c121095-5283-a5d3-a056-8f5311e82209"></a><a class="header" href="#_6c121095-5283-a5d3-a056-8f5311e82209">8.1.2　传输信息的机密性</a></h3>
@@ -1861,206 +1845,505 @@ pre.sourcecode .gr {
 <p id="_f478bf8a-3429-00ac-5f1b-9d6f4e72eb80">在满足本标准规定的读写器密码安全技术要求之外，读写器也应根据系统安全需求决定是否支持与中间件或后台信息系统之间的通信安全和安全认证等安全机制，比如具有传输信息的机密性和完整性、挑战响应身份鉴别、抗抵赖、访问控制、审计记录等安全功能。</p>
 </div></div><div id="_13a2c0f3-eb86-e24b-67f4-ce34c94d77d9"><h1 id="_8da4f889-4ca9-fd2c-589a-65c2f0fd0f88"><a class="anchor" href="#_13a2c0f3-eb86-e24b-67f4-ce34c94d77d9"></a><a class="header" href="#_13a2c0f3-eb86-e24b-67f4-ce34c94d77d9">9　密码安全技术要求</a></h1><p id="_a6f99167-129e-8d28-b084-d14d66ea5265">射频识别系统不同安全级别对读写器密码安全技术的要求不同，读写器密码安全技术要求应符合表 1 的规定。</p><table id="_929fe516-ae25-6ad4-91f7-ece8afa19106" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表1　表 1　密码安全技术要求</caption><tbody><tr><td rowspan="2" colspan="3" style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密码安全要素</td><td colspan="4" style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">射频识别系统密码安全级别</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">1 级</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2 级</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3 级</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4 级</td></tr><tr><td rowspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">机密性</td><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">存储信息的机密性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">传输信息的机密性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td rowspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">完整性</td><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">存储信息的完整性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">传输信息的完整性</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td rowspan="3" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">抗抵赖</td><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">抗电子标签原发抵赖</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">抗电子标签抵赖</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">抗读写器抵赖</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td rowspan="3" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">身份鉴别</td><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">唯一标识符身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td></tr><tr><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读写器对电子标签的挑战响应身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td colspan="2" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">电子标签对读写器的挑战响应身份鉴别</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td colspan="3" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">访问控制</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td colspan="3" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">审计记录</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td rowspan="7" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密码配置</td><td rowspan="3" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对称算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">非对称算法</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码杂凑函数</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td rowspan="4" style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密钥管理</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥注入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥存储</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥分散</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">√</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">密钥使用</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">√</td></tr></tbody><tfoot><tr><td colspan="7" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><table id="_8879dc69-5d3d-fc9a-15d6-613408783638" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注1：</td><td style="vertical-align:top;" class="Note"><p id="_b9c6169d-9a49-1236-4cb6-0a1a5cb03cff" class="Note">注 1：“√”表示不同安全级别的射频识别系统中采用的读写器应具备的密码安全要素。</p>
 </td></tr></table><table id="_0c8dc6df-2e4e-2e9c-319f-77a4530e1b1d" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注2：</td><td style="vertical-align:top;" class="Note"><p id="_d064129f-d907-8a01-9f3c-562f05989d68" class="Note">注 2：表中规定的是射频识别系统各安全级别对读写器的最低安全要求。</p>
-</td></tr></table></td></tr></tfoot></table></div><div id="_713b1210-4b3b-243f-4a1e-fc761564c344"><h1 id="_475384e6-6a28-21bc-aa54-fa131848bc92"><a class="anchor" href="#_713b1210-4b3b-243f-4a1e-fc761564c344"></a><a class="header" href="#_713b1210-4b3b-243f-4a1e-fc761564c344">10　附录A（资料性附录） 读写器密码安全应用实例</a></h1><div id="_50c34c47-86a3-151b-de3c-42e8fefa15e2"><h2 id="_1203456e-b086-2cda-ec6e-b96fef8a4c5f"><a class="anchor" href="#_50c34c47-86a3-151b-de3c-42e8fefa15e2"></a><a class="header" href="#_50c34c47-86a3-151b-de3c-42e8fefa15e2">10.1　A.1 读写器安全需求</a></h2>
+</td></tr></table></td></tr></tfoot></table></div><br /><div id="_604d5f45-94c9-ca8b-d737-3868e3e2c459" class="Section3"><h1 class="Annex" id="_948b7b87-2ca3-ba73-14d1-d8d5df6545f8"><a class="anchor" href="#_604d5f45-94c9-ca8b-d737-3868e3e2c459"></a><a class="header" href="#_604d5f45-94c9-ca8b-d737-3868e3e2c459"><b>附  录  A</b><br />（资料性）<br /><br /><b>读写器密码安全应用实例</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　读写器密码安全应用实例</p><div id="_e9cf342d-758e-b1f2-ffc0-a3ed6312eefe"><h2 id="_b5c80b0c-c2d0-b1b2-4d95-8b748d5028d2"><a class="anchor" href="#_e9cf342d-758e-b1f2-ffc0-a3ed6312eefe"></a><a class="header" href="#_e9cf342d-758e-b1f2-ffc0-a3ed6312eefe">A.1　读写器安全需求</a></h2>
 
-<div id="_b36f37da-d257-79fe-29dd-81d9f2254a9d"><h3><a class="anchor" href="#_b36f37da-d257-79fe-29dd-81d9f2254a9d"></a><a class="header" href="#_b36f37da-d257-79fe-29dd-81d9f2254a9d">10.1.1　A.1.1 系统描述</a></h3>
+<div id="_1b5ad745-2afc-7afd-6c9b-1792e982492a"><h3><a class="anchor" href="#_1b5ad745-2afc-7afd-6c9b-1792e982492a"></a><a class="header" href="#_1b5ad745-2afc-7afd-6c9b-1792e982492a">A.1.1　系统描述</a></h3>
 
-<p id="_f978c0c2-f128-a6b6-385d-e46348691088">图 A.1 给出了用于某大型赛事电子门票的射频识别系统框图。</p>
+<p id="_0040d961-1bd2-b3da-0c19-d11ada601795">图 A.1 给出了用于某大型赛事电子门票的射频识别系统框图。</p>
 
-<p id="_260fb57c-62c0-258a-05e9-ddfa7da6e86d">[FIGURE] 图 A.1 电子门票射频识别系统框图</p>
+<p id="_8d2c0570-7dbe-a765-4e2c-9e89d6c6b30a">[FIGURE] 图 A.1 电子门票射频识别系统框图</p>
 
-<p id="_90271583-4e49-3997-d973-3ac706ff6614">电子门票系统由电子标签、读写器和上位机构成。其中，读写器采用射频接口芯片和安全芯片来实现。</p>
+<p id="_cf26e54c-427f-e544-d809-4a598fabea9e">电子门票系统由电子标签、读写器和上位机构成。其中，读写器采用射频接口芯片和安全芯片来实现。</p>
 
-<p id="_ee9525c5-e643-c385-7189-73335d912c57">采用的安全芯片具有如下特性：</p>
+<p id="_e1c38d02-8bea-5533-5201-6382ef918fac">采用的安全芯片具有如下特性：</p>
 
-<div class="ul_wrap"><ul id="_ad6d698f-ec35-e9a3-6ae9-2ca89467662c"><li id="_3f638ba3-19de-b6ae-2da8-850998db8510"><p id="_023f78fd-a8a7-0ece-029d-9aeea1aa3164">CPU：32 位 RISC 处理器</p>
+<div class="ul_wrap"><ul id="_097bf72f-9f50-2c61-895c-4f58977931e6"><li id="_f211cf85-34e6-d2f3-42f6-baaf8044da5d"><p id="_bf54da97-5852-51e9-e7fc-86e9c152415a">CPU：32 位 RISC 处理器</p>
 </li>
-<li id="_2540eb0c-9712-3ccb-44f9-6f4a51a6f90e"><p id="_0c1507f5-78ab-121a-971e-2778619b43c7">32KB EEPROM：用于数据和程序的存储</p>
+<li id="_b83535b5-0ecd-c493-5e43-0ed5abc86aaf"><p id="_ac703422-dd1e-24b2-3bf3-4905aa11b99c">32KB EEPROM：用于数据和程序的存储</p>
 </li>
-<li id="_cb6f963c-9b9f-54c9-2e43-b4a859522c54"><p id="_a47b1324-0859-7c0c-996b-01522da402db">256KB FLASH：用于程序、函数库和数据的存储</p>
+<li id="_7b38f03a-78c9-f9b3-1f8f-134944898f69"><p id="_8d41abe2-665c-6615-a691-f7d89f0d8be6">256KB FLASH：用于程序、函数库和数据的存储</p>
 </li>
-<li id="_8e5b216f-f2ef-c00c-76f2-7b2d56ec9bab"><p id="_0c9ab344-2fb1-5c38-65ad-4db560132c24">MMU：存储器管理单元，支持四种工作模式</p>
+<li id="_d4bd4c5d-f599-59ce-a47f-229f9b5ad30c"><p id="_a9603aa8-b5de-6f45-65b1-e6d1497c62b7">MMU：存储器管理单元，支持四种工作模式</p>
 </li>
-<li id="_f0970e2b-dd0d-6abb-c30e-531cfc265f95"><p id="_d6be7094-07d3-8457-c9d0-bb762f41728d">随机数发生器</p>
+<li id="_a26b9770-f436-aa1a-e0b3-ca841d85c964"><p id="_669f5f11-8260-9ebe-ace6-4124173ed7ed">随机数发生器</p>
 </li>
-<li id="_65b02835-fdaa-9e69-9aa0-0b0cc3a70788"><p id="_4c2bfc82-cbe7-a0a8-8d81-5396b765569e">安全探测：高低频率检测、高低电压检测</p>
+<li id="_173cae77-0bc4-1c17-31d3-eefcd29b5c2c"><p id="_2338d532-bef5-676b-c258-1aefc55fd469">安全探测：高低频率检测、高低电压检测</p>
 </li>
-<li id="_2005addf-b8c2-a18f-ca95-4f978475e8cf"><p id="_d99a1ad1-d012-83e0-6916-22e75f8c44fc">UART 接口</p>
+<li id="_6f63e442-1d8b-6e40-ad98-fd6d0da45957"><p id="_d8ed64f0-b3e0-131e-b39b-95d7a3ed7469">UART 接口</p>
 </li>
-<li id="_64ce60ab-5583-8bcd-cc59-449a10fc49b1"><p id="_71176dd6-9dc8-b41a-d89f-84410cb9ced9">支持 SM1/SM4、SM2、SM3、SM7 密码算法</p>
+<li id="_052ad73d-f1a8-353e-bbc3-3c15295bcfa7"><p id="_0c1c8561-b4bb-894a-e5f7-cb0e9c74cb89">支持 SM1/SM4、SM2、SM3、SM7 密码算法</p>
 </li>
 </ul></div>
 </div>
 
-<div id="_309cdcd4-6ef7-889b-f2ac-e00bc8c9d02f"><h3><a class="anchor" href="#_309cdcd4-6ef7-889b-f2ac-e00bc8c9d02f"></a><a class="header" href="#_309cdcd4-6ef7-889b-f2ac-e00bc8c9d02f">10.1.2　A.1.2 安全级别</a></h3>
+<div id="_807d142b-6732-0d7c-31fe-1f038644cd87"><h3><a class="anchor" href="#_807d142b-6732-0d7c-31fe-1f038644cd87"></a><a class="header" href="#_807d142b-6732-0d7c-31fe-1f038644cd87">A.1.2　安全级别</a></h3>
 
-<p id="_c56707dd-b6c2-2688-a88a-cbc0a12c1764">射频识别系统的安全级别为第二级。</p>
+<p id="_b5867f3d-aa61-f84b-2e95-7249ca3f45d6">射频识别系统的安全级别为第二级。</p>
 
-<p id="_ad52cd33-aea6-ad8c-a298-69873565afd8">电子标签功能与 GM/T 0035.2—2014 附录 A 相同，支持国产 SM7 密码算法。</p>
+<p id="_c5c28ae2-c77b-144d-7953-d67448972729">电子标签功能与 GM/T 0035.2—2014 附录 A 相同，支持国产 SM7 密码算法。</p>
 </div>
 
-<div id="_c9e398b9-3510-bae9-eb4f-cd2d52a442fc"><h3><a class="anchor" href="#_c9e398b9-3510-bae9-eb4f-cd2d52a442fc"></a><a class="header" href="#_c9e398b9-3510-bae9-eb4f-cd2d52a442fc">10.1.3　A.1.3 读写器密码安全需求</a></h3>
+<div id="_94eec22b-21e5-7d37-a2a7-3169ea22983e"><h3><a class="anchor" href="#_94eec22b-21e5-7d37-a2a7-3169ea22983e"></a><a class="header" href="#_94eec22b-21e5-7d37-a2a7-3169ea22983e">A.1.3　读写器密码安全需求</a></h3>
 
-<p id="_a91fce9c-456b-f6e9-9980-277287823cba">根据系统的安全需求，读写器支持如下安全要素：</p>
+<p id="_c937022c-df7b-346d-4e16-43f0517d1b45">根据系统的安全需求，读写器支持如下安全要素：</p>
 
-<p id="_780855c8-223d-1196-df5c-23ca84ef7df3">a) 存储信息的机密性；</p>
+<p id="_b3b2d308-87ca-9141-c842-b732a0958f15">a) 存储信息的机密性；</p>
 
-<p id="_e397c872-f2f8-2380-871a-1730b205a69d">b) 存储信息的完整性；</p>
+<p id="_f6a9eeff-bfc1-8644-3ac2-3fbc5299c413">b) 存储信息的完整性；</p>
 
-<p id="_36c5f51d-2c09-7ab8-a47f-abea5f96cb28">c) 与电子标签传输信息的机密性；</p>
+<p id="_222c90d1-a8e6-c62c-09ef-8cbffc579b02">c) 与电子标签传输信息的机密性；</p>
 
-<p id="_78ec6077-e5b8-959b-e491-fb17e9748115">d) 抗电子标签原发抵赖；</p>
+<p id="_a51c7a0f-36ff-ade8-6ca4-8fc81d60e121">d) 抗电子标签原发抵赖；</p>
 
-<p id="_318b4b65-7843-ac99-ccdc-c0a087eccad5">e) 读写器与电子标签双向挑战响应身份鉴别；</p>
+<p id="_72499469-93b3-99e7-4d5d-7a8b7de1e899">e) 读写器与电子标签双向挑战响应身份鉴别；</p>
 
-<p id="_e36efc8c-75b1-df76-be3a-9a7bf8ab97d5">f) 访问控制。</p>
+<p id="_1dfbfd68-3026-a504-fead-b95c0eb40b53">f) 访问控制。</p>
 
-<p id="_2d5dd928-9325-b805-f068-a972681fc85e">此外，读写器应支持与上位机之间的传输信息的机密性和完整性、身份鉴别、访问控制、抗抵赖等安全要素。</p>
+<p id="_032be87f-caca-d818-523f-7db513cb73c6">此外，读写器应支持与上位机之间的传输信息的机密性和完整性、身份鉴别、访问控制、抗抵赖等安全要素。</p>
 </div>
-</div><div id="_957741a9-35b8-1593-392f-6c221c273c81"><h2 id="_5b477b7a-608c-d837-a535-1a13d84fb99c"><a class="anchor" href="#_957741a9-35b8-1593-392f-6c221c273c81"></a><a class="header" href="#_957741a9-35b8-1593-392f-6c221c273c81">10.2　A.2 SAM 命令集</a></h2>
+</div><div id="_fa3a7271-25e9-0d97-9c09-940b7e01c855"><h2 id="_4a926ef5-c7c3-1d63-a144-8dea94ac4b7f"><a class="anchor" href="#_fa3a7271-25e9-0d97-9c09-940b7e01c855"></a><a class="header" href="#_fa3a7271-25e9-0d97-9c09-940b7e01c855">A.2　SAM 命令集</a></h2>
 
-<p id="_03dba8f0-4697-7fa3-599a-813a5a127ca2">SAM 支持的命令集说明如表 A.1 所示。</p>
+<p id="_9264b09d-b410-446e-d988-4a88f9432eca">SAM 支持的命令集说明如表 A.1 所示。</p>
 
-<table id="_3df13063-b72b-41fa-82dc-63e48f175486" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 A.1　SAM 命令集说明</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">编号</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">命令</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">功能描述</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">READ BINARY</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">读透明文件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">READ RECORD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读记录</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">UPDATE BINARY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改透明文件内容</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">UPDATE RECORD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改记录</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">APPEND RECORD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">添加记录</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">VERIFY PIN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">验证个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">EXTERNAL AUTHENTICATE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">外部认证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET CHALLENGE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取随机数</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">INTERNAL AUTHENTICATE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">内部认证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SELECT FILE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">选择文件或应用</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET RESPONSE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取响应</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CREATE FILE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">建立文件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">RELOAD PIN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重装个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CHANGE PIN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">PIN CHANGE/UNBLOCK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">更改/解锁个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">WRITE KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重装/解锁密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CARD BLOCK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境锁定</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">18</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">APPLICATION BLOCK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">应用锁定</td></tr></tbody></table>
+<table id="_4ee89eb6-dc66-4506-3043-dcb322bfd75f" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。1　表 A.1　SAM 命令集说明</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">编号</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">命令</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">功能描述</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">1</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">READ BINARY</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">读透明文件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">READ RECORD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读记录</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">UPDATE BINARY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改透明文件内容</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">UPDATE RECORD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改记录</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">5</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">APPEND RECORD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">添加记录</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">6</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">VERIFY PIN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">验证个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">EXTERNAL AUTHENTICATE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">外部认证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">8</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET CHALLENGE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取随机数</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">9</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">INTERNAL AUTHENTICATE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">内部认证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">10</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SELECT FILE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">选择文件或应用</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">11</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET RESPONSE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取响应</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">12</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CREATE FILE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">建立文件</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">13</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">RELOAD PIN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重装个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">14</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CHANGE PIN</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">修改个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">15</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">PIN CHANGE/UNBLOCK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">更改/解锁个人密码</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">16</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">WRITE KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">重装/解锁密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">17</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CARD BLOCK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境锁定</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">18</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">APPLICATION BLOCK</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">应用锁定</td></tr></tbody></table>
 
-<table id="_a1b1f05f-5b05-467c-8a1d-29362d8365fa" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 A.1（续）</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">编号</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">命令</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">功能描述</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">19</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">APPLICATION UNBLOCK</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">应用解锁</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">20</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FREEZE MF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">冻结 MF</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">21</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET INFO</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取卡的特征信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">22</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CLEAR DF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">清除 DF 文件体</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">23</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GENERATE SM2 KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">产生 SM2 密钥对</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">24</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">STORE SM2 KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安装 SM2 密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">25</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET SM2 KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读出 SM2 密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">26</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 SIGNATURE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 签名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">27</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SIGNATURE VERIFY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 签名认证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">28</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 ENCRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 加密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">29</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 DECRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">30</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GENERATE ENVELOP</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">产生数字信封</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">31</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OPEN ENVELOP</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">打开数字信封</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">32</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3 COMPRESS</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全哈希算法压缩数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">33</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">DECRYPT/ENCRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对称算法加解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">34</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">DELIVERY KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥分散</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">35</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">CIPHER DATA</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">对称算法加解密，计算 MAC</td></tr></tbody></table>
-</div><div id="_e3043a69-5adf-c561-ad9d-aed865d7304b"><h2 id="_0fc9a4c9-0433-af87-3958-885beb2fdac5"><a class="anchor" href="#_e3043a69-5adf-c561-ad9d-aed865d7304b"></a><a class="header" href="#_e3043a69-5adf-c561-ad9d-aed865d7304b">10.3　A.3 密钥管理</a></h2>
+<table id="_a91b8d73-7043-139b-93b6-f1a1d0be4335" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。2　表 A.1（续）</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">编号</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">命令</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">功能描述</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">19</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">APPLICATION UNBLOCK</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">应用解锁</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">20</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">FREEZE MF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">冻结 MF</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">21</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET INFO</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取卡的特征信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">22</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CLEAR DF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">清除 DF 文件体</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">23</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GENERATE SM2 KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">产生 SM2 密钥对</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">24</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">STORE SM2 KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安装 SM2 密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">25</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GET SM2 KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读出 SM2 密钥</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">26</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 SIGNATURE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 签名</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">27</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SIGNATURE VERIFY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 签名认证</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">28</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 ENCRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 加密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">29</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 DECRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">30</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">GENERATE ENVELOP</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">产生数字信封</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">31</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OPEN ENVELOP</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">打开数字信封</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">32</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3 COMPRESS</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">安全哈希算法压缩数据</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">33</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">DECRYPT/ENCRYPT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对称算法加解密</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">34</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">DELIVERY KEY</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密钥分散</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">35</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">CIPHER DATA</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">对称算法加解密，计算 MAC</td></tr></tbody></table>
+</div><div id="_d9536f68-f1ff-36c1-15fd-7da3b91d7b4c"><h2 id="_7a2d4d1e-45eb-646a-c60a-fe85a449ccc9"><a class="anchor" href="#_d9536f68-f1ff-36c1-15fd-7da3b91d7b4c"></a><a class="header" href="#_d9536f68-f1ff-36c1-15fd-7da3b91d7b4c">A.3　密钥管理</a></h2>
 
-<div id="_9c30890e-abbe-1b94-d253-64de033ae093"><h3><a class="anchor" href="#_9c30890e-abbe-1b94-d253-64de033ae093"></a><a class="header" href="#_9c30890e-abbe-1b94-d253-64de033ae093">10.3.1　A.3.1 密码算法配用</a></h3>
+<div id="_934afbb9-3622-6350-6fb5-183c8c7a5705"><h3><a class="anchor" href="#_934afbb9-3622-6350-6fb5-183c8c7a5705"></a><a class="header" href="#_934afbb9-3622-6350-6fb5-183c8c7a5705">A.3.1　密码算法配用</a></h3>
 
-<p id="_515000aa-5f96-b6eb-ac39-26e8957915d3">读写器配用 SM1/SM4、SM2、SM3、SM7 密码算法，功能如下：</p>
+<p id="_f4839b20-96dd-6f02-229c-b14d9dd3640e">读写器配用 SM1/SM4、SM2、SM3、SM7 密码算法，功能如下：</p>
 
-<p id="_99dec7e4-5277-0978-4a49-8c970abd0df6">a) 对称密码算法 SM7：用于读写器与电子标签之间的挑战响应身份鉴别和数据传输加密；</p>
+<p id="_abe06816-7224-bcc7-f3b2-58d5bdfeb1fe">a) 对称密码算法 SM7：用于读写器与电子标签之间的挑战响应身份鉴别和数据传输加密；</p>
 
-<p id="_8c1ae63b-3ee0-f6f1-a0f6-e7dcd572b70a">b) 对称密码算法 SM1/SM4：用于密钥分散、读写器数据存储加密，以及与上位机的身份鉴别；</p>
+<p id="_dc8fdbd5-5139-968c-9add-c74a80ca030f">b) 对称密码算法 SM1/SM4：用于密钥分散、读写器数据存储加密，以及与上位机的身份鉴别；</p>
 
-<p id="_76d3566d-68dc-1bfd-6942-3573275add42">c) 非对称密码算法 SM2：用于产生电子标签内受保护数据的数字签名，以及对数字签名进行验证；</p>
+<p id="_1967d148-bc4c-9e8c-5adc-632743b485e0">c) 非对称密码算法 SM2：用于产生电子标签内受保护数据的数字签名，以及对数字签名进行验证；</p>
 
-<p id="_764f08c2-2113-b8c3-cb6a-a0f592b4169c">d) 密码杂凑函数 SM3：用于产生摘要信息。</p>
+<p id="_9ae13ae1-6757-a9e4-6598-dc27858e57d0">d) 密码杂凑函数 SM3：用于产生摘要信息。</p>
 </div>
 
-<div id="_952def47-dbd8-acf8-cfff-d4e71b86d52b"><h3><a class="anchor" href="#_952def47-dbd8-acf8-cfff-d4e71b86d52b"></a><a class="header" href="#_952def47-dbd8-acf8-cfff-d4e71b86d52b">10.3.2　A.3.2 密钥</a></h3>
+<div id="_640b54e3-9269-37d2-c24f-3bbaa0f8961e"><h3><a class="anchor" href="#_640b54e3-9269-37d2-c24f-3bbaa0f8961e"></a><a class="header" href="#_640b54e3-9269-37d2-c24f-3bbaa0f8961e">A.3.2　密钥</a></h3>
 
-<p id="_48a74b33-3dde-371c-dce5-372f0f9dc63d">系统中用到的密钥如表 A.2 所示。</p>
+<p id="_971f6422-3de5-3997-7acd-3e97f76c32e2">系统中用到的密钥如表 A.2 所示。</p>
 
-<table id="_f82cb3bc-e0a6-8276-6f1a-76f1e27feccf" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表4　表 A.2　系统用到的密钥</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">密钥</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">算法</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">用途</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">产生</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">保存</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">生命周期</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">备份</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">KA</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">SM1/SM4</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">分散出密钥 KE</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">KB</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM1/SM4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">分散出密钥 KF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机、验票读写器</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">KC</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM1/SM4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">外部认证密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机、验票读写器</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">KD</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">签名和验证签名</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">私钥：密码机；公钥：密码机和验票读写器</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">KE</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">门票的主密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">由密钥 KA 分散出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">门票</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">发票时：分散得到并写入门票门票中：整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">不备份</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">KF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">门票的验票密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">由密钥 KB 分散出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">门票</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">发票时：分散得到并写入门票验票读写器中：分散得到一值到验证密钥结束门票中：整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">不备份</td></tr></tbody><tfoot><tr><td colspan="7" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><table id="_81de0b7e-0f42-9256-1542-a82b58c4d3e8" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_6befa8f2-cf33-f53e-536a-ad40b26a342c" class="Note">注：密码机是指在密钥生成、门票签发，以及上位机与读写器通信安全保护时上位机中采用的密码设备。</p>
+<table id="_63af506d-bf19-53fd-5dc0-230c1fc5ba9b" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。3　表 A.2　系统用到的密钥</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">密钥</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">算法</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">用途</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">产生</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">保存</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">生命周期</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">备份</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>A</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">SM1/SM4</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">分散出密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>E</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM1/SM4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">分散出密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>F</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机、验票读写器</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM1/SM4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">外部认证密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机、验票读写器</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">签名和验证签名</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">私钥：密码机；公钥：密码机和验票读写器</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">密码机</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>E</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">门票的主密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">由密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>A</mi>
+  </msub>
+</math></span> 分散出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">门票</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">发票时：分散得到并写入门票门票中：整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">不备份</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>F</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM7</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">门票的验票密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">由密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> 分散出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">门票</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">发票时：分散得到并写入门票验票读写器中：分散得到一值到验证密钥结束门票中：整个赛事</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">不备份</td></tr></tbody><tfoot><tr><td colspan="7" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><table id="_7a599db1-b799-dd82-2a5c-c6620ac9d56b" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_5c7496ed-f908-2b57-7644-712965546aef" class="Note">注：密码机是指在密钥生成、门票签发，以及上位机与读写器通信安全保护时上位机中采用的密码设备。</p>
 </td></tr></table></td></tr></tfoot></table>
 
 
 </div>
-</div><div id="_f4a10bc4-4e67-1e88-d31f-c4432848f239"><h2 id="_7b95dd1b-0bb2-583d-1401-32616040383f"><a class="anchor" href="#_f4a10bc4-4e67-1e88-d31f-c4432848f239"></a><a class="header" href="#_f4a10bc4-4e67-1e88-d31f-c4432848f239">10.4　A.3.3 密钥注入</a></h2>
 
-<p id="_a5c2655e-789d-200c-2c53-3c0a6360c500">读写器密钥的分发和注入在密钥管理中心进行，根据读写器的不同应用，向读写器内注入不同的密钥，本应用中向验票读写器中注入 3 个密钥，包括用于分散得到验票密钥的 SM1/SM4 密钥 KB、用于与上位机身份鉴别用的 SM1/SM4 密钥 KC 和 SM2 密钥 KD 的公钥。</p>
+<div id="_5058a507-af5c-599e-3818-6eefdba5f3bb"><h3><a class="anchor" href="#_5058a507-af5c-599e-3818-6eefdba5f3bb"></a><a class="header" href="#_5058a507-af5c-599e-3818-6eefdba5f3bb">A.3.3　密钥注入</a></h3>
 
-<p id="_ee2cb0a7-aad6-4f8b-8b3d-2349ec7a9a60">密钥的完整性检验利用 SM3 算法，在密钥分发前计算密钥的验证码，并将验证码随密钥一同分发，读写器在接收到密钥后要对验证码进行验证。</p>
-</div><div id="_9c126261-0f86-9ec3-90f9-d8df60fadf6b"><h2 id="_550c6b59-72f0-2455-c23c-cf64af42e6d3"><a class="anchor" href="#_9c126261-0f86-9ec3-90f9-d8df60fadf6b"></a><a class="header" href="#_9c126261-0f86-9ec3-90f9-d8df60fadf6b">10.5　A.3.4 密钥存储</a></h2>
+<p id="_44f49ded-35e2-5197-8ab1-7fb0df131691">读写器密钥的分发和注入在密钥管理中心进行，根据读写器的不同应用，向读写器内注入不同的密钥，本应用中向验票读写器中注入 3 个密钥，包括用于分散得到验票密钥的 SM1/SM4 密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>、用于与上位机身份鉴别用的 SM1/SM4 密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 和 SM2 密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+</math></span> 的公钥。</p>
 
-<p id="_a9aa77dd-8ea3-8f70-7e43-5ab710538728">私钥：SAM 模块不提供能够导出保存在其中的非对称密钥对中私钥的接口，也就是说一旦使用 SAM 模块产生了密钥对并保存起来，那么只有 SAM 自身拥有私钥。</p>
+<p id="_ddb89472-5fca-5f77-a5a5-f97fea2d7698">密钥的完整性检验利用 SM3 算法，在密钥分发前计算密钥的验证码，并将验证码随密钥一同分发，读写器在接收到密钥后要对验证码进行验证。</p>
+</div>
 
-<p id="_9a7afbbd-390e-5b2f-25f8-a1e90452f3c6">SM1/SM4 密钥：SM1/SM4 分组密码算法的密钥不能通过任何接口读出，只能在满足安全条件下参与运算或被修改。</p>
+<div id="_9a01221b-1e88-caa2-0188-2ffc3b8a6ff8"><h3><a class="anchor" href="#_9a01221b-1e88-caa2-0188-2ffc3b8a6ff8"></a><a class="header" href="#_9a01221b-1e88-caa2-0188-2ffc3b8a6ff8">A.3.4　密钥存储</a></h3>
 
-<p id="_72944055-76df-72d9-7bcb-f91a78ca3e19">SM7 密钥：在读写器 SAM 内通过密钥分散产生，用于与电子标签的身份鉴别和访问控制，在 SAM 内不存储。</p>
-</div><div id="_9734fddc-4fad-1acb-de8b-c75127c84d76"><h2 id="_81b8d14f-c03f-53f4-4860-2a2540f79b24"><a class="anchor" href="#_9734fddc-4fad-1acb-de8b-c75127c84d76"></a><a class="header" href="#_9734fddc-4fad-1acb-de8b-c75127c84d76">10.6　A.3.5 密钥分散</a></h2>
+<p id="_4a42a2c8-51de-11cc-baa6-994d38e3c649">私钥：SAM 模块不提供能够导出保存在其中的非对称密钥对中私钥的接口，也就是说一旦使用 SAM 模块产生了密钥对并保存起来，那么只有 SAM 自身拥有私钥。</p>
 
-<p id="_36a228f6-be8c-f365-991f-4fa390dc44d5">密钥分散方法如图 A.2 所示，密钥长度及密钥分散因子长度均为 16 字节。将密钥分散因子作为输入数据，用 SM1/SM4 算法做加密运算，产生的 16 字节数据作为子密钥。</p>
+<p id="_8dce63d1-7d92-067b-ca84-0ce76416016f">SM1/SM4 密钥：SM1/SM4 分组密码算法的密钥不能通过任何接口读出，只能在满足安全条件下参与运算或被修改。</p>
 
-<p id="_45891067-f411-0781-7b23-3d7a95fc10e3">[FIGURE] 图 A.2 密钥分散计算方法</p>
-</div><div id="_78ce06cb-38f6-e571-2c17-0d7662e10cca"><h2 id="_33615294-392b-5d19-6eed-162a6e317d0e"><a class="anchor" href="#_78ce06cb-38f6-e571-2c17-0d7662e10cca"></a><a class="header" href="#_78ce06cb-38f6-e571-2c17-0d7662e10cca">10.7　A.3.6 密钥使用</a></h2>
+<p id="_4e96619c-435b-8bb6-a4da-e04334a7f127">SM7 密钥：在读写器 SAM 内通过密钥分散产生，用于与电子标签的身份鉴别和访问控制，在 SAM 内不存储。</p>
+</div>
 
-<p id="_b6ea3252-2d82-95aa-9f62-20156bad2319">读写器内的 SM1/SM4 密钥 KB 用于分散出 SM7 算法使用的验票密钥。</p>
+<div id="_ee7c5dc9-ca08-97c6-1aa7-c741cc3fb2ae"><h3><a class="anchor" href="#_ee7c5dc9-ca08-97c6-1aa7-c741cc3fb2ae"></a><a class="header" href="#_ee7c5dc9-ca08-97c6-1aa7-c741cc3fb2ae">A.3.5　密钥分散</a></h3>
 
-<p id="_6553d780-0d3d-b2ad-8b01-b7019f436118">读写器内的 SM1/SM4 密钥 KC 用于读写器与上位机之间的身份鉴别，以及 SAM 内敏感信息加密。</p>
+<p id="_e6f7bffd-01ea-7f5e-4da9-b21c180dffbb">密钥分散方法如图 A.2 所示，密钥长度及密钥分散因子长度均为 16 字节。将密钥分散因子作为输入数据，用 SM1/SM4 算法做加密运算，产生的 16 字节数据作为子密钥。</p>
 
-<p id="_2952bc5d-af87-bd51-d61c-b79ba250c391">读写器内的 SM2 密钥对 KD 中的公钥用于验证数字签名。</p>
+<p id="_16ba2e5f-6f10-47f5-2811-0c840bb54cf1">[FIGURE] 图 A.2 密钥分散计算方法</p>
+</div>
 
-<p id="_440f7327-1a36-5637-88ac-fbdaf138a9c6">SM7 密钥由 KB 分散得到，其参与的加解密操作在 SAM 模块内部完成，用于读写器与电子标签挑战响应身份鉴别，以及传输加密的密钥协商。</p>
-</div><div id="_dbf91f57-dffa-8db3-d3ef-a90cbffd7624"><h2 id="_a80ebb98-1a22-8159-aaa1-22ce21005605"><a class="anchor" href="#_dbf91f57-dffa-8db3-d3ef-a90cbffd7624"></a><a class="header" href="#_dbf91f57-dffa-8db3-d3ef-a90cbffd7624">10.8　A.4 访问控制</a></h2>
+<div id="_dd06bb17-54b7-75dd-2d6e-f4c21453a55d"><h3><a class="anchor" href="#_dd06bb17-54b7-75dd-2d6e-f4c21453a55d"></a><a class="header" href="#_dd06bb17-54b7-75dd-2d6e-f4c21453a55d">A.3.6　密钥使用</a></h3>
 
-<div id="_f86e2ef3-1758-aab9-9263-1a2b26d2312e"><h3><a class="anchor" href="#_f86e2ef3-1758-aab9-9263-1a2b26d2312e"></a><a class="header" href="#_f86e2ef3-1758-aab9-9263-1a2b26d2312e">10.8.1　A.4.1 文件系统</a></h3>
+<p id="_69ac8cc7-09f3-b384-695a-646fe9a17752">读写器内的 SM1/SM4 密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> 用于分散出 SM7 算法使用的验票密钥。</p>
 
-<p id="_e91d351b-affe-40bf-ed62-fd5ade9131ef">所有密钥和其他数据都存储在文件系统中，安全的文件系统是 SAM 模块的安全基础。读写器 SAM 文件系统结构及权限说明如表 A.3 所示。</p>
+<p id="_89c6b764-63df-cbe0-a608-04f8d445810b">读写器内的 SM1/SM4 密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 用于读写器与上位机之间的身份鉴别，以及 SAM 内敏感信息加密。</p>
 
-<table id="_54ef3f00-bde5-5261-5c04-79d75b6ea73b" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表5　表 A.3　SAM 文件结构及权限说明</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">文件名称</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">标识符</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">权限</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">密钥</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">根目录 MF</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">3F00</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">全局权限</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">主控密钥 KC，标识为 0000 的外部认证密钥</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">成功认证后可获得主控密钥权限，可建立文件、目录等相应权限操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境目录 DDF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">全局权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 KC</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">成功认证后可获得主控密钥权限，可建立文件、目录等相应权限操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">应用目录 ADF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">局部权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 KC</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">成功认证后可获得主控密钥权限，可建立文件等相应权限操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">透明文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读写权限设置，可设置 1～15 级权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 KC 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读写该文件时，若需要计算密文和校验码，则使用读/写密钥短标识对应的密钥值进行计算</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">记录文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">读写权限设置，可设置 1～15 级权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">主控密钥 KC 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">读写该文件时，若需要计算密文和校验码，则使用读/写密钥短标识对应的密钥值进行计算</td></tr></tbody></table>
+<p id="_65b63946-a093-6440-6913-2fe7ca370c1e">读写器内的 SM2 密钥对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>D</mi>
+  </msub>
+</math></span> 中的公钥用于验证数字签名。</p>
 
-<table id="_508430ca-3d38-7111-1ac4-db1221d2028c" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表6　表 A.3（续）</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">文件名称</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">标识符</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">权限</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">密钥</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">安全文件</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">取值范围 0001～00FF</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">只能写入或修改，不能从 SAM 中读出。更新密钥可设置 1～15 级权限；密钥使用可设置 1～15 级权限</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">主控密钥 KC 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">存放 SM1 密钥 KA 和 KB。在更新密钥时，若需要计算密文和校验码，则使用更新密钥短标识对应的密钥值进行计算</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 公钥文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">公钥使用可设置 1～15 级权限，以保护加密和验证签名操作；公钥读写可设置 1～15 级权限，以保护导入/导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 KC 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">存放 SM2 公钥数据。在导出/导入公钥时，若需要计算密文和校验码，则使用读/写密钥标识对应的密钥值进行计算</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM2 私钥文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">私钥使用可设置 1～15 级权限，以保护解密和签名操作；私钥写可设置 1～15 级权限，以保护私钥导入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">主控密钥 KC 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">存放 SM2 私钥数据。在导入私钥时，若需要计算密文和校验码，则使用写密钥标识对应的密钥值进行计算</td></tr></tbody><tfoot><tr><td colspan="5" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><table id="_f66c9c5d-78ea-17e8-e6cb-d0bc62f2a747" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_8de5bdcd-7ee9-92be-9b27-74f26694b03b" class="Note">注：标识符为 0000 的 SM1 密钥 KC 特指为主控密钥。一个目录（MF/DDF/ADF）下只能有一个主控密钥。主控密钥的建立是随目录一起建立的，可通过 WRITE KEY 命令更新主控密钥值。</p>
+<p id="_905196b2-fd94-636a-15c0-67294ccf9656">SM7 密钥由 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> 分散得到，其参与的加解密操作在 SAM 模块内部完成，用于读写器与电子标签挑战响应身份鉴别，以及传输加密的密钥协商。</p>
+</div>
+</div><div id="_2840b8f1-5d2b-eff9-b851-b1a605a38140"><h2 id="_6d916eaf-b7ef-81c2-a3fb-8a3faf84b120"><a class="anchor" href="#_2840b8f1-5d2b-eff9-b851-b1a605a38140"></a><a class="header" href="#_2840b8f1-5d2b-eff9-b851-b1a605a38140">A.4　访问控制</a></h2>
+
+<div id="_41a2fd76-6024-2048-66d3-eeb609470769"><h3><a class="anchor" href="#_41a2fd76-6024-2048-66d3-eeb609470769"></a><a class="header" href="#_41a2fd76-6024-2048-66d3-eeb609470769">A.4.1　文件系统</a></h3>
+
+<p id="_89f33419-b5b7-e8fd-a9e6-1b677782771e">所有密钥和其他数据都存储在文件系统中，安全的文件系统是 SAM 模块的安全基础。读写器 SAM 文件系统结构及权限说明如表 A.3 所示。</p>
+
+<table id="_6040fc41-5b0f-d00b-3824-ee18216e74a7" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。4　表 A.3　SAM 文件结构及权限说明</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">文件名称</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">标识符</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">权限</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">密钥</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">根目录 MF</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">3F00</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">全局权限</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span>，标识为 0000 的外部认证密钥</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">成功认证后可获得主控密钥权限，可建立文件、目录等相应权限操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">环境目录 DDF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">全局权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">成功认证后可获得主控密钥权限，可建立文件、目录等相应权限操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">应用目录 ADF</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">局部权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span></td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">成功认证后可获得主控密钥权限，可建立文件等相应权限操作</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">透明文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读写权限设置，可设置 1～15 级权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">读写该文件时，若需要计算密文和校验码，则使用读/写密钥短标识对应的密钥值进行计算</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">记录文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">读写权限设置，可设置 1～15 级权限</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">读写该文件时，若需要计算密文和校验码，则使用读/写密钥短标识对应的密钥值进行计算</td></tr></tbody></table>
+
+<table id="_244e8713-ea71-0032-19d9-a20bfe6566bb" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。5　表 A.3（续）</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">文件名称</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">标识符</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">权限</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">密钥</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">安全文件</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">取值范围 0001～00FF</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">只能写入或修改，不能从 SAM 中读出。更新密钥可设置 1～15 级权限；密钥使用可设置 1～15 级权限</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">存放 SM1 密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>A</mi>
+  </msub>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>。在更新密钥时，若需要计算密文和校验码，则使用更新密钥短标识对应的密钥值进行计算</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM2 公钥文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">公钥使用可设置 1～15 级权限，以保护加密和验证签名操作；公钥读写可设置 1～15 级权限，以保护导入/导出</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">存放 SM2 公钥数据。在导出/导入公钥时，若需要计算密文和校验码，则使用读/写密钥标识对应的密钥值进行计算</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM2 私钥文件</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">除 0000、3F00、FFFF 外其他值</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">私钥使用可设置 1～15 级权限，以保护解密和签名操作；私钥写可设置 1～15 级权限，以保护私钥导入</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">主控密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 或传输密钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">存放 SM2 私钥数据。在导入私钥时，若需要计算密文和校验码，则使用写密钥标识对应的密钥值进行计算</td></tr></tbody><tfoot><tr><td colspan="5" style="border-top:0pt;border-bottom:solid windowtext 1.5pt;"><table id="_02286628-fc81-3c6a-47f1-3f1f152c5429" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_6049478b-93a0-e473-44fc-07dcab14c092" class="Note">注：标识符为 0000 的 SM1 密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mi>C</mi>
+  </msub>
+</math></span> 特指为主控密钥。一个目录（MF/DDF/ADF）下只能有一个主控密钥。主控密钥的建立是随目录一起建立的，可通过 WRITE KEY 命令更新主控密钥值。</p>
 </td></tr></table></td></tr></tfoot></table>
 
 
 </div>
-</div><div id="_227c2e64-ab25-8a2a-9697-090d90c5ee45"><h2 id="_67848ee6-0acd-e030-dcaa-2a34cf03fa42"><a class="anchor" href="#_227c2e64-ab25-8a2a-9697-090d90c5ee45"></a><a class="header" href="#_227c2e64-ab25-8a2a-9697-090d90c5ee45">10.9　A.4.2 访问控制策略</a></h2>
 
-<p id="_95d720c2-2086-ea18-55d9-aefcfe4cc93e">安全管理系统支持为特定文件设定访问权限。应用必须通过外部认证等方式取得相应权限后才能访问特定文件。</p>
+<div id="_5def60c7-711b-a193-3e80-877d9013f77f"><h3><a class="anchor" href="#_5def60c7-711b-a193-3e80-877d9013f77f"></a><a class="header" href="#_5def60c7-711b-a193-3e80-877d9013f77f">A.4.2　访问控制策略</a></h3>
 
-<p id="_5ee38982-ea81-05b7-9684-ee8b4d301cfe">访问权限用 2 个字节表示，高字节对应全局权限，低字节对应局部权限。每个字节的高 4 位表示权限的下限，每个字节的低 4 位表示权限的上限。假设权限的高字节为‘XY’，若‘X’≤‘Y’表示文件的全局权限在‘X’至‘Y’内；若‘X’&#x3e;‘Y’，表示文件被禁止访问；若为‘0Y’，表示没有权限限制。权限的低字节说明与高字节相同。</p>
-</div><div id="_a847d5e4-5ca7-95f2-2934-3330ebe61300"><h2 id="_42197055-d23e-bbc9-f0a3-28f2f7bb3962"><a class="anchor" href="#_a847d5e4-5ca7-95f2-2934-3330ebe61300"></a><a class="header" href="#_a847d5e4-5ca7-95f2-2934-3330ebe61300">10.10　A.5 读写器与电子标签的双向身份鉴别</a></h2>
+<p id="_bf1fdcac-0e83-5489-48d8-139d0f8d384a">安全管理系统支持为特定文件设定访问权限。应用必须通过外部认证等方式取得相应权限后才能访问特定文件。</p>
 
-<p id="_83ceace1-799d-b379-8c4e-c56f1f2e03d0">采用双向挑战响应身份鉴别方式，鉴别流程如图 A.3 所示。</p>
+<p id="_7f3fddf0-5fb5-5211-0772-6eb0a1ef2a22">访问权限用 2 个字节表示，高字节对应全局权限，低字节对应局部权限。每个字节的高 4 位表示权限的下限，每个字节的低 4 位表示权限的上限。假设权限的高字节为‘XY’，若‘<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>’≤‘<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Y</mi>
+</math></span>’表示文件的全局权限在‘<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>’至‘<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Y</mi>
+</math></span>’内；若‘<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+</math></span>’&#x3e;‘<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Y</mi>
+</math></span>’，表示文件被禁止访问；若为‘0Y’，表示没有权限限制。权限的低字节说明与高字节相同。</p>
+</div>
+</div><div id="_44e43ef5-d028-6ac1-f5ef-89fefeb63c10"><h2 id="_ccc1ae91-388f-18d2-90d4-724a0b71013a"><a class="anchor" href="#_44e43ef5-d028-6ac1-f5ef-89fefeb63c10"></a><a class="header" href="#_44e43ef5-d028-6ac1-f5ef-89fefeb63c10">A.5　读写器与电子标签的双向身份鉴别</a></h2>
 
-<p id="_9f471929-4154-c5bb-54b0-c7499a2dad5f">电子标签芯片被读写器选中后（REQA、ANTI、SELECT 指令操作），必须进行双向挑战响应身份鉴别，通过身份鉴别后，才能对认证密钥对应的块进行相应控制权限的访问。</p>
+<p id="_81acc7e5-7031-7a14-c3f2-f3c0c5114ca5">采用双向挑战响应身份鉴别方式，鉴别流程如图 A.3 所示。</p>
 
-<p id="_73b2b5b0-d01d-cd1d-7a59-8c419c5030be">认证前的准备：</p>
+<p id="_24f8fd5f-86c4-15ad-39fd-5e7bdb2216e9">电子标签芯片被读写器选中后（REQA、ANTI、SELECT 指令操作），必须进行双向挑战响应身份鉴别，通过身份鉴别后，才能对认证密钥对应的块进行相应控制权限的访问。</p>
 
-<p id="_ad9f0606-801b-2a42-800b-c4c4b951a4fd">a) 电子标签和读写器使用相同的密码算法 SM7。</p>
+<p id="_75c04548-2801-d9a1-5d70-80d99b20f989">认证前的准备：</p>
 
-<p id="_5def4f64-3053-ac98-8f6d-dc8eb71bca38">b) 电子标签和读写器使用相同的密钥。</p>
+<p id="_97d72234-2d82-e232-70e5-742ead3a9a29">a) 电子标签和读写器使用相同的密码算法 SM7。</p>
 
-<p id="_2544edc9-525b-63b6-d6a8-65568dd13b93">c) 电子标签和读写器使用各自的随机数发生器。</p>
+<p id="_bd4cf6b7-0a53-de78-6fd5-1822fda514f4">b) 电子标签和读写器使用相同的密钥。</p>
 
-<p id="_8c005f92-aa59-3e5f-0f06-ae414924f847">认证过程：</p>
+<p id="_8a5f74cc-3b58-7bc6-04d1-0934facebef8">c) 电子标签和读写器使用各自的随机数发生器。</p>
 
-<p id="_6c056972-1664-2f28-c935-2b5aa84c7220">a) 读写器发送鉴别指令以及指令参数（密钥块地址）。</p>
+<p id="_7ead8a13-f85a-d153-854b-89fa8d2e18a9">认证过程：</p>
 
-<p id="_df05a12d-c657-cebf-7bd2-3899b524f5be">b) 电子标签接收指令后发送由随机数发生器产生的 32 位 Rb。</p>
+<p id="_ca22fd44-29b1-645e-cd32-f60c5a359d83">a) 读写器发送鉴别指令以及指令参数（密钥块地址）。</p>
 
-<p id="_e91abe78-f790-ca7e-83b8-032ddcb30a3a">c) 读写器收到 Rb 后，由随机数发生器产生 32 位随机数 Ra，并以 128 位 KEY 为密钥进行加密，加密的明文为 Ra(左半部分)Rb(右半部分)。加密结束，发送 64 位密文 Token1(低位先发)。</p>
+<p id="_e8600d4d-faa7-956c-051a-23be2792ef46">b) 电子标签接收指令后发送由随机数发生器产生的 32 位 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+</math></span>。</p>
 
-<p id="_8a4cd860-d392-3040-d1b6-ec2fd53b0a78">d) 电子标签接收到 Token1 之后对其进行解密，解密后得到的明文右半部分 Rb′ 与之前产生的 Rb 比较。</p>
+<p id="_8bc2994e-4607-3ed9-ed99-df044327276d">c) 读写器收到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+</math></span> 后，由随机数发生器产生 32 位随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+</math></span>，并以 128 位 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>KEY</mtext>
+</math></span> 为密钥进行加密，加密的明文为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+</math></span>(左半部分)<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+</math></span>(右半部分)。加密结束，发送 64 位密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>1</mn>
+  </msub>
+</math></span>(低位先发)。</p>
 
-<p id="_7f9ec14f-059e-e68f-5b86-ac703ff4ab07">e) 电子标签比较 Rb′ 正确后，加密生成 Token2，加密的明文为电子标签新产生的 32 位随机数 Rb″(左半部分，Rb″用于密钥协商)和解密 Token1 得到的 Ra′(右半部分)，得到的 64 位密文为 Token2。如果 Rb′ 与 Rb 不同，则电子标签无响应并返回到空闲/挂起状态。</p>
+<p id="_fcc2eefa-9783-40ea-f05b-70bb453280da">d) 电子标签接收到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>1</mn>
+  </msub>
+</math></span> 之后对其进行解密，解密后得到的明文右半部分 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+  <mi>′</mi>
+</math></span> 与之前产生的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+</math></span> 比较。</p>
 
-<p id="_5453f663-75ee-b9ba-9a12-16999d36f737">f) 电子标签加密完成后，发送 Token2(低位先发)。在发送完信息后，电子标签等待读写器发送的后续命令。</p>
+<p id="_60d40b97-3262-f538-153b-6aad09563531">e) 电子标签比较 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+  <mi>′</mi>
+</math></span> 正确后，加密生成 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>2</mn>
+  </msub>
+</math></span>，加密的明文为电子标签新产生的 32 位随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+  <mi>″</mi>
+</math></span>(左半部分，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+  <mi>″</mi>
+</math></span>用于密钥协商)和解密 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>1</mn>
+  </msub>
+</math></span> 得到的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+  <mi>′</mi>
+</math></span>(右半部分)，得到的 64 位密文为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>2</mn>
+  </msub>
+</math></span>。如果 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+  <mi>′</mi>
+</math></span> 与 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+</math></span> 不同，则电子标签无响应并返回到空闲/挂起状态。</p>
 
-<p id="_faec4ada-63ca-12e6-cc12-7f57aab11d55">g) 读写器接收到 Token2 后，解密并比较所得到的 Ra′ 与原先发送的 Ra，如果 Ra′ 比较正确，鉴别通过，否则鉴别失败。</p>
+<p id="_3c84242e-655e-0314-224d-f1f30cd9f4c0">f) 电子标签加密完成后，发送 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>2</mn>
+  </msub>
+</math></span>(低位先发)。在发送完信息后，电子标签等待读写器发送的后续命令。</p>
 
-<p id="_14a47401-97e6-0d04-ca07-f1f3f2aa83d4">[FIGURE] 图 A.3 双向鉴别流程</p>
+<p id="_54bdd7cb-f643-d999-0563-756db81ed38c">g) 读写器接收到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>2</mn>
+  </msub>
+</math></span> 后，解密并比较所得到的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+  <mi>′</mi>
+</math></span> 与原先发送的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+</math></span>，如果 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+  <mi>′</mi>
+</math></span> 比较正确，鉴别通过，否则鉴别失败。</p>
 
-<p id="_fcbe8673-5645-7d72-9b13-29a67a57ea06">某一密钥的鉴别通过后，所有该密钥对应的访问权限全部打开。</p>
-</div></div><div id="_c6abfc7f-5df5-0e47-efa9-b2e955d14292"><h1 id="_b6c1715b-90ba-4e74-d707-7ce086fbf732"><a class="anchor" href="#_c6abfc7f-5df5-0e47-efa9-b2e955d14292"></a><a class="header" href="#_c6abfc7f-5df5-0e47-efa9-b2e955d14292">11　A.6 机密性和完整性</a></h1><div id="_c487b462-2074-cdc9-35fa-c03874955586"><h2 id="_86eb1c64-0654-a575-e523-9bfe4791c3dc"><a class="anchor" href="#_c487b462-2074-cdc9-35fa-c03874955586"></a><a class="header" href="#_c487b462-2074-cdc9-35fa-c03874955586">11.1　A.6.1 存储信息的机密性和完整性</a></h2>
+<p id="_a9570f32-d3b5-c493-fd63-bcf03b6f9692">[FIGURE] 图 A.3 双向鉴别流程</p>
 
-<p id="_3e3e3c8d-6e82-7ab2-9d5b-578d5d6c5401">读写器 SAM 内存储的敏感信息经过 SM1/SM4 密码算法加密后存储，保证存储信息的机密性。</p>
+<p id="_3c6ad971-d1b6-ae28-2e4d-29b423bfde87">某一密钥的鉴别通过后，所有该密钥对应的访问权限全部打开。</p>
+</div><div id="_94b3fd7c-aa96-6e2e-c319-77d2098381b0"><h2 id="_136e90d9-0d7e-fcc9-95d2-7ead1f94282d"><a class="anchor" href="#_94b3fd7c-aa96-6e2e-c319-77d2098381b0"></a><a class="header" href="#_94b3fd7c-aa96-6e2e-c319-77d2098381b0">A.6　机密性和完整性</a></h2>
 
-<p id="_33d0c7f4-479a-1b3f-6606-244cd0d90c44">读写器 SAM 内存储的敏感信息经过 SM3 密码杂凑函数计算产生摘要信息，并存储摘要信息，用于完整性校验。</p>
-</div><div id="_8ea02647-f284-e5ea-28f8-30e48b774407"><h2 id="_f21ebbe6-8c9e-8f5e-e89b-e72ee2f23981"><a class="anchor" href="#_8ea02647-f284-e5ea-28f8-30e48b774407"></a><a class="header" href="#_8ea02647-f284-e5ea-28f8-30e48b774407">11.2　A.6.2 与电子标签传输信息的机密性</a></h2>
+<div id="_975665ff-4c34-aec2-3ec7-dbcae6534b10"><h3><a class="anchor" href="#_975665ff-4c34-aec2-3ec7-dbcae6534b10"></a><a class="header" href="#_975665ff-4c34-aec2-3ec7-dbcae6534b10">A.6.1　存储信息的机密性和完整性</a></h3>
 
-<p id="_bf9bbe33-2ee2-7dae-e48d-7a542c97fc76">对通信数据的加密采用基于 SM7 算法的流加密方式，数据发送端通过 OFB 模式循环产生密码流，并将通信明文数据与密码流异或后发出；数据接收端通过相同方法产生相同的密码流，将接收到的加密数据与密码流异或后得到数据明文。</p>
+<p id="_c224edae-82d3-7375-5731-61f9eef0ea5d">读写器 SAM 内存储的敏感信息经过 SM1/SM4 密码算法加密后存储，保证存储信息的机密性。</p>
 
-<p id="_feaf6fb9-8c64-c6d6-f6c4-7379f7321f27">在图 A.3 描述的双向身份鉴别过程结束后，电子标签与读写器都继续使用当次身份鉴别过程所使用的密钥 KEY，将身份鉴别过程中产生的 Token2 作为初始向量，通过 SM7 算法的 OFB 模式运算，所产生的加密结果用作流加密的密码流，与通信数据明文(密文)异或后得到通信数据密文(明文)。</p>
-</div><div id="_a8f29aae-8a47-1700-6c35-cbb23555c520"><h2 id="_7f18ba10-fecd-64c4-754a-3111b3605174"><a class="anchor" href="#_a8f29aae-8a47-1700-6c35-cbb23555c520"></a><a class="header" href="#_a8f29aae-8a47-1700-6c35-cbb23555c520">11.3　A.7 抗抵赖</a></h2>
+<p id="_f3fc9c7e-83f3-b63c-84b7-07767692ebc7">读写器 SAM 内存储的敏感信息经过 SM3 密码杂凑函数计算产生摘要信息，并存储摘要信息，用于完整性校验。</p>
+</div>
 
-<p id="_bdcbf2b0-e880-4195-305c-d40b86b060b4">读写器抗电子标签原发抵赖的操作过程说明如下。</p>
+<div id="_42c16ee2-7e42-4627-a204-1b8082dded21"><h3><a class="anchor" href="#_42c16ee2-7e42-4627-a204-1b8082dded21"></a><a class="header" href="#_42c16ee2-7e42-4627-a204-1b8082dded21">A.6.2　与电子标签传输信息的机密性</a></h3>
 
-<p id="_e066f843-7951-4b97-1668-56c39e0485aa">电子标签发行阶段：</p>
+<p id="_9ad903cb-e6dd-62cb-10ac-9488e1750ca6">对通信数据的加密采用基于 SM7 算法的流加密方式，数据发送端通过 OFB 模式循环产生密码流，并将通信明文数据与密码流异或后发出；数据接收端通过相同方法产生相同的密码流，将接收到的加密数据与密码流异或后得到数据明文。</p>
 
-<p id="_b9328e4e-e11d-91c7-7484-486400ecde6d">a) 读写器通过杂凑算法 SM3 将电子标签需要签名的数据原文生成数字摘要。</p>
+<p id="_56a97845-646a-12d7-7882-7348873dbb88">在图 A.3 描述的双向身份鉴别过程结束后，电子标签与读写器都继续使用当次身份鉴别过程所使用的密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>KEY</mtext>
+</math></span>，将身份鉴别过程中产生的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Token</mtext>
+    <mn>2</mn>
+  </msub>
+</math></span> 作为初始向量，通过 SM7 算法的 OFB 模式运算，所产生的加密结果用作流加密的密码流，与通信数据明文(密文)异或后得到通信数据密文(明文)。</p>
+</div>
+</div><div id="_e2efd5f1-7901-83ee-48b6-bf8eee5b7370"><h2 id="_d958db72-bf39-bd53-f179-b73f8b49b445"><a class="anchor" href="#_e2efd5f1-7901-83ee-48b6-bf8eee5b7370"></a><a class="header" href="#_e2efd5f1-7901-83ee-48b6-bf8eee5b7370">A.7　抗抵赖</a></h2>
 
-<p id="_e9b0a456-a081-3dd9-e605-a0a8f47eec22">b) 读写器用私钥对数字摘要进行数字签名。</p>
+<p id="_bb937152-7326-e3f8-aa92-94fb9b2f5e2c">读写器抗电子标签原发抵赖的操作过程说明如下。</p>
 
-<p id="_fb8ab144-6ed1-629e-5b05-661b37832d36">c) 读写器将签名数据原文、数字签名、公钥证书一起进行封装，形成签名结果发送给电子标签，并存储在电子标签存储器内。</p>
+<p id="_e2f4d62b-d788-10b2-c433-0bf29ef304ef">电子标签发行阶段：</p>
 
-<p id="_23354853-66b3-d18f-374b-8b0332586305">应用阶段：</p>
+<p id="_722c037d-f61e-0402-dfd9-47a2c3ddca4d">a) 读写器通过杂凑算法 SM3 将电子标签需要签名的数据原文生成数字摘要。</p>
 
-<p id="_c9fd4a1b-e76b-cd6f-724a-8ef607e24582">a) 读写器读取电子标签内存储的签名数据原文、数字签名和公钥证书。</p>
+<p id="_775856c4-fefe-5cd3-ff07-0e8d24140073">b) 读写器用私钥对数字摘要进行数字签名。</p>
 
-<p id="_2e9db737-41ed-80f5-8990-b782a8912853">b) 读写器通过密码杂凑函数 SM3 将电子标签的签名数据原文生成数字摘要。</p>
+<p id="_04afb393-08fd-a4eb-0a5f-2a3d36da1386">c) 读写器将签名数据原文、数字签名、公钥证书一起进行封装，形成签名结果发送给电子标签，并存储在电子标签存储器内。</p>
 
-<p id="_9dc841aa-cd94-1595-dd4c-895c70f2761b">c) 读写器验证从电子标签内读取的公钥证书，获得电子标签信息原发者的公钥，利用该公钥对从电子标签内读取的数字签名进行解密，获得电子标签信息原发者生成的数字摘要。</p>
+<p id="_d11e414b-73a9-9667-d8f1-1f52cb8d8d25">应用阶段：</p>
 
-<p id="_2940604b-638c-c351-951c-69b9bbdec0c3">d) 读写器将两个摘要信息进行比较，结果一致则电子标签的真实性验证成功。</p>
-</div><div id="_68828302-3da8-3461-b15a-d82fb3cb84d7"><h2 id="_0fa8f046-df9d-c3a3-74e1-a0c0ff61ac79"><a class="anchor" href="#_68828302-3da8-3461-b15a-d82fb3cb84d7"></a><a class="header" href="#_68828302-3da8-3461-b15a-d82fb3cb84d7">11.4　A.8 读写器与上位机通信安全</a></h2>
+<p id="_9f1d770c-4565-8228-09d3-1e38bd7adf01">a) 读写器读取电子标签内存储的签名数据原文、数字签名和公钥证书。</p>
 
-<p id="_9be128e7-5820-6b24-f4b3-d9b5a79db05f">采用 SM1/SM4 密码算法实现读写器与上位机的双向身份鉴别。</p>
+<p id="_be74fc7b-b4ca-6cc5-18da-3cbf59670471">b) 读写器通过密码杂凑函数 SM3 将电子标签的签名数据原文生成数字摘要。</p>
 
-<p id="_f1c5f0e5-b6fe-a6e0-978e-45f0dc07c05d">采用 SM1/SM4 密码算法对数据加密并计算校验值(CBC-MAC)，以实现读写器与上位机之间传输信息的机密性和完整性。</p>
+<p id="_38ceebe9-2909-b328-9cad-422aa7200a70">c) 读写器验证从电子标签内读取的公钥证书，获得电子标签信息原发者的公钥，利用该公钥对从电子标签内读取的数字签名进行解密，获得电子标签信息原发者生成的数字摘要。</p>
+
+<p id="_b7b077e3-4ad0-635f-9c79-3dae35cbd361">d) 读写器将两个摘要信息进行比较，结果一致则电子标签的真实性验证成功。</p>
+</div><div id="_448b6847-cf4e-ef6e-a6b1-e2097fbe65ce"><h2 id="_388365fe-823c-feda-1069-4a13e089e1b2"><a class="anchor" href="#_448b6847-cf4e-ef6e-a6b1-e2097fbe65ce"></a><a class="header" href="#_448b6847-cf4e-ef6e-a6b1-e2097fbe65ce">A.8　读写器与上位机通信安全</a></h2>
+
+<p id="_8bca2c93-2b88-7c47-9ab3-ea8467330809">采用 SM1/SM4 密码算法实现读写器与上位机的双向身份鉴别。</p>
+
+<p id="_53bdf72f-7271-0f2e-4574-19323a4e565e">采用 SM1/SM4 密码算法对数据加密并计算校验值(CBC-MAC)，以实现读写器与上位机之间传输信息的机密性和完整性。</p>
 </div></div></main><script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     "HTML-CSS": {

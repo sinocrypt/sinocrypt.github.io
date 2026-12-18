@@ -1735,7 +1735,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
   
   6.2　缩略语
 </a></li>
-<li class="h1"><a href="#_8b6c95a9-e656-0609-e476-4e7b171bad2d">      
+<li class="h1"><a href="#_bd9ca5f8-8550-8dc2-be14-72817bf4c677">      
   
   7　算法描述
 </a></li>
@@ -1743,14 +1743,11 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
   
   7.1　算法输入与输出
 </a></li>
-<li class="h2"><a href="#_3db7bebc-2497-fe3d-b0f7-70cb46a9906f">      
+<li class="h2"><a href="#_f93330bd-54c0-40eb-4c30-f2794ae24dfa">      
   
   7.2　算法工作流程
 </a></li>
-<li class="h1"><a href="#_37bb15ba-c157-d8a0-d57d-b7f17663cf52">      
-  
-  8　附录 A（资料性附录）算法计算实例
-</a></li>
+<li class="h1"><a href="#_53a159d5-a546-ca2e-ab55-f874766b74b9">      附录A　算法计算实例</a></li>
 <li class="h1"><a href="#_023f2293-0eb4-7daf-9953-cb233b2d969b">      参考文献</a></li>
 </ul>
 </div>
@@ -1897,9 +1894,9 @@ OBS      输出比特流</pre>
 <figcaption>图3</figcaption></figure>
 </div>
 </div>
-<div id="_8b6c95a9-e656-0609-e476-4e7b171bad2d" data-sc-lang="zh">
+<div id="_bd9ca5f8-8550-8dc2-be14-72817bf4c677" data-sc-lang="zh">
 <h1 id="_bde77d70-b227-afad-64ce-51378f3db76d">
-<a class="anchor" href="#_8b6c95a9-e656-0609-e476-4e7b171bad2d"></a><a class="header" href="#_8b6c95a9-e656-0609-e476-4e7b171bad2d">7　算法描述</a>
+<a class="anchor" href="#_bd9ca5f8-8550-8dc2-be14-72817bf4c677"></a><a class="header" href="#_bd9ca5f8-8550-8dc2-be14-72817bf4c677">7　算法描述</a>
 </h1>
 <div id="_309e738a-1807-4c23-3445-0e43576527bc">
 <h2 id="_ae6c9b72-1280-032e-ee6d-7912e27a3d45">
@@ -1967,91 +1964,731 @@ OBS      输出比特流</pre>
 </tr></tbody>
 </table>
 </div>
-<div id="_3db7bebc-2497-fe3d-b0f7-70cb46a9906f">
+<div id="_f93330bd-54c0-40eb-4c30-f2794ae24dfa">
 <h2 id="_92688b65-5fa0-358d-8eee-fc0916e3dff1">
-<a class="anchor" href="#_3db7bebc-2497-fe3d-b0f7-70cb46a9906f"></a><a class="header" href="#_3db7bebc-2497-fe3d-b0f7-70cb46a9906f">7.2　算法工作流程</a>
+<a class="anchor" href="#_f93330bd-54c0-40eb-4c30-f2794ae24dfa"></a><a class="header" href="#_f93330bd-54c0-40eb-4c30-f2794ae24dfa">7.2　算法工作流程</a>
 </h2>
 
-<div id="_d3b9ecd9-19de-b4d7-06bc-1a6c33686559">
+<div id="_6070c872-6459-ac59-5992-a4a2e0bd0ac0">
 <h3>
-<a class="anchor" href="#_d3b9ecd9-19de-b4d7-06bc-1a6c33686559"></a><a class="header" href="#_d3b9ecd9-19de-b4d7-06bc-1a6c33686559">7.2.1　初始化</a>
+<a class="anchor" href="#_6070c872-6459-ac59-5992-a4a2e0bd0ac0"></a><a class="header" href="#_6070c872-6459-ac59-5992-a4a2e0bd0ac0">7.2.1　初始化</a>
 </h3>
 
 <p id="_2e2f5d39-4068-3b91-b947-f454ea31b88c">本算法的初始化是指根据机密性密钥 CK 以及其他输入参数（见 5.1 的表 1）构造祖冲之算法的初始密钥 KEY 和初始向量 IV。</p>
 
 <p id="_eca312d4-a3f7-6a0d-a053-de90e5ba0ff1">记机密性密钥</p>
 
-<p id="_ff85ce08-1074-6372-ab6b-e8f4e6a27791">CK = CK[0] ‖ CK[1] ‖ CK[2] ‖ … ‖ CK[15]</p>
+<div id="_45a47c9e-623c-d735-aa38-3983efe3ddf6"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>CK</mtext>
+  <mo>=</mo>
+  <mtext>CK</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>CK</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>CK</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mo>…</mo>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>CK</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>15</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（1）</div></div>
 
-<p id="_f8670e8e-cf6c-01b5-e9b1-88b5fb31cf16">和祖冲之算法的初始密钥</p>
+<p id="_c81a8871-787e-7998-a84f-fa0df28cbf55">和祖冲之算法的初始密钥</p>
 
-<p id="_f999aebe-e047-8c2f-9bd8-332c67658dc4">KEY = KEY[0] ‖ KEY[1] ‖ KEY[2] ‖ … ‖ KEY[15]，</p>
+<div id="_ccdee6bf-a15d-5699-3770-21de060b2a0f"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>KEY</mtext>
+  <mo>=</mo>
+  <mtext>KEY</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>KEY</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>KEY</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mo>…</mo>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>KEY</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>15</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（2）</div></div>
 
-<p id="_0ff10165-0e8d-c983-0236-7aab22f0bba4">其中 CK[i]、KEY[i]（0≤i≤15）都是 8 比特的字节。则有：</p>
+<p id="_eb1343d7-1280-0b87-11b0-a6f6726f6faa">其中 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>CK</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>KEY</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span>（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mn>0</mn>
+  <mo>≤</mo>
+  <mi>i</mi>
+  <mo>≤</mo>
+  <mn>15</mn>
+</math></span>）都是 8 比特的字节。则有：</p>
 
-<p id="_b6a7de77-fb59-0845-b114-ffe0ae0ceb27">KEY[i] = CK[i]，i = 0,1,2,…,15。</p>
+<div id="_3971dadf-cb28-a6b5-3d46-3464e466af01"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>KEY</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>CK</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mi>i</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+  <mo>,</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mn>2</mn>
+  <mo>,</mo>
+  <mo>…</mo>
+  <mo>,</mo>
+  <mn>15</mn>
+</math></span>　（3）</div></div>
 
-<p id="_72d2257f-6a41-0ad3-3e7e-801c89e156af">记计数器</p>
+<p id="_be0eaa1d-6316-90c7-d000-be9aefe7afed">记计数器</p>
 
-<p id="_14e0ac5c-5099-153b-d566-860b77e95d72">COUNT = COUNT[0] ‖ COUNT[1] ‖ COUNT[2] ‖ COUNT[3]</p>
+<div id="_e2eafda0-9916-b8ec-9ed7-240e1e968268"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>COUNT</mtext>
+  <mo>=</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>3</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（4）</div></div>
 
-<p id="_c99b9645-f265-2af6-2ab7-e075dddb5d27">和祖冲之算法的初始向量</p>
+<p id="_717caed2-b278-08cd-c22b-e85c61f69377">和祖冲之算法的初始向量</p>
 
-<p id="_49d9c370-acfb-79a1-ac99-ee845ef90748">IV = IV[0] ‖ IV[1] ‖ IV[2] ‖ … ‖ IV[15]，</p>
+<div id="_257f6741-5e3e-2c99-e3e5-8b17adb84f99"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mo>…</mo>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>15</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（5）</div></div>
 
-<p id="_29315f98-b6db-aece-7d84-3698ab06186b">其中 COUNT[0]、COUNT[1]、COUNT[2]、COUNT[3] 和 IV[0]、IV[1]、…、IV[15] 都是 8 比特的字节。则有：</p>
+<p id="_d311f330-4b52-bbb5-0b43-411de3246bf6">其中 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>3</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>、…、<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>15</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span> 都是 8 比特的字节。则有：</p>
 
-<p id="_fcd4b4e5-4419-1c4a-f1a3-4e3894bfd9c7">IV[0] = COUNT[0]，IV[1] = COUNT[1]，</p>
+<div id="_2c990b61-993d-192e-c8ea-3c3bfcdd298a"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（6）</div></div>
 
-<p id="_f250e4ef-983a-9f3c-1505-55f534927d30">IV[2] = COUNT[2]，IV[3] = COUNT[3]，</p>
+<div id="_1efcc2c7-5507-cba1-132f-14e8d218117a"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>3</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>COUNT</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>3</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（7）</div></div>
 
-<p id="_e5bdce71-fe5a-74e0-2765-86ba4528f198">IV[4] = BEARER ‖ DIRECTION ‖ 00₂，</p>
+<div id="_afc59ca8-7321-3a09-03b3-0c052a0221b0"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>4</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>BEARER</mtext>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>DIRECTION</mtext>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mn>00</mn>
+    <mn>2</mn>
+  </msub>
+</math></span>　（8）</div></div>
 
-<p id="_735728d6-3384-95ab-efbc-3d27dcf60168">IV[5] = IV[6] = IV[7] = 00000000₂，</p>
+<div id="_8f916a25-4c1a-8921-1073-60602b81608e"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>5</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>6</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>7</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <msub>
+    <mn>00000000</mn>
+    <mn>2</mn>
+  </msub>
+</math></span>　（9）</div></div>
 
-<p id="_1509d348-1351-d3e5-0be7-8f12ffcc24b8">IV[8] = IV[0]，IV[9] = IV[1]，</p>
+<div id="_8fea6f65-cde5-59f9-4cf2-a9b35e3d95ca"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>8</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>9</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（10）</div></div>
 
-<p id="_2431c9ee-00d9-4327-ee39-9e4f8de8251e">IV[10] = IV[2]，IV[11] = IV[3]，</p>
+<div id="_397e3beb-4f0b-a09a-756f-44b38f13c5c8"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>10</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>11</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>3</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（11）</div></div>
 
-<p id="_9af952b1-74e4-e614-20b4-d6a2e62fcf26">IV[12] = IV[4]，IV[13] = IV[5]，</p>
+<div id="_c25529d1-8da6-beba-f38b-27faa116d287"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>12</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>4</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>13</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>5</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（12）</div></div>
 
-<p id="_5cfbe173-d93b-d8a7-453f-d74effd02e41">IV[14] = IV[6]，IV[15] = IV[7]。</p>
+<div id="_f9088cf1-5e2e-b5ab-95a6-aea46731e2b1"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>14</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>6</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>15</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IV</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>7</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（13）</div></div>
 </div>
 
-<div id="_83cd1826-211e-7911-370a-d1e8dd90f6d8">
+<div id="_4bb7ec8a-d27b-4567-df63-e158f55390ec">
 <h3>
-<a class="anchor" href="#_83cd1826-211e-7911-370a-d1e8dd90f6d8"></a><a class="header" href="#_83cd1826-211e-7911-370a-d1e8dd90f6d8">7.2.2　产生密钥流</a>
+<a class="anchor" href="#_4bb7ec8a-d27b-4567-df63-e158f55390ec"></a><a class="header" href="#_4bb7ec8a-d27b-4567-df63-e158f55390ec">7.2.2　产生密钥流</a>
 </h3>
 
-<p id="_62b256b8-8da2-6f14-3eb8-c53aa44d03a8">利用 5.2.1 生成的初始密钥 KEY 和初始向量 IV，祖冲之算法产生 L 个字的密钥流。将生成的密钥流用比特串表示为 k[0]，k[1]，…，k[32×L−1]，其中 k[0] 为祖冲之算法生成的第一个密钥字的最高位比特，k[31] 为最低位比特，其他依此类推。为了处理 LENGTH 比特的输入比特流，L 的取值为 L = ⌈LENGTH/32⌉。</p>
+<p id="_4fb0b2cf-d226-b3c1-05fb-9d0cf3c9f2e1">利用 5.2.1 生成的初始密钥 KEY 和初始向量 IV，祖冲之算法产生 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>L</mi>
+</math></span> 个字的密钥流。将生成的密钥流用比特串表示为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>，…，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mrow>
+    <mo>[</mo>
+    <mn>32</mn>
+    <mi>×</mi>
+    <mi>L</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>，其中 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span> 为祖冲之算法生成的第一个密钥字的最高位比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mrow>
+    <mo>[</mo>
+    <mn>31</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span> 为最低位比特，其他依此类推。为了处理 LENGTH 比特的输入比特流，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>L</mi>
+</math></span> 的取值为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>L</mi>
+  <mo>=</mo>
+  <mi>⌈</mi>
+  <mfrac>
+    <mtext>LENGTH</mtext>
+    <mn>32</mn>
+  </mfrac>
+  <mi>⌉</mi>
+</math></span>。</p>
 </div>
 
-<div id="_a96687ce-adf1-0e99-b3cc-b69cb8c1f353">
+<div id="_c355b114-8ee0-f315-cf6f-589e3428a5a5">
 <h3>
-<a class="anchor" href="#_a96687ce-adf1-0e99-b3cc-b69cb8c1f353"></a><a class="header" href="#_a96687ce-adf1-0e99-b3cc-b69cb8c1f353">7.2.3　加解密</a>
+<a class="anchor" href="#_c355b114-8ee0-f315-cf6f-589e3428a5a5"></a><a class="header" href="#_c355b114-8ee0-f315-cf6f-589e3428a5a5">7.2.3　加解密</a>
 </h3>
 
 <p id="_b616a054-94b7-3f69-1895-a8ada74e08a3">设长度为 LENGTH 的输入比特流为：</p>
 
-<p id="_21d17225-3b76-53cc-2b46-ad0ec67e3d3b">IBS = IBS[0] ‖ IBS[1] ‖ IBS[2] ‖ … ‖ IBS[LENGTH−1]，</p>
+<div id="_f83df031-d99f-1d75-466d-64e8a75db18e"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>IBS</mtext>
+  <mo>=</mo>
+  <mtext>IBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>IBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>IBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mo>…</mo>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>IBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mtext>LENGTH</mtext>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（14）</div></div>
 
-<p id="_8abbeb26-d98d-2c5f-ee30-7a49bfe40076">对应的输出比特流为：</p>
+<p id="_7751b7bc-080f-f340-701f-66fa3dc79dba">对应的输出比特流为：</p>
 
-<p id="_849f76f6-2e6e-e36f-ff45-1186c55ff692">OBS = OBS[0] ‖ OBS[1] ‖ OBS[2] ‖ … ‖ OBS[LENGTH−1]，</p>
+<div id="_04bbe6aa-f637-2cc2-bdc2-e48053a8badb"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>OBS</mtext>
+  <mo>=</mo>
+  <mtext>OBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>0</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>OBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>OBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mn>2</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mo>…</mo>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>OBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mtext>LENGTH</mtext>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>　（15）</div></div>
 
-<p id="_eb9b69bc-33ad-805e-260c-16b151754a55">其中 IBS[i] 和 OBS[i] 均为比特，i = 0,1,2,…,LENGTH−1。则有：</p>
+<p id="_89578318-9402-07eb-5e10-e1ae43e1351e">其中 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>IBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>OBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span> 均为比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>i</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+  <mo>,</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mn>2</mn>
+  <mo>,</mo>
+  <mo>…</mo>
+  <mo>,</mo>
+  <mtext>LENGTH</mtext>
+  <mo>−</mo>
+  <mn>1</mn>
+</math></span>。则有：</p>
 
-<p id="_9ade9897-96f9-3eec-f02e-882c0957a4f5">OBS[i] = IBS[i] ⊕ k[i]，i = 0,1,2,…,LENGTH−1。</p>
+<div id="_bce932a5-e4ab-4419-529d-c593e4a8cde8"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>OBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>IBS</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+  <mi>⊕</mi>
+  <mi>k</mi>
+  <mrow>
+    <mo>[</mo>
+    <mi>i</mi>
+    <mo>]</mo>
+  </mrow>
+  <mo>,</mo>
+  <mi>i</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+  <mo>,</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mn>2</mn>
+  <mo>,</mo>
+  <mo>…</mo>
+  <mo>,</mo>
+  <mtext>LENGTH</mtext>
+  <mo>−</mo>
+  <mn>1</mn>
+</math></span>　（16）</div></div>
 </div>
 </div>
 </div>
-<div id="_37bb15ba-c157-d8a0-d57d-b7f17663cf52" data-sc-lang="zh">
-<h1 id="_f4f34618-a8af-e5f0-cf48-036f208648ec">
-<a class="anchor" href="#_37bb15ba-c157-d8a0-d57d-b7f17663cf52"></a><a class="header" href="#_37bb15ba-c157-d8a0-d57d-b7f17663cf52">8　附录 A（资料性附录）算法计算实例</a>
+<br data-sc-lang="zh"><div id="_53a159d5-a546-ca2e-ab55-f874766b74b9" class="Section3" data-sc-lang="zh">
+<h1 class="Annex" id="_9fd4ccbb-8511-cec8-4180-516cb0a8d5a8">
+<a class="anchor" href="#_53a159d5-a546-ca2e-ab55-f874766b74b9"></a><a class="header" href="#_53a159d5-a546-ca2e-ab55-f874766b74b9"><b>附  录  A</b><br>（资料性）<br><br><b>算法计算实例</b></a>
 </h1>
-<p id="_db0b1966-9838-e9c4-0d80-3c0365763e60">以下为本算法的计算实例。数据采用 16 进制表示。</p>
-<p id="_1b770f77-e48c-1f2c-190b-c26fae04450a">第一组加密实例：</p>
-<figure id="_7bf3b7a6-7a9d-9005-eeb2-e7012ea8e961" class="figure"><pre id="_82bde1f5-40d3-9b63-21f0-2ad92ec4bfa6">CK        = 17 3d 14 ba 50 03 73 1d 7a 60 04 94 70 f0 0a 29
+<p style="display:none;" class="variant-title-toc">附录A　算法计算实例</p>
+<p id="_584c7247-dd73-7609-1bbb-2b3a288f5461">以下为本算法的计算实例。数据采用 16 进制表示。</p>
+<p id="_66710274-e4da-36f4-dde8-665575494c69">第一组加密实例：</p>
+<figure id="_a8b1d001-1c31-cb2f-a11c-91d38330a7d1" class="figure"><pre id="_093c7011-9bfc-c4ba-05cb-6fdd1db4c40f">CK        = 17 3d 14 ba 50 03 73 1d 7a 60 04 94 70 f0 0a 29
 COUNT     = 66035492
 BEARER    = 1
 DIRECTION = 0
@@ -2060,8 +2697,8 @@ IBS:
 6cf65340 735552ab 0c9752fa 6f9025fe 0bd675d9 005875b2 00000000
 OBS:
 a6c85fc6 6afb8533 aafc2518 dfe78494 0ee1e4b0 30238cc8 00000000</pre>
-<figcaption>图4</figcaption></figure><p id="_c73fee4c-1220-83aa-4bab-bc05a2572175">第二组加密实例：</p>
-<figure id="_841ed664-8c0f-da23-3168-271a7da1f436" class="figure"><pre id="_89ce2b93-70b8-b5a2-0969-1507d97f4e5f">CK        = e5 bd 3e a0 eb 55 ad e8 66 c6 ac 58 bd 54 30 2a
+<figcaption>图A。1</figcaption></figure><p id="_d78549c0-2d8d-26c8-9418-87c371f8e495">第二组加密实例：</p>
+<figure id="_5be05278-e499-a258-cc61-764c4c9fc0a0" class="figure"><pre id="_978e173e-fded-9357-a60f-13664da1d4b7">CK        = e5 bd 3e a0 eb 55 ad e8 66 c6 ac 58 bd 54 30 2a
 COUNT     = 56823
 BEARER    = 18
 DIRECTION = 1
@@ -2074,8 +2711,8 @@ OBS:
 131d43e0 dea1be5c 5a1bfd97 1d852cbf 712d7b4f 57961fea 3208afa8 bca433f4 56ad09c7 417e58bc
 69cf8866 d1353f74 865e8078 1d202dfb 3ecff7fc bc3b190f e82a204e d0e350fc 0f6f2613 b2f2bca6
 df5a473a 57a4a00d 985ebad8 80d6f238 64a07b01</pre>
-<figcaption>图5</figcaption></figure><p id="_612a7148-f8ae-9df7-7d30-63aecb87493e">第三组加密实例：</p>
-<figure id="_f58e1fe5-8da8-19ae-0608-7afb21513ef3" class="figure"><pre id="_83f4e7ed-02d0-e970-a2d9-076994f2caff">CK        = e1 3f ed 21 b4 6e 4e 7e c3 12 53 b2 bb 17 b3 e0
+<figcaption>图A。2</figcaption></figure><p id="_33a9785f-fdeb-bc20-b944-ac151d8ace77">第三组加密实例：</p>
+<figure id="_daff41ef-acd1-e51b-e608-c07cdb098005" class="figure"><pre id="_9cc4251e-84c5-16ae-fa84-83472ef1aea7">CK        = e1 3f ed 21 b4 6e 4e 7e c3 12 53 b2 bb 17 b3 e0
 COUNT     = 2738cdaa
 BEARER    = 1a
 DIRECTION = 0
@@ -2108,7 +2745,7 @@ c4d5f4fa 18c5dd3e 4562afe2 4ef77190 1f59af64 5898acef 088abae0 7e92d52e b2de5504
 686f7de2 94a802cc 38f7fe52 08f5ea31 96d0167b 9bdd02f0 d2a5221c a508f893 af5c4b4b b9f4f520
 fd84289b 3dbe7e61 497a7e2a 584037ea 637b6981 127174af 57b471df 4b2768fd 79c1540f b3edf2ea
 22cb69be c0cf8d93 3d9c6fdd 645e8505 91cca3d6 2c0cc000</pre>
-<figcaption>图6</figcaption></figure>
+<figcaption>图A。3</figcaption></figure>
 </div>
 <br data-sc-lang="zh"><div data-sc-lang="zh">
 <h1 class="Section3" id="_023f2293-0eb4-7daf-9953-cb233b2d969b">参考文献</h1>

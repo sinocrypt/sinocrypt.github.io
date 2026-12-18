@@ -1644,11 +1644,11 @@ pre.sourcecode .gr {
   
   7.2　密钥类别
 </a></li>
-<li class="h1"><a href="#_b47a14a5-6660-a3f7-eb84-ae364c5367a1">      
+<li class="h1"><a href="#_94b0ed68-5e1b-dc18-c93a-6e60ecb870ae">      
   
   8　协　议
 </a></li>
-<li class="h2"><a href="#_173e7217-eada-9981-151a-0cc5e6b3a668">      
+<li class="h2"><a href="#_0935a02e-6efa-85fd-9b24-afafc9b7d1a2">      
   
   8.1　密钥交换协议
 </a></li>
@@ -1692,21 +1692,18 @@ pre.sourcecode .gr {
   
   11　判定规则
 </a></li>
-<li class="h1"><a href="#_94009508-33bc-9b97-6d9d-6fb84d1d113d">      
+<li class="h1"><a href="#_6cedaf5f-a69f-85e0-5c19-0e9958141302">      附录A　IPSec VPN 简要介绍</a></li>
+<li class="h2"><a href="#_741647be-f94b-7562-58a2-93914f91519e">      
   
-  12　附录 A（资料性）IPSec VPN 简要介绍
+  A.1　综述
 </a></li>
-<li class="h2"><a href="#_1f44e3a2-0f71-0ca6-dd0b-29cb39794715">      
+<li class="h2"><a href="#_762f6404-d11a-9fc6-d158-fa9a8eb54012">      
   
-  12.1　A.1 综述
+  A.2　安全联盟及安全联盟数据库
 </a></li>
-<li class="h2"><a href="#_f1be7a63-458c-a7d5-cf28-5c35cb87f63d">      
+<li class="h2"><a href="#_97295128-6e8b-0225-d1d3-fd11e2c7a0ad">      
   
-  12.2　A.2 安全联盟及安全联盟数据库
-</a></li>
-<li class="h2"><a href="#_56a3dece-b9fa-197b-3489-6e50bb284333">      
-  
-  12.3　A.3 安全联盟数据库
+  A.3　安全联盟数据库
 </a></li>
 <li class="h1"><a href="#_f1444b18-84a3-c46a-7cfe-29ca469310d2">      参考文献</a></li></ul></div>
 
@@ -1874,9 +1871,9 @@ pre.sourcecode .gr {
 <p id="_d8eb7229-f2cb-733c-b293-224edc54b6fe">b) 工作密钥：在密钥交换第一阶段得到的密钥，用于会话密钥交换过程的保护。</p>
 
 <p id="_b088dfe7-a23b-4af3-62c9-8572ca02c6b8">c) 会话密钥：在密钥交换第二阶段得到的密钥，用于数据报文的加密和完整性校验。</p>
-</div></div><div id="_b47a14a5-6660-a3f7-eb84-ae364c5367a1"><h1 id="_333e3d7d-ea5b-9809-bf50-e737b9b34d9e"><a class="anchor" href="#_b47a14a5-6660-a3f7-eb84-ae364c5367a1"></a><a class="header" href="#_b47a14a5-6660-a3f7-eb84-ae364c5367a1">8　协　议</a></h1><div id="_173e7217-eada-9981-151a-0cc5e6b3a668"><h2 id="_2cdbc140-f9c8-cec8-4887-a485f3c6faa9"><a class="anchor" href="#_173e7217-eada-9981-151a-0cc5e6b3a668"></a><a class="header" href="#_173e7217-eada-9981-151a-0cc5e6b3a668">8.1　密钥交换协议</a></h2>
+</div></div><div id="_94b0ed68-5e1b-dc18-c93a-6e60ecb870ae"><h1 id="_333e3d7d-ea5b-9809-bf50-e737b9b34d9e"><a class="anchor" href="#_94b0ed68-5e1b-dc18-c93a-6e60ecb870ae"></a><a class="header" href="#_94b0ed68-5e1b-dc18-c93a-6e60ecb870ae">8　协　议</a></h1><div id="_0935a02e-6efa-85fd-9b24-afafc9b7d1a2"><h2 id="_2cdbc140-f9c8-cec8-4887-a485f3c6faa9"><a class="anchor" href="#_0935a02e-6efa-85fd-9b24-afafc9b7d1a2"></a><a class="header" href="#_0935a02e-6efa-85fd-9b24-afafc9b7d1a2">8.1　密钥交换协议</a></h2>
 
-<div id="_f86775b7-5c7d-0a68-bf4b-d9fdc79b7de7"><h3><a class="anchor" href="#_f86775b7-5c7d-0a68-bf4b-d9fdc79b7de7"></a><a class="header" href="#_f86775b7-5c7d-0a68-bf4b-d9fdc79b7de7">8.1.1　相关函数定义</a></h3>
+<div id="_1c36f8ad-295f-1d08-25ef-e792703c2440"><h3><a class="anchor" href="#_1c36f8ad-295f-1d08-25ef-e792703c2440"></a><a class="header" href="#_1c36f8ad-295f-1d08-25ef-e792703c2440">8.1.1　相关函数定义</a></h3>
 
 <p id="_4234b730-4e31-6320-5fe2-e6e15ed1bacd">Asymmetric_Encrypt(msg, pub_key)：使用非对称算法 Asymmetric，pub_key 作为密钥对输入信息 msg_b 进行加密，其输出为 msg 的通用载荷头和密文串接。如 SM2_Encrypt(Ski, pub_key)表示使用 SM2 算法，使用公钥 pub_key 对 Ski_b 进行加密，其输出为 Ski 的通用载荷头和密文串接。</p>
 
@@ -1888,7 +1885,33 @@ pre.sourcecode .gr {
 
 <p id="_17c2015c-79ea-4037-1613-723a4e6038ee">PRF(key,msg)：使用密钥 key，对消息 msg 进行数据摘要运算，计算结果为定长值。PRF 的计算方法如下：</p>
 
-<p id="_5ecf9944-90b3-685d-7957-ceb604e3dc11">PRF(key, msg) = HMAC(key, msg)。其中，HMAC 基于 SM3 实现。</p>
+<p id="_ec1bd38b-b04a-c9ec-b8ea-f8bd5409c114"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>k</mi>
+    <mi>e</mi>
+    <mi>y</mi>
+    <mo>,</mo>
+    <mi>m</mi>
+    <mi>s</mi>
+    <mi>g</mi>
+    <mo>)</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>HMAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>k</mi>
+    <mi>e</mi>
+    <mi>y</mi>
+    <mo>,</mo>
+    <mi>m</mi>
+    <mi>s</mi>
+    <mi>g</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>。其中，HMAC 基于 SM3 实现。</p>
 </div>
 
 <div id="_981b2380-bec4-7292-b10f-ec755bf9b466"><h3><a class="anchor" href="#_981b2380-bec4-7292-b10f-ec755bf9b466"></a><a class="header" href="#_981b2380-bec4-7292-b10f-ec755bf9b466">8.1.2　变换阶段及模式</a></h3>
@@ -1910,7 +1933,7 @@ pre.sourcecode .gr {
 </div>
 </div>
 
-<div id="_7bed8128-905a-de77-176c-fa4abaa5a230"><h3><a class="anchor" href="#_7bed8128-905a-de77-176c-fa4abaa5a230"></a><a class="header" href="#_7bed8128-905a-de77-176c-fa4abaa5a230">8.1.3　交换</a></h3>
+<div id="_b89e2282-8724-ca66-810d-1ff45dce1141"><h3><a class="anchor" href="#_b89e2282-8724-ca66-810d-1ff45dce1141"></a><a class="header" href="#_b89e2282-8724-ca66-810d-1ff45dce1141">8.1.3　交换</a></h3>
 
 <div id="_2551aa7a-b06d-9cff-0a01-ebef29b39b73"><h4><a class="anchor" href="#_2551aa7a-b06d-9cff-0a01-ebef29b39b73"></a><a class="header" href="#_2551aa7a-b06d-9cff-0a01-ebef29b39b73">8.1.3.1　6.1.3.1 概述</a></h4>
 
@@ -1919,7 +1942,7 @@ pre.sourcecode .gr {
 <p id="_6db3524f-da65-4208-4690-5fdfae1fa060">SA 载荷采用的载荷封装形式为变换载荷封装在建议载荷中，建议载荷封装在 SA 载荷中。本文件不限制发起方可以发给响应方的提议数量，如果第一阶段交换中有多个变换载荷，将多个变换载荷封装在一个建议载荷中，然后再将它们封装在一个 SA 载荷中。安全联盟的定义参见附录 A 的 A.21，有关变换载荷、建议载荷、SA 载荷的具体定义见 6.1.5。在安全联盟的协商期间，响应方不能修改发起方发送的任何提议的属性，否则，交换的发起方需终止协商。</p>
 </div>
 
-<div id="_04a3cbec-13c8-1d3a-3791-189593fe236e"><h4><a class="anchor" href="#_04a3cbec-13c8-1d3a-3791-189593fe236e"></a><a class="header" href="#_04a3cbec-13c8-1d3a-3791-189593fe236e">8.1.3.2　6.1.3.2 第一阶段——主模式</a></h4>
+<div id="_836c2a34-f28b-9803-cd9a-a4d9f4407ba9"><h4><a class="anchor" href="#_836c2a34-f28b-9803-cd9a-a4d9f4407ba9"></a><a class="header" href="#_836c2a34-f28b-9803-cd9a-a4d9f4407ba9">8.1.3.2　6.1.3.2 第一阶段——主模式</a></h4>
 
 <p id="_37714dfd-15b7-86cf-1c9d-f87b1375dd2c">主模式的交换过程由 6 个消息组成。双方身份的鉴别采用数字证书的方式。</p>
 
@@ -1941,15 +1964,251 @@ pre.sourcecode .gr {
 
 <p id="_ea7183fa-63d6-112a-18f0-5f48d24c3d9b">发起方交换的数据如下：</p>
 
-<p id="_b054db2f-797d-3078-2dff-0f46516642e4">XCHi = Asymmetric_Encrypt(Ski, pub_r) | Symmetric_Encrypt(Ni,Ski) | Symmetric_Encrypt(IDi,Ski)|CERT_sig_i|CERT_enc_i</p>
+<p id="_e9f652ce-2a56-34c9-6b48-f54638a0c81f"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+  <mi>C</mi>
+  <mi>H</mi>
+  <mi>i</mi>
+  <mo>=</mo>
+  <mtext>Asymmetric_Encrypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <mi>i</mi>
+    <mo>,</mo>
+    <mi>p</mi>
+    <mi>u</mi>
+    <msub>
+      <mi>b</mi>
+      <mi>r</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mo>|</mo>
+  <mtext>Symmetric_Encrypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>N</mi>
+    <mi>i</mi>
+    <mo>,</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <mi>i</mi>
+    <mo>)</mo>
+  </mrow>
+  <mo>|</mo>
+  <mtext>Symmetric_Encrypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mi>i</mi>
+    <mo>,</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <mi>i</mi>
+    <mo>)</mo>
+  </mrow>
+  <mo>|</mo>
+  <mi>C</mi>
+  <mi>E</mi>
+  <mi>R</mi>
+  <msub>
+    <mi>T</mi>
+    <mi>s</mi>
+  </msub>
+  <mi>i</mi>
+  <msub>
+    <mi>g</mi>
+    <mi>i</mi>
+  </msub>
+  <mo>|</mo>
+  <mi>C</mi>
+  <mi>E</mi>
+  <mi>R</mi>
+  <msub>
+    <mi>T</mi>
+    <mi>e</mi>
+  </msub>
+  <mi>n</mi>
+  <msub>
+    <mi>c</mi>
+    <mi>i</mi>
+  </msub>
+</math></span></p>
 
-<p id="_36577e32-e966-9d8a-344b-69dfe877647a">SIGi_b = Asymmetric_Sign(Ski_b | Ni_b | IDi_b | CERT_enc_i_b, priv_i)</p>
+<p id="_cf3af61d-d352-edc3-a37a-f92f88e338e0"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mi>I</mi>
+  <mi>G</mi>
+  <msub>
+    <mi>i</mi>
+    <mi>b</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>Asymmetric_Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>I</mi>
+    <mi>D</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>E</mi>
+    <mi>R</mi>
+    <msub>
+      <mi>T</mi>
+      <mi>e</mi>
+    </msub>
+    <mi>n</mi>
+    <mrow>
+      <msub>
+        <msub>
+          <mi>c</mi>
+          <mi>i</mi>
+        </msub>
+        <mi>b</mi>
+      </msub>
+      <mo>,</mo>
+      <mi>p</mi>
+      <mi>r</mi>
+      <mi>i</mi>
+      <msub>
+        <mi>v</mi>
+        <mi>i</mi>
+      </msub>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_6b3a6189-0c53-4027-bc55-979bffcc5a12">响应方交换的数据如下：</p>
 
-<p id="_2c3f8ac4-dadd-61ed-e2e2-7579ed8d74d8">XCHr = Asymmetric_Encrypt(Skr, pub_i) | Symmetric_Encrypt (Nr, Skr) | Symmetric_Encrypt(IDr, Skr)</p>
+<p id="_2698a20b-6a44-f45d-2a1c-a039b1c23229"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>X</mi>
+  <mi>C</mi>
+  <mi>H</mi>
+  <mi>r</mi>
+  <mo>=</mo>
+  <mtext>Asymmetric_Encrypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <mi>r</mi>
+    <mo>,</mo>
+    <mi>p</mi>
+    <mi>u</mi>
+    <msub>
+      <mi>b</mi>
+      <mi>i</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mo>|</mo>
+  <mtext>Symmetric_Encrypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>N</mi>
+    <mi>r</mi>
+    <mo>,</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <mi>r</mi>
+    <mo>)</mo>
+  </mrow>
+  <mo>|</mo>
+  <mtext>Symmetric_Encrypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mi>r</mi>
+    <mo>,</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <mi>r</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_19b57514-32f3-ac2d-d9e5-676fa50d3f57">SIGr_b = Asymmetric_Sign(Skr_b | Nr_b | IDr_b|CERT_enc_r_b, priv_r)</p>
+<p id="_2ad6beba-4014-7038-17d5-9f828ccd2935"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mi>I</mi>
+  <mi>G</mi>
+  <msub>
+    <mi>r</mi>
+    <mi>b</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>Asymmetric_Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>I</mi>
+    <mi>D</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>E</mi>
+    <mi>R</mi>
+    <msub>
+      <mi>T</mi>
+      <mi>e</mi>
+    </msub>
+    <mi>n</mi>
+    <mrow>
+      <msub>
+        <msub>
+          <mi>c</mi>
+          <mi>r</mi>
+        </msub>
+        <mi>b</mi>
+      </msub>
+      <mo>,</mo>
+      <mi>p</mi>
+      <mi>r</mi>
+      <mi>i</mi>
+      <msub>
+        <mi>v</mi>
+        <mi>r</mi>
+      </msub>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_bbdd484a-ad34-8ced-0aa0-4ca472cf6993">上述过程中使用的非对称密码算法、对称密码算法和密码杂凑算法均由消息 1 和消息 2 确定。临时密钥 Sk 由发起方和响应方各自随机生成，其长度应符合对称密码算法对密钥长度的要求。</p>
 
@@ -1963,25 +2222,284 @@ pre.sourcecode .gr {
 
 <p id="_68246183-b6dc-f3ca-e19c-f9757246a787">消息 3 和消息 4 交互完成后，参与通信的双方生成基本密钥参数 KEYID，以生成后续密钥 KEYID_d、SKEYID_a、SKEYID_e，计算方法分别如下（下述计算公式中的值 0、1、2 是单个字节的数值）：</p>
 
-<p id="_2f7848bd-7958-1327-b515-dd2447ad3869">SKEYID = PRF(HASH(Ni_b | Nr_b), CKY-I | CKY-R)</p>
+<p id="_7efd984a-8a51-b205-9b85-6f59ca59f274"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mi>K</mi>
+  <mi>E</mi>
+  <mi>Y</mi>
+  <mi>I</mi>
+  <mi>D</mi>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>HASH</mtext>
+    <mrow>
+      <mo>(</mo>
+      <mi>N</mi>
+      <msub>
+        <mi>i</mi>
+        <mi>b</mi>
+      </msub>
+      <mo>|</mo>
+      <mi>N</mi>
+      <msub>
+        <mi>r</mi>
+        <mi>b</mi>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mo>,</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>R</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_7837e55a-0537-1091-f1d3-6195dce8e4c9">SKEYID_d = PRF(SKEYID, CKY-I | CKY-R | 0)</p>
+<p id="_ca937682-1dc7-3a89-2dd0-5fdc5a7f971d"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mi>K</mi>
+  <mi>E</mi>
+  <mi>Y</mi>
+  <mi>I</mi>
+  <msub>
+    <mi>D</mi>
+    <mi>d</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>,</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>R</mi>
+    <mo>|</mo>
+    <mn>0</mn>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_21227412-778d-746d-1b83-26170132607c">SKEYID_a = PRF(SKEYID, SKEYID_d | CKY-I | CKY-R | 1)</p>
+<p id="_46acf6b9-f581-93d2-cf35-93429ef7a480"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mi>K</mi>
+  <mi>E</mi>
+  <mi>Y</mi>
+  <mi>I</mi>
+  <msub>
+    <mi>D</mi>
+    <mi>a</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>,</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>d</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>R</mi>
+    <mo>|</mo>
+    <mn>1</mn>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_a3bd0bfc-62d8-5c84-37c7-165bc07a924d">SKEYID_e = PRF(SKEYID, SKEYID_a | CKY-I | CKY-R | 2)</p>
+<p id="_6cf908ed-004f-3678-22ee-2e8e01e5cf3c"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>S</mi>
+  <mi>K</mi>
+  <mi>E</mi>
+  <mi>Y</mi>
+  <mi>I</mi>
+  <msub>
+    <mi>D</mi>
+    <mi>e</mi>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>,</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>a</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>R</mi>
+    <mo>|</mo>
+    <mn>2</mn>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_59ba1b01-24c6-a322-4db0-9098ab58d1b7">SKEYID_e 是 ISAKMP SA 用来保护其消息机密性所使用的工作密钥。SKEYID_a 是 ISAKMP SA 用来验证其消息完整性以及数据源身份所使用的工作密钥。SKEYID_d 用于会话密钥的产生。</p>
 
 <p id="_e2ae7dfc-3110-2871-150a-64721d4e5e50">所有 SKEYID 的长度都由 PRF 函数的输出长度决定。如果 PRF 函数的输出长度太短，不能作为一个密钥来使用，则 SKEYID_e 应进行扩展。例如，HMAC 的一个 PRF 可产生 128 位的输出，但密码算法要求用到大于 128 位的密钥的时候，SKEYID_e 应利用反馈及连接方法加以扩展，直到满足对密钥长度的要求为止。反馈及连接方法如下：</p>
 
-<p id="_e44017e7-778f-cfdc-d724-89e6f7785a85">K = K1 | K2 | K3…</p>
+<p id="_e57caf8b-e1c7-246f-cf0f-84f91cfd1f3c"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>|</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>|</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>…</mo>
+</math></span></p>
 
-<p id="_ad15b969-def4-17ac-332d-1433fe2fdd0e">K1 = PRF(SKEYID_e, 0)</p>
+<p id="_bb57c181-3e35-66a3-b53b-0f6b844f7510"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>e</mi>
+    </msub>
+    <mo>,</mo>
+    <mn>0</mn>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_226404e4-b945-1b04-785a-484fb21c6005">K2 = PRF(SKEYID_e, K1)</p>
+<p id="_3857370f-d3f6-e0c6-1437-079f69b5ee46"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>e</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_136fe94a-a2d5-075b-e49d-5cc2ecad0ff2">K3 = PRF(SKEYID_e, K2)</p>
+<p id="_fb7c894c-a922-cc12-4972-5ffe6d289bf3"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>e</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_c423f71a-471c-3476-f064-8ffdf4827e4f">…</p>
 
@@ -1989,7 +2507,29 @@ pre.sourcecode .gr {
 
 <p id="_2d22d566-82c0-04e3-a4d3-c07ba745e37d">消息 5 和消息 6：发起方和响应方鉴别前面的交换过程。这两个消息中传递的信息使用对称密码算法加密。对称密码算法由消息 1 和消息 2 确定，密钥使用 SKEYID_e。对称密码运算使用 CBC 模式，初始化向量 IV 是消息 3 中的 Ski 和消息 4 中的 Skr 串连起来经过 HASH 运算得到的：</p>
 
-<p id="_71b3f1a6-9b0f-3737-d77d-1b215a1fac4d">IV = HASH(Ski_b | Skr_b)</p>
+<p id="_292cca8d-03de-e2dc-fa45-beefa6251e61"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>I</mi>
+  <mi>V</mi>
+  <mo>=</mo>
+  <mtext>HASH</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>k</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_d8513f37-dfe4-3be1-1163-90836b80d0fd">HASH 算法由消息 1 和消息 2 确定。</p>
 
@@ -1997,12 +2537,100 @@ pre.sourcecode .gr {
 
 <p id="_039c8abd-4fe1-51a3-c7db-ba6f9437293b">为了鉴别交换，发起方产生 HASHi，响应方产生 HASHr，计算公式如下：</p>
 
-<p id="_cefb3813-08ed-e278-ec1a-634a99423d3d">HASHi = PRF(SKEYID, CKY-I | CKY-R | SAi_b | IDi_b)</p>
+<p id="_95c574dd-f391-6fe0-ff4c-31c6631123c7"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+  <mi>A</mi>
+  <mi>S</mi>
+  <mi>H</mi>
+  <mi>i</mi>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>,</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>R</mi>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>A</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>I</mi>
+    <mi>D</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_3a0870fb-a466-960e-800e-30fe7490e064">HASHr = PRF(SKEYID, CKY-R | CKY-I | SAr_b | IDr_b)</p>
+<p id="_174f94a5-986d-6faa-66f0-d9cac90db108"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+  <mi>A</mi>
+  <mi>S</mi>
+  <mi>H</mi>
+  <mi>r</mi>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>,</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>R</mi>
+    <mo>|</mo>
+    <mi>C</mi>
+    <mi>K</mi>
+    <mi>Y</mi>
+    <mo>−</mo>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>A</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>I</mi>
+    <mi>D</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 </div>
 
-<div id="_4a62bbac-2ca6-3d61-65b4-42ef10cd99d1"><h4><a class="anchor" href="#_4a62bbac-2ca6-3d61-65b4-42ef10cd99d1"></a><a class="header" href="#_4a62bbac-2ca6-3d61-65b4-42ef10cd99d1">8.1.3.3　6.1.3.3 第二阶段——快速模式</a></h4>
+<div id="_5a7f10e8-05df-a74b-72a3-5c6e06d4be71"><h4><a class="anchor" href="#_5a7f10e8-05df-a74b-72a3-5c6e06d4be71"></a><a class="header" href="#_5a7f10e8-05df-a74b-72a3-5c6e06d4be71">8.1.3.3　6.1.3.3 第二阶段——快速模式</a></h4>
 
 <p id="_827495d0-eca1-c07d-a758-6b4350aad6a7">快速模式交换依赖于第一阶段主模式交换，作为 IPSec SA 协商过程的一部分协商 IPSec SA 的安全策略并衍生会话密钥。快速模式交换的信息由 ISAKMP SA 来保护，即除了 ISAKMP 头外，所有的载荷都要加密。在快速模式中，一个 HASH 载荷应紧跟在 ISAKMP 头之后，这个 HASH 用于消息的完整性校验以及数据源身份验证。</p>
 
@@ -2028,21 +2656,215 @@ pre.sourcecode .gr {
 
 <p id="_e7dccc90-929f-9283-02cb-8f6e0459df9f">杂凑载荷中消息摘要的计算方法如下：</p>
 
-<p id="_0f9bb433-fcd3-a26e-0118-e87bb7373574">HASH_1 = PRF(SKEYID_a, MsgID | Ni_b | SA | [ IDi | IDr ])</p>
+<p id="_9d56b193-a652-15e8-53b7-ed43de04f30b"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+  <mi>A</mi>
+  <mi>S</mi>
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>a</mi>
+    </msub>
+    <mo>,</mo>
+    <mi>M</mi>
+    <mi>s</mi>
+    <mi>g</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>A</mi>
+    <mo>|</mo>
+    <mrow>
+      <mo>[</mo>
+      <mi>I</mi>
+      <mi>D</mi>
+      <mi>i</mi>
+      <mo>|</mo>
+      <mi>I</mi>
+      <mi>D</mi>
+      <mi>r</mi>
+      <mo>]</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_21423b6c-8d50-fa51-21ef-3f14768c6894">消息 2：响应方向发起方发送一个杂凑载荷、一个 SA 载荷、一个 nonce 载荷和标识载荷。</p>
 
 <p id="_11ef80d8-49da-65b2-592a-f3929437c4a9">杂凑载荷中消息摘要的计算方法如下：</p>
 
-<p id="_b6b176b2-d2fe-48e0-d0ec-fba0185a7ce6">HASH_2 = PRF(SKEYID_a, MsgID | Ni_b | SA | Nr_b [ IDi | IDr ])</p>
+<p id="_7a2c6361-2579-93b5-7607-398686926268"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+  <mi>A</mi>
+  <mi>S</mi>
+  <msub>
+    <mi>H</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>a</mi>
+    </msub>
+    <mo>,</mo>
+    <mi>M</mi>
+    <mi>s</mi>
+    <mi>g</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>A</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mrow>
+      <mo>[</mo>
+      <mi>I</mi>
+      <mi>D</mi>
+      <mi>i</mi>
+      <mo>|</mo>
+      <mi>I</mi>
+      <mi>D</mi>
+      <mi>r</mi>
+      <mo>]</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_835746bf-40e5-3b92-7718-3ab220e823d2">消息 3：发起方向响应方发送一个杂凑载荷，用于对前面的交换进行鉴别。</p>
 
 <p id="_7026c6c3-5c34-3858-16fc-363f5d71f884">杂凑载荷中消息摘要的计算方法如下：</p>
 
-<p id="_5a49ec8e-b9dd-bd90-a057-bfa01586b87d">HASH_3 = PRF(SKEYID_a, 0 | MsgID | Ni_b | Nr_b)</p>
+<p id="_ab2aa3c1-8203-942e-2481-3c4a99995bef"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+  <mi>A</mi>
+  <mi>S</mi>
+  <msub>
+    <mi>H</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>a</mi>
+    </msub>
+    <mo>,</mo>
+    <mn>0</mn>
+    <mo>|</mo>
+    <mi>M</mi>
+    <mi>s</mi>
+    <mi>g</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_8ce4e468-0bf4-12bb-2579-e4570428906a">最后，会话密钥素材定义为 KEYMAT = PRF(SKEYID_d, protocol | SPI | Ni_b | Nr_b)</p>
+<p id="_77394e2c-c888-41cd-55a4-63fda65b93db">最后，会话密钥素材定义为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>E</mi>
+  <mi>Y</mi>
+  <mi>M</mi>
+  <mi>A</mi>
+  <mi>T</mi>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>d</mi>
+    </msub>
+    <mo>,</mo>
+    <mi>p</mi>
+    <mi>r</mi>
+    <mi>o</mi>
+    <mo>→</mo>
+    <mi>c</mi>
+    <mi>o</mi>
+    <mi>l</mi>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>P</mi>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_2c592135-49c4-96c4-ef09-62364afc5b67">其中，protocol 和 SPI 是从协商得到的 ISAKMP 建议载荷中选取。</p>
 
@@ -2050,20 +2872,186 @@ pre.sourcecode .gr {
 
 <p id="_7e52dd6d-7b5b-0229-fa57-319b16ea827c">如果 IPSec SA 协商过程中选择的是 GCM 模式的可鉴别的加密机制，则加密算法所要求的加密密钥和 Salt 值都按照各自长度要求从 KEYMAT 中依次选取。本文件规定，在为 ESP 协议协商 IPSec SA 时，如果双方协商使用 GCM 模式的 SM4 加密算法（简称 SM4_GCM），此时则先选取 16 字节长度的 SM4 加密密钥，然后再选取 4 字节长度的 Salt 值，该 Salt 值用于构建 SM4_GCM 加密算法所要求的启动变量 S。GCM 模式的可鉴别的加密机制应遵守 GB/T 36624—2018 的规定。</p>
 
-<p id="_e078fb3d-62ef-7e1d-93b3-79ec2ae2f8c9">当 PRF 函数的输出长度小于 KEYMAT 要求的密钥素材长度时，应利用反馈及连接方法加以扩展，直到满足对密钥长度的要求为止。即：KEYMAT = K1 | K2 | K3 | …，其中：</p>
+<p id="_0b0f9123-a0c8-e607-67c8-3cc08751bb2c">当 PRF 函数的输出长度小于 KEYMAT 要求的密钥素材长度时，应利用反馈及连接方法加以扩展，直到满足对密钥长度的要求为止。即：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>E</mi>
+  <mi>Y</mi>
+  <mi>M</mi>
+  <mi>A</mi>
+  <mi>T</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>|</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>|</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>…</mo>
+</math></span>，其中：</p>
 
-<p id="_a4611137-34ea-23b5-d6cd-f0e98369af79">K1 = PRF(SKEYID_d, protocol | SPI | Ni_b | Nr_b)</p>
+<p id="_e2ad87fb-7a60-eb05-0e58-e3593d1b11f0"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>d</mi>
+    </msub>
+    <mo>,</mo>
+    <mi>p</mi>
+    <mi>r</mi>
+    <mi>o</mi>
+    <mo>→</mo>
+    <mi>c</mi>
+    <mi>o</mi>
+    <mi>l</mi>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>P</mi>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_aa7d8865-e149-7fdf-c1cc-e52d7f95abc7">K2 = PRF(SKEYID_d, K1 | protocol | SPI | Ni_b | Nr_b)</p>
+<p id="_efdbc08e-84f6-ac05-ab62-a09c56668993"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>d</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mi>p</mi>
+    <mi>r</mi>
+    <mi>o</mi>
+    <mo>→</mo>
+    <mi>c</mi>
+    <mi>o</mi>
+    <mi>l</mi>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>P</mi>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
-<p id="_20c0cc6f-be56-636a-a273-916f55e12850">K3 = PRF(SKEYID_d, K2 | protocol | SPI | Ni_b | Nr_b)</p>
+<p id="_804bc53c-fa7d-64f3-e87c-d9cf081fb5c1"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>d</mi>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>|</mo>
+    <mi>p</mi>
+    <mi>r</mi>
+    <mi>o</mi>
+    <mo>→</mo>
+    <mi>c</mi>
+    <mi>o</mi>
+    <mi>l</mi>
+    <mo>|</mo>
+    <mi>S</mi>
+    <mi>P</mi>
+    <mi>I</mi>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>i</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>|</mo>
+    <mi>N</mi>
+    <msub>
+      <mi>r</mi>
+      <mi>b</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_85ab2c60-9f46-a5f4-259b-beb826ccfc98">…</p>
 
 <p id="_45be1e46-62be-6a52-41cb-273a9192ef20">单个 SA 协商产生两个安全联盟——一个入，一个出。每个 SA（一个由发起方选择，另一个由响应方选择）的不同的 SPI 保证了每个方向都有一个不同的 KEYMAT。由 SA 的目的地选择的 SPI，被用于衍生该 SA 的 KEYMAT。</p>
 </div>
 
-<div id="_059e877d-dc58-3e9f-c4ec-f97325a597f7"><h4><a class="anchor" href="#_059e877d-dc58-3e9f-c4ec-f97325a597f7"></a><a class="header" href="#_059e877d-dc58-3e9f-c4ec-f97325a597f7">8.1.3.4　6.1.3.4 ISAKMP 信息交换</a></h4>
+<div id="_8f06bc18-fe0e-ae52-d4f6-064ae3e9c8a0"><h4><a class="anchor" href="#_8f06bc18-fe0e-ae52-d4f6-064ae3e9c8a0"></a><a class="header" href="#_8f06bc18-fe0e-ae52-d4f6-064ae3e9c8a0">8.1.3.4　6.1.3.4 ISAKMP 信息交换</a></h4>
 
 <p id="_9c5ec235-7a4e-7b1e-0e94-b8b2c57f4a38">在第二阶段密钥交换过程中，安全联盟已经建立，则 ISAKMP 信息交换过程见图 3。</p>
 
@@ -2071,7 +3059,41 @@ pre.sourcecode .gr {
 
 <p id="_4c78800c-bf4b-4d77-a83c-c318b4460bfc">其中 N/D 是一个 ISAKMP 通知载荷，或是一个 ISAKMP 删除载荷。HASH_1 的计算方法：</p>
 
-<p id="_18e76134-33df-fd28-129e-559720205365">HASH_1 = PRF(SKEYID_a, MsgID | N/D)</p>
+<p id="_1fcbae20-40ab-b892-b62d-09feb4299fdd"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>H</mi>
+  <mi>A</mi>
+  <mi>S</mi>
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>PRF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>S</mi>
+    <mi>K</mi>
+    <mi>E</mi>
+    <mi>Y</mi>
+    <mi>I</mi>
+    <msub>
+      <mi>D</mi>
+      <mi>a</mi>
+    </msub>
+    <mo>,</mo>
+    <mi>M</mi>
+    <mi>s</mi>
+    <mi>g</mi>
+    <mi>I</mi>
+    <mi>D</mi>
+    <mo>|</mo>
+    <mfrac>
+      <mi>N</mi>
+      <mi>D</mi>
+    </mfrac>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_48dc0556-625a-c045-8101-1491e26e84ba">其中，MsgID 不能与同一个 ISAKMP SA 保护的其他第二阶段交换的 MsgID 相同。</p>
 
@@ -3229,116 +4251,116 @@ pre.sourcecode .gr {
 <p id="_af2fb994-80ce-adb3-35e8-0cd2e927daba">对设备进行自检操作，结果应符合 7.3.4.5 的要求。</p>
 </div>
 </div>
-</div></div><div id="_4f9adce2-482e-27b7-392d-93b9ec3f7cc8"><h1 id="_f390132e-2dad-e697-2d0e-b1eb72a1ab4d"><a class="anchor" href="#_4f9adce2-482e-27b7-392d-93b9ec3f7cc8"></a><a class="header" href="#_4f9adce2-482e-27b7-392d-93b9ec3f7cc8">11　判定规则</a></h1><p id="_82604c4d-0040-eb9c-b67e-c12324318faf">8.1 以及 8.3 中除 8.3.2.1 和 8.3.4.4 以外的各项要求中，其任意一项要求不合格，判定为产品不合格。</p></div><div id="_94009508-33bc-9b97-6d9d-6fb84d1d113d"><h1 id="_a315a9b8-ab75-6df2-28f5-0b46e10aa08a"><a class="anchor" href="#_94009508-33bc-9b97-6d9d-6fb84d1d113d"></a><a class="header" href="#_94009508-33bc-9b97-6d9d-6fb84d1d113d">12　附录 A（资料性）IPSec VPN 简要介绍</a></h1><div id="_1f44e3a2-0f71-0ca6-dd0b-29cb39794715"><h2 id="_cd68d981-8833-cbe1-d7a9-71b2136af8b4"><a class="anchor" href="#_1f44e3a2-0f71-0ca6-dd0b-29cb39794715"></a><a class="header" href="#_1f44e3a2-0f71-0ca6-dd0b-29cb39794715">12.1　A.1 综述</a></h2>
+</div></div><div id="_4f9adce2-482e-27b7-392d-93b9ec3f7cc8"><h1 id="_f390132e-2dad-e697-2d0e-b1eb72a1ab4d"><a class="anchor" href="#_4f9adce2-482e-27b7-392d-93b9ec3f7cc8"></a><a class="header" href="#_4f9adce2-482e-27b7-392d-93b9ec3f7cc8">11　判定规则</a></h1><p id="_82604c4d-0040-eb9c-b67e-c12324318faf">8.1 以及 8.3 中除 8.3.2.1 和 8.3.4.4 以外的各项要求中，其任意一项要求不合格，判定为产品不合格。</p></div><br /><div id="_6cedaf5f-a69f-85e0-5c19-0e9958141302" class="Section3"><h1 class="Annex" id="_356846ee-cd0b-0d09-2fd3-003a40f19901"><a class="anchor" href="#_6cedaf5f-a69f-85e0-5c19-0e9958141302"></a><a class="header" href="#_6cedaf5f-a69f-85e0-5c19-0e9958141302"><b>附  录  A</b><br />（资料性）<br /><br /><b>IPSec VPN 简要介绍</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　IPSec VPN 简要介绍</p><div id="_741647be-f94b-7562-58a2-93914f91519e"><h2 id="_52528b0b-d93e-3a05-88c5-954df8afcd2b"><a class="anchor" href="#_741647be-f94b-7562-58a2-93914f91519e"></a><a class="header" href="#_741647be-f94b-7562-58a2-93914f91519e">A.1　综述</a></h2>
 
-<p id="_fe2c9a57-1916-9bc0-b7af-56a09f6915fa">本附录概要介绍了 IPSec 基础构架，基本概念和基本内容，详细内容参见 RFC 4301。</p>
+<p id="_8414b244-1587-b0e6-8e27-3dfdc523b180">本附录概要介绍了 IPSec 基础构架，基本概念和基本内容，详细内容参见 RFC 4301。</p>
 
-<p id="_69ce13ee-0203-aed2-dc97-9fe4e1c05eaf">IPSec 是为 IPv4 和 IPv6 数据报文提供高质量的、可互操作的、基于密码学安全性的协议。IPSec 通过使用鉴别头(AH)和封装安全载荷(ESP)两种安全协议，以及密钥交换协议来实现这些目标。AH 协议提供数据源鉴别、数据完整性以及抗重放服务。ESP 协议提供数据机密性、数据源鉴别、数据完整性以及抗重放服务。AH 和 ESP 都有传输和隧道两种封装模式。密钥交换协议用于协商 AH 和 ESP 协议所使用的密码算法和密钥。</p>
+<p id="_2d0578b8-473e-0c2e-5d92-441717f9c0f0">IPSec 是为 IPv4 和 IPv6 数据报文提供高质量的、可互操作的、基于密码学安全性的协议。IPSec 通过使用鉴别头(AH)和封装安全载荷(ESP)两种安全协议，以及密钥交换协议来实现这些目标。AH 协议提供数据源鉴别、数据完整性以及抗重放服务。ESP 协议提供数据机密性、数据源鉴别、数据完整性以及抗重放服务。AH 和 ESP 都有传输和隧道两种封装模式。密钥交换协议用于协商 AH 和 ESP 协议所使用的密码算法和密钥。</p>
 
-<p id="_97306add-8663-3645-69c1-1fca4c9f5f50">IPSec 允许系统或网络的用户和管理员控制安全服务提供的服务范围。例如，一个组织的安全策略可能规定来自特定网的数据流使用 AH 和 ESP 保护，并使用 SM4 分组密码算法加密。另一方面，策略可能规定来自另一个站点的数据流只用 ESP 保护，并使用 SM4 分组密码算法加密。通过使用安全联盟(SA)，IPSec 能够区分不同的数据流，并提供相应的安全服务。</p>
-</div><div id="_f1be7a63-458c-a7d5-cf28-5c35cb87f63d"><h2 id="_dcfbad31-fd36-7b9c-d819-44646e731b5d"><a class="anchor" href="#_f1be7a63-458c-a7d5-cf28-5c35cb87f63d"></a><a class="header" href="#_f1be7a63-458c-a7d5-cf28-5c35cb87f63d">12.2　A.2 安全联盟及安全联盟数据库</a></h2>
+<p id="_eaa4ea21-00cf-354b-da8f-7e9cd85cbe42">IPSec 允许系统或网络的用户和管理员控制安全服务提供的服务范围。例如，一个组织的安全策略可能规定来自特定网的数据流使用 AH 和 ESP 保护，并使用 SM4 分组密码算法加密。另一方面，策略可能规定来自另一个站点的数据流只用 ESP 保护，并使用 SM4 分组密码算法加密。通过使用安全联盟(SA)，IPSec 能够区分不同的数据流，并提供相应的安全服务。</p>
+</div><div id="_762f6404-d11a-9fc6-d158-fa9a8eb54012"><h2 id="_8b492dd0-5498-4978-290a-74743273bd07"><a class="anchor" href="#_762f6404-d11a-9fc6-d158-fa9a8eb54012"></a><a class="header" href="#_762f6404-d11a-9fc6-d158-fa9a8eb54012">A.2　安全联盟及安全联盟数据库</a></h2>
 
-<div id="_688555a4-9406-99fa-bfef-c8d747397b47"><h3><a class="anchor" href="#_688555a4-9406-99fa-bfef-c8d747397b47"></a><a class="header" href="#_688555a4-9406-99fa-bfef-c8d747397b47">12.2.1　A.2.1 安全联盟概述</a></h3>
+<div id="_665c91b2-0f50-a13a-595d-6abe651d4b12"><h3><a class="anchor" href="#_665c91b2-0f50-a13a-595d-6abe651d4b12"></a><a class="header" href="#_665c91b2-0f50-a13a-595d-6abe651d4b12">A.2.1　安全联盟概述</a></h3>
 
-<p id="_ed322a56-3ad6-ac89-87d8-354f67cda549">安全联盟(SA)是 IPSec VPN 的基础。AH 和 ESP 都使用了安全联盟，而且密钥交换协议的一个主要功能就是建立和维护安全联盟。所有 AH 和 ESP 的实现都支持安全联盟。下面分别描述了安全联盟管理的各个方面，定义了安全联盟策略管理、通信处理、安全联盟管理技术所需的特性。</p>
+<p id="_21da3fd1-388c-9809-2199-481ed326e99f">安全联盟(SA)是 IPSec VPN 的基础。AH 和 ESP 都使用了安全联盟，而且密钥交换协议的一个主要功能就是建立和维护安全联盟。所有 AH 和 ESP 的实现都支持安全联盟。下面分别描述了安全联盟管理的各个方面，定义了安全联盟策略管理、通信处理、安全联盟管理技术所需的特性。</p>
 </div>
 
-<div id="_f0ee47a0-a5ef-c660-0f68-0aad72be2763"><h3><a class="anchor" href="#_f0ee47a0-a5ef-c660-0f68-0aad72be2763"></a><a class="header" href="#_f0ee47a0-a5ef-c660-0f68-0aad72be2763">12.2.2　A.2.2 定义和范围</a></h3>
+<div id="_cbd1b2a3-b56b-99ed-0f91-c9bd3dcd98be"><h3><a class="anchor" href="#_cbd1b2a3-b56b-99ed-0f91-c9bd3dcd98be"></a><a class="header" href="#_cbd1b2a3-b56b-99ed-0f91-c9bd3dcd98be">A.2.2　定义和范围</a></h3>
 
-<p id="_eea19d7e-b544-3cff-898a-9be856dfadb2">一个安全联盟为一个方向上传输的数据流提供 AH 或 ESP 协议的一种安全服务。如果 AH 和 ESP 同时被用于保护一个数据流，那么创建多个 SA 来提供对数据流的保护。为了保护两台主机之间或两个安全网关之间的双向通信，创建两个安全联盟，每个方向一个，安全联盟由三元组唯一标识，该三元组包括安全参数索引(SPI)、目的 IP 地址(单播地址)和安全协议(AH 或 ESP)标识符。SA 有传输和隧道两种模式。传输模式 SA 是两台主机间的一个安全联盟。在 IPv4 环境中，一个传输模式安全协议头紧接在 IP 头和任意选项之后，且在任意更高层协议之前(例如 TCP 或 UDP)。在 IPv6 环境中，安全协议头出现在基本 IP 头和扩展之后，但可能出现在目的地选项之前或之后，并在更高层协议之前。在 ESP 的情况下，一个传输模式 SA 仅为那些更高层协议提供安全服务，而并不为 ESP 头之前的 IP 头或任意扩展头提供服务。在 AH 的情况下，这种保护也被扩展到 IP 头的可选部分、扩展头的可选部分和可选项(包含在 IPv4 头、IPv6 逐跳扩展头，或 IPv6 目的扩展头中)。</p>
+<p id="_d6910d86-e330-9202-0c83-a2eebad1063a">一个安全联盟为一个方向上传输的数据流提供 AH 或 ESP 协议的一种安全服务。如果 AH 和 ESP 同时被用于保护一个数据流，那么创建多个 SA 来提供对数据流的保护。为了保护两台主机之间或两个安全网关之间的双向通信，创建两个安全联盟，每个方向一个，安全联盟由三元组唯一标识，该三元组包括安全参数索引(SPI)、目的 IP 地址(单播地址)和安全协议(AH 或 ESP)标识符。SA 有传输和隧道两种模式。传输模式 SA 是两台主机间的一个安全联盟。在 IPv4 环境中，一个传输模式安全协议头紧接在 IP 头和任意选项之后，且在任意更高层协议之前(例如 TCP 或 UDP)。在 IPv6 环境中，安全协议头出现在基本 IP 头和扩展之后，但可能出现在目的地选项之前或之后，并在更高层协议之前。在 ESP 的情况下，一个传输模式 SA 仅为那些更高层协议提供安全服务，而并不为 ESP 头之前的 IP 头或任意扩展头提供服务。在 AH 的情况下，这种保护也被扩展到 IP 头的可选部分、扩展头的可选部分和可选项(包含在 IPv4 头、IPv6 逐跳扩展头，或 IPv6 目的扩展头中)。</p>
 
-<p id="_ce30bd55-4568-8a5e-4a02-5c5b64630439">隧道模式 SA 是运用于一个 IP 隧道的 SA，只要一个安全联盟的任意一端是一个安全网关，则 SA 是隧道模式。这里有一个指定了 IPSec 处理目的地的“外部“IP 头，加上一个指定了报文最终目的地内 部 IP 头。安全协议头出现在外部 IP 头之后和内部 IP 头之前。如果在隧道模式中使用 AH，部分外部 IP 头将受到保护，同样所有隧道里的 IP 报文也受到保护。如果使用 ESP，则仅对隧道里的报文给予保护，而不保护外部 IP 头。</p>
+<p id="_199390d0-4b30-93fe-8bc6-a3777e6a5009">隧道模式 SA 是运用于一个 IP 隧道的 SA，只要一个安全联盟的任意一端是一个安全网关，则 SA 是隧道模式。这里有一个指定了 IPSec 处理目的地的“外部“IP 头，加上一个指定了报文最终目的地内 部 IP 头。安全协议头出现在外部 IP 头之后和内部 IP 头之前。如果在隧道模式中使用 AH，部分外部 IP 头将受到保护，同样所有隧道里的 IP 报文也受到保护。如果使用 ESP，则仅对隧道里的报文给予保护，而不保护外部 IP 头。</p>
 </div>
 
-<div id="_a1621686-98e9-f354-3f85-c7fd7f2b19c2"><h3><a class="anchor" href="#_a1621686-98e9-f354-3f85-c7fd7f2b19c2"></a><a class="header" href="#_a1621686-98e9-f354-3f85-c7fd7f2b19c2">12.2.3　A.2.3 安全联盟的功能</a></h3>
+<div id="_adae1e5d-0a4f-9b13-20ad-d53549e6d5ae"><h3><a class="anchor" href="#_adae1e5d-0a4f-9b13-20ad-d53549e6d5ae"></a><a class="header" href="#_adae1e5d-0a4f-9b13-20ad-d53549e6d5ae">A.2.3　安全联盟的功能</a></h3>
 
-<p id="_1f3e67e7-38f3-3a39-a365-d382d338eb30">一个 SA 所提供的安全服务集依赖于所选择的安全协议、SA 模式、SA 端点和对协议范围内可选服务的选择。</p>
+<p id="_b6e81f9c-65cc-3154-1dae-3b702531f367">一个 SA 所提供的安全服务集依赖于所选择的安全协议、SA 模式、SA 端点和对协议范围内可选服务的选择。</p>
 
-<p id="_04fbb2bf-a4f0-1115-f7f0-c499b8798bf9">ESP 为数据流提供加密服务，同时也提供鉴别服务。ESP 所提供的鉴别范围比 AH 所提供的要窄，即 ESP 头“外面“的 IP 头不受保护。</p>
+<p id="_e60a7d19-22c1-a17d-d6fb-6ef207cc5fff">ESP 为数据流提供加密服务，同时也提供鉴别服务。ESP 所提供的鉴别范围比 AH 所提供的要窄，即 ESP 头“外面“的 IP 头不受保护。</p>
 
-<p id="_2282a1ad-c91d-fb88-76e2-4f3e75f39b52">如果使用 ESP，则两个安全网关之间的 ESP(隧道模式)SA 能提供数据流保密。隧道模式的使用允许内部 IP 头被加密，也就隐藏了通信源和目的地的标识。而且，也可以使用 ESP 载荷填充来隐藏报文的大小，进一步隐藏通信的外部特性。保护范围较小的 SA 比保护范围更大的 SA 更容易受到流量分析攻击。</p>
+<p id="_7b64c34d-dac2-6a50-3515-3f2e3f242bc3">如果使用 ESP，则两个安全网关之间的 ESP(隧道模式)SA 能提供数据流保密。隧道模式的使用允许内部 IP 头被加密，也就隐藏了通信源和目的地的标识。而且，也可以使用 ESP 载荷填充来隐藏报文的大小，进一步隐藏通信的外部特性。保护范围较小的 SA 比保护范围更大的 SA 更容易受到流量分析攻击。</p>
 </div>
 
-<div id="_c95d85ef-5635-9aec-af2e-5e8d80c9b30a"><h3><a class="anchor" href="#_c95d85ef-5635-9aec-af2e-5e8d80c9b30a"></a><a class="header" href="#_c95d85ef-5635-9aec-af2e-5e8d80c9b30a">12.2.4　A.2.4 安全联盟的组合</a></h3>
+<div id="_af03d606-af1c-2e60-d4a9-801e39ad1027"><h3><a class="anchor" href="#_af03d606-af1c-2e60-d4a9-801e39ad1027"></a><a class="header" href="#_af03d606-af1c-2e60-d4a9-801e39ad1027">A.2.4　安全联盟的组合</a></h3>
 
-<p id="_c7853539-41ff-8848-3be0-9ae210a629db">当单一的 SA 不能满足有更高安全要求的数据流时，采用多个 SA 的组合来实现必要的安全策略，这个组合称为“安全联盟束“或“SA 束“。安全联盟可以通过两种方式组合成束：传输邻接和迭代隧道。传输邻接指的是对同一个 IP 数据包使用多于一个传输模式的安全协议。这种联合 AH 和 ESP 的方法只允许一级的联合，更多的嵌套并不能产生更多的好处；迭代隧道指的是通过 IP 隧道实现的安全协议的多层次应用。这种方法允许多重嵌套。</p>
+<p id="_9e01dd12-9530-3456-4b7b-44498c814178">当单一的 SA 不能满足有更高安全要求的数据流时，采用多个 SA 的组合来实现必要的安全策略，这个组合称为“安全联盟束“或“SA 束“。安全联盟可以通过两种方式组合成束：传输邻接和迭代隧道。传输邻接指的是对同一个 IP 数据包使用多于一个传输模式的安全协议。这种联合 AH 和 ESP 的方法只允许一级的联合，更多的嵌套并不能产生更多的好处；迭代隧道指的是通过 IP 隧道实现的安全协议的多层次应用。这种方法允许多重嵌套。</p>
 
-<p id="_63bbd081-fb52-9b36-1c0f-6c3962aea24b">这两种方式也可以再组合，例如，一个 SA 束可以由一个隧道模式 SA 和一个或两个传输模式 SAs 依次应用而构成。迭代隧道也能发生在任何隧道源或目的端点都不相同的地方。</p>
+<p id="_c65a6cc8-6e92-aa3f-33ba-68e18571bdf3">这两种方式也可以再组合，例如，一个 SA 束可以由一个隧道模式 SA 和一个或两个传输模式 SAs 依次应用而构成。迭代隧道也能发生在任何隧道源或目的端点都不相同的地方。</p>
 </div>
-</div><div id="_56a3dece-b9fa-197b-3489-6e50bb284333"><h2 id="_173b38af-3c31-ead6-b490-33894e69a44a"><a class="anchor" href="#_56a3dece-b9fa-197b-3489-6e50bb284333"></a><a class="header" href="#_56a3dece-b9fa-197b-3489-6e50bb284333">12.3　A.3 安全联盟数据库</a></h2>
+</div><div id="_97295128-6e8b-0225-d1d3-fd11e2c7a0ad"><h2 id="_3947c0ce-73ff-ada2-de74-b82adc8fc33f"><a class="anchor" href="#_97295128-6e8b-0225-d1d3-fd11e2c7a0ad"></a><a class="header" href="#_97295128-6e8b-0225-d1d3-fd11e2c7a0ad">A.3　安全联盟数据库</a></h2>
 
-<div id="_91859c51-b202-b366-b5ad-3aa7206d792b"><h3><a class="anchor" href="#_91859c51-b202-b366-b5ad-3aa7206d792b"></a><a class="header" href="#_91859c51-b202-b366-b5ad-3aa7206d792b">12.3.1　A.3.1 安全联盟数据库概述</a></h3>
+<div id="_c93fa3c1-5701-2d33-d0b6-6e11db6a3809"><h3><a class="anchor" href="#_c93fa3c1-5701-2d33-d0b6-6e11db6a3809"></a><a class="header" href="#_c93fa3c1-5701-2d33-d0b6-6e11db6a3809">A.3.1　安全联盟数据库概述</a></h3>
 
-<p id="_a9e9c062-586d-4eb6-000f-e375ab0804d8">在 IPSec VPN 实现中，处理 IP 通信的大量细节主要是一个本地事情，本文件并不做细节上的规定。但是本文件规定了一套安全策略数据库元素集标准，以保证实现的可操作性和最低限度的管理能力，确保使用本文件的 IPSec VPN 设备之间可以互通。下面描述了处理 IP 数据流的一个通用模式，该模式仅作参考，遵从本文件的 IPSec VPN 实现并不要求在细节上这个模式相一致，但是需实现该模式所描述的所有功能。</p>
+<p id="_2c9a23e7-ec75-8bef-cc6a-424cb5da4cb3">在 IPSec VPN 实现中，处理 IP 通信的大量细节主要是一个本地事情，本文件并不做细节上的规定。但是本文件规定了一套安全策略数据库元素集标准，以保证实现的可操作性和最低限度的管理能力，确保使用本文件的 IPSec VPN 设备之间可以互通。下面描述了处理 IP 数据流的一个通用模式，该模式仅作参考，遵从本文件的 IPSec VPN 实现并不要求在细节上这个模式相一致，但是需实现该模式所描述的所有功能。</p>
 
-<p id="_18cb857a-d769-208d-407f-b0e9fbc074c4">这一模型中有两个名义上的数据库：安全策略数据库和安全联盟数据库。前者定义策略，这些策略决定所有 IPSec 实现入站和出站的 IP 通信的处理，后者包括和每一个安全联盟有关的参数。A.3 定义了选择符、IP 集和高层协议域值的概念，策略数据库通过使用这些值来把通信映射到一个策略，也就是一个 SA 或 SA 束。因为用作选择符的许多字段具有方向性，所以每一个激活了 IPSec 的接口要求名义上分开入站和出站数据库。</p>
-</div>
-
-<div id="_3ca789ac-8870-04d7-35c6-ecc12c05e930"><h3><a class="anchor" href="#_3ca789ac-8870-04d7-35c6-ecc12c05e930"></a><a class="header" href="#_3ca789ac-8870-04d7-35c6-ecc12c05e930">12.3.2　A.3.2 安全策略数据库</a></h3>
-
-<p id="_cbb97ed8-7b95-598c-4508-fa5949b433ff">安全策略数据库(SPD)定义了哪些服务以何种方式提供给 IP 数据包。本文件不规定安全策略数据库以及其接口的实现方式。但是，任何服从本文件的实现需提供本条描述的最小管理功能，以保证系统管理员能正确配置 IPSec 策略。</p>
-
-<p id="_ece8cf08-f5f1-8b6f-463f-4e31c393986b">对于实现了 IPSec 的设备，其所有的数据包处理过程中都查询 SPD。因此，SPD 要求对于入站和出站数据包要有不同的入口。另外，对于每个激活了 IPSec 的接口，提供一个名义上独立的 SPD，它区分受 IPSec 保护的数据包和免能绕过 IPSec 的数据包。对于任何出站或入站的数据包，这里有三种可能的处理选择：丢弃、绕过 IPSec 或使用 IPSec 处理。第一种选择是指根本不能数据包离开主机、穿过 VPN 网关。第二种选择指的是允许数据包通过但不受 IPSec 保护。第三种选择指对数据包使用 IPSec 保护，在这种情况下，SPD 指出对数据流提供的安全服务、采用的协议、使用的算法。</p>
-
-<p id="_4a43e6b7-ca08-341c-cbac-b5be58134338">对于 IPSec 实现，需要有一个管理接口，该接口允许用户或系统管理员管理 SPD。管理接口允许用户定义进入或离开系统的数据流的处理方法。SPD 的管理接口应允许创建基于选择符(选择符定义见 A.3.3)的处理入口，并且支持这些入口的排序。</p>
-
-<p id="_4dc2719f-3bf9-eac1-9c3d-1007fb9ea342">SPD 包括一个有序的策略入口列表。策略入口由一个或多个选择符标识，这些选择符定义了哪些数据流应用该策略。每个入口包括一个标识，该标识指出匹配这一策略的通信是否允许绕过、丢弃、或进行 IPSec 处理。如果要进行 IPSec 处理，则入口包括一个 SA 或 SA 束的详细说明，其列举了 IPSec 的协议、模式和使用的算法，以及是否要嵌套使用 SA。策略入口还规定如何从 SPD 和报文中的值衍生得到一个新的安全联盟数据库入口值，可以有两种选择：</p>
-
-<p id="_ece5c85b-b7df-0c31-f7c6-1e900d2653cb">a) 使用报文自身拥有的值；</p>
-
-<p id="_640f6c5c-9a28-c5bf-fb05-f045bfe40e03">b) 使用和策略入口相关的值。</p>
-
-<p id="_9dae9571-89b3-94e6-5eda-29fa665f3d76">如果策略入口相关的值是个单值，则 a) 和 b) 没什么区别。但是，如果选择符的允许值是一个范围(对 IP 地址)或通配符时，那么在一个范围的情况下 b) 将激活对任何在该选择符范围值之内拥有一个选择符值的报文使用这个 SA，而不仅仅是带有触发创建 SA 的选择符值的报文。在通配符的情况下，b) 允许对有该选择符任何值的报文使用这个 SA。</p>
-
-<p id="_3b100915-a922-7430-fe1c-326f16dad52b">SPD 入口被排序，并且总以相同顺序进行搜索，因此第一个相匹配的人口始终都会被选择。当一个安全策略要求按照一定的顺序，对数据流序应用多个 SA 时，SPD 中的策略入口规定如何使用这些 SA 的顺序。</p>
+<p id="_7e84ab4a-a12f-58ca-b406-7496f23fd820">这一模型中有两个名义上的数据库：安全策略数据库和安全联盟数据库。前者定义策略，这些策略决定所有 IPSec 实现入站和出站的 IP 通信的处理，后者包括和每一个安全联盟有关的参数。A.3 定义了选择符、IP 集和高层协议域值的概念，策略数据库通过使用这些值来把通信映射到一个策略，也就是一个 SA 或 SA 束。因为用作选择符的许多字段具有方向性，所以每一个激活了 IPSec 的接口要求名义上分开入站和出站数据库。</p>
 </div>
 
-<div id="_beaa9135-38cc-5c51-e476-6d258f68c40c"><h3><a class="anchor" href="#_beaa9135-38cc-5c51-e476-6d258f68c40c"></a><a class="header" href="#_beaa9135-38cc-5c51-e476-6d258f68c40c">12.3.3　A.3.3 选择符</a></h3>
+<div id="_34510c3f-6ba5-a1b7-ba97-8a2c869a52e0"><h3><a class="anchor" href="#_34510c3f-6ba5-a1b7-ba97-8a2c869a52e0"></a><a class="header" href="#_34510c3f-6ba5-a1b7-ba97-8a2c869a52e0">A.3.2　安全策略数据库</a></h3>
 
-<p id="_ee4b8c32-3078-0ce1-9bc3-de56ed5d318f">SA 或 SA 束可以是细致的或者是粗略的。例如，一对 VPN 网关之间的所有数据流可以基于单个 SA 来传输，也可以为每一对通讯主机指派一个 SA，SA 管理支持下面的选择符参数。</p>
+<p id="_83921503-d467-9dd0-80c6-dfa52ef8c581">安全策略数据库(SPD)定义了哪些服务以何种方式提供给 IP 数据包。本文件不规定安全策略数据库以及其接口的实现方式。但是，任何服从本文件的实现需提供本条描述的最小管理功能，以保证系统管理员能正确配置 IPSec 策略。</p>
 
-<p id="_d2a3dfa0-e1ef-e2e0-1e6d-54568031eb51">a) 目的 IP 地址(IPv4 或 IPv6)，可以是单个 IP 地址(单播)、一个地址范围(包含高值和低值)、地址加掩码或一个通配符地址。注意这一选择符同 SA 的&#x3c;目的 IP 地址、IPSec 协议、SPI&#x3e;三元组中的“目的 IP 地址“字段有概念上的不同。当一个封装在隧道中的报文到达了隧道的终点时，它的 SPI/目的地址/协议被用来在 SAD 中寻找这个报文的 SA。这一目的地址来自于封装的外部 IP 头。</p>
+<p id="_0755bc8d-9560-5250-3bd8-6e2b7788f6a5">对于实现了 IPSec 的设备，其所有的数据包处理过程中都查询 SPD。因此，SPD 要求对于入站和出站数据包要有不同的入口。另外，对于每个激活了 IPSec 的接口，提供一个名义上独立的 SPD，它区分受 IPSec 保护的数据包和免能绕过 IPSec 的数据包。对于任何出站或入站的数据包，这里有三种可能的处理选择：丢弃、绕过 IPSec 或使用 IPSec 处理。第一种选择是指根本不能数据包离开主机、穿过 VPN 网关。第二种选择指的是允许数据包通过但不受 IPSec 保护。第三种选择指对数据包使用 IPSec 保护，在这种情况下，SPD 指出对数据流提供的安全服务、采用的协议、使用的算法。</p>
 
-<p id="_c4af7237-5919-4860-d9b3-95f67c99848b">b) 源 IP 地址(IPv4 或 IPv6)：可以是一个单一 IP 单播地址、一个地址范围(包含高值和低值)、地址加掩码，或一个通配符地址。</p>
+<p id="_2ee0325d-cf9d-7e35-65cb-aa150bfb5060">对于 IPSec 实现，需要有一个管理接口，该接口允许用户或系统管理员管理 SPD。管理接口允许用户定义进入或离开系统的数据流的处理方法。SPD 的管理接口应允许创建基于选择符(选择符定义见 A.3.3)的处理入口，并且支持这些入口的排序。</p>
 
-<p id="_68ce4826-1476-d209-0571-98430f9c40c6">c) 名字(Name)：域名字符串如：foo.bar.com，或者用户名字符串如：<a href="mailto:mozart@foo.bar.com">mozart@foo.bar.com</a>。</p>
+<p id="_fd7a7c9a-ccd7-6109-aa1e-755442643a1c">SPD 包括一个有序的策略入口列表。策略入口由一个或多个选择符标识，这些选择符定义了哪些数据流应用该策略。每个入口包括一个标识，该标识指出匹配这一策略的通信是否允许绕过、丢弃、或进行 IPSec 处理。如果要进行 IPSec 处理，则入口包括一个 SA 或 SA 束的详细说明，其列举了 IPSec 的协议、模式和使用的算法，以及是否要嵌套使用 SA。策略入口还规定如何从 SPD 和报文中的值衍生得到一个新的安全联盟数据库入口值，可以有两种选择：</p>
 
-<p id="_0866a238-c859-f130-3a30-5f19fe80bf84">d) 传输层协议：从 IPv4 的“协议“或者 IPv6 的“下一个头“字段得到的。其可以是一个单独的协议号。</p>
+<p id="_11ea087d-9377-bf27-8af4-62c37c3313a2">a) 使用报文自身拥有的值；</p>
 
-<p id="_d21f9919-2c96-76e1-2916-ddae6c0bb3e8">e) 源和目的(如 TCP/IP)端口：这些可能是特殊的 UDP/TCP 端口值或是一个通配的端口。注意，在收到一个具有 ESP 头的报文的情况下可能得不到源端口和目的端口，因此，支持一个“不透明的“的值。</p>
+<p id="_7aa04519-d9fc-b429-3725-527b36186ed9">b) 使用和策略入口相关的值。</p>
+
+<p id="_9ba669bb-dcbc-cad0-ed15-6f58c3366023">如果策略入口相关的值是个单值，则 a) 和 b) 没什么区别。但是，如果选择符的允许值是一个范围(对 IP 地址)或通配符时，那么在一个范围的情况下 b) 将激活对任何在该选择符范围值之内拥有一个选择符值的报文使用这个 SA，而不仅仅是带有触发创建 SA 的选择符值的报文。在通配符的情况下，b) 允许对有该选择符任何值的报文使用这个 SA。</p>
+
+<p id="_400a9b29-5039-5b88-869f-c4eace9a3d19">SPD 入口被排序，并且总以相同顺序进行搜索，因此第一个相匹配的人口始终都会被选择。当一个安全策略要求按照一定的顺序，对数据流序应用多个 SA 时，SPD 中的策略入口规定如何使用这些 SA 的顺序。</p>
 </div>
 
-<div id="_e13aca69-92c7-7130-b89c-93617c91a6cf"><h3><a class="anchor" href="#_e13aca69-92c7-7130-b89c-93617c91a6cf"></a><a class="header" href="#_e13aca69-92c7-7130-b89c-93617c91a6cf">12.3.4　A.3.4 安全联盟数据库</a></h3>
+<div id="_0456de50-40e7-c2da-0815-31d502c841d0"><h3><a class="anchor" href="#_0456de50-40e7-c2da-0815-31d502c841d0"></a><a class="header" href="#_0456de50-40e7-c2da-0815-31d502c841d0">A.3.3　选择符</a></h3>
 
-<p id="_79180ba5-c85b-62ee-f232-7206926c645c">每个 IPSec 实现都有一个名义上的安全联盟数据库(SAD)，它的每个入口都定义了与一个 SA 相关的参数。每个 SA 在 SAD 中都有一个入口，对于出站处理，SAD 入口可以从 SPD 的入口得到。如果一个 SPD 入口现在没有指向一个适合该报文的 SA，实现为该 SPD 入口创建一个适当的 SA 或 SA 束，并把 SPD 入口和该 SAD 入口关联到一起。对于入站处理，SAD 中的每个入口根据一个目的 IP 地址、IPSec 协议类型和 SPI 进行索引。</p>
+<p id="_7465a428-dbf4-cb4a-718e-dcdf2410cde3">SA 或 SA 束可以是细致的或者是粗略的。例如，一对 VPN 网关之间的所有数据流可以基于单个 SA 来传输，也可以为每一对通讯主机指派一个 SA，SA 管理支持下面的选择符参数。</p>
 
-<p id="_387e050c-f728-a594-fd1e-2f2e8e0e4975">对于入站处理，下面的报文字段用于在 SAD 查找 SA。</p>
+<p id="_e99decd9-5ec9-3e97-2ee7-cf458eacb38b">a) 目的 IP 地址(IPv4 或 IPv6)，可以是单个 IP 地址(单播)、一个地址范围(包含高值和低值)、地址加掩码或一个通配符地址。注意这一选择符同 SA 的&#x3c;目的 IP 地址、IPSec 协议、SPI&#x3e;三元组中的“目的 IP 地址“字段有概念上的不同。当一个封装在隧道中的报文到达了隧道的终点时，它的 SPI/目的地址/协议被用来在 SAD 中寻找这个报文的 SA。这一目的地址来自于封装的外部 IP 头。</p>
 
-<p id="_ae5a12f7-783e-93d4-40eb-1747bd684e24">a) 外部头中的目的 IP 地址：IPv4 或 IPv6 目的地址。</p>
+<p id="_980d003e-8241-433c-5836-e99652285ad2">b) 源 IP 地址(IPv4 或 IPv6)：可以是一个单一 IP 单播地址、一个地址范围(包含高值和低值)、地址加掩码，或一个通配符地址。</p>
 
-<p id="_f290ae31-1b25-997d-93f9-b2e37a883dc5">b) IPSec 协议：AH 或 ESP，用作一个在这个数据库中查找 SA 的索引。</p>
+<p id="_2b31f296-3e78-90e8-9683-f209f0d9042f">c) 名字(Name)：域名字符串如：foo.bar.com，或者用户名字符串如：<a href="mailto:mozart@foo.bar.com">mozart@foo.bar.com</a>。</p>
 
-<p id="_7239389c-52c8-28f9-efd8-7ccd4fd864f2">c) SPI：4 字节的值，用于区别有相同的目的地和相同的 IPSec 协议不同的 SA。</p>
+<p id="_6baca311-d416-07d4-1e85-665fc8dcafca">d) 传输层协议：从 IPv4 的“协议“或者 IPv6 的“下一个头“字段得到的。其可以是一个单独的协议号。</p>
 
-<p id="_c9947462-2576-5693-25d7-acb30a1a3dd1">对于每个选择符，SAD 中的 SA 入口包含一个或多个在创建 SA 时协商的值。对于发送者，这些值用于决定哪个 SA 被使用；对于响应方，这些值用于核对入站报文中的选择符值是否与 SA 的选择符值是否相匹配。</p>
+<p id="_b13cff49-5229-23a6-190f-315a267d5028">e) 源和目的(如 TCP/IP)端口：这些可能是特殊的 UDP/TCP 端口值或是一个通配的端口。注意，在收到一个具有 ESP 头的报文的情况下可能得不到源端口和目的端口，因此，支持一个“不透明的“的值。</p>
+</div>
 
-<p id="_f9be01e1-28af-cd7d-dd62-acddf62372de">下面的 SA 字段用于在进行 IPSec 的处理中。</p>
+<div id="_e3fe4e59-e339-7885-d7d0-2b2155b8af62"><h3><a class="anchor" href="#_e3fe4e59-e339-7885-d7d0-2b2155b8af62"></a><a class="header" href="#_e3fe4e59-e339-7885-d7d0-2b2155b8af62">A.3.4　安全联盟数据库</a></h3>
 
-<p id="_2612daee-f7bb-49e8-21ca-7fe0041767bf">a) 序列号计数器：长度为 4 字节(如果采用了扩展序列号机制，则为 8 字节无符号整数)，用于产生 AH 或 ESP 头中的序列号。</p>
+<p id="_c9a6c4ed-dffa-4de6-0622-7bbb26945b94">每个 IPSec 实现都有一个名义上的安全联盟数据库(SAD)，它的每个入口都定义了与一个 SA 相关的参数。每个 SA 在 SAD 中都有一个入口，对于出站处理，SAD 入口可以从 SPD 的入口得到。如果一个 SPD 入口现在没有指向一个适合该报文的 SA，实现为该 SPD 入口创建一个适当的 SA 或 SA 束，并把 SPD 入口和该 SAD 入口关联到一起。对于入站处理，SAD 中的每个入口根据一个目的 IP 地址、IPSec 协议类型和 SPI 进行索引。</p>
 
-<p id="_b28a324f-9084-634d-c54f-c5697536c7eb">b) 序列号计数器溢出标志：用于指示序列号计数器的溢出是否产生一个日志记录，并且阻止用该 SA 继续传输报文。</p>
+<p id="_0f78ce9f-4ce0-eadf-045d-7e6c0685aed1">对于入站处理，下面的报文字段用于在 SAD 查找 SA。</p>
 
-<p id="_0e8dc09f-fcfb-425b-5001-d2da538bb393">c) 抗重放窗口：包括一个计数器和一个检测窗口，用于判断一个入站 AH 或 ESP 报文是否是一个重放报文。</p>
+<p id="_e1b1a9d3-62ee-ea63-8711-dc054d27ef1e">a) 外部头中的目的 IP 地址：IPv4 或 IPv6 目的地址。</p>
 
-<p id="_ef0d65c0-8ee2-5470-7833-80e574d16237">d) AH 鉴别算法和密钥。</p>
+<p id="_3e5b1596-fa15-a718-4f9d-686b8ed17971">b) IPSec 协议：AH 或 ESP，用作一个在这个数据库中查找 SA 的索引。</p>
 
-<p id="_c4cc4892-520c-989c-59bd-3ca3712ca990">e) ESP 加密算法、密钥、IV 模式和 IV。</p>
+<p id="_1b135bad-ecd8-d1ca-ca89-1d0502c815b4">c) SPI：4 字节的值，用于区别有相同的目的地和相同的 IPSec 协议不同的 SA。</p>
 
-<p id="_544964a1-3aec-7a7b-4a4e-9b644ebbdbe0">f) ESP 鉴别算法和密钥：如果不选择鉴别服务，该字段为空。</p>
+<p id="_4528a2e7-5a7c-83de-1727-7632b2dd76eb">对于每个选择符，SAD 中的 SA 入口包含一个或多个在创建 SA 时协商的值。对于发送者，这些值用于决定哪个 SA 被使用；对于响应方，这些值用于核对入站报文中的选择符值是否与 SA 的选择符值是否相匹配。</p>
 
-<p id="_e6ed1742-ac2e-440c-3fe4-4fd0b1f81f15">g) 安全联盟生存期：可包括秒或千字节为单位。</p>
+<p id="_80d5d684-fc73-3109-dbd2-d0a37a60362a">下面的 SA 字段用于在进行 IPSec 的处理中。</p>
 
-<p id="_f6463703-30f4-a757-e37c-68a041da8b9e">h) IPSec 协议模式：隧道模式或者传输模式。</p>
+<p id="_6966810f-d00c-f414-7fcb-afc46a09e53c">a) 序列号计数器：长度为 4 字节(如果采用了扩展序列号机制，则为 8 字节无符号整数)，用于产生 AH 或 ESP 头中的序列号。</p>
+
+<p id="_44f796c7-d6c8-2b56-c9ec-52cb96599639">b) 序列号计数器溢出标志：用于指示序列号计数器的溢出是否产生一个日志记录，并且阻止用该 SA 继续传输报文。</p>
+
+<p id="_5992f191-0e79-ba9c-ba52-fd581ee5c7e2">c) 抗重放窗口：包括一个计数器和一个检测窗口，用于判断一个入站 AH 或 ESP 报文是否是一个重放报文。</p>
+
+<p id="_90df9d40-7ce3-fbb2-edc7-15ea3c426c80">d) AH 鉴别算法和密钥。</p>
+
+<p id="_253e6b4a-6f03-becb-7448-8b85960a44f0">e) ESP 加密算法、密钥、IV 模式和 IV。</p>
+
+<p id="_eb57bbe8-0c4b-e605-4bd9-f064367ccbae">f) ESP 鉴别算法和密钥：如果不选择鉴别服务，该字段为空。</p>
+
+<p id="_568f448c-69e3-bf39-0ea1-7192cb599179">g) 安全联盟生存期：可包括秒或千字节为单位。</p>
+
+<p id="_2f50777c-2df4-d1ed-1e5a-9a54102465fc">h) IPSec 协议模式：隧道模式或者传输模式。</p>
 </div>
 </div></div><br /><div><h1 class="Section3" id="_f1444b18-84a3-c46a-7cfe-29ca469310d2">参考文献</h1>
 

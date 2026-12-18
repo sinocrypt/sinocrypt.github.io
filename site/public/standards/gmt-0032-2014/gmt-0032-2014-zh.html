@@ -1648,15 +1648,15 @@ pre.sourcecode .gr {
   
   7.5　访问控制决策部件（ADF）
 </a></li>
-<li class="h1"><a href="#_b68637b4-ae0f-6654-7034-94efbd5f6083">      
+<li class="h1"><a href="#_9e2240a9-f4d5-93ce-3411-bf62963fada5">      
   
   8　访问控制策略描述语言
 </a></li>
-<li class="h2"><a href="#_aa3cda4a-4b9f-6734-5e25-6a10a5c73a2a">      
+<li class="h2"><a href="#_a527e9e0-58d0-c1b3-c9f5-22d1c5f86912">      
   
   8.1　模型
 </a></li>
-<li class="h2"><a href="#_7e7218ed-de05-fdb5-0d1c-65e072536fa7">      
+<li class="h2"><a href="#_4c79f191-9fba-87c6-ae07-b4fa9ff671bd">      
   
   8.2　语法
 </a></li>
@@ -1712,10 +1712,7 @@ pre.sourcecode .gr {
   
   11.5　身份鉴别
 </a></li>
-<li class="h1"><a href="#_eb662b8b-c34f-7a7f-3271-05fbb091d6fb">      
-  
-  12　附录A（规范性） 访问控制判定状态代码定义和说明
-</a></li>
+<li class="h1"><a href="#_b73e1a86-5037-811c-37f0-8a642dab30a9">      附录A　访问控制判定状态代码定义和说明</a></li>
 <li class="h1"><a href="#_f1444b18-84a3-c46a-7cfe-29ca469310d2">      参考文献</a></li></ul></div>
 
 </nav>
@@ -1887,7 +1884,7 @@ pre.sourcecode .gr {
 
 <p id="_aebdf9c3-5eec-fc39-2cc0-8d73fcfab140">资源的访问控制策略可使用策略证书承载，对于承载访问控制策略的机制应保证访问控制策略的真实性、完整性。</p>
 </div>
-</div></div><div id="_b68637b4-ae0f-6654-7034-94efbd5f6083"><h1 id="_c7392368-02e0-c91d-25fc-86e5e47e289f"><a class="anchor" href="#_b68637b4-ae0f-6654-7034-94efbd5f6083"></a><a class="header" href="#_b68637b4-ae0f-6654-7034-94efbd5f6083">8　访问控制策略描述语言</a></h1><div id="_aa3cda4a-4b9f-6734-5e25-6a10a5c73a2a"><h2 id="_fc9d686b-25b7-fc5e-2c15-56c7ba9f9e1d"><a class="anchor" href="#_aa3cda4a-4b9f-6734-5e25-6a10a5c73a2a"></a><a class="header" href="#_aa3cda4a-4b9f-6734-5e25-6a10a5c73a2a">8.1　模型</a></h2>
+</div></div><div id="_9e2240a9-f4d5-93ce-3411-bf62963fada5"><h1 id="_c7392368-02e0-c91d-25fc-86e5e47e289f"><a class="anchor" href="#_9e2240a9-f4d5-93ce-3411-bf62963fada5"></a><a class="header" href="#_9e2240a9-f4d5-93ce-3411-bf62963fada5">8　访问控制策略描述语言</a></h1><div id="_a527e9e0-58d0-c1b3-c9f5-22d1c5f86912"><h2 id="_fc9d686b-25b7-fc5e-2c15-56c7ba9f9e1d"><a class="anchor" href="#_a527e9e0-58d0-c1b3-c9f5-22d1c5f86912"></a><a class="header" href="#_a527e9e0-58d0-c1b3-c9f5-22d1c5f86912">8.1　模型</a></h2>
 
 <div id="_515e94ad-ce1e-91af-a6ee-8adcf2f07ced"><h3><a class="anchor" href="#_515e94ad-ce1e-91af-a6ee-8adcf2f07ced"></a><a class="header" href="#_515e94ad-ce1e-91af-a6ee-8adcf2f07ced">8.1.1　概述</a></h3>
 
@@ -1916,7 +1913,7 @@ pre.sourcecode .gr {
 <p id="_a3bb5134-4740-33dc-0306-9ea36754ac7a">对于有条件的规则，规则的评估结果依赖条件的评估结果。ADF 评估每一个条件，并将多个条件评估结果通过逻辑组合算法组合成逻辑表达式，最终形成全部条件的评估结果。</p>
 </div>
 
-<div id="_3b9a2825-5861-b2f8-9abb-14f007c29942"><h3><a class="anchor" href="#_3b9a2825-5861-b2f8-9abb-14f007c29942"></a><a class="header" href="#_3b9a2825-5861-b2f8-9abb-14f007c29942">8.1.3　条件</a></h3>
+<div id="_91a0c5a6-160b-fb91-273c-719d3f9a37ce"><h3><a class="anchor" href="#_91a0c5a6-160b-fb91-273c-719d3f9a37ce"></a><a class="header" href="#_91a0c5a6-160b-fb91-273c-719d3f9a37ce">8.1.3　条件</a></h3>
 
 <p id="_a87b8813-a509-0f9c-a346-e6c377133579">条件是在资源上执行指定操作时应满足的上下文限制（如操作的时间限制要求），其评估结果是 TRUE 或者 FALSE。</p>
 
@@ -1928,7 +1925,17 @@ pre.sourcecode .gr {
 
 <p id="_252719d7-dbbf-7357-2919-68ceb99242e0">在 XML 中一些字符具有特定含义，不应直接使用，应对其进行转义。</p>
 
-<table id="_065cd704-c8b2-9818-9788-479aecb9df8e" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 2　逻辑运算符及其含义</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">逻辑运算符</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">意义</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">运算规则</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">AND</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">逻辑与</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">对两个表达式进行逻辑与运算。当且仅当两个表达式均为 TRUE，则结果为 TRUE。如果任一表达式为 FALSE，则结果为 FALSE</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OR</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">逻辑或</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对两个表达式进行逻辑或运算。如果两个表达式中至少有一个为 TRUE，则结果为 TRUE</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">NOT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">逻辑非</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">对表达式执行逻辑非运算。逻辑运算非（NOT）的结果表示布尔值的相反状态：NOT TRUE= FALSE 且 NOT FALSE = TRUE</td></tr></tbody></table>
+<table id="_1592ca67-bddd-e87d-a502-747903a58226" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表2　表 2　逻辑运算符及其含义</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">逻辑运算符</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">意义</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">运算规则</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">AND</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">逻辑与</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">对两个表达式进行逻辑与运算。当且仅当两个表达式均为 TRUE，则结果为 TRUE。如果任一表达式为 FALSE，则结果为 FALSE</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">OR</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">逻辑或</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">对两个表达式进行逻辑或运算。如果两个表达式中至少有一个为 TRUE，则结果为 TRUE</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">NOT</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">逻辑非</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">对表达式执行逻辑非运算。逻辑运算非（NOT）的结果表示布尔值的相反状态：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>NOT</mtext>
+  <mtext>TRUE</mtext>
+  <mo>=</mo>
+  <mtext>FALSE</mtext>
+</math></span> 且 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>NOT</mtext>
+  <mtext>FALSE</mtext>
+  <mo>=</mo>
+  <mtext>TRUE</mtext>
+</math></span></td></tr></tbody></table>
 </div>
 
 <div id="_7521baea-bd14-7ab2-6c87-10fe8fbf0600"><h3><a class="anchor" href="#_7521baea-bd14-7ab2-6c87-10fe8fbf0600"></a><a class="header" href="#_7521baea-bd14-7ab2-6c87-10fe8fbf0600">8.1.4　合并方法</a></h3>
@@ -1943,7 +1950,7 @@ pre.sourcecode .gr {
 
 <p id="_c11b160a-77ac-b7d9-3827-6ae57cafeb37">本标准使用 DENY-OVERRIDE、PERMIT-OVERRIDE 和 FIRST-APPLICABLE 标识拒绝优先、允许优先、最先应用三种合并方法。</p>
 </div>
-</div><div id="_7e7218ed-de05-fdb5-0d1c-65e072536fa7"><h2 id="_92c8b7ae-5bfb-2170-e996-efbe77446d12"><a class="anchor" href="#_7e7218ed-de05-fdb5-0d1c-65e072536fa7"></a><a class="header" href="#_7e7218ed-de05-fdb5-0d1c-65e072536fa7">8.2　语法</a></h2>
+</div><div id="_4c79f191-9fba-87c6-ae07-b4fa9ff671bd"><h2 id="_92c8b7ae-5bfb-2170-e996-efbe77446d12"><a class="anchor" href="#_4c79f191-9fba-87c6-ae07-b4fa9ff671bd"></a><a class="header" href="#_4c79f191-9fba-87c6-ae07-b4fa9ff671bd">8.2　语法</a></h2>
 
 <div id="_542f107a-dd60-7fe6-e5cd-372f9b2d7c7e"><h3><a class="anchor" href="#_542f107a-dd60-7fe6-e5cd-372f9b2d7c7e"></a><a class="header" href="#_542f107a-dd60-7fe6-e5cd-372f9b2d7c7e">8.2.1　概述</a></h3>
 
@@ -2003,7 +2010,7 @@ pre.sourcecode .gr {
 <p id="_5485129f-387c-874b-7b73-9f82ac04e6fb">操作（Actions）是可在资源上执行的操作标识。本标准不定义操作标识的格式，其具体形式参见承载访问请求的协议。</p>
 </div>
 
-<div id="_6bff8a12-5ff7-9dc9-c119-7dd9a889a92a"><h3><a class="anchor" href="#_6bff8a12-5ff7-9dc9-c119-7dd9a889a92a"></a><a class="header" href="#_6bff8a12-5ff7-9dc9-c119-7dd9a889a92a">8.2.7　条件 Condition</a></h3>
+<div id="_d9ce907b-1742-be0c-0df7-bb4373e78740"><h3><a class="anchor" href="#_d9ce907b-1742-be0c-0df7-bb4373e78740"></a><a class="header" href="#_d9ce907b-1742-be0c-0df7-bb4373e78740">8.2.7　条件 Condition</a></h3>
 
 <figure id="_aa663cc0-dc04-9e32-dcbf-cfadd1b9ca77" class="sourcecode" spellcheck="false" translation="no"><pre>&#x3c;xs:element name = "Condition" type = "ConditionType"/&#x3e;<br />&#x3c;xs:complexType name = "ConditionType"&#x3e;<br />  &#x3c;xs:sequence&#x3e;<br />    &#x3c;xs:choice minOccurs = "0" maxOccurs = "unbounded"&#x3e;<br />      &#x3c;xs:element ref = "Condition" minOccurs = "0" maxOccurs = "2"/&#x3e;<br />    &#x3c;/xs:choice&#x3e;<br />  &#x3c;/xs:sequence&#x3e;<br />  &#x3c;xs:attribute name = "LogicCombiningAlgId" type = "xs:string" use = "optional"/&#x3e;<br />&#x3c;/xs:complexType&#x3e;</pre><figcaption class="SourceTitle">图11</figcaption></figure>
 
@@ -2021,7 +2028,23 @@ pre.sourcecode .gr {
 
 <p id="_cfc50137-8ead-1d89-45fa-7203a3b61ab2">根据上面条件形成的判定表达式为：</p>
 
-<p id="_947f6ca3-fcdd-8799-e79d-f690e4cef0ba">(E_TIME &#x3e; 20130910000000Z)AND(E_TIME &#x3c; 20130910120000Z)</p>
+<p id="_323c1aae-db3d-51da-3d6f-626c24625143"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>(</mo>
+    <mtext>E_TIME</mtext>
+    <mo>&#x3e;</mo>
+    <mtext>20130910000000Z</mtext>
+    <mo>)</mo>
+  </mrow>
+  <mtext>AND</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>E_TIME</mtext>
+    <mo>&#x3c;</mo>
+    <mtext>20130910120000Z</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 </div>
 </div></div><div id="_65b5edd6-0b7a-1b61-1d71-3227a9e87fc9"><h1 id="_0dcdcde9-109a-aec6-f212-cf82cf139b40"><a class="anchor" href="#_65b5edd6-0b7a-1b61-1d71-3227a9e87fc9"></a><a class="header" href="#_65b5edd6-0b7a-1b61-1d71-3227a9e87fc9">9　授权策略描述语言</a></h1><div id="_643d6e72-ef60-7294-0379-463529c19130"><h2 id="_60f5657b-86b8-eafb-e498-9ecf4b0fda5f"><a class="anchor" href="#_643d6e72-ef60-7294-0379-463529c19130"></a><a class="header" href="#_643d6e72-ef60-7294-0379-463529c19130">9.1　模型</a></h2>
 
@@ -2274,7 +2297,7 @@ pre.sourcecode .gr {
 </div><div id="_4f585185-713c-48f6-514d-6a4f75ea7674"><h2 id="_7bff9f58-c8e6-3f97-213a-717c7f3eafd5"><a class="anchor" href="#_4f585185-713c-48f6-514d-6a4f75ea7674"></a><a class="header" href="#_4f585185-713c-48f6-514d-6a4f75ea7674">11.5　身份鉴别</a></h2>
 
 <p id="_8552eaf6-f7a2-9eb0-e98e-a39177899d11">访问系统应在访问控制判定前完成身份鉴别，但本标准不对身份鉴别过程进行规范。</p>
-</div></div><div id="_eb662b8b-c34f-7a7f-3271-05fbb091d6fb"><h1 id="_ebc4c43d-ddd2-309d-0622-ae3f2f9a2bcd"><a class="anchor" href="#_eb662b8b-c34f-7a7f-3271-05fbb091d6fb"></a><a class="header" href="#_eb662b8b-c34f-7a7f-3271-05fbb091d6fb">12　附录A（规范性） 访问控制判定状态代码定义和说明</a></h1><p id="_85096eac-77d2-9984-a81f-6ff17708502d">表 A.1 访问控制判定状态代码定义和说明</p><table id="_a57faac1-ff59-03c3-3358-1a02fc4447fd" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">预定义值</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">0</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">成功</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71010001</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">访问控制判定请求消息解析异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71010002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">访问控制判定请求消息格式错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020001</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">服务发生未知异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未发现访问发起者授权信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020003</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取访问发起者授权信息异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020004</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">解析授权信息异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020005</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未发现访问控制策略</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020006</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取访问控制策略异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0×71020007</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">解析访问控制策略异常</td></tr></tbody></table></div><br /><div><h1 class="Section3" id="_f1444b18-84a3-c46a-7cfe-29ca469310d2">参考文献</h1>
+</div></div><br /><div id="_b73e1a86-5037-811c-37f0-8a642dab30a9" class="Section3"><h1 class="Annex" id="_8ee526bc-1977-388d-0013-41fc5e7c2ad2"><a class="anchor" href="#_b73e1a86-5037-811c-37f0-8a642dab30a9"></a><a class="header" href="#_b73e1a86-5037-811c-37f0-8a642dab30a9"><b>附  录  A</b><br />（规范性）<br /><br /><b>访问控制判定状态代码定义和说明</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　访问控制判定状态代码定义和说明</p><p id="_a3fe9de8-170b-1191-73b2-798cc9ab59ff">表 A.1 访问控制判定状态代码定义和说明</p><table id="_727bb664-2e60-9c7c-b425-77a0586fd2c0" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。1</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">预定义值</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">说明</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">0</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">成功</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71010001</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">访问控制判定请求消息解析异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71010002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">访问控制判定请求消息格式错误</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020001</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">服务发生未知异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020002</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未发现访问发起者授权信息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020003</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取访问发起者授权信息异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020004</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">解析授权信息异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020005</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">未发现访问控制策略</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">0×71020006</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">取访问控制策略异常</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">0×71020007</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">解析访问控制策略异常</td></tr></tbody></table></div><br /><div><h1 class="Section3" id="_f1444b18-84a3-c46a-7cfe-29ca469310d2">参考文献</h1>
 
 <p id="_2daa5dfc-58ab-0660-bc58-fd5a252a5bb5">[1] The Open Group. 2000. Authorization (AZN) API. Open Group Technical Standard C908.</p>
 

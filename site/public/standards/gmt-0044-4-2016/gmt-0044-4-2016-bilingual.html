@@ -1683,13 +1683,20 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <a class="anchor" href="#toc"></a><a class="header" href="#toc">目  　  次</a>
 </h1>
 <ul>
-<li class="h1"><a href="#_91eb8a1d-b97a-c95a-7225-086c1b6179f2">      
+<li class="h1"><a href="#_0603e88e-7a44-f06b-bfaf-819818fb2544">      
   
   前  　  言
 </a></li>
-<li class="h1"><a href="#_d81d50bd-3b41-f24f-126e-b04f5df2946c">      
+<li class="h1"><a href="#_7f23eee7-9d21-8ea9-e047-6448d63e5167">      
   
-  1　的生成元 P2；
+  1　的生成元 <span class="stem">
+  <math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mn>2</mn>
+  </msub>
+</math>
+</span>；
 </a></li>
 </ul>
 </div>
@@ -1716,9 +1723,9 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <button onclick="topFunction()" id="myBtn" title="Go to top" data-sc-lang="zh">Top</button><div class="authority" data-sc-lang="zh">
 
 </div>
-<br data-sc-lang="zh"><br data-sc-lang="zh"><div id="_91eb8a1d-b97a-c95a-7225-086c1b6179f2" data-sc-lang="zh">
+<br data-sc-lang="zh"><br data-sc-lang="zh"><div id="_0603e88e-7a44-f06b-bfaf-819818fb2544" data-sc-lang="zh">
 <h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626">
-<a class="anchor" href="#_91eb8a1d-b97a-c95a-7225-086c1b6179f2"></a><a class="header" href="#_91eb8a1d-b97a-c95a-7225-086c1b6179f2">前  　  言</a>
+<a class="anchor" href="#_0603e88e-7a44-f06b-bfaf-819818fb2544"></a><a class="header" href="#_0603e88e-7a44-f06b-bfaf-819818fb2544">前  　  言</a>
 </h1>
 <table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr>
 <td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td>
@@ -1727,13 +1734,2692 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 </td>
 </tr></table>
 <p id="_76c6251a-f5ea-d06b-a33d-1537cf19f26a">SM9 标识密码算法第 4 部分：密钥封装机制和公钥加密算法</p>
-<p id="_b8488a9a-fa2c-3fb8-1e11-8ace41dcdcd4">SM9 标识密码算法第 4 部分：密钥封装机制和公钥加密算法本部分规定了用椭圆曲线对实现的基于标识的密钥封装机制和公钥加密与解密算法，并提供相应的流程。利用密钥封装机制可以封装密钥给特定的实体。公钥加密与解密算法即基于标识的非对称密码算法，该算法使消息发送者可以利用接收者的标识对消息进行加密，唯有接收者可以用相应的私钥对该密文进行解密，从而获取消息。术语 1.1秘密密钥 secret key在密码体制中收发双方共同拥有的、而第三方不知道的一种密钥。 1.2消息 message任意有限长度的比特串。 1.3明文 plaintext未加密的信息。 1.4密文 ciphertext经过变换、信息内容被隐藏起来的数据。 1.5加密 encipherment为了产生密文，即隐藏数据的信息内容，由密码算法对数据进行(可逆)变换。 1.6解密 decipherment加密对应的逆过程。 1.7密钥派生函数 key derivation function通过作用于共享秘密和双方都知道的其它参数，产生一个或多个共享秘密密钥的函数。 1.8消息认证码 message authentication code；MAC一种认证算法作用于特定的密钥和消息比特串所得出的一段码字，可用来鉴别数据的来源和检验数据的完整性。用于求取消息认证码的函数称作消息认证码函数。 1.9加密主密钥 encryption master key处于标识密码密钥分层结构最顶层的密钥，包括加密主私钥和加密主公钥，其中加密主公钥公开，加密主私钥由 KGC 秘密保存。KGC 用加密主私钥和用户的标识生成用户的加密私钥。在标识密码中，加密主私钥一般由 KGC 通过随机数发生器产生，加密主公钥由加密主私钥结合系统参数产生。 1.10标识 identity可唯一确定一个实体身份的信息。标识应由实体无法否认的信息组成，如实体的可识别名称、电子邮箱、身份证号、电话号码、街道地址等。 1.11密钥生成中心 key generation center；KGC在本部分中，负责选择系统参数、生成加密主密钥并产生用户加密私钥的可信机构。符号下列符号适用于本部分。 A, B ：使用公钥密码系统的两个用户。 cf ：椭圆曲线阶相对于 N 的余因子。 cid ：用一个字节表示的曲线的识别符，其中 0×10 表示 Fp(素数 p&gt;2191) 上常曲线(即非超奇异曲线)， 0×11 表示 Fp 上超奇异曲线，0×12 表示 Fp 上常曲线及其扭曲线。 Dec( ) ：分组解密算法。 deB ：用户B的私钥。 Enc( ) ：分组加密算法。 e：从 1 2 到 T 的双线性对。 eid ：用一个字节表示的双线性对 e 的识别符，其中 0x01 表示 Tate 对，0x02 表示 Weil 对，0x03 表示 Ate 对，0x04 表示 R-ate 对。 T ：阶为素数N的乘法循环群。 1 ：阶为素数N的加法循环群。 2 ：阶为素数N的加法循环群。 gu ：乘法群 T 中元素 g 的 u 次幂，即 g u  g  g  …​  g ，u 是正整数。  u个 Hv( ) ：密码杂凑函数。 H1( ) ：由密码杂凑函数派生的密码函数。 hid ：在本部分中，用一个字节表示的私钥生成函数识别符，由 KGC 选择并公开。 IDB ：用户B的标识，可以唯一确定用户B的公钥。 KDF( ) ：密钥派生函数。 M ：待加密的消息。 M’：解密得到的消息。 MAC( ) ：消息认证码函数。 N ：循环群 1、 2和 T的阶，为大于2191的素数。 Ppub-e ：加密主公钥。 P1 ：群 1 的生成元。 P2 ：群 2 的生成元。 ke ：加密主私钥。 &lt;P&gt; ：由元素 P 生成的循环群。 [u]P ：加法群 1、 2 中元素 P 的 u 倍。 x||y ：x 与 y 的拼接，x 和 y 是比特串或字节串。 [x, y] ：不小于 x 且不大于 y 的整数的集合。 ⊕：长度相等的两个比特串按比特的模2加运算。 ：扭曲线参数。 3.1 算法参数与辅助函数总则在现代密码系统中，密钥是控制密码变换的重要参数，而且密码的安全性极大地依赖于对密钥的安全保护。密钥封装机制使得封装者可以产生和加密一个秘密密钥给目标用户，而唯有目标用户可以解封装该秘密密钥，并把它作为进一步的会话密钥。本部分规定了一个用椭圆曲线对实现的基于标识的密钥封装机制。解封装用户持有一个标识和一个相应的加密私钥，该加密私钥由密钥生成中心通过加密主私钥和解封装用户的标识结合产生。封装者利用解封装用户的标识产生并加密一个秘密密钥给对方，解封装用户则用相应的加密私钥解封装该秘密密钥。本部分还规定了一个用椭圆曲线对实现的基于标识的公钥加密算法。该公钥加密算法是上述密钥封装机制和消息封装机制的结合，消息封装机制包括基于密钥派生函数的序列密码以及结合密钥派生函数的分组密码算法两种类型，该算法可提供消息的机密性。在基于标识的加密算法中，解密用户持有一个标识和一个相应的加密私钥，该加密私钥由密钥生成中心通过加密主私钥和解密用户的标识结合产生。加密用户用解密用户的标识加密数据，解密用户用自身加密私钥解密数据。 3.2 系统参数组系统参数组包括曲线识别符 cid；椭圆曲线基域 Fq 的参数；椭圆曲线方程参数 a 和 b；扭曲线参数 (若 cid 的低 4 位为 2)；曲线阶的素因子 N 和相对于 N 的余因子 cf；曲线 E(Fq)相对于 N 的嵌入次数 k； E(Fqd1) (d1 整除 k)的 N 阶循环子群 1 的生成元 P1；E(Fqd2) (d2 整除 k)的 N 阶循环子群双线性对 e 的识别符 eid；(选项) 2 到 1 的同态映射。双线性对 e 的值域为 N 阶乘法循环群 T。 3.3</p>
+<p id="_172b22b6-3936-80de-68a4-7e3179888471">SM9 标识密码算法第 4 部分：密钥封装机制和公钥加密算法
+本部分规定了用椭圆曲线对实现的基于标识的密钥封装机制和公钥加密与解密算法，并提供相应的流程。利用密钥封装机制可以封装密钥给特定的实体。公钥加密与解密算法即基于标识的非对称密码算法，该算法使消息发送者可以利用接收者的标识对消息进行加密，唯有接收者可以用相应的私钥对该密文进行解密，从而获取消息。
+术语
+1.1秘密密钥 secret key在密码体制中收发双方共同拥有的、而第三方不知道的一种密钥。 1.2消息 message任意有限长度的比特串。 1.3明文 plaintext未加密的信息。 1.4密文 ciphertext经过变换、信息内容被隐藏起来的数据。 1.5加密 encipherment为了产生密文，即隐藏数据的信息内容，由密码算法对数据进行(可逆)变换。 1.6解密 decipherment加密对应的逆过程。 1.7密钥派生函数 key derivation function通过作用于共享秘密和双方都知道的其它参数，产生一个或多个共享秘密密钥的函数。
+1.8消息认证码 message authentication code；MAC一种认证算法作用于特定的密钥和消息比特串所得出的一段码字，可用来鉴别数据的来源和检验数据的完整性。用于求取消息认证码的函数称作消息认证码函数。 1.9加密主密钥 encryption master key处于标识密码密钥分层结构最顶层的密钥，包括加密主私钥和加密主公钥，其中加密主公钥公开，加密主私钥由 KGC 秘密保存。KGC 用加密主私钥和用户的标识生成用户的加密私钥。在标识密码中，加密主私钥一般由 KGC 通过随机数发生器产生，加密主公钥由加密主私钥结合系统参数产生。 1.10标识 identity可唯一确定一个实体身份的信息。标识应由实体无法否认的信息组成，如实体的可识别名称、电子邮箱、身份证号、电话号码、街道地址等。 1.11密钥生成中心 key generation center；KGC在本部分中，负责选择系统参数、生成加密主密钥并产生用户加密私钥的可信机构。
+符号下列符号适用于本部分。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+  <mo>,</mo>
+  <mi>B</mi>
+</math></span> ：使用公钥密码系统的两个用户。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>cf</mtext>
+</math></span> ：椭圆曲线阶相对于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 的余因子。 cid ：用一个字节表示的曲线的识别符，其中 0×10 表示 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+</math></span>(素数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>p</mi>
+  <mo>&gt;</mo>
+  <msup>
+    <mn>2</mn>
+    <mn>191</mn>
+  </msup>
+</math></span>) 上常曲线(即非超奇异曲线)， 0×11 表示 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+</math></span> 上超奇异曲线，0×12 表示 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+</math></span> 上常曲线及其扭曲线。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Dec</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span> ：分组解密算法。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>d</mi>
+  <msub>
+    <mi>e</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> ：用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>的私钥。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Enc</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span> ：分组加密算法。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>e</mi>
+</math></span>：从 1 2 到 T 的双线性对。 eid ：用一个字节表示的双线性对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>e</mi>
+</math></span> 的识别符，其中 0x01 表示 Tate 对，0x02 表示 Weil 对，0x03 表示 Ate 对，0x04 表示 R-ate 对。 T ：阶为素数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span>的乘法循环群。 1 ：阶为素数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span>的加法循环群。 2 ：阶为素数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span>的加法循环群。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>g</mi>
+    <mi>u</mi>
+  </msup>
+</math></span> ：乘法群
+T 中元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>g</mi>
+</math></span> 的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+</math></span> 次幂，即 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>g</mi>
+</math></span>
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+</math></span>
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mo>=</mo>
+  <mi>g</mi>
+  <mi>·</mi>
+  <mi>g</mi>
+  <mi>·</mi>
+  <mo>…</mo>
+  <mi>·</mi>
+  <mi>g</mi>
+</math></span> ，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+</math></span> 是正整数。  u个
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span> ：密码杂凑函数。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span> ：由密码杂凑函数派生的密码函数。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>hid</mtext>
+</math></span> ：在本部分中，用一个字节表示的私钥生成函数识别符，由 KGC 选择并公开。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> ：用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>的标识，可以唯一确定用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>的公钥。
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span> ：密钥派生函数。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> ：待加密的消息。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mi>′</mi>
+</math></span>：解密得到的消息。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span> ：消息认证码函数。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> ：循环群 1、 2和 T的阶，为大于<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>191</mn>
+  </msup>
+</math></span>的素数。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span> ：加密主公钥。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> ：群 1 的生成元。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> ：群 2 的生成元。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mi>e</mi>
+</math></span> ：加密主私钥。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mo>&lt;</mo>
+  <mi>P</mi>
+  <mo>&gt;</mo>
+</math></span> ：由元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>P</mi>
+</math></span> 生成的循环群。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>[</mo>
+    <mi>u</mi>
+    <mo>]</mo>
+  </mrow>
+  <mi>P</mi>
+</math></span> ：加法群 1、 2 中元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>P</mi>
+</math></span> 的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+</math></span> 倍。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>x</mi>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mi>y</mi>
+</math></span> ：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>x</mi>
+</math></span> 与 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>y</mi>
+</math></span> 的拼接，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>x</mi>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>y</mi>
+</math></span> 是比特串或字节串。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>[</mo>
+    <mi>x</mi>
+    <mo>,</mo>
+    <mi>y</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span> ：不小于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>x</mi>
+</math></span> 且不大于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>y</mi>
+</math></span> 的整数的集合。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>⊕</mi>
+</math></span>：长度相等的两个比特串按比特的模2加运算。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>β</mi>
+</math></span>：扭曲线参数。 3.1
+算法参数与辅助函数总则
+在现代密码系统中，密钥是控制密码变换的重要参数，而且密码的安全性极大地依赖于对密钥的安全保护。密钥封装机制使得封装者可以产生和加密一个秘密密钥给目标用户，而唯有目标用户可以解封装该秘密密钥，并把它作为进一步的会话密钥。本部分规定了一个用椭圆曲线对实现的基于标识的密钥封装机制。解封装用户持有一个标识和一个相应的加密私钥，该加密私钥由密钥生成中心通过加密主私钥和解封装用户的标识结合产生。封装者利用解封装用户的标识产生并加密一个秘密密钥给对方，解封装用户则用相应的加密私钥解封装该秘密密钥。本部分还规定了一个用椭圆曲线对实现的基于标识的公钥加密算法。该公钥加密算法是上述密钥封装机制和消息封装机制的结合，消息封装机制包括基于密钥派生函数的序列密码以及结合密钥派生函数的分组密码算法两种类型，该算法可提供消息的机密性。在基于标识的加密算法中，解密用户持有一个标识和一个相应的加密私钥，该加密私钥由密钥生成中心通过加密主私钥和解密用户的标识结合产生。加密用户用解密用户的标识加密数据，解密用户用自身加密私钥解密数据。 3.2
+系统参数组系统参数组包括曲线识别符 cid；椭圆曲线基域 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>q</mi>
+  </msub>
+</math></span> 的参数；椭圆曲线方程参数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>a</mi>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>b</mi>
+</math></span>；扭曲线参数
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>β</mi>
+</math></span> (若 cid 的低 4 位为 2)；曲线阶的素因子 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 和相对于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 的余因子 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>cf</mtext>
+</math></span>；曲线 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>E</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>F</mi>
+      <mi>q</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>相对于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 的嵌入次数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+</math></span>； <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>E</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>F</mi>
+      <msup>
+        <mi>q</mi>
+        <msub>
+          <mi>d</mi>
+          <mn>1</mn>
+        </msub>
+      </msup>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span> (<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>d</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 整除 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+</math></span>)的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 阶循环子群 1 的生成元 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>；<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>E</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>F</mi>
+      <msup>
+        <mi>q</mi>
+        <msub>
+          <mi>d</mi>
+          <mn>2</mn>
+        </msub>
+      </msup>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span> (<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>d</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 整除 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+</math></span>)的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 阶循环子群双线性对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>e</mi>
+</math></span> 的识别符 eid；(选项) 2 到 1 的同态映射<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>ψ</mi>
+</math></span>。双线性对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>e</mi>
+</math></span> 的值域为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 阶乘法循环群 T。 3.3</p>
 </div>
-<div id="_d81d50bd-3b41-f24f-126e-b04f5df2946c" data-sc-lang="zh">
-<h1 id="_40460486-8087-c547-527f-78ff931ab630">
-<a class="anchor" href="#_d81d50bd-3b41-f24f-126e-b04f5df2946c"></a><a class="header" href="#_d81d50bd-3b41-f24f-126e-b04f5df2946c">1　的生成元 P2；</a>
+<div id="_7f23eee7-9d21-8ea9-e047-6448d63e5167" data-sc-lang="zh">
+<h1 id="_a6d56b3c-350b-1ab7-5b2f-ccf6633b4ad8">
+<a class="anchor" href="#_7f23eee7-9d21-8ea9-e047-6448d63e5167"></a><a class="header" href="#_7f23eee7-9d21-8ea9-e047-6448d63e5167">1　的生成元 <span class="stem">
+  <math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mn>2</mn>
+  </msub>
+</math>
+</span>；</a>
 </h1>
-<p id="_bcd3103d-25e2-fec8-00cf-be5154b2bf25">系统加密主密钥和用户加密密钥的产生 KGC产生随机数ke[1, N1]作为加密主私钥，计算 1中的元素Ppub-e=[ke]P1作为加密主公钥，则加密主密钥对为(ke, Ppub-e)。KGC秘密保存ke，公开Ppub-e。 KGC选择并公开用一个字节表示的加密私钥生成函数识别符hid。用户B的标识为IDB，为产生用户B的加密私钥deB，KGC首先在有限域FN上计算t1=H1(IDB||hid, N)+ke，若t1= 0则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算t2 = ke  t1-1，然后计算deB =[t2]P2。 3.4 辅助函数 3.4.1 概述在本部分规定的基于标识的密钥封装机制和公钥加密算法中，涉及到五类辅助函数：密码杂凑函数、密钥派生函数、消息认证码函数、随机数发生器和分组密码算法。这五类辅助函数的强弱直接影响密钥封装机制和公钥加密算法的安全性。 3.4.2 3.4.2.1 密码杂凑函数密码杂凑函数 Hv( ) 密码杂凑函数Hv( )的输出是长度恰为v比特的杂凑值。本部分规定使用国家密码管理主管部门批准的密码杂凑函数，如SM3密码杂凑算法。 3.4.2.2 密码函数 H1( ) 密码函数H1(Z, n)的输入为比特串Z和整数n，输出为一个整数h1[1, n1]。 H1(Z, n)需要调用密码杂凑函数Hv( )。关于密码杂凑函数Hv( )，应符合本部分5.4.2.1的规定。密码函数 H1(Z, n)：输入：比特串 Z，整数 n。输出：整数h1[1, n1]。步骤 1：初始化一个 32 比特构成的计数器 ct=0x00000001；步骤 2：计算 hlen=8(5(log2n))/32；步骤 3：对 i 从 1 到hlen/v执行：步骤 3.1：计算 Hai =Hv(0x01||Z|| ct)；步骤 3.2：ct；步骤 4：若 hlen/v 是整数，令 Ha!hlen/v = Hahlen/v，否则令 Ha!hlen/v为 Hahlen/v最左边的(hlen–(vhlen/v ))比特；步骤 5：令 Ha = Ha1 || Ha2 ||  || Hahlen/v 1 || Ha!hlen/v，将 Ha 的数据类型转换为整数；步骤6：计算h1=(Ha mod (n-1))+1。 3.4.2.3 密码函数 H2( ) 密码函数H2(Z, n)的输入为比特串Z和整数n，输出为一个整数h2[1, n1]。H2(Z, n)需要调用密码杂凑函数Hv( )。关于密码杂凑函数Hv( )，应符合本部分5.4.2.1的规定。密码函数 H2(Z, n)：输入：比特串 Z，整数 n。输出：整数h2[1, n1]。步骤 1：初始化一个 32 比特构成的计数器 ct=0x00000001；步骤 2：计算 hlen=8(5(log2n))/32；步骤 3：对 i 从 1 到hlen/v执行：步骤 3.1：计算 Hai =Hv(0x02||Z|| ct)；步骤 3.2：ct；步骤 4：若 hlen/v 是整数，令 Ha!hlen/v = Hahlen/v，否则令 Ha!hlen/v为 Hahlen/v最左边的(hlen–(vhlen/v ))比特；步骤 5：令 Ha = Ha1 || Ha2 ||  || Hahlen/v 1 || Ha!hlen/v，将 Ha 的数据类型转换为整数；步骤6：计算h2=(Ha mod (n-1))+1。 3.4.3 密钥派生函数本部分采用的密钥派生函数KDF( )。 3.4.4 分组密码算法分组密码算法包括加密算法Enc(K1, m)和解密算法Dec(K1, c)。Enc(K1, m)表示用密钥K1对明文m进行加密，其输出为密文比特串c；Dec(K1, c)表示用密钥K1对密文c进行解密，其输出为明文比特串m或“错误”。密钥K1的比特长度记为K1_len。本部分规定使用国家密码管理主管部门批准的分组密码算法，如SM4分组密码算法。 3.4.5 消息认证码函数消息认证码函数 MAC(K2, Z)的作用是防止消息数据 Z 被非法篡改，它在密钥 K2 的控制下，产生消息数据比特串 Z 的认证码，密钥 K2 的比特长度记为 K2_len。在本部分的基于标识的加密算法中，消息认证码函数使用密钥派生函数生成的密钥对密文比特串求取消息认证码，从而使解密者可以鉴别消息的来源和检验数据的完整性。消息认证码函数需要调用密码杂凑函数。设密码杂凑函数为 Hv( )，其输出是长度恰为 v 比特的杂凑值。消息认证码函数 MAC(K2, Z)：输入：比特串 K2(比特长度为 K2_len 的密钥)，比特串 Z(待求取消息认证码的消息)。输出：长度为 v 的消息认证码数据比特串 K。步骤1：K=Hv(Z||K2)。 3.4.6 随机数发生器本部分规定使用国家密码管理主管部门批准的随机数发生器。密钥封装机制及流程 4.1 密钥封装算法及流程 4.1.1 密钥封装算法为了封装比特长度为klen的密钥给用户B，作为封装者的用户A需要执行以下运算步骤： A1： 计算群 1 中的元素 QB=[H1(IDB||hid, N)]P1+Ppub-e； A2： 产生随机数 r[1, N1]； A3： 计算群 1 中的元素 C=[r]QB，将 C 的数据类型转换为比特串； A4： 计算群 T 中的元素 g=e(Ppub-e, P2)； A5： 计算群 T 中的元素 w=gr，将 w 的数据类型转换为比特串； A6： 计算 K=KDF(C||w||IDB, klen)，若 K 为全 0 比特串，则返回 A2。 A7： 输出(K, C)，其中 K 是被封装的密钥，C 是封装密文。 4.1.2 密钥封装算法流程密钥封装算法流程如图1。用户 A 的原始数据(系统参数、加密主公钥 Ppub-e、识别符 hid 和标识 IDB ) 第 1 步：计算 QB=[H1(IDB||hid, N)]P1+Ppub-e 第 2 步：产生随机数 r[1, N1] 第 3 步：计算 C=[r]QB 第 4 步：计算 g=e(Ppub-e, P2) 第 5 步：计算 w=gr 第 6 步：计算 K=KDF(C||w||IDB, klen) 是 K 是否全 0否第 7 步：输出密钥 K 和封装密文 C图1 4.2 解封装算法及流程 4.2.1 解封装算法密钥封装算法流程用户B收到封装密文C后，为了对比特长度为klen的密钥解封装，需要执行以下运算步骤： B1： 验证 C 1 是否成立，若不成立则报错并退出； B2： 计算群 T 中的元素 w’=e(C, deB)，将 w’的数据类型转换为比特串； B3： 将 C 的数据类型转换为比特串，计算封装的密钥 K’=KDF(C||w’||IDB, klen)，若 K’为全 0 比特串，则报错并退出； B4： 输出密钥 K’。 4.2.2 解封装算法流程解封装算法流程如图2。用户 B 的原始数据(系统参数、封装密文 C、标识 IDB 和加密私钥 deB ) 第 1 步：检验 CG1 是否成立否CG1?是第 2 步：计算 w’=e(C, deB) 第 3 步：计算 K’=KDF(C||w’||IDB, klen) K’是否全 0 是否第 4 步：输出密钥 K’ 图2 公钥加密算法及流程 5.1 加密算法及流程 5.1.1 加密算法报错并退出解封装算法流程设需要发送的消息为比特串 M，mlen 为 M 的比特长度，K1_len 为分组密码算法中密钥 K1 的比特长度，K2_len 为函数 MAC(K2, Z)中密钥 K2 的比特长度。为了加密明文 M 给用户 B，作为加密者的用户 A 应实现以下运算步骤： A1： 计算群 1 中的元素 QB=[H1(IDB||hid, N)]P1+Ppub-e； A2： 产生随机数 r[1, N1]； A3： 计算群 1 中的元素 C1=[r]QB，将 C1 的数据类型转换为比特串； A4： 计算群 T 中的元素 g=e(Ppub-e, P2)； A5： 计算群 T 中的元素 w=gr，按将 w 的数据类型转换为比特串； A6： 按加密明文的方法分类进行计算： a) 如果加密明文的方法是基于密钥派生函数的序列密码算法，则1) 计算整数 klen=mlen+K2_len，然后计算 K=KDF(C1||w||IDB, klen)。令 K1 为 K 最左边的 mlen 比特，K2 为剩下的 K2_len 比特，若 K1 为全 0 比特串，则返回 A2； 2) 计算 C2= M⊕K1。 b) 如果加密明文的方法是结合密钥派生函数的分组密码算法，则1) 计算整数 klen=K1_len+K2_len，然后计算 K=KDF(C1||w||IDB, klen)。令 K1 为 K 最左边的 K1_len 比特，K2 为剩下的 K2_len 比特，若 K1 为全 0 比特串，则返回 A2； 2) 计算 C2=Enc(K1, M)。 A7： 计算 C3=MAC(K2, C2)； A8： 输出密文 C=C1||C3||C2。 5.1.2 加密算法流程加密算法流程如图3。用户 A 的原始数据(系统参数、加密主公钥 Ppub-e、识别符 hid、长度为 mlen 比特的消息 M 和标识 IDB ) 第 1 步：计算 QB=[H1(IDB||hid, N)]P1+Ppub-e第 2 步：产生随机数 r[1, N1]第 3 步：计算 C1=[r]QB第 4 步：计算 g=e(Ppub-e, P2)第 5 步：计算 w=gr第 6 步：按加密明文的方法分类进行计算a) 基于 KDF 的序列密码 b) 结合 KDF 的分组密码 1) 计 算 klen=mlen+K2_len， 然 后 计 算K=KDF(C1||w||IDB, klen)，令 K1 为 K 最左边的 mlen 比特，K2 为剩下的 K2_len 比特是 1) 计 算 klen=K1_len+K2_len ， 然 后 计 算K=KDF(C1||w||IDB, klen)，令 K1 为 K 最左边的 K1_len 比特，K2 为剩下的 K2_len 比特 K1 是否全 0 K1 是否全 0 否是否 2) 计算 C2= M⊕K1 2) 计算 C2=Enc(K1, M) 第 7 步：计算 C3=MAC(K2, C2) 第 8 步：输出密文 C=C1||C3||C2 图3 5.2 解密算法及流程 5.2.1 解密算法加密算法流程设 mlen 为密文 C=C1||C3||C2 中 C2 的比特长度，K1_len 为分组密码算法中密钥 K1 的比特长度，K2_len 为函数 MAC(K2, Z)中密钥 K2 的比特长度。为了对 C 进行解密，作为解密者的用户 B 应实现以下运算步骤： B1： 从 C 中取出比特串 C1，将 C1 的数据类型转换为椭圆曲线上的点，验证 C1 1 是否成立，若不成立则报错并退出； B2： 计算群 T 中的元素 w’=e(C1, deB)，将 w’的数据类型转换为比特串； B3： 按加密明文的方法分类进行计算： a) 如果加密明文的方法是基于密钥派生函数的序列密码算法，则1) 计算整数 klen=mlen+K2_len，然后计算 K’=KDF(C1||w’||IDB, klen)。令 K1’为 K’最左边的 mlen 比特，K2’为剩下的 K2_len 比特，若 K1’为全 0 比特串，则报错并退出； 2) 计算 M’=C2⊕K1’。 b) 如果加密明文的方法是结合密钥派生函数的分组密码算法，则1) 计算整数 klen=K1_len+K2_len，然后计算 K’=KDF(C1||w’||IDB, klen)。令 K1’为 K’最左边的 K1_len 比特，K2’为剩下的 K2_len 比特，若 K1’为全 0 比特串，则报错并退出； 2) 计算 M’=Dec(K1’, C2)。 B4： 计算 u=MAC(K2’, C2)，从 C 中取出比特串 C3，若 uC3，则报错并退出； B5： 输出明文 M’。 5.2.2 解密算法流程解密算法流程如图4。用户 B 的原始数据(系统参数、密文 C=C1||C3||C2、标识 IDB 和加密私钥 deB ) 第 1 步：从 C 中取出 C1否 1? G1 的元素验证 C1 C1是否为群是第 2 步：计算 w’=e(C1, deB)第 3 步：按加密明文的方法分类进行计算a) 基于 KDF 的序列密码 b) 结合 KDF 的分组密码 1) 计 算 klen=mlen+K2_len ， 然 后 计 算K’=KDF(C1||w’||IDB, klen)，令 K1’为 K’最左边的 mlen 比特，K2’为剩下的 K2_len 比特是 1) 计 算 klen=K1_len+K2_len ， 然 后 计 算K’=KDF(C1||w’||IDB, klen)，令 K1’为 K’最左边的 K1_len 比特，K2’为剩下的 K2_len 比特 K1’是否全 0 K1’是否全 0 否是否 2) 计算 M’=C2⊕K1’ 2) 计算 M’=Dec(K1’, C2) 第 4 步：计算 u=MAC(K2’, C2) u=C3 ? 否是报错并退出第 5 步：输出明文 M’图4 解密算法流程报错并退出</p>
+<p id="_b8a39883-e987-4a75-f6d8-a04e948bebc6">系统加密主密钥和用户加密密钥的产生
+KGC产生随机数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mi>e</mi>
+  <mo>∈</mo>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>,</mo>
+    <mi>N</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>作为加密主私钥，计算 1中的元素<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>k</mi>
+    <mi>e</mi>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>作为加密主公钥，则加密主密钥对为<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>(</mo>
+    <mi>k</mi>
+    <mi>e</mi>
+    <mo>,</mo>
+    <msub>
+      <mi>P</mi>
+      <mtext>pub-e</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>。KGC秘密保存<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>k</mi>
+  <mi>e</mi>
+</math></span>，公开<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span>。 KGC选择并公开用一个字节表示的加密私钥生成函数识别符<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>hid</mtext>
+</math></span>。
+用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>的标识为<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span>，为产生用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>的加密私钥<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>d</mi>
+  <msub>
+    <mi>e</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>，KGC首先在有限域<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>N</mi>
+  </msub>
+</math></span>上计算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>t</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>hid</mtext>
+    <mo>,</mo>
+    <mi>N</mi>
+    <mo>)</mo>
+  </mrow>
+  <mo>+</mo>
+  <mi>k</mi>
+  <mi>e</mi>
+</math></span>，若<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>t</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>则需重新产生加密主私钥，计算和公开加密主公钥，并更新已有用户的加密私钥；否则计算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>t</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mi>k</mi>
+  <mi>e</mi>
+  <mi>·</mi>
+  <msubsup>
+    <mi>t</mi>
+    <mn>1</mn>
+    <mrow>
+      <mo>−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msubsup>
+</math></span>，然后计算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>d</mi>
+  <msub>
+    <mi>e</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>t</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>。 3.4
+辅助函数
+3.4.1
+概述
+在本部分规定的基于标识的密钥封装机制和公钥加密算法中，涉及到五类辅助函数：密码杂凑函数、密钥派生函数、消息认证码函数、随机数发生器和分组密码算法。这五类辅助函数的强弱直接影响密钥封装机制和公钥加密算法的安全性。 3.4.2 3.4.2.1
+密码杂凑函数密码杂凑函数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+密码杂凑函数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>的输出是长度恰为<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>v</mi>
+</math></span>比特的杂凑值。本部分规定使用国家密码管理主管部门批准的密码杂凑函数，如SM3密码杂凑算法。 3.4.2.2
+密码函数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+密码函数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mi>Z</mi>
+    <mo>,</mo>
+    <mi>n</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>的输入为比特串<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Z</mi>
+</math></span>和整数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>，输出为一个整数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>h</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>∈</mo>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>,</mo>
+    <mi>n</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>。 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mi>Z</mi>
+    <mo>,</mo>
+    <mi>n</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>需要调用密码杂凑函数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>。关于密码杂凑函数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>，应符合本部分5.4.2.1的规定。密码函数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>1</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mi>Z</mi>
+    <mo>,</mo>
+    <mi>n</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>：输入：比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Z</mi>
+</math></span>，整数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>。输出：整数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>h</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>∈</mo>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>,</mo>
+    <mi>n</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>。步骤 1：初始化一个 32 比特构成的计数器 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>c</mi>
+  <mi>t</mi>
+  <mo>=</mo>
+  <mtext>0x00000001</mtext>
+</math></span>；步骤 2：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>hlen</mtext>
+  <mo>=</mo>
+  <mn>8</mn>
+  <mi>×</mi>
+  <mi>⌈</mi>
+  <mfrac>
+    <mrow>
+      <mn>5</mn>
+      <mi>×</mi>
+      <mrow>
+        <mo>(</mo>
+        <msub>
+          <mi>log</mi>
+          <mn>2</mn>
+        </msub>
+        <mi>n</mi>
+        <mo>)</mo>
+      </mrow>
+    </mrow>
+    <mn>32</mn>
+  </mfrac>
+  <mi>⌉</mi>
+</math></span>；步骤 3：对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>i</mi>
+</math></span> 从 1 到<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>⌈</mi>
+  <mfrac>
+    <mtext>hlen</mtext>
+    <mi>v</mi>
+  </mfrac>
+  <mi>⌉</mi>
+</math></span>执行：步骤 3.1：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>Ha</mtext>
+    <mi>i</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mtext>0x01</mtext>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>Z</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>c</mi>
+    <mi>t</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>；步骤 3.2：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>c</mi>
+  <mi>t</mi>
+  <mo>]</mo>
+  <mi>；</mi>
+  <mi>步</mi>
+  <mi>骤</mi>
+  <mn>4</mn>
+  <mi>：</mi>
+  <mi>若</mi>
+  <mi>s</mi>
+  <mi>t</mi>
+  <mi>e</mi>
+  <mi>m</mi>
+  </math>
+  <mrow xmlns="https://www.metanorma.org/ns/standoc">
+    <mo>[</mo>
+    <mfrac>
+      <mtext>hlen</mtext>
+      <mi>v</mi>
+    </mfrac>
+    <mo>]</mo>
+  </mrow>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">是</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">整</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">数</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">，</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">令</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">s</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">t</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">e</mi>
+  <mi xmlns="https://www.metanorma.org/ns/standoc">m</mi>
+  </span>；步骤 4：若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mfrac>
+    <mtext>hlen</mtext>
+    <mi>v</mi>
+  </mfrac>
+</math></span> 是整数，令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Ha</mtext>
+  <mi>!</mi>
+  <mrow>
+    <mo>[</mo>
+    <mi>⌈</mi>
+    <mfrac>
+      <mtext>hlen</mtext>
+      <mi>v</mi>
+    </mfrac>
+    <mi>⌉</mi>
+    <mo>]</mo>
+  </mrow>
+  <mo>=</mo>
+  <mtext>Ha</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>⌈</mi>
+    <mfrac>
+      <mtext>hlen</mtext>
+      <mi>v</mi>
+    </mfrac>
+    <mi>⌉</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span>，
+否则令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Ha</mtext>
+  <mi>!</mi>
+  <mrow>
+    <mo>[</mo>
+    <mi>⌈</mi>
+    <mfrac>
+      <mtext>hlen</mtext>
+      <mi>v</mi>
+    </mfrac>
+    <mi>⌉</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span>为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Ha</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>⌈</mi>
+    <mfrac>
+      <mtext>hlen</mtext>
+      <mi>v</mi>
+    </mfrac>
+    <mi>⌉</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span>最左边的<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>(</mo>
+    <mtext>hlen</mtext>
+    <mo>−</mo>
+    <mrow>
+      <mo>(</mo>
+      <mi>v</mi>
+      <mi>×</mi>
+      <mi>⌊</mi>
+      <mfrac>
+        <mtext>hlen</mtext>
+        <mi>v</mi>
+      </mfrac>
+      <mi>⌋</mi>
+      <mo>)</mo>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+</math></span>比特；步骤 5：令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Ha</mtext>
+  <mo>=</mo>
+  <msub>
+    <mtext>Ha</mtext>
+    <mn>1</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mtext>Ha</mtext>
+    <mn>2</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mi>⋯</mi>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>Ha</mtext>
+  <mrow>
+    <mo>[</mo>
+    <mi>⌈</mi>
+    <mfrac>
+      <mtext>hlen</mtext>
+      <mi>v</mi>
+    </mfrac>
+    <mi>⌉</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>Ha</mtext>
+  <mi>!</mi>
+  <mrow>
+    <mo>[</mo>
+    <mi>⌈</mi>
+    <mfrac>
+      <mtext>hlen</mtext>
+      <mi>v</mi>
+    </mfrac>
+    <mi>⌉</mi>
+    <mo>]</mo>
+  </mrow>
+</math></span>，将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Ha</mtext>
+</math></span> 的数据类型转换为整数；步骤6：计算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>h</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>(</mo>
+    <mrow>
+      <mtext>Ha</mtext>
+      <mi>mod</mi>
+      <mrow>
+        <mo>(</mo>
+        <mi>n</mi>
+        <mo>−</mo>
+        <mn>1</mn>
+        <mo>)</mo>
+      </mrow>
+    </mrow>
+    <mo>)</mo>
+  </mrow>
+  <mo>+</mo>
+  <mn>1</mn>
+</math></span>。 3.4.3
+密钥派生函数
+本部分采用的密钥派生函数<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>。 3.4.4
+分组密码算法
+分组密码算法包括加密算法<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Enc</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>m</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>和解密算法<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Dec</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>c</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>。<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Enc</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>m</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>表示用密钥<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>对明文<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>m</mi>
+</math></span>进行加密，其输出为密文比特串<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>c</mi>
+</math></span>；<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Dec</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>c</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>表示用密钥<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>对密文<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>c</mi>
+</math></span>进行解密，其输出为明文比特串<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>m</mi>
+</math></span>或“错误”。密钥<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>的比特长度记为<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>。本部分规定使用国家密码管理主管部门批准的分组密码算法，如SM4分组密码算法。 3.4.5
+消息认证码函数
+消息认证码函数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>Z</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>的作用是防止消息数据 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Z</mi>
+</math></span> 被非法篡改，它在密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 的控制下，产生消息数据比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Z</mi>
+</math></span> 的认证码，密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 的比特长度记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>。在本部分的基于标识的加密算法中，消息认证码函数使用密钥派生函数生成的密钥对密文比特串求取消息认证码，从而使解密者可以鉴别消息的来源和检验数据的完整性。消息认证码函数需要调用密码杂凑函数。设密码杂凑函数为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>，其输出是长度恰为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>v</mi>
+</math></span> 比特的杂凑值。消息认证码函数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>Z</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>：输入：比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>(比特长度为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 的密钥)，比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>Z</mi>
+</math></span>(待求取消息认证码的消息)。输出：长度为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>v</mi>
+</math></span> 的消息认证码数据比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span>。步骤1：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>H</mi>
+    <mi>v</mi>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mi>Z</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>。 3.4.6
+随机数发生器
+本部分规定使用国家密码管理主管部门批准的随机数发生器。
+密钥封装机制及流程
+4.1
+密钥封装算法及流程
+4.1.1
+密钥封装算法
+为了封装比特长度为<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+</math></span>的密钥给用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>，作为封装者的用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span>需要执行以下运算步骤： A1： 计算群 1 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>H</mi>
+      <mn>1</mn>
+    </msub>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mtext>ID</mtext>
+        <mi>B</mi>
+      </msub>
+      <mo>|</mo>
+      <mo>|</mo>
+      <mtext>hid</mtext>
+      <mo>,</mo>
+      <mi>N</mi>
+      <mo>)</mo>
+    </mrow>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span>； A2： 产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>r</mi>
+  <mo>∈</mo>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>,</mo>
+    <mi>N</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>； A3： 计算群 1 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>r</mi>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>，将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span> 的数据类型转换为比特串； A4： 计算群 T 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>g</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>P</mi>
+      <mtext>pub-e</mtext>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>P</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>； A5： 计算群 T 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mo>=</mo>
+  <msup>
+    <mi>g</mi>
+    <mi>r</mi>
+  </msup>
+</math></span>，将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+</math></span> 的数据类型转换为比特串； A6： 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>C</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>，若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 为全 0 比特串，则返回 A2。 A7： 输出<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow>
+    <mo>(</mo>
+    <mi>K</mi>
+    <mo>,</mo>
+    <mi>C</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>，其中 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 是被封装的密钥，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span> 是封装密文。 4.1.2
+密钥封装算法流程
+密钥封装算法流程如图1。用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的原始数据(系统参数、加密主公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span>、识别符 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>hid</mtext>
+</math></span> 和标识 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> )
+第 1 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>H</mi>
+      <mn>1</mn>
+    </msub>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mtext>ID</mtext>
+        <mi>B</mi>
+      </msub>
+      <mo>|</mo>
+      <mo>|</mo>
+      <mtext>hid</mtext>
+      <mo>,</mo>
+      <mi>N</mi>
+      <mo>)</mo>
+    </mrow>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span>
+第 2 步：产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>r</mi>
+  <mo>∈</mo>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>,</mo>
+    <mi>N</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>
+第 3 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>r</mi>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>
+第 4 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>g</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>P</mi>
+      <mtext>pub-e</mtext>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>P</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+第 5 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mo>=</mo>
+  <msup>
+    <mi>g</mi>
+    <mi>r</mi>
+  </msup>
+</math></span>
+第 6 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>C</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+是
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 是否全 0否
+第 7 步：输出密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 和封装密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span>图1 4.2
+解封装算法及流程
+4.2.1
+解封装算法
+密钥封装算法流程
+用户<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>收到封装密文<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span>后，为了对比特长度为<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+</math></span>的密钥解封装，需要执行以下运算步骤： B1： 验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>∈</mo>
+  <mn>1</mn>
+</math></span> 是否成立，若不成立则报错并退出； B2： 计算群 T 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <mi>C</mi>
+    <mo>,</mo>
+    <mi>d</mi>
+    <msub>
+      <mi>e</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>，将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mi>′</mi>
+</math></span>的数据类型转换为比特串； B3： 将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span> 的数据类型转换为比特串，计算封装的密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>C</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mi>′</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>，若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span>为全 0 比特串，则报错并退出； B4： 输出密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span>。 4.2.2
+解封装算法流程
+解封装算法流程如图2。
+用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 的原始数据(系统参数、封装密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span>、标识 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> 和加密私钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>d</mi>
+  <msub>
+    <mi>e</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> )
+第 1 步：检验 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>∈</mo>
+  <msub>
+    <mi>G</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 是否成立否<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>∈</mo>
+  <msub>
+    <mi>G</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>?是第 2 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <mi>C</mi>
+    <mo>,</mo>
+    <mi>d</mi>
+    <msub>
+      <mi>e</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+第 3 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>C</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mi>′</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span>是否全 0
+是
+否第 4 步：输出密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span>
+图2
+公钥加密算法及流程
+5.1
+加密算法及流程
+5.1.1
+加密算法
+报错并退出
+解封装算法流程
+设需要发送的消息为比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span>，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>mlen</mtext>
+</math></span> 为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> 的比特长度，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 为分组密码算法中密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 的比特长度，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 为函数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>Z</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>中密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 的比特长度。为了加密明文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> 给用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span>，作为加密者的用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 应实现以下运算步骤： A1： 计算群 1 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>H</mi>
+      <mn>1</mn>
+    </msub>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mtext>ID</mtext>
+        <mi>B</mi>
+      </msub>
+      <mo>|</mo>
+      <mo>|</mo>
+      <mtext>hid</mtext>
+      <mo>,</mo>
+      <mi>N</mi>
+      <mo>)</mo>
+    </mrow>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span>； A2： 产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>r</mi>
+  <mo>∈</mo>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>,</mo>
+    <mi>N</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>； A3： 计算群 1 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>r</mi>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>，将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 的数据类型转换为比特串； A4： 计算群 T 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>g</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>P</mi>
+      <mtext>pub-e</mtext>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>P</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>； A5： 计算群 T 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mo>=</mo>
+  <msup>
+    <mi>g</mi>
+    <mi>r</mi>
+  </msup>
+</math></span>，按将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+</math></span> 的数据类型转换为比特串； A6： 按加密明文的方法分类进行计算： a) 如果加密明文的方法是基于密钥派生函数的序列密码算法，则1) 计算整数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <mtext>mlen</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>，然后计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>。令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>mlen</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 为全 0 比特串，则返回 A2；
+2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mi>M</mi>
+  <mi>⊕</mi>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>。 b) 如果加密明文的方法是结合密钥派生函数的分组密码算法，则1) 计算整数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>，然后计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>。令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 为全 0 比特串，则返回 A2； 2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>Enc</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>M</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>。 A7： 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>； A8： 输出密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>。 5.1.2
+加密算法流程
+加密算法流程如图3。
+用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>A</mi>
+</math></span> 的原始数据(系统参数、加密主公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span>、识别符 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>hid</mtext>
+</math></span>、长度为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>mlen</mtext>
+</math></span> 比特的消息 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+</math></span> 和标识 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> )
+第 1 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>H</mi>
+      <mn>1</mn>
+    </msub>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mtext>ID</mtext>
+        <mi>B</mi>
+      </msub>
+      <mo>|</mo>
+      <mo>|</mo>
+      <mtext>hid</mtext>
+      <mo>,</mo>
+      <mi>N</mi>
+      <mo>)</mo>
+    </mrow>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>P</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>P</mi>
+    <mtext>pub-e</mtext>
+  </msub>
+</math></span>第 2 步：产生随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>r</mi>
+  <mo>∈</mo>
+  <mrow>
+    <mo>[</mo>
+    <mn>1</mn>
+    <mo>,</mo>
+    <mi>N</mi>
+    <mo>−</mo>
+    <mn>1</mn>
+    <mo>]</mo>
+  </mrow>
+</math></span>第 3 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mrow>
+    <mo>[</mo>
+    <mi>r</mi>
+    <mo>]</mo>
+  </mrow>
+  <msub>
+    <mi>Q</mi>
+    <mi>B</mi>
+  </msub>
+</math></span>第 4 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>g</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>P</mi>
+      <mtext>pub-e</mtext>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>P</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>第 5 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mo>=</mo>
+  <msup>
+    <mi>g</mi>
+    <mi>r</mi>
+  </msup>
+</math></span>第 6 步：按加密明文的方法分类进行计算a) 基于 KDF 的序列密码
+b) 结合 KDF 的分组密码
+1) 计 算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <mtext>mlen</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>， 然 后 计 算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>，令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>mlen</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特是
+1) 计 算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> ， 然 后 计 算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>，令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 是否全 0
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 是否全 0
+否
+是
+否
+2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mi>M</mi>
+  <mi>⊕</mi>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>
+2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>Enc</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>M</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+第 7 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>=</mo>
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+第 8 步：输出密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>
+图3 5.2
+解密算法及流程
+5.2.1
+解密算法
+加密算法流程
+设 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>mlen</mtext>
+</math></span> 为密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 中 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 的比特长度，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 为分组密码算法中密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 的比特长度，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>
+为函数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>Z</mi>
+    <mo>)</mo>
+  </mrow>
+</math></span>中密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> 的比特长度。为了对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span> 进行解密，作为解密者的用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 应实现以下运算步骤： B1： 从 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span> 中取出比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>，将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 的数据类型转换为椭圆曲线上的点，验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>∈</mo>
+  <mn>1</mn>
+</math></span> 是否成立，若不成立则报错并退出； B2： 计算群 T 中的元素 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>d</mi>
+    <msub>
+      <mi>e</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>，将 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mi>′</mi>
+</math></span>的数据类型转换为比特串； B3： 按加密明文的方法分类进行计算： a) 如果加密明文的方法是基于密钥派生函数的序列密码算法，则1) 计算整数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <mtext>mlen</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>，然后计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mi>′</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>。令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>mlen</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>′</mi>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>为全 0 比特串，则报错并退出； 2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>⊕</mi>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>。 b) 如果加密明文的方法是结合密钥派生函数的分组密码算法，则1) 计算整数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span>，然后计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mi>′</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>。令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>′</mi>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>为全 0 比特串，则报错并退出； 2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>Dec</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>′</mi>
+    <mo>,</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>。 B4： 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+  <mo>=</mo>
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>′</mi>
+    <mo>,</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>，从 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span> 中取出比特串 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+</math></span>，若 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+  <mo>≠</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+</math></span>，则报错并退出； B5： 输出明文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mi>′</mi>
+</math></span>。 5.2.2
+解密算法流程
+解密算法流程如图4。
+用户 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>B</mi>
+</math></span> 的原始数据(系统参数、密文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>、标识 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> 和加密私钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>d</mi>
+  <msub>
+    <mi>e</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> )
+第 1 步：从 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>C</mi>
+</math></span> 中取出 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>否
+ 1? <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>G</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> 的元素验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>C</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>是否为群是第 2 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>w</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>,</mo>
+    <mi>d</mi>
+    <msub>
+      <mi>e</mi>
+      <mi>B</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>第 3 步：按加密明文的方法分类进行计算a) 基于 KDF 的序列密码
+b) 结合 KDF 的分组密码
+1) 计 算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <mtext>mlen</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> ， 然 后 计 算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mi>′</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>，令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>mlen</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>′</mi>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特是
+1) 计 算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>klen</mtext>
+  <mo>=</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+  <mo>+</mo>
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> ， 然 后 计 算<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>KDF</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>1</mn>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mi>w</mi>
+    <mi>′</mi>
+    <mo>|</mo>
+    <mo>|</mo>
+    <msub>
+      <mtext>ID</mtext>
+      <mi>B</mi>
+    </msub>
+    <mo>,</mo>
+    <mtext>klen</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>，令 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>K</mi>
+  <mi>′</mi>
+</math></span> 最左边的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特，<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>′</mi>
+</math></span> 为剩下的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>2</mn>
+  </msub>
+  <mtext>_len</mtext>
+</math></span> 比特
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>是否全 0
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>是否全 0
+否
+是
+否
+2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>2</mn>
+  </msub>
+  <mi>⊕</mi>
+  <msub>
+    <mi>K</mi>
+    <mn>1</mn>
+  </msub>
+  <mi>′</mi>
+</math></span>
+2) 计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mi>′</mi>
+  <mo>=</mo>
+  <mtext>Dec</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>1</mn>
+    </msub>
+    <mi>′</mi>
+    <mo>,</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+第 4 步：计算 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+  <mo>=</mo>
+  <mtext>MAC</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>K</mi>
+      <mn>2</mn>
+    </msub>
+    <mi>′</mi>
+    <mo>,</mo>
+    <msub>
+      <mi>C</mi>
+      <mn>2</mn>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span>
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>u</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>C</mi>
+    <mn>3</mn>
+  </msub>
+</math></span> ?
+否
+是报错并退出
+第 5 步：输出明文 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>M</mi>
+  <mi>′</mi>
+</math></span>图4 解密算法流程报错并退出</p>
 </div>
 <button onclick="topFunction()" id="en-myBtn" title="Go to top" data-sc-lang="en">Top</button><div class="authority" data-sc-lang="en">
 

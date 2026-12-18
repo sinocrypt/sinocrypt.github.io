@@ -1620,49 +1620,40 @@ pre.sourcecode .gr {
   
   5　引　言
 </a></li>
-<li class="h1"><a href="#_8ada401e-a1a4-7f12-bfe1-4d4116ff0a1c">      
+<li class="h1"><a href="#_47fcbfe3-4b0b-10d4-b837-70ebbf99e3d3">      
   
   6　符　号
 </a></li>
-<li class="h1"><a href="#_6a4043f5-553a-a526-b7c9-c7b0610286a4">      
+<li class="h1"><a href="#_a7acdd37-ac48-2bc7-7f85-3b1ad0cff315">      
   
   7　参数定义
 </a></li>
-<li class="h1"><a href="#_e20385a6-bbf8-70e8-6da0-3a860a067d8c">      
+<li class="h1"><a href="#_0eae0a9a-d4ac-4a00-28ec-5cbec5f9091a">      附录A　数字签名与验证示例</a></li>
+<li class="h2"><a href="#_d86dd642-c723-e006-847f-18e69e936dca">      
   
-  8　附录A（资料性附录） 数字签名与验证示例
+  A.1　综述
 </a></li>
-<li class="h2"><a href="#_5152a059-b12f-9277-ec60-0ffb93a11a51">      
+<li class="h2"><a href="#_67202178-dca5-26d6-7675-109ee4d0870f">      
   
-  8.1　A.1 综述
+  A.2　SM2 椭圆曲线数字签名
 </a></li>
-<li class="h2"><a href="#_b68dd562-9572-9bfc-d6f6-e8fe700ec635">      
+<li class="h1"><a href="#_3b83a738-b27f-41da-1e34-1104558113c1">      附录B　密钥交换及验证示例</a></li>
+<li class="h2"><a href="#_ea5d90fc-e410-8ec4-fd4f-55ea804d9cc5">      
   
-  8.2　A.2 SM2 椭圆曲线数字签名
+  B.1　一般要求
 </a></li>
-<li class="h1"><a href="#_bd43df70-a057-c91d-b105-3591f26005b6">      
+<li class="h2"><a href="#_ceffe36f-1c58-7f15-9f89-6f180f62822b">      
   
-  9　附录B（资料性附录） 密钥交换及验证示例
+  B.2　SM2 椭圆曲线密钥交换协议
 </a></li>
-<li class="h2"><a href="#_aff7cbea-d4b1-4547-a57f-89743699f830">      
+<li class="h1"><a href="#_516172c5-7f05-1bf1-d990-1d73d5ed8c86">      附录C　消息加解密示例</a></li>
+<li class="h2"><a href="#_f98bc072-10ba-6fd0-757e-ba0fa608cb13">      
   
-  9.1　B.1 一般要求
+  C.1　一般要求
 </a></li>
-<li class="h2"><a href="#_71a57276-d76d-7f38-a283-597d94e7206e">      
+<li class="h2"><a href="#_4db85ce4-ac0f-6dd8-5fcd-307c0d6c59b8">      
   
-  9.2　B.2 SM2 椭圆曲线密钥交换协议
-</a></li>
-<li class="h1"><a href="#_3dcc2b81-9b57-ed3e-ec03-9311ba28feeb">      
-  
-  10　附录C（资料性附录） 消息加解密示例
-</a></li>
-<li class="h2"><a href="#_f2546032-4159-f569-81cb-94f46b4bcc23">      
-  
-  10.1　C.1 一般要求
-</a></li>
-<li class="h2"><a href="#_4478f1b9-11c0-28ef-fbaf-abcdd8e61b77">      
-  
-  10.2　C.2 SM2 椭圆曲线消息加解密
+  C.2　SM2 椭圆曲线消息加解密
 </a></li>
 <li class="h1"><a href="#_816075bd-631a-769e-279f-70fdd825c932">      参考文献</a></li></ul></div>
 
@@ -1683,72 +1674,280 @@ pre.sourcecode .gr {
 <p id="_5eb04ac7-93c5-2803-fb90-741c24f7927c">GB/T 32918.3—2016　信息安全技术　SM2 椭圆曲线公钥密码算法　第 3 部分：密钥交换协议</p>
 
 <p id="_c091ab78-dfcc-b134-34c8-72731c6521f2">GB/T 32918.4—2016　信息安全技术　SM2 椭圆曲线公钥密码算法　第 4 部分：公钥加密算法</p>
-</div><div id="_7575f3c4-fc0b-997e-abb3-1e5d3b52952e"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_7575f3c4-fc0b-997e-abb3-1e5d3b52952e"></a><a class="header" href="#_7575f3c4-fc0b-997e-abb3-1e5d3b52952e">3　目　次</a></h1><p id="_0b8e43b0-d6d5-1450-e779-3ec7f4174dc5">前言 …… I 引言 …… II 1 范围 …… 1 2 规范性引用文件 …… 1 3 符号 …… 1 4 参数定义 …… 1 附录 A（资料性附录） 数字签名与验证示例 …… 3 附录 B（资料性附录） 密钥交换及验证示例 …… 5 附录 C（资料性附录） 消息加解密示例 …… 9 参考文献 …… 11</p></div><div id="_d3a131a7-dcc6-181b-9dca-55d0315130b7"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_d3a131a7-dcc6-181b-9dca-55d0315130b7"></a><a class="header" href="#_d3a131a7-dcc6-181b-9dca-55d0315130b7">4　前　言</a></h1><p id="_09d42bc1-86d9-fd71-0f6c-6e34308806d3">GB/T 32918《信息安全技术　SM2 椭圆曲线公钥密码算法》分为 5 个部分：</p><p id="_ad228d67-4be0-2923-31c4-9762a79c9965">——第 1 部分：总则；</p><p id="_c74cf6da-40ad-7712-69e6-96aadba6b2fb">——第 2 部分：数字签名算法；</p><p id="_9ad0534b-9387-6c49-2f11-e7f2e69488ae">——第 3 部分：密钥交换协议；</p><p id="_89a048b7-41a5-1b11-58e6-f8a629b5c9ab">——第 4 部分：公钥加密算法；</p><p id="_5b80a3d5-9d39-a8a4-cfed-f6a850aba0cf">——第 5 部分：参数定义。</p><p id="_7da86aa0-0445-c415-78f3-4501df711d39">本部分为 GB/T 32918 的第 5 部分。</p><p id="_aa2ba251-587d-5de0-4fe6-953294097607">本部分按照 GB/T 1.1—2009 给出的规则起草。</p><p id="_5ea986aa-1f10-de19-b459-3679b71397cd">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别这些专利的责任。</p><p id="_c6095aa6-ad88-82c7-ba4d-072585eb5ac5">本部分由国家密码管理局提出。</p><p id="_87c86614-5303-f9b4-e259-64cc782365e7">本部分由全国信息安全标准化技术委员会（SAC/TC 260）归口。</p><p id="_8fc0d2f9-bb4f-3916-8977-f96dd0dc59a7">本部分起草单位：北京华大信安科技有限公司、中国人民解放军信息工程大学、中国科学院数据与通信保护研究教育中心。</p><p id="_6a86bf19-c117-5a8b-db41-997d95923a06">本部分主要起草人：陈建华、祝跃飞、叶顶峰、胡磊、裴定一、彭国华、张亚娟、张振峰。</p></div><div id="_3658dac9-ed83-bfcf-ab0f-af29b14d8c6a"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_3658dac9-ed83-bfcf-ab0f-af29b14d8c6a"></a><a class="header" href="#_3658dac9-ed83-bfcf-ab0f-af29b14d8c6a">5　引　言</a></h1><p id="_2fd314ea-00eb-f8cc-7156-f21db5693a07">N.Koblitz 和 V.Miller 在 1985 年各自独立地提出将椭圆曲线应用于公钥密码系统。椭圆曲线公钥密码所基于的曲线性质如下：</p><p id="_5ef06ce9-1de8-01b5-191d-6a4ec1617614">——有限域上椭圆曲线在点加运算下构成有限交换群，且其阶与基域规模相近；</p><p id="_8ba5d03e-16c4-1bc4-638b-f115e0dc529b">——类似于有限域乘法群中的乘幂运算，椭圆曲线多倍点运算构成一个单向函数。</p><p id="_605c0887-9b85-5b4d-97fa-e86a1834ae77">在多倍点运算中，已知多倍点与基点，求解倍数的问题称为椭圆曲线离散对数问题。对于一般椭圆曲线的离散对数问题，目前只存在指数级计算复杂度的求解方法。与大数分解问题及有限域上离散对数问题相比，椭圆曲线离散对数问题的求解难度要大得多。因此，在相同安全程度要求下，椭圆曲线密码较其他公钥密码所需的密钥规模要小得多。</p><p id="_eab067d1-5326-61e4-05e9-995b9a6bcc37">SM2 是国家密码管理局组织制定并提出的椭圆曲线密码算法标准。GB/T 32918 的主要目标如下：</p><p id="_187b7f8b-6e35-20e0-4b41-1e1adeac01b4">——GB/T 32918.1—2016 定义和描述了 SM2 椭圆曲线密码算法的相关概念及数学基础知识，并概述了该部分同其他部分的关系。</p><p id="_558553c1-38f1-426d-96dc-b8f209796c0f">——GB/T 32918.2—2016 描述了一种基于椭圆曲线的签名算法，即 SM2 签名算法。</p><p id="_8af9e034-82dc-46fe-be39-158dbd20b8f3">——GB/T 32918.3—2016 描述了一种基于椭圆曲线的密钥交换协议，即 SM2 密钥交换协议。</p><p id="_1f92c10b-8f98-0177-9478-1443c1379dbf">——GB/T 32918.4—2016 描述了一种基于椭圆曲线的公钥加密算法，即 SM2 加密算法，该算法需使用 GB/T 32905—2016 定义的 SM3 密码杂凑算法。</p><p id="_e5877132-5b38-abd0-e581-62d531e0929c">——GB/T 32918.5—2017 给出了 SM2 算法使用的椭圆曲线参数，以及使用椭圆曲线参数进行 SM2 运算的示例结果。</p></div><div id="_8ada401e-a1a4-7f12-bfe1-4d4116ff0a1c"><h1 id="_14480380-591f-fa94-0e1a-77af7fb8f5c1"><a class="anchor" href="#_8ada401e-a1a4-7f12-bfe1-4d4116ff0a1c"></a><a class="header" href="#_8ada401e-a1a4-7f12-bfe1-4d4116ff0a1c">6　符　号</a></h1><p id="_349e6e0c-d30f-2771-ae12-d32f0251726b">下列符号适用于本文件。</p><p id="_1d2a4965-a713-e183-60a5-6824256e5471">p　大于 3 的素数。</p><p id="_558c8c25-dad4-58c6-ab9f-e4a4688794f6">a，b　F_q 中的元素，它们定义 F_q 上的一条椭圆曲线 E。</p><p id="_fa0db3f8-7da4-a2f0-2d3e-f2b75a175a7d">n　基点 G 的阶[n 是 # E(F_q)的素因子]。</p><p id="_ec513cf0-ce14-6874-802a-ee95dd3237f0">x_G　生成元的 x 坐标</p><p id="_54df540f-5a8f-d7a4-73ce-8978c6d6e73e">y_G　生成元的 y 坐标</p></div><div id="_6a4043f5-553a-a526-b7c9-c7b0610286a4"><h1 id="_da300ed7-879e-937a-da50-aa1679b95817"><a class="anchor" href="#_6a4043f5-553a-a526-b7c9-c7b0610286a4"></a><a class="header" href="#_6a4043f5-553a-a526-b7c9-c7b0610286a4">7　参数定义</a></h1><p id="_9b41031a-09ad-f342-60e8-ea2b67369f8c">SM2 使用素数域 256 位椭圆曲线。</p><p id="_028ad2bd-2791-fcc1-824d-33ff00291a49">椭圆曲线方程：y²=x³+ax+b</p><p id="_6b210995-e97e-fde5-7a0b-7dfda530bdfb">曲线参数：</p><figure id="_8fc23abe-2e88-b251-2f4b-bf741f864dc4" class="sourcecode" spellcheck="false" translation="no"><pre>p=FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />a=FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />b=28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />n=FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />x_G=32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />y_G=BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</pre><figcaption class="SourceTitle">图1</figcaption></figure></div><div id="_e20385a6-bbf8-70e8-6da0-3a860a067d8c"><h1 id="_c1bc7250-d580-212f-2325-d942312267fc"><a class="anchor" href="#_e20385a6-bbf8-70e8-6da0-3a860a067d8c"></a><a class="header" href="#_e20385a6-bbf8-70e8-6da0-3a860a067d8c">8　附录A（资料性附录） 数字签名与验证示例</a></h1><div id="_5152a059-b12f-9277-ec60-0ffb93a11a51"><h2 id="_e1c856a7-6a86-38c8-64ef-a6f718eca936"><a class="anchor" href="#_5152a059-b12f-9277-ec60-0ffb93a11a51"></a><a class="header" href="#_5152a059-b12f-9277-ec60-0ffb93a11a51">8.1　A.1 综述</a></h2>
+</div><div id="_7575f3c4-fc0b-997e-abb3-1e5d3b52952e"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_7575f3c4-fc0b-997e-abb3-1e5d3b52952e"></a><a class="header" href="#_7575f3c4-fc0b-997e-abb3-1e5d3b52952e">3　目　次</a></h1><p id="_0b8e43b0-d6d5-1450-e779-3ec7f4174dc5">前言 …… I 引言 …… II 1 范围 …… 1 2 规范性引用文件 …… 1 3 符号 …… 1 4 参数定义 …… 1 附录 A（资料性附录） 数字签名与验证示例 …… 3 附录 B（资料性附录） 密钥交换及验证示例 …… 5 附录 C（资料性附录） 消息加解密示例 …… 9 参考文献 …… 11</p></div><div id="_d3a131a7-dcc6-181b-9dca-55d0315130b7"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_d3a131a7-dcc6-181b-9dca-55d0315130b7"></a><a class="header" href="#_d3a131a7-dcc6-181b-9dca-55d0315130b7">4　前　言</a></h1><p id="_09d42bc1-86d9-fd71-0f6c-6e34308806d3">GB/T 32918《信息安全技术　SM2 椭圆曲线公钥密码算法》分为 5 个部分：</p><p id="_ad228d67-4be0-2923-31c4-9762a79c9965">——第 1 部分：总则；</p><p id="_c74cf6da-40ad-7712-69e6-96aadba6b2fb">——第 2 部分：数字签名算法；</p><p id="_9ad0534b-9387-6c49-2f11-e7f2e69488ae">——第 3 部分：密钥交换协议；</p><p id="_89a048b7-41a5-1b11-58e6-f8a629b5c9ab">——第 4 部分：公钥加密算法；</p><p id="_5b80a3d5-9d39-a8a4-cfed-f6a850aba0cf">——第 5 部分：参数定义。</p><p id="_7da86aa0-0445-c415-78f3-4501df711d39">本部分为 GB/T 32918 的第 5 部分。</p><p id="_aa2ba251-587d-5de0-4fe6-953294097607">本部分按照 GB/T 1.1—2009 给出的规则起草。</p><p id="_5ea986aa-1f10-de19-b459-3679b71397cd">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别这些专利的责任。</p><p id="_c6095aa6-ad88-82c7-ba4d-072585eb5ac5">本部分由国家密码管理局提出。</p><p id="_87c86614-5303-f9b4-e259-64cc782365e7">本部分由全国信息安全标准化技术委员会（SAC/TC 260）归口。</p><p id="_8fc0d2f9-bb4f-3916-8977-f96dd0dc59a7">本部分起草单位：北京华大信安科技有限公司、中国人民解放军信息工程大学、中国科学院数据与通信保护研究教育中心。</p><p id="_6a86bf19-c117-5a8b-db41-997d95923a06">本部分主要起草人：陈建华、祝跃飞、叶顶峰、胡磊、裴定一、彭国华、张亚娟、张振峰。</p></div><div id="_3658dac9-ed83-bfcf-ab0f-af29b14d8c6a"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_3658dac9-ed83-bfcf-ab0f-af29b14d8c6a"></a><a class="header" href="#_3658dac9-ed83-bfcf-ab0f-af29b14d8c6a">5　引　言</a></h1><p id="_2fd314ea-00eb-f8cc-7156-f21db5693a07">N.Koblitz 和 V.Miller 在 1985 年各自独立地提出将椭圆曲线应用于公钥密码系统。椭圆曲线公钥密码所基于的曲线性质如下：</p><p id="_5ef06ce9-1de8-01b5-191d-6a4ec1617614">——有限域上椭圆曲线在点加运算下构成有限交换群，且其阶与基域规模相近；</p><p id="_8ba5d03e-16c4-1bc4-638b-f115e0dc529b">——类似于有限域乘法群中的乘幂运算，椭圆曲线多倍点运算构成一个单向函数。</p><p id="_605c0887-9b85-5b4d-97fa-e86a1834ae77">在多倍点运算中，已知多倍点与基点，求解倍数的问题称为椭圆曲线离散对数问题。对于一般椭圆曲线的离散对数问题，目前只存在指数级计算复杂度的求解方法。与大数分解问题及有限域上离散对数问题相比，椭圆曲线离散对数问题的求解难度要大得多。因此，在相同安全程度要求下，椭圆曲线密码较其他公钥密码所需的密钥规模要小得多。</p><p id="_eab067d1-5326-61e4-05e9-995b9a6bcc37">SM2 是国家密码管理局组织制定并提出的椭圆曲线密码算法标准。GB/T 32918 的主要目标如下：</p><p id="_187b7f8b-6e35-20e0-4b41-1e1adeac01b4">——GB/T 32918.1—2016 定义和描述了 SM2 椭圆曲线密码算法的相关概念及数学基础知识，并概述了该部分同其他部分的关系。</p><p id="_558553c1-38f1-426d-96dc-b8f209796c0f">——GB/T 32918.2—2016 描述了一种基于椭圆曲线的签名算法，即 SM2 签名算法。</p><p id="_8af9e034-82dc-46fe-be39-158dbd20b8f3">——GB/T 32918.3—2016 描述了一种基于椭圆曲线的密钥交换协议，即 SM2 密钥交换协议。</p><p id="_1f92c10b-8f98-0177-9478-1443c1379dbf">——GB/T 32918.4—2016 描述了一种基于椭圆曲线的公钥加密算法，即 SM2 加密算法，该算法需使用 GB/T 32905—2016 定义的 SM3 密码杂凑算法。</p><p id="_e5877132-5b38-abd0-e581-62d531e0929c">——GB/T 32918.5—2017 给出了 SM2 算法使用的椭圆曲线参数，以及使用椭圆曲线参数进行 SM2 运算的示例结果。</p></div><div id="_47fcbfe3-4b0b-10d4-b837-70ebbf99e3d3"><h1 id="_14480380-591f-fa94-0e1a-77af7fb8f5c1"><a class="anchor" href="#_47fcbfe3-4b0b-10d4-b837-70ebbf99e3d3"></a><a class="header" href="#_47fcbfe3-4b0b-10d4-b837-70ebbf99e3d3">6　符　号</a></h1><p id="_349e6e0c-d30f-2771-ae12-d32f0251726b">下列符号适用于本文件。</p><p id="_8c2c224e-8c59-2267-fa11-00d851623537"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>p</mi>
+</math></span>　大于 3 的素数。</p><p id="_2a9cd176-4d55-fa36-e508-7a43c23e9e56"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>a</mi>
+  <mo>,</mo>
+  <mi>b</mi>
+</math></span>　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>q</mi>
+  </msub>
+</math></span> 中的元素，它们定义 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>q</mi>
+  </msub>
+</math></span> 上的一条椭圆曲线 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>E</mi>
+</math></span>。</p><p id="_c460945c-eea4-3958-354c-9c8d6994cb39"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span>　基点 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>G</mi>
+</math></span> 的阶[<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>n</mi>
+</math></span> 是 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>#</mi>
+  <mi>E</mi>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mi>F</mi>
+      <mi>q</mi>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+</math></span> 的素因子]。</p><p id="_6019f82c-acf3-cf84-0e76-fac8917664ac"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>x</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>　生成元的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>x</mi>
+</math></span> 坐标</p><p id="_f0ddebf7-7db7-566d-7e48-3bbee2c1ff59"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>y</mi>
+    <mi>G</mi>
+  </msub>
+</math></span>　生成元的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>y</mi>
+</math></span> 坐标</p></div><div id="_a7acdd37-ac48-2bc7-7f85-3b1ad0cff315"><h1 id="_da300ed7-879e-937a-da50-aa1679b95817"><a class="anchor" href="#_a7acdd37-ac48-2bc7-7f85-3b1ad0cff315"></a><a class="header" href="#_a7acdd37-ac48-2bc7-7f85-3b1ad0cff315">7　参数定义</a></h1><p id="_9b41031a-09ad-f342-60e8-ea2b67369f8c">SM2 使用素数域 256 位椭圆曲线。</p><p id="_c7a5b591-4657-6384-ee1c-9ba2f78a1be8">椭圆曲线方程：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p><p id="_6b210995-e97e-fde5-7a0b-7dfda530bdfb">曲线参数：</p><figure id="_8fc23abe-2e88-b251-2f4b-bf741f864dc4" class="sourcecode" spellcheck="false" translation="no"><pre>p=FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />a=FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />b=28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />n=FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />x_G=32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />y_G=BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0</pre><figcaption class="SourceTitle">图1</figcaption></figure></div><br /><div id="_0eae0a9a-d4ac-4a00-28ec-5cbec5f9091a" class="Section3"><h1 class="Annex" id="_8d942446-3782-07e8-7cb5-8ad3620b72e3"><a class="anchor" href="#_0eae0a9a-d4ac-4a00-28ec-5cbec5f9091a"></a><a class="header" href="#_0eae0a9a-d4ac-4a00-28ec-5cbec5f9091a"><b>附  录  A</b><br />（资料性）<br /><br /><b>数字签名与验证示例</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　数字签名与验证示例</p><div id="_d86dd642-c723-e006-847f-18e69e936dca"><h2 id="_a6ba8a33-b60f-a7a1-873e-1c2ecdf01cbe"><a class="anchor" href="#_d86dd642-c723-e006-847f-18e69e936dca"></a><a class="header" href="#_d86dd642-c723-e006-847f-18e69e936dca">A.1　综述</a></h2>
 
-<p id="_b2e23327-436e-34d6-9183-973f0375f376">本附录选用 GB/T 32905—2016 给出的密码杂凑算法，其输入是长度小于 2⁶⁴ 的消息比特串，输出是长度为 256 比特的杂凑值，记为 H₂₅₆（　）。</p>
+<p id="_1c633d8c-255f-ac10-9de1-c5d14cc779d5">本附录选用 GB/T 32905—2016 给出的密码杂凑算法，其输入是长度小于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>64</mn>
+  </msup>
+</math></span> 的消息比特串，输出是长度为 256 比特的杂凑值，记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>。</p>
 
-<p id="_ae899a54-0e19-14b2-4de8-bd4e51a0195a">本附录使用 GB/T 32918.2—2016 规定的数字签名算法计算得到各步骤中的相应数值。</p>
+<p id="_7bea429c-2ee8-cf63-7dcd-df2a5c5075b6">本附录使用 GB/T 32918.2—2016 规定的数字签名算法计算得到各步骤中的相应数值。</p>
 
-<p id="_00b4e917-c63d-c6b5-1455-cfac676b7303">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+<p id="_ac61626c-37b0-0cfb-0a5d-40756e68e2e1">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
 
-<p id="_87b1f0cd-4d32-2bf9-6f25-3ca7eb37ee3e">本附录中，消息采用 GB/T 1988 编码。</p>
+<p id="_d394a2b7-daf9-fb51-ff28-cd5338f91fae">本附录中，消息采用 GB/T 1988 编码。</p>
 
-<p id="_db898fc2-4dcb-6683-3978-6aaae32f9e9f">设 ID_A 的 GB/T 1988 为：31323334 35363738 31323334 35363738。ENTL_A=0080。</p>
-</div><div id="_b68dd562-9572-9bfc-d6f6-e8fe700ec635"><h2 id="_52607a79-e84d-6615-4481-b33442f3e3c9"><a class="anchor" href="#_b68dd562-9572-9bfc-d6f6-e8fe700ec635"></a><a class="header" href="#_b68dd562-9572-9bfc-d6f6-e8fe700ec635">8.2　A.2 SM2 椭圆曲线数字签名</a></h2>
+<p id="_9735da2c-61d1-5a83-1a17-04fe0cdf744a">设 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>A</mi>
+  </msub>
+</math></span> 的 GB/T 1988 为：31323334 35363738 31323334 35363738。<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ENTL</mtext>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mn>80</mn>
+</math></span>。</p>
+</div><div id="_67202178-dca5-26d6-7675-109ee4d0870f"><h2 id="_5af9e741-1417-2939-b9a2-67152d6f1b34"><a class="anchor" href="#_67202178-dca5-26d6-7675-109ee4d0870f"></a><a class="header" href="#_67202178-dca5-26d6-7675-109ee4d0870f">A.2　SM2 椭圆曲线数字签名</a></h2>
 
-<p id="_7070c6ff-0930-9be6-e5fc-aea1ec6020dd">椭圆曲线方程为：y²=x³+ax+b</p>
+<p id="_6ca2b5e9-fee1-cc30-01a8-1759457fdbd2">椭圆曲线方程为：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p>
 
-<p id="_097abc66-bffa-109f-77d5-4aaaeaad9295">示例 1：F_p-256</p>
+<p id="_05bba49b-2edb-b3c4-5884-4af36cf7fd08">示例 1：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+  <mo>−</mo>
+  <mn>256</mn>
+</math></span></p>
 
-<figure id="_afbe3d2e-a5e9-1b23-eb35-5daca861a90a" class="sourcecode" spellcheck="false" translation="no"><pre>素数 p:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />系数 a:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />系数 b:28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />基点 G=(x_G, y_G)，其阶记为 n。<br />坐标 x_G:32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />坐标 y_G:BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0<br />阶 n:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />待签名的消息 M：message digest<br />M 的 GB/T 1988 编码的 16 进制表示：6D65737361676520646967657374<br />私钥 d_A:3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8<br />公钥 P_A=(x_A, y_A)：<br />坐标 x_A:09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020<br />坐标 y_A:CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13<br />杂凑值 Z_A=H₂₅₆（ENTL_A‖ID_A‖a‖b‖x_G‖y_G‖x_A‖y_A）。<br />Z_A:B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3<br />签名各步骤中的有关值：<br />M̄=Z_A‖M：<br />B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3<br />6D657373 61676520 64696765 7374<br />密码杂凑算法值 e=H₂₅₆(M̄)：F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31<br />F4486FDF C0D28640<br />产生随机数 k:59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D<br />EAC1BC21<br />计算椭圆曲线点 (x₁, y₁)=[k]G：<br />坐标 x₁:04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />坐标 y₁:E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</pre><figcaption class="SourceTitle">图2</figcaption></figure>
-
-
-<figure id="_dded05f4-33b1-91cb-dac4-137085bd7f37" class="sourcecode" spellcheck="false" translation="no"><pre>计算 r=(e+x₁)mod n：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC<br />EEE720B3<br />(1+d_A)⁻¹:4DFE9D9C 1F5901D4 E6F58E4E C3D04567 822D2550 F9B88E82 6D1B5B3A B9CD0FE0<br />计算 s=((1+d_A)⁻¹·(k-r·d_A))mod n：B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD<br />1F7F42D4 840B69C4 85BBC1AA<br />消息 M 的签名为（r,s）：<br />值 r:F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3<br />值 s:B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD 1F7F42D4 840B69C4 85BBC1AA<br />验证各步骤中的有关值：<br />密码杂凑算法值 e′=H₂₅₆(M̄′):F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31<br />F4486FDF C0D28640<br />计算 t=(r′+s′)mod n：A756E531 27F3F43B 851C47CF EEFD9E43 A2D133CA 258EF4EA 73FBF468<br />3ACDA13A<br />计算椭圆曲线点 (x₀′, y₀′)=[s′]G：<br />坐标 x₀′:2B9CE14E 3C8D1FFC 46D693FA 0B54F2BD C4825A50 6607655D E22894B5 C99D3746<br />坐标 y₀′:277BFE04 D1E526B4 E1C32726 435761FB CE0997C2 6390919C 4417B3A0 A8639A59<br />计算椭圆曲线点 (x₀″, y₀″)=[t]P_A：<br />坐标 x₀″:FDAC1EFA A770E463 5885CA1B BFB360A5 84B238FB 2902ECF0 9DDC935F 60BF4F9B<br />坐标 y₀″:B89AA926 3D5632F6 EE82222E 4D63198E 78E095C2 4042CBE7 15C23F71 1422D74C<br />计算椭圆曲线点 (x₁′, y₁′)=[s′]G+[t]P_A：<br />坐标 x₁′:04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />坐标 y₁′:E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0<br />计算 R=(e′+x₁′)mod n：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC<br />EEE720B3</pre><figcaption class="SourceTitle">图3</figcaption></figure>
-
-</div></div><div id="_bd43df70-a057-c91d-b105-3591f26005b6"><h1 id="_55d4bcf8-476b-e7bd-d0e8-a2a29fd62deb"><a class="anchor" href="#_bd43df70-a057-c91d-b105-3591f26005b6"></a><a class="header" href="#_bd43df70-a057-c91d-b105-3591f26005b6">9　附录B（资料性附录） 密钥交换及验证示例</a></h1><div id="_aff7cbea-d4b1-4547-a57f-89743699f830"><h2 id="_1ab83448-e29c-10e5-4f17-7c555936b015"><a class="anchor" href="#_aff7cbea-d4b1-4547-a57f-89743699f830"></a><a class="header" href="#_aff7cbea-d4b1-4547-a57f-89743699f830">9.1　B.1 一般要求</a></h2>
-
-<p id="_644a42c9-0093-940d-5510-74df8685ecac">本附录选用 GB/T 32905—2016 给出的密码杂凑算法，其输入是长度小于 2⁶⁴ 的消息比特串，输出是长度为 256 比特的杂凑值，记为 H₂₅₆（　）。</p>
-
-<p id="_a2444651-f479-edc5-00a1-2c07225b8d04">本附录使用 GB/T 32918.3—2016 规定的密钥交换协议计算得到各步骤中的相应数值。</p>
-
-<p id="_95530c38-ede7-30db-c0b5-ece4b097c7af">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
-
-<p id="_5bf0059c-d898-5ca3-6fd0-151c1db35043">设 ID_A 的 GB/T 1988 编码为：31323334 35363738 31323334 35363738。ENTL_A=0080。</p>
-
-<p id="_5e593536-55f9-a8fe-f56e-9c276fe33e9e">设 ID_B 的 GB/T 1988 编码为：31323334 35363738 31323334 35363738。ENTL_B=0080。</p>
-</div><div id="_71a57276-d76d-7f38-a283-597d94e7206e"><h2 id="_76ead968-ff7f-3f22-82b9-3a71b27cd791"><a class="anchor" href="#_71a57276-d76d-7f38-a283-597d94e7206e"></a><a class="header" href="#_71a57276-d76d-7f38-a283-597d94e7206e">9.2　B.2 SM2 椭圆曲线密钥交换协议</a></h2>
-
-<p id="_f8dca0ac-61a2-aedc-3ec4-819bcbb93bd4">椭圆曲线方程为：y²=x³+ax+b</p>
-
-<p id="_106da87d-345e-a56d-a797-c2422946ad6f">示例 1：F_p-256</p>
-
-<figure id="_c4a3869b-75ab-789d-9ce0-ea2d32ecb4bf" class="sourcecode" spellcheck="false" translation="no"><pre>素数 p:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />系数 a:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />系数 b:28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />余因子 h:1<br />基点 G=(x_G, y_G)，其阶记为 n。<br />坐标 x_G:32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />坐标 y_G:BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0<br />阶 n:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />用户 A 的私钥 d_A:81EB26E9 41BB5AF1 6DF11649 5F906952 72AE2CD6 3D6C4AE1 678418BE<br />48230029<br />用户 A 的公钥 P_A=(x_A, y_A)：<br />坐标 x_A:160E1289 7DF4EDB6 1DD812FE B96748FB D3CCF4FF E26AA6F6 DB9540AF 49C94232<br />坐标 y_A:4A7DAD08 BB9A4595 31694BEB 20AA489D 6649975E 1BFCF8C4 741B78B4 B223007F<br />用户 B 的私钥 d_B:78512991 7D45A9EA 5437A593 56B82338 EAADDA6C EB199088 F14AE10D<br />EFA229B5<br />用户 B 的公钥 P_B=(x_B, y_B)：<br />坐标 x_B:6AE848C5 7C53C7B1 B5FA99EB 2286AF07 8BA64C64 591B8B56 6F7357D5 76F16DFB<br />坐标 y_B:EE489D77 1621A27B 36C5C799 2062E9CD 09A92643 86F3FBEA 54DFF693 05621C4D<br />杂凑值 Z_A=H₂₅₆（ENTL_A‖ID_A‖a‖b‖x_G‖y_G‖x_A‖y_A）。<br />Z_A:3B85A571 79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1<br />杂凑值 Z_B=H₂₅₆（ENTL_B‖ID_B‖a‖b‖x_G‖y_G‖x_B‖y_B）。<br />Z_B:79C988D6 3229D97E F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7<br />密钥交换 A1～A3 步骤中的有关值：<br />产生随机数 r_A:D4DE1547 4DB74D06 491C440D 305E0124 00990F3E 390C7E87 153C12DB 2EA60BB3<br />计算椭圆曲线点 R_A=[r_A]G=(x₁, y₁)：<br />坐标 x₁:64CED1BD BC99D590 049B434D 0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E<br />坐标 y₁:376629C7 AB21E7DB 26092249 9DDB118F 07CE8EAA E3E7720A FEF6A5CC 062070C0<br />密钥交换 B1～B9 步骤中的有关值：<br />产生随机数 r_B:7E071248 14B30948 9125EAED 10111316 4EBF0F34 58C5BD88 335C1F9D 596243D6<br />计算椭圆曲线点 R_B=[r_B]G=(x₂, y₂)：<br />坐标 x₂:ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C DB14CCCC DB0A9047 1F9BD707<br />坐标 y₂:2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39 FC87181E 1A1B46FE<br />取 x̄₂=2¹²⁷+(x₂ &#x26; (2¹²⁷−1)):FDC2802C DB14CCCC DB0A9047 1F9BD707<br />计算 t_B=(d_B+x̄₂·r_B) mod n：<br />D0429637 F5A6D5D1 E6C54523 5169DF85 23116306 0A654ECB A0F657FD 629E8DD9<br />取 x̄₁=2¹²⁷+(x₁ &#x26; (2¹²⁷−1)):CF608A5D B8FE5CE0 7F150269 40BAE40E<br />计算椭圆曲线点 [x̄₁]R_A=(x_A0, y_A0)：<br />坐标 x_A0:8D62DAF7 DC084E4A 85D32214 68605854 5837BDC2 2D6E9AFE 015828A8 E1094EC2<br />坐标 y_A0:564DC0FA 639B2967 E65F3448 CA06627E F3FE67C2 1561C5BE BB399552 29A84760<br />计算椭圆曲线点 P_A+[x̄₁]R_A=(x_A1, y_A1)：<br />坐标 x_A1:85C40F88 CECA80E3 8172093F C4BA4581 88E7C58A F81CF2AF 454EC431 43E55615<br />坐标 y_A1:8C152CB0 A131C958 C279DEBE CC6AB739 6A7BC875 FC801BB2 94C284F4 7F65F6ED<br />计算 V=[h·t_B](P_A+[x̄₁]R_A)=(x_V, y_V)：<br />坐标 x_V:C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F<br />坐标 y_V:3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />计算 K_B=KDF(x_V‖y_V‖Z_A‖Z_B,klen)：<br />x_V‖y_V‖Z_A‖Z_B：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B<br />191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E<br />513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C<br />A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7<br />klen=128<br />共享密钥 K_B:6C893473 54DE2484 C60B4AB1 FDE4C6E5<br />计算选项 S_B=Hash(0x02‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />0x02‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />选项 S_B:D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB<br />密钥交换 A4～A10 步骤中的有关值：<br />取 x̄₁=2¹²⁷+(x₁ &#x26; (2¹²⁷−1)):CF608A5D B8FE5CE0 7F150269 40BAE40E<br />计算 t_A=(d_A+x̄₁·r_A) mod n:3D68C0C0 6DC40F17 B9DDFE00 93D3C0E4 969ED112 4A187FA8<br />AD02F81E 3C11CCE6</pre><figcaption class="SourceTitle">图4</figcaption></figure>
-
-
-<figure id="_f89f2807-615f-148f-562b-fb85dc242336" class="sourcecode" spellcheck="false" translation="no"><pre>取 x̄₂=2¹²⁷+(x₂&#x26;(2¹²⁷−1)):FDC2802C DB14CCCC DB0A9047 1F9BD707<br />计算椭圆曲线点[x̄₂]R_B=(x_B0, y_B0)：<br />坐标 x_B0:DA68EF84 FE616D92 438BBE69 BCC52DB9 CE5CBEA9 93944CBC 331BA26D 6082E912<br />坐标 y_B0:4831E862 898B4356 32D8FFA0 1869CD65 645822BD D3B4E9E0 46BCAB85 6F02F110<br />计算椭圆曲线点 P_B+[x̄₂]R_B=(x_B1, y_B1)：<br />坐标 x_B1:FE7C111C C3E628E3 FE709DF2 E6E331CD C2A3A30E EA0CDC3C D10C0759 EAB15199<br />坐标 y_B1:12D6F496 361948C9 EC67E603 DF93C008 86EFAEEA C591C2D5 D16B67F2 FE1AD77E<br />计算 U=[h·t_A](P_B+[x̄₂]R_B)=(x_U, y_U)：<br />坐标 x_U:C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F<br />坐标 y_U:3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />计算 K_A=KDF(x_U‖y_U‖Z_A‖Z_B,klen)：<br />x_U‖y_U‖Z_A‖Z_B：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B<br />191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E<br />513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C<br />A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7<br />klen=128<br />共享密钥 K_A:6C893473 54DE2484 C60B4AB1 FDE4C6E5<br />计算选项 S₁=Hash(0x02‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />0x02‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />选项 S₁:D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB<br />计算选项 S_A=Hash(0x03‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂):90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B<br />627D4F4D D047B7F6<br />0x03‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</pre><figcaption class="SourceTitle">图5</figcaption></figure>
-
-
-<figure id="_905cf3b2-444b-77a6-d664-5fea27f8b4b7" class="sourcecode" spellcheck="false" translation="no"><pre>选项 S_A:18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88<br />密钥交换 B10 步骤中的有关值：<br />计算选项 S₂=Hash(0x03‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂):90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B<br />627D4F4D D047B7F6<br />0x03‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂):<br />03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />选项 S₂:18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88</pre><figcaption class="SourceTitle">图6</figcaption></figure>
-
-</div></div><div id="_3dcc2b81-9b57-ed3e-ec03-9311ba28feeb"><h1 id="_7be91c71-5a43-19e2-09b0-d8c9316aee99"><a class="anchor" href="#_3dcc2b81-9b57-ed3e-ec03-9311ba28feeb"></a><a class="header" href="#_3dcc2b81-9b57-ed3e-ec03-9311ba28feeb">10　附录C（资料性附录） 消息加解密示例</a></h1><div id="_f2546032-4159-f569-81cb-94f46b4bcc23"><h2 id="_7c01567a-a9e0-2856-f452-64495bb1de2c"><a class="anchor" href="#_f2546032-4159-f569-81cb-94f46b4bcc23"></a><a class="header" href="#_f2546032-4159-f569-81cb-94f46b4bcc23">10.1　C.1 一般要求</a></h2>
-
-<p id="_e5456e59-d6cc-7efb-3dfc-0fab02290d56">本附录选用 GB/T 32905—2016 给出的密码杂凑算法，其输入是长度小于 2⁶⁴ 的消息比特串，输出是长度为 256 比特的杂凑值，记为 H₂₅₆（　）。</p>
-
-<p id="_af98fb6d-a128-af46-f68f-1d436b97f01d">本附录使用 GB/T 32918.4—2016 规定的公钥加密算法计算得到各步骤中的相应数值。</p>
-
-<p id="_2cfd9d6b-a9aa-642f-0474-43e0abcf508b">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
-
-<p id="_d6817c10-9eb5-526d-a544-011a37d2319c">本附录中，明文采用 GB/T 1988 编码。</p>
-</div><div id="_4478f1b9-11c0-28ef-fbaf-abcdd8e61b77"><h2 id="_f054d50c-50e5-3639-6358-f57a8f9a1162"><a class="anchor" href="#_4478f1b9-11c0-28ef-fbaf-abcdd8e61b77"></a><a class="header" href="#_4478f1b9-11c0-28ef-fbaf-abcdd8e61b77">10.2　C.2 SM2 椭圆曲线消息加解密</a></h2>
-
-<p id="_4b44f3e5-6a61-9cc5-ec8e-eaed53e910b2">椭圆曲线方程为：y²=x³+ax+b</p>
-
-<p id="_d9fc72a5-107d-6a72-484c-6a4fcc95ecd0">示例：F_p-256</p>
-
-<figure id="_27b7d303-738f-de06-72b5-b3982a71f375" class="sourcecode" spellcheck="false" translation="no"><pre>素数 p:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />系数 a:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />系数 b:28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />基点 G=(x_G, y_G)，其阶记为 n。<br />坐标 x_G:32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />坐标 y_G:BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0<br />阶 n:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />待加密的消息 M：encryption standard<br />消息 M 的 16 进制表示：656E63 72797074 696F6E20 7374616E 64617264<br />私钥 d_B:3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8<br />公钥 P_B=(x_B, y_B)为：<br />坐标 x_B:09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020<br />坐标 y_B:CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13<br />加密各步骤中的有关值：<br />产生随机数 k:59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D EAC1BC21<br />计算椭圆曲线点 C₁=[k]G=(x₁, y₁)：<br />坐标 x₁:04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />坐标 y₁:E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0<br />在此 C₁ 选用未压缩的表示形式，点转换成字节串的形式为 PC‖x₁‖y₁，其中 PC 为单一字节且 PC=04，仍记为 C₁。<br />计算椭圆曲线点[k]P_B=(x₂, y₂)：<br />坐标 x₂:335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D<br />坐标 y₂:AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9<br />消息 M 的比特长度 klen=152<br />计算 t=KDF(x₂‖y₂,klen):44E60F DBF0BAE8 14376653 74BEF267 49046C9E<br />计算 C₂=M⊕t:21886C A989CA9C 7D580873 07CA9309 2D651EFA<br />计算 C₃=Hash(x₂‖M‖y₂)：</pre><figcaption class="SourceTitle">图7</figcaption></figure>
+<figure id="_3ce7ecd6-6519-b636-52a9-d183cc4d9d37" class="sourcecode" spellcheck="false" translation="no"><pre>素数 p:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />系数 a:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />系数 b:28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />基点 G=(x_G, y_G)，其阶记为 n。<br />坐标 x_G:32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />坐标 y_G:BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0<br />阶 n:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />待签名的消息 M：message digest<br />M 的 GB/T 1988 编码的 16 进制表示：6D65737361676520646967657374<br />私钥 d_A:3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8<br />公钥 P_A=(x_A, y_A)：<br />坐标 x_A:09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020<br />坐标 y_A:CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13<br />杂凑值 Z_A=H₂₅₆（ENTL_A‖ID_A‖a‖b‖x_G‖y_G‖x_A‖y_A）。<br />Z_A:B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3<br />签名各步骤中的有关值：<br />M̄=Z_A‖M：<br />B2E14C5C 79C6DF5B 85F4FE7E D8DB7A26 2B9DA7E0 7CCB0EA9 F4747B8C CDA8A4F3<br />6D657373 61676520 64696765 7374<br />密码杂凑算法值 e=H₂₅₆(M̄)：F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31<br />F4486FDF C0D28640<br />产生随机数 k:59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D<br />EAC1BC21<br />计算椭圆曲线点 (x₁, y₁)=[k]G：<br />坐标 x₁:04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />坐标 y₁:E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0</pre><figcaption class="SourceTitle">图A。1</figcaption></figure>
 
 
-<figure id="_0e20c008-b412-7aa6-679c-e4440cf156be" class="sourcecode" spellcheck="false" translation="no"><pre>x₂‖M‖y₂：<br />335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D<br />656E6372 79707469 6F6E2073 74616E64 617264AB 743EBCFB 22D64F7B 6AB791F7<br />0658F25B 48FA93E5 4064FDBF BED3F0BD 847AC9<br />C₃:59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766<br />输出密文 M=C₁‖C₃‖C₂：<br />04 04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0<br />59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766<br />21886CA9 89CA9C7D 58087307 CA93092D 651EFA<br />解密各步骤中的有关值：<br />计算椭圆曲线点[d_B]C₁=(x₂,y₂)：<br />坐标 x₂:335E18D7 51E51F040 E27D4681 38B7AB1D C86AD7F9 81D7D416 222FD6AB 3ED230D<br />坐标 y₂:AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9<br />计算 t=KDF(x₂‖y₂,klen):44E60F DBF0BAE8 14376653 74BEF267 49046C9E<br />计算 M′=C₂⊕t:656E63 72797074 696F6E20 7374616E 64617264<br />计算 u=Hash(x₂‖M′‖y₂):<br />59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766<br />明文 M′:656E63 72797074 696F6E20 7374616E 64617264，即为：encryption standard</pre><figcaption class="SourceTitle">图8</figcaption></figure>
+<figure id="_a3c485b7-60c5-4055-964f-fa343a2b9bf1" class="sourcecode" spellcheck="false" translation="no"><pre>计算 r=(e+x₁)mod n：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC<br />EEE720B3<br />(1+d_A)⁻¹:4DFE9D9C 1F5901D4 E6F58E4E C3D04567 822D2550 F9B88E82 6D1B5B3A B9CD0FE0<br />计算 s=((1+d_A)⁻¹·(k-r·d_A))mod n：B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD<br />1F7F42D4 840B69C4 85BBC1AA<br />消息 M 的签名为（r,s）：<br />值 r:F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC EEE720B3<br />值 s:B1B6AA29 DF212FD8 763182BC 0D421CA1 BB9038FD 1F7F42D4 840B69C4 85BBC1AA<br />验证各步骤中的有关值：<br />密码杂凑算法值 e′=H₂₅₆(M̄′):F0B43E94 BA45ACCA ACE692ED 534382EB 17E6AB5A 19CE7B31<br />F4486FDF C0D28640<br />计算 t=(r′+s′)mod n：A756E531 27F3F43B 851C47CF EEFD9E43 A2D133CA 258EF4EA 73FBF468<br />3ACDA13A<br />计算椭圆曲线点 (x₀′, y₀′)=[s′]G：<br />坐标 x₀′:2B9CE14E 3C8D1FFC 46D693FA 0B54F2BD C4825A50 6607655D E22894B5 C99D3746<br />坐标 y₀′:277BFE04 D1E526B4 E1C32726 435761FB CE0997C2 6390919C 4417B3A0 A8639A59<br />计算椭圆曲线点 (x₀″, y₀″)=[t]P_A：<br />坐标 x₀″:FDAC1EFA A770E463 5885CA1B BFB360A5 84B238FB 2902ECF0 9DDC935F 60BF4F9B<br />坐标 y₀″:B89AA926 3D5632F6 EE82222E 4D63198E 78E095C2 4042CBE7 15C23F71 1422D74C<br />计算椭圆曲线点 (x₁′, y₁′)=[s′]G+[t]P_A：<br />坐标 x₁′:04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />坐标 y₁′:E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0<br />计算 R=(e′+x₁′)mod n：F5A03B06 48D2C463 0EEAC513 E1BB81A1 5944DA38 27D5B741 43AC7EAC<br />EEE720B3</pre><figcaption class="SourceTitle">图A。2</figcaption></figure>
+
+</div></div><br /><div id="_3b83a738-b27f-41da-1e34-1104558113c1" class="Section3"><h1 class="Annex" id="_c03a6887-6a4f-6f7d-fe18-bcf84cf64198"><a class="anchor" href="#_3b83a738-b27f-41da-1e34-1104558113c1"></a><a class="header" href="#_3b83a738-b27f-41da-1e34-1104558113c1"><b>附  录  B</b><br />（资料性）<br /><br /><b>密钥交换及验证示例</b></a></h1><p style="display:none;" class="variant-title-toc">附录B　密钥交换及验证示例</p><div id="_ea5d90fc-e410-8ec4-fd4f-55ea804d9cc5"><h2 id="_5f842732-604e-5682-8fb1-9d7bbeef92fc"><a class="anchor" href="#_ea5d90fc-e410-8ec4-fd4f-55ea804d9cc5"></a><a class="header" href="#_ea5d90fc-e410-8ec4-fd4f-55ea804d9cc5">B.1　一般要求</a></h2>
+
+<p id="_3004a4a4-4db1-a5c0-6557-79083bd7edcb">本附录选用 GB/T 32905—2016 给出的密码杂凑算法，其输入是长度小于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>64</mn>
+  </msup>
+</math></span> 的消息比特串，输出是长度为 256 比特的杂凑值，记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>。</p>
+
+<p id="_82dbb652-3a2d-0415-47e9-d6d0a783470b">本附录使用 GB/T 32918.3—2016 规定的密钥交换协议计算得到各步骤中的相应数值。</p>
+
+<p id="_946fd44c-d4b4-90c3-ce98-cf0c9a7ec7ce">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+
+<p id="_574af961-956d-f811-70c2-c8839c9461a2">设 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>A</mi>
+  </msub>
+</math></span> 的 GB/T 1988 编码为：31323334 35363738 31323334 35363738。<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ENTL</mtext>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mn>80</mn>
+</math></span>。</p>
+
+<p id="_742ef557-3bed-93f3-6793-b6fa58850aad">设 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ID</mtext>
+    <mi>B</mi>
+  </msub>
+</math></span> 的 GB/T 1988 编码为：31323334 35363738 31323334 35363738。<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>ENTL</mtext>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mn>80</mn>
+</math></span>。</p>
+</div><div id="_ceffe36f-1c58-7f15-9f89-6f180f62822b"><h2 id="_fc8f2329-df94-776c-8ecf-23f9f61455b6"><a class="anchor" href="#_ceffe36f-1c58-7f15-9f89-6f180f62822b"></a><a class="header" href="#_ceffe36f-1c58-7f15-9f89-6f180f62822b">B.2　SM2 椭圆曲线密钥交换协议</a></h2>
+
+<p id="_b7b893d8-924e-2347-f7e9-b1f9e41613ed">椭圆曲线方程为：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p>
+
+<p id="_4a6a4ccc-78af-3a4b-b75d-ae3c8e024735">示例 1：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+  <mo>−</mo>
+  <mn>256</mn>
+</math></span></p>
+
+<figure id="_649874a1-1e2e-ca31-8503-291d80f285f5" class="sourcecode" spellcheck="false" translation="no"><pre>素数 p:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />系数 a:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />系数 b:28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />余因子 h:1<br />基点 G=(x_G, y_G)，其阶记为 n。<br />坐标 x_G:32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />坐标 y_G:BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0<br />阶 n:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />用户 A 的私钥 d_A:81EB26E9 41BB5AF1 6DF11649 5F906952 72AE2CD6 3D6C4AE1 678418BE<br />48230029<br />用户 A 的公钥 P_A=(x_A, y_A)：<br />坐标 x_A:160E1289 7DF4EDB6 1DD812FE B96748FB D3CCF4FF E26AA6F6 DB9540AF 49C94232<br />坐标 y_A:4A7DAD08 BB9A4595 31694BEB 20AA489D 6649975E 1BFCF8C4 741B78B4 B223007F<br />用户 B 的私钥 d_B:78512991 7D45A9EA 5437A593 56B82338 EAADDA6C EB199088 F14AE10D<br />EFA229B5<br />用户 B 的公钥 P_B=(x_B, y_B)：<br />坐标 x_B:6AE848C5 7C53C7B1 B5FA99EB 2286AF07 8BA64C64 591B8B56 6F7357D5 76F16DFB<br />坐标 y_B:EE489D77 1621A27B 36C5C799 2062E9CD 09A92643 86F3FBEA 54DFF693 05621C4D<br />杂凑值 Z_A=H₂₅₆（ENTL_A‖ID_A‖a‖b‖x_G‖y_G‖x_A‖y_A）。<br />Z_A:3B85A571 79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1<br />杂凑值 Z_B=H₂₅₆（ENTL_B‖ID_B‖a‖b‖x_G‖y_G‖x_B‖y_B）。<br />Z_B:79C988D6 3229D97E F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7<br />密钥交换 A1～A3 步骤中的有关值：<br />产生随机数 r_A:D4DE1547 4DB74D06 491C440D 305E0124 00990F3E 390C7E87 153C12DB 2EA60BB3<br />计算椭圆曲线点 R_A=[r_A]G=(x₁, y₁)：<br />坐标 x₁:64CED1BD BC99D590 049B434D 0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E<br />坐标 y₁:376629C7 AB21E7DB 26092249 9DDB118F 07CE8EAA E3E7720A FEF6A5CC 062070C0<br />密钥交换 B1～B9 步骤中的有关值：<br />产生随机数 r_B:7E071248 14B30948 9125EAED 10111316 4EBF0F34 58C5BD88 335C1F9D 596243D6<br />计算椭圆曲线点 R_B=[r_B]G=(x₂, y₂)：<br />坐标 x₂:ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C DB14CCCC DB0A9047 1F9BD707<br />坐标 y₂:2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39 FC87181E 1A1B46FE<br />取 x̄₂=2¹²⁷+(x₂ &#x26; (2¹²⁷−1)):FDC2802C DB14CCCC DB0A9047 1F9BD707<br />计算 t_B=(d_B+x̄₂·r_B) mod n：<br />D0429637 F5A6D5D1 E6C54523 5169DF85 23116306 0A654ECB A0F657FD 629E8DD9<br />取 x̄₁=2¹²⁷+(x₁ &#x26; (2¹²⁷−1)):CF608A5D B8FE5CE0 7F150269 40BAE40E<br />计算椭圆曲线点 [x̄₁]R_A=(x_A0, y_A0)：<br />坐标 x_A0:8D62DAF7 DC084E4A 85D32214 68605854 5837BDC2 2D6E9AFE 015828A8 E1094EC2<br />坐标 y_A0:564DC0FA 639B2967 E65F3448 CA06627E F3FE67C2 1561C5BE BB399552 29A84760<br />计算椭圆曲线点 P_A+[x̄₁]R_A=(x_A1, y_A1)：<br />坐标 x_A1:85C40F88 CECA80E3 8172093F C4BA4581 88E7C58A F81CF2AF 454EC431 43E55615<br />坐标 y_A1:8C152CB0 A131C958 C279DEBE CC6AB739 6A7BC875 FC801BB2 94C284F4 7F65F6ED<br />计算 V=[h·t_B](P_A+[x̄₁]R_A)=(x_V, y_V)：<br />坐标 x_V:C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F<br />坐标 y_V:3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />计算 K_B=KDF(x_V‖y_V‖Z_A‖Z_B,klen)：<br />x_V‖y_V‖Z_A‖Z_B：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B<br />191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E<br />513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C<br />A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7<br />klen=128<br />共享密钥 K_B:6C893473 54DE2484 C60B4AB1 FDE4C6E5<br />计算选项 S_B=Hash(0x02‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />0x02‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />选项 S_B:D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB<br />密钥交换 A4～A10 步骤中的有关值：<br />取 x̄₁=2¹²⁷+(x₁ &#x26; (2¹²⁷−1)):CF608A5D B8FE5CE0 7F150269 40BAE40E<br />计算 t_A=(d_A+x̄₁·r_A) mod n:3D68C0C0 6DC40F17 B9DDFE00 93D3C0E4 969ED112 4A187FA8<br />AD02F81E 3C11CCE6</pre><figcaption class="SourceTitle">图B。1</figcaption></figure>
+
+
+<figure id="_758f3286-0dc6-65f5-e119-f4ac22a33714" class="sourcecode" spellcheck="false" translation="no"><pre>取 x̄₂=2¹²⁷+(x₂&#x26;(2¹²⁷−1)):FDC2802C DB14CCCC DB0A9047 1F9BD707<br />计算椭圆曲线点[x̄₂]R_B=(x_B0, y_B0)：<br />坐标 x_B0:DA68EF84 FE616D92 438BBE69 BCC52DB9 CE5CBEA9 93944CBC 331BA26D 6082E912<br />坐标 y_B0:4831E862 898B4356 32D8FFA0 1869CD65 645822BD D3B4E9E0 46BCAB85 6F02F110<br />计算椭圆曲线点 P_B+[x̄₂]R_B=(x_B1, y_B1)：<br />坐标 x_B1:FE7C111C C3E628E3 FE709DF2 E6E331CD C2A3A30E EA0CDC3C D10C0759 EAB15199<br />坐标 y_B1:12D6F496 361948C9 EC67E603 DF93C008 86EFAEEA C591C2D5 D16B67F2 FE1AD77E<br />计算 U=[h·t_A](P_B+[x̄₂]R_B)=(x_U, y_U)：<br />坐标 x_U:C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F<br />坐标 y_U:3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />计算 K_A=KDF(x_U‖y_U‖Z_A‖Z_B,klen)：<br />x_U‖y_U‖Z_A‖Z_B：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3252B35B<br />191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7 3B85A571 79E11E7E<br />513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E F19FE02C<br />A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7<br />klen=128<br />共享密钥 K_A:6C893473 54DE2484 C60B4AB1 FDE4C6E5<br />计算选项 S₁=Hash(0x02‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />0x02‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />02 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />选项 S₁:D3A0FE15 DEE185CE AE907A6B 595CC32A 266ED7B3 367E9983 A896DC32 FA20F8EB<br />计算选项 S_A=Hash(0x03‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂):90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B<br />627D4F4D D047B7F6<br />0x03‖y_U‖Hash(x_U‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂)：<br />03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6</pre><figcaption class="SourceTitle">图B。2</figcaption></figure>
+
+
+<figure id="_27167705-466a-f921-4117-d831a8e396fe" class="sourcecode" spellcheck="false" translation="no"><pre>选项 S_A:18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88<br />密钥交换 B10 步骤中的有关值：<br />计算选项 S₂=Hash(0x03‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂))：<br />x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂：<br />C558B44B EE5301D9 F52B44D9 39BB5958 4D75B903 4DD6A9FC 82687210 9A65739F 3B85A571<br />79E11E7E 513AA622 991F2CA7 4D1807A0 BD4D4B38 F90987A1 7AC245B1 79C988D6 3229D97E<br />F19FE02C A1056E01 E6A7411E D24694AA 8F834F4A 4AB022F7 64CED1BD BC99D590 049B434D<br />0FD73428 CF608A5D B8FE5CE0 7F150269 40BAE40E 376629C7 AB21E7DB 26092249 9DDB118F<br />07CE8EAA E3E7720A FEF6A5CC 062070C0 ACC27688 A6F7B706 098BC91F F3AD1BFF 7DC2802C<br />DB14CCCC DB0A9047 1F9BD707 2FEDAC04 94B2FFC4 D6853876 C79B8F30 1C6573AD 0AA50F39<br />FC87181E 1A1B46FE<br />Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂):90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B<br />627D4F4D D047B7F6<br />0x03‖y_V‖Hash(x_V‖Z_A‖Z_B‖x₁‖y₁‖x₂‖y₂):<br />03 3252B35B 191D8AE0 1CD122C0 25204334 C5EACF68 A0CB4854 C6A7D367 ECAD4DE7<br />90E2A628 E4F57ABD 78339EA3 3F967D11 A154117B EA442F7B 627D4F4D D047B7F6<br />选项 S₂:18C7894B 3816DF16 CF07B05C 5EC0BEF5 D655D58F 779CC1B4 00A4F388 4644DB88</pre><figcaption class="SourceTitle">图B。3</figcaption></figure>
+
+</div></div><br /><div id="_516172c5-7f05-1bf1-d990-1d73d5ed8c86" class="Section3"><h1 class="Annex" id="_52765232-39b5-22c3-05e5-6eb5060b6a67"><a class="anchor" href="#_516172c5-7f05-1bf1-d990-1d73d5ed8c86"></a><a class="header" href="#_516172c5-7f05-1bf1-d990-1d73d5ed8c86"><b>附  录  C</b><br />（资料性）<br /><br /><b>消息加解密示例</b></a></h1><p style="display:none;" class="variant-title-toc">附录C　消息加解密示例</p><div id="_f98bc072-10ba-6fd0-757e-ba0fa608cb13"><h2 id="_ffcb4b18-a589-369e-4361-a29d748b3f96"><a class="anchor" href="#_f98bc072-10ba-6fd0-757e-ba0fa608cb13"></a><a class="header" href="#_f98bc072-10ba-6fd0-757e-ba0fa608cb13">C.1　一般要求</a></h2>
+
+<p id="_fa5c92cd-9ffb-5a97-6b65-9a6b147e2d05">本附录选用 GB/T 32905—2016 给出的密码杂凑算法，其输入是长度小于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>64</mn>
+  </msup>
+</math></span> 的消息比特串，输出是长度为 256 比特的杂凑值，记为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>H</mi>
+    <mn>256</mn>
+  </msub>
+  <mrow>
+    <mo>(</mo>
+    <mo>)</mo>
+  </mrow>
+</math></span>。</p>
+
+<p id="_11adc6bf-3ec6-cbad-c42d-b4b682ce8608">本附录使用 GB/T 32918.4—2016 规定的公钥加密算法计算得到各步骤中的相应数值。</p>
+
+<p id="_7b6fb4e7-787c-395f-381e-8ac383c12301">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
+
+<p id="_a71cc5dc-0eeb-5ae7-70a3-66948f4dae1c">本附录中，明文采用 GB/T 1988 编码。</p>
+</div><div id="_4db85ce4-ac0f-6dd8-5fcd-307c0d6c59b8"><h2 id="_8bc8dd06-8a8c-bc6a-b9a3-2bbe946b0d9e"><a class="anchor" href="#_4db85ce4-ac0f-6dd8-5fcd-307c0d6c59b8"></a><a class="header" href="#_4db85ce4-ac0f-6dd8-5fcd-307c0d6c59b8">C.2　SM2 椭圆曲线消息加解密</a></h2>
+
+<p id="_f5dee29b-9878-2e5a-e921-b9a3374a25d1">椭圆曲线方程为：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mi>y</mi>
+    <mn>2</mn>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>x</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>+</mo>
+  <mi>a</mi>
+  <mi>x</mi>
+  <mo>+</mo>
+  <mi>b</mi>
+</math></span></p>
+
+<p id="_f0ec41c8-b110-98e4-106b-6a75de5948e7">示例：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>F</mi>
+    <mi>p</mi>
+  </msub>
+  <mo>−</mo>
+  <mn>256</mn>
+</math></span></p>
+
+<figure id="_0c9de9ae-673b-660c-a7e4-1b15e4ddb22d" class="sourcecode" spellcheck="false" translation="no"><pre>素数 p:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFF<br />系数 a:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF FFFFFFFF 00000000 FFFFFFFF FFFFFFFC<br />系数 b:28E9FA9E 9D9F5E34 4D5A9E4B CF6509A7 F39789F5 15AB8F92 DDBCBD41 4D940E93<br />基点 G=(x_G, y_G)，其阶记为 n。<br />坐标 x_G:32C4AE2C 1F198119 5F990446 6A39C994 8FE30BBF F2660BE1 715A4589 334C74C7<br />坐标 y_G:BC3736A2 F4F6779C 59BDCEE3 6B692153 D0A9877C C62A4740 02DF32E5 2139F0A0<br />阶 n:FFFFFFFE FFFFFFFF FFFFFFFF FFFFFFFF 7203DF6B 21C6052B 53BBF409 39D54123<br />待加密的消息 M：encryption standard<br />消息 M 的 16 进制表示：656E63 72797074 696F6E20 7374616E 64617264<br />私钥 d_B:3945208F 7B2144B1 3F36E38A C6D39F95 88939369 2860B51A 42FB81EF 4DF7C5B8<br />公钥 P_B=(x_B, y_B)为：<br />坐标 x_B:09F9DF31 1E5421A1 50DD7D16 1E4BC5C6 72179FAD 1833FC07 6BB08FF3 56F35020<br />坐标 y_B:CCEA490C E26775A5 2DC6EA71 8CC1AA60 0AED05FB F35E084A 6632F607 2DA9AD13<br />加密各步骤中的有关值：<br />产生随机数 k:59276E27 D506861A 16680F3A D9C02DCC EF3CC1FA 3CDBE4CE 6D54B80D EAC1BC21<br />计算椭圆曲线点 C₁=[k]G=(x₁, y₁)：<br />坐标 x₁:04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />坐标 y₁:E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0<br />在此 C₁ 选用未压缩的表示形式，点转换成字节串的形式为 PC‖x₁‖y₁，其中 PC 为单一字节且 PC=04，仍记为 C₁。<br />计算椭圆曲线点[k]P_B=(x₂, y₂)：<br />坐标 x₂:335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D<br />坐标 y₂:AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9<br />消息 M 的比特长度 klen=152<br />计算 t=KDF(x₂‖y₂,klen):44E60F DBF0BAE8 14376653 74BEF267 49046C9E<br />计算 C₂=M⊕t:21886C A989CA9C 7D580873 07CA9309 2D651EFA<br />计算 C₃=Hash(x₂‖M‖y₂)：</pre><figcaption class="SourceTitle">图C。1</figcaption></figure>
+
+
+<figure id="_f05370a7-4bc9-0d3c-7c5b-b2db745caf3a" class="sourcecode" spellcheck="false" translation="no"><pre>x₂‖M‖y₂：<br />335E18D7 51E51F04 0E27D468 138B7AB1 DC86AD7F 981D7D41 6222FD6A B3ED230D<br />656E6372 79707469 6F6E2073 74616E64 617264AB 743EBCFB 22D64F7B 6AB791F7<br />0658F25B 48FA93E5 4064FDBF BED3F0BD 847AC9<br />C₃:59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766<br />输出密文 M=C₁‖C₃‖C₂：<br />04 04EBFC71 8E8D1798 62043226 8E77FEB6 415E2EDE 0E073C0F 4F640ECD 2E149A73<br />E858F9D8 1E5430A5 7B36DAAB 8F950A3C 64E6EE6A 63094D99 283AFF76 7E124DF0<br />59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766<br />21886CA9 89CA9C7D 58087307 CA93092D 651EFA<br />解密各步骤中的有关值：<br />计算椭圆曲线点[d_B]C₁=(x₂,y₂)：<br />坐标 x₂:335E18D7 51E51F040 E27D4681 38B7AB1D C86AD7F9 81D7D416 222FD6AB 3ED230D<br />坐标 y₂:AB743EBC FB22D64F 7B6AB791 F70658F2 5B48FA93 E54064FD BFBED3F0 BD847AC9<br />计算 t=KDF(x₂‖y₂,klen):44E60F DBF0BAE8 14376653 74BEF267 49046C9E<br />计算 M′=C₂⊕t:656E63 72797074 696F6E20 7374616E 64617264<br />计算 u=Hash(x₂‖M′‖y₂):<br />59983C18 F809E262 923C53AE C295D303 83B54E39 D609D160 AFCB1908 D0BD8766<br />明文 M′:656E63 72797074 696F6E20 7374616E 64617264，即为：encryption standard</pre><figcaption class="SourceTitle">图C。2</figcaption></figure>
 
 </div></div><br /><div><h1 class="Section3" id="_816075bd-631a-769e-279f-70fdd825c932">参考文献</h1>
 

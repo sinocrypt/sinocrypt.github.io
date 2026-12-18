@@ -1789,7 +1789,41 @@ pre.sourcecode .gr {
 <div id="term-key-derivation-function_KDF"><h2 class="TermNum" id="_23573170-9c85-9a8f-c135-70098404907f"><a class="anchor" href="#term-key-derivation-function_KDF"></a><a class="header" href="#term-key-derivation-function_KDF">6.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>;</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>key derivation function;KDF</dfn></b></p>
 <p id="_2f9234b5-5d92-f959-385e-e86bd9a4e673">An algorithm that produces one or more keys by acting on a secret value and other parameters.</p>
 
-</div><div id="_4ecb46c9-af2b-f20a-25ea-a22124f4cd07" class="Symbols"><h1 id="_70f7b0af-c0bc-5425-3470-15f5a7b7b440"><a class="anchor" href="#_4ecb46c9-af2b-f20a-25ea-a22124f4cd07"></a><a class="header" href="#_4ecb46c9-af2b-f20a-25ea-a22124f4cd07">7　Symbols</a></h1><p id="_3bd46800-4cea-eb3c-71cc-1baa43a9c38b">The following symbols and abbreviations apply to this document.</p><p id="_b2161c07-b498-6bfa-0a06-eb06be743c8d">A: Associated data, data subject to integrity protection only and not to confidentiality protection</p><p id="_b1bd64e3-06b9-0721-59b6-c3c5b91dc945">C: Ciphertext</p><p id="_3105e1bd-ae43-98e4-5b71-1dbf70423d65">Conv: Conversion function</p><p id="_fbbbf227-6b3c-6c9a-85b3-73fad5128da5">Encode: Encoding function</p><p id="_21c0b136-b068-c5e4-62fa-51ef2c8facbc">GHASH: Universal hash function based on polynomial operations over a finite field</p><p id="_a2f1a131-0196-2842-a3d5-cd998ac0de2d">H: Key of the universal hash function, 128 bits in length</p><p id="_b2b191fd-11db-56a4-29a3-45036577808c">IV: Initial vector, with the same length as the initial vector of the ZUC algorithm used</p><p id="_60976c0a-9f71-68b9-86b9-c81568d73ba0">K: Working key of ZUC-GXM, with the same length as the working key of the ZUC algorithm used</p><p id="_ded5040e-114b-ca92-9d47-e576686a155e">K₁: First working key of ZUC-MUR, with the same length as the working key of the ZUC algorithm used</p><p id="_1a055aaf-7627-b1a9-a1a7-5f8ecf61bd05">K₂: Second working key of ZUC-MUR, with the same length as the working key of the ZUC algorithm used</p><p id="_2623cf14-7bee-7ec2-bf60-de8086f314b2">Klen: Bit length of the working key</p><p id="_6f520881-ab91-97c3-66e7-93b6444f8cb0">L_X: Binary representation of |X|, 64 bits in length; for example, when |X|=22, L_X=0⁵⁹||10110</p><p id="_80a9b74a-c05d-8325-cb7e-8187d149371a">LSBₙ(X): The rightmost n bits of the bit string X</p><p id="_4780c072-95c7-b58a-cf3c-30be04eb091c">MSBₙ(X): The leftmost n bits of the bit string X</p><p id="_2e3ced96-1f2a-df11-7641-ec1d277b066e">P: Plaintext</p><p id="_2c788136-13e0-d919-9177-40723ff96149">Partition(X): 128-bit block representation of X. If the last block is shorter than 128 bits, pad its right side with 0 bits to 128 bits; if the length of X is an integral multiple of 128 bits (X may be the empty string), no padding is required. That is,</p><div id="_93b3783a-d3b5-33ab-364e-3719d84cff2c"><div class="formula">　</div></div><p id="_84e5ddbb-a093-3c82-1704-8423c482a579">Tag: Message authentication code</p><p id="_508164be-c71d-2394-dc05-ed53bd968e9a">v: Bit length of the initial vector</p><p id="_e4f94fd9-4119-70af-534b-19c59e3cdedf">|X|: Bit length of the bit string X</p><p id="_b3f5b3d6-0741-b9f9-ed1d-72c4c54b4faa">⌈X⌉: Smallest integer not less than X</p><p id="_f4b4b466-be83-50d9-3da0-5d950ddc5be3">ZUC: ZUC stream cipher algorithm or ZUC algorithm</p><p id="_4fc3be7c-227e-3b52-b6a5-62367188a7c3">ZUC-GXM: An authenticated encryption mechanism of the ZUC algorithm, requiring that IV not be reused</p><p id="_cbed4437-ed29-6e4e-525f-6c14e97d875b">ZUC_L(IV,K): With IV as the initial vector and K as the working key of the ZUC algorithm, and with L as the bit length of the output key stream, run the ZUC algorithm according to the method given in GB/T 33133.1 to generate a key stream of ⌈L/32⌉ 32-bit words, and take the leftmost L bits of it as the key stream output</p><p id="_340c84fd-f48b-052c-4911-4a3412a7f239">ZUC-MUR: An authenticated encryption mechanism of the ZUC algorithm, in which IV may be reused</p><p id="_564a9b5d-09f6-7ce4-8c03-71d2602b195e">τ: Bit length of the message authentication code</p><p id="_357e780c-7d78-572a-c9ec-6848fdbca982">≪n: Left shift by n bits</p><p id="_e6309cb8-4824-7557-98a8-0c214e2ba13a">⊕: XOR operation</p><p id="_33828483-5b32-fb1a-7c8b-449ab4e9e5b5">⊗: Multiplication over a finite field</p><p id="_4551f575-82c9-2a2c-dfec-027a101afecb">⊥: Return value indicating decryption failure</p><p id="_db41c45f-a790-88cb-8df7-a489f8466b6e">||: String concatenation operator</p><p id="_b008754a-d1b0-e9bc-d3ad-8bb7dcf157d1">0ⁿ: Bit string consisting of n “0”s</p><p id="_35fdf235-0d48-1215-9fe2-6b42c29ddfdb">{0,1}ⁿ: Set of all n-bit strings</p></div><div id="_9bba1fa2-94b8-0300-987f-dde23ea9760d"><h1 id="_e96ca99c-1bf1-363c-7292-469240659726"><a class="anchor" href="#_9bba1fa2-94b8-0300-987f-dde23ea9760d"></a><a class="header" href="#_9bba1fa2-94b8-0300-987f-dde23ea9760d">8　Basic operations and auxiliary functions</a></h1><div id="_6b7edef7-2ca0-e1a4-ea67-daac1f064c67"><h2 id="_04644b96-ad44-31b1-92a0-f449c72f1665"><a class="anchor" href="#_6b7edef7-2ca0-e1a4-ea67-daac1f064c67"></a><a class="header" href="#_6b7edef7-2ca0-e1a4-ea67-daac1f064c67">8.1　Overview</a></h2>
+</div><div id="_4ecb46c9-af2b-f20a-25ea-a22124f4cd07" class="Symbols"><h1 id="_70f7b0af-c0bc-5425-3470-15f5a7b7b440"><a class="anchor" href="#_4ecb46c9-af2b-f20a-25ea-a22124f4cd07"></a><a class="header" href="#_4ecb46c9-af2b-f20a-25ea-a22124f4cd07">7　Symbols</a></h1><p id="_3bd46800-4cea-eb3c-71cc-1baa43a9c38b">The following symbols and abbreviations apply to this document.</p><p id="_b2161c07-b498-6bfa-0a06-eb06be743c8d">A: Associated data, data subject to integrity protection only and not to confidentiality protection</p><p id="_b1bd64e3-06b9-0721-59b6-c3c5b91dc945">C: Ciphertext</p><p id="_3105e1bd-ae43-98e4-5b71-1dbf70423d65">Conv: Conversion function</p><p id="_fbbbf227-6b3c-6c9a-85b3-73fad5128da5">Encode: Encoding function</p><p id="_21c0b136-b068-c5e4-62fa-51ef2c8facbc">GHASH: Universal hash function based on polynomial operations over a finite field</p><p id="_a2f1a131-0196-2842-a3d5-cd998ac0de2d">H: Key of the universal hash function, 128 bits in length</p><p id="_b2b191fd-11db-56a4-29a3-45036577808c">IV: Initial vector, with the same length as the initial vector of the ZUC algorithm used</p><p id="_60976c0a-9f71-68b9-86b9-c81568d73ba0">K: Working key of ZUC-GXM, with the same length as the working key of the ZUC algorithm used</p><p id="_ded5040e-114b-ca92-9d47-e576686a155e">K₁: First working key of ZUC-MUR, with the same length as the working key of the ZUC algorithm used</p><p id="_1a055aaf-7627-b1a9-a1a7-5f8ecf61bd05">K₂: Second working key of ZUC-MUR, with the same length as the working key of the ZUC algorithm used</p><p id="_2623cf14-7bee-7ec2-bf60-de8086f314b2">Klen: Bit length of the working key</p><p id="_6f520881-ab91-97c3-66e7-93b6444f8cb0">L_X: Binary representation of |X|, 64 bits in length; for example, when |X|=22, L_X=0⁵⁹||10110</p><p id="_80a9b74a-c05d-8325-cb7e-8187d149371a">LSBₙ(X): The rightmost n bits of the bit string X</p><p id="_4780c072-95c7-b58a-cf3c-30be04eb091c">MSBₙ(X): The leftmost n bits of the bit string X</p><p id="_2e3ced96-1f2a-df11-7641-ec1d277b066e">P: Plaintext</p><p id="_2c788136-13e0-d919-9177-40723ff96149">Partition(X): 128-bit block representation of X. If the last block is shorter than 128 bits, pad its right side with 0 bits to 128 bits; if the length of X is an integral multiple of 128 bits (X may be the empty string), no padding is required. That is,</p><div id="_93b3783a-d3b5-33ab-364e-3719d84cff2c"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mtext>Partition</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+  </mrow>
+  <mo>=</mo>
+  <mi>X</mi>
+  <mo>|</mo>
+  <mo>|</mo>
+  <msup>
+    <mn>0</mn>
+    <mi>s</mi>
+  </msup>
+  <mo>,</mo>
+  <mi>s</mi>
+  <mo>=</mo>
+  <mn>128</mn>
+  <mo>×</mo>
+  <mo>⌈</mo>
+  <mfrac>
+    <mrow>
+      <mo>|</mo>
+      <mi>X</mi>
+      <mo>|</mo>
+    </mrow>
+    <mn>128</mn>
+  </mfrac>
+  <mo>⌉</mo>
+  <mo>−</mo>
+  <mo>|</mo>
+  <mi>X</mi>
+  <mo>|</mo>
+</math></span>　(1)</div></div><p id="_84e5ddbb-a093-3c82-1704-8423c482a579">Tag: Message authentication code</p><p id="_508164be-c71d-2394-dc05-ed53bd968e9a">v: Bit length of the initial vector</p><p id="_e4f94fd9-4119-70af-534b-19c59e3cdedf">|X|: Bit length of the bit string X</p><p id="_b3f5b3d6-0741-b9f9-ed1d-72c4c54b4faa">⌈X⌉: Smallest integer not less than X</p><p id="_f4b4b466-be83-50d9-3da0-5d950ddc5be3">ZUC: ZUC stream cipher algorithm or ZUC algorithm</p><p id="_4fc3be7c-227e-3b52-b6a5-62367188a7c3">ZUC-GXM: An authenticated encryption mechanism of the ZUC algorithm, requiring that IV not be reused</p><p id="_cbed4437-ed29-6e4e-525f-6c14e97d875b">ZUC_L(IV,K): With IV as the initial vector and K as the working key of the ZUC algorithm, and with L as the bit length of the output key stream, run the ZUC algorithm according to the method given in GB/T 33133.1 to generate a key stream of ⌈L/32⌉ 32-bit words, and take the leftmost L bits of it as the key stream output</p><p id="_340c84fd-f48b-052c-4911-4a3412a7f239">ZUC-MUR: An authenticated encryption mechanism of the ZUC algorithm, in which IV may be reused</p><p id="_564a9b5d-09f6-7ce4-8c03-71d2602b195e">τ: Bit length of the message authentication code</p><p id="_357e780c-7d78-572a-c9ec-6848fdbca982">≪n: Left shift by n bits</p><p id="_e6309cb8-4824-7557-98a8-0c214e2ba13a">⊕: XOR operation</p><p id="_33828483-5b32-fb1a-7c8b-449ab4e9e5b5">⊗: Multiplication over a finite field</p><p id="_4551f575-82c9-2a2c-dfec-027a101afecb">⊥: Return value indicating decryption failure</p><p id="_db41c45f-a790-88cb-8df7-a489f8466b6e">||: String concatenation operator</p><p id="_b008754a-d1b0-e9bc-d3ad-8bb7dcf157d1">0ⁿ: Bit string consisting of n “0”s</p><p id="_35fdf235-0d48-1215-9fe2-6b42c29ddfdb">{0,1}ⁿ: Set of all n-bit strings</p></div><div id="_9bba1fa2-94b8-0300-987f-dde23ea9760d"><h1 id="_e96ca99c-1bf1-363c-7292-469240659726"><a class="anchor" href="#_9bba1fa2-94b8-0300-987f-dde23ea9760d"></a><a class="header" href="#_9bba1fa2-94b8-0300-987f-dde23ea9760d">8　Basic operations and auxiliary functions</a></h1><div id="_6b7edef7-2ca0-e1a4-ea67-daac1f064c67"><h2 id="_04644b96-ad44-31b1-92a0-f449c72f1665"><a class="anchor" href="#_6b7edef7-2ca0-e1a4-ea67-daac1f064c67"></a><a class="header" href="#_6b7edef7-2ca0-e1a4-ea67-daac1f064c67">8.1　Overview</a></h2>
 
 <p id="_a5aeb9ba-e960-7012-d0fb-bd1a50a05c13">In the authenticated encryption mechanisms ZUC-GXM and ZUC-MUR defined in this document, the auxiliary functions involved include the encoding function Encode, the universal hash function GHASH and the conversion function Conv_v, where GHASH involves operations in the finite field GF(2¹²⁸).</p>
 </div><div id="_144f749b-30f6-0ca5-c3de-79ad7f7a2794"><h2 id="_215971e4-e8f1-4564-971d-43f41ca8d458"><a class="anchor" href="#_144f749b-30f6-0ca5-c3de-79ad7f7a2794"></a><a class="header" href="#_144f749b-30f6-0ca5-c3de-79ad7f7a2794">8.2　Finite field operations</a></h2>
@@ -1827,7 +1861,64 @@ pre.sourcecode .gr {
 
 <p id="_a3e310d6-fb1a-7ff9-71c0-10497492c8b1">The function Y=Conv_v(X) converts the data X into the data Y of v bits in length, that is:</p>
 
-<div id="_ef2d786d-2576-81e4-0c00-8aeafea58bfe"><div class="formula">　</div></div>
+<div id="_ef2d786d-2576-81e4-0c00-8aeafea58bfe"><div class="formula">　<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="true">
+  <mi>Y</mi>
+  <mo>=</mo>
+  <mrow>
+    <mo>{</mo>
+    <mtable columnlines="solid" columnalign="left">
+      <mtr>
+        <mtd>
+          <mi>X</mi>
+          <mo>|</mo>
+          <mo>|</mo>
+          <msup>
+            <mn>0</mn>
+            <mrow>
+              <mi>v</mi>
+              <mo>−</mo>
+              <mo>|</mo>
+              <mi>X</mi>
+              <mo>|</mo>
+            </mrow>
+          </msup>
+        </mtd>
+        <mtd>
+          <mtext>若</mtext>
+          <mo>|</mo>
+          <mi>X</mi>
+          <mo>|</mo>
+          <mo>≤</mo>
+          <mi>v</mi>
+        </mtd>
+      </mtr>
+      <mtr>
+        <mtd>
+          <mi>M</mi>
+          <mi>S</mi>
+          <msub>
+            <mi>B</mi>
+            <mi>v</mi>
+          </msub>
+          <mrow>
+            <mo>(</mo>
+            <mi>X</mi>
+            <mo>)</mo>
+          </mrow>
+        </mtd>
+        <mtd>
+          <mtext>若</mtext>
+          <mo>|</mo>
+          <mi>X</mi>
+          <mo>|</mo>
+          <mo>&#x3e;</mo>
+          <mi>v</mi>
+        </mtd>
+      </mtr>
+    </mtable>
+    <mo></mo>
+  </mrow>
+</math></span>　(2)</div></div>
 </div></div><div id="_b3bd10a9-2d5d-d042-58f1-edf8a90fc80f"><h1 id="_ceae1ae0-9f0d-8e6d-d34b-933455c7ea55"><a class="anchor" href="#_b3bd10a9-2d5d-d042-58f1-edf8a90fc80f"></a><a class="header" href="#_b3bd10a9-2d5d-d042-58f1-edf8a90fc80f">9　ZUC-GXM</a></h1><div id="_8258aa92-b9df-bfbf-4ad5-8770fd2839fa"><h2 id="_4a0f45d3-f724-2b5a-040d-3dbc7b73670b"><a class="anchor" href="#_8258aa92-b9df-bfbf-4ad5-8770fd2839fa"></a><a class="header" href="#_8258aa92-b9df-bfbf-4ad5-8770fd2839fa">9.1　General requirements</a></h2>
 
 <p id="_423528f1-a3e6-04c0-9503-b10d61c7fb82">ZUC-GXM consists of the authenticated encryption algorithm ZUC-GXM_E and the authenticated decryption algorithm ZUC-GXM_D. The initial vector shall not be reused.</p>

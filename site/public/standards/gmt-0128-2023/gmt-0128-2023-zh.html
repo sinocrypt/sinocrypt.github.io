@@ -1640,7 +1640,7 @@ pre.sourcecode .gr {
   
   7.3　密钥种类
 </a></li>
-<li class="h1"><a href="#_5dd398e7-426d-0b97-0c2e-a9a6cc61b7f7">      
+<li class="h1"><a href="#_48354886-f470-e038-cb76-085dc389ac32">      
   
   8　协　议
 </a></li>
@@ -1652,11 +1652,11 @@ pre.sourcecode .gr {
   
   8.2　数据类型定义
 </a></li>
-<li class="h2"><a href="#_f62dd1bd-c0e0-741a-9844-1ec8c4e93c7f">      
+<li class="h2"><a href="#_5bc43e55-4e1c-f45b-6ec7-1046b28604e5">      
   
   8.3　记录层协议
 </a></li>
-<li class="h2"><a href="#_10f65530-507b-8466-630d-30601a3f6c48">      
+<li class="h2"><a href="#_e0964b00-a3a8-cd59-c0f7-c121fbb2aaad">      
   
   8.4　握手协议族
 </a></li>
@@ -1748,13 +1748,13 @@ pre.sourcecode .gr {
 
 <p id="_d4a8778b-9af5-1729-e3b4-f74ec19a4c28">工作密钥包括数据加密密钥和校验密钥。其中数据加密密钥用于数据的加密和解密，校验密钥用于数据的完整性计算和校验。在本文件中，发送方使用的工作密钥称为写密钥，接收方使用的工作密钥称为读密钥。</p>
 </div>
-</div></div><div id="_5dd398e7-426d-0b97-0c2e-a9a6cc61b7f7"><h1 id="_333e3d7d-ea5b-9809-bf50-e737b9b34d9e"><a class="anchor" href="#_5dd398e7-426d-0b97-0c2e-a9a6cc61b7f7"></a><a class="header" href="#_5dd398e7-426d-0b97-0c2e-a9a6cc61b7f7">8　协　议</a></h1><div id="_749ff907-0495-eee3-87d5-e495afbb2859"><h2 id="_cd958c48-3fb8-71de-e4d1-c78ecafefa4d"><a class="anchor" href="#_749ff907-0495-eee3-87d5-e495afbb2859"></a><a class="header" href="#_749ff907-0495-eee3-87d5-e495afbb2859">8.1　概述</a></h2>
+</div></div><div id="_48354886-f470-e038-cb76-085dc389ac32"><h1 id="_333e3d7d-ea5b-9809-bf50-e737b9b34d9e"><a class="anchor" href="#_48354886-f470-e038-cb76-085dc389ac32"></a><a class="header" href="#_48354886-f470-e038-cb76-085dc389ac32">8　协　议</a></h1><div id="_749ff907-0495-eee3-87d5-e495afbb2859"><h2 id="_cd958c48-3fb8-71de-e4d1-c78ecafefa4d"><a class="anchor" href="#_749ff907-0495-eee3-87d5-e495afbb2859"></a><a class="header" href="#_749ff907-0495-eee3-87d5-e495afbb2859">8.1　概述</a></h2>
 
 <p id="_488fa7dd-db47-637b-3079-cffd83f99d8e">DTLCP 包括记录层协议和握手协议族，握手协议族包含密码规格变更协议、报警协议及握手协议。</p>
 </div><div id="_87975fac-2bbe-3c09-d160-b868e3eb85b1"><h2 id="_b6df76c6-6184-3384-db44-c1930937a3e9"><a class="anchor" href="#_87975fac-2bbe-3c09-d160-b868e3eb85b1"></a><a class="header" href="#_87975fac-2bbe-3c09-d160-b868e3eb85b1">8.2　数据类型定义</a></h2>
 
 <p id="_a93edd28-2181-952c-373b-453196e7d1f3">数据类型定义应符合 GB/T 38636—2020 中 6.2 的规定。</p>
-</div><div id="_f62dd1bd-c0e0-741a-9844-1ec8c4e93c7f"><h2 id="_45d1453d-bcec-d6c9-8821-4cd50c1781d4"><a class="anchor" href="#_f62dd1bd-c0e0-741a-9844-1ec8c4e93c7f"></a><a class="header" href="#_f62dd1bd-c0e0-741a-9844-1ec8c4e93c7f">8.3　记录层协议</a></h2>
+</div><div id="_5bc43e55-4e1c-f45b-6ec7-1046b28604e5"><h2 id="_45d1453d-bcec-d6c9-8821-4cd50c1781d4"><a class="anchor" href="#_5bc43e55-4e1c-f45b-6ec7-1046b28604e5"></a><a class="header" href="#_5bc43e55-4e1c-f45b-6ec7-1046b28604e5">8.3　记录层协议</a></h2>
 
 <div id="_d30ae5a4-c9d7-415e-c8a3-527b1393c867"><h3><a class="anchor" href="#_d30ae5a4-c9d7-415e-c8a3-527b1393c867"></a><a class="header" href="#_d30ae5a4-c9d7-415e-c8a3-527b1393c867">8.3.1　通则</a></h3>
 
@@ -1768,7 +1768,7 @@ pre.sourcecode .gr {
 <p id="_e798bd0e-2b37-a384-184b-db86873651ba">连接状态是记录层协议的操作环境。与传输层密码协议（TLCP）相同，DTLCP 也包括四种典型的连接状态：当前读状态、写状态、未决的读状态、未决的写状态。每种状态的定义，以及连接状态的安全参数结构、定义和使用方法，应符合 GB/T 38636—2020 中 6.3.2 的规定。</p>
 </div>
 
-<div id="_aaecf385-520b-ed3a-f53d-d42543dbcdcc"><h3><a class="anchor" href="#_aaecf385-520b-ed3a-f53d-d42543dbcdcc"></a><a class="header" href="#_aaecf385-520b-ed3a-f53d-d42543dbcdcc">8.3.3　记录层</a></h3>
+<div id="_eab89b00-f8ac-c897-3e73-24b0aaa61f35"><h3><a class="anchor" href="#_eab89b00-f8ac-c897-3e73-24b0aaa61f35"></a><a class="header" href="#_eab89b00-f8ac-c897-3e73-24b0aaa61f35">8.3.3　记录层</a></h3>
 
 <div id="_ac39328c-567f-515d-59be-954dd191a551"><h4><a class="anchor" href="#_ac39328c-567f-515d-59be-954dd191a551"></a><a class="header" href="#_ac39328c-567f-515d-59be-954dd191a551">8.3.3.1　6.3.3.1 概述</a></h4>
 
@@ -1827,13 +1827,18 @@ pre.sourcecode .gr {
 <p id="_514bdf95-241b-4998-77e7-bd1dbef7cdba">序列号（sequence_number）或 epoch 回绕之前应终止旧的连接，重新握手建立一个新的连接。</p>
 </div>
 
-<div id="_314c233a-42d4-3f94-c820-64e2b5c0e345"><h4><a class="anchor" href="#_314c233a-42d4-3f94-c820-64e2b5c0e345"></a><a class="header" href="#_314c233a-42d4-3f94-c820-64e2b5c0e345">8.3.3.3　6.3.3.3 压缩和解压缩</a></h4>
+<div id="_fdf9fcb3-d2b5-f257-3e26-61561c2228ac"><h4><a class="anchor" href="#_fdf9fcb3-d2b5-f257-3e26-61561c2228ac"></a><a class="header" href="#_fdf9fcb3-d2b5-f257-3e26-61561c2228ac">8.3.3.3　6.3.3.3 压缩和解压缩</a></h4>
 
 <p id="_321f4914-a6dc-c24f-4c89-a8556ba05fb7">所有的记录都应使用当前会话状态指定的压缩算法进行压缩。当前会话状态指定的压缩算法被初始化为空算法。默认压缩算法为空算法。</p>
 
 <p id="_71f01024-d246-dac3-d59b-a599500722c8">压缩算法将一个 DTLSPlaintext 结构的数据转换成一个 DTLSCompressed 结构的数据。</p>
 
-<p id="_04a094d4-765c-8ed6-7013-ad604a4a91e4">压缩后的数据长度最多只能增加 1024 个字节。如果解压缩后的数据长度超过了 2¹⁴ 个字节，则报告一个 decompression failure 致命错误。</p>
+<p id="_0c24f8c3-2c53-e4d1-6b0a-fb80afe734d9">压缩后的数据长度最多只能增加 1024 个字节。如果解压缩后的数据长度超过了 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>14</mn>
+  </msup>
+</math></span> 个字节，则报告一个 decompression failure 致命错误。</p>
 
 <p id="_9d9ff04a-4d8f-6ba4-8172-ab4dd4dc1d5c">与 TLCP 相比，DTLCP 压缩后数据结构增加了 epoch 和 sequence_number 字段：</p>
 
@@ -1846,16 +1851,23 @@ pre.sourcecode .gr {
 
 <p id="_7b7284c5-63aa-e45f-f23b-bcb8421626d7">b) length</p>
 
-<p id="_bff9bc23-a906-26a8-ec64-edf0eb9caaed">以字节为单位的 DTLSCompressed.fragment 长度，小于或等于 2¹⁴ + 1024。</p>
+<p id="_7836f6d8-8557-95ec-a92e-d7f237a58e85">以字节为单位的 DTLSCompressed.fragment 长度，小于或等于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>14</mn>
+  </msup>
+  <mo>+</mo>
+  <mn>1 024</mn>
+</math></span>。</p>
 
 <p id="_e953e877-c9b7-95bb-7d17-7b041d09438f">c) fragment</p>
 
 <p id="_ca191155-96d7-5a8d-1686-054029e9b294">DTLSPlaintext.fragment 的压缩形式。</p>
 </div>
 
-<div id="_74b87be4-2673-19e5-9b93-4c0e901d6ed4"><h4><a class="anchor" href="#_74b87be4-2673-19e5-9b93-4c0e901d6ed4"></a><a class="header" href="#_74b87be4-2673-19e5-9b93-4c0e901d6ed4">8.3.3.4　6.3.3.4 加密和校验</a></h4>
+<div id="_5f8d2d3d-c719-920d-8717-849121d70028"><h4><a class="anchor" href="#_5f8d2d3d-c719-920d-8717-849121d70028"></a><a class="header" href="#_5f8d2d3d-c719-920d-8717-849121d70028">8.3.3.4　6.3.3.4 加密和校验</a></h4>
 
-<div id="_41cf1c15-5c17-04a2-1c64-7cc21b87e784"><h5><a class="anchor" href="#_41cf1c15-5c17-04a2-1c64-7cc21b87e784"></a><a class="header" href="#_41cf1c15-5c17-04a2-1c64-7cc21b87e784">8.3.3.4.1　6.3.3.4.1 概述</a></h5>
+<div id="_25ae4ffd-a493-1b93-dcbd-2ac11c288fe7"><h5><a class="anchor" href="#_25ae4ffd-a493-1b93-dcbd-2ac11c288fe7"></a><a class="header" href="#_25ae4ffd-a493-1b93-dcbd-2ac11c288fe7">8.3.3.4.1　6.3.3.4.1 概述</a></h5>
 
 <p id="_a7fa0c87-9d26-b416-ac65-4c9bf99eb970">加密运算和校验运算把一个 DTLSCompressed 结构的数据转化为一个 DTLSCiphertext 结构的数据。解密运算则是执行相反的操作。</p>
 
@@ -1870,18 +1882,44 @@ pre.sourcecode .gr {
 
 <p id="_1b9c273e-22de-af52-416c-463e80a5d766">b) length</p>
 
-<p id="_40f9dfe5-0ba8-4314-da3b-ab064eb1069c">以字节为单位的 DTLSCiphertext.fragment 长度，小于或等于 2¹⁴ + 2048。</p>
+<p id="_60de08d2-55cd-7800-8baf-f4d2312001a8">以字节为单位的 DTLSCiphertext.fragment 长度，小于或等于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>14</mn>
+  </msup>
+  <mo>+</mo>
+  <mn>2 048</mn>
+</math></span>。</p>
 
 <p id="_f139bbc8-6a13-71af-8c9a-c5ee378d743e">c) fragment</p>
 
 <p id="_a4c34f94-8c04-ffc1-3c1f-33814b07ead9">带有校验码的 DTLSCompressed.fragment 加密形式。</p>
 </div>
 
-<div id="_5c36b9a3-8140-82e1-6033-58e886bc0d76"><h5><a class="anchor" href="#_5c36b9a3-8140-82e1-6033-58e886bc0d76"></a><a class="header" href="#_5c36b9a3-8140-82e1-6033-58e886bc0d76">8.3.3.4.2　6.3.3.4.2 校验算法的数据处理</a></h5>
+<div id="_b36ba979-af13-7c3f-8bc6-3c920d7a08c0"><h5><a class="anchor" href="#_b36ba979-af13-7c3f-8bc6-3c920d7a08c0"></a><a class="header" href="#_b36ba979-af13-7c3f-8bc6-3c920d7a08c0">8.3.3.4.2　6.3.3.4.2 校验算法的数据处理</a></h5>
 
 <p id="_39e0060b-a9d8-cde7-7e63-e04a2ecb9653">校验码的计算是在加密之前进行，运算方法如下：</p>
 
-<p id="_54ab4b28-320f-e37c-5a7c-5aaf85f83dc0">HMAC_hash(write_MAC_secret, DTLSCompressed.epoch + DTLSCompressed.sequence_number + DTLSCompressed.type + DTLSCompressed.version + DTLSCompressed.length + DTLSCompressed.fragment)</p>
+<p id="_844d46ed-afec-2e2c-23a1-bbcef5a69658"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>HMAC_hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>write_MAC_secret</mtext>
+    <mo>,</mo>
+    <mtext>DTLSCompressed.epoch</mtext>
+    <mo>+</mo>
+    <mtext>DTLSCompressed.sequence_number</mtext>
+    <mo>+</mo>
+    <mtext>DTLSCompressed.type</mtext>
+    <mo>+</mo>
+    <mtext>DTLSCompressed.version</mtext>
+    <mo>+</mo>
+    <mtext>DTLSCompressed.length</mtext>
+    <mo>+</mo>
+    <mtext>DTLSCompressed.fragment</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span></p>
 
 <p id="_e3ba1102-cbb4-9a22-beb0-96bf572e2e16">其中：</p>
 
@@ -1901,11 +1939,45 @@ pre.sourcecode .gr {
 <p id="_6c9082c8-b322-5648-d2d9-f823fe152618">使用分组密码算法加解密数据的处理过程及参数应符合 GB/T 38636—2020 中 6.3.3.4.3 的规定。</p>
 </div>
 
-<div id="_f378b114-40ed-c28e-fdf5-166247fed3ac"><h5><a class="anchor" href="#_f378b114-40ed-c28e-fdf5-166247fed3ac"></a><a class="header" href="#_f378b114-40ed-c28e-fdf5-166247fed3ac">8.3.3.4.4　6.3.3.4.4 AEAD 算法的数据处理</a></h5>
+<div id="_ecd69258-8be1-ea2b-d69c-bde74da9dd3f"><h5><a class="anchor" href="#_ecd69258-8be1-ea2b-d69c-bde74da9dd3f"></a><a class="header" href="#_ecd69258-8be1-ea2b-d69c-bde74da9dd3f">8.3.3.4.4　6.3.3.4.4 AEAD 算法的数据处理</a></h5>
 
-<p id="_81d91d7a-02d2-a66f-4902-9d474514dd97">使用 AEAD 算法加解密数据的处理过程及参数应符合 GB/T 38636—2020 中 6.3.3.4.4 的规定，附加鉴别数据（additional_data）定义中的 64 位序列号由 epoch + sequence_number 构成：</p>
+<p id="_35a30f0b-c092-f99d-6b34-6acc9846f91f">使用 AEAD 算法加解密数据的处理过程及参数应符合 GB/T 38636—2020 中 6.3.3.4.4 的规定，附加鉴别数据（additional_data）定义中的 64 位序列号由 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>e</mi>
+  <mi>p</mi>
+  <mi>o</mi>
+  <mi>c</mi>
+  <mi>h</mi>
+  <mo>+</mo>
+  <mi>s</mi>
+  <mi>e</mi>
+  <mi>q</mi>
+  <mi>u</mi>
+  <mi>e</mi>
+  <mi>n</mi>
+  <mi>c</mi>
+  <msub>
+    <mi>e</mi>
+    <mi>ν</mi>
+  </msub>
+  <mi>m</mi>
+  <mi>b</mi>
+  <mi>e</mi>
+  <mi>r</mi>
+</math></span> 构成：</p>
 
-<p id="_5137812f-3c24-b6f3-573a-1d0aaa4affcb">additional_data = DTLSCompressed.epoch + DTLSCompressed.sequence_number + DTLSCompressed.type + DTLSCompressed.version + DTLSCompressed.length。</p>
+<p id="_3157e80a-043a-8db1-35b7-a7c80b01a051"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>additional_data</mtext>
+  <mo>=</mo>
+  <mtext>DTLSCompressed.epoch</mtext>
+  <mo>+</mo>
+  <mtext>DTLSCompressed.sequence_number</mtext>
+  <mo>+</mo>
+  <mtext>DTLSCompressed.type</mtext>
+  <mo>+</mo>
+  <mtext>DTLSCompressed.version</mtext>
+  <mo>+</mo>
+  <mtext>DTLSCompressed.length</mtext>
+</math></span>。</p>
 </div>
 </div>
 
@@ -1922,7 +1994,7 @@ pre.sourcecode .gr {
 <p id="_2be7be18-4ceb-f08a-eb39-df5c3a7b1625">如果接收到的记录落入窗口中且是新的，或者记录处于窗口的右边缘，接收者进行 MAC 验证。如果 MAC 验证失败，接收者应丢弃接收到的非法记录。仅当 MAC 验证成功时接收窗口才能更新。</p>
 </div>
 </div>
-</div><div id="_10f65530-507b-8466-630d-30601a3f6c48"><h2 id="_e69a2c78-d68d-b031-ebfc-29405773b267"><a class="anchor" href="#_10f65530-507b-8466-630d-30601a3f6c48"></a><a class="header" href="#_10f65530-507b-8466-630d-30601a3f6c48">8.4　握手协议族</a></h2>
+</div><div id="_e0964b00-a3a8-cd59-c0f7-c121fbb2aaad"><h2 id="_e69a2c78-d68d-b031-ebfc-29405773b267"><a class="anchor" href="#_e0964b00-a3a8-cd59-c0f7-c121fbb2aaad"></a><a class="header" href="#_e0964b00-a3a8-cd59-c0f7-c121fbb2aaad">8.4　握手协议族</a></h2>
 
 <div id="_629cd04d-06c3-0e1f-18b4-2b94f0abecbe"><h3><a class="anchor" href="#_629cd04d-06c3-0e1f-18b4-2b94f0abecbe"></a><a class="header" href="#_629cd04d-06c3-0e1f-18b4-2b94f0abecbe">8.4.1　通则</a></h3>
 
@@ -1968,7 +2040,7 @@ pre.sourcecode .gr {
 <p id="_413c9c4f-02ca-5ffb-0722-62e33387e1f0">[FIGURE] 图 2 重用的握手消息流程</p>
 </div>
 
-<div id="_4a91fa79-579b-18e7-5cb0-0f68a194cfb3"><h3><a class="anchor" href="#_4a91fa79-579b-18e7-5cb0-0f68a194cfb3"></a><a class="header" href="#_4a91fa79-579b-18e7-5cb0-0f68a194cfb3">8.4.5　握手协议</a></h3>
+<div id="_6155718a-405d-f798-5227-2c67e25ab3d1"><h3><a class="anchor" href="#_6155718a-405d-f798-5227-2c67e25ab3d1"></a><a class="header" href="#_6155718a-405d-f798-5227-2c67e25ab3d1">8.4.5　握手协议</a></h3>
 
 <div id="_223449d6-cfe4-894d-2a64-effdf5669651"><h4><a class="anchor" href="#_223449d6-cfe4-894d-2a64-effdf5669651"></a><a class="header" href="#_223449d6-cfe4-894d-2a64-effdf5669651">8.4.5.1　6.4.5.1 结构定义</a></h4>
 
@@ -1993,11 +2065,55 @@ pre.sourcecode .gr {
 <p id="_59376ece-eb74-ca25-17be-ae41f3dfa2fa">握手的两端都应维持一个 next_receive_seq 计数器，握手初始化时该计数器置零，当接收到的握手消息的 message_seq 与 next_receive_seq 计数器相同时，next_receive_seq 计数器加 1 并处理握手消息。message_seq 小于 next_receive_seq 计数器的消息应被丢弃，message_seq 大于 next_receive_seq 计数器的消息应被排队缓存（当空间不足时可丢弃）。</p>
 </div>
 
-<div id="_8f15efa0-d199-93dd-7528-9fb70380476f"><h4><a class="anchor" href="#_8f15efa0-d199-93dd-7528-9fb70380476f"></a><a class="header" href="#_8f15efa0-d199-93dd-7528-9fb70380476f">8.4.5.2　6.4.5.2 消息分片与重组</a></h4>
+<div id="_de9c74eb-52af-4a8a-a406-5a0213551db5"><h4><a class="anchor" href="#_de9c74eb-52af-4a8a-a406-5a0213551db5"></a><a class="header" href="#_de9c74eb-52af-4a8a-a406-5a0213551db5">8.4.5.2　6.4.5.2 消息分片与重组</a></h4>
 
 <p id="_418da003-3c60-7fc1-bb02-8cf08319f06f">每个 DTLCP 消息应在单个 UDP 报文内。对于超出最大记录大小的握手消息，DTLCP 提供消息分片与重组机制，将一个握手消息分片为多个记录，每个记录可被分别传送，从而避免了 IP 分片。</p>
 
-<p id="_6fe83abd-1f6a-5130-79db-812bd87b0749">当传输握手消息时，发送者将消息分为 N 个连续的数据序列。这些序列不能大于最大握手分片大小且应共同包含整个握手消息。这些序列不应重叠。发送者应为这 N 个连续的数据序列产生 N 个握手消息，这些消息具有与原始的握手消息相同的 message_seq。每个新消息都由 fragment_offset(前一个分片包含的字节数)和 fragment_length(这个分片的长度)来标识。所有消息的 length 域都应与原始的消息相同。对于未分片的消息：fragment_offst=0 且 fragment_length=length。</p>
+<p id="_dd083838-fe51-9892-1d1d-b23abcd6b636">当传输握手消息时，发送者将消息分为 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 个连续的数据序列。这些序列不能大于最大握手分片大小且应共同包含整个握手消息。这些序列不应重叠。发送者应为这 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 个连续的数据序列产生 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mi>N</mi>
+</math></span> 个握手消息，这些消息具有与原始的握手消息相同的 message_seq。每个新消息都由 fragment_offset(前一个分片包含的字节数)和 fragment_length(这个分片的长度)来标识。所有消息的 length 域都应与原始的消息相同。对于未分片的消息：<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow mathvariant="fraktur">
+    <mi>𝔞</mi>
+  </mrow>
+  <mi>g</mi>
+  <mi>m</mi>
+  <mi>e</mi>
+  <mi>n</mi>
+  <msub>
+    <mi>t</mi>
+    <mi>o</mi>
+  </msub>
+  <mi>f</mi>
+  <mi>f</mi>
+  <mi>s</mi>
+  <mi>t</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span> 且 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mrow mathvariant="fraktur">
+    <mi>𝔞</mi>
+  </mrow>
+  <mi>g</mi>
+  <mi>m</mi>
+  <mi>e</mi>
+  <mi>n</mi>
+  <msub>
+    <mi>t</mi>
+    <mo>≤</mo>
+  </msub>
+  <mi>n</mi>
+  <mo>&#x3e;</mo>
+  <mi>h</mi>
+  <mo>=</mo>
+  <mo>≤</mo>
+  <mi>n</mi>
+  <mo>&#x3e;</mo>
+  <mi>h</mi>
+</math></span>。</p>
 
 <p id="_36bdace0-e66e-5ea2-5c81-f62e09ffce48">在 CertificateVerify 消息的哈希运算和 Finished 消息的校验数据计算中，分片的消息应作为一个整体进行分片重组后参与运算。</p>
 
@@ -2035,7 +2151,7 @@ pre.sourcecode .gr {
 <p id="_62d45d46-46f9-1ac1-7711-6d44c3fba673">[FIGURE] 图 3 DTLCP 超时重传状态图</p>
 </div>
 
-<div id="_4ee591f4-30d4-5929-35f5-8147d7cecf6e"><h4><a class="anchor" href="#_4ee591f4-30d4-5929-35f5-8147d7cecf6e"></a><a class="header" href="#_4ee591f4-30d4-5929-35f5-8147d7cecf6e">8.4.5.4　6.4.5.4 Hello 消息</a></h4>
+<div id="_12e1a6d7-9b03-e44f-0204-de58ed55fda9"><h4><a class="anchor" href="#_12e1a6d7-9b03-e44f-0204-de58ed55fda9"></a><a class="header" href="#_12e1a6d7-9b03-e44f-0204-de58ed55fda9">8.4.5.4　6.4.5.4 Hello 消息</a></h4>
 
 <div id="_dadde2e8-d0ed-3f5d-910a-3ef2eb8992df"><h5><a class="anchor" href="#_dadde2e8-d0ed-3f5d-910a-3ef2eb8992df"></a><a class="header" href="#_dadde2e8-d0ed-3f5d-910a-3ef2eb8992df">8.4.5.4.1　6.4.5.4.1 Client Hello 消息</a></h5>
 
@@ -2057,7 +2173,7 @@ pre.sourcecode .gr {
 <p id="_d02719a7-5cf8-6a92-9da8-6a14ed7023b7">DTLCP 支持的密码套件列表应符合 GB/T 38636—2020 中 6.4.5.2.1 的规定。</p>
 </div>
 
-<div id="_18335dc2-9f45-8e0c-4066-c19b84145a2f"><h5><a class="anchor" href="#_18335dc2-9f45-8e0c-4066-c19b84145a2f"></a><a class="header" href="#_18335dc2-9f45-8e0c-4066-c19b84145a2f">8.4.5.4.2　6.4.5.4.2 HelloVerifyRequest 消息</a></h5>
+<div id="_29a24d40-c361-8e99-6da2-774b1f7eafff"><h5><a class="anchor" href="#_29a24d40-c361-8e99-6da2-774b1f7eafff"></a><a class="header" href="#_29a24d40-c361-8e99-6da2-774b1f7eafff">8.4.5.4.2　6.4.5.4.2 HelloVerifyRequest 消息</a></h5>
 
 <p id="_e75d474e-25d0-dfd4-6cf8-76f9ff6c9c00">服务端 HelloVerifyRequest 消息结构定义如下：</p>
 
@@ -2074,7 +2190,28 @@ pre.sourcecode .gr {
 
 <p id="_40efc419-5037-2270-1ea5-0afce9592bc1">服务端产生的 cookie。服务端应使用与原始的 ClientHello 相同的参数值（版本、随机数、会话 ID、密码套件、压缩算法）来生成 cookie，并使用收到的 cookie 来验证这些值是否正确。DTLCP 服务端的 cookie 生成方式应为无状态，能在服务端不保存任何 client 状态的情况下验证 cookie。为了避免序列号在多个 HelloVerifyRequest 中重复，服务端应将 ClientHello 中的记录序列号用作 HelloVerifyRequest 中的记录序列号。应用如下的方式产生 cookie:</p>
 
-<p id="_ddf57489-a329-cedb-abc0-745071bc8ff9">cookie = HMAC_hash(secret, clientIP + ClientHello.client_version + ClientHello.random + ClientHello.session_id + ClientHello.cipher_suites + ClientHello.compression_methods);</p>
+<p id="_5f3b9349-517b-aa8d-14a2-17fc4dbc81ce"><span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>cookie</mtext>
+  <mo>=</mo>
+  <mtext>HMAC_hash</mtext>
+  <mrow>
+    <mo>(</mo>
+    <mtext>secret</mtext>
+    <mo>,</mo>
+    <mtext>clientIP</mtext>
+    <mo>+</mo>
+    <mtext>ClientHello.client_version</mtext>
+    <mo>+</mo>
+    <mtext>ClientHello.random</mtext>
+    <mo>+</mo>
+    <mtext>ClientHello.session_id</mtext>
+    <mo>+</mo>
+    <mtext>ClientHello.cipher_suites</mtext>
+    <mo>+</mo>
+    <mtext>ClientHello.compression_methods</mtext>
+    <mo>)</mo>
+  </mrow>
+</math></span>;</p>
 
 <p id="_e356dd40-0698-2d80-9221-70741616ab49">其中：</p>
 

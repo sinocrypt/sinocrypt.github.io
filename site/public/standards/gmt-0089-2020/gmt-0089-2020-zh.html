@@ -1724,17 +1724,14 @@ pre.sourcecode .gr {
   
   11.2　SCEP 消息
 </a></li>
-<li class="h1"><a href="#_0cbfbfd2-b6da-a006-9494-d2ac098889e6">      
+<li class="h1"><a href="#_1c229376-2227-92cb-302c-b34f347343d3">      附录A　GetCACaps 消息</a></li>
+<li class="h2"><a href="#_828643a1-5c6d-deea-628d-3cdf235b1d11">      
   
-  12　附录A（规范性） GetCACaps 消息
+  A.1　GetCACaps 请求消息
 </a></li>
-<li class="h2"><a href="#_76fec79b-d77a-fc91-677a-3b5c1895938a">      
+<li class="h2"><a href="#_3c10725f-9c9c-272f-4cea-cf91c78bf963">      
   
-  12.1　A.1 GetCACaps 请求消息
-</a></li>
-<li class="h2"><a href="#_c1119cef-8b7d-89ff-f9cf-9e297f63a8a5">      
-  
-  12.2　A.2 GetCACaps 功能响应格式
+  A.2　GetCACaps 功能响应格式
 </a></li>
 <li class="h1"><a href="#_f1444b18-84a3-c46a-7cfe-29ca469310d2">      参考文献</a></li></ul></div>
 
@@ -2391,20 +2388,20 @@ pre.sourcecode .gr {
 <p id="_ffe34722-8575-0a9c-8099-b190185c8fa4">“Content-Type:application/x-x509-next-ca-cert\n\n”(binary GB/T 35275)</p>
 </div>
 </div>
-</div></div><div id="_0cbfbfd2-b6da-a006-9494-d2ac098889e6"><h1 id="_01d7a43c-d3a2-df0e-a287-73a2eaef1ace"><a class="anchor" href="#_0cbfbfd2-b6da-a006-9494-d2ac098889e6"></a><a class="header" href="#_0cbfbfd2-b6da-a006-9494-d2ac098889e6">12　附录A（规范性） GetCACaps 消息</a></h1><div id="_76fec79b-d77a-fc91-677a-3b5c1895938a"><h2 id="_9560a37b-35fe-e00d-bdf1-8bd992f7aefb"><a class="anchor" href="#_76fec79b-d77a-fc91-677a-3b5c1895938a"></a><a class="header" href="#_76fec79b-d77a-fc91-677a-3b5c1895938a">12.1　A.1 GetCACaps 请求消息</a></h2>
+</div></div><br /><div id="_1c229376-2227-92cb-302c-b34f347343d3" class="Section3"><h1 class="Annex" id="_d37b28ec-83d0-9f45-582d-9f4b46df64a8"><a class="anchor" href="#_1c229376-2227-92cb-302c-b34f347343d3"></a><a class="header" href="#_1c229376-2227-92cb-302c-b34f347343d3"><b>附  录  A</b><br />（规范性）<br /><br /><b>GetCACaps 消息</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　GetCACaps 消息</p><div id="_828643a1-5c6d-deea-628d-3cdf235b1d11"><h2 id="_c9625003-a08b-9d24-942b-31f179dcf769"><a class="anchor" href="#_828643a1-5c6d-deea-628d-3cdf235b1d11"></a><a class="header" href="#_828643a1-5c6d-deea-628d-3cdf235b1d11">A.1　GetCACaps 请求消息</a></h2>
 
-<p id="_b2f229e0-c156-0232-ea4e-4c4348945d17">GetCACaps 消息请求获取 CA 的功能，CA 应支持 GetCACaps 消息。其语法格式为：</p>
+<p id="_d8571e5c-6154-d97e-7fa0-147b7428e5a2">GetCACaps 消息请求获取 CA 的功能，CA 应支持 GetCACaps 消息。其语法格式为：</p>
 
-<p id="_dd568c16-bcff-9457-1357-46086332f5a3">“GET” CGI-PATH CGI-PROG “? operation=GetCACaps”"&#x26;message=” CA-IDENT</p>
-</div><div id="_c1119cef-8b7d-89ff-f9cf-9e297f63a8a5"><h2 id="_262f39cb-36b8-9afc-009b-0d72a48b1e52"><a class="anchor" href="#_c1119cef-8b7d-89ff-f9cf-9e297f63a8a5"></a><a class="header" href="#_c1119cef-8b7d-89ff-f9cf-9e297f63a8a5">12.2　A.2 GetCACaps 功能响应格式</a></h2>
+<p id="_3c751feb-33dc-8d2d-e845-73fcb06bda79">“GET” CGI-PATH CGI-PROG “? operation=GetCACaps”"&#x26;message=” CA-IDENT</p>
+</div><div id="_3c10725f-9c9c-272f-4cea-cf91c78bf963"><h2 id="_9d18756f-b173-9358-543e-65d6ca4a049d"><a class="anchor" href="#_3c10725f-9c9c-272f-4cea-cf91c78bf963"></a><a class="header" href="#_3c10725f-9c9c-272f-4cea-cf91c78bf963">A.2　GetCACaps 功能响应格式</a></h2>
 
-<p id="_9085c4cf-a120-a96b-2a0e-6c7a26cf756c">GetCACaps 消息的响应是 CA 功能的列表，由〈LF〉字符分隔的纯文本，见表 A.1。</p>
+<p id="_bf2229a0-47df-80af-675a-bb17eea043d9">GetCACaps 消息的响应是 CA 功能的列表，由〈LF〉字符分隔的纯文本，见表 A.1。</p>
 
-<table id="_c8b229de-b07b-14bd-927c-4e5e64b25471" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 A.1　CA 功能列表</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">关键词</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">描述</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">GetNextCACert</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">CA 支持 GetNextCACert 消息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">POSTPKIOperation</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">PKIOperation 消息可以通过 HTTP POST 传送</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Renewal</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">客户端可以使用当前证书和密钥来验证新证书的注册请求</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CA 支持 SM3 算法</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">CA 支持 SM4 算法</td></tr></tbody></table>
+<table id="_0f316c8f-5318-e455-79b5-c4eff95af89d" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表A。1　表 A.1　CA 功能列表</caption><thead><tr><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">关键词</th><th style="font-weight:bold;text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.5pt;" scope="col">描述</th></tr></thead><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">GetNextCACert</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">CA 支持 GetNextCACert 消息</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">POSTPKIOperation</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">PKIOperation 消息可以通过 HTTP POST 传送</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">Renewal</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">客户端可以使用当前证书和密钥来验证新证书的注册请求</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">SM3</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">CA 支持 SM3 算法</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">SM4</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">CA 支持 SM4 算法</td></tr></tbody></table>
 
-<p id="_03240694-976a-c200-d484-0a0150a7b12e">服务端应使用此处指定的文本大小写，但在处理此消息时，客户端应忽略文本大小写。客户端应能够接受和忽略可能由 CA 发送回的任意未知关键字。</p>
+<p id="_dff95048-94d6-b158-dd28-924a538aa550">服务端应使用此处指定的文本大小写，但在处理此消息时，客户端应忽略文本大小写。客户端应能够接受和忽略可能由 CA 发送回的任意未知关键字。</p>
 
-<p id="_5a8a6f6d-218f-ae06-9436-d5a48114863d">如果 CA 不支持上述任何功能，应返回空消息或 HTTP 错误。接收空消息或 HTTP 错误的客户端应将响应解释为 CA 不支持任何请求的功能。</p>
+<p id="_97cade56-39c0-3bc2-4a36-8867f0fd1e94">如果 CA 不支持上述任何功能，应返回空消息或 HTTP 错误。接收空消息或 HTTP 错误的客户端应将响应解释为 CA 不支持任何请求的功能。</p>
 </div></div><br /><div><h1 class="Section3" id="_f1444b18-84a3-c46a-7cfe-29ca469310d2">参考文献</h1>
 
 <p id="_7a73740c-fbeb-3bdb-5210-f9c7368a84a3">[1] RFC2315 PKCS #7：Cryptographic Message SyntaxVersion 1.5</p>

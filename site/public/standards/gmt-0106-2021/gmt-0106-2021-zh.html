@@ -1712,61 +1712,55 @@ pre.sourcecode .gr {
   
   11　密码算法正确性和性能要求
 </a></li>
-<li class="h1"><a href="#_b9204329-78ed-f3e7-3ab5-2e9c7e26ad77">      
+<li class="h1"><a href="#_73544f0b-f1d4-fc4c-a61f-a10a907d5ee9">      附录A　支持 SM4 算法的 PIN Block 填充和加密方法</a></li>
+<li class="h2"><a href="#_f57f22a6-bd86-2013-e434-3d60cf30b4f8">      
   
-  12　附录A（规范性） 支持 SM4 算法的 PIN Block 填充和加密方法
+  A.1　概述
 </a></li>
-<li class="h2"><a href="#_0e9a50ff-9c2d-c662-c86f-877c5db6cf46">      
+<li class="h2"><a href="#_9c0aedd2-30cd-5a5f-5ab2-c9fca4a29853">      
   
-  12.1　A.1 概述
+  A.2　PIN 填充格式
 </a></li>
-<li class="h2"><a href="#_01ccfe3c-50d9-6f6f-8b4a-9f8b16d4ed15">      
+<li class="h2"><a href="#_769b9788-1c1d-a310-730f-e290f829395f">      
   
-  12.2　A.2 PIN 填充格式
+  A.3　主账号填充格式
 </a></li>
-<li class="h2"><a href="#_57ddbbd0-cb87-d755-115f-82d404aabc00">      
+<li class="h2"><a href="#_bd942d15-93f9-0f6a-fc3e-b9f7de58f114">      
   
-  12.3　A.3 主账号填充格式
+  A.4　PIN Block 填充示例
 </a></li>
-<li class="h2"><a href="#_b0e876d1-f51b-9722-bfd7-712d578e1dc5">      
+<li class="h2"><a href="#_0444ad92-57d0-913b-d2e1-9d1225bd87a0">      
   
-  12.4　A.4 PIN Block 填充示例
+  A.5　PIN Block 加密方法
 </a></li>
-<li class="h2"><a href="#_d0db0204-36b2-458b-d1b7-5227e02ec94b">      
+<li class="h1"><a href="#_9bb5ab1e-2402-ac1e-dfff-3a713a4c2c0f">      附录B　ATM 远程密钥装载（RKL）流程</a></li>
+<li class="h2"><a href="#_7b24ad45-0e7e-5e80-8cc0-ab44f06f4203">      
   
-  12.5　A.5 PIN Block 加密方法
+  B.1　概述
 </a></li>
-<li class="h1"><a href="#_36d39850-e8a3-8e5d-9e74-33793ebf1b98">      
+<li class="h2"><a href="#_b66d0bc2-b2d2-a1e6-8a32-fbf4c03cb623">      
   
-  13　附录B（资料性） ATM 远程密钥装载（RKL）流程
+  B.2　认证中心
 </a></li>
-<li class="h2"><a href="#_ff21b12a-9820-d29b-035c-6d5b60c0d195">      
+<li class="h2"><a href="#_272f1e97-e141-2ffa-82b0-6f6ebd0a125e">      
   
-  13.1　B.1 概述
+  B.3　目的
 </a></li>
-<li class="h2"><a href="#_92b76edb-b0b9-aa6a-5ddf-bedcc580894d">      
+<li class="h2"><a href="#_cdea9adc-49c7-d1fc-0780-41dbf8820944">      
   
-  13.2　B.2 认证中心
+  B.4　前提
 </a></li>
-<li class="h2"><a href="#_171eca1a-51ef-2b1b-6349-6a68dac30ae9">      
+<li class="h2"><a href="#_bab2ceb2-92ad-c548-f799-263f139f34d5">      
   
-  13.3　B.3 目的
+  B.5　密钥装载流程
 </a></li>
-<li class="h2"><a href="#_29f9987c-d3ff-3b55-9411-d8d0de7eb361">      
+<li class="h2"><a href="#_1dadcd9e-d743-f80d-e8d9-8ec9ebb85be3">      
   
-  13.4　B.4 前提
+  B.6　默认密钥名称
 </a></li>
-<li class="h2"><a href="#_97e1b00c-45ed-e57d-0d41-5852edfb6bef">      
+<li class="h2"><a href="#_77a96600-3190-14c7-d5ac-318de9d8dd1f">      
   
-  13.5　B.5 密钥装载流程
-</a></li>
-<li class="h2"><a href="#_802383fc-107a-6523-1a9b-380d63771ad2">      
-  
-  13.6　B.6 默认密钥名称
-</a></li>
-<li class="h2"><a href="#_432bc794-134b-8c3d-f1cf-784e6b6e505c">      
-  
-  13.7　B.7 使用的密码算法
+  B.7　使用的密码算法
 </a></li>
 <li class="h1"><a href="#_e1020909-0cac-30b9-511b-6819b7ce37c0">      参考文献</a></li></ul></div>
 
@@ -2062,142 +2056,584 @@ pre.sourcecode .gr {
 <p id="_7fc43331-94b8-f69c-8d41-9545c754fe61">b) 出钞密码认证模块宜安装在保险柜中，或符合 GM/T 0028—2014 中 7.7 规定的安全二级的要求。</p>
 
 <p id="_2f99a2bc-1923-2ed4-ea9e-63357790d4d2">c) 应使用国家密码管理主管部门批准的密码算法实现出钞密码安全功能，且具有防穷举、重放等攻击方式的能力，具体采用何种方法实现本文件不做规定。</p>
-</div></div><div id="_6e871ff6-2d55-0c77-1024-b7029665ad08"><h1 id="_918f6b23-f62a-b55e-3fae-e0d299e9bdca"><a class="anchor" href="#_6e871ff6-2d55-0c77-1024-b7029665ad08"></a><a class="header" href="#_6e871ff6-2d55-0c77-1024-b7029665ad08">11　密码算法正确性和性能要求</a></h1><p id="_87f7693c-8936-d10d-1e06-ea5942e01c80">终端应保证密码算法由密码模块硬件完成。</p><p id="_76148af5-9d1a-d2f0-4c32-f5ce12e4f668">应保证所有使用的密码算法的正确性，如果使用了一种密码算法中的多种工作模式（如分组密码算法的 ECB，CBC），应验证密码算法在这些工作模式下的正确性。</p><p id="_6de4b385-0c9c-03c0-92ea-ee7a3f676111">终端应通过上电自检和周期性自检的方式验证密码算法正确性，以保证密码模块处于正常状态。</p><p id="_f0680437-8406-8c27-a344-4f640ae42601">终端应保证密码算法的稳定性和运算性能。如终端支持 SM2 算法验签功能，应保证验签速度不低于 20 次/s。</p></div><div id="_b9204329-78ed-f3e7-3ab5-2e9c7e26ad77"><h1 id="_004d09fb-0bfe-22c3-0799-f6a6345f08c0"><a class="anchor" href="#_b9204329-78ed-f3e7-3ab5-2e9c7e26ad77"></a><a class="header" href="#_b9204329-78ed-f3e7-3ab5-2e9c7e26ad77">12　附录A（规范性） 支持 SM4 算法的 PIN Block 填充和加密方法</a></h1><div id="_0e9a50ff-9c2d-c662-c86f-877c5db6cf46"><h2 id="_14c09587-6192-b5d5-b84c-b3b04959b98a"><a class="anchor" href="#_0e9a50ff-9c2d-c662-c86f-877c5db6cf46"></a><a class="header" href="#_0e9a50ff-9c2d-c662-c86f-877c5db6cf46">12.1　A.1 概述</a></h2>
+</div></div><div id="_6e871ff6-2d55-0c77-1024-b7029665ad08"><h1 id="_918f6b23-f62a-b55e-3fae-e0d299e9bdca"><a class="anchor" href="#_6e871ff6-2d55-0c77-1024-b7029665ad08"></a><a class="header" href="#_6e871ff6-2d55-0c77-1024-b7029665ad08">11　密码算法正确性和性能要求</a></h1><p id="_87f7693c-8936-d10d-1e06-ea5942e01c80">终端应保证密码算法由密码模块硬件完成。</p><p id="_76148af5-9d1a-d2f0-4c32-f5ce12e4f668">应保证所有使用的密码算法的正确性，如果使用了一种密码算法中的多种工作模式（如分组密码算法的 ECB，CBC），应验证密码算法在这些工作模式下的正确性。</p><p id="_6de4b385-0c9c-03c0-92ea-ee7a3f676111">终端应通过上电自检和周期性自检的方式验证密码算法正确性，以保证密码模块处于正常状态。</p><p id="_f0680437-8406-8c27-a344-4f640ae42601">终端应保证密码算法的稳定性和运算性能。如终端支持 SM2 算法验签功能，应保证验签速度不低于 20 次/s。</p></div><br /><div id="_73544f0b-f1d4-fc4c-a61f-a10a907d5ee9" class="Section3"><h1 class="Annex" id="_f7d5df2a-1b33-9b90-3e74-fbe35fbcbf8a"><a class="anchor" href="#_73544f0b-f1d4-fc4c-a61f-a10a907d5ee9"></a><a class="header" href="#_73544f0b-f1d4-fc4c-a61f-a10a907d5ee9"><b>附  录  A</b><br />（规范性）<br /><br /><b>支持 SM4 算法的 PIN Block 填充和加密方法</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　支持 SM4 算法的 PIN Block 填充和加密方法</p><div id="_f57f22a6-bd86-2013-e434-3d60cf30b4f8"><h2 id="_6737ee3e-8636-0136-94cd-df7d538acb8b"><a class="anchor" href="#_f57f22a6-bd86-2013-e434-3d60cf30b4f8"></a><a class="header" href="#_f57f22a6-bd86-2013-e434-3d60cf30b4f8">A.1　概述</a></h2>
 
-<p id="_5b47d3ed-80b6-9967-6a5c-e11c24b567d8">支持 SM4 算法的 PIN Block 填充方法以 ANSI X9.8 和 ISO 9564-1 为参考，并结合 Q/CUP 006 给出的方法，本附录给出了 PIN 和主账号的填充格式，填充后的 PIN 和填充后的主账号再进行异或运算（脱机交易可不异或填充后的主账号），得到 PIN Block。PIN Block 长度由原 64 位扩展为 128 位，PIN Block 加密算法使用国家密码管理主管部门认可的对称算法。</p>
-</div><div id="_01ccfe3c-50d9-6f6f-8b4a-9f8b16d4ed15"><h2 id="_7ba183fb-40be-a166-6841-a31bfb1f072d"><a class="anchor" href="#_01ccfe3c-50d9-6f6f-8b4a-9f8b16d4ed15"></a><a class="header" href="#_01ccfe3c-50d9-6f6f-8b4a-9f8b16d4ed15">12.2　A.2 PIN 填充格式</a></h2>
+<p id="_5deaf4d7-a0c8-071c-7664-bc608ea2d423">支持 SM4 算法的 PIN Block 填充方法以 ANSI X9.8 和 ISO 9564-1 为参考，并结合 Q/CUP 006 给出的方法，本附录给出了 PIN 和主账号的填充格式，填充后的 PIN 和填充后的主账号再进行异或运算（脱机交易可不异或填充后的主账号），得到 PIN Block。PIN Block 长度由原 64 位扩展为 128 位，PIN Block 加密算法使用国家密码管理主管部门认可的对称算法。</p>
+</div><div id="_9c0aedd2-30cd-5a5f-5ab2-c9fca4a29853"><h2 id="_936e7318-c922-0da8-548b-c8d862ebed8e"><a class="anchor" href="#_9c0aedd2-30cd-5a5f-5ab2-c9fca4a29853"></a><a class="header" href="#_9c0aedd2-30cd-5a5f-5ab2-c9fca4a29853">A.2　PIN 填充格式</a></h2>
 
-<p id="_5f938618-3808-e5f2-4cf7-cca94c5f0e3c">使用 SM4 算法加密 PIN Block 时，PIN 应填充到 128 位的二进制数。其格式见图 A.1。</p>
+<p id="_ecd4ca75-5ebd-dd90-402b-070aa5998948">使用 SM4 算法加密 PIN Block 时，PIN 应填充到 128 位的二进制数。其格式见图 A.1。</p>
 
-<p id="_91aea906-b304-3859-c465-72ed645f13f1">[FIGURE] 图 A.1 PIN 填充格式</p>
+<p id="_b12d3ab9-75e8-cbad-abf9-74a5e40433bf">[FIGURE] 图 A.1 PIN 填充格式</p>
 
-<p id="_ea5c172e-b71a-ce4b-2014-c52d409f1246">C　——4-bit 控制码，%B0000。</p>
+<p id="_f7c03eff-08ad-94c3-46f7-00a552b86214">C　——4-bit 控制码，%B0000。</p>
 
-<p id="_4cbce565-6c13-6de9-3419-3e896da77dde">N　——PIN 的长度（4-bit）。</p>
+<p id="_da95477d-bb91-5db2-d66d-fbd68a1bd89a">N　——PIN 的长度（4-bit）。</p>
 
-<p id="_d744bd79-5336-61a9-5bca-f3771108ebff">P　——4-bit 二进制 PIN 的数码。</p>
+<p id="_7f69b362-8e4d-e575-586f-0f49b85b97e6">P　——4-bit 二进制 PIN 的数码。</p>
 
-<p id="_fd497c7e-30f9-a5ba-6071-c04d47299397">P/F——4-bit 二进制 PIN 的数码/FILLER。</p>
+<p id="_42ac98ef-9fb5-feea-24f3-1e204d2b6d18">P/F——4-bit 二进制 PIN 的数码/FILLER。</p>
 
-<p id="_0a2e3e5d-6144-8d36-2a04-7c0943697d32">F　——4-bit FILLER，%B1111。</p>
-</div><div id="_57ddbbd0-cb87-d755-115f-82d404aabc00"><h2 id="_94ff8c6d-3137-9e73-7267-6fc638635fe5"><a class="anchor" href="#_57ddbbd0-cb87-d755-115f-82d404aabc00"></a><a class="header" href="#_57ddbbd0-cb87-d755-115f-82d404aabc00">12.3　A.3 主账号填充格式</a></h2>
+<p id="_75569e71-b12f-8338-5de7-6d6b6193660d">F　——4-bit FILLER，%B1111。</p>
+</div><div id="_769b9788-1c1d-a310-730f-e290f829395f"><h2 id="_cebe812a-a71c-f11b-d134-0f747d046903"><a class="anchor" href="#_769b9788-1c1d-a310-730f-e290f829395f"></a><a class="header" href="#_769b9788-1c1d-a310-730f-e290f829395f">A.3　主账号填充格式</a></h2>
 
-<p id="_c1633efd-1f6e-9209-428b-497c28328961">主账号填充格式见图 A.2 或图 A.3：</p>
+<p id="_b51f6c4e-0980-c355-efe1-1246c27e9504">主账号填充格式见图 A.2 或图 A.3：</p>
 
-<p id="_963d0578-e601-2c03-6774-8618caebe0ba">[FIGURE] 图 A.2 主账号填充格式 1（推荐）</p>
+<p id="_e59d9f2e-73db-4c86-e636-6015e58f780b">[FIGURE] 图 A.2 主账号填充格式 1（推荐）</p>
 
-<p id="_d61ea4a5-90bf-6a01-87de-bc733fed06bd">0　——4-bit 控制码，%B0000。</p>
+<p id="_e1c8fe74-2e4a-1664-b5f5-7128c170a2ff">0　——4-bit 控制码，%B0000。</p>
 
-<p id="_e09690a8-c856-a943-4032-343cfccc9f48">A1～A12——主账号的右 12 位（不包括最右边的校验位），主账号不足 12 位左补 0。</p>
+<p id="_ab8de689-b5ed-f2de-cecd-e35bf989fc34">A1～A12——主账号的右 12 位（不包括最右边的校验位），主账号不足 12 位左补 0。</p>
 
-<p id="_e83f8c37-4394-677b-29de-0bcd5ba82690">[FIGURE] 图 A.3 主账号填充格式 2</p>
+<p id="_7fac159b-b34c-04ff-74c5-99d0573fdc0f">[FIGURE] 图 A.3 主账号填充格式 2</p>
 
-<p id="_7fff494c-15ce-cfd8-8e44-b3165eaa9cb6">0　——4-bit 控制码，%B0000。</p>
+<p id="_c6f6f4b5-695e-856c-7cd8-662164e921ab">0　——4-bit 控制码，%B0000。</p>
 
-<p id="_ccb86ffb-e55b-53da-4e7e-904d1b26e197">A1～A12——主账号的右 12 位（不包括最右边的校验位），主账号不足 12 位左补 0。</p>
-</div><div id="_b0e876d1-f51b-9722-bfd7-712d578e1dc5"><h2 id="_66bf1a5f-10d8-1718-a627-0fe75d47d0bb"><a class="anchor" href="#_b0e876d1-f51b-9722-bfd7-712d578e1dc5"></a><a class="header" href="#_b0e876d1-f51b-9722-bfd7-712d578e1dc5">12.4　A.4 PIN Block 填充示例</a></h2>
+<p id="_e7a85b49-d712-07dc-92b7-6235e67faee5">A1～A12——主账号的右 12 位（不包括最右边的校验位），主账号不足 12 位左补 0。</p>
+</div><div id="_bd942d15-93f9-0f6a-fc3e-b9f7de58f114"><h2 id="_d3647a17-b270-d502-8bba-426b64f5a98a"><a class="anchor" href="#_bd942d15-93f9-0f6a-fc3e-b9f7de58f114"></a><a class="header" href="#_bd942d15-93f9-0f6a-fc3e-b9f7de58f114">A.4　PIN Block 填充示例</a></h2>
 
-<p id="_b598ff0e-f310-26fb-3211-2a22da6669f8">——示例 1（PIN 填充格式 1，不带主账号信息，仅脱机交易环境使用）</p>
+<p id="_5ac0d1f3-6766-ed4b-35df-45c24165e81d">——示例 1（PIN 填充格式 1，不带主账号信息，仅脱机交易环境使用）</p>
 
-<p id="_1b29bd1c-d47d-3f5b-123b-6ca8aa05867d">明文 PIN 123456，</p>
+<p id="_669ed983-e4af-2f14-5d7f-424f5e21125c">明文 PIN 123456，</p>
 
-<p id="_0e66098d-695f-81d9-cd9f-cf83ae009e02">则 PIN Block 为 0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
+<p id="_c8194e47-14d6-6927-1528-cb32aa7910a1">则 PIN Block 为 0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
 
-<p id="_f3a17e13-4fb6-3169-087f-43f0a4b91723">——示例 2（PIN 填充格式 1，带主账号信息格式 1）</p>
+<p id="_8e649cb7-30d8-040d-7911-91e25b1afeb8">——示例 2（PIN 填充格式 1，带主账号信息格式 1）</p>
 
-<p id="_c989cf5c-2c45-8263-c989-5354cd0985e8">PIN 明文：123456</p>
+<p id="_5e4f641e-f0a4-60dd-238b-e3aaf9192559">PIN 明文：123456</p>
 
-<p id="_5915d317-5c2b-7220-dae6-6a1e7a6dc9ca">磁卡上的 PAN：1234 5678 9012 3456 78</p>
+<p id="_62aa08d9-63f2-beb3-345d-20e63bdf1079">磁卡上的 PAN：1234 5678 9012 3456 78</p>
 
-<p id="_7766ba65-7ad2-7949-8a6b-c51db5717c22">截取下的 PAN：6789 0123 4567</p>
+<p id="_f258fac2-41c6-a259-94db-624ea3970f9e">截取下的 PAN：6789 0123 4567</p>
 
-<p id="_a5c7e17a-61e4-85ba-cf90-77115201cf13">则用于 PIN 加密的 PAN 为：0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0×67 0×89</p>
+<p id="_d54c86ae-a8ec-3c88-eb64-912893582093">则用于 PIN 加密的 PAN 为：0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0×67 0×89</p>
 
-<p id="_bfa952b0-8821-815b-2be8-201c774968cb">0x01 0×23 0×45 0×67</p>
+<p id="_c15fb4d2-c158-d264-0b88-954fdc16f37f">0x01 0×23 0×45 0×67</p>
 
-<p id="_37db134a-97e2-aaef-778d-96113339ef0d">则 PIN Block 为：0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
+<p id="_8a0b6290-9c74-6c88-21e9-1646948f29ef">则 PIN Block 为：0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
 
-<p id="_8c358deb-b564-8d83-f1b7-c5b359c4fe16">异或：0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0×67 0×89 0x01 0×23 0×45 0×67</p>
+<p id="_ea37d633-869b-de07-f0b0-76969f9decc7">异或：0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0×67 0×89 0x01 0×23 0×45 0×67</p>
 
-<p id="_e5256a7b-a62b-5018-dccb-67a6993b1368">结果为：0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0×98 0×76 0xFE 0xDC 0xBA 0×98</p>
+<p id="_f5f0c97e-6cb9-c45d-87d8-2ee1fff258cb">结果为：0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0×98 0×76 0xFE 0xDC 0xBA 0×98</p>
 
-<p id="_4ce18012-d6ce-c462-f942-773a34f2a522">——示例 3（PIN 填充格式 1，带主账号信息格式 2）</p>
+<p id="_8ee9f93f-0a44-1cc8-d3e1-f75f7bfda25f">——示例 3（PIN 填充格式 1，带主账号信息格式 2）</p>
 
-<p id="_59970583-a024-baa9-54bf-b44167cc07d0">PIN 明文：123456</p>
+<p id="_b25560f2-8403-79a0-3e5f-b67014d74006">PIN 明文：123456</p>
 
-<p id="_e3faaa99-bf06-f438-8ce5-67bfc5166758">磁卡上的 PAN：1234 5678 9012 3456 78</p>
+<p id="_8d3f84c1-f995-d263-d7b7-46947914893e">磁卡上的 PAN：1234 5678 9012 3456 78</p>
 
-<p id="_2938f8db-3ef3-d694-eaea-8c9f0aa1fe98">截取下的 PAN：6789 0123 4567</p>
+<p id="_829cb3ea-2985-e488-3cc1-cf4e7de29368">截取下的 PAN：6789 0123 4567</p>
 
-<p id="_e38e9a8a-5164-c311-fafb-8899edb595b9">则用于 PIN 加密的 PAN 为：0x00 0x00 0×67 0×89 0x01 0×23 0×45 0×67 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00</p>
+<p id="_9d492280-d618-78e3-86ef-701e97e05b1f">则用于 PIN 加密的 PAN 为：0x00 0x00 0×67 0×89 0x01 0×23 0×45 0×67 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00</p>
 
-<p id="_a0fc8762-5cfa-ca7e-84f7-834e2ea85184">则 PIN Block 为：</p>
+<p id="_8bed5c5e-4d7f-5a08-49f5-e63682cda2bb">则 PIN Block 为：</p>
 
-<p id="_da563bdb-dc99-e05d-baa5-6040f2de7d36">0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
+<p id="_3026baec-907d-63e0-8c98-bd83ab3dc633">0x06 0×12 0×34 0×56 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
 
-<p id="_2cb2a688-efa6-4129-19fe-f21eae0d6504">异或：</p>
+<p id="_c581eed8-59fd-4915-7d31-78111636c9b4">异或：</p>
 
-<p id="_991cc70c-3fb8-4da9-5de1-e99de05d5b1a">0x00 0x00 0×67 0×89 0x01 0×23 0×45 0×67 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00</p>
+<p id="_0f65d77c-bde9-2a22-0e5f-0800afd2d448">0x00 0x00 0×67 0×89 0x01 0×23 0×45 0×67 0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00</p>
 
-<p id="_5b44619b-6487-d953-a904-fc66a46532af">结果为：</p>
+<p id="_a25cf9b7-e984-d4de-07c5-2b40629d409b">结果为：</p>
 
-<p id="_0a8ff6a5-ce91-da86-58cc-34cb606a0454">0x06 0×12 0×53 0xDF 0xFE 0xDC 0xBA 0×98 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
-</div><div id="_d0db0204-36b2-458b-d1b7-5227e02ec94b"><h2 id="_6909911c-7a74-2a5a-1a2d-2cc3fb870d21"><a class="anchor" href="#_d0db0204-36b2-458b-d1b7-5227e02ec94b"></a><a class="header" href="#_d0db0204-36b2-458b-d1b7-5227e02ec94b">12.5　A.5 PIN Block 加密方法</a></h2>
+<p id="_b98ee138-c3b4-6bd7-55cd-5532ca3d2ac7">0x06 0×12 0×53 0xDF 0xFE 0xDC 0xBA 0×98 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF</p>
+</div><div id="_0444ad92-57d0-913b-d2e1-9d1225bd87a0"><h2 id="_c112d2ba-e5fa-6d1d-9a82-9d40ee6b7097"><a class="anchor" href="#_0444ad92-57d0-913b-d2e1-9d1225bd87a0"></a><a class="header" href="#_0444ad92-57d0-913b-d2e1-9d1225bd87a0">A.5　PIN Block 加密方法</a></h2>
 
-<p id="_229e72cb-a349-8cc6-0c4b-f588b2751c74">根据 A.4 获得的 PIN Block，使用存储在密码模块中的 PIN 密钥加密，得到 PIN Block 密文，其中加密应使用 SM4 算法。</p>
-</div></div><div id="_36d39850-e8a3-8e5d-9e74-33793ebf1b98"><h1 id="_8f178278-2ff5-47a2-0b25-65f31cc47030"><a class="anchor" href="#_36d39850-e8a3-8e5d-9e74-33793ebf1b98"></a><a class="header" href="#_36d39850-e8a3-8e5d-9e74-33793ebf1b98">13　附录B（资料性） ATM 远程密钥装载（RKL）流程</a></h1><div id="_ff21b12a-9820-d29b-035c-6d5b60c0d195"><h2 id="_d45c413a-073c-b995-9f2e-ce05b5739d61"><a class="anchor" href="#_ff21b12a-9820-d29b-035c-6d5b60c0d195"></a><a class="header" href="#_ff21b12a-9820-d29b-035c-6d5b60c0d195">13.1　B.1 概述</a></h2>
+<p id="_5f99d8bc-88d4-34ae-0dbc-37dc7eeb2847">根据 A.4 获得的 PIN Block，使用存储在密码模块中的 PIN 密钥加密，得到 PIN Block 密文，其中加密应使用 SM4 算法。</p>
+</div></div><br /><div id="_9bb5ab1e-2402-ac1e-dfff-3a713a4c2c0f" class="Section3"><h1 class="Annex" id="_5b673047-ff2d-6c46-5c64-d9f756218a43"><a class="anchor" href="#_9bb5ab1e-2402-ac1e-dfff-3a713a4c2c0f"></a><a class="header" href="#_9bb5ab1e-2402-ac1e-dfff-3a713a4c2c0f"><b>附  录  B</b><br />（资料性）<br /><br /><b>ATM 远程密钥装载（RKL）流程</b></a></h1><p style="display:none;" class="variant-title-toc">附录B　ATM 远程密钥装载（RKL）流程</p><div id="_7b24ad45-0e7e-5e80-8cc0-ab44f06f4203"><h2 id="_9ca58845-64dc-488e-9a0e-9b63dd6e6e37"><a class="anchor" href="#_7b24ad45-0e7e-5e80-8cc0-ab44f06f4203"></a><a class="header" href="#_7b24ad45-0e7e-5e80-8cc0-ab44f06f4203">B.1　概述</a></h2>
 
-<p id="_c9d2b96a-9d05-1fad-0313-0e94f04e7de2">远程密钥装载（RKL）是指使用密码技术，远程主机（HOST）和 ATM 终端之间经过双向认证，将密钥（通常是密钥体系的最上层密钥）从远程主机安全的导入 ATM 终端的过程。</p>
-</div><div id="_92b76edb-b0b9-aa6a-5ddf-bedcc580894d"><h2 id="_e05ccd0d-9699-ded3-443a-4b0cc29dc2bc"><a class="anchor" href="#_92b76edb-b0b9-aa6a-5ddf-bedcc580894d"></a><a class="header" href="#_92b76edb-b0b9-aa6a-5ddf-bedcc580894d">13.2　B.2 认证中心</a></h2>
+<p id="_6f53096e-51bc-0a64-7888-a8d225221bad">远程密钥装载（RKL）是指使用密码技术，远程主机（HOST）和 ATM 终端之间经过双向认证，将密钥（通常是密钥体系的最上层密钥）从远程主机安全的导入 ATM 终端的过程。</p>
+</div><div id="_b66d0bc2-b2d2-a1e6-8a32-fbf4c03cb623"><h2 id="_c94ff712-1e7b-8bb1-a5cb-966bef83be3d"><a class="anchor" href="#_b66d0bc2-b2d2-a1e6-8a32-fbf4c03cb623"></a><a class="header" href="#_b66d0bc2-b2d2-a1e6-8a32-fbf4c03cb623">B.2　认证中心</a></h2>
 
-<p id="_adf9d9f3-b6a4-0a32-99ac-16f628f9705e">认证中心（CA）拥有高级别安全性的加密设备，为远程主机和 ATM 终端的公钥签发公钥证书或公钥签名，同时对自己的公钥签发证书或签名。</p>
-</div><div id="_171eca1a-51ef-2b1b-6349-6a68dac30ae9"><h2 id="_1d20582f-69b5-c970-3d29-2a0cd6106e0f"><a class="anchor" href="#_171eca1a-51ef-2b1b-6349-6a68dac30ae9"></a><a class="header" href="#_171eca1a-51ef-2b1b-6349-6a68dac30ae9">13.3　B.3 目的</a></h2>
+<p id="_3d19f4cb-9f71-4e26-de49-57ba0b8c4682">认证中心（CA）拥有高级别安全性的加密设备，为远程主机和 ATM 终端的公钥签发公钥证书或公钥签名，同时对自己的公钥签发证书或签名。</p>
+</div><div id="_272f1e97-e141-2ffa-82b0-6f6ebd0a125e"><h2 id="_6877cb47-6e8f-4361-e4fd-5413947fb692"><a class="anchor" href="#_272f1e97-e141-2ffa-82b0-6f6ebd0a125e"></a><a class="header" href="#_272f1e97-e141-2ffa-82b0-6f6ebd0a125e">B.3　目的</a></h2>
 
-<p id="_972cbb36-8a8c-dc3c-c50c-ba3461687dcf">远程主机以安全的方式远程下载或更新 ATM 终端中密钥。</p>
-</div><div id="_29f9987c-d3ff-3b55-9411-d8d0de7eb361"><h2 id="_1b6c9167-60a4-8893-76d6-30d2e2ad973b"><a class="anchor" href="#_29f9987c-d3ff-3b55-9411-d8d0de7eb361"></a><a class="header" href="#_29f9987c-d3ff-3b55-9411-d8d0de7eb361">13.4　B.4 前提</a></h2>
+<p id="_97963ed7-30f6-6370-0da2-e82cba5fbe80">远程主机以安全的方式远程下载或更新 ATM 终端中密钥。</p>
+</div><div id="_cdea9adc-49c7-d1fc-0780-41dbf8820944"><h2 id="_8411cc71-d63e-27a5-f29d-9139f624843b"><a class="anchor" href="#_cdea9adc-49c7-d1fc-0780-41dbf8820944"></a><a class="header" href="#_cdea9adc-49c7-d1fc-0780-41dbf8820944">B.4　前提</a></h2>
 
-<p id="_98b0db79-16f9-5e15-5766-9f026d7283e2">远程密钥下载前，ATM 终端和远程主机应完成以下前提配置，见图 B.1 和图 B.2：</p>
+<p id="_f963854e-6b0e-fa71-5423-f3196afeab61">远程密钥下载前，ATM 终端和远程主机应完成以下前提配置，见图 B.1 和图 B.2：</p>
 
-<p id="_c7b27536-369e-87d3-b286-5825fbe880d4">a) 远程主机已获得 CA 的公钥（PK_{CA}）。</p>
+<p id="_745548c0-ba6d-c417-c9c1-06990263b3c3">a) 远程主机已获得 CA 的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）。</p>
 
-<p id="_95481bb8-746c-a23c-0ae1-a1588b1fe31c">b) 远程主机向 CA 提交公钥（PK_{HOST}），CA 使用自己的私钥（SK_{CA}）对远程主机提交的公钥签名，主机得到该公钥签名 Sign(SK_{CA})[PK_{HOST}]。</p>
+<p id="_85ff79a1-34d7-492f-7b0b-f68acff3a2ba">b) 远程主机向 CA 提交公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>HOST</mtext>
+  </msub>
+</math></span>），CA 使用自己的私钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）对远程主机提交的公钥签名，主机得到该公钥签名 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>CA</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>HOST</mtext>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+</math></span>。</p>
 
-<p id="_0f5d0d33-dfac-7232-38fd-1b542b0db135">c) （可选）远程主机拥有合法 ATM 终端的 EPP 序列号的列表。CA 使用自己的私钥（SK_{CA}）对 EPP 序列号进行签名得到 Sign(SK_{CA})[UI_{EPP}] 并载入 ATM 终端。</p>
+<p id="_e4bbc774-1b29-d18d-a38b-55f6d4c1bc9e">c) （可选）远程主机拥有合法 ATM 终端的 EPP 序列号的列表。CA 使用自己的私钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）对 EPP 序列号进行签名得到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>CA</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mtext>UI</mtext>
+      <mtext>EPP</mtext>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+</math></span> 并载入 ATM 终端。</p>
 
-<p id="_2e6a8e49-bf59-b1a9-1cb7-90094d962310">d) CA 将自己的公钥（PK_{CA}）载入 ATM 终端，并使用自身私钥（SK_{CA}）对 ATM 终端的公钥（PK_{ATM}）签名，得到 Sign(SK_{CA})[PK_{ATM}] 并载入 ATM 终端。</p>
+<p id="_c07ea208-6e93-1c6e-c0eb-7a37483699e4">d) CA 将自己的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）载入 ATM 终端，并使用自身私钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）对 ATM 终端的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span>）签名，得到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>CA</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+</math></span> 并载入 ATM 终端。</p>
 
-<p id="_46dcb9af-0702-3954-ca57-ed23927f5b4f">e) ATM 终端内置自身公私钥对（PK_{ATM} 和 SK_{ATM}）。</p>
+<p id="_52329231-c316-337b-490b-fb43fb46e6a5">e) ATM 终端内置自身公私钥对（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span>）。</p>
 
-<p id="_4063d62f-20be-15f7-6d8d-424873d1e945">[FIGURE] 图 B.1 终端 ATM 前提配置</p>
+<p id="_55ac0758-ab40-5032-e33e-eb9fd783877e">[FIGURE] 图 B.1 终端 ATM 前提配置</p>
 
-<p id="_238341e3-e2f8-4873-c34d-03c210cfec2d">[FIGURE] 图 B.2 远程主机 HOST 前提配置</p>
-</div><div id="_97e1b00c-45ed-e57d-0d41-5852edfb6bef"><h2 id="_b88db1f1-f73c-a6ba-a15f-a4113a29fba4"><a class="anchor" href="#_97e1b00c-45ed-e57d-0d41-5852edfb6bef"></a><a class="header" href="#_97e1b00c-45ed-e57d-0d41-5852edfb6bef">13.5　B.5 密钥装载流程</a></h2>
+<p id="_1cca7703-8dfb-1ae6-80c6-654b292ffe22">[FIGURE] 图 B.2 远程主机 HOST 前提配置</p>
+</div><div id="_bab2ceb2-92ad-c548-f799-263f139f34d5"><h2 id="_2a154533-604e-97b2-bbbf-871be52805ac"><a class="anchor" href="#_bab2ceb2-92ad-c548-f799-263f139f34d5"></a><a class="header" href="#_bab2ceb2-92ad-c548-f799-263f139f34d5">B.5　密钥装载流程</a></h2>
 
-<p id="_0a7c99b3-75f1-c8b4-8633-0a46fc6574e2">密钥装载按如下步骤执行，图示见图 B.3：</p>
+<p id="_25d20cb5-9359-6613-b06b-b31ceeba6320">密钥装载按如下步骤执行，图示见图 B.3：</p>
 
-<p id="_ff640a01-ad6d-e32c-bd55-c21416fa56bc">a) 终端 ATM 将公钥（PK_{ATM}）和 CA 对公钥的签名 Sign(SK_{CA})[PK_{ATM}] 发送到远程主机 HOST，远程主机使用 CA 的公钥（PK_{CA}）对接收到的数据验签，验签通过后获得终端 ATM 的公钥（PK_{ATM}）；</p>
+<p id="_615c5751-ee76-07ae-b534-ca8c3461b920">a) 终端 ATM 将公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span>）和 CA 对公钥的签名 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>CA</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+</math></span> 发送到远程主机 HOST，远程主机使用 CA 的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）对接收到的数据验签，验签通过后获得终端 ATM 的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span>）；</p>
 
-<p id="_6f8b41b0-faba-d8f7-3105-64250807f307">b) （可选）远程主机 HOST 验证步骤 a) 的公钥来自合法的 ATM 终端，方法是 ATM 终端发送 EPP 序列号 UI_{EPP} 和对应的签名 Sign(SK_{CA})[UI_{EPP}] 到远程主机 HOST，远程主机收到数据后使用 CA 的公钥（PK_{CA}）验签，验签通过后得到 UI_{EPP}，并检索保存的 EPP 序列号列表，若对应，则成功；</p>
+<p id="_1a93e601-a7dd-9f5e-4080-2dd9553cf0b6">b) （可选）远程主机 HOST 验证步骤 a) 的公钥来自合法的 ATM 终端，方法是 ATM 终端发送 EPP 序列号 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>UI</mtext>
+    <mtext>EPP</mtext>
+  </msub>
+</math></span> 和对应的签名 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>CA</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mtext>UI</mtext>
+      <mtext>EPP</mtext>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+</math></span> 到远程主机 HOST，远程主机收到数据后使用 CA 的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）验签，验签通过后得到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>UI</mtext>
+    <mtext>EPP</mtext>
+  </msub>
+</math></span>，并检索保存的 EPP 序列号列表，若对应，则成功；</p>
 
-<p id="_50880f76-efab-2a89-0590-ce0043218fc7">c) 远程主机 HOST 发送公钥（PK_{HOST}）和对应的签名 Sign(SK_{CA})[PK_{HOST}] 给终端 ATM，终端 ATM 使用 CA 公钥（PK_{CA}）验签所得数据，验签通过后获得远程主机的公钥（PK_{HOST}）；</p>
+<p id="_3b957e48-568b-e587-c422-172c125f5680">c) 远程主机 HOST 发送公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>HOST</mtext>
+  </msub>
+</math></span>）和对应的签名 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>CA</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>HOST</mtext>
+    </msub>
+    <mo>]</mo>
+  </mrow>
+</math></span> 给终端 ATM，终端 ATM 使用 CA 公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span>）验签所得数据，验签通过后获得远程主机的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>HOST</mtext>
+  </msub>
+</math></span>）；</p>
 
-<p id="_84f35269-ee18-a808-735b-9d742f5f1ea3">d) 远程主机 HOST 向终端 ATM 请求 16 字节随机数，终端 ATM 使用随机数生成器产生 16 字节随机数 R_{ATM} 返回远程主机 HOST；</p>
+<p id="_6b28de47-c0e9-76f9-6763-f165368f5407">d) 远程主机 HOST 向终端 ATM 请求 16 字节随机数，终端 ATM 使用随机数生成器产生 16 字节随机数 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span> 返回远程主机 HOST；</p>
 
-<p id="_4858cfea-0242-15f3-b1c6-23c0d9724d62">e) 远程主机 HOST 生成主密钥 MK，然后使用终端 ATM 公钥（PK_{ATM}）加密生成的主密钥 MK 得到 Crypt(PK_{ATM})[MK]，并附加到步骤 d) 中请求得到的 R_{ATM} 之后，即 R_{ATM}||Crypt(PK_{ATM})[MK]，再使用自身私钥（SK_{HOST}）对 R_{ATM}||Crypt(PK_{ATM})[MK] 签名，得到 Sign(SK_{HOST})[R_{ATM}||Crypt(PK_{ATM})[MK]]；</p>
+<p id="_6f79749c-27ea-d01e-c56d-16bcd2ccb889">e) 远程主机 HOST 生成主密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MK</mtext>
+</math></span>，然后使用终端 ATM 公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span>）加密生成的主密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MK</mtext>
+</math></span> 得到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Crypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <mtext>MK</mtext>
+    <mo>]</mo>
+  </mrow>
+</math></span>，并附加到步骤 d) 中请求得到的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span> 之后，即 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mtext>ATM</mtext>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>Crypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <mtext>MK</mtext>
+    <mo>]</mo>
+  </mrow>
+</math></span>，再使用自身私钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mtext>HOST</mtext>
+  </msub>
+</math></span>）对 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mtext>ATM</mtext>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>Crypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <mtext>MK</mtext>
+    <mo>]</mo>
+  </mrow>
+</math></span> 签名，得到 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>HOST</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>R</mi>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>Crypt</mtext>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mtext>PK</mtext>
+        <mtext>ATM</mtext>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mrow>
+      <mo>[</mo>
+      <mtext>MK</mtext>
+      <mo>]</mo>
+    </mrow>
+    <mo>]</mo>
+  </mrow>
+</math></span>；</p>
 
-<p id="_2b88260c-03fc-135b-9a54-f58430d2de05">f) 远程主机 HOST 将步骤 e) 中得到的 R_{ATM}||Crypt(PK_{ATM})[MK] 和 Sign(SK_{HOST})[R_{ATM}||Crypt(PK_{ATM})[MK]] 发送到终端 ATM；</p>
+<p id="_1baa9c4a-0014-277b-958a-3e33bcec057a">f) 远程主机 HOST 将步骤 e) 中得到的 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mtext>ATM</mtext>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>Crypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <mtext>MK</mtext>
+    <mo>]</mo>
+  </mrow>
+</math></span> 和 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Sign</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>SK</mtext>
+      <mtext>HOST</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <msub>
+      <mi>R</mi>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>|</mo>
+    <mo>|</mo>
+    <mtext>Crypt</mtext>
+    <mrow>
+      <mo>(</mo>
+      <msub>
+        <mtext>PK</mtext>
+        <mtext>ATM</mtext>
+      </msub>
+      <mo>)</mo>
+    </mrow>
+    <mrow>
+      <mo>[</mo>
+      <mtext>MK</mtext>
+      <mo>]</mo>
+    </mrow>
+    <mo>]</mo>
+  </mrow>
+</math></span> 发送到终端 ATM；</p>
 
-<p id="_392b4eee-1e97-7c3e-b7b0-565df96968b5">g) 终端 ATM 接收到步骤 f) 的数据后首先使用远程主机 HOST 的公钥（PK_{HOST}）验签，确认 R_{ATM}||Crypt(PK_{ATM})[MK] 的真实性，然后验证 R_{ATM} 是否与步骤 d) 中远程主机请求的随机数一致，再使用自身私钥（SK_{ATM}）解密 Crypt(PK_{ATM})[MK] 得到主密钥 MK。</p>
+<p id="_a031ea55-7e1e-c231-2f78-6228ec431bca">g) 终端 ATM 接收到步骤 f) 的数据后首先使用远程主机 HOST 的公钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>HOST</mtext>
+  </msub>
+</math></span>）验签，确认 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mtext>ATM</mtext>
+  </msub>
+  <mo>|</mo>
+  <mo>|</mo>
+  <mtext>Crypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <mtext>MK</mtext>
+    <mo>]</mo>
+  </mrow>
+</math></span> 的真实性，然后验证 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>R</mi>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span> 是否与步骤 d) 中远程主机请求的随机数一致，再使用自身私钥（<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span>）解密 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>Crypt</mtext>
+  <mrow>
+    <mo>(</mo>
+    <msub>
+      <mtext>PK</mtext>
+      <mtext>ATM</mtext>
+    </msub>
+    <mo>)</mo>
+  </mrow>
+  <mrow>
+    <mo>[</mo>
+    <mtext>MK</mtext>
+    <mo>]</mo>
+  </mrow>
+</math></span> 得到主密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MK</mtext>
+</math></span>。</p>
 
-<p id="_73ee9f4c-9e6a-a1d7-3625-063cde108ddc">[FIGURE] 图 B.3 远程密钥装载流程</p>
-</div><div id="_802383fc-107a-6523-1a9b-380d63771ad2"><h2 id="_7cffdfaf-a08a-4c50-511f-16f993dcd69e"><a class="anchor" href="#_802383fc-107a-6523-1a9b-380d63771ad2"></a><a class="header" href="#_802383fc-107a-6523-1a9b-380d63771ad2">13.6　B.6 默认密钥名称</a></h2>
+<p id="_db04131d-4d6b-4dd0-f8b6-5e1640896e41">[FIGURE] 图 B.3 远程密钥装载流程</p>
+</div><div id="_1dadcd9e-d743-f80d-e8d9-8ec9ebb85be3"><h2 id="_8ebfb93d-c9e8-b780-eb8b-9051548d5365"><a class="anchor" href="#_1dadcd9e-d743-f80d-e8d9-8ec9ebb85be3"></a><a class="header" href="#_1dadcd9e-d743-f80d-e8d9-8ec9ebb85be3">B.6　默认密钥名称</a></h2>
 
-<p id="_a2d2ea59-0ef3-5f0b-b6f8-4666fa2a8981">为统一多厂商应用情景，通常将默认密钥名称等按表 B.1 的规定。</p>
+<p id="_4a994a66-5a0c-0442-b409-8736a1e3312a">为统一多厂商应用情景，通常将默认密钥名称等按表 B.1 的规定。</p>
 
-<table id="_0514ee16-306a-cf48-58d4-7e38fd9b080c" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表3　表 B.1　默认密钥名称和说明</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密钥名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">类型</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">签名方</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">说明</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">“_CertCenKey_SM”</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">公钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">N/A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">认证中心 CA 的公钥 PK_{CA}</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">“_EPPCryptKey_SM”</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">公钥/私钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">认证中心 CA 的私钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">EPP 自生成密钥对，用于加密和解密主密钥 MK。远程主机使用公钥 PK_{ATM} 加密主密钥 MK，终端 ATM 使用私钥 SK_{ATM} 解密得到主密钥 MK</td></tr></tbody></table>
-</div><div id="_432bc794-134b-8c3d-f1cf-784e6b6e505c"><h2 id="_81bee743-94a3-ca16-c94c-5be8e2582155"><a class="anchor" href="#_432bc794-134b-8c3d-f1cf-784e6b6e505c"></a><a class="header" href="#_432bc794-134b-8c3d-f1cf-784e6b6e505c">13.7　B.7 使用的密码算法</a></h2>
+<table id="_a6a08531-cf98-7a08-bf5f-3c2777bacd31" class="MsoISOTable" style="border-width:1px;border-spacing:0;"><caption>表B。1　表 B.1　默认密钥名称和说明</caption><tbody><tr><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">密钥名称</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">类型</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">签名方</td><td style="text-align:left;vertical-align:top;border-top:solid windowtext 1.5pt;border-bottom:solid windowtext 1.0pt;">说明</td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">“_CertCenKey_SM”</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">公钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">N/A</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.0pt;">认证中心 CA 的公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>CA</mtext>
+  </msub>
+</math></span></td></tr><tr><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">“_EPPCryptKey_SM”</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">公钥/私钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">认证中心 CA 的私钥</td><td style="text-align:left;vertical-align:top;border-top:none;border-bottom:solid windowtext 1.5pt;">EPP 自生成密钥对，用于加密和解密主密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MK</mtext>
+</math></span>。远程主机使用公钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>PK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span> 加密主密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MK</mtext>
+</math></span>，终端 ATM 使用私钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mtext>SK</mtext>
+    <mtext>ATM</mtext>
+  </msub>
+</math></span> 解密得到主密钥 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mtext>MK</mtext>
+</math></span></td></tr></tbody></table>
+</div><div id="_77a96600-3190-14c7-d5ac-318de9d8dd1f"><h2 id="_f44def53-d106-c331-4918-f76bc68ba959"><a class="anchor" href="#_77a96600-3190-14c7-d5ac-318de9d8dd1f"></a><a class="header" href="#_77a96600-3190-14c7-d5ac-318de9d8dd1f">B.7　使用的密码算法</a></h2>
 
-<p id="_90a3bf72-986c-7945-adc1-42ebdfdf4e10">应使用 GB/T 32918 规定的密码算法。</p>
+<p id="_372dde9a-af3a-9327-e47b-b7bf5baece78">应使用 GB/T 32918 规定的密码算法。</p>
 </div></div><br /><div><h1 class="Section3" id="_e1020909-0cac-30b9-511b-6819b7ce37c0">参考文献</h1>
 
 <p id="_abc00bb5-fa9e-6d94-b9de-ceda26c80131">[1]　Q/CUP 006.4　中国银联银行卡联网联合技术规范 V2.1　第 4 部分：数据安全传输控制规范</p>

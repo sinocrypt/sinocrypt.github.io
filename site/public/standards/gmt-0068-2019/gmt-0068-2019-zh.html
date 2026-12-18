@@ -1688,11 +1688,11 @@ pre.sourcecode .gr {
   
   10.5　第三方应用程序身份凭据许可流程
 </a></li>
-<li class="h1"><a href="#_a04e2b11-88dc-0e7d-749a-a25b085db2f8">      
+<li class="h1"><a href="#_cc04cbf5-2e27-f3f4-a177-702ab517fcc8">      
   
   11　令牌
 </a></li>
-<li class="h2"><a href="#_b32c2cad-e0d1-2c12-24a9-e5ae178d9c42">      
+<li class="h2"><a href="#_3bae1cf3-f802-fed8-2e4c-be8622a5c350">      
   
   11.1　令牌类型
 </a></li>
@@ -1720,17 +1720,14 @@ pre.sourcecode .gr {
   
   12.3　出错响应
 </a></li>
-<li class="h1"><a href="#_4e88dcf5-bbb8-12d7-c9b0-99efc470b252">      
+<li class="h1"><a href="#_e4bea378-476a-abf0-1689-129e7cf8dbf2">      附录A　协议参数说明</a></li>
+<li class="h2"><a href="#_2f0518bb-3294-6e3a-80a6-5f553f3e59be">      
   
-  13　附录A（资料性附录） 协议参数说明
+  A.1　OAuth 参数说明
 </a></li>
-<li class="h2"><a href="#_dfb242a1-2b91-ccb1-5e89-35e7c3b5bf1f">      
+<li class="h2"><a href="#_a9b0bc6a-d91f-2950-20b5-a70541b19148">      
   
-  13.1　A.1 OAuth 参数说明
-</a></li>
-<li class="h2"><a href="#_1316cf7f-7b47-4831-c80a-3ed5d4f8ce58">      
-  
-  13.2　A.2 OAuth 错误码说明
+  A.2　OAuth 错误码说明
 </a></li>
 <li class="h1"><a href="#_e1020909-0cac-30b9-511b-6819b7ce37c0">      参考文献</a></li></ul></div>
 
@@ -2466,9 +2463,9 @@ pre.sourcecode .gr {
 <p id="_33bd2dc8-053a-b30a-41c3-45086bca25d2">如果访问令牌请求是有效的，授权服务器按照 8.2.2 所述发放访问令牌，响应中不得包含刷新令牌。如果授权服务器对发起访问令牌请求的第三方应用程序的身份鉴别失败，或对第三方应用程序请求的验证失败，则授权服务器返回 8.2.3 所述的出错响应。</p>
 </div>
 </div>
-</div></div><div id="_a04e2b11-88dc-0e7d-749a-a25b085db2f8"><h1 id="_bca68735-89e1-2ae4-d343-577e1c4344c2"><a class="anchor" href="#_a04e2b11-88dc-0e7d-749a-a25b085db2f8"></a><a class="header" href="#_a04e2b11-88dc-0e7d-749a-a25b085db2f8">11　令牌</a></h1><div id="_b32c2cad-e0d1-2c12-24a9-e5ae178d9c42"><h2 id="_9dedcfb8-487d-5e7c-374b-f21063d9c9e0"><a class="anchor" href="#_b32c2cad-e0d1-2c12-24a9-e5ae178d9c42"></a><a class="header" href="#_b32c2cad-e0d1-2c12-24a9-e5ae178d9c42">11.1　令牌类型</a></h2>
+</div></div><div id="_cc04cbf5-2e27-f3f4-a177-702ab517fcc8"><h1 id="_bca68735-89e1-2ae4-d343-577e1c4344c2"><a class="anchor" href="#_cc04cbf5-2e27-f3f4-a177-702ab517fcc8"></a><a class="header" href="#_cc04cbf5-2e27-f3f4-a177-702ab517fcc8">11　令牌</a></h1><div id="_3bae1cf3-f802-fed8-2e4c-be8622a5c350"><h2 id="_9dedcfb8-487d-5e7c-374b-f21063d9c9e0"><a class="anchor" href="#_3bae1cf3-f802-fed8-2e4c-be8622a5c350"></a><a class="header" href="#_3bae1cf3-f802-fed8-2e4c-be8622a5c350">11.1　令牌类型</a></h2>
 
-<div id="_fafa9498-bd6f-3ef4-e2fb-6e7abac193f0"><h3><a class="anchor" href="#_fafa9498-bd6f-3ef4-e2fb-6e7abac193f0"></a><a class="header" href="#_fafa9498-bd6f-3ef4-e2fb-6e7abac193f0">11.1.1　访问令牌</a></h3>
+<div id="_b701e1a2-4bb2-6b6e-b83d-24b0e839388e"><h3><a class="anchor" href="#_b701e1a2-4bb2-6b6e-b83d-24b0e839388e"></a><a class="header" href="#_b701e1a2-4bb2-6b6e-b83d-24b0e839388e">11.1.1　访问令牌</a></h3>
 
 <p id="_f8c3c7f9-3127-6488-5a05-3ede310697a6">访问令牌是授权服务器发放给第三方应用程序用于访问受保护资源的凭据。访问令牌使用字符串表示，表明第三方应用程序拥有了资源拥有者的授权。访问令牌对于第三方应用程序而言通常是不易解读的。访问令牌中给出了受保护资源的访问范围和访问有效期，访问范围和访问有效期由资源拥有者授权同意，并由资源服务器和授权服务器实施。</p>
 
@@ -2484,10 +2481,20 @@ pre.sourcecode .gr {
 
 <p id="_3132c27d-e90e-a932-fc33-a602c722c78f">本标准不规定资源服务器验证访问令牌有效性的方法。</p>
 
-<p id="_3b5625a2-3152-ed3a-98ab-ba029342b641">为了防止访问令牌猜测攻击，授权服务器应保证攻击者猜测产生访问令牌的可能性应不高于 2⁻¹²⁸，宜不高于 2⁻¹⁶⁰。</p>
+<p id="_c75ad5ce-db70-cff6-7dc9-14840664837d">为了防止访问令牌猜测攻击，授权服务器应保证攻击者猜测产生访问令牌的可能性应不高于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>-128</mn>
+  </msup>
+</math></span>，宜不高于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>-160</mn>
+  </msup>
+</math></span>。</p>
 </div>
 
-<div id="_c7790335-5d5f-33b4-4f93-51d8f04092b1"><h3><a class="anchor" href="#_c7790335-5d5f-33b4-4f93-51d8f04092b1"></a><a class="header" href="#_c7790335-5d5f-33b4-4f93-51d8f04092b1">11.1.2　刷新令牌</a></h3>
+<div id="_d6f79898-d6df-7897-f4d9-63aa499a38fe"><h3><a class="anchor" href="#_d6f79898-d6df-7897-f4d9-63aa499a38fe"></a><a class="header" href="#_d6f79898-d6df-7897-f4d9-63aa499a38fe">11.1.2　刷新令牌</a></h3>
 
 <p id="_d01d6aa7-fa9e-68d2-755a-b6b3d29c3f14">刷新令牌是第三方应用程序重新获取访问令牌的凭据。刷新令牌由授权服务器发放给第三方应用程序，用于在当前的访问令牌作废或是过期时换取新的访问令牌，或是换取具有同等（或更小）作用域的另一个访问令牌（访问令牌的生命周期和权限可小于资源拥有者的授权范围）。如果授权服务器决定发放刷新令牌给第三方应用程序，刷新令牌与访问令牌应同时发放。</p>
 
@@ -2521,7 +2528,18 @@ pre.sourcecode .gr {
 
 <p id="_696699f3-eb3b-18c9-7082-059235033894">授权服务器应确保未授权方不能构造、修改刷新令牌，同时确保未授权方不能根据对刷新令牌的猜测生成有效的刷新令牌。</p>
 
-<p id="_90c8592a-185d-bdcc-b909-9510e1c882af">为了防止刷新令牌猜测攻击，授权服务器应保证攻击者猜测产生刷新令牌的可能性应不高于 2⁻¹²⁸，宜不高于 2⁻¹⁶⁰。</p>
+<p id="_b66b8352-87a5-69e3-136a-6ef2fdb71ae9">为了防止刷新令牌猜测攻击，授权服务器应保证攻击者猜测产生刷新令牌的可能性应不高于
+<span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>-128</mn>
+  </msup>
+</math></span>，宜不高于 <span class="stem"><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msup>
+    <mn>2</mn>
+    <mn>-160</mn>
+  </msup>
+</math></span>。</p>
 </div>
 </div><div id="_879d2073-8aa6-7d11-677f-835ff2ffecac"><h2 id="_3846949c-b272-70d2-4ab2-b48485b10a7f"><a class="anchor" href="#_879d2073-8aa6-7d11-677f-835ff2ffecac"></a><a class="header" href="#_879d2073-8aa6-7d11-677f-835ff2ffecac">11.2　访问令牌发放</a></h2>
 
@@ -2631,54 +2649,54 @@ pre.sourcecode .gr {
 <p id="_3fa5dfb1-f0ab-ba91-c351-f7406f2fe0af">其他现有的能够用于本标准令牌验证的方案，可将其错误值与注册表中的值进行绑定。</p>
 
 <p id="_b5ffb572-ca4e-f513-9760-956cbe5bd57b">新设计的令牌验证方案可选择〈error_description〉和〈error_uri〉参数来返回错误信息，但不应与本标准中〈error_description〉和〈error_uri〉参数的使用互相冲突。</p>
-</div></div><div id="_4e88dcf5-bbb8-12d7-c9b0-99efc470b252"><h1 id="_57813175-3bcc-1f7a-66f5-8a29d4bf957e"><a class="anchor" href="#_4e88dcf5-bbb8-12d7-c9b0-99efc470b252"></a><a class="header" href="#_4e88dcf5-bbb8-12d7-c9b0-99efc470b252">13　附录A（资料性附录） 协议参数说明</a></h1><div id="_dfb242a1-2b91-ccb1-5e89-35e7c3b5bf1f"><h2 id="_d5e57f0a-2b30-8792-8d60-0656f5823d94"><a class="anchor" href="#_dfb242a1-2b91-ccb1-5e89-35e7c3b5bf1f"></a><a class="header" href="#_dfb242a1-2b91-ccb1-5e89-35e7c3b5bf1f">13.1　A.1 OAuth 参数说明</a></h2>
+</div></div><br /><div id="_e4bea378-476a-abf0-1689-129e7cf8dbf2" class="Section3"><h1 class="Annex" id="_6fbf4612-5962-6a0f-6a9d-dfb72895d364"><a class="anchor" href="#_e4bea378-476a-abf0-1689-129e7cf8dbf2"></a><a class="header" href="#_e4bea378-476a-abf0-1689-129e7cf8dbf2"><b>附  录  A</b><br />（资料性）<br /><br /><b>协议参数说明</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　协议参数说明</p><div id="_2f0518bb-3294-6e3a-80a6-5f553f3e59be"><h2 id="_41c65fd9-7cf6-36ac-0e73-2b0374ff4ed1"><a class="anchor" href="#_2f0518bb-3294-6e3a-80a6-5f553f3e59be"></a><a class="header" href="#_2f0518bb-3294-6e3a-80a6-5f553f3e59be">A.1　OAuth 参数说明</a></h2>
 
-<p id="_f46bf396-d180-b149-7788-6bb776ee0bf0">本标准对 OAuth 参数进行说明，包括授权端点请求、授权端点响应、令牌端点请求或者令牌端点响应中的关键参数：</p>
+<p id="_37024632-c1d7-58c7-3e6e-7ee8c7048d98">本标准对 OAuth 参数进行说明，包括授权端点请求、授权端点响应、令牌端点请求或者令牌端点响应中的关键参数：</p>
 
-<p id="_93253f54-1310-366f-4e76-81af1aa8722e">a) 参数名称：client_id 参数使用的地方：授权请求、令牌请求；</p>
+<p id="_a11796fe-72c8-0357-77fe-043ba38db028">a) 参数名称：client_id 参数使用的地方：授权请求、令牌请求；</p>
 
-<p id="_3a91702c-0794-36e1-5998-f930efebec9e">b) 参数名称：client_secret 参数使用的地方：令牌请求；</p>
+<p id="_14e856d4-6066-b047-1b45-39ad27e05430">b) 参数名称：client_secret 参数使用的地方：令牌请求；</p>
 
-<p id="_5f66c54c-2ee7-3ac0-6355-2a82dc7d4d83">c) 参数名称：response_type 参数使用的地方：授权请求；</p>
+<p id="_de453a97-2815-cf17-8104-77ecd0258418">c) 参数名称：response_type 参数使用的地方：授权请求；</p>
 
-<p id="_70ce7bd1-c09b-a402-54f6-a0c66c740bfc">d) 参数名称：redirect_uri 参数使用的地方：授权请求、令牌请求；</p>
+<p id="_2c9c6e02-b436-5570-3172-5020a371ba43">d) 参数名称：redirect_uri 参数使用的地方：授权请求、令牌请求；</p>
 
-<p id="_65ab4932-cfc0-13a8-3bb3-6a3c0fca1daa">e) 参数名称：scope 参数使用的地方：授权请求、授权响应、令牌请求、令牌响应；</p>
+<p id="_18bbc59f-7728-a345-6b07-f507b2906808">e) 参数名称：scope 参数使用的地方：授权请求、授权响应、令牌请求、令牌响应；</p>
 
-<p id="_a46c387e-4a7f-0b1a-c1ad-054395b8ce28">f) 参数名称：state 参数使用的地方：授权请求、授权响应；</p>
+<p id="_e1cbfd2c-3d56-70e7-bc01-474f9d3dd4a2">f) 参数名称：state 参数使用的地方：授权请求、授权响应；</p>
 
-<p id="_23df9c11-bfe1-ae3e-c2f4-5139da2e3c48">g) 参数名称：code 参数使用的地方：授权响应、令牌请求；</p>
+<p id="_40ab7eb4-ff8c-07b8-426a-e6399a42219e">g) 参数名称：code 参数使用的地方：授权响应、令牌请求；</p>
 
-<p id="_9a9b703d-4a15-3823-818e-4e68afec601b">h) 参数名称：error_description 参数使用的地方：授权响应、令牌响应；</p>
+<p id="_ef25d818-e301-9c18-fea9-851d02833d05">h) 参数名称：error_description 参数使用的地方：授权响应、令牌响应；</p>
 
-<div class="ol_wrap"><ol type="a" id="_38e2b4f3-35f7-6b62-7e8c-5f506c6bbe9d"><li id="_15fbe05e-8a06-b066-eb58-c0f3e9acfe92"><p id="_750398d1-c87e-202c-a7ef-fb7707469f21">参数名称：error_uri 参数使用的地方：授权响应、令牌响应；</p>
+<div class="ol_wrap"><ol type="a" id="_e0080780-ea85-8b3f-eb97-bcbff03f93f5"><li id="_873bec4d-63ca-8fb3-cb6a-d90677814e07"><p id="_525eabe6-e37c-5cc2-3647-c6e32f3fe99f">参数名称：error_uri 参数使用的地方：授权响应、令牌响应；</p>
 </li>
 </ol></div>
 
-<p id="_ff955822-82cc-c123-25ec-e504182d1440">j) 参数名称：grant_type 参数使用的地方：令牌请求；</p>
+<p id="_82cbcc25-d604-fe38-5754-c7d40fb73b7a">j) 参数名称：grant_type 参数使用的地方：令牌请求；</p>
 
-<p id="_e5b4479f-4fe3-41f0-819e-fd67fe47f42a">k) 参数名称：access_token 参数使用的地方：授权响应、令牌响应；</p>
+<p id="_c48e41ea-7e1a-60dd-1ef3-b018c6cceff2">k) 参数名称：access_token 参数使用的地方：授权响应、令牌响应；</p>
 
-<p id="_0d1f12c1-9f9d-8665-d383-6c94db27adae">l) 参数名称：token_type 参数使用的地方：授权响应、令牌响应；</p>
+<p id="_31911c97-96ff-2303-b39e-e24b1aabdbb7">l) 参数名称：token_type 参数使用的地方：授权响应、令牌响应；</p>
 
-<p id="_1b6ef6b7-3c1c-ec86-e8d1-d18e49fe35c2">m) 参数名称：expires_in 参数使用的地方：授权响应、令牌响应；</p>
+<p id="_12e5d28f-6997-0ed8-4664-e08b36284e9c">m) 参数名称：expires_in 参数使用的地方：授权响应、令牌响应；</p>
 
-<p id="_f433ccb9-a451-315b-6a08-c0b680534560">n) 参数名称：username 参数使用的地方：令牌请求；</p>
+<p id="_db57d9b4-22f9-a936-97e1-18154fe430f1">n) 参数名称：username 参数使用的地方：令牌请求；</p>
 
-<p id="_a8bb7b94-876e-223e-1c07-a6577236a939">o) 参数名称：password 参数使用的地方：令牌请求；</p>
+<p id="_1e438fd6-190d-c480-2701-6a790c37ca0b">o) 参数名称：password 参数使用的地方：令牌请求；</p>
 
-<p id="_a268bed3-9e4d-e6aa-2d1d-75830297275e">p) 参数名称：refresh_token 参数使用的地方：令牌请求、令牌响应；</p>
+<p id="_47a87566-852b-efed-e748-cd152af66889">p) 参数名称：refresh_token 参数使用的地方：令牌请求、令牌响应；</p>
 
-<p id="_87482a02-7043-9ac4-681e-9e44db933b49">q) 响应类型名称：token 参数使用的地方：令牌请求、令牌响应。</p>
-</div><div id="_1316cf7f-7b47-4831-c80a-3ed5d4f8ce58"><h2 id="_7a180b4f-1fd5-5f7a-9227-d091e907a5ba"><a class="anchor" href="#_1316cf7f-7b47-4831-c80a-3ed5d4f8ce58"></a><a class="header" href="#_1316cf7f-7b47-4831-c80a-3ed5d4f8ce58">13.2　A.2 OAuth 错误码说明</a></h2>
+<p id="_93678827-5484-68a5-29cd-001e91714d91">q) 响应类型名称：token 参数使用的地方：令牌请求、令牌响应。</p>
+</div><div id="_a9b0bc6a-d91f-2950-20b5-a70541b19148"><h2 id="_2c7b1f4c-021e-4a41-5637-cf42e516e942"><a class="anchor" href="#_a9b0bc6a-d91f-2950-20b5-a70541b19148"></a><a class="header" href="#_a9b0bc6a-d91f-2950-20b5-a70541b19148">A.2　OAuth 错误码说明</a></h2>
 
-<p id="_3b9ff80c-c1cc-ab84-e140-ae0f44df5ecd">错误码应该包含错误码名称和错误码值，协议应统一规范一致的错误码。</p>
+<p id="_ce511a0c-702b-7284-b109-82a9238b28b8">错误码应该包含错误码名称和错误码值，协议应统一规范一致的错误码。</p>
 
-<p id="_6ac63e73-e56c-7c0b-fb97-bfedec76ded6">错误码名称：所请求的名称（如 example）。错误码值必须在%x20-21/%x23-5B/%x5D-7E 字符集中，字符集为 ASCII 码形式。</p>
+<p id="_371e7aca-2a0a-d0d1-74bf-3e5496050d45">错误码名称：所请求的名称（如 example）。错误码值必须在%x20-21/%x23-5B/%x5D-7E 字符集中，字符集为 ASCII 码形式。</p>
 
-<p id="_46ac5472-2abe-d179-e96d-3d969aebfb76">错误使用的地方：可能的地方有授权码许可出错响应（见 7.2.3.2），隐式许可出错响应（见 7.3.3.2），访问令牌发放出错响应（见 8.2.3）和受保护资源访问出错响应（见 9.3）。</p>
+<p id="_5f2cdd83-4e27-4a77-617c-74cab508ca54">错误使用的地方：可能的地方有授权码许可出错响应（见 7.2.3.2），隐式许可出错响应（见 7.3.3.2），访问令牌发放出错响应（见 8.2.3）和受保护资源访问出错响应（见 9.3）。</p>
 
-<p id="_d0f6165f-5fdf-ba48-e575-12563a907373">相关协议扩展：与错误码一同使用的扩展许可类型、访问令牌类型或扩展参数的名称。</p>
+<p id="_a2a34be2-709d-5e7a-7a3f-c67587048682">相关协议扩展：与错误码一同使用的扩展许可类型、访问令牌类型或扩展参数的名称。</p>
 </div></div><br /><div><h1 class="Section3" id="_e1020909-0cac-30b9-511b-6819b7ce37c0">参考文献</h1>
 
 <p id="_f91f7f3a-b1e6-021a-6cc9-5c4155e06521">[1] OAuth-HTTP-MAC. Hammer-Lahav, E., Ed., “HTTP Authentication: MAC Access Authentication”, Work in Progress, February 2012.</p>

@@ -1668,29 +1668,23 @@ pre.sourcecode .gr {
   
   11　扩展属性
 </a></li>
-<li class="h1"><a href="#_faab170f-8148-a004-82b6-071d758e56c5">      
+<li class="h1"><a href="#_b4577a5b-435d-e68b-0353-ab712f10e382">      附录A　ASN.1 语法标记</a></li>
+<li class="h1"><a href="#_01ebb0c6-52b2-021e-073b-deb3f2020630">      附录B　双证书及私钥导入导出示例</a></li>
+<li class="h2"><a href="#_1f00735f-3e08-d628-43d8-74a5777b70a6">      
   
-  12　附录A（规范性） ASN.1 语法标记
+  B.1　需求说明
 </a></li>
-<li class="h1"><a href="#_4ffb75bf-b913-fe4f-3ba1-c1b9cb23b453">      
+<li class="h2"><a href="#_67878905-f9bd-cebf-c12e-fd8bd57024ed">      
   
-  13　附录B（资料性） 双证书及私钥导入导出示例
+  B.2　从双证书及私钥导出 CKX PDU
 </a></li>
-<li class="h2"><a href="#_54cc5bfe-ec15-b99d-f853-7b6c8751c4d2">      
+<li class="h2"><a href="#_ff869761-4096-ba79-0cfb-28eea97acfbd">      
   
-  13.1　B.1 需求说明
+  B.3　从 CKX PDU 导入双证书及私钥
 </a></li>
-<li class="h2"><a href="#_624a872e-6c3f-0036-0dc7-1d6c521cef76">      
+<li class="h2"><a href="#_a2b6d3a6-539a-6f09-b51e-568671ec87d4">      
   
-  13.2　B.2 从双证书及私钥导出 CKX PDU
-</a></li>
-<li class="h2"><a href="#_8bf85f17-3cd9-c85e-4848-6356796ca516">      
-  
-  13.3　B.3 从 CKX PDU 导入双证书及私钥
-</a></li>
-<li class="h2"><a href="#_faa88607-5153-a78d-5336-01ff89c15c4a">      
-  
-  13.4　B.4 双证书及私钥的 CKX PDU 语法
+  B.4　双证书及私钥的 CKX PDU 语法
 </a></li>
 <li class="h1"><a href="#_e1020909-0cac-30b9-511b-6819b7ce37c0">      参考文献</a></li></ul></div>
 
@@ -1951,122 +1945,122 @@ pre.sourcecode .gr {
 </div><div id="_d30f07a7-a559-a814-24a5-c0cd62615a5b"><h2 id="_c9602d3f-d511-fec0-695b-bdc6a370d986"><a class="anchor" href="#_d30f07a7-a559-a814-24a5-c0cd62615a5b"></a><a class="header" href="#_d30f07a7-a559-a814-24a5-c0cd62615a5b">10.2　从一个 CKX 数据单元中导入密钥和证书等</a></h2>
 
 <p id="_eeb6f932-9ddc-64d0-73a9-37e97c93ca76">从 CKX 中导入与创建一个 CKX 的过程相反。大体来讲，当一个应用从 CKX 导入密钥等，应忽略所有无关的对象标识。有时候，需要提醒用户提供某些对象标识。</p>
-</div></div><div id="_db28d192-8f4b-3804-9e95-bdb62325b566"><h1 id="_cc2ffcc8-a151-9575-c30d-349a82744ca1"><a class="anchor" href="#_db28d192-8f4b-3804-9e95-bdb62325b566"></a><a class="header" href="#_db28d192-8f4b-3804-9e95-bdb62325b566">11　扩展属性</a></h1><p id="_3e9d8d27-7789-9d09-4191-79a339f80fa9">本文件提供了证书与密钥的交换格式。当这些信息被存储在一个目录服务中时，应使用 userCKX 属性。</p><p id="_525d23ef-c4a3-9b79-28ae-1a02d277eac9">类型定义如下：</p><figure id="_50114470-4211-a66b-1945-9d06cf1ca343" class="sourcecode" spellcheck="false" translation="no"><pre>userCKX ATTRIBUTE ::= {<br />    WITH SYNTAX CKX<br />    ID ckx-at-userCKX<br />}</pre><figcaption class="SourceTitle">图17</figcaption></figure></div><div id="_faab170f-8148-a004-82b6-071d758e56c5"><h1 id="_f9941a57-c402-c250-1dce-fca34594ff31"><a class="anchor" href="#_faab170f-8148-a004-82b6-071d758e56c5"></a><a class="header" href="#_faab170f-8148-a004-82b6-071d758e56c5">12　附录A（规范性） ASN.1 语法标记</a></h1><p id="_f256702b-0844-f17b-99e5-57918ae0481c">本附录给出了本文件中定义的所有的 ASN.1 类型、值和对象。</p><figure id="_f1cf1da6-e728-ea08-b099-bc114286374f" class="sourcecode" spellcheck="false" translation="no"><pre>-- 本模块已经通过 OSS ASN.1 工具进行的一致性检验<br />DEFINITIONS IMPLICIT TAGS ::=<br />BEGIN<br />-- 全部导出<br />-- 导出这个模块中定义的所有类型和值都到其他 ASN.1 模块中使用<br />IMPORTS<br />informationFramework<br />    FROM UsefulDefinitions {joint-iso-itu-t(2) ds(5) module(1) usefulDefinitions(0) 3}<br />ATTRIBUTE<br />    FROM InformationFramework informationFramework<br />ContentInfo, DigestInfo<br /><br />-- Object identifiers<br />cstc<br />OBJECT IDENTIFIER ::= {iso(1) member-body(2) cn(156) cstc(10197)}<br />ckx           OBJECT IDENTIFIER ::= { cstc ss(6) bc(1) sm(4) 12}<br />ckxPbeIds            OBJECT IDENTIFIER ::= {ckx 1}<br />pbeWithSM3ANDSM4_CBC          OBJECT IDENTIFIER ::= {ckxPbeIds 8}<br />bagtypes     OBJECT IDENTIFIER ::= {ckx 10 1}<br />ckx-at-userCKX      OBJECT IDENTIFIER ::= {cstc ss(6) bc(1) sm(4) 1 9 216}<br />-- The CKX PDU<br />CKX ::= SEQUENCE {<br />    version           INTEGER(1),<br />    authSafe          ContentInfo,<br />    macData           MacData OPTIONAL<br />}<br />MacData ::= SEQUENCE {<br />    mac              DigestInfo,<br />    macSalt          OCTET STRING,<br />    iterations       INTEGER DEFAULT 1024<br />}<br />AuthenticatedSafe ::= SEQUENCE OF ContentInfo<br />-- Data if unencrypted<br />-- EncryptedData if password-encrypted<br />-- EnvelopedData if public key-encrypted<br />SafeContents ::= SEQUENCE OF SafeBag<br />SafeBag ::= SEQUENCE {<br />    bagId             BAG-TYPE.&#x26;id ( {CKXBagSet }),<br />    bagValue          [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet }{@bagId}),<br />    bagAttributes     SET OF CKXAttribute OPTIONAL<br />}<br /><br />-- Bag types<br />keyBag            BAG-TYPE ::= {KeyBag         IDENTIFIED BY {bagtypes 1}}<br />shroudedKeyBag    BAG-TYPE ::= {ShroudedKeyBag         IDENTIFIED BY {bagtypes 2}}<br />certBag           BAG-TYPE ::= {CertBag        IDENTIFIED BY {bagtypes 3}}<br />crlBag            BAG-TYPE ::= {CRLBag         IDENTIFIED BY {bagtypes 4}}<br />secretBag         BAG-TYPE ::= {SecretBag      IDENTIFIED BY {bagtypes 5}}<br />safeContentsBag   BAG-TYPE ::= {SafeContents   IDENTIFIED BY {bagtypes 6}}<br />CKXBagSet BAG-TYPE ::= {<br />    keyBag          |<br />    shroudedKeyBag  |<br />    certBag         |<br />    crlBag          |<br />    secretBag       |<br />    safeContentsBag,<br />    ... -- For future extensions<br />}<br />BAG-TYPE ::= TYPE-IDENTIFIER<br /><br />-- KeyBag<br />KeyBag ::= ECPrivateKey<br /><br />-- Shrouded KeyBag<br />ShroudedKeyBag ::= SM2EnvelopedKey<br /><br />-- CertBag<br />CertBag ::= SEQUENCE {<br />    certId             BAG-TYPE.&#x26;id ( {CertTypes}),<br />    certValue          [0]EXPLICIT BAG-TYPE.&#x26;Type ( {CertTypes}{@certId})<br />}<br />x509Certificate BAG-TYPE ::=         {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />        -- DER-encoded X.509 certificate stored in OCTET STRING<br />CertTypes BAG-TYPE ::= {   x509Certificate<br />    ... -- For future extensions<br />}<br />-- CRLBag<br />CRLBag ::= SEQUENCE {<br />    crlId              BAG-TYPE.&#x26;id ( {CRLTypes}),<br />    crlValue           [0]EXPLICIT BAG-TYPE.&#x26;Type ( {CRLTypes}{@crlId})<br />}<br />x509CRL BAG-TYPE ::=         {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />        -- DER-encoded X.509 CRL stored in OCTET STRING<br />CRLTypes BAG-TYPE ::= {   x509CRL,<br />    ... -- For future extensions<br />}<br /><br />-- Secret Bag<br />SecretBag ::= SEQUENCE {<br />    secretTypeId       BAG-TYPE.&#x26;id ( {SecretTypes}),<br />    secretValue        [0]EXPLICIT BAG-TYPE.&#x26;Type ( {SecretTypes}{@secretTypeId})<br />}<br />SecretTypes BAG-TYPE ::= {<br />    ... -- For future extensions<br />}<br /><br />-- Attributes<br />CKXAttribute ::= SEQUENCE {<br />    attrId             ATTRIBUTE.&#x26;id ( {CKXAttrSet}),<br />    attrValues         SET OF ATTRIBUTE.&#x26;Type ( {CKXAttrSet}{@attrId})<br />} -- This type is compatible with the X.500 type 'Attribute'<br />CKXAttrSet ATTRIBUTE ::= {<br />    friendlyName    |<br />    localKeyId,<br />    ... -- Other attributes are allowed<br />}<br />userCKX ATTRIBUTE ::= {<br />    WITH SYNTAX CKX<br />    ID    ckx-at-userCKX<br />}<br />END</pre><figcaption class="SourceTitle">图18</figcaption></figure></div><div id="_4ffb75bf-b913-fe4f-3ba1-c1b9cb23b453"><h1 id="_43a9f751-6963-7e2e-9601-37ad5aabbf07"><a class="anchor" href="#_4ffb75bf-b913-fe4f-3ba1-c1b9cb23b453"></a><a class="header" href="#_4ffb75bf-b913-fe4f-3ba1-c1b9cb23b453">13　附录B（资料性） 双证书及私钥导入导出示例</a></h1><div id="_54cc5bfe-ec15-b99d-f853-7b6c8751c4d2"><h2 id="_bc5b300a-583f-e990-72b4-9801f28a7874"><a class="anchor" href="#_54cc5bfe-ec15-b99d-f853-7b6c8751c4d2"></a><a class="header" href="#_54cc5bfe-ec15-b99d-f853-7b6c8751c4d2">13.1　B.1 需求说明</a></h2>
+</div></div><div id="_db28d192-8f4b-3804-9e95-bdb62325b566"><h1 id="_cc2ffcc8-a151-9575-c30d-349a82744ca1"><a class="anchor" href="#_db28d192-8f4b-3804-9e95-bdb62325b566"></a><a class="header" href="#_db28d192-8f4b-3804-9e95-bdb62325b566">11　扩展属性</a></h1><p id="_3e9d8d27-7789-9d09-4191-79a339f80fa9">本文件提供了证书与密钥的交换格式。当这些信息被存储在一个目录服务中时，应使用 userCKX 属性。</p><p id="_525d23ef-c4a3-9b79-28ae-1a02d277eac9">类型定义如下：</p><figure id="_50114470-4211-a66b-1945-9d06cf1ca343" class="sourcecode" spellcheck="false" translation="no"><pre>userCKX ATTRIBUTE ::= {<br />    WITH SYNTAX CKX<br />    ID ckx-at-userCKX<br />}</pre><figcaption class="SourceTitle">图17</figcaption></figure></div><br /><div id="_b4577a5b-435d-e68b-0353-ab712f10e382" class="Section3"><h1 class="Annex" id="_1778d329-b680-d30d-bb98-a529edda63ba"><a class="anchor" href="#_b4577a5b-435d-e68b-0353-ab712f10e382"></a><a class="header" href="#_b4577a5b-435d-e68b-0353-ab712f10e382"><b>附  录  A</b><br />（规范性）<br /><br /><b>ASN.1 语法标记</b></a></h1><p style="display:none;" class="variant-title-toc">附录A　ASN.1 语法标记</p><p id="_1f7bd3c8-85d5-4d25-3d2b-d4d38290a8b0">本附录给出了本文件中定义的所有的 ASN.1 类型、值和对象。</p><figure id="_4acf3291-f8ad-3976-09d2-1e06b6ab119d" class="sourcecode" spellcheck="false" translation="no"><pre>-- 本模块已经通过 OSS ASN.1 工具进行的一致性检验<br />DEFINITIONS IMPLICIT TAGS ::=<br />BEGIN<br />-- 全部导出<br />-- 导出这个模块中定义的所有类型和值都到其他 ASN.1 模块中使用<br />IMPORTS<br />informationFramework<br />    FROM UsefulDefinitions {joint-iso-itu-t(2) ds(5) module(1) usefulDefinitions(0) 3}<br />ATTRIBUTE<br />    FROM InformationFramework informationFramework<br />ContentInfo, DigestInfo<br /><br />-- Object identifiers<br />cstc<br />OBJECT IDENTIFIER ::= {iso(1) member-body(2) cn(156) cstc(10197)}<br />ckx           OBJECT IDENTIFIER ::= { cstc ss(6) bc(1) sm(4) 12}<br />ckxPbeIds            OBJECT IDENTIFIER ::= {ckx 1}<br />pbeWithSM3ANDSM4_CBC          OBJECT IDENTIFIER ::= {ckxPbeIds 8}<br />bagtypes     OBJECT IDENTIFIER ::= {ckx 10 1}<br />ckx-at-userCKX      OBJECT IDENTIFIER ::= {cstc ss(6) bc(1) sm(4) 1 9 216}<br />-- The CKX PDU<br />CKX ::= SEQUENCE {<br />    version           INTEGER(1),<br />    authSafe          ContentInfo,<br />    macData           MacData OPTIONAL<br />}<br />MacData ::= SEQUENCE {<br />    mac              DigestInfo,<br />    macSalt          OCTET STRING,<br />    iterations       INTEGER DEFAULT 1024<br />}<br />AuthenticatedSafe ::= SEQUENCE OF ContentInfo<br />-- Data if unencrypted<br />-- EncryptedData if password-encrypted<br />-- EnvelopedData if public key-encrypted<br />SafeContents ::= SEQUENCE OF SafeBag<br />SafeBag ::= SEQUENCE {<br />    bagId             BAG-TYPE.&#x26;id ( {CKXBagSet }),<br />    bagValue          [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet }{@bagId}),<br />    bagAttributes     SET OF CKXAttribute OPTIONAL<br />}<br /><br />-- Bag types<br />keyBag            BAG-TYPE ::= {KeyBag         IDENTIFIED BY {bagtypes 1}}<br />shroudedKeyBag    BAG-TYPE ::= {ShroudedKeyBag         IDENTIFIED BY {bagtypes 2}}<br />certBag           BAG-TYPE ::= {CertBag        IDENTIFIED BY {bagtypes 3}}<br />crlBag            BAG-TYPE ::= {CRLBag         IDENTIFIED BY {bagtypes 4}}<br />secretBag         BAG-TYPE ::= {SecretBag      IDENTIFIED BY {bagtypes 5}}<br />safeContentsBag   BAG-TYPE ::= {SafeContents   IDENTIFIED BY {bagtypes 6}}<br />CKXBagSet BAG-TYPE ::= {<br />    keyBag          |<br />    shroudedKeyBag  |<br />    certBag         |<br />    crlBag          |<br />    secretBag       |<br />    safeContentsBag,<br />    ... -- For future extensions<br />}<br />BAG-TYPE ::= TYPE-IDENTIFIER<br /><br />-- KeyBag<br />KeyBag ::= ECPrivateKey<br /><br />-- Shrouded KeyBag<br />ShroudedKeyBag ::= SM2EnvelopedKey<br /><br />-- CertBag<br />CertBag ::= SEQUENCE {<br />    certId             BAG-TYPE.&#x26;id ( {CertTypes}),<br />    certValue          [0]EXPLICIT BAG-TYPE.&#x26;Type ( {CertTypes}{@certId})<br />}<br />x509Certificate BAG-TYPE ::=         {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />        -- DER-encoded X.509 certificate stored in OCTET STRING<br />CertTypes BAG-TYPE ::= {   x509Certificate<br />    ... -- For future extensions<br />}<br />-- CRLBag<br />CRLBag ::= SEQUENCE {<br />    crlId              BAG-TYPE.&#x26;id ( {CRLTypes}),<br />    crlValue           [0]EXPLICIT BAG-TYPE.&#x26;Type ( {CRLTypes}{@crlId})<br />}<br />x509CRL BAG-TYPE ::=         {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />        -- DER-encoded X.509 CRL stored in OCTET STRING<br />CRLTypes BAG-TYPE ::= {   x509CRL,<br />    ... -- For future extensions<br />}<br /><br />-- Secret Bag<br />SecretBag ::= SEQUENCE {<br />    secretTypeId       BAG-TYPE.&#x26;id ( {SecretTypes}),<br />    secretValue        [0]EXPLICIT BAG-TYPE.&#x26;Type ( {SecretTypes}{@secretTypeId})<br />}<br />SecretTypes BAG-TYPE ::= {<br />    ... -- For future extensions<br />}<br /><br />-- Attributes<br />CKXAttribute ::= SEQUENCE {<br />    attrId             ATTRIBUTE.&#x26;id ( {CKXAttrSet}),<br />    attrValues         SET OF ATTRIBUTE.&#x26;Type ( {CKXAttrSet}{@attrId})<br />} -- This type is compatible with the X.500 type 'Attribute'<br />CKXAttrSet ATTRIBUTE ::= {<br />    friendlyName    |<br />    localKeyId,<br />    ... -- Other attributes are allowed<br />}<br />userCKX ATTRIBUTE ::= {<br />    WITH SYNTAX CKX<br />    ID    ckx-at-userCKX<br />}<br />END</pre><figcaption class="SourceTitle">图A。1</figcaption></figure></div><br /><div id="_01ebb0c6-52b2-021e-073b-deb3f2020630" class="Section3"><h1 class="Annex" id="_b2ed4f68-70e5-bd10-fcac-04dd7a1f3e84"><a class="anchor" href="#_01ebb0c6-52b2-021e-073b-deb3f2020630"></a><a class="header" href="#_01ebb0c6-52b2-021e-073b-deb3f2020630"><b>附  录  B</b><br />（资料性）<br /><br /><b>双证书及私钥导入导出示例</b></a></h1><p style="display:none;" class="variant-title-toc">附录B　双证书及私钥导入导出示例</p><div id="_1f00735f-3e08-d628-43d8-74a5777b70a6"><h2 id="_827f2d81-663a-3064-3ebe-fc46e2eae2ec"><a class="anchor" href="#_1f00735f-3e08-d628-43d8-74a5777b70a6"></a><a class="header" href="#_1f00735f-3e08-d628-43d8-74a5777b70a6">B.1　需求说明</a></h2>
 
-<p id="_a74c3c0d-7b05-d7b1-5205-c6f34fd182fb">为了将用户个人信息如双证书（签名证书和加密证书）及对应的私钥从源平台传递到目标平台，满足双证书及私钥同步的迁移需求，本文件可提供类似智能密码钥匙密钥容器的功能，密钥容器示意图见图 B.1。</p>
+<p id="_52d93fb0-484b-3985-d8fb-0b2790f2431c">为了将用户个人信息如双证书（签名证书和加密证书）及对应的私钥从源平台传递到目标平台，满足双证书及私钥同步的迁移需求，本文件可提供类似智能密码钥匙密钥容器的功能，密钥容器示意图见图 B.1。</p>
 
-<p id="_b92d0128-d606-32a6-1942-87b806f7b657">[FIGURE] 图 B.1 智能密码钥匙的容器示意图</p>
+<p id="_2af9441c-ea55-1614-e435-896938754a81">[FIGURE] 图 B.1 智能密码钥匙的容器示意图</p>
 
-<p id="_c53cdf61-d6f6-b66e-02d9-81702e8648cc">本附录将详细列举从双证书及私钥导出 CKX PDU 以及从 CKX PDU 导入双证书及私钥的过程。以实际应用场景中，常用的口令机密性和口令完整性保护方法为例，说明本文件的用法以及 CKX 语法格式。</p>
+<p id="_07dc38a4-31ea-b4db-e52c-786c4e1a9ffa">本附录将详细列举从双证书及私钥导出 CKX PDU 以及从 CKX PDU 导入双证书及私钥的过程。以实际应用场景中，常用的口令机密性和口令完整性保护方法为例，说明本文件的用法以及 CKX 语法格式。</p>
 
-<p id="_de9ce277-da3b-a775-3343-8bbef91a5715">一般来说，口令方式的机密性保护方法和完整性保护方法若被同时采用，机密性保护口令和完整性保护口令可以相同，也可以不相同。本附录中机密性保护和完整性保护假设设置相同的口令。</p>
+<p id="_dbe2409d-1d98-4ba3-e024-cbafba6c0dbd">一般来说，口令方式的机密性保护方法和完整性保护方法若被同时采用，机密性保护口令和完整性保护口令可以相同，也可以不相同。本附录中机密性保护和完整性保护假设设置相同的口令。</p>
 
-<p id="_5cdb0dad-0efe-1816-d6ca-0fbe2ff4a319">B.2 说明了从双证书及私钥导出 CKX PDU 的过程，B.3 说明了从 CKX PDU 导入双证书及私钥的过程，B.4 从外层到内层阐述了 CKX PDU 的语法格式。</p>
-</div><div id="_624a872e-6c3f-0036-0dc7-1d6c521cef76"><h2 id="_d8cbf9c4-c4b5-8e1d-afde-2d09d04e126e"><a class="anchor" href="#_624a872e-6c3f-0036-0dc7-1d6c521cef76"></a><a class="header" href="#_624a872e-6c3f-0036-0dc7-1d6c521cef76">13.2　B.2 从双证书及私钥导出 CKX PDU</a></h2>
+<p id="_e43091a0-5277-71a9-b1d8-8c3b95dc7bd0">B.2 说明了从双证书及私钥导出 CKX PDU 的过程，B.3 说明了从 CKX PDU 导入双证书及私钥的过程，B.4 从外层到内层阐述了 CKX PDU 的语法格式。</p>
+</div><div id="_67878905-f9bd-cebf-c12e-fd8bd57024ed"><h2 id="_fb6ce0ff-942e-4a8e-d5fd-78707050ff79"><a class="anchor" href="#_67878905-f9bd-cebf-c12e-fd8bd57024ed"></a><a class="header" href="#_67878905-f9bd-cebf-c12e-fd8bd57024ed">B.2　从双证书及私钥导出 CKX PDU</a></h2>
 
-<p id="_8bc1ae34-d70d-1572-9ccc-5bc340fe6211">以创建双证书及对应私钥的 CKX PDU 为例，从内层到外层，步骤如下。</p>
+<p id="_69d518c4-be77-9465-cc32-0bbfcbc468c9">以创建双证书及对应私钥的 CKX PDU 为例，从内层到外层，步骤如下。</p>
 
-<p id="_5f56306d-1bf0-773b-6349-054d77a7c50c">a) ASN.1 中建立 SafeContents 的两个实例 SC_sign、SC_enc。每个实例都包含 SafeBag 类型的两个实例。SC_sign 的两个 SafeBag 类型实例设为 SB_sign_cert、SB_sign_ shroudedKey，其中，SB_sign_cert 是 CertBag 类型，SB_sign_ shroudedKey 是 ShroudedKeyBag 类型。SC_enc 的两个实例设为 SB_enc_cert、SB_enc_shroudedKey，其中 SB_enc_cert 是 CertBag 类型，SB_enc_shroudedKey 是 ShroudedKeyBag 类型。注意，本示例中的 CKX PDU 包含 SafeContents 的两个实例 SC_sign、SC_enc。</p>
+<p id="_17116284-d464-3fee-8d8a-3316e17d73b9">a) ASN.1 中建立 SafeContents 的两个实例 SC_sign、SC_enc。每个实例都包含 SafeBag 类型的两个实例。SC_sign 的两个 SafeBag 类型实例设为 SB_sign_cert、SB_sign_ shroudedKey，其中，SB_sign_cert 是 CertBag 类型，SB_sign_ shroudedKey 是 ShroudedKeyBag 类型。SC_enc 的两个实例设为 SB_enc_cert、SB_enc_shroudedKey，其中 SB_enc_cert 是 CertBag 类型，SB_enc_shroudedKey 是 ShroudedKeyBag 类型。注意，本示例中的 CKX PDU 包含 SafeContents 的两个实例 SC_sign、SC_enc。</p>
 
-<p id="_eac3701f-3f99-14c0-7605-0f9d50fda7a3">b) 对于 SC_sign 或 SC_enc，分别根据所选择的不同加密选项。</p>
+<p id="_9c7185c3-cace-816b-b095-c3b1856e8f91">b) 对于 SC_sign 或 SC_enc，分别根据所选择的不同加密选项。</p>
 
-<p id="_9dba973a-adee-7dc3-c321-1a4720246bd1">1) SC_sign 使用口令方式加密，建立一个 EncryptedData 类型的 ContentInfo 实例 CI_sign。CI_sign 的 encryptedContentInfo 域的 contentType 为 Data 类型，并设置 encryptedContent 域是对加密过的 SC_sign 的 BER 编码（注意，应包括标签和长度字节的八位位组流）。其中，SC_sign 是 SB_sign_cert 和 SB_sign_ shroudedKey 的有序序列的 BER 编码。</p>
+<p id="_7c2cb760-3298-9a7f-ee2e-652970939a3c">1) SC_sign 使用口令方式加密，建立一个 EncryptedData 类型的 ContentInfo 实例 CI_sign。CI_sign 的 encryptedContentInfo 域的 contentType 为 Data 类型，并设置 encryptedContent 域是对加密过的 SC_sign 的 BER 编码（注意，应包括标签和长度字节的八位位组流）。其中，SC_sign 是 SB_sign_cert 和 SB_sign_ shroudedKey 的有序序列的 BER 编码。</p>
 
-<p id="_69433e06-8154-820d-ea1c-cc15e755c940">2) SC_enc 使用口令方式加密，建立一个 EncryptedData 类型的 ContentInfo 实例 CI_enc。CI_enc 的 encryptedContentInfo 域的 contentType 为 Data 类型，并设置 encryptedContent 域是对加密过的 SC_enc 的 BER 编码（注意，应包括标签和长度字节的八位位组流）。其中，SC_enc 是 SB_enc_cert 和 SB_enc_ shroudedKey 的有序序列的 BER 编码。</p>
+<p id="_c1c97f12-0bb9-0da7-b643-dc854a92ef6a">2) SC_enc 使用口令方式加密，建立一个 EncryptedData 类型的 ContentInfo 实例 CI_enc。CI_enc 的 encryptedContentInfo 域的 contentType 为 Data 类型，并设置 encryptedContent 域是对加密过的 SC_enc 的 BER 编码（注意，应包括标签和长度字节的八位位组流）。其中，SC_enc 是 SB_enc_cert 和 SB_enc_ shroudedKey 的有序序列的 BER 编码。</p>
 
-<p id="_56988145-afe2-fda9-bcfb-4f1164e863f6">c) 在 SEQUENCE 中排列 CI_sign 和 CI_enc，生成一个 AuthenticatedSafe 的实例。</p>
+<p id="_b0d5def4-ad29-53de-c81d-c7346ac20fa9">c) 在 SEQUENCE 中排列 CI_sign 和 CI_enc，生成一个 AuthenticatedSafe 的实例。</p>
 
-<p id="_23911702-b61d-b453-3393-91276f0ebeaf">d) 生成内容类型为 Data 的 ContentInfo 实例 T。Data 八位位组流的内容是 AuthenticatedSafe 值的 BER 编码（包括标签、长度和值的八位位组流）。</p>
+<p id="_46bc24d0-8d4f-0645-286c-c5e316e2ae1d">d) 生成内容类型为 Data 的 ContentInfo 实例 T。Data 八位位组流的内容是 AuthenticatedSafe 值的 BER 编码（包括标签、长度和值的八位位组流）。</p>
 
-<p id="_6ec0e863-79a8-1740-785d-d0fc6cee20d8">e) 对于完整性保护，CKX PDU 通过 HMAC 认证，对 T 中的 Data 内容使用 SM3 算法进行计算，得到 HMAC（也就是说，在八位位组流中排除标签和长度字节）。</p>
-</div><div id="_8bf85f17-3cd9-c85e-4848-6356796ca516"><h2 id="_b8c16924-0005-2676-a042-424daba01258"><a class="anchor" href="#_8bf85f17-3cd9-c85e-4848-6356796ca516"></a><a class="header" href="#_8bf85f17-3cd9-c85e-4848-6356796ca516">13.3　B.3 从 CKX PDU 导入双证书及私钥</a></h2>
+<p id="_5b68dd13-9c79-b49c-7bfe-4b5311fc38b4">e) 对于完整性保护，CKX PDU 通过 HMAC 认证，对 T 中的 Data 内容使用 SM3 算法进行计算，得到 HMAC（也就是说，在八位位组流中排除标签和长度字节）。</p>
+</div><div id="_ff869761-4096-ba79-0cfb-28eea97acfbd"><h2 id="_ba032a1c-6b44-c182-e782-bf6d633d29f4"><a class="anchor" href="#_ff869761-4096-ba79-0cfb-28eea97acfbd"></a><a class="header" href="#_ff869761-4096-ba79-0cfb-28eea97acfbd">B.3　从 CKX PDU 导入双证书及私钥</a></h2>
 
-<p id="_ec9f3568-3402-3b3b-a4a1-2718309e9152">从 CKX 中导入双证书和私钥，基本上和建立一个 CKX 的过程相反。从外层到内层，其步骤如下。</p>
+<p id="_36f5375b-8f67-3c46-3aa9-24dab8ce8460">从 CKX 中导入双证书和私钥，基本上和建立一个 CKX 的过程相反。从外层到内层，其步骤如下。</p>
 
-<p id="_f5406822-ff4d-f380-a499-f5c5ba91f8bd">a) 对于完整性保护，从 CKX PDU 中取出 ContentInfo 实例 T 和 MacData 实例，对 T 中的 Data 内容（在八位位组流中排除标签和长度字节）使用 SM3 算法计算 HMAC；将 HMAC 与 MacData 实例的 digest 内容进行比对。若结果一致，进行 b)；若结果不一致，终止操作。</p>
+<p id="_0a836cec-e35a-5d8e-6e0c-898942cafab5">a) 对于完整性保护，从 CKX PDU 中取出 ContentInfo 实例 T 和 MacData 实例，对 T 中的 Data 内容（在八位位组流中排除标签和长度字节）使用 SM3 算法计算 HMAC；将 HMAC 与 MacData 实例的 digest 内容进行比对。若结果一致，进行 b)；若结果不一致，终止操作。</p>
 
-<p id="_cbfc0acf-4338-931d-d737-be50d1fbd952">b) 取出 T 中的 Data 内容（在八位位组流中排除标签和长度字节），即得到 AuthenticatedSafe 实例。</p>
+<p id="_fc56baf3-4754-8c28-d733-67ec40d49658">b) 取出 T 中的 Data 内容（在八位位组流中排除标签和长度字节），即得到 AuthenticatedSafe 实例。</p>
 
-<p id="_ba1371f3-8662-a5be-65e4-a76598443a36">c) AuthenticatedSafe 实例是由两个 ContentInfo 实例组成的有序集合，将有序集合拆开成两个部分，并分别在八位位组流中排除标签和长度字节，得到 ContentInfo 实例 CI_sign 和 CI_enc。</p>
+<p id="_209db027-ac32-3136-c27d-e6c7e8b3f0e3">c) AuthenticatedSafe 实例是由两个 ContentInfo 实例组成的有序集合，将有序集合拆开成两个部分，并分别在八位位组流中排除标签和长度字节，得到 ContentInfo 实例 CI_sign 和 CI_enc。</p>
 
-<p id="_b77cce54-8def-6b11-77c8-86090182a9f0">1) 对 EncryptedData 类型的 ContentInfo 实例 CI_sign 的密文内容进行解密，得到 SafeContents 实例 SC_sign（排除标签和长度字节的八位位组流）。SC_sign 是两个 SafeBag 实例 SB_sign_cert 和 SB_sign_ shroudedKey 有序序列的 BER 编码。</p>
+<p id="_36f648ac-41f8-e0cf-4be6-6941a6b73db5">1) 对 EncryptedData 类型的 ContentInfo 实例 CI_sign 的密文内容进行解密，得到 SafeContents 实例 SC_sign（排除标签和长度字节的八位位组流）。SC_sign 是两个 SafeBag 实例 SB_sign_cert 和 SB_sign_ shroudedKey 有序序列的 BER 编码。</p>
 
-<div class="ol_wrap"><ol type="a" id="_0316e240-a2fa-bfd0-fca0-6ebe1fd10c1e"><li id="_4f3cf24f-8484-6578-fad7-55a05681efc8"><p id="_d26c7061-b358-fe4b-9283-a5e54a1228d7">SafeBag 实例 SB_sign_cert 根据 bagID 域得到是一个 CertBag 类型，根据 bagValue 和 bagAttributes 域导出签名证书。</p>
+<div class="ol_wrap"><ol type="a" id="_d4900251-6abf-3785-a983-c62c6f4d6441"><li id="_3e5c8a2a-1a7d-8302-0ea8-f6d09888df95"><p id="_4edcb672-1707-58ec-8ea7-45f12cfda5e1">SafeBag 实例 SB_sign_cert 根据 bagID 域得到是一个 CertBag 类型，根据 bagValue 和 bagAttributes 域导出签名证书。</p>
 </li>
-<li id="_e8dda163-a133-5240-41de-b3b901eff810"><p id="_d5f42eb9-a161-81d7-ac5c-b65afd96ad4c">SafeBag 实例 SB_sign_ shroudedKey 根据 bagID 域得到是一个 shroudedKey 类型，根据 bagValue 和 bagAttributes 域导出签名证书对应的私钥。</p>
-</li>
-</ol></div>
-
-<p id="_b46a30f5-ad02-c0a6-e741-1812ef3cfbaa">2) 对 EncryptedData 类型的 ContentInfo 实例 CI_enc 的密文内容进行解密，得到 SafeContents 实例 SC_enc（排除标签和长度字节的八位位组流）。SC_enc 是 SB_enc_cert 和 SB_enc_ shroudedKey 的有序序列的 BER 编码。</p>
-
-<div class="ol_wrap"><ol type="a" id="_9ddf4d02-00e7-2544-4664-00e69e081bfe"><li id="_a074851f-784a-a7c3-1cf0-5cce2a748da9"><p id="_6b7bb6cb-1182-39ea-545a-26f53c1fe611">SafeBag 实例 SB_enc_cert 根据 bagID 域得到是一个 CertBag 类型，根据 bagValue 和 bagAttributes 域导出加密证书。</p>
-</li>
-<li id="_839f68fb-2b55-8947-3185-9d1b470c19f7"><p id="_aba82dba-e4fc-9804-92aa-1f2e84153ca9">SafeBag 实例 SB_enc_ shroudedKey 根据 bagID 域得到是一个 shroudedKey 类型，根据 bagValue 和 bagAttributes 域导出加密证书对应的私钥。</p>
+<li id="_114bf050-e072-1a74-4833-c29cd694f0d7"><p id="_8534df5d-8833-0eb0-ad27-b8e18d67fbab">SafeBag 实例 SB_sign_ shroudedKey 根据 bagID 域得到是一个 shroudedKey 类型，根据 bagValue 和 bagAttributes 域导出签名证书对应的私钥。</p>
 </li>
 </ol></div>
-</div><div id="_faa88607-5153-a78d-5336-01ff89c15c4a"><h2 id="_fbacd254-a59b-ae71-960f-7a9b908f81ad"><a class="anchor" href="#_faa88607-5153-a78d-5336-01ff89c15c4a"></a><a class="header" href="#_faa88607-5153-a78d-5336-01ff89c15c4a">13.4　B.4 双证书及私钥的 CKX PDU 语法</a></h2>
 
-<div id="_a079b11c-1ac0-3181-c0bf-66e23879dece"><h3><a class="anchor" href="#_a079b11c-1ac0-3181-c0bf-66e23879dece"></a><a class="header" href="#_a079b11c-1ac0-3181-c0bf-66e23879dece">13.4.1　B.4.1 CKX 语法</a></h3>
+<p id="_d7b9059a-3d55-6e2c-4ef7-8499cdf8bf90">2) 对 EncryptedData 类型的 ContentInfo 实例 CI_enc 的密文内容进行解密，得到 SafeContents 实例 SC_enc（排除标签和长度字节的八位位组流）。SC_enc 是 SB_enc_cert 和 SB_enc_ shroudedKey 的有序序列的 BER 编码。</p>
 
-<p id="_cdeecc51-ccaa-fa53-1f10-a7169d37566f">以下从外层到内层，对双证书及私钥的 CKX PDU 的具体语法进行示例。</p>
+<div class="ol_wrap"><ol type="a" id="_25994fa8-16c6-06c8-dce7-65c86cd723d8"><li id="_59a6028d-bc6b-c0d5-0154-e289dc62beba"><p id="_7d66bc2a-55eb-f44e-0954-f05d11e922a3">SafeBag 实例 SB_enc_cert 根据 bagID 域得到是一个 CertBag 类型，根据 bagValue 和 bagAttributes 域导出加密证书。</p>
+</li>
+<li id="_c0e74cbd-31a5-7dbf-f5e2-164116cbee59"><p id="_aab468f9-f9fb-c647-ae06-7abe24379d98">SafeBag 实例 SB_enc_ shroudedKey 根据 bagID 域得到是一个 shroudedKey 类型，根据 bagValue 和 bagAttributes 域导出加密证书对应的私钥。</p>
+</li>
+</ol></div>
+</div><div id="_a2b6d3a6-539a-6f09-b51e-568671ec87d4"><h2 id="_ccc9d616-6de8-40ab-1bef-ea18e0be0578"><a class="anchor" href="#_a2b6d3a6-539a-6f09-b51e-568671ec87d4"></a><a class="header" href="#_a2b6d3a6-539a-6f09-b51e-568671ec87d4">B.4　双证书及私钥的 CKX PDU 语法</a></h2>
 
-<figure id="_1ef660ec-54c1-ebff-38d4-e8a8470829d8" class="sourcecode" spellcheck="false" translation="no"><pre>CKX ::= SEQUENCE {<br />    version INTEGER{v1(1)},<br />    authSafe ContentInfo,<br />    macData MacData OPTIONAL<br />}<br />ContentInfo 实例 T 的语法结构如下：<br />ContentInfo::=SEQUENCE{<br />contentType ContentType,--Data 类型 OID:1.2.156.10197.6.1.4.2.1<br />content [0]EXPLICIT ANY DEFINED BY contentType OPTIONAL<br />-- AuthenticatedSafe 实例的 BER 编码(包括标签、长度和值的八位位组流)<br />}<br />ContentType ::=OBJECT IDENTIFIER<br /><br />MacData ::= SEQUENCE {<br />    mac      DigestInfo,<br />    macSalt      OCTET STRING,<br />    iterations     INTEGER DEFAULT 1024<br />}<br />DigestInfo ::= SEQUENCE {<br />    digestAlgorithm DigestAlgorithmIdentifier,<br />    --本文件为有密钥的 SM3 密码杂凑算法,其 OID 按 GB/T 33560—2017 执行。<br />    Digest Digest<br />}<br />DigestAlgorithmIdentifier ::= AlgorithmIdentifier<br />Digest ::= OCTET STRING</pre><figcaption class="SourceTitle">图19</figcaption></figure>
+<div id="_2daa8b24-1dff-7e55-00a2-f4f674e5a32d"><h3><a class="anchor" href="#_2daa8b24-1dff-7e55-00a2-f4f674e5a32d"></a><a class="header" href="#_2daa8b24-1dff-7e55-00a2-f4f674e5a32d">B.4.1　CKX 语法</a></h3>
 
-</div>
+<p id="_b1a8bb99-d423-c872-90b8-772710ffdd29">以下从外层到内层，对双证书及私钥的 CKX PDU 的具体语法进行示例。</p>
 
-<div id="_942a2e8b-ae59-c357-765b-6f51771aa65f"><h3><a class="anchor" href="#_942a2e8b-ae59-c357-765b-6f51771aa65f"></a><a class="header" href="#_942a2e8b-ae59-c357-765b-6f51771aa65f">13.4.2　B.4.2 AuthenticatedSafe 语法</a></h3>
-
-<p id="_a14d00e4-f87e-bd8f-bdee-c52b9188c202">AuthenticatedSafe 实例由两个 ContentInfo 实例 CI_sign 和 CI_enc 的有序集合构成，其语法结构如下：</p>
-
-<p id="_b72aea59-d508-38b5-c241-ac0896dc7bf0">AuthenticatedSafe ::= SEQUENCE OF ContentInfo</p>
-
-<p id="_6fa36ca5-4891-fb28-1d7f-24aa538006e8">以下是 EncryptedData 类型的 ContentInfo 实例 CI_sign 的语法结构：</p>
-
-<figure id="_d73c7d80-69d4-95a9-c22b-d124f58f2ad9" class="sourcecode" spellcheck="false" translation="no"><pre>ContentInfo::=SEQUENCE{<br />    contentType        ContentType,--EncryptedData 类型的 OID 为 1.2.156.10197.6.1.4.2.5<br />    content   [0]EXPLICIT ANY DEFINED BY contentType OPTIONAL<br />}</pre><figcaption class="SourceTitle">图20</figcaption></figure>
-
-
-<p id="_4bc593cf-cc5a-7836-f09e-fb2dc42e63c7">其中，contentType 域是 EncryptedData 类型，content 域是对 SafeContents 实例 SC_sign 加密封装成 EncryptedData 类型的 BER 编码（包括标签、长度和值的八位位组流）。</p>
-</div>
-
-<div id="_34940097-a91e-af66-e7b5-f3fee034cf2b"><h3><a class="anchor" href="#_34940097-a91e-af66-e7b5-f3fee034cf2b"></a><a class="header" href="#_34940097-a91e-af66-e7b5-f3fee034cf2b">13.4.3　B.4.3 SafeContents 语法</a></h3>
-
-<div id="_3c4df03f-c2c2-1160-dcfa-ca2a8ed608f5"><h4><a class="anchor" href="#_3c4df03f-c2c2-1160-dcfa-ca2a8ed608f5"></a><a class="header" href="#_3c4df03f-c2c2-1160-dcfa-ca2a8ed608f5">13.4.3.1　B.4.3.1 SC_sign 语法</a></h4>
-
-<p id="_18c2c7a3-b1f5-ff67-76c8-3437375d24b3">SafeContents 实例 SC_sign 的语法结构如下：</p>
-
-<figure id="_2e17507d-71b1-62b0-5917-5c2815f448c3" class="sourcecode" spellcheck="false" translation="no"><pre>SafeContents ::= SEQUENCE OF SafeBag</pre><figcaption class="SourceTitle">图21</figcaption></figure>
-
-
-<p id="_3dc72cf6-ac4c-a73c-cc8e-bfad5ff263f4">SC_sign 由两个 SafeBag 实例 SB_sign_cert 和 SB_sign_shroudedKey 有序序列构成。</p>
-
-<p id="_4ac4dea5-3fee-51be-60cf-9ab01dcb4b06">以下是 SafeBag 实例 SB_sign_cert，是一个 CertBag 类型：</p>
-
-<figure id="_3bc756f7-75da-e4a9-547c-67287593d064" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    -- CertBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.3<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 CertBag 实例 SM2 签名证书<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />CertBag ::= SEQUENCE {<br />    certId    BAG-TYPE.&#x26;id ( {CertTypes}),<br />    certValue  [0] EXPLICIT BAG-TYPE.&#x26;Type ( {CertTypes}{@certId})<br />}<br />x509Certificate BAG-TYPE ::= {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />    -- DER 编码的 X.509 证书用 OCTET STRING 存储</pre><figcaption class="SourceTitle">图22</figcaption></figure>
-
-
-<p id="_36b094bb-cbd5-684d-ece8-89add2c37d36">以下是 SafeBag 实例 SB_sign_shroudedKey，是一个 ShroudedKeyBag 类型：</p>
-
-<figure id="_d8de8960-ced4-4891-ddf2-b88efd3f4036" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    --ShroudedKeyBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.2<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 ShroudedKeyBag 类型的数字信封保护的 SM2 签名证书对应的私钥<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />ShroudedKeyBag ::= SM2EnvelopedKey<br />SM2EnvelopedKey ::= SEQUENCE{<br />    symAlgID AlgorithmIdentifier,          --对称密码算法标识<br />    symEncryptedKey SM2Cipher,        --对称密钥密文<br />    sm2PublicKey SM2PublicKey,        --SM2 公钥<br />    sm2EncryptedPrivateKey BIT STRING    --SM2 私钥密文<br />}</pre><figcaption class="SourceTitle">图23</figcaption></figure>
+<figure id="_1f00abb1-7628-22a4-1742-170d5ae7768e" class="sourcecode" spellcheck="false" translation="no"><pre>CKX ::= SEQUENCE {<br />    version INTEGER{v1(1)},<br />    authSafe ContentInfo,<br />    macData MacData OPTIONAL<br />}<br />ContentInfo 实例 T 的语法结构如下：<br />ContentInfo::=SEQUENCE{<br />contentType ContentType,--Data 类型 OID:1.2.156.10197.6.1.4.2.1<br />content [0]EXPLICIT ANY DEFINED BY contentType OPTIONAL<br />-- AuthenticatedSafe 实例的 BER 编码(包括标签、长度和值的八位位组流)<br />}<br />ContentType ::=OBJECT IDENTIFIER<br /><br />MacData ::= SEQUENCE {<br />    mac      DigestInfo,<br />    macSalt      OCTET STRING,<br />    iterations     INTEGER DEFAULT 1024<br />}<br />DigestInfo ::= SEQUENCE {<br />    digestAlgorithm DigestAlgorithmIdentifier,<br />    --本文件为有密钥的 SM3 密码杂凑算法,其 OID 按 GB/T 33560—2017 执行。<br />    Digest Digest<br />}<br />DigestAlgorithmIdentifier ::= AlgorithmIdentifier<br />Digest ::= OCTET STRING</pre><figcaption class="SourceTitle">图B。1</figcaption></figure>
 
 </div>
 
-<div id="_1a67f71f-4507-665f-f427-8d79175381b2"><h4><a class="anchor" href="#_1a67f71f-4507-665f-f427-8d79175381b2"></a><a class="header" href="#_1a67f71f-4507-665f-f427-8d79175381b2">13.4.3.2　B.4.3.2 SC_enc 语法</a></h4>
+<div id="_4693d0a7-0d46-9a65-21f6-93b2cb292752"><h3><a class="anchor" href="#_4693d0a7-0d46-9a65-21f6-93b2cb292752"></a><a class="header" href="#_4693d0a7-0d46-9a65-21f6-93b2cb292752">B.4.2　AuthenticatedSafe 语法</a></h3>
 
-<p id="_e1a04301-f118-80c6-34ec-cbb6bbf38b9b">SafeContents 实例 SC_enc 的语法结构如下：</p>
+<p id="_da565ece-2569-b5a7-cacc-1f43fe1bdda5">AuthenticatedSafe 实例由两个 ContentInfo 实例 CI_sign 和 CI_enc 的有序集合构成，其语法结构如下：</p>
 
-<figure id="_a4182718-aa0e-10b4-84c0-fd0a3715d370" class="sourcecode" spellcheck="false" translation="no"><pre>SafeContents ::= SEQUENCE OF SafeBag</pre><figcaption class="SourceTitle">图24</figcaption></figure>
+<p id="_79500a12-efab-11d6-7169-a5d5fb32ada2">AuthenticatedSafe ::= SEQUENCE OF ContentInfo</p>
 
+<p id="_5ae4ced6-f6df-393f-5d3f-c867e45c88db">以下是 EncryptedData 类型的 ContentInfo 实例 CI_sign 的语法结构：</p>
 
-<p id="_00aa6651-fbaa-8ee0-ecfb-0aa5363c306c">SC_enc 由两个 SafeBag 实例 SB_enc_cert 和 SB_enc_shroudedKey 有序序列构成。</p>
-
-<p id="_b985cdf9-8ef2-18a2-753f-52a876896889">以下是 SafeBag 实例 SB_enc_cert，是一个 CertBag 类型：</p>
-
-<figure id="_ac86e113-8c0f-c5b5-e1b8-6e4d42a22e6b" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    -- CertBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.3<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 CertBag 实例 SM2 加密证书<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />CertBag ::= SEQUENCE {<br />    certId    BAG-TYPE.&#x26;id ( {CertTypes}),<br />    certValue [0] EXPLICIT BAG-TYPE.&#x26;Type ( {CertTypes}{@certId})<br />}<br />x509Certificate BAG-TYPE ::= {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />    -- DER 编码的 X.509 证书用 OCTET STRING 存储</pre><figcaption class="SourceTitle">图25</figcaption></figure>
+<figure id="_03239347-e3e8-118b-ad24-4eb845b18d9b" class="sourcecode" spellcheck="false" translation="no"><pre>ContentInfo::=SEQUENCE{<br />    contentType        ContentType,--EncryptedData 类型的 OID 为 1.2.156.10197.6.1.4.2.5<br />    content   [0]EXPLICIT ANY DEFINED BY contentType OPTIONAL<br />}</pre><figcaption class="SourceTitle">图B。2</figcaption></figure>
 
 
-<p id="_9fb43c4f-a313-5d07-449e-25c71298066f">以下是 SafeBag 实例 SB_sign_shroudedKey，是一个 ShroudedKeyBag 类型：</p>
+<p id="_dba299e9-c359-a37e-a167-947b9b38d40a">其中，contentType 域是 EncryptedData 类型，content 域是对 SafeContents 实例 SC_sign 加密封装成 EncryptedData 类型的 BER 编码（包括标签、长度和值的八位位组流）。</p>
+</div>
 
-<figure id="_b70463f5-356e-c5ce-a728-7deb294e6ae0" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    --ShroudedKeyBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.2<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 ShroudedKeyBag 类型的数字信封保护的 SM2 加密证书对应的私钥<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />ShroudedKeyBag ::= SM2EnvelopedKey<br />SM2EnvelopedKey ::= SEQUENCE{<br />    symAlgID AlgorithmIdentifier,          --对称密码算法标识<br />    symEncryptedKey SM2Cipher,        --对称密钥密文<br />    Sm2PublicKey SM2PublicKey,        --SM2 公钥<br />    Sm2EncryptedPrivateKey BIT STRING    --SM2 私钥密文<br />}</pre><figcaption class="SourceTitle">图26</figcaption></figure>
+<div id="_16f8ce7c-c685-9ab9-b990-42e2f665b084"><h3><a class="anchor" href="#_16f8ce7c-c685-9ab9-b990-42e2f665b084"></a><a class="header" href="#_16f8ce7c-c685-9ab9-b990-42e2f665b084">B.4.3　SafeContents 语法</a></h3>
+
+<div id="_19ab80c9-ecfd-993b-7841-9956fd1be667"><h4><a class="anchor" href="#_19ab80c9-ecfd-993b-7841-9956fd1be667"></a><a class="header" href="#_19ab80c9-ecfd-993b-7841-9956fd1be667">B.4.3.1　SC_sign 语法</a></h4>
+
+<p id="_02ceac01-5642-4535-a4fb-1aa18ff2aa84">SafeContents 实例 SC_sign 的语法结构如下：</p>
+
+<figure id="_9a9fa63f-9c1a-c5a0-5bda-c18441e1579d" class="sourcecode" spellcheck="false" translation="no"><pre>SafeContents ::= SEQUENCE OF SafeBag</pre><figcaption class="SourceTitle">图B。3</figcaption></figure>
+
+
+<p id="_847b54aa-3a67-a563-5761-ee5101ddae27">SC_sign 由两个 SafeBag 实例 SB_sign_cert 和 SB_sign_shroudedKey 有序序列构成。</p>
+
+<p id="_f63497c7-dee7-019d-c6fe-9d5cf2066958">以下是 SafeBag 实例 SB_sign_cert，是一个 CertBag 类型：</p>
+
+<figure id="_94884595-477c-3dc0-f492-29d484560ed9" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    -- CertBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.3<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 CertBag 实例 SM2 签名证书<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />CertBag ::= SEQUENCE {<br />    certId    BAG-TYPE.&#x26;id ( {CertTypes}),<br />    certValue  [0] EXPLICIT BAG-TYPE.&#x26;Type ( {CertTypes}{@certId})<br />}<br />x509Certificate BAG-TYPE ::= {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />    -- DER 编码的 X.509 证书用 OCTET STRING 存储</pre><figcaption class="SourceTitle">图B。4</figcaption></figure>
+
+
+<p id="_ae85d5f7-c04c-b080-892e-5976fdf18212">以下是 SafeBag 实例 SB_sign_shroudedKey，是一个 ShroudedKeyBag 类型：</p>
+
+<figure id="_294be4a5-39b2-f526-a251-6baf1b301a3d" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    --ShroudedKeyBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.2<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 ShroudedKeyBag 类型的数字信封保护的 SM2 签名证书对应的私钥<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />ShroudedKeyBag ::= SM2EnvelopedKey<br />SM2EnvelopedKey ::= SEQUENCE{<br />    symAlgID AlgorithmIdentifier,          --对称密码算法标识<br />    symEncryptedKey SM2Cipher,        --对称密钥密文<br />    sm2PublicKey SM2PublicKey,        --SM2 公钥<br />    sm2EncryptedPrivateKey BIT STRING    --SM2 私钥密文<br />}</pre><figcaption class="SourceTitle">图B。5</figcaption></figure>
+
+</div>
+
+<div id="_a6bf7f86-de34-9736-b023-c0d8851292eb"><h4><a class="anchor" href="#_a6bf7f86-de34-9736-b023-c0d8851292eb"></a><a class="header" href="#_a6bf7f86-de34-9736-b023-c0d8851292eb">B.4.3.2　SC_enc 语法</a></h4>
+
+<p id="_b53eb43c-dacb-82d1-e4a3-3be66c378a6a">SafeContents 实例 SC_enc 的语法结构如下：</p>
+
+<figure id="_99ad7f6e-385f-bd81-981d-b52bb8a224f7" class="sourcecode" spellcheck="false" translation="no"><pre>SafeContents ::= SEQUENCE OF SafeBag</pre><figcaption class="SourceTitle">图B。6</figcaption></figure>
+
+
+<p id="_94b96821-1348-bc25-9931-fb7d87ccd814">SC_enc 由两个 SafeBag 实例 SB_enc_cert 和 SB_enc_shroudedKey 有序序列构成。</p>
+
+<p id="_42e07509-a0b8-0db3-6c6a-688a8fc2c84a">以下是 SafeBag 实例 SB_enc_cert，是一个 CertBag 类型：</p>
+
+<figure id="_0d881638-ead0-c34d-676d-5763b538a65b" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    -- CertBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.3<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 CertBag 实例 SM2 加密证书<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />CertBag ::= SEQUENCE {<br />    certId    BAG-TYPE.&#x26;id ( {CertTypes}),<br />    certValue [0] EXPLICIT BAG-TYPE.&#x26;Type ( {CertTypes}{@certId})<br />}<br />x509Certificate BAG-TYPE ::= {OCTET STRING IDENTIFIED BY {certTypes 1}}<br />    -- DER 编码的 X.509 证书用 OCTET STRING 存储</pre><figcaption class="SourceTitle">图B。7</figcaption></figure>
+
+
+<p id="_796836b6-f552-69ad-c406-736693996614">以下是 SafeBag 实例 SB_sign_shroudedKey，是一个 ShroudedKeyBag 类型：</p>
+
+<figure id="_b632435b-0d8e-afa7-eaaf-ad8bd2d13e28" class="sourcecode" spellcheck="false" translation="no"><pre>SafeBag ::= SEQUENCE {<br />    bagId BAG-TYPE.&#x26;id ( {CKXBagSet}),<br />    --ShroudedKeyBag 类型 OID 为 1.2.156.10197.6.1.4.1.12.2<br />    bagValue    [0] EXPLICIT BAG-TYPE.&#x26;Type({CKXBagSet}{@bagId}),<br />    --内容是 ShroudedKeyBag 类型的数字信封保护的 SM2 加密证书对应的私钥<br />    bagAttributes    SET OF CKXAttribute OPTIONAL<br />}<br />ShroudedKeyBag ::= SM2EnvelopedKey<br />SM2EnvelopedKey ::= SEQUENCE{<br />    symAlgID AlgorithmIdentifier,          --对称密码算法标识<br />    symEncryptedKey SM2Cipher,        --对称密钥密文<br />    Sm2PublicKey SM2PublicKey,        --SM2 公钥<br />    Sm2EncryptedPrivateKey BIT STRING    --SM2 私钥密文<br />}</pre><figcaption class="SourceTitle">图B。8</figcaption></figure>
 
 </div>
 </div>
