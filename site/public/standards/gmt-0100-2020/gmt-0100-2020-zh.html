@@ -1620,7 +1620,7 @@ pre.sourcecode .gr {
   
   5　引　言
 </a></li>
-<li class="h1"><a href="#_2186f9ed-d4ce-01e7-8249-7adcf746c595">      
+<li class="h1"><a href="#_5b370b34-8a98-d78d-2959-f9b3651c2bf6">      
   
   6　术语和定义
 </a></li>
@@ -1738,37 +1738,29 @@ pre.sourcecode .gr {
 
 </div><br /><br /><div id="_409c1815-9176-379a-b776-6e2689e7410a"><h1 class="ForewordTitle" id="_2397e178-4634-d714-1771-88be59fbb626"><a class="anchor" href="#_409c1815-9176-379a-b776-6e2689e7410a"></a><a class="header" href="#_409c1815-9176-379a-b776-6e2689e7410a">前  　  言</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">注：</td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
 </td></tr></table></div><div id="_ad2a87c9-0bc6-c55e-06c9-276d4d9c26a5"><h1 id="_3aa81a8f-4872-988f-1e4d-b5b085ad999a"><a class="anchor" href="#_ad2a87c9-0bc6-c55e-06c9-276d4d9c26a5"></a><a class="header" href="#_ad2a87c9-0bc6-c55e-06c9-276d4d9c26a5">1　范　围</a></h1><p id="_1107cac7-3b1a-26d1-7066-7c62f32f3556">本文件规定了人工确权型数字签名的总体要求、应用接口以及使用专用签名密钥对的人工确权型数字签名相关要求。</p><p id="_02de3ce5-a7dc-02b3-56b0-3f5a3229c34c">本文件适用于人工确权型数字签名应用、人工确权型数字签名系统以及人工确权型数字签名设备的设计和开发，也可用于指导上述应用、系统及设备的测试。</p></div><div><h1 id="_bcf070b3-19dc-e8b2-d869-dcb24f091d94">2　规范性引用文件</h1>
-<p id="_e3a1fd5b-3acf-4513-3fdc-5d36d83bb96e">本文件并没有规范性引用文件。</p>
-<p id="_7a8b72c6-eb06-c4fb-b5f0-a4e09d90ed37">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
+<p id="_4130b33b-9c5e-86bb-7593-00fa5115e94c">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
 
-<p id="_0093d3f9-6c9f-f629-02c8-a44ad11b18ce">GB/T 20518—2018　信息安全技术　公钥基础设施　数字证书格式</p>
 
-<p id="_75c07302-5093-358b-5848-c13e4c55d381">GB/T 25056—2018　信息安全技术　证书认证系统密码及其相关安全技术规范</p>
-
-<p id="_bf7470b2-8cdc-e050-df5d-606e3ad046f7">GB/T 33560　信息安全技术　密码应用标识规范</p>
-
-<p id="_6cd87042-361b-056e-d920-0d0f08b1ce07">GB/T 35275—2017　信息安全技术　SM2 密码算法加密签名消息语法规范</p>
-
-<p id="_3ef338a9-9b04-3af7-6234-38a21fb87976">GB/T 35291—2017　信息安全技术　智能密码钥匙密码应用接口规范</p>
-
-<p id="_25b1d4e7-aa68-0eb2-e932-3af790cc7baf">GB/T 37092　信息安全技术　密码模块安全技术要求</p>
-
-<p id="_b229798f-8386-71f7-971d-6ecf2d137a4b">GM/T 0008　安全芯片密码检测准则</p>
-
-<p id="_7b016c7b-fa89-8e25-c7bd-25e2fe39b625">GM/T 0014—2012　数字证书认证系统密码协议规范</p>
-
-<p id="_3824de4a-ade6-1a48-e044-c9a698d66a8b">GM/T 0017—2012　智能密码钥匙密码应用接口数据格式规范</p>
-
-<p id="_898686c3-e2e3-00ba-c7cd-5040dcf7fc48">GM/T 0074—2019　网上银行密码应用技术要求</p>
-
-<p id="_f5d1ee9b-143f-f576-59b6-37b103bea0d3">GM/Z 4001—2013　密码术语</p>
-</div><div id="_d941f08f-010d-937c-f9eb-fdc9282f0f18"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_d941f08f-010d-937c-f9eb-fdc9282f0f18"></a><a class="header" href="#_d941f08f-010d-937c-f9eb-fdc9282f0f18">3　目　次</a></h1><p id="_af502799-814e-02c2-a011-e6748ccaf6f7">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 2 5 总体要求 …… 3 5.1 过程 …… 3 5.2 触发条件 …… 3 5.3 验证数字签名 …… 3 5.4 安全要求 …… 3 5.5 人工确权型数字签名设备 …… 4 6 人工确权型数字签名密码应用接口 …… 4 6.1 生成数字签名 …… 4 6.2 验证数字签名 …… 5 6.3 其他密码应用接口 …… 5 7 使用专用签名密钥对的人工确权型数字签名 …… 5 7.1 概述 …… 5 7.2 人工确权型数字签名应用流程 …… 5 7.2.1 生成数字签名 …… 5 7.2.2 验证数字签名 …… 6 7.3 密钥注册 …… 6 7.3.1 概述 …… 6 7.3.2 基于数字证书的密钥注册 …… 6 7.3.3 基于公钥的密钥注册 …… 7 7.4 人工确权型数字签名设备 …… 7 7.4.1 逻辑结构 …… 7 7.4.2 生成专用签名密钥对命令 …… 7 7.4.3 其他密码应用命令 …… 8 附录 A（资料性） 典型的人工确权型数字签名应用 …… 9 附录 B（资料性） 人工确权型数字签名方案设计指南 …… 12 附录 C（资料性） 使用专用签名密钥对的复核型数字签名系统方案 …… 19 参考文献 …… 24</p></div><div id="_d67f7b59-1eb8-6fba-feb5-000755a9f6b1"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_d67f7b59-1eb8-6fba-feb5-000755a9f6b1"></a><a class="header" href="#_d67f7b59-1eb8-6fba-feb5-000755a9f6b1">4　前　言</a></h1><p id="_4de4b485-eb14-33c2-b1d7-9b38ee12c184">本文件按照GB/T 1.1—2020《标准化工作导则　第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_435cdde6-6cd1-ecdd-ef8d-eecf2417351f">本文件起草单位：飞天诚信科技股份有限公司、北京宏思电子技术有限责任公司、福建省数字安全证书管理有限公司、北京数字认证股份有限公司、数安时代科技股份有限公司、天地融科技股份有限公司、大唐微电子技术有限公司、中国科学院信息工程研究所、北京握奇智能科技有限公司、深圳市文鼎创数据科技有限公司、福建金密网络安全测评技术有限公司。</p><p id="_46a13a4d-f7e3-aa62-9c69-1b083bc2d135">本文件主要起草人：朱鹏飞、张永强、刘雅静、张文婧、邓福彪、林雪焰、刘磊、牟宁波、龙萌萌、林璟锵、张渊、刘伟丰、贾世杰、李勃、申新波、吴玲玲、于华章、陈国。</p></div><div id="_7a67aa68-b3c3-1091-9580-ddd3123931a9"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_7a67aa68-b3c3-1091-9580-ddd3123931a9"></a><a class="header" href="#_7a67aa68-b3c3-1091-9580-ddd3123931a9">5　引　言</a></h1><p id="_81b12002-595f-bc2a-3c93-5dda0c46c14f">人工确权型数字签名是一种与密码设备紧密结合的密码应用，有助于防止攻击者通过远程控制签名密钥载体的方式生成合法的数字签名。人工确权型数字签名与一般的数字签名生成过程有所区别，在符合约定的触发条件时与签名者进行交互，待签名者确认后方才生成数字签名。在金融行业标准JR/T 0068—2020、JR/T 0114—2015 等发布实施的推动下，人工确权型数字签名在网上银行、手机银行等领域得到广泛应用。为规范人工确权型数字签名中的密码技术应用，制定本标准。</p></div><div id="_2186f9ed-d4ce-01e7-8249-7adcf746c595"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_2186f9ed-d4ce-01e7-8249-7adcf746c595"></a><a class="header" href="#_2186f9ed-d4ce-01e7-8249-7adcf746c595">6　术语和定义</a></h1>
+<p id="GBT20518" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">20518</span>-<span class="stddocPartNumber">2018</span>　 Chinese Standard GB/T 20518-2018 信息安全技术 公钥基础设施 数字证书格式 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2018.</p>
+<p id="GBT25056" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">25056</span>-<span class="stddocPartNumber">2018</span>　 Chinese Standard GB/T 25056-2018 信息安全技术 证书认证系统密码及其相关安全技术规范 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2018.</p>
+<p id="GBT33560" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">33560</span>　 Chinese Standard GB/T 33560 网络安全技术 密码应用标识 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会.</p>
+<p id="GBT35275" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">35275</span>-<span class="stddocPartNumber">2017</span>　 Chinese Standard GB/T 35275-2017 信息安全技术 SM2密码算法加密签名消息语法规范 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2017.</p>
+<p id="GBT35291" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">35291</span>-<span class="stddocPartNumber">2017</span>　 Chinese Standard GB/T 35291-2017 信息安全技术 智能密码钥匙应用接口规范 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2017.</p>
+<p id="GBT37092" class="NormRef"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">37092</span>　 Chinese Standard GB/T 37092 信息安全技术 密码模块安全要求 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会.</p>
+<p id="GMT0008" class="NormRef"><span class="stdpublisher">GM</span>/T <span class="stddocNumber">0008</span>　 　安全芯片密码检测准则</p>
+<p id="GMT0014" class="NormRef"><span class="stdpublisher">GM/T</span> <span class="stddocNumber">0014</span>—2012　 　数字证书认证系统密码协议规范</p>
+<p id="GMT0017" class="NormRef"><span class="stdpublisher">GM/T</span> <span class="stddocNumber">0017</span>—2012　 　智能密码钥匙密码应用接口数据格式规范</p>
+<p id="GMT0074" class="NormRef"><span class="stdpublisher">GM/T</span> <span class="stddocNumber">0074</span>—2019　 　网上银行密码应用技术要求</p>
+<p id="GMZ4001" class="NormRef"><span class="stdpublisher">GM/Z</span> <span class="stddocNumber">4001</span>—2013　 　密码术语</p>
+</div><div id="_d941f08f-010d-937c-f9eb-fdc9282f0f18"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_d941f08f-010d-937c-f9eb-fdc9282f0f18"></a><a class="header" href="#_d941f08f-010d-937c-f9eb-fdc9282f0f18">3　目　次</a></h1><p id="_af502799-814e-02c2-a011-e6748ccaf6f7">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 缩略语 …… 2 5 总体要求 …… 3 5.1 过程 …… 3 5.2 触发条件 …… 3 5.3 验证数字签名 …… 3 5.4 安全要求 …… 3 5.5 人工确权型数字签名设备 …… 4 6 人工确权型数字签名密码应用接口 …… 4 6.1 生成数字签名 …… 4 6.2 验证数字签名 …… 5 6.3 其他密码应用接口 …… 5 7 使用专用签名密钥对的人工确权型数字签名 …… 5 7.1 概述 …… 5 7.2 人工确权型数字签名应用流程 …… 5 7.2.1 生成数字签名 …… 5 7.2.2 验证数字签名 …… 6 7.3 密钥注册 …… 6 7.3.1 概述 …… 6 7.3.2 基于数字证书的密钥注册 …… 6 7.3.3 基于公钥的密钥注册 …… 7 7.4 人工确权型数字签名设备 …… 7 7.4.1 逻辑结构 …… 7 7.4.2 生成专用签名密钥对命令 …… 7 7.4.3 其他密码应用命令 …… 8 附录 A（资料性） 典型的人工确权型数字签名应用 …… 9 附录 B（资料性） 人工确权型数字签名方案设计指南 …… 12 附录 C（资料性） 使用专用签名密钥对的复核型数字签名系统方案 …… 19 参考文献 …… 24</p></div><div id="_d67f7b59-1eb8-6fba-feb5-000755a9f6b1"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_d67f7b59-1eb8-6fba-feb5-000755a9f6b1"></a><a class="header" href="#_d67f7b59-1eb8-6fba-feb5-000755a9f6b1">4　前　言</a></h1><p id="_4de4b485-eb14-33c2-b1d7-9b38ee12c184">本文件按照GB/T 1.1—2020《标准化工作导则　第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_f8a09d2d-ff5d-b2d5-7b47-b5c0b087ad28">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p><p id="_1cc301fc-5d26-e443-ad83-dab03d893bce">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_435cdde6-6cd1-ecdd-ef8d-eecf2417351f">本文件起草单位：飞天诚信科技股份有限公司、北京宏思电子技术有限责任公司、福建省数字安全证书管理有限公司、北京数字认证股份有限公司、数安时代科技股份有限公司、天地融科技股份有限公司、大唐微电子技术有限公司、中国科学院信息工程研究所、北京握奇智能科技有限公司、深圳市文鼎创数据科技有限公司、福建金密网络安全测评技术有限公司。</p><p id="_46a13a4d-f7e3-aa62-9c69-1b083bc2d135">本文件主要起草人：朱鹏飞、张永强、刘雅静、张文婧、邓福彪、林雪焰、刘磊、牟宁波、龙萌萌、林璟锵、张渊、刘伟丰、贾世杰、李勃、申新波、吴玲玲、于华章、陈国。</p></div><div id="_7a67aa68-b3c3-1091-9580-ddd3123931a9"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_7a67aa68-b3c3-1091-9580-ddd3123931a9"></a><a class="header" href="#_7a67aa68-b3c3-1091-9580-ddd3123931a9">5　引　言</a></h1><p id="_81b12002-595f-bc2a-3c93-5dda0c46c14f">人工确权型数字签名是一种与密码设备紧密结合的密码应用，有助于防止攻击者通过远程控制签名密钥载体的方式生成合法的数字签名。人工确权型数字签名与一般的数字签名生成过程有所区别，在符合约定的触发条件时与签名者进行交互，待签名者确认后方才生成数字签名。在金融行业标准JR/T 0068—2020、JR/T 0114—2015 等发布实施的推动下，人工确权型数字签名在网上银行、手机银行等领域得到广泛应用。为规范人工确权型数字签名中的密码技术应用，制定本标准。</p></div><div id="_5b370b34-8a98-d78d-2959-f9b3651c2bf6"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_5b370b34-8a98-d78d-2959-f9b3651c2bf6"></a><a class="header" href="#_5b370b34-8a98-d78d-2959-f9b3651c2bf6">6　术语和定义</a></h1>
 <p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
 <p id="_a0c1bc03-f64c-7f38-ae2a-a7a3aa3447fd">GM/Z 4001—2013 界定的以及下列术语和定义适用于本文件。</p>
 
 <div id="term-数字签名-digital-signature"><h2 class="TermNum" id="_172005d4-2a7a-8cc8-c42c-58573fb3db5f"><a class="anchor" href="#term-数字签名-digital-signature"></a><a class="header" href="#term-数字签名-digital-signature">6.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>数字签名</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>digital signature</dfn></b></p>
 <p id="_95a6d8e2-1e91-0ea3-c0d2-d1e0ebdccf95">签名者使用私钥对待签名数据的杂凑值做密码运算得到的结果，该结果只能用签名者的公钥进行验证，用于确认待签名数据的完整性、签名者身份的真实性和签名行为的抗抵赖性。</p>
 
+
+ <p>［来源：GM/Z 4001—2013 [S].，  <span class="citesec">2.113</span>］</p>
 
 <div id="term-人工确权型数字签名-manually-confirmed-signing"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-人工确权型数字签名-manually-confirmed-signing"></a><a class="header" href="#term-人工确权型数字签名-manually-confirmed-signing">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>人工确权型数字签名</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>manually confirmed signing</dfn></b></p>
 <p id="_a2e52437-906f-a217-6e46-cf75b25f2861">识别待签名数据，符合触发条件时与签名者交互，待签名者确认后生成数字签名的行为。</p>
@@ -1814,9 +1806,13 @@ pre.sourcecode .gr {
 <p id="_ca484567-bcf6-4db3-b149-e6cc3700e45c">密码设备中用于保存密钥所划分的唯一性存储空间。</p>
 
 
+ <p>［来源：<a href="#GBT35291"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">35291</span>-<span class="stddocPartNumber">2017</span>，  <span class="citesec">3.2</span></a>］</p>
+
 <div id="term-命令-command"><h2 class="TermNum" id="_e6c603e9-25a4-8880-bd5b-5a4b18124bc2"><a class="anchor" href="#term-命令-command"></a><a class="header" href="#term-命令-command">6.13</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>命令</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>command</dfn></b></p>
 <p id="_14dce88d-d68a-0b3f-0d3c-2ffba396f0aa">应用接口向设备发出的一条信息，该信息启动一个操作或请求一个应答。</p>
 
+
+ <p>［来源：GM/T 0017—2012 [S].，  <span class="citesec">3.3</span>］</p>
 
 <div id="term-待签名数据-data-to-be-signed"><h2 class="TermNum" id="_8e8a58f5-7fcc-95fa-1768-7ea5ed8c8823"><a class="anchor" href="#term-待签名数据-data-to-be-signed"></a><a class="header" href="#term-待签名数据-data-to-be-signed">6.14</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>待签名数据⸺-</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>data-to-be-signed</dfn></b></p>
 <p id="_1a640f54-de9c-f8bf-8a64-70931050113e">生成数字签名过程中的签名对象。见 3.1。</p>

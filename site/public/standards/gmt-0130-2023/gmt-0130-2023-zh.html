@@ -1620,7 +1620,7 @@ pre.sourcecode .gr {
   
   5　引　言
 </a></li>
-<li class="h1"><a href="#_f0ee6095-35ed-e773-4610-1f66828a0fdd">      
+<li class="h1"><a href="#_a5e87716-a2ab-8785-ecc1-1d00a2f680c9">      
   
   6　术语和定义
 </a></li>
@@ -1805,7 +1805,7 @@ pre.sourcecode .gr {
 <p id="_a13211d1-1156-22a3-75bf-64867f0c8fb5">GB/T 32905 信息安全技术 SM3 密码杂凑算法</p>
 
 <p id="_212c89c6-c1b9-febe-54a1-5e15783979ae">GB/T 32915 信息安全技术 二元序列随机性检测方法</p>
-</div><div id="_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03"></a><a class="header" href="#_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03">3　目　次</a></h1><p id="_aa5d3f9a-6b20-ccab-2a2c-22fece8e9d51">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 2 4.1 符号 …… 2 4.2 缩略语 …… 3 5 机制参数和辅助函数 …… 3 5.1 概述 …… 3 5.2 椭圆曲线系统参数 …… 4 5.3 辅助函数 …… 4 5.4 用户标识信息 …… 4 6 密钥生成机制及流程 …… 5 6.1 主密钥生成机制 …… 5 6.2 用户密钥对生成机制 …… 5 6.3 用户密钥对生成流程 …… 5 6.4 用户密钥对校验机制 …… 6 6.5 用户密钥对校验流程 …… 7 7 数字签名机制 …… 7 7.1 数字签名的生成机制 …… 7 7.2 数字签名的验证机制 …… 8 8 公钥加密机制 …… 8 8.1 加密机制 …… 8 8.2 解密机制 …… 8 附录 A（资料性） 机制数据示例 …… 9 附录 B（资料性） 机制在隐式证书应用中的应用示例 …… 15 附录 C（资料性） 机制在工业互联网标识解析系统中的应用示例 …… 18 附录 D（资料性） 密钥生成中心用户密钥的确定性生成方法 …… 21 参考文献 …… 22</p></div><div id="_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69"></a><a class="header" href="#_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69">4　前　言</a></h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_3a0397e0-85f4-35d3-36c8-cff47db9410a">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_a678309e-a97d-1820-dc2e-9b9c050b2815">本文件起草单位：深圳奥联信息安全技术有限公司、兴唐通信科技有限公司、国汽（北京）智能网联汽车研究院有限公司、国家工业信息安全发展研究中心、中汽数据（天津）有限公司、中国电力科学研究院有限公司、北京信安世纪科技股份有限公司、中国石油勘探开发研究院、北京汽车研究总院有限公司、北京数字认证股份有限公司、北京国脉信安科技有限公司、国家电网能源互联网技术研究院、中国测绘科学研究院、中国科学院信息工程研究所、北京邮电大学、中国大唐集团科学技术研究总院有限公司、大唐微电子技术有限公司、大唐移动通信设备有限公司、大唐高鸿数据网络技术股份有限公司、格尔软件股份有限公司、大唐电信科技股份有限公司、中国信息通信研究院、中国移动研究院、中安网脉（北京）技术股份有限公司、广州汽车集团股份有限公司汽车工程研究院、中汽研软件测评（天津）有限公司、联通智网科技股份有限公司、上汽通用五菱汽车股份有限公司、握奇数据股份有限公司、三未信安科技股份有限公司、中国联通中讯邮电咨询设计院有限公司、青岛国创智能家电研究院有限公司、国家信息安全技术研究中心、北京江南天安科技有限公司、博雅中科（北京）信息技术有限公司、安徽问天量子科技股份有限公司。</p><p id="_86a802f8-0e1d-8167-7698-f8cc69be11a3">本文件主要起草人：程朝辉、万兆泽、刘建行、陈雪鸿、赵万里、翟峰、汪宗斌、冯梅、王冲华、袁峰、李志虎、马熙亭、刘奇旭、谭儒、徐国爱、张永强、郑强、李峰、郑丽娟、王妮娜、张金池、陈中林、周光涛、巩军、邵学彬、邓宇、徐晖、沈天珺、于润东、田野、李增欣、但波、熊开新、张渊、车业蒙、王首媛、王亮、李冰、金添、郭忠泉、浦雨三、李雪雁、刘会议。</p></div><div id="_c0b8bef4-0e2a-45bc-1d68-965dcf76989d"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_c0b8bef4-0e2a-45bc-1d68-965dcf76989d"></a><a class="header" href="#_c0b8bef4-0e2a-45bc-1d68-965dcf76989d">5　引　言</a></h1><p id="_af5b960a-e312-9bdb-3e28-8ecf2fdd67da">Al-Riyami 和 Paterson 在 2003 年提出无证书公钥密码 (Certificateless Public Key Cryptography)。无证书公钥系统不依赖数字证书验证用户的标识和公钥绑定关系的真实性并且密钥生成中心不具有密钥委托功能。扩展后的无证书公钥密码模型和安全定义允许基于标准公钥密码算法构造无证书公钥机制。</p><p id="_61081e47-03fd-0353-e855-9b316fa62191">隐式证书(Implicit Certificate)不包括证书签发机构的签名且证书处理者需要根据证书中的数据计算得出证书拥有者的公钥。</p><p id="_acd11e47-2666-c690-a959-7a5ec6d029c2">本文件描述基于 SM2 算法构造的无证书公钥机制和隐式证书公钥机制。</p><p id="_baaeb815-0102-34df-ca2b-f0c015b432a0">本文件的发布机构提请注意，声明符合本文件时，可能涉及与第 6 章、第 7 章相关的 ZL 2017 10792638.7 专利的使用。</p><p id="_2954ec2b-fcb7-2f7d-d71f-d6778ed0544f">本文件的发布机构对于该专利的真实性、有效性和范围无任何立场。</p><p id="_2da43c68-8db9-4c87-c679-a845f5adcff6">该专利持有人已向本文件的发布机构承诺，他愿意同任何申请人在合理且无歧视的条款和条件下，就专利授权许可进行谈判。该专利持有人的声明已在本文件的发布机构备案。相关信息可以通过以下联系方式获得：</p><p id="_714c3cd6-9a25-7e81-56b4-0d8572077066">专利持有人姓名：深圳奥联信息安全技术有限公司</p><p id="_25034054-f35b-d0ce-6705-219096102c97">地址：深圳市宝安区宝兴路海纳百川 B 座 16 楼</p><p id="_cc45d8aa-bca5-672e-594e-fe0ff23b9d08">请注意除上述专利外，本文件的某些内容仍可能涉及专利。本文件的发布机构不承担识别专利的责任。</p></div><div id="_f0ee6095-35ed-e773-4610-1f66828a0fdd"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_f0ee6095-35ed-e773-4610-1f66828a0fdd"></a><a class="header" href="#_f0ee6095-35ed-e773-4610-1f66828a0fdd">6　术语和定义</a></h1>
+</div><div id="_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03"><h1 id="_1d9dfad5-62f8-98cb-dc60-f569cf187d02"><a class="anchor" href="#_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03"></a><a class="header" href="#_b283b6e0-dd6e-2dca-b6a2-cb1747c46f03">3　目　次</a></h1><p id="_aa5d3f9a-6b20-ccab-2a2c-22fece8e9d51">前言 …… III 引言 …… IV 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号和缩略语 …… 2 4.1 符号 …… 2 4.2 缩略语 …… 3 5 机制参数和辅助函数 …… 3 5.1 概述 …… 3 5.2 椭圆曲线系统参数 …… 4 5.3 辅助函数 …… 4 5.4 用户标识信息 …… 4 6 密钥生成机制及流程 …… 5 6.1 主密钥生成机制 …… 5 6.2 用户密钥对生成机制 …… 5 6.3 用户密钥对生成流程 …… 5 6.4 用户密钥对校验机制 …… 6 6.5 用户密钥对校验流程 …… 7 7 数字签名机制 …… 7 7.1 数字签名的生成机制 …… 7 7.2 数字签名的验证机制 …… 8 8 公钥加密机制 …… 8 8.1 加密机制 …… 8 8.2 解密机制 …… 8 附录 A（资料性） 机制数据示例 …… 9 附录 B（资料性） 机制在隐式证书应用中的应用示例 …… 15 附录 C（资料性） 机制在工业互联网标识解析系统中的应用示例 …… 18 附录 D（资料性） 密钥生成中心用户密钥的确定性生成方法 …… 21 参考文献 …… 22</p></div><div id="_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69"><h1 id="_54d8849f-2768-1326-2917-ed952a68ad67"><a class="anchor" href="#_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69"></a><a class="header" href="#_942b5ed8-5270-b2ac-6c2e-5bea6dc9cb69">4　前　言</a></h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p><p id="_3a0397e0-85f4-35d3-36c8-cff47db9410a">本文件由密码行业标准化技术委员会提出并归口。</p><p id="_a678309e-a97d-1820-dc2e-9b9c050b2815">本文件起草单位：深圳奥联信息安全技术有限公司、兴唐通信科技有限公司、国汽（北京）智能网联汽车研究院有限公司、国家工业信息安全发展研究中心、中汽数据（天津）有限公司、中国电力科学研究院有限公司、北京信安世纪科技股份有限公司、中国石油勘探开发研究院、北京汽车研究总院有限公司、北京数字认证股份有限公司、北京国脉信安科技有限公司、国家电网能源互联网技术研究院、中国测绘科学研究院、中国科学院信息工程研究所、北京邮电大学、中国大唐集团科学技术研究总院有限公司、大唐微电子技术有限公司、大唐移动通信设备有限公司、大唐高鸿数据网络技术股份有限公司、格尔软件股份有限公司、大唐电信科技股份有限公司、中国信息通信研究院、中国移动研究院、中安网脉（北京）技术股份有限公司、广州汽车集团股份有限公司汽车工程研究院、中汽研软件测评（天津）有限公司、联通智网科技股份有限公司、上汽通用五菱汽车股份有限公司、握奇数据股份有限公司、三未信安科技股份有限公司、中国联通中讯邮电咨询设计院有限公司、青岛国创智能家电研究院有限公司、国家信息安全技术研究中心、北京江南天安科技有限公司、博雅中科（北京）信息技术有限公司、安徽问天量子科技股份有限公司。</p><p id="_86a802f8-0e1d-8167-7698-f8cc69be11a3">本文件主要起草人：程朝辉、万兆泽、刘建行、陈雪鸿、赵万里、翟峰、汪宗斌、冯梅、王冲华、袁峰、李志虎、马熙亭、刘奇旭、谭儒、徐国爱、张永强、郑强、李峰、郑丽娟、王妮娜、张金池、陈中林、周光涛、巩军、邵学彬、邓宇、徐晖、沈天珺、于润东、田野、李增欣、但波、熊开新、张渊、车业蒙、王首媛、王亮、李冰、金添、郭忠泉、浦雨三、李雪雁、刘会议。</p></div><div id="_c0b8bef4-0e2a-45bc-1d68-965dcf76989d"><h1 id="_640db589-7178-b0e6-fdc4-d5c7a1c8a13d"><a class="anchor" href="#_c0b8bef4-0e2a-45bc-1d68-965dcf76989d"></a><a class="header" href="#_c0b8bef4-0e2a-45bc-1d68-965dcf76989d">5　引　言</a></h1><p id="_af5b960a-e312-9bdb-3e28-8ecf2fdd67da">Al-Riyami 和 Paterson 在 2003 年提出无证书公钥密码 (Certificateless Public Key Cryptography)。无证书公钥系统不依赖数字证书验证用户的标识和公钥绑定关系的真实性并且密钥生成中心不具有密钥委托功能。扩展后的无证书公钥密码模型和安全定义允许基于标准公钥密码算法构造无证书公钥机制。</p><p id="_61081e47-03fd-0353-e855-9b316fa62191">隐式证书(Implicit Certificate)不包括证书签发机构的签名且证书处理者需要根据证书中的数据计算得出证书拥有者的公钥。</p><p id="_acd11e47-2666-c690-a959-7a5ec6d029c2">本文件描述基于 SM2 算法构造的无证书公钥机制和隐式证书公钥机制。</p><p id="_baaeb815-0102-34df-ca2b-f0c015b432a0">本文件的发布机构提请注意，声明符合本文件时，可能涉及与第 6 章、第 7 章相关的 ZL 2017 10792638.7 专利的使用。</p><p id="_2954ec2b-fcb7-2f7d-d71f-d6778ed0544f">本文件的发布机构对于该专利的真实性、有效性和范围无任何立场。</p><p id="_2da43c68-8db9-4c87-c679-a845f5adcff6">该专利持有人已向本文件的发布机构承诺，他愿意同任何申请人在合理且无歧视的条款和条件下，就专利授权许可进行谈判。该专利持有人的声明已在本文件的发布机构备案。相关信息可以通过以下联系方式获得：</p><p id="_714c3cd6-9a25-7e81-56b4-0d8572077066">专利持有人姓名：深圳奥联信息安全技术有限公司</p><p id="_25034054-f35b-d0ce-6705-219096102c97">地址：深圳市宝安区宝兴路海纳百川 B 座 16 楼</p><p id="_cc45d8aa-bca5-672e-594e-fe0ff23b9d08">请注意除上述专利外，本文件的某些内容仍可能涉及专利。本文件的发布机构不承担识别专利的责任。</p></div><div id="_a5e87716-a2ab-8785-ecc1-1d00a2f680c9"><h1 id="_eaf1625c-f33e-b756-8d14-94dd13d81674"><a class="anchor" href="#_a5e87716-a2ab-8785-ecc1-1d00a2f680c9"></a><a class="header" href="#_a5e87716-a2ab-8785-ecc1-1d00a2f680c9">6　术语和定义</a></h1>
 <p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
 <p id="_7ab38cc6-b7c8-533b-2877-f3f6ab53ff7b">GB/T 32918.1、GB/T 32918.2、GB/T 32918.4 界定的以及下列术语和定义适用于本文件。</p>
 
@@ -1814,12 +1814,15 @@ pre.sourcecode .gr {
 
 
 <div id="term-标识-identity"><h2 class="TermNum" id="_acc82356-78ac-97d8-f97a-6f65551a7063"><a class="anchor" href="#term-标识-identity"></a><a class="header" href="#term-标识-identity">6.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>标识</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>identity</dfn></b></p>
-<p id="_50691f21-f848-ff6e-d138-6c9ded7fd5a6">由实体无法否认的信息组成，如实体的可识别名称、电子邮箱、身份证号、电话号码、街道地址等，可唯一确定一个实体身份的信息。</p><p id="_be7aacd3-f0cd-aa5e-8dfa-6791a7a900cc">标识可进一步包括其他辅助信息，如标识用途、标识有效期等。</p><p id="_f805a21a-7f26-287d-bfad-c3cdbb680619">注：[来源：GB/T 38635.1—2020，3.1]</p>
+<p id="_50691f21-f848-ff6e-d138-6c9ded7fd5a6">由实体无法否认的信息组成，如实体的可识别名称、电子邮箱、身份证号、电话号码、街道地址等，可唯一确定一个实体身份的信息。</p><p id="_be7aacd3-f0cd-aa5e-8dfa-6791a7a900cc">标识可进一步包括其他辅助信息，如标识用途、标识有效期等。</p><p id="_3caf8657-8999-524f-8341-ab526fea5546">注：</p>
 
 
 
 
 
+
+ <p>［来源：<a href="#GBT38635_1"><span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">38635</span>.1-<span class="stddocPartNumber">2020</span>，  <span class="citesec">3.1</span></a><a href="#GBT38635_1"><sup>[7]</sup></a>
+］</p>
 
 <div id="term-主密钥-master-key"><h2 class="TermNum" id="_39a0cfd4-7703-3aa1-deaa-ce94b40c0912"><a class="anchor" href="#term-主密钥-master-key"></a><a class="header" href="#term-主密钥-master-key">6.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>主密钥</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>master key</dfn></b></p>
 <p id="_50c56e30-2ff0-f716-7e32-b35f074f4c21">处于无证书密码系统密钥分层结构最顶层的密钥，包括系统主私钥和系统主公钥，其中系统主公钥公开，系统主私钥由 KGC 秘密保存。</p>
@@ -1842,6 +1845,9 @@ pre.sourcecode .gr {
 
 
 
+
+ <p>［来源：GM/Z 4001—2013 [S].，  <span class="citesec">2.145</span><a href="#GMZ4001"><sup>[4]</sup></a>
+］</p>
 
 <div id="term-隐式证书-implicit-certificate"><h2 class="TermNum" id="_9a242294-0ec7-327a-2d4f-72fd5d09f528"><a class="anchor" href="#term-隐式证书-implicit-certificate"></a><a class="header" href="#term-隐式证书-implicit-certificate">6.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>隐式证书</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>implicit certificate</dfn></b></p>
 <p id="_16d1c5be-0613-5438-3ee5-ab5e8d239f8f">包含用户标识、公钥还原数据和签发者标识等信息但不包含证书认证机构数字签名的一种数据结构。</p>
@@ -7063,28 +7069,18 @@ pre.sourcecode .gr {
   <mi>A</mi>
 </math></span>。</p>
 </div></div><br /><div><h1 class="Section3" id="_0f3c1023-f412-0981-c386-4a6e525a969d">参考文献</h1>
+<p id="ALRIYAMI2003" class="Biblio">[1]　<span class="stdpublisher">S. Al-Riyami and K. G. Paterson</span>　. Certificateless Public Key Cryptography, In Proc. of Asiacrypt 2003, LNCS 2894, pp. 452–473, 2003.</p><p id="GMT0090" class="Biblio">[2]　<span class="stdpublisher">GM</span>/T <span class="stddocNumber">0090</span>　GM/T 0090 标识密码应用标识格式规范 [S]. GM; T.</p><p id="YDT3957" class="Biblio">[3]　<span class="stdpublisher">YD/T</span> <span class="stddocNumber">3957</span>—2021　基于 LTE 的车联网无线通信技术 安全证书管理系统技术要求</p><p id="GMZ4001" class="Biblio">[4]　<span class="stdpublisher">GM/Z</span> <span class="stddocNumber">4001</span>—2013　密码术语</p><p id="GBT1988" class="Biblio">[5]　<span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">1988</span>　Chinese Standard GB/T 1988 信息技术 信息交换用七位编码字符集 [S].</p><p id="GBT35276" class="Biblio">[6]　<span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">35276</span>　Chinese Standard GB/T 35276 信息安全技术 SM2密码算法使用规范 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会.</p><p id="GBT38635_1" class="Biblio">[7]　<span class="stdpublisher">Chinese Standard GB/T</span> <span class="stddocNumber">38635</span>.1-<span class="stddocPartNumber">2020</span>　Chinese Standard GB/T 38635.1-2020 信息安全技术 SM9标识密码算法 第1部分：总则 [S]. General Administration of Quality Supervision, Inspection and Quarantine; Standardization Administration of China, 中华人民共和国国家质量监督检验检疫总局 中国国家标准化管理委员会, 2020.</p><p id="RFC3650" class="Biblio">[8]　<span class="stdpublisher">IETF RFC</span> <span class="stddocNumber">3650</span>　S. Sun, L. Lannom, B. Boesch. IETF RFC 3650 Handle System Overview [S]. RFC Publisher, 2003.</p><p id="RFC3651" class="Biblio">[9]　<span class="stdpublisher">IETF RFC</span> <span class="stddocNumber">3651</span>　S. Sun, S. Reilly, L. Lannom. IETF RFC 3651 Handle System Namespace and Service Definition [S]. RFC Publisher, 2003.</p><p id="RFC3652" class="Biblio">[10]　<span class="stdpublisher">IETF RFC</span> <span class="stddocNumber">3652</span>　S. Sun, S. Reilly, L. Lannom, 等. IETF RFC 3652 Handle System Protocol (ver 2.1) Specification [S]. RFC Publisher, 2003.</p><p id="ITUTX696" class="Biblio">[11]　<span class="stdpublisher">ITU-T</span> X.<span class="stddocNumber">696</span> / ISO/IEC 8825-<span class="stddocPartNumber">7</span>　International Telecommunication Union (ITU-T). ITU-T X.696 | ISO/IEC 8825-7 Information technology — ASN.1 encoding rules: Specification of Octet Encoding Rules (OER) [S]. 3版. Geneva: International Telecommunication Union.</p>
 
-<p id="_36955455-4652-fe51-8c2b-b503d13abbe1">[1] GB/T 1988 信息技术 信息交换用七位编码字符集</p>
 
-<p id="_cad13062-6004-1a4c-e424-614d6f7bdd26">[2] GB/T 35276 信息安全技术 SM2 密码算法使用规范</p>
 
-<p id="_fe5a2f2d-1081-6527-586e-1b16caf1dc77">[3] GB/T 38635.1—2020 信息安全技术 SM9 标识密码算法 第1部分：总则</p>
 
-<p id="_c90d744c-2f6d-3ba1-93bb-1f23e38e5d50">[4] GM/T 0090 标识密码应用标识格式规范</p>
 
-<p id="_e3690dc0-1126-5859-8a08-d68b98164b7f">[5] GM/Z 4001—2013 密码术语</p>
 
-<p id="_8920419f-6163-906c-dbe9-ed4a60ff9ce4">[6] YD/T 3957—2021 基于 LTE 的车联网无线通信技术 安全证书管理系统技术要求</p>
 
-<p id="_e60f90a9-ad5b-4b60-cc1c-675fd3f557ce">[7] RFC 3650 Handle System Overview</p>
 
-<p id="_81a93d19-172f-2422-841f-e84e0ce80b72">[8] RFC 3651 Handle System Namespace and Service Definition</p>
 
-<p id="_e6fc15a8-f3b8-39c5-fd88-da91a58dd03e">[9] RFC 3652 Handle System Protocol (ver 2.1) Specification</p>
 
-<p id="_d420bdd1-05ff-eda9-6377-bc5eb0a31e05">[10] ITU-T X.696 Information technology—ASN.1 encoding rules: Specification of Octet Encoding Rules (OER)</p>
 
-<p id="_073cb919-6985-1eca-fc36-24c1a895fa4f">[11] S. Al-Riyami and K. G. Paterson. Certificateless Public Key Cryptography, In Proc. of Asiacrypt 2003, LNCS 2894, pp. 452–473, 2003.</p>
 </div></main><script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     "HTML-CSS": {
