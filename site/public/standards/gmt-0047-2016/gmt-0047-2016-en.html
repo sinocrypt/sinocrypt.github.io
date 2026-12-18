@@ -1,0 +1,2079 @@
+
+<!DOCTYPE html SYSTEM "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="en" xml:lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><style>@charset "UTF-8";
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  border: 0;
+  font-size: 100%;
+}
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, tt, var,
+b, u, i, center,
+dl, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  vertical-align: baseline;
+}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote,
+a, abbr, acronym, address, big, cite,
+del, dfn, em, img, ins, q, s,
+small, strike, strong, sub, sup, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  font-family: "SimSun", serif;
+}
+
+code, pre, tt, kbd, samp {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+}
+
+code *, pre *, tt *, kbd *, samp * {
+  font-family: "Courier New", monospace !important;
+  font-variant-ligatures: none;
+}
+
+p code, dt code, li code, label code, legend code, caption code, th code, td code,
+p tt, dt tt, li tt, label tt, legend tt, caption tt, th tt, td tt,
+p kbd, dt kbd, li kbd, label kbd, legend kbd, caption kbd, th kbd, td kbd,
+p samp, dt samp, li samp, label samp, legend samp, caption samp, th samp, td samp {
+  font-size: 0.8em;
+}
+
+sub, sup {
+  font-size: 0.75em;
+}
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "SimHei", sans-serif;
+}
+
+blockquote, q {
+  quotes: none;
+}
+blockquote::before, blockquote::after, q::before, q::after {
+  content: "";
+  content: none;
+}
+
+.h2Annex {
+  font-family: "SimHei", sans-serif;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+dl dt p, dl dd p {
+  margin-top: 0;
+}
+dl dt {
+  grid-column-start: 1;
+}
+dl dd {
+  grid-column-start: 2;
+}
+
+dl:has(dt .stem) {
+  grid-template-columns: fit-content(8em) auto;
+}
+
+b, strong {
+  font-weight: bold;
+}
+
+div.document-stage-band, div.document-type-band {
+  background-color: #333333;
+}
+
+a.TableFootnoteRef, span.TableFootnoteRef,
+a.FootnoteRef, span.FootnoteRef {
+  vertical-align: super;
+}
+
+a.TableFootnoteRef, a.FootnoteRef, a.footnote-number,
+sup a, a:has(> sup) {
+  vertical-align: baseline;
+}
+
+.addition {
+  color: blue;
+}
+
+.deletion {
+  color: red;
+  text-decoration: line-through;
+}
+
+ruby {
+  ruby-position: over;
+  -webkit-ruby-position: before;
+}
+
+ruby ruby {
+  ruby-position: under;
+  -webkit-ruby-position: after;
+}
+
+/* code highlighting with line numbers */
+table.rouge-line-table td.rouge-gutter {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  padding-right: 1em;
+}
+
+table.rouge-line-table td.rouge-code {
+  -moz-user-select: all;
+  -ms-user-select: all;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+table.rouge-line-table,
+table.rouge-line-table th,
+table.rouge-line-table td {
+  width: auto;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 100%;
+}
+
+table.rouge-line-table pre {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  font-size: 100%;
+}
+
+/* header § links */
+a.header {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.header:hover {
+  color: #a53221 !important;
+  background: inherit;
+  box-shadow: none;
+}
+
+a.header:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.anchor {
+  position: absolute;
+  z-index: 1001;
+  width: 1.5ex;
+  margin-left: -1.5ex;
+  display: block;
+  text-decoration: none !important;
+  visibility: hidden;
+  text-align: center;
+  font-weight: 400;
+}
+
+a.anchor::before {
+  content: "§";
+  font-size: 0.85em;
+  display: block;
+  padding-top: 0.1em;
+}
+
+a.anchor:hover {
+  color: #a53221;
+  background: inherit;
+  box-shadow: none;
+}
+
+h1 > a.anchor:hover,
+h2 > a.anchor:hover,
+h3 > a.anchor:hover,
+h4 > a.anchor:hover,
+h5 > a.anchor:hover,
+h6 > a.anchor:hover,
+.inline-header > a.anchor:hover,
+h1:hover > a.anchor,
+h2:hover > a.anchor,
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+h5:hover > a.anchor,
+h6:hover > a.anchor,
+.inline-header:hover > a.anchor {
+  visibility: visible;
+}
+
+/* collapsible snippets: collapsible before hidable */
+.hidable {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+.collapsible {
+  background-color: #777;
+  color: white;
+  cursor: pointer;
+  padding: 3px 0;
+  margin: 0;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapsible:hover {
+  background-color: #555;
+}
+
+.collapsible:after {
+  content: "▼";
+  color: white;
+  font-weight: bold;
+  float: right;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.active:after {
+  content: "▲";
+}
+
+/* collapsible: */
+.collapsible + .hidable {
+  margin-top: 0;
+}
+
+.collapsible:not(.active) + .hidable {
+  overflow: hidden;
+  padding: 0;
+}
+
+.svg-container {
+  width: 100%; /* or any desired width */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+svg {
+  width: 100%;
+  height: auto; /* ← key to maintaining aspect ratio */
+  display: block; /* ← removes unwanted inline spacing */
+}
+
+/* style dfn by override in flavor */
+dfn {
+  font-style: inherit;
+}
+
+#standard-band {
+  background-color: #0AC442;
+}
+
+#standard {
+  border-bottom: solid 3px #0AC442;
+}
+
+#directive-band {
+  background-color: #540D6E;
+}
+
+#directive {
+  border-bottom: solid 3px #540D6E;
+}
+
+#guide-band {
+  background-color: #D183C9;
+}
+
+#guide {
+  border-bottom: solid 3px #D183C9;
+}
+
+#specification-band {
+  background-color: #65AFFF;
+}
+
+#specification {
+  border-bottom: solid 3px #65AFFF;
+}
+
+#report-band {
+  background-color: #3A405A;
+}
+
+#report {
+  border-bottom: solid 3px #3A405A;
+}
+
+#amendment-band {
+  background-color: #F26430;
+}
+
+#amendment {
+  border-bottom: solid 3px #F26430;
+}
+
+#corrigendum-band {
+  background-color: #C84630;
+}
+
+#corrigendum {
+  border-bottom: solid 3px #C84630;
+}
+
+#administrative-band {
+  background-color: #BFAE48;
+}
+
+#administrative {
+  border-bottom: solid 3px #BFAE48;
+}
+
+#advisory-band {
+  background-color: #BD9391;
+}
+
+#advisory {
+  border-bottom: solid 3px #BD9391;
+}
+
+#proposal-band {
+  background-color: #39A0ED;
+}
+
+#proposal {
+  border-bottom: solid 3px #39A0ED;
+}
+
+#working-draft-band {
+  background-color: #2D7393;
+}
+
+#working-draft {
+  border-bottom: solid 3px #2D7393;
+}
+
+#committee-draft-band {
+  background-color: #2A6B7C;
+}
+
+#committee-draft {
+  border-bottom: solid 3px #2A6B7C;
+}
+
+#draft-standard-band {
+  background-color: #1C7F7A;
+}
+
+#draft-standard {
+  border-bottom: solid 3px #1C7F7A;
+}
+
+#final-draft-band {
+  background-color: #53C170;
+}
+
+#final-draft {
+  border-bottom: solid 3px #53C170;
+}
+
+#published-band {
+  background-color: #069E2D;
+}
+
+#published {
+  border-bottom: solid 3px #069E2D;
+}
+
+#withdrawn-band {
+  background-color: #004E64;
+}
+
+#withdrawn {
+  border-bottom: solid 3px #004E64;
+}
+
+#cancelled-band {
+  background-color: #2E382E;
+}
+
+#cancelled {
+  border-bottom: solid 3px #2E382E;
+}
+
+.doctitle-en, .doctitle-fr {
+  margin-top: 2em;
+  text-align: left;
+}
+
+.doctitle-en {
+  background-color: black;
+  padding-left: 3em;
+  margin-left: -3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+.doctitle-en span {
+  font-size: 1.5em;
+  line-height: 1.5em;
+  font-weight: 900;
+  display: block;
+  color: white;
+}
+
+.doctitle-fr span {
+  font-size: 1.2em;
+  line-height: 1.2em;
+  font-style: italic;
+  display: block;
+}
+
+span.title {
+  text-transform: uppercase;
+  font-size: 1em;
+  font-weight: 800;
+}
+
+.coverpage_docstage {
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+
+.coverpage_warning {
+  border-top: solid 1px #f36f36;
+  border-bottom: solid 1px #f36f36;
+  margin: 1em 2em;
+  color: #485094;
+  padding: 1em;
+}
+.coverpage_warning .title {
+  color: #f36f36;
+  font-weight: 500;
+}
+.coverpage_warning .content {
+  font-style: italic;
+}
+
+.coverpage_docnumber,
+.coverpage_techcommittee {
+  text-align: right;
+  font-size: 14pt;
+}
+
+.coverpage {
+  text-align: center;
+  padding: 2em 0;
+}
+
+.coverpage-category {
+  float: left;
+  text-align: left;
+}
+
+.coverpage-security {
+  float: right;
+  text-align: right;
+}
+
+.coverpage-logo {
+  color: #485094;
+}
+
+.coverpage-tc-name {
+  color: #485094;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  margin: 0.25em 0;
+}
+
+.coverpage-doc-identity {
+  background-color: #485094;
+  color: white;
+  font-size: 2em;
+  line-height: 2em;
+  margin: 0.5em 0;
+}
+
+.coverpage-doc-identity-first {
+  font-size: 5mm;
+  text-align: right;
+  padding-right: 5mm;
+  padding-bottom: 1em;
+  padding-top: 1em;
+}
+
+.coverpage-title {
+  font-weight: 400;
+}
+.coverpage-title .title-second {
+  display: none;
+}
+
+.coverpage-logo-text {
+  font-size: 24pt;
+}
+
+.coverpage-stage-block {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+span.date-publish {
+  float: left;
+}
+
+span.date-active {
+  float: right;
+}
+
+.coverpage-doc-relations {
+  font-size: 10.5pt;
+  padding-top: 0.5em;
+}
+
+.coverpage-title-zh {
+  font-size: 8mm;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-zh span {
+  padding-top: 2mm;
+  font-size: 28pt;
+}
+
+.coverpage-title-en {
+  margin-top: 10mm;
+  font-size: 18pt;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-family: "SimHei", sans-serif;
+}
+
+.coverpage-title-en span {
+  display: block;
+}
+
+.coverpage-title-en .title-first {
+  text-transform: uppercase;
+}
+
+.coverpage-iso-relation {
+  font-size: 14pt;
+  margin-top: 10mm;
+  text-align: center;
+}
+
+.coverpage-dates {
+  font-size: 14pt;
+  width: 100%;
+  margin-top: 25mm;
+  font-family: "SimHei", sans-serif;
+  border-bottom: 1px solid #000;
+}
+
+.coverpage_footer {
+  text-align: center;
+  font-size: 16pt;
+  font-weight: 600;
+  width: 100%;
+  margin-top: 10mm;
+}
+.coverpage_footer table, .coverpage_footer table th, .coverpage_footer table td {
+  border: 0;
+}
+.coverpage_footer table th, .coverpage_footer table td {
+  padding: 5px;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.coverpage_footer .publish {
+  vertical-align: middle;
+}
+
+.coverpage-banner {
+  padding-top: 5mm;
+  margin-left: auto;
+  margin-right: auto;
+  width: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.coverpage-maturity {
+  font-family: "Overpass", sans-serif;
+  font-weight: 400;
+  font-size: 1em;
+  margin: 0 0 2em 0;
+  text-transform: uppercase;
+}
+
+.copyright .year,
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  margin-top: 1em;
+  line-height: 1.1em;
+  display: block;
+}
+.copyright .message,
+.copyright .name,
+.copyright .address {
+  font-size: 0.9em;
+}
+.copyright .name {
+  color: #485094;
+  font-weight: 600;
+  padding-top: 1em;
+}
+.copyright .address {
+  color: #485094;
+}
+
+body {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.3;
+  color: black;
+  background-color: white;
+}
+body main {
+  margin: 0 3em 0 6em;
+}
+@media screen and (min-width: 768px) {
+  body {
+    padding-left: 323px;
+  }
+}
+@media print {
+  body {
+    padding-left: 0;
+  }
+}
+
+.title-section, .prefatory-section {
+  padding-right: 2em;
+  padding-left: 4em;
+  padding-top: 2em;
+}
+@media screen and (min-width: 768px) {
+  .title-section, .prefatory-section {
+    padding-top: 0;
+  }
+}
+
+.prefatory-section {
+  margin-bottom: 5em;
+}
+
+h1 {
+  font-size: 1.5em;
+  line-height: 2em;
+  color: #485094;
+  font-weight: 400;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+
+h2 {
+  font-size: 1.3em;
+  line-height: 1.5em;
+  color: #485094;
+  font-weight: 300;
+  margin-top: 2em;
+  margin-bottom: 1em;
+}
+h2 p {
+  display: inline;
+}
+@media screen and (min-width: 768px) {
+  h2.toc-contents {
+    margin-top: 1em;
+  }
+}
+
+h3 {
+  font-size: 1.1em;
+  line-height: 1.3em;
+  color: #485094;
+  font-weight: 300;
+}
+
+h4, h5, h6 {
+  line-height: 1.2;
+}
+
+p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+  line-height: 1.2em;
+}
+
+p.zzSTDTitle1 {
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+span.obligation {
+  font-weight: 400;
+}
+
+sup a {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+a, a:visited {
+  text-decoration: none;
+  color: #485094;
+}
+a:hover {
+  text-style: italic;
+  color: #485094;
+}
+
+ul, ol {
+  margin-left: 2em;
+}
+ul li p, ol li p {
+  margin-bottom: 0.6em;
+  line-height: 1.2;
+}
+
+ol > li > p:before {
+  content: "";
+  display: none;
+}
+
+span.keyword {
+  font-weight: 600;
+}
+
+p.TermNum,
+p.Terms,
+p.AltTerms,
+p.DeprecatedTerms {
+  margin: 0;
+  color: #485094;
+  font-weight: 400;
+}
+
+p.AltTerms,
+p.DeprecatedTerms {
+  font-style: italic;
+}
+
+@media screen and (min-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 278px;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0 0 0 45px;
+    background-color: #f7f7f7;
+  }
+}
+@media print {
+  nav {
+    position: relative;
+    width: auto;
+    font-size: 0.9em;
+    overflow: auto;
+    padding: 0;
+    margin-right: 0;
+    background-color: white;
+  }
+}
+nav a {
+  color: black;
+  text-decoration: none;
+  line-height: 1.2em;
+}
+
+@media screen and (min-width: 768px) {
+  #toggle {
+    position: fixed;
+    height: 100%;
+    width: 30px;
+    background-color: black;
+    color: white !important;
+    cursor: pointer;
+    left: 0;
+    top: 0;
+    z-index: 103;
+  }
+  #toggle span {
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
+@media screen and (max-width: 768px) {
+  #toggle {
+    display: none;
+  }
+}
+@media print {
+  #toggle {
+    display: none;
+  }
+}
+@media screen and (min-width: 768px) {
+  #toggle {
+    margin-left: -4em;
+    width: 30px;
+  }
+}
+
+#toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#toc ul li a {
+  padding: 5px 10px;
+}
+#toc ul a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+#toc ul a:hover {
+  box-shadow: none;
+  color: white;
+}
+#toc .h2 {
+  padding-left: 30px;
+}
+#toc .h3 {
+  padding-left: 50px;
+}
+#toc .h4 {
+  padding-left: 70px;
+}
+#toc .h5 {
+  padding-left: 90px;
+}
+#toc .h6 {
+  padding-left: 110px;
+}
+#toc .toc-active, #toc li:hover {
+  background: #1d1d1d;
+  box-shadow: inset -5px 0px 10px -5px #1d1d1d !important;
+}
+#toc .toc-active a, #toc li:hover a {
+  color: white;
+}
+@media print {
+  #toc .toc-active, #toc li:hover {
+    background: white;
+    box-shadow: none !important;
+  }
+  #toc .toc-active a {
+    color: inherit;
+  }
+  #toc li:hover a {
+    color: black;
+  }
+}
+#toc li:before {
+  content: " ";
+  display: none;
+}
+
+#toc-list ul {
+  margin-bottom: 0.25em;
+}
+#toc-list ul li {
+  list-style-type: none;
+}
+@media screen and (min-width: 768px) {
+  #toc-list {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+#myBtn {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 12px;
+  border: none;
+  outline: none;
+  background-color: #1d1d1d;
+  opacity: 0.15;
+  color: white;
+  cursor: pointer;
+  padding: 10px 15px 10px 15px;
+  border-radius: 4px;
+}
+#myBtn:hover {
+  opacity: 1;
+}
+@media print {
+  #myBtn {
+    display: none;
+  }
+}
+
+.rule {
+  width: 100%;
+  height: 1px;
+  background-color: #0e1a85;
+  margin: 2em 0;
+}
+@media screen and (min-width: 768px) {
+  .rule.toc {
+    display: none;
+  }
+}
+
+.document-stage-band {
+  left: 0;
+  top: 0;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 101;
+  box-shadow: -5px 0px 10px #1d1d1d;
+}
+.document-stage-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 300;
+  height: 160px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-stage-band {
+    display: none;
+  }
+}
+
+.document-type-band {
+  left: 0;
+  top: 180px;
+  height: 100%;
+  position: fixed;
+  display: block;
+  z-index: 102;
+}
+.document-type-band > :first-child {
+  position: relative;
+  width: 25px;
+  font-weight: 400;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin: 0;
+  margin-left: 6px;
+  writing-mode: tb-rl;
+  -webkit-transform: rotate(180deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  white-space: nowrap;
+  display: block;
+  bottom: 0;
+}
+@media print {
+  .document-type-band {
+    display: none;
+  }
+}
+.document-type-band .document-type {
+  top: 20px;
+}
+
+#governance-band p.document-type {
+  font-weight: 400;
+  height: 230px !important;
+}
+
+p.Biblio, p.NormRef {
+  margin-top: 1em;
+  margin-left: 2em;
+}
+
+.figure figcaption {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.figure > img, .figure > svg {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.figure {
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+  background-color: #f7f7f7;
+  /*
+    div.figure > img:not(.logo) {
+      TODO:         ^^^ Relevant selector?
+      margin-left: auto;
+      margin-right: auto;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+  */
+}
+
+.SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+pre {
+  font-family: "Courier New", monospace;
+  font-variant-ligatures: none;
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow-y: auto;
+  overflow-x: scroll;
+}
+
+.pseudocode .SourceTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.pseudocode {
+  background-color: #f7f7f7;
+  font-size: 0.8em;
+  line-height: 1.6em;
+  padding: 1.5em;
+  margin: 2em 0 1em 0;
+  overflow: auto;
+}
+
+.RecommendationTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+
+.Note, .note {
+  background-color: #fff495;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Note p, .note p {
+  margin: 0;
+}
+
+.Admonition .AdmonitionTitle {
+  font-weight: 700;
+  font-size: 1em;
+  text-align: center;
+}
+.Admonition {
+  background-color: #ffcccc;
+  color: #47430c;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p {
+  margin: 0;
+}
+
+.example {
+  background-color: #e1eef1;
+  padding: 0.5em;
+  margin: 2em 0 1em 0;
+  text-align: left;
+}
+.example p {
+  margin: 0;
+}
+.example {
+  padding-left: 2em;
+}
+.example .example-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: -1.5em;
+}
+.example .example-title {
+  margin-top: 0;
+}
+.example pre, .example .pseudocode {
+  background: none;
+}
+
+.blockquote, .Quote {
+  background-color: #f7f7f7;
+  font-style: italic;
+  width: 80%;
+  padding: 1.5em;
+  margin-top: 2em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.formula {
+  background-color: #f7f7f7;
+  padding: 1.5em;
+  margin-top: 2em;
+  text-align: center;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+dl.formula_dl {
+  background-color: #f7f7f7;
+  margin-left: 20%;
+  margin-right: 20%;
+  font-size: 0.9em;
+}
+
+.Admonition, .admonition {
+  background-color: #ffb3b3;
+  padding: 0.5em;
+  margin: 1.5em 0 1.5em 0;
+  text-align: left;
+}
+.Admonition p, .admonition p {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  font-weight: 300;
+  margin: 1em 0 2em 0;
+  margin-left: auto;
+  margin-right: auto;
+  padding-right: 2em;
+}
+table, table th, table td {
+  border: 1px solid black;
+  font-size: 0.95em;
+}
+table th, table td {
+  padding: 1em;
+}
+table td.header {
+  font-weight: 400;
+}
+table table.plain, table table.plain th, table table.plain td {
+  border: none !important;
+  font-size: 0.95em;
+}
+table {
+  text-align: center;
+}
+
+p.TableTitle {
+  text-align: center;
+  margin-top: 2.5em;
+  font-weight: 800;
+  font-size: 1.1em;
+}
+
+.TableFootnote {
+  text-align: left !important;
+}
+
+a.footnote-number, a.TableFootnoteRef, span.TableFootnoteRef {
+  vertical-align: super;
+  font-size: 0.8em;
+}
+
+.footnote {
+  font-size: 0.9em;
+}
+
+#footnote_box {
+  font-size: 14px;
+  background: white;
+  padding: 0 10px;
+  margin: 10px;
+  border: 1px solid #888;
+  -moz-box-shadow: 0px 0px 5px #888;
+  -webkit-box-shadow: 0px 0px 5px #888;
+  box-shadow: 0px 0px 5px #888;
+}
+
+ol.footnotes-list, aside.footnote {
+  margin-left: 1em;
+}
+
+ol.footnotes-list li, aside.footnote {
+  font-size: 0.9em;
+  vertical-align: top;
+  list-style: decimal;
+  margin-bottom: 1em;
+}
+
+ol.footnotes-list:first-child {
+  margin-top: 2em;
+}
+
+ol.footnotes-list p, aside.footnote {
+  display: inline;
+}
+</style><style>pre.sourcecode table td { padding: 5px; }
+pre.sourcecode table pre { margin: 0; }
+pre.sourcecode, pre.sourcecode .w {
+  color: #444444;
+}
+pre.sourcecode .cp {
+  color: #CC00A3;
+}
+pre.sourcecode .cs {
+  color: #CC00A3;
+}
+pre.sourcecode .c, pre.sourcecode .ch, pre.sourcecode .cd, pre.sourcecode .cm, pre.sourcecode .cpf, pre.sourcecode .c1 {
+  color: #FF0000;
+}
+pre.sourcecode .kc {
+  color: #C34E00;
+}
+pre.sourcecode .kd {
+  color: #0000FF;
+}
+pre.sourcecode .kr {
+  color: #007575;
+}
+pre.sourcecode .k, pre.sourcecode .kn, pre.sourcecode .kp, pre.sourcecode .kt, pre.sourcecode .kv {
+  color: #0000FF;
+}
+pre.sourcecode .s, pre.sourcecode .sb, pre.sourcecode .sc, pre.sourcecode .ld, pre.sourcecode .sd, pre.sourcecode .s2, pre.sourcecode .se, pre.sourcecode .sh, pre.sourcecode .si, pre.sourcecode .sx, pre.sourcecode .sr, pre.sourcecode .s1, pre.sourcecode .ss {
+  color: #009C00;
+}
+pre.sourcecode .sa {
+  color: #0000FF;
+}
+pre.sourcecode .nb, pre.sourcecode .bp {
+  color: #C34E00;
+}
+pre.sourcecode .nt {
+  color: #0000FF;
+}
+/* Rouge 5 lexer token classes beyond the original Rouge 4-era set.
+   Grouped as in the reference theme at https://rouge.jneen.ca/css/theme.css;
+   colors reuse the palette above. Only color, font-style, font-weight and
+   background-color are used, as those are the properties the PDF stylesheet
+   maps to XSL-FO (base.standard.xsl, mode="css" allow-list). */
+pre.sourcecode .err {
+  color: #FEFEEC;
+  background-color: #CC0000;
+}
+pre.sourcecode .esc {
+  color: #009C00;
+}
+pre.sourcecode .m, pre.sourcecode .mb, pre.sourcecode .mf, pre.sourcecode .mh, pre.sourcecode .mi, pre.sourcecode .il, pre.sourcecode .mo, pre.sourcecode .mx, pre.sourcecode .l {
+  color: #C34E00;
+}
+pre.sourcecode .dl {
+  color: #009C00;
+}
+pre.sourcecode .n, pre.sourcecode .na, pre.sourcecode .nc, pre.sourcecode .nd, pre.sourcecode .ne, pre.sourcecode .nf, pre.sourcecode .fm, pre.sourcecode .ni, pre.sourcecode .nl, pre.sourcecode .nn, pre.sourcecode .no, pre.sourcecode .nx, pre.sourcecode .py, pre.sourcecode .nv, pre.sourcecode .vc, pre.sourcecode .vg, pre.sourcecode .vi, pre.sourcecode .vm {
+  color: #007575;
+}
+pre.sourcecode .o, pre.sourcecode .ow {
+  font-weight: bold;
+}
+pre.sourcecode .p, pre.sourcecode .pi, pre.sourcecode .g, pre.sourcecode .x {
+  color: #444444;
+}
+pre.sourcecode .ge {
+  font-style: italic;
+}
+pre.sourcecode .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+pre.sourcecode .gs {
+  font-weight: bold;
+}
+pre.sourcecode .gh, pre.sourcecode .gu, pre.sourcecode .gp {
+  font-weight: bold;
+  color: #C34E00;
+}
+pre.sourcecode .gd {
+  color: #FF0000;
+}
+pre.sourcecode .gi {
+  color: #009C00;
+}
+pre.sourcecode .gl, pre.sourcecode .go, pre.sourcecode .gt {
+  color: #808080;
+}
+pre.sourcecode .gr {
+  font-weight: bold;
+  font-style: italic;
+  color: #FF0000;
+}
+
+</style><title>Cryptography test specification for secure electronic seal</title>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!--TOC script import-->
+<script type="text/javascript" src="https://cdn.rawgit.com/jgallen23/toc/0.3.2/dist/toc.min.js"></script>
+<script type="text/javascript">function toclevel() { return "h1:not(:empty):not(.TermNum):not(.noTOC),h2:not(:empty):not(.TermNum):not(.noTOC)";}
+</script>
+
+<!--Google fonts-->
+<link rel="preconnect" href="https://fonts.gstatic.com" />
+<link href="https://fonts.googleapis.com/css?family=Overpass:300,300i,600,900" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css?family=Lato:400,400i,700,900" rel="stylesheet" />
+
+<!--Font awesome import for the link icon-->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/solid.css" integrity="sha384-v2Tw72dyUXeU3y4aM2Y0tBJQkGfplr39mxZqlTBDUZAb9BGoC40+rdFCG0m10lXk" crossorigin="anonymous" />
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.8/css/fontawesome.css" integrity="sha384-q3jl8XQu1OpdLgGFvNRnPdj5VIlCvgsDQTQB6owSOHWlAurxul7f+JpUOVdAiJ5P" crossorigin="anonymous" />
+<style class="anchorjs"></style>
+<style id="sinocrypt-site-nav-style">
+#sinocrypt-site-nav {
+  position: relative; z-index: 80;
+  background: var(--color-bg-light, #fafbff);
+  border-bottom: 1px solid var(--color-border, #e0e2ee);
+  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
+  color: var(--color-text, #1a1a2e);
+  font-size: .8rem;
+}
+#sinocrypt-site-nav .sn-inner {
+  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
+}
+#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav .sn-brand {
+  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
+  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+}
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-seal {
+  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+}
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-sep { opacity: .45; }
+#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
+#sinocrypt-site-nav .sn-variants {
+  display: inline-flex; gap: 2px; padding: 2px;
+  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
+  background: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"] {
+  background: var(--color-text, #111); color: var(--color-bg, #fff);
+}
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
+@media (max-width: 640px) {
+  #sinocrypt-site-nav .sn-links { display: none; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-crumbs .sn-sep,
+  #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
+}
+</style>
+<style id="sinocrypt-gb-fixes">
+.mn-labeled-list > li > .li-label + p { display: inline; }
+</style>
+</head><body lang="en" xml:lang="en">
+<div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
+  <div class="sn-inner">
+    <a class="sn-brand" href="https://www.sinocrypt.org/"><span class="sn-seal" aria-hidden="true">密</span><span>SinoCrypt</span></a>
+    <nav class="sn-crumbs" aria-label="Breadcrumb">
+      <a href="https://www.sinocrypt.org/standards/">Standards</a>
+      <span class="sn-sep" aria-hidden="true">/</span>
+      <a class="sn-code" href="https://www.sinocrypt.org/standards/gmt-0047-2016/" title="Standard record page">GM/T 0047—2016</a>
+    </nav>
+    <span class="sn-gap"></span>
+    <div class="sn-variants" role="group" aria-label="Document language editions"><a href="gmt-0047-2016-zh.html" title="Chinese edition">中文</a><a href="gmt-0047-2016-en.html" aria-current="page" title="English edition">EN</a><a href="gmt-0047-2016-bilingual.html" title="Bilingual view">对照</a></div>
+    <nav class="sn-links" aria-label="Site links">
+      <a href="https://www.sinocrypt.org/about/">About</a>
+      <a href="https://github.com/sinocrypt">GitHub</a>
+    </nav>
+  </div>
+</div>
+
+<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
+<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p style="margin:.3em 0 0;font-size:.9em;">Status: superseded by GM/T 0047-2024 (this is a translation of the GM/T 0047-2016 edition).</p></div>
+<div class="title-section"><div class="document-stage-band" id="-band">
+<p class="document-stage"></p> 
+    </div>
+
+    <div class="document-type-band" id="recommendation-band">
+      <p class="document-type">Recommendation</p>
+    </div>
+
+<div id="toggle"> <span>•</span> </div>
+
+<header>
+<div class="coverpage">
+                  <div class="coverpage-header">
+
+
+  <div class="coverpage-category">
+    <span class="category-1">ICS 35.040 </span>
+    <span class="category-2">L80</span>
+  </div>
+  
+
+  <div class="coverpage-logo">
+    <div class="coverpage-logo-gb-img"><img class="logo" width="113" height="56" src="data:image/gif;base64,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" alt="GM" /></div>
+  </div>
+
+  <div class="coverpage-logo-header">
+                                        <div>
+                                        <span class="coverpage-logo-text">
+
+    <span class="coverpage-logo-text">People's Republic of China  Cryptography  Industry Standard</span>
+
+  </span>
+
+  <div class="coverpage-doc-identity-first">
+    <div class="coverpage_docnumber">
+      <span class="docnumber">GM/T 0047—2016</span>
+    </div>
+
+    <div class="coverpage-doc-relations">
+    
+    </div>
+  </div>
+  </div>
+                  </div>
+</div>
+
+                <div class="coverpage-banner">
+
+
+  <div class="coverpage-doc-identity-second">
+    <div class="coverpage-title-zh">
+      <span class="title-first"></span>
+      <span class="title-second">安全电子签章密码检测规范</span>
+      <span class="title-third"> </span>
+    </div>
+
+    <!-- for local standards (DB, DB/T), no en title -->
+    <div class="coverpage-title-en">
+      <span class="title-first"></span>
+      <span class="title-second">Cryptography test specification for secure electronic seal</span>
+      <span class="title-third"></span>
+    </div>
+  </div>
+
+
+  <div class="coverpage-footer">
+    <!-- for local standards (DB, DB/T), no relation to ISO standards -->
+    <!-- if related to ISO standards -->
+    
+
+  <div class="coverpage-stage-block" lang="en" xml:lang="en">
+    
+    <span class="stage-if-draft">（）</span> <br />
+    
+    
+    
+  </div>
+  </div>
+                </div>
+                    <div class="coverpage-dates">
+                          <span class="date-publish">Issuance Date: XXX</span>
+                          <span class="date-active">Implementation Date: XXX</span>
+                        </div>
+
+
+  <div class="coverpage_footer">
+    State Administration Of Cryptography
+  </div>
+</div>
+</header></div><br /><div class="prefatory-section"><nav>
+
+  <h1 id="content">Contents</h1>
+  <div id="toc"><h1 class="IntroTitle"><a class="anchor" href="#toc"></a><a class="header" href="#toc">Contents</a></h1><ul><li class="h1"><a href="#_847e9b36-27d2-7700-0ca4-c47b00c0569d">      
+  
+  Foreword
+</a></li>
+<li class="h1"><a href="#_65b7ab87-4c4d-a40f-3332-a09fe4e77571">      
+  
+  1　Scope
+</a></li>
+<li class="h1"><a href="#_20822494-ecc9-9169-859d-22944779a3e2">      2　Normative references</a></li>
+<li class="h1"><a href="#_be74dfe7-b74b-21ea-64bc-9cce081bdb8e">      
+  
+  3　Table of contents
+</a></li>
+<li class="h1"><a href="#_a2516a30-4ae3-7b59-08be-42267db06dd5">      
+  
+  4　Foreword
+</a></li>
+<li class="h1"><a href="#_09438785-307f-351d-ccc6-c057e7f841db">      
+  
+  5　Terms and definitions
+</a></li>
+<li class="h1"><a href="#_6bce0f31-7fd5-b42d-a7be-78c8731a699b">      
+  
+  6　Abbreviated terms
+</a></li>
+<li class="h1"><a href="#_fda57263-55d6-797d-6e85-ceb0098a71e5">      
+  
+  7　Test content
+</a></li>
+<li class="h2"><a href="#_5c01e8fc-3c08-7d02-77b9-16ecddf84a20">      
+  
+  7.1　Test object
+</a></li>
+<li class="h2"><a href="#_9712a43f-08f2-77a3-a1f7-98b925915b9e">      
+  
+  7.2　Digital signature algorithm test
+</a></li>
+<li class="h2"><a href="#_3b2e6f33-5902-2f0c-2ac8-094e4157914b">      
+  
+  7.3　Electronic stamp data test
+</a></li>
+<li class="h2"><a href="#_43c14e75-13ad-9ddb-3968-532ffb934504">      
+  
+  7.4　Electronic stamp verification test
+</a></li>
+<li class="h2"><a href="#_9d696036-1fbb-6ece-1aa4-39b98ecb12d5">      
+  
+  7.5　Electronic seal data test
+</a></li>
+<li class="h2"><a href="#_78a309b7-d8a1-5c6c-a5f6-fad51f4afe72">      
+  
+  7.6　Electronic seal verification test
+</a></li>
+<li class="h1"><a href="#_237a3c8a-252e-8ba3-6099-3e9f14767e2c">      
+  
+  8　Test methods
+</a></li>
+<li class="h2"><a href="#_3889716a-5db3-1fd0-77b5-401469ebb491">      
+  
+  8.1　Digital signature algorithm test
+</a></li>
+<li class="h2"><a href="#_08ffa3c6-f18d-0e9a-9b07-1bd168e4da19">      
+  
+  8.2　Electronic stamp data test
+</a></li>
+<li class="h2"><a href="#_d682df30-924f-671b-bf99-9964e4160e32">      
+  
+  8.3　Electronic stamp verification test
+</a></li>
+<li class="h2"><a href="#_ba214639-8744-edea-8dff-0f887196dd2f">      
+  
+  8.4　Electronic seal data test
+</a></li>
+<li class="h2"><a href="#_8b709db3-a44c-4003-399d-390f6136831f">      
+  
+  8.5　Electronic seal verification test
+</a></li>
+<li class="h1"><a href="#_642caa29-69f4-0ce2-9dff-fa7e44c80511">      
+  
+  9　Technical documentation requirements for submission
+</a></li>
+<li class="h1"><a href="#_aa9f65ef-6195-02ff-8336-504efdf7d665">      
+  
+  10　Conformity criteria
+</a></li></ul></div>
+
+</nav>
+</div><br /><main class="main-section"><button onclick="topFunction()" id="myBtn" title="Go to top">Top</button><div class="authority">
+
+</div><br /><br /><div id="_847e9b36-27d2-7700-0ca4-c47b00c0569d"><h1 class="ForewordTitle" id="_2adb7617-6ce6-f697-be3c-11238e74dbf7"><a class="anchor" href="#_847e9b36-27d2-7700-0ca4-c47b00c0569d"></a><a class="header" href="#_847e9b36-27d2-7700-0ca4-c47b00c0569d">Foreword</a></h1><table id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="Note"><tr><td class="example_label" style="padding:2pt 2pt 2pt 2pt;vertical-align:top;">NOTE: </td><td style="vertical-align:top;" class="Note"><p id="_fe350bb2-7ed4-c941-16be-f2b963e24868" class="Note">本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+</td></tr></table></div><div id="_65b7ab87-4c4d-a40f-3332-a09fe4e77571"><h1 id="_db82c8a5-bd5c-f7f6-0288-6ac1059c51c5"><a class="anchor" href="#_65b7ab87-4c4d-a40f-3332-a09fe4e77571"></a><a class="header" href="#_65b7ab87-4c4d-a40f-3332-a09fe4e77571">1　Scope</a></h1><p id="_fc9306c1-27a5-c4e4-32a3-da4f6e39ab38">This standard specifies the cryptographic test content, test requirements, test methods and conformity criteria for secure electronic seals.</p><p id="_0926981a-b8b1-91a8-b311-ed070d1abc45">This standard applies to the testing of the cryptographic technology of secure electronic seal systems developed in accordance with GM/T 0031—2014.</p></div><div><h1 id="_20822494-ecc9-9169-859d-22944779a3e2">2　Normative references</h1>
+<p id="_363d8575-c7ea-b6ec-d857-0ed0f9e041c8">There are no normative references in this document.</p>
+<p id="_f48d4ac7-e315-bf24-a10a-0a7cdbc387c2">The following documents are indispensable for the application of this document. For dated references, only the edition dated applies to this document. For undated references, the latest edition (including all amendments) applies to this document.</p>
+
+<p id="_3f15b47f-219c-abb0-c191-d3b57af4bd34">GB/T 32905　Information security technology — SM3 cryptographic hash algorithm</p>
+
+<p id="_42c2c207-5b48-815a-58dc-07b28d77f3c8">GB/T 32918　Information security technology — SM2 elliptic curve public key cryptographic algorithm</p>
+
+<p id="_e5719c13-9147-ebb4-bc61-435970de82a8">GM/T 0006　Specification for cryptographic application identifiers</p>
+
+<p id="_7eb1a555-5ccb-3434-8cad-a6154351d67f">GM/T 0009　Specifications for the use of SM2 cryptographic algorithm</p>
+
+<p id="_bd949a8b-1b20-913c-b2b2-bc577a165074">GM/T 0031—2014　Technical specifications for cryptography application of secure electronic stamp</p>
+</div><div id="_be74dfe7-b74b-21ea-64bc-9cce081bdb8e"><h1 id="_62a3bb81-e18a-8993-5183-801f28c84915"><a class="anchor" href="#_be74dfe7-b74b-21ea-64bc-9cce081bdb8e"></a><a class="header" href="#_be74dfe7-b74b-21ea-64bc-9cce081bdb8e">3　Table of contents</a></h1><p id="_d681c97f-d789-210c-8e29-5cd07d52b51b">Foreword ······ I</p><p id="_737f9e50-f002-2680-66d8-cebc29013695">1 Scope ······ 1</p><p id="_c5c2fb55-173d-dc22-c2c5-d259500b1669">2 Normative references ······ 1</p><p id="_9760e4a3-88f0-c03a-cfa9-7c88705a94be">3 Terms and definitions ······ 1</p><p id="_fcd4271a-ade2-7cdb-a57b-2ecd4eb609d5">4 Abbreviated terms ······ 2</p><p id="_77ca9d4c-1e49-1937-f5a9-9b4a402c46c9">5 Test content ······ 2</p><p id="_fd5ffd25-3ca3-4029-5aee-834202d51988">5.1 Test object ······ 2</p><p id="_f5b714d9-6e05-73e1-a90f-c6f6664762e5">5.2 Digital signature algorithm test ······ 2</p><p id="_e0b4020c-16c0-57b8-bfff-31ea5625ecba">5.3 Electronic stamp data test ······ 2</p><p id="_d0f9e73f-4fd9-747e-b702-2478bd9e6dd5">5.4 Electronic stamp verification test ······ 2</p><p id="_c9c85b66-cef2-8c47-2ab5-948fc7db01e3">5.5 Electronic seal data test ······ 3</p><p id="_4363ccc8-d738-8649-a42f-2de5d40747b4">5.6 Electronic seal verification test ······ 3</p><p id="_eaa046f0-4256-13bf-d9a9-b5447274840e">6 Test methods ······ 4</p><p id="_a9f79de8-9665-20ce-8084-351314539172">6.1 Digital signature algorithm test ······ 4</p><p id="_1b6cd2d7-86ec-0db3-658f-1921ed599745">6.2 Electronic stamp data test ······ 4</p><p id="_a7545d83-ca91-7ca6-2d8a-e5a913fe6156">6.3 Electronic stamp verification test ······ 4</p><p id="_03657ad3-d629-3bf1-6310-2ca9604145d1">6.4 Electronic seal data test ······ 5</p><p id="_e0b88b60-889d-d628-bc1d-4394a5397188">6.5 Electronic seal verification test ······ 5</p><p id="_da362352-dadf-88f4-6069-e2480ffbc4dc">7 Technical documentation requirements for submission ······ 7</p><p id="_0e8cebb3-1198-ed6b-3117-ea25346905ac">8 Conformity criteria ······ 7</p></div><div id="_a2516a30-4ae3-7b59-08be-42267db06dd5"><h1 id="_eea8dc29-d836-01d1-3605-ec966b5215a2"><a class="anchor" href="#_a2516a30-4ae3-7b59-08be-42267db06dd5"></a><a class="header" href="#_a2516a30-4ae3-7b59-08be-42267db06dd5">4　Foreword</a></h1><p id="_522c086b-f5a7-25f4-8e50-ce74a7b1ef09">This standard was drafted in accordance with the rules given in GB/T 1.1—2009.</p><p id="_a3e1b50c-2c06-63a4-348d-1d1f450b3328">Please note that some elements of this document may involve patents. The issuing organization of this document does not assume the responsibility for identifying these patents.</p><p id="_8e032528-8578-1a11-e9e5-f9de7a175a0c">This standard was proposed by and is under the jurisdiction of the Cryptography Industry Standardization Technical Committee.</p><p id="_1f18c50c-a23b-5344-32dc-f74aed6884a8">Main drafting organizations of this standard: Beijing Certificate Authority Co., Ltd., Commercial Cryptography Testing Center of the State Cryptography Administration, Xingtang Communication Technology Co., Ltd., Shanghai Electronic Certificate Authority Center Co., Ltd., Shanghai Koal Software Co., Ltd., Westone Information Industry Inc.</p><p id="_8969af73-4534-68ad-93cd-a151f0debcff">Main drafters of this standard: Liu Wei, Li Dawei, Deng Kaiyong, Luo Peng, Xiao Qiulin, Ma Ailiang, Li Dong, Zhu Yafei, Chen Xi, Han Lin, Yan Xiaqiang, Zhang Zhouqun, Fu Dapeng, et al.</p></div><div id="_09438785-307f-351d-ccc6-c057e7f841db"><h1 id="_c33468fa-0549-5f46-4354-c0fb35e291d1"><a class="anchor" href="#_09438785-307f-351d-ccc6-c057e7f841db"></a><a class="header" href="#_09438785-307f-351d-ccc6-c057e7f841db">5　Terms and definitions</a></h1>
+<p id="_dcc01114-4d03-3550-1347-4ba901bda94c">For the purposes of this document, the following terms and definitions apply.</p>
+<p id="_5802479d-627b-5d43-1389-8d920b00bdc7">The following terms and definitions apply to this document.</p>
+
+<div id="term-electronic-document"><h2 class="TermNum" id="_1dd6ad51-7064-3830-7763-48f705d76bc5"><a class="anchor" href="#term-electronic-document"></a><a class="header" href="#term-electronic-document">5.1</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>electronic document</dfn></b></p>
+<p id="_ab60947f-69b9-8c4b-a213-93555979eacf">A file formed in digital devices and environments, stored in digital form on carriers such as magnetic tape, magnetic disks and optical disks, read and processed by digital devices such as computers, and transmittable over communication networks. In this document, the original text to be sealed means an electronic document.</p>
+
+
+<div id="term-electronic-stamp"><h2 class="TermNum" id="_cc917c23-96e7-5437-b975-58e5b5f0f325"><a class="anchor" href="#term-electronic-stamp"></a><a class="header" href="#term-electronic-stamp">5.2</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>electronic stamp</dfn></b></p>
+<p id="_efb1fe31-62b7-aa5a-8029-f76e7cf6a852">Data signed by the maker that includes holder information and graphical content, and that can be used to sign electronic documents.</p>
+
+
+<div id="term-electronic-seal"><h2 class="TermNum" id="_e8269ac7-25bf-b529-0629-cbd514d3c41d"><a class="anchor" href="#term-electronic-seal"></a><a class="header" href="#term-electronic-seal">5.3</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>electronic seal</dfn></b></p>
+<p id="_3d35bc19-c134-9bdd-9296-7765ff39c34a">The process of signing an electronic document using an electronic stamp.</p>
+
+
+<div id="term-electronic-seal-data"><h2 class="TermNum" id="_e9b47f9a-05fd-e88b-d2c8-e18a26d78e1d"><a class="anchor" href="#term-electronic-seal-data"></a><a class="header" href="#term-electronic-seal-data">5.4</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>electronic seal data</dfn></b></p>
+<p id="_9d86c359-ec5e-ab84-bbd8-bfa915290030">Data generated in the electronic seal process that contains electronic stamp information and signature information.</p>
+
+
+<div id="term-electronic-seal-system"><h2 class="TermNum" id="_b9928e6f-f026-646c-ce55-485652704a11"><a class="anchor" href="#term-electronic-seal-system"></a><a class="header" href="#term-electronic-seal-system">5.5</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>electronic seal system</dfn></b></p>
+<p id="_09377d3e-c965-2f10-0960-e4204ed3c5e3">The system comprises the electronic stamp management system and the electronic seal software, where the electronic stamp management system includes functions such as stamp administrator management, electronic stamp generation and management, electronic stamp verification services and security audit. The electronic seal software is software that uses an electronic stamp to electronically seal various electronic documents.</p>
+
+
+<div id="term-electronic-stamp-maker"><h2 class="TermNum" id="_c5e6006c-be51-6c18-fc16-5d0588ca595c"><a class="anchor" href="#term-electronic-stamp-maker"></a><a class="header" href="#term-electronic-stamp-maker">5.6</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>electronic stamp maker</dfn></b></p>
+<p id="_2fc009b7-73ba-ec32-632f-045ace68131a">An administrator in the electronic seal system who has the authority to sign and manage electronic stamp information. The administrator’s digital certificate may be an organization certificate or a personal certificate; the picture and information in the electronic stamp shall be digitally signed using the electronic stamp maker’s digital certificate.</p>
+
+
+<div id="term-electronic-seal-signer"><h2 class="TermNum" id="_b466a85c-64d4-62e5-bf70-2181394f5d9f"><a class="anchor" href="#term-electronic-seal-signer"></a><a class="header" href="#term-electronic-seal-signer">5.7</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn></dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>electronic seal signer</dfn></b></p>
+<p id="_04b377c8-64e5-91cb-a88a-2961c2ea9c18">A seal-holding user in the electronic seal system who performs sealing operations on electronic documents.</p>
+
+
+<div id="term-SM2-algorithm"><h2 class="TermNum" id="_88b00bc4-10e1-9ef7-594a-e85ea6a64d02"><a class="anchor" href="#term-SM2-algorithm"></a><a class="header" href="#term-SM2-algorithm">5.8</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>2</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>SM2 algorithm</dfn></b></p>
+<p id="_fa060d77-0b2e-01bb-91f8-5a131e5b3159">An algorithm defined in GB/T 32918 Information technology — SM2 elliptic curve public key cryptographic algorithm.</p>
+
+
+<div id="term-SM3-algorithm"><h2 class="TermNum" id="_1ea47993-21da-401d-bfd9-363a5ff26e78"><a class="anchor" href="#term-SM3-algorithm"></a><a class="header" href="#term-SM3-algorithm">5.9</a></h2></div> <p class="Terms" style="text-align:left;"><b><dfn>3</dfn></b></p><p class="Terms" style="text-align:left;"><b><dfn>SM3 algorithm</dfn></b></p>
+<p id="_962fa6ae-d288-7fae-db33-eee7fc313978">An algorithm defined in GB/T 32905 Information security technology — SM3 cryptographic hash algorithm.</p>
+
+</div><div id="_6bce0f31-7fd5-b42d-a7be-78c8731a699b" class="Symbols"><h1 id="_c89fb8fb-cdcc-8cfd-fd90-0f66be69c33e"><a class="anchor" href="#_6bce0f31-7fd5-b42d-a7be-78c8731a699b"></a><a class="header" href="#_6bce0f31-7fd5-b42d-a7be-78c8731a699b">6　Abbreviated terms</a></h1><p id="_9341b5f8-d199-98d3-782c-1b92ae039d71">The following abbreviations apply to this document.</p><p id="_6299039b-da2d-12ea-ba35-27b4debebba7">PKCS　Public-Key Cryptography Standards　public key cryptography standards</p></div><div id="_fda57263-55d6-797d-6e85-ceb0098a71e5"><h1 id="_76f6f5f0-ecce-2024-254f-6db78bb2a7b6"><a class="anchor" href="#_fda57263-55d6-797d-6e85-ceb0098a71e5"></a><a class="header" href="#_fda57263-55d6-797d-6e85-ceb0098a71e5">7　Test content</a></h1><div id="_5c01e8fc-3c08-7d02-77b9-16ecddf84a20"><h2 id="_9af30d42-b614-6c89-fc0a-78a2ce253a32"><a class="anchor" href="#_5c01e8fc-3c08-7d02-77b9-16ecddf84a20"></a><a class="header" href="#_5c01e8fc-3c08-7d02-77b9-16ecddf84a20">7.1　Test object</a></h2>
+
+<p id="_c6229ae6-b5c7-37a7-a18d-02ae9cedc494">The test object is the cryptographic algorithm application in the electronic seal system developed in accordance with GM/T 0031—2014. It is required that the cryptographic products used with the test object shall be products approved for use by the national cryptography administration department.</p>
+</div><div id="_9712a43f-08f2-77a3-a1f7-98b925915b9e"><h2 id="_3434fdcd-255d-d1fd-dd58-e9fad2051c42"><a class="anchor" href="#_9712a43f-08f2-77a3-a1f7-98b925915b9e"></a><a class="header" href="#_9712a43f-08f2-77a3-a1f7-98b925915b9e">7.2　Digital signature algorithm test</a></h2>
+
+<p id="_a7860195-d71a-ba5c-0ca1-4c0248514f38">The algorithms and the signature data structures supported by the test object shall comply with the requirements of GM/T 0031—2014, shall support the digital signature function of the SM2 algorithm, and the SM2 algorithm signature data structure shall follow GM/T 0009.</p>
+</div><div id="_3b2e6f33-5902-2f0c-2ac8-094e4157914b"><h2 id="_01081523-a721-5e80-1013-f5a2e4bd5d8a"><a class="anchor" href="#_3b2e6f33-5902-2f0c-2ac8-094e4157914b"></a><a class="header" href="#_3b2e6f33-5902-2f0c-2ac8-094e4157914b">7.3　Electronic stamp data test</a></h2>
+
+<p id="_9938c1fb-8ad4-5d53-f13c-b8d292a8bbf0">The electronic stamp management system shall be able to correctly generate electronic stamp data, and the data content and encoding format of the electronic stamp data shall meet the requirements of 6.1.1 in GM/T 0031—2014.</p>
+</div><div id="_43c14e75-13ad-9ddb-3968-532ffb934504"><h2 id="_39071a9e-7e00-7c80-e5a8-1eeb1f7aac7c"><a class="anchor" href="#_43c14e75-13ad-9ddb-3968-532ffb934504"></a><a class="header" href="#_43c14e75-13ad-9ddb-3968-532ffb934504">7.4　Electronic stamp verification test</a></h2>
+
+<div id="_f34e1534-7d62-c199-a96b-ef9429bd6da1"><h3><a class="anchor" href="#_f34e1534-7d62-c199-a96b-ef9429bd6da1"></a><a class="header" href="#_f34e1534-7d62-c199-a96b-ef9429bd6da1">7.4.1　Overview</a></h3>
+
+<p id="_75fff49b-61bf-8c1f-2521-59e0ff9a6879">The electronic seal system shall provide an electronic stamp verification function. Electronic stamp verification shall include four verifications: stamp data format verification, stamp signature value verification, stamp maker certificate validity verification, and stamp validity period verification.</p>
+</div>
+
+<div id="_950bf692-2adc-1dd7-1233-c00f230709cb"><h3><a class="anchor" href="#_950bf692-2adc-1dd7-1233-c00f230709cb"></a><a class="header" href="#_950bf692-2adc-1dd7-1233-c00f230709cb">7.4.2　Stamp data format verification test</a></h3>
+
+<p id="_005c2f53-e523-f0de-03ea-813886ec7808">When performing electronic stamp verification, the electronic seal system shall provide an electronic stamp data format verification function to verify whether the electronic stamp data format meets the data format requirements of 6.1.1 in GM/T 0031—2014.</p>
+</div>
+
+<div id="_77b92587-d538-d5a4-ec90-9fafea272631"><h3><a class="anchor" href="#_77b92587-d538-d5a4-ec90-9fafea272631"></a><a class="header" href="#_77b92587-d538-d5a4-ec90-9fafea272631">7.4.3　Stamp signature value verification test</a></h3>
+
+<p id="_fee69fdf-bc15-d9a0-2f1e-ed3a57ab7127">When performing electronic stamp verification, the electronic seal system shall provide an electronic stamp signature value verification function to verify, according to the stamp information data, the stamp maker certificate and the signature algorithm identifier, whether the signature value in the electronic stamp signature information is correct.</p>
+</div>
+
+<div id="_dfa30e45-827d-f95e-004d-47bde184c39f"><h3><a class="anchor" href="#_dfa30e45-827d-f95e-004d-47bde184c39f"></a><a class="header" href="#_dfa30e45-827d-f95e-004d-47bde184c39f">7.4.4　Stamp maker certificate validity verification test</a></h3>
+
+<p id="_5fe4a4cc-cb8f-dfb8-7401-aecf1952ee82">When performing electronic stamp verification, the electronic seal system shall provide a stamp maker certificate validity verification function. The verification items shall include at least: stamp maker certificate trust chain verification, stamp maker certificate validity period verification, whether the stamp maker certificate has been revoked, and whether the key usage is correct.</p>
+</div>
+
+<div id="_8b678475-cf56-c509-7f7d-911eaaacdd3e"><h3><a class="anchor" href="#_8b678475-cf56-c509-7f7d-911eaaacdd3e"></a><a class="header" href="#_8b678475-cf56-c509-7f7d-911eaaacdd3e">7.4.5　Stamp validity period verification test</a></h3>
+
+<p id="_3f6f1753-2bea-1b4d-563b-2ebe4ac3fcc1">When performing electronic stamp verification, the electronic seal system shall provide an electronic stamp validity period verification function; when stamping, it shall be able to verify whether the electronic stamp has expired according to the stamp validity start date and the validity end date in the stamp attributes.</p>
+</div>
+</div><div id="_9d696036-1fbb-6ece-1aa4-39b98ecb12d5"><h2 id="_73fe3222-c8af-fbb0-ef93-b261f92e6584"><a class="anchor" href="#_9d696036-1fbb-6ece-1aa4-39b98ecb12d5"></a><a class="header" href="#_9d696036-1fbb-6ece-1aa4-39b98ecb12d5">7.5　Electronic seal data test</a></h2>
+
+<p id="_caf42c62-fd0d-66ef-f8c3-72b633460943">The electronic seal system shall be able to correctly generate electronic seal data, and the data content and encoding format of the electronic seal data shall meet the requirements of 6.2.1 in GM/T 0031—2014.</p>
+</div><div id="_78a309b7-d8a1-5c6c-a5f6-fad51f4afe72"><h2 id="_20818fd3-d05c-ce49-9c10-74c9fe78237c"><a class="anchor" href="#_78a309b7-d8a1-5c6c-a5f6-fad51f4afe72"></a><a class="header" href="#_78a309b7-d8a1-5c6c-a5f6-fad51f4afe72">7.6　Electronic seal verification test</a></h2>
+
+<div id="_4a5fa544-5fa2-5d02-22f7-59d2b96ff314"><h3><a class="anchor" href="#_4a5fa544-5fa2-5d02-22f7-59d2b96ff314"></a><a class="header" href="#_4a5fa544-5fa2-5d02-22f7-59d2b96ff314">7.6.1　Overview</a></h3>
+
+<p id="_65874d6c-1b75-780d-20fa-4c7721e4f160">The electronic seal system shall provide an electronic seal verification function. Electronic seal verification shall include seven verifications: electronic seal data format verification, electronic seal signature value verification, seal signer certificate validity verification, seal signer certificate list verification, seal time validity verification, original text hash verification, and verification of the validity of the electronic stamp in the seal.</p>
+</div>
+
+<div id="_5c755692-f36c-2e92-09e8-135b84a20b87"><h3><a class="anchor" href="#_5c755692-f36c-2e92-09e8-135b84a20b87"></a><a class="header" href="#_5c755692-f36c-2e92-09e8-135b84a20b87">7.6.2　Electronic seal data format verification test</a></h3>
+
+<p id="_dea9edbf-da32-5e53-8d30-723f15eba0f8">The electronic seal system shall provide an electronic seal data format verification function to verify whether the electronic seal data format meets the data format requirements of 6.2.1 in GM/T 0031—2014.</p>
+</div>
+
+<div id="_0c65c618-31dd-05f2-5ae2-ceb245430d33"><h3><a class="anchor" href="#_0c65c618-31dd-05f2-5ae2-ceb245430d33"></a><a class="header" href="#_0c65c618-31dd-05f2-5ae2-ceb245430d33">7.6.3　Electronic seal signature value verification test</a></h3>
+
+<p id="_e8145818-37a3-4b53-bf93-cbbcfa914424">The electronic seal system shall provide an electronic seal signature value verification function, capable of verifying whether the electronic seal signature value is correct based on the data to be verified. The data to be verified includes: version number, electronic stamp, time information, original text hash value, original text attribute information, seal signer certificate, and signature algorithm identifier.</p>
+</div>
+
+<div id="_840495b8-e36e-7f41-a470-95b4f0e2958d"><h3><a class="anchor" href="#_840495b8-e36e-7f41-a470-95b4f0e2958d"></a><a class="header" href="#_840495b8-e36e-7f41-a470-95b4f0e2958d">7.6.4　Seal signer certificate validity verification test</a></h3>
+
+<p id="_693020a0-b8d9-d2dd-865e-7095885bb8cc">The electronic seal system shall provide a seal signer certificate verification function to verify the validity of the seal signer certificate. The verification items shall include at least: seal signer certificate trust chain verification, seal signer certificate validity period verification, whether the seal signer certificate has been revoked, and whether the key usage is correct.</p>
+</div>
+
+<div id="_abd932bc-8928-537b-d4c0-0c999ccbb2c5"><h3><a class="anchor" href="#_abd932bc-8928-537b-d4c0-0c999ccbb2c5"></a><a class="header" href="#_abd932bc-8928-537b-d4c0-0c999ccbb2c5">7.6.5　Seal signer certificate list verification test</a></h3>
+
+<p id="_e3422aed-f7e0-27ce-9b9a-8bd4e4e6ffc4">The electronic seal system shall provide a verification function for whether the seal signer certificate is in the seal signer certificate list of the electronic stamp.</p>
+</div>
+
+<div id="_6b70dbf6-a609-9ade-26dd-0bba17b9ffbe"><h3><a class="anchor" href="#_6b70dbf6-a609-9ade-26dd-0bba17b9ffbe"></a><a class="header" href="#_6b70dbf6-a609-9ade-26dd-0bba17b9ffbe">7.6.6　Seal time validity verification test</a></h3>
+
+<p id="_6077f424-4b19-ca35-5514-ee6b272abe8a">The electronic seal system shall provide an electronic seal time validity verification function, capable of determining the validity of the seal time according to the validity period of the seal signer’s digital certificate and the time information in the electronic seal. The following determination rules are supported:</p>
+
+<p id="_d3e083b0-4cf2-b1a9-072e-366d9cf6e341">a) If the seal time is within the validity period of the seal signer’s digital certificate and the certificate is valid, the seal time is valid;</p>
+
+<p id="_37bb465a-ce28-2d42-f628-fe838bc1217f">b) If the seal time is not within the validity period of the seal signer’s digital certificate, the seal time is invalid;</p>
+
+<p id="_4eb1736c-2d25-4a5e-49fa-7655beab0bba">c) If the seal time is within the validity period of the seal signer’s digital certificate, but the certificate was revoked before the seal time, the seal time is invalid;</p>
+
+<p id="_43a199f8-b9d1-b0b7-5bcd-dbf677fcc649">d) If the seal time is within the validity period of the seal signer’s digital certificate, but the certificate was revoked after the seal time, the seal time is valid.</p>
+</div>
+
+<div id="_a6e89003-6c59-185c-ce31-3fd5c63fd76c"><h3><a class="anchor" href="#_a6e89003-6c59-185c-ce31-3fd5c63fd76c"></a><a class="header" href="#_a6e89003-6c59-185c-ce31-3fd5c63fd76c">7.6.7　Original text hash verification test</a></h3>
+
+<p id="_9a3c4c40-768b-dd6e-48b8-d4db44ee4e03">The electronic seal system shall provide an electronic seal original text hash verification function. If the original text to be sealed is altered or the original text hash value in the electronic seal data is altered, verification will fail.</p>
+</div>
+
+<div id="_132175f7-ffaf-c2c9-c251-1bcc3d5cbb92"><h3><a class="anchor" href="#_132175f7-ffaf-c2c9-c251-1bcc3d5cbb92"></a><a class="header" href="#_132175f7-ffaf-c2c9-c251-1bcc3d5cbb92">7.6.8　Verification of the validity of the electronic stamp in the seal</a></h3>
+
+<p id="_ba4f81bb-fc08-0550-1b8e-cf1d0edf2ba2">When verifying an electronic seal, the electronic seal system shall provide a function to verify the validity of the electronic stamp and a function to verify whether the seal time is within the stamp validity period.</p>
+</div>
+</div></div><div id="_237a3c8a-252e-8ba3-6099-3e9f14767e2c"><h1 id="_fae1826e-2e2d-4d7c-fcb5-88ef9c43e1b9"><a class="anchor" href="#_237a3c8a-252e-8ba3-6099-3e9f14767e2c"></a><a class="header" href="#_237a3c8a-252e-8ba3-6099-3e9f14767e2c">8　Test methods</a></h1><div id="_3889716a-5db3-1fd0-77b5-401469ebb491"><h2 id="_861566ca-d132-c1e4-c3e2-61bcbb6177b0"><a class="anchor" href="#_3889716a-5db3-1fd0-77b5-401469ebb491"></a><a class="header" href="#_3889716a-5db3-1fd0-77b5-401469ebb491">8.1　Digital signature algorithm test</a></h2>
+
+<p id="_0495b6b7-c0f3-7178-ed49-7558af722f4b">Verify the signature result against the original text to be signed, and check the signature result data format. If it complies with the test content of 5.2, the test passes; otherwise, the test fails.</p>
+</div><div id="_08ffa3c6-f18d-0e9a-9b07-1bd168e4da19"><h2 id="_d9736f30-57e8-3262-0e70-734cf09dfa94"><a class="anchor" href="#_08ffa3c6-f18d-0e9a-9b07-1bd168e4da19"></a><a class="header" href="#_08ffa3c6-f18d-0e9a-9b07-1bd168e4da19">8.2　Electronic stamp data test</a></h2>
+
+<p id="_cc4e12cd-b072-8088-58b6-5a5b0a6df893">Convert the electronic stamp data generated by the electronic stamp management system under test into a visual format, and check the correctness of the data content and encoding format. If the data content and encoding format comply with the test content requirements of 5.3, the test passes; otherwise, the test fails.</p>
+</div><div id="_d682df30-924f-671b-bf99-9964e4160e32"><h2 id="_b17fe75b-76a0-2dab-2e2a-7707936613f5"><a class="anchor" href="#_d682df30-924f-671b-bf99-9964e4160e32"></a><a class="header" href="#_d682df30-924f-671b-bf99-9964e4160e32">8.3　Electronic stamp verification test</a></h2>
+
+<div id="_24afd542-61b2-61dc-3cc6-958f8764917c"><h3><a class="anchor" href="#_24afd542-61b2-61dc-3cc6-958f8764917c"></a><a class="header" href="#_24afd542-61b2-61dc-3cc6-958f8764917c">8.3.1　Overview</a></h3>
+
+<p id="_75f74f20-30e9-583a-4cf1-27686797e934">Electronic stamp verification shall include four verifications: stamp data format verification, stamp signature value verification, stamp maker certificate validity verification, and stamp validity period verification. This test verifies these four aspects respectively; if the tests of all four verifications pass, the test of the electronic stamp verification function passes.</p>
+</div>
+
+<div id="_2bf099fc-4933-3178-5b0b-a6bab66ff1b0"><h3><a class="anchor" href="#_2bf099fc-4933-3178-5b0b-a6bab66ff1b0"></a><a class="header" href="#_2bf099fc-4933-3178-5b0b-a6bab66ff1b0">8.3.2　Stamp data format verification test</a></h3>
+
+<p id="_425110f1-e2df-627d-7a57-a399716d3dc3">Test steps:</p>
+
+<p id="_e82c3b51-a2e0-4e56-4437-ff9e3021c66b">a) Input electronic stamp data meeting the data format requirements of 6.1.1 in GM/T 0031—2014, then verify using the electronic seal system. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_46bf28c8-8a39-7a93-9002-bfd91bcd844f">b) Input electronic stamp data not meeting the data format requirements of 6.1.1 in GM/T 0031—2014, then verify using the electronic seal system. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_9340379e-d70e-d890-9b8e-67270960a1b0">If both steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_96c12e09-e54a-0f6c-70f8-3cecd426da1c"><h3><a class="anchor" href="#_96c12e09-e54a-0f6c-70f8-3cecd426da1c"></a><a class="header" href="#_96c12e09-e54a-0f6c-70f8-3cecd426da1c">8.3.3　Stamp signature value verification test</a></h3>
+
+<p id="_3b0cc628-c070-2643-6b36-85085acbc609">Test steps:</p>
+
+<p id="_a110d5bc-2f7c-c522-31a9-71d755aeec69">a) Input correct electronic stamp data, then verify using the electronic seal system. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_57b7240c-5346-6858-66b6-29bc603c1203">b) Input electronic stamp data with an incorrect signature value, then verify using the electronic seal system. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_ce0c0b69-c1d7-f394-f325-5e1b8c67709d">c) Alter the original text to be signed of the correct electronic stamp data, then verify using the electronic seal system. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_def28700-3276-d457-8403-6a8ad91df3fa">If all three steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_556aff59-e0b7-c23c-09e3-746a15454cf2"><h3><a class="anchor" href="#_556aff59-e0b7-c23c-09e3-746a15454cf2"></a><a class="header" href="#_556aff59-e0b7-c23c-09e3-746a15454cf2">8.3.4　Stamp maker certificate validity verification test</a></h3>
+
+<p id="_40d57905-088f-3d8e-63e2-0df852ad0abd">Test steps:</p>
+
+<p id="_d4e98142-3682-d025-def5-1fda5b761361">a) The electronic seal system uses the correct certificate trust chain to verify whether the stamp maker certificate that is within its validity period, not revoked, and has correct key usage is valid. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_47c7d0a1-3cdb-85ce-e9ba-6afdd534c8f2">b) The electronic seal system uses an incorrect certificate trust chain to verify whether the stamp maker certificate is valid. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_a1f2f2db-2ed2-c18b-c2ff-05e392aa0337">c) The electronic seal system uses an electronic stamp whose stamp-making time is outside the validity period of the stamp maker certificate to verify whether the stamp maker certificate is valid. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_31167b9e-3de2-665d-91fa-974cc53007cf">d) The electronic seal system verifies whether a revoked stamp maker certificate is valid. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_59d69f68-d219-30c5-7022-de9846a7f10a">e) The electronic seal system verifies whether a stamp maker certificate with a non-signature key usage is valid. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_ca0d923c-6af6-f006-1864-fb0c1bda6374">If all five steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_16c53ae2-2d00-91fe-ec17-137edff1bdb0"><h3><a class="anchor" href="#_16c53ae2-2d00-91fe-ec17-137edff1bdb0"></a><a class="header" href="#_16c53ae2-2d00-91fe-ec17-137edff1bdb0">8.3.5　Stamp validity period verification test</a></h3>
+
+<p id="_e2eb35ab-70f1-bd51-3001-c1a45ce1c357">Test steps:</p>
+
+<p id="_ce5d8b8b-08f5-0daf-e343-401313b66ee7">a) The current system time is within the stamp validity period; verify the stamp validity period. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_f2f7a161-bdeb-b2ea-ad59-fece1e606d3b">b) The current system time is outside the stamp validity period; verify the stamp validity period. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_b92c8df3-ff92-24b2-8633-9af80400d315">If both steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+</div><div id="_ba214639-8744-edea-8dff-0f887196dd2f"><h2 id="_a00ed20f-1507-f256-fab1-8c9adc6d28c6"><a class="anchor" href="#_ba214639-8744-edea-8dff-0f887196dd2f"></a><a class="header" href="#_ba214639-8744-edea-8dff-0f887196dd2f">8.4　Electronic seal data test</a></h2>
+
+<p id="_92419e6d-7290-9f32-e36f-75c8f6df9ec2">Use an electronic seal data visualization tool to convert the electronic seal data generated by the electronic seal system under test into a visual format, and check the correctness of the data content and encoding format. If the data content and encoding format comply with the test content requirements of 5.5, the test passes; otherwise, the test fails.</p>
+</div><div id="_8b709db3-a44c-4003-399d-390f6136831f"><h2 id="_adbcc50d-4bbd-b50f-0d0b-bd6b2139a1af"><a class="anchor" href="#_8b709db3-a44c-4003-399d-390f6136831f"></a><a class="header" href="#_8b709db3-a44c-4003-399d-390f6136831f">8.5　Electronic seal verification test</a></h2>
+
+<div id="_d4ac28df-ce5b-b411-946d-9797bbe3f594"><h3><a class="anchor" href="#_d4ac28df-ce5b-b411-946d-9797bbe3f594"></a><a class="header" href="#_d4ac28df-ce5b-b411-946d-9797bbe3f594">8.5.1　Overview</a></h3>
+
+<p id="_cf697505-d333-8137-3551-a02f01deaf9a">Electronic seal verification shall include seven verifications: electronic seal data format verification, electronic seal signature value verification, seal signer certificate validity verification, seal signer certificate list verification, seal time validity verification, original text hash verification, and verification of the validity of the electronic stamp in the seal. This test verifies these seven aspects respectively; if the tests of all seven verifications pass, the test of the electronic seal verification function passes.</p>
+</div>
+
+<div id="_6ec54e5a-1366-9919-65df-85d639a31d6b"><h3><a class="anchor" href="#_6ec54e5a-1366-9919-65df-85d639a31d6b"></a><a class="header" href="#_6ec54e5a-1366-9919-65df-85d639a31d6b">8.5.2　Electronic seal data format verification test</a></h3>
+
+<p id="_738ed6d7-6dad-b216-9918-3cddb26bde1f">Test steps:</p>
+
+<p id="_2cfc8567-2dc3-1b5c-d30b-10c27ac62e37">a) Input electronic seal data with the correct data format, then verify using the electronic seal system. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_db98e67d-acea-d325-8d98-77cd69408cdb">b) Input electronic seal data with an incorrect data format, then verify using the electronic seal system. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_f612c1a9-f629-ecd5-9544-2f66619d0d6d">If both steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_a19c6094-cfe1-0846-c0f8-e8e274b646d0"><h3><a class="anchor" href="#_a19c6094-cfe1-0846-c0f8-e8e274b646d0"></a><a class="header" href="#_a19c6094-cfe1-0846-c0f8-e8e274b646d0">8.5.3　Electronic seal signature value verification test</a></h3>
+
+<p id="_00bd643a-e1c6-e147-6f2a-c181e41caefd">Test steps:</p>
+
+<p id="_c42fc28f-845a-ce3c-9fdd-9e08bdecdc40">a) Input electronic seal data with a correct signature value, then verify using the electronic seal system. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_0b7f8bbb-059a-750d-681a-04ca329a9cda">b) Input electronic seal data with an incorrect signature value, then verify using the electronic seal system. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_fc167b66-3d10-06bb-ba44-e3b8caa30cfa">If both steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_adf15614-ab04-ee3d-d0c0-97bcacc0a873"><h3><a class="anchor" href="#_adf15614-ab04-ee3d-d0c0-97bcacc0a873"></a><a class="header" href="#_adf15614-ab04-ee3d-d0c0-97bcacc0a873">8.5.4　Seal signer certificate validity verification test</a></h3>
+
+<p id="_edc49327-be0f-5b66-27a0-bbf12ebb9cae">Test steps:</p>
+
+<p id="_a4e3e852-30d8-9d71-6b21-bb218c2de6ab">a) The electronic seal system uses the correct certificate trust chain to verify a seal signer certificate that is within its validity period, not revoked, and has correct key usage. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_0c488445-5546-e760-01a5-3056e4dbe0f0">b) The electronic seal system uses an incorrect certificate trust chain to verify the seal signer certificate. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_8ee9192b-9b9d-28f4-e597-328a17ff2cfe">c) The electronic seal system verifies a seal signer certificate that is outside the validity period of the electronic seal. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_581d7416-a093-9e9f-2638-ef94a6233745">d) The electronic seal system verifies a seal signer certificate with a non-signature key usage. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_3c08200b-f208-5fa9-4fcc-4a85678f525b">e) The electronic seal system verifies a seal signer certificate whose revocation time is before the seal time. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_0953fe4f-d5e9-4e55-2a4d-44168f82c59d">f) The electronic seal system verifies a seal signer certificate whose revocation time is after the seal time. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_a2ac2e84-e6f1-d47e-0ae7-2a7dd4729e99">If all six steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_4f1fb22a-00de-97e6-90df-1572ca7f20b9"><h3><a class="anchor" href="#_4f1fb22a-00de-97e6-90df-1572ca7f20b9"></a><a class="header" href="#_4f1fb22a-00de-97e6-90df-1572ca7f20b9">8.5.5　Seal signer certificate list verification test</a></h3>
+
+<p id="_8ec7a1fb-fe16-b1e3-319c-a509884c265a">Test steps:</p>
+
+<p id="_afe98885-0992-51e9-a29d-545c02a3f380">a) Input an electronic seal whose seal signer certificate is in the seal signer certificate list of the electronic stamp, and verify using the electronic seal system. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_fec86f78-54ed-c5c0-8abc-f2d4e4184b56">b) Input an electronic seal whose seal signer certificate is not in the seal signer certificate list of the electronic stamp, and verify using the electronic seal system. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_2fbe40f7-8430-c7c5-9bc0-ad56b1b6e10f">If both steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_b3825bcb-484a-1bd4-f9ee-3f795518dfdd"><h3><a class="anchor" href="#_b3825bcb-484a-1bd4-f9ee-3f795518dfdd"></a><a class="header" href="#_b3825bcb-484a-1bd4-f9ee-3f795518dfdd">8.5.6　Seal time validity verification test</a></h3>
+
+<p id="_769ce520-843e-f39a-836f-59f241643d51">Construct an electronic seal and a seal signer certificate that comply with the test content of 5.6.6 of this standard, and verify them in sequence;</p>
+
+<p id="_6a4bd315-6958-1691-a2db-b0ff5dbe171f">If the 4-step test described in 5.6.6 is fully passed, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_a11ef991-b5c5-106c-ee1b-8c7f5b4332a2"><h3><a class="anchor" href="#_a11ef991-b5c5-106c-ee1b-8c7f5b4332a2"></a><a class="header" href="#_a11ef991-b5c5-106c-ee1b-8c7f5b4332a2">8.5.7　Original text hash verification test</a></h3>
+
+<p id="_29786b52-35a3-151c-b008-7af632aa80c1">Test steps:</p>
+
+<p id="_77830424-052c-747c-5d91-37b9ab4a71e1">a) Input a correct electronic seal and the corresponding original text to be sealed, and use the electronic seal system to verify the original text hash value. If verification passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_bf58b95e-d6af-3f32-dc85-5c9aa0b8955e">b) Input a correct electronic seal and a modified original text to be sealed, and use the electronic seal system to verify the original text hash value. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_669ca15e-87a8-cfad-9ccb-3f3616439387">c) Input an electronic seal with a modified hash value and the corresponding original text to be sealed, and use the electronic seal system to verify the original text hash value. If verification fails, this step passes; otherwise, the test fails.</p>
+
+<p id="_9a430f28-2595-6397-a12a-8cd1d5f9d1a0">If all three steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+
+<div id="_52df8a3d-c9fa-a9c3-be51-309716a6a7d2"><h3><a class="anchor" href="#_52df8a3d-c9fa-a9c3-be51-309716a6a7d2"></a><a class="header" href="#_52df8a3d-c9fa-a9c3-be51-309716a6a7d2">8.5.8　Verification of the validity of the electronic stamp in the seal</a></h3>
+
+<p id="_5f4e315e-0edb-9f47-e033-7f74be299039">Test steps:</p>
+
+<p id="_43d6967e-7b97-46a3-2c26-4249236695a1">a) The electronic stamp validity test method is in accordance with 6.3.</p>
+
+<p id="_edb5c0be-c865-84a6-7a63-f1a012a976b1">b) Input an electronic seal whose seal time is within the electronic stamp validity period, and use the electronic seal system to perform validity verification. If the test passes, this step passes; otherwise, the test fails.</p>
+
+<p id="_32ed2d52-bc36-cd51-5eca-13a2458a807e">c) Input an electronic seal whose seal time is not within the electronic stamp validity period, and use the electronic seal system to perform validity verification. If the test does not pass, this step passes; otherwise, the test fails.</p>
+
+<p id="_ed66b7ab-c5b3-5413-37d1-650d43d3043b">If all three steps above pass, this item passes; otherwise, the test fails.</p>
+</div>
+</div></div><div id="_642caa29-69f4-0ce2-9dff-fa7e44c80511"><h1 id="_f155bc82-e647-1e73-c7ce-d03624f7561c"><a class="anchor" href="#_642caa29-69f4-0ce2-9dff-fa7e44c80511"></a><a class="header" href="#_642caa29-69f4-0ce2-9dff-fa7e44c80511">9　Technical documentation requirements for submission</a></h1><p id="_35e17065-ef83-0781-3eaf-40a2ba816ba9">Submit the relevant documents and materials in accordance with the testing requirements of the competent department for national cryptography administration, as the basis for testing. The documents and materials shall include, but not be limited to, the following:</p><p id="_caf0da1b-f3f7-0a22-80fd-c5126825d2f7">a) software structure block diagrams, flowcharts, and source code of basic functions;</p><p id="_ed4a6725-9bf2-50ef-1a1d-4d6b2973392a">b) technical work summary report;</p><p id="_9446cfc2-e773-233b-429c-3d4824345891">c) security design report;</p><p id="_1c5d7446-7364-098c-5da0-3cf677d19015">d) user manual.</p></div><div id="_aa9f65ef-6195-02ff-8336-504efdf7d665"><h1 id="_785cf77b-f2c4-799d-a69f-c2004149ce1f"><a class="anchor" href="#_aa9f65ef-6195-02ff-8336-504efdf7d665"></a><a class="header" href="#_aa9f65ef-6195-02ff-8336-504efdf7d665">10　Conformity criteria</a></h1><p id="_61758c99-a835-815e-dc02-7f7191c65065">If the result of any test item in this standard is unqualified, the product is judged to be unqualified.</p></div></main><script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": {
+      preferredFont: "STIX",
+      linebreaks: {
+        automatic: true,
+        width: "container"  // or specify something like "90%"/"30em"
+      }
+    },
+    MathML: {
+      linebreaks: {
+        automatic: true
+      }
+    },
+    asciimath2jax: { delimiters: [['(#(', ')#)']] }
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=MML_HTMLorMML-full" async="async"></script>
+  <script>
+    $("#toc").on('click', 'li', function(e) {
+    $(this).parent().find('li.toc-active').removeClass('toc-active');
+    $(this).addClass('toc-active');
+});
+  </script>
+
+  <script>
+  //TOC toggle animation
+$('#toggle').on('click', function(){
+    if( $('nav').is(':visible') ) {
+        $('nav').animate({ 'left': '-316px' }, 'slow', function(){
+            $('nav').hide();
+        });
+        $('body').animate({ 'padding-left': '31px' }, 'slow');
+    }
+    else {
+        $('nav').show();
+        $('nav').animate({ 'left': '0px' }, 'slow');
+        $('body').animate({ 'padding-left': '323px' }, 'slow');
+    }
+});
+</script>
+
+<script>
+    // Scroll to top button
+    window.onscroll = function() {scrollFunction()};
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+            document.getElementById("myBtn").style.display = "block";
+        } else {
+            document.getElementById("myBtn").style.display = "none";
+        }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+        document.body.scrollTop = 0;
+        document.documentElement.scrollTop = 0;
+    }
+    </script>
+
+<script>
+/*
+  $(document).ready(function() {
+          $('[id^=toc]').each(function ()
+          {
+             var currentToc = $(this);
+       var url = window.location.href;
+             currentToc.wrap("<a href='" + url + "#" + currentToc.attr("id") + "' </a>");
+          });
+});
+*/
+</script>
+  <script>
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+//
+// AnchorJS - v4.2.2 - 2020-04-20
+// https://www.bryanbraun.com/anchorjs/
+// Copyright (c) 2020 Bryan Braun; Licensed MIT
+//
+// @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
+!function(A,e){"use strict";"function"==typeof define&&define.amd?define([],e):"object"==typeof module&&module.exports?module.exports=e():(A.AnchorJS=e(),A.anchors=new A.AnchorJS)}(this,function(){"use strict";return function(A){function f(A){A.icon=A.hasOwnProperty("icon")?A.icon:"",A.visible=A.hasOwnProperty("visible")?A.visible:"hover",A.placement=A.hasOwnProperty("placement")?A.placement:"right",A.ariaLabel=A.hasOwnProperty("ariaLabel")?A.ariaLabel:"Anchor",A.class=A.hasOwnProperty("class")?A.class:"",A.base=A.hasOwnProperty("base")?A.base:"",A.truncate=A.hasOwnProperty("truncate")?Math.floor(A.truncate):64,A.titleText=A.hasOwnProperty("titleText")?A.titleText:""}function p(A){var e;if("string"==typeof A||A instanceof String)e=[].slice.call(document.querySelectorAll(A));else{if(!(Array.isArray(A)||A instanceof NodeList))throw new Error("The selector provided to AnchorJS was invalid.");e=[].slice.call(A)}return e}this.options=A||{},this.elements=[],f(this.options),this.isTouchDevice=function(){return!!("ontouchstart"in window||window.DocumentTouch&&document instanceof DocumentTouch)},this.add=function(A){var e,t,i,n,o,s,a,r,c,h,l,u,d=[];if(f(this.options),"touch"===(l=this.options.visible)&&(l=this.isTouchDevice()?"always":"hover"),0===(e=p(A=A||"h2, h3, h4, h5, h6")).length)return this;for(!function(){if(null!==document.head.querySelector("style.anchorjs"))return;var A,e=document.createElement("style");e.className="anchorjs",e.appendChild(document.createTextNode("")),void 0===(A=document.head.querySelector('[rel="stylesheet"],style'))?document.head.appendChild(e):document.head.insertBefore(e,A);e.sheet.insertRule(".anchorjs-link{opacity:0;text-decoration:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}",e.sheet.cssRules.length),e.sheet.insertRule(":hover>.anchorjs-link,.anchorjs-link:focus{opacity:1}",e.sheet.cssRules.length),e.sheet.insertRule("[data-anchorjs-icon]::after{content:attr(data-anchorjs-icon)}",e.sheet.cssRules.length),e.sheet.insertRule('@font-face{font-family:anchorjs-icons;src:url(data:n/a;base64,AAEAAAALAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAAAGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBvc3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoACwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAwBVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAAAAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAAIAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAAAAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjIgYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQGDAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiANehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAAAIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMAAQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgAiAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP) format("truetype")}',e.sheet.cssRules.length)}(),t=document.querySelectorAll("[id]"),i=[].map.call(t,function(A){return A.id}),o=0;o<e.length;o++)if(this.hasAnchorJSLink(e[o]))d.push(o);else{if(e[o].hasAttribute("id"))n=e[o].getAttribute("id");else if(e[o].hasAttribute("data-anchor-id"))n=e[o].getAttribute("data-anchor-id");else{for(c=r=this.urlify(e[o].textContent),a=0;void 0!==s&&(c=r+"-"+a),a+=1,-1!==(s=i.indexOf(c)););s=void 0,i.push(c),e[o].setAttribute("id",c),n=c}(h=document.createElement("a")).className="anchorjs-link "+this.options.class,h.setAttribute("aria-label",this.options.ariaLabel),h.setAttribute("data-anchorjs-icon",this.options.icon),this.options.titleText&&(h.title=this.options.titleText),u=document.querySelector("base")?window.location.pathname+window.location.search:"",u=this.options.base||u,h.href=u+"#"+n,"always"===l&&(h.style.opacity="1"),""===this.options.icon&&(h.style.font="1em/1 anchorjs-icons","left"===this.options.placement&&(h.style.lineHeight="inherit")),"left"===this.options.placement?(h.style.position="absolute",h.style.marginLeft="-1em",h.style.paddingRight="0.5em",e[o].insertBefore(h,e[o].firstChild)):(h.style.paddingLeft="0.375em",e[o].appendChild(h))}for(o=0;o<d.length;o++)e.splice(d[o]-o,1);return this.elements=this.elements.concat(e),this},this.remove=function(A){for(var e,t,i=p(A),n=0;n<i.length;n++)(t=i[n].querySelector(".anchorjs-link"))&&(-1!==(e=this.elements.indexOf(i[n]))&&this.elements.splice(e,1),i[n].removeChild(t));return this},this.removeAll=function(){this.remove(this.elements)},this.urlify=function(A){return this.options.truncate||f(this.options),A.trim().replace(/\'/gi,"").replace(/[& +$,:;=?@"#{}|^~[`%!'<>\]\.\/\(\)\*\\\n\t\b\v]/g,"-").replace(/-{2,}/g,"-").substring(0,this.options.truncate).replace(/^-+|-+$/gm,"").toLowerCase()},this.hasAnchorJSLink=function(A){var e=A.firstChild&&-1<(" "+A.firstChild.className+" ").indexOf(" anchorjs-link "),t=A.lastChild&&-1<(" "+A.lastChild.className+" ").indexOf(" anchorjs-link ");return e||t||!1}}});
+// @license-end
+  </script>
+  <script>
+  anchors.options = {
+  placement: 'left'
+};
+anchors.add('h1, h2, h3, h4');
+</script>
+</body></html>
