@@ -16,9 +16,38 @@ const official = officialEn(s);
 const isPlaceholder = s.placeholder && files.length === 0;
 const hasOfficialEn = Boolean(official && (en || bi));
 const hasUnofficial = Boolean(zh) || (Boolean(en) && !official) || (Boolean(bi) && !official);
+
+// schema.org TechArticle structured data for this standard. The name uses the
+// English title (matching <title>) and alternateName the other language title.
+const siteOrigin = (Astro.site ?? new URL("https://www.sinocrypt.org")).toString().replace(/\/+$/, "");
+const pageUrl = `${siteOrigin}/standards/${s.id}/`;
+const primaryTitle = s["title-en"] ?? s["title-zh"] ?? s.id;
+const alternateTitle = s["title-en"] ? s["title-zh"] : undefined;
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  name: `${code(s)} — ${primaryTitle}`,
+  ...(alternateTitle ? { alternateName: alternateTitle } : {}),
+  inLanguage: ["zh-Hans", "en"],
+  url: pageUrl,
+  mainEntityOfPage: pageUrl,
+  identifier: code(s),
+  isAccessibleForFree: true,
+  isPartOf: {
+    "@type": "CollectionPage",
+    name: "SinoCrypt — Chinese cryptography standards",
+    url: `${siteOrigin}/standards/`,
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "SinoCrypt",
+    url: `${siteOrigin}/`,
+  },
+  ...(s["published-date"] ? { datePublished: s["published-date"] } : {}),
+}).replace(/</g, "\\u003c");
 ---
 
-<Base title={`${code(s)} — ${s["title-en"] ?? s["title-zh"] ?? s.id}`} active="standards" page="standards" staticTitle>
+<Base title={`${code(s)} — ${s["title-en"] ?? s["title-zh"] ?? s.id}`} active="standards" page="standards" staticTitle jsonLd={jsonLd}>
   <section class="max-w-4xl mx-auto px-6 pt-12">
     <a href="/standards/" class="t-caption hover:text-[var(--accent)]">← <span data-l10n-id="doc-all">All standards</span></a>
 
