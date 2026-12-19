@@ -2452,51 +2452,238 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read" class="sc-view-zh">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2516,10 +2703,10 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="note" style="background:#e7f5e9;border-bottom:3px solid #2e7d32;color:#1b3a1e;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">✓ This is the OFFICIAL English translation published by the Cryptography Standardization Technical Committee (密码行业标准化技术委员会). SinoCrypt is not the authoritative site; the official Chinese text prevails in case of doubt. <a href="http://www.gmbz.org.cn/main/postDetail.html?id=20241118111410">Published announcement (发布通知)</a></p>
-<p style="margin:.3em 0 0;font-weight:700;">✓ 本页为密码行业标准化技术委员会官方英文文本。本站非权威来源；如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">The Chinese column is an unofficial machine transcription for reference; the English column is the official text. 中文列为非官方机器转录，仅供参考；英文列为官方英文文本。</p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-official" role="note">
+<p class="sc-d-strong">✓ This is the OFFICIAL English translation published by the Cryptography Standardization Technical Committee (密码行业标准化技术委员会). SinoCrypt is not the authoritative site; the official Chinese text prevails in case of doubt. <a href="http://www.gmbz.org.cn/main/postDetail.html?id=20241118111410">Published announcement (发布通知)</a></p>
+<p class="sc-d-strong">✓ 本页为密码行业标准化技术委员会官方英文文本。本站非权威来源；如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">The Chinese column is an unofficial machine transcription for reference; the English column is the official text. 中文列为非官方机器转录，仅供参考；英文列为官方英文文本。</p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2608,25 +2795,25 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="#_e18956c4-5c0c-ab01-4687-d31e9d794e58" class="toc-link" data-target="_e18956c4-5c0c-ab01-4687-d31e9d794e58">前　言</a></li>
+<li class="toc-level-1"><a href="#_2438fb8f-eac1-2688-f8fc-9199e35d8339" class="toc-link" data-target="_2438fb8f-eac1-2688-f8fc-9199e35d8339">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
-<li class="toc-level-1"><a href="#_db4b2318-1790-990d-4500-660f2b62ce72" class="toc-link" data-target="_db4b2318-1790-990d-4500-660f2b62ce72">1 范　围</a></li>
+<li class="toc-level-1"><a href="#_1e44cef5-d55d-d834-5dde-d5625ff01ceb" class="toc-link" data-target="_1e44cef5-d55d-d834-5dde-d5625ff01ceb">1 范　围</a></li>
 
 <li class="toc-level-1"><a href="#_0d2f0654-000a-1a63-6894-ea59e54197b8" class="toc-link" data-target="_0d2f0654-000a-1a63-6894-ea59e54197b8">2 规范性引用文件</a></li>
 
 <li class="toc-level-1"><a href="#_28291c2a-460c-e5b4-5ad0-43613e2ba05f" class="toc-link" data-target="_28291c2a-460c-e5b4-5ad0-43613e2ba05f">3 目　次</a></li>
 
-<li class="toc-level-1"><a href="#_aede1b5c-551c-c409-5947-021d576813bb" class="toc-link" data-target="_aede1b5c-551c-c409-5947-021d576813bb">4 前　言</a></li>
+<li class="toc-level-1"><a href="#_d9b0d4c1-4307-a3f8-1e7f-661744a1ccc4" class="toc-link" data-target="_d9b0d4c1-4307-a3f8-1e7f-661744a1ccc4">4 前　言</a></li>
 
-<li class="toc-level-1"><a href="#_869e8679-d36e-7fba-6a67-f3710756b0e9" class="toc-link" data-target="_869e8679-d36e-7fba-6a67-f3710756b0e9">5 引　言</a></li>
+<li class="toc-level-1"><a href="#_af44aaf9-238b-46ad-168d-9ba170fde3db" class="toc-link" data-target="_af44aaf9-238b-46ad-168d-9ba170fde3db">5 引　言</a></li>
 
-<li class="toc-level-1"><a href="#_bd01e43a-a988-511e-ca98-6312c4b8ef3b" class="toc-link" data-target="_bd01e43a-a988-511e-ca98-6312c4b8ef3b">6 术语和定义</a></li>
+<li class="toc-level-1"><a href="#_edaa62f0-78b6-dc85-8e77-6d845a3b83ae" class="toc-link" data-target="_edaa62f0-78b6-dc85-8e77-6d845a3b83ae">6 术语和定义</a></li>
 
-<li class="toc-level-1"><a href="#_32f1a6e4-7ceb-a082-daac-80f43388bbdb" class="toc-link" data-target="_32f1a6e4-7ceb-a082-daac-80f43388bbdb">7 符　号</a></li>
+<li class="toc-level-1"><a href="#_7a54ee6f-cd49-eec9-3d0b-dde7b0323df0" class="toc-link" data-target="_7a54ee6f-cd49-eec9-3d0b-dde7b0323df0">7 符　号</a></li>
 
-<li class="toc-level-1"><a href="#_5dfee0ec-5f03-4b27-7ab0-4f8d116f5f71" class="toc-link" data-target="_5dfee0ec-5f03-4b27-7ab0-4f8d116f5f71">8 算法参数与辅助函数</a></li>
+<li class="toc-level-1"><a href="#_0fe2a930-8152-3c3d-9a05-2351de15d27c" class="toc-link" data-target="_0fe2a930-8152-3c3d-9a05-2351de15d27c">8 算法参数与辅助函数</a></li>
 
 <li class="toc-level-2"><a href="#_d2fbd0d4-aa91-7c09-5ddb-a7dfac77d5f9" class="toc-link" data-target="_d2fbd0d4-aa91-7c09-5ddb-a7dfac77d5f9">8.1 总则</a></li>
 
@@ -2634,13 +2821,13 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <li class="toc-level-2"><a href="#_86f1b1a0-2c79-9d0d-4bf4-b3f2aecc84cd" class="toc-link" data-target="_86f1b1a0-2c79-9d0d-4bf4-b3f2aecc84cd">8.3 用户密钥对</a></li>
 
-<li class="toc-level-2"><a href="#_bd381ad3-58d2-5914-6f2f-c3a5a7ddd3a5" class="toc-link" data-target="_bd381ad3-58d2-5914-6f2f-c3a5a7ddd3a5">8.4 辅助函数</a></li>
+<li class="toc-level-2"><a href="#_bab921e9-8889-e8f6-26b3-8f37183762a5" class="toc-link" data-target="_bab921e9-8889-e8f6-26b3-8f37183762a5">8.4 辅助函数</a></li>
 
 <li class="toc-level-3"><a href="#_2a93082e-188e-22dd-f345-4e31608bbec3" class="toc-link" data-target="_2a93082e-188e-22dd-f345-4e31608bbec3">8.4.1 概述</a></li>
 
 <li class="toc-level-3"><a href="#_0e93ac32-b1f5-e3f3-312a-dc98beaef15d" class="toc-link" data-target="_0e93ac32-b1f5-e3f3-312a-dc98beaef15d">8.4.2 密码杂凑函数</a></li>
 
-<li class="toc-level-3"><a href="#_d7467d0b-e059-9934-e3b4-fc9fc9fcf4a0" class="toc-link" data-target="_d7467d0b-e059-9934-e3b4-fc9fc9fcf4a0">8.4.3 密钥派生函数</a></li>
+<li class="toc-level-3"><a href="#_d835bead-2d88-3c8f-8684-da1b8c5afb3d" class="toc-link" data-target="_d835bead-2d88-3c8f-8684-da1b8c5afb3d">8.4.3 密钥派生函数</a></li>
 
 <li class="toc-level-3"><a href="#_e2e939ca-5d7b-c8cd-9d38-c339b3a9ecb8" class="toc-link" data-target="_e2e939ca-5d7b-c8cd-9d38-c339b3a9ecb8">8.4.4 随机数发生器</a></li>
 
@@ -2656,13 +2843,13 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <li class="toc-level-2"><a href="#_9293d801-f120-5244-7533-feaa3b8cfbfa" class="toc-link" data-target="_9293d801-f120-5244-7533-feaa3b8cfbfa">10.2 解密算法流程</a></li>
 
-<li class="toc-level-1"><a href="#_56446be3-4529-c217-4b94-ee6d90be4fb6" class="toc-link" data-target="_56446be3-4529-c217-4b94-ee6d90be4fb6">附录A （资料性） 消息加解密示例</a></li>
+<li class="toc-level-1"><a href="#_394c8f39-997a-03ff-5e04-c3fcdb151b86" class="toc-link" data-target="_394c8f39-997a-03ff-5e04-c3fcdb151b86">附录A （资料性） 消息加解密示例</a></li>
 
 <li class="toc-level-2"><a href="#_94cfdf76-7420-f2be-e38b-fea5f8485f85" class="toc-link" data-target="_94cfdf76-7420-f2be-e38b-fea5f8485f85">A.1 一般要求</a></li>
 
-<li class="toc-level-2"><a href="#_c414266f-9114-c66a-a866-d70471749480" class="toc-link" data-target="_c414266f-9114-c66a-a866-d70471749480">A.2 F_p 上椭圆曲线消息加解密</a></li>
+<li class="toc-level-2"><a href="#_14ba1977-018c-6657-b41d-3d2399d5781c" class="toc-link" data-target="_14ba1977-018c-6657-b41d-3d2399d5781c">A.2 F_p 上椭圆曲线消息加解密</a></li>
 
-<li class="toc-level-2"><a href="#_2326a210-6a54-8a99-d84c-9bc8fd33bd5c" class="toc-link" data-target="_2326a210-6a54-8a99-d84c-9bc8fd33bd5c">A.3 F_(2^m) 上椭圆曲线消息加解密</a></li>
+<li class="toc-level-2"><a href="#_124c714b-e0c6-d8d8-12c6-fed9b99b2dca" class="toc-link" data-target="_124c714b-e0c6-d8d8-12c6-fed9b99b2dca">A.3 F_(2^m) 上椭圆曲线消息加解密</a></li>
 
 
 
@@ -2768,12 +2955,8 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div>
 <hr class="cover-separator">
 </section>
-<div id="_e18956c4-5c0c-ab01-4687-d31e9d794e58" data-sc-lang="zh">
+<div id="_2438fb8f-eac1-2688-f8fc-9199e35d8339" data-sc-lang="zh">
 <h1 class="foreword-title">前　言</h1>
-<div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span> 本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-
-</div>
 <p id="_8e354c36-1805-1c94-55d9-3e264ce3278a">本文件由国家密码管理局提出。</p>
 <p id="_cb4446d1-b245-5285-45b9-6ab5244cd4db">本文件由国家密码管理局归口。</p>
 </div>
@@ -2781,11 +2964,11 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p class="doc-title" data-sc-lang="zh">
 <span class="title-text">SM2椭圆曲线公钥密码算法 第4部分：公钥加密算法</span>
 </p>
-<div id="_db4b2318-1790-990d-4500-660f2b62ce72" data-sc-lang="zh">
+<div id="_1e44cef5-d55d-d834-5dde-d5625ff01ceb" data-sc-lang="zh">
 <h1>
 <span class="caption-label">1</span><span class="caption-delim">  </span>范　围</h1>
 <p id="_f7b4da73-6910-7209-8e5f-60d4a3a5f85e">GM/T 0003 的本部分规定了 SM2 椭圆曲线公钥密码算法的公钥加密算法，并给出了消息加解密示例和相应的流程。</p>
-<p id="_a3091ec8-af9a-fbd4-193a-d3c6a0371f9a">本部分适用于商用密码应用中的消息加解密。消息发送者可以利用接收者的公钥对消息进行加密，接收者用对应的私钥进行解密，获取消息。同时，本部分还可为安全产品生产者提供产品和技术的标准定位以及标准化的参考，提高安全产品的可信性与互操作性。</p>
+<p id="_c6128d28-2c5c-c994-a618-24f8d8f7d7a3">本部分适用于商用密码应用中的消息加解密。消息发送者可以利用接收者的公钥对消息进行加密，接收者用对应的私钥进行解密，获取消息。同时，本部分还可为安全产品生产商提供产品和技术的标准定位以及标准化的参考，提高安全产品的可信性与互操作性。</p>
 </div>
 <div id="_0d2f0654-000a-1a63-6894-ea59e54197b8" data-sc-lang="zh">
 <h1 class="section-sub">
@@ -2836,10 +3019,10 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
   </msub>
 </math></span> 上椭圆曲线消息加解密</p>
 </div>
-<div id="_aede1b5c-551c-c409-5947-021d576813bb" data-sc-lang="zh">
+<div id="_d9b0d4c1-4307-a3f8-1e7f-661744a1ccc4" data-sc-lang="zh">
 <h1>
 <span class="caption-label">4</span><span class="caption-delim">  </span>前　言</h1>
-<p id="_0e0d58f2-c381-163e-c0c6-25661d6276a6">GM/T 0003《SM2 椭圆曲线公钥密码算法》分为 5 个部分：</p>
+<p id="_4d92ea20-4b95-d2cb-9a26-55d06820580e">GM/T 0003　2012《SM2 椭圆曲线公钥密码算法》分为 5 个部分：</p>
 <p id="_ad228d67-4be0-2923-31c4-9762a79c9965">——第 1 部分：总则；</p>
 <p id="_c74cf6da-40ad-7712-69e6-96aadba6b2fb">——第 2 部分：数字签名算法；</p>
 <p id="_9ad0534b-9387-6c49-2f11-e7f2e69488ae">——第 3 部分：密钥交换协议；</p>
@@ -2851,9 +3034,9 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 <p id="_b58cf11b-62f4-aa3f-7700-f5c0c835c765">本部分的附录 A 为资料性附录。</p>
 <p id="_4e9d4451-be7d-b64c-bc78-0ed4a81b9e27">本部分由国家密码管理局提出并归口。</p>
 <p id="_8fc0d2f9-bb4f-3916-8977-f96dd0dc59a7">本部分起草单位：北京华大信安科技有限公司、中国人民解放军信息工程大学、中国科学院数据与通信保护研究教育中心。</p>
-<p id="_dcdd510a-6694-2614-f852-42b0a5302bde">本部分主要起草人：陈建华、祝跃飞、叶顶峰、胡磊、裴定一、彭国华、张玉倩、张振峰。</p>
+<p id="_6a86bf19-c117-5a8b-db41-997d95923a06">本部分主要起草人：陈建华、祝跃飞、叶顶峰、胡磊、裴定一、彭国华、张亚娟、张振峰。</p>
 </div>
-<div id="_869e8679-d36e-7fba-6a67-f3710756b0e9" data-sc-lang="zh">
+<div id="_af44aaf9-238b-46ad-168d-9ba170fde3db" data-sc-lang="zh">
 <h1>
 <span class="caption-label">5</span><span class="caption-delim">  </span>引　言</h1>
 <ol id="_30f473e6-4334-6134-fd12-77d2ad066c1b" class="mn-labeled-list">
@@ -2864,11 +3047,11 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 
 </ol>
 <p id="_0cc497b1-2368-fa9d-b2a4-82f4b587be8b">——有限域上椭圆曲线在点加运算下构成有限交换群，且其阶与基域规模相近；</p>
-<p id="_d97e471d-07b7-5985-4014-b538cd8da70d">——类似于有限域乘法群中的乘幂运算，椭圆曲线多点运算构成一个单向函数。</p>
-<p id="_0dbf9f8b-2b6d-5ad8-cceb-4c94a814f9c4">在多点运算中，已知倍点与基点，求解阶数的问题称为椭圆曲线离散对数问题。对于一般椭圆曲线的离散对数问题，目前只存在指数级计算复杂度的求解方法。与大数分解问题及有限域上离散对数问题和比，椭圆曲线离散对数问题的求解难度要大得多。因此，在相同安全程度要求下，椭圆曲线密码较其他公钥密码所需的密钥规模要小得多。</p>
+<p id="_0f07ca7f-0dfe-8917-fecc-76ac5cc92a4d">——类似于有限域乘法群中的乘幂运算，椭圆曲线多倍点运算构成一个单向函数。</p>
+<p id="_e27968b6-02dc-6c6c-7a14-cd551f079fc8">在多倍点运算中，已知多倍点与基点，求解倍数的问题称为椭圆曲线离散对数问题。对于一般椭圆曲线的离散对数问题，目前只存在指数级计算复杂度的求解方法。与大数分解问题及有限域上离散对数问题相比，椭圆曲线离散对数问题的求解难度要大得多。因此，在相同安全程度要求下，椭圆曲线密码较其他公钥密码所需的密钥规模要小得多。</p>
 <p id="_427aa5b0-1e3c-5966-13e0-21d4b7b6bcfd">本部分描述了基于椭圆曲线的公钥加密算法。</p>
 </div>
-<div id="_bd01e43a-a988-511e-ca98-6312c4b8ef3b" data-sc-lang="zh">
+<div id="_edaa62f0-78b6-dc85-8e77-6d845a3b83ae" data-sc-lang="zh">
 <h1>
 <span class="caption-label">6</span><span class="caption-delim">  </span>术语和定义</h1>
 <p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
@@ -2885,27 +3068,27 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 <p><strong>　message</strong></p>
 <p id="_2b0af4e3-37ef-a29e-579f-080101e9bf2c">任意有限长度的比特串。</p>
 </div>
-<div id="term-密钥派生函数-key-derivation-function" data-term-name="密钥派生函数　" data-term-definition="通过作用于共享秘密密钥和双方都知道的其他参数，产生一个或多个共享秘密密钥的函数。">
+<div id="term-密钥派生函数-key-derivation-function" data-term-name="密钥派生函数　" data-term-definition="通过作用于共享秘密和双方都知道的其他参数，产生一个或多个共享秘密密钥的函数。">
 <h2 class="TermNum"><span class="caption-label">6<span class="number-delim">.</span>3</span></h2>
 <p><strong>密钥派生函数　</strong></p>
 <p><strong>　key derivation function</strong></p>
-<p id="_56dbf2ae-5183-9ac1-b9b2-1efbcbfada9c">通过作用于共享秘密密钥和双方都知道的其他参数，产生一个或多个共享秘密密钥的函数。</p>
+<p id="_89ea0940-bc86-3027-b7c2-69b817fecf82">通过作用于共享秘密和双方都知道的其他参数，产生一个或多个共享秘密密钥的函数。</p>
 </div>
 </div>
-<div id="_32f1a6e4-7ceb-a082-daac-80f43388bbdb" data-sc-lang="zh">
+<div id="_7a54ee6f-cd49-eec9-3d0b-dde7b0323df0" data-sc-lang="zh">
 <h1>
 <span class="caption-label">7</span><span class="caption-delim">  </span>符　号</h1>
 <p id="_e309da81-cd68-8686-3282-8eb873c13016">下列符号适用于本部分。</p>
-<p id="_e1db2bc4-286e-3e1d-dd45-94773153545d"><span class="math-container" data-stem-formats='{"asciimath":"A"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_05023bc1-1081-07af-c20f-f0cf9891857d"><span class="math-container" data-stem-formats='{"asciimath":"A"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>A</mi>
 </math></span>, <span class="math-container" data-stem-formats='{"asciimath":"B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>B</mi>
-</math></span>: 使用公钥密码系统的两个用户。</p>
-<p id="_84f7933e-fc23-ccdf-f3ed-379c0b8e05de"><span class="math-container" data-stem-formats='{"asciimath":"a, b"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：使用公钥密码系统的两个用户。</p>
+<p id="_af0a7fea-7964-da16-0af4-5e6160886c98"><span class="math-container" data-stem-formats='{"asciimath":"a, b"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>a</mi>
   <mo>,</mo>
   <mi>b</mi>
-</math></span>: <span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：<span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>F</mi>
     <mi>q</mi>
@@ -2918,15 +3101,15 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 </math></span> 上的一条椭圆曲线 <span class="math-container" data-stem-formats='{"asciimath":"E"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>E</mi>
 </math></span>。</p>
-<p id="_10217076-f521-07e8-40d7-ec3e3e33593f"><span class="math-container" data-stem-formats='{"asciimath":"d_B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_a68efc0b-e74b-a5fb-82ba-457c66517a47"><span class="math-container" data-stem-formats='{"asciimath":"d_B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>d</mi>
     <mi>B</mi>
   </msub>
-</math></span>: 用户 <span class="math-container" data-stem-formats='{"asciimath":"B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：用户 <span class="math-container" data-stem-formats='{"asciimath":"B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>B</mi>
 </math></span> 的私钥。</p>
-<p id="_341b8e10-eae5-b0d0-d9f4-4c9927076323"><span class="math-container" data-stem-formats='{"asciimath":"E(F_q)"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_412a1fb0-c761-375a-b3da-1d83342120d4"><span class="math-container" data-stem-formats='{"asciimath":"E(F_q)"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>E</mi>
   <mrow>
     <mo>(</mo>
@@ -2936,7 +3119,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     </msub>
     <mo>)</mo>
   </mrow>
-</math></span>: <span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：<span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>F</mi>
     <mi>q</mi>
@@ -2946,25 +3129,25 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 </math></span> 的所有有理点（包括无穷远点 <span class="math-container" data-stem-formats='{"asciimath":"O"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>O</mi>
 </math></span>）组成的集合。</p>
-<p id="_943908ab-d0a2-7c59-ddd3-84157abafd39"><span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_cb5e8d76-e7d8-6c52-4eda-a3412f46423d"><span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>F</mi>
     <mi>q</mi>
   </msub>
-</math></span>: 包含 <span class="math-container" data-stem-formats='{"asciimath":"q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：包含 <span class="math-container" data-stem-formats='{"asciimath":"q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>q</mi>
 </math></span> 个元素的有限域。</p>
-<p id="_907cc1c1-d2fd-4512-e9ee-cecad55ba7b3"><span class="math-container" data-stem-formats='{"asciimath":"G"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_80839a3d-6aef-6b9b-9495-1c86ac5fe91c"><span class="math-container" data-stem-formats='{"asciimath":"G"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>G</mi>
-</math></span>: 椭圆曲线的一个基点，其阶为素数。</p>
-<p id="_ac244378-c6eb-2cce-a7dd-fab2aebba01b"><span class="math-container" data-stem-formats='{"asciimath":"\"Hash\"()"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：椭圆曲线的一个基点，其阶为素数。</p>
+<p id="_1bfe735c-e323-af5f-5505-7c77ed9d8dc2"><span class="math-container" data-stem-formats='{"asciimath":"\"Hash\"()"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>Hash</mtext>
   <mrow>
     <mo>(</mo>
     <mo>)</mo>
   </mrow>
-</math></span>: 密码杂凑函数。</p>
-<p id="_aee1ba04-9092-248b-5cae-71bad416939b"><span class="math-container" data-stem-formats='{"asciimath":"H_v()"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：密码杂凑函数。</p>
+<p id="_a2f81630-1c38-40f9-b2c3-98605ec16182"><span class="math-container" data-stem-formats='{"asciimath":"H_v()"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>H</mi>
     <mi>v</mi>
@@ -2973,26 +3156,26 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     <mo>(</mo>
     <mo>)</mo>
   </mrow>
-</math></span>: 消息摘要长度为 <span class="math-container" data-stem-formats='{"asciimath":"v"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：消息摘要长度为 <span class="math-container" data-stem-formats='{"asciimath":"v"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>v</mi>
 </math></span> 比特的密码杂凑函数。</p>
-<p id="_d2286b20-ca5d-01a1-fba9-0a08ab83add1"><span class="math-container" data-stem-formats='{"asciimath":"\"KDF\"()"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_3ac551f5-9a3f-4923-8b3a-6d58d02d9d2c"><span class="math-container" data-stem-formats='{"asciimath":"\"KDF\"()"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>KDF</mtext>
   <mrow>
     <mo>(</mo>
     <mo>)</mo>
   </mrow>
-</math></span>: 密钥派生函数。</p>
-<p id="_7058ea55-54cd-ec61-7938-4c23ce09071d"><span class="math-container" data-stem-formats='{"asciimath":"M"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：密钥派生函数。</p>
+<p id="_cea2ef34-22fc-029c-b48f-822671394fdd"><span class="math-container" data-stem-formats='{"asciimath":"M"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>M</mi>
-</math></span>: 待加密的消息。</p>
-<p id="_29a04028-7303-ad6c-61e9-d2de739e8aaf"><span class="math-container" data-stem-formats='{"asciimath":"M′"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：待加密的消息。</p>
+<p id="_1f923500-9d73-8926-eb27-f2fedff3fe63"><span class="math-container" data-stem-formats='{"asciimath":"M′"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>M</mi>
   <mi>′</mi>
-</math></span>: 解密得到的消息。</p>
-<p id="_7a377417-e9bd-18a0-e24d-c9d54f1c4b4c"><span class="math-container" data-stem-formats='{"asciimath":"n"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：解密得到的消息。</p>
+<p id="_448f11e9-c731-3ceb-d9b0-88bc26e35c71"><span class="math-container" data-stem-formats='{"asciimath":"n"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
-</math></span>: 基点 <span class="math-container" data-stem-formats='{"asciimath":"G"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：基点 <span class="math-container" data-stem-formats='{"asciimath":"G"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>G</mi>
 </math></span> 的阶（<span class="math-container" data-stem-formats='{"asciimath":"n"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
@@ -3008,30 +3191,30 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     <mo>)</mo>
   </mrow>
 </math></span> 的素因子）。</p>
-<p id="_59922ce1-f2da-e29e-a820-733cc92e99dd"><span class="math-container" data-stem-formats='{"asciimath":"O"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_e7bb1c0f-bc75-1958-86ba-507d80f92580"><span class="math-container" data-stem-formats='{"asciimath":"O"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>O</mi>
-</math></span>: 椭圆曲线上的一个特殊点，称为无穷远点或零点，是椭圆曲线加法群的单位元。</p>
-<p id="_75b0ea42-c914-2717-4b3e-4d565f4e6d96"><span class="math-container" data-stem-formats='{"asciimath":"P_B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：椭圆曲线上的一个特殊点，称为无穷远点或零点，是椭圆曲线加法群的单位元。</p>
+<p id="_b70debcd-54d5-e8b0-64c8-13bdc6623dd2"><span class="math-container" data-stem-formats='{"asciimath":"P_B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mi>B</mi>
   </msub>
-</math></span>: 用户 <span class="math-container" data-stem-formats='{"asciimath":"B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：用户 <span class="math-container" data-stem-formats='{"asciimath":"B"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>B</mi>
 </math></span> 的公钥。</p>
-<p id="_2edfd0ae-18ef-238c-f50a-148d58651649"><span class="math-container" data-stem-formats='{"asciimath":"q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_777a1ff0-52ad-0090-f492-596055b013b9"><span class="math-container" data-stem-formats='{"asciimath":"q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>q</mi>
-</math></span>: 有限域 <span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：有限域 <span class="math-container" data-stem-formats='{"asciimath":"F_q"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>F</mi>
     <mi>q</mi>
   </msub>
 </math></span> 中元素的数目。</p>
-<p id="_2f0b01ac-0423-ae2a-e2cd-fba3ccd8961c"><span class="math-container" data-stem-formats='{"asciimath":"x ∥ y"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_36efb10c-a6a5-513c-3cf6-1a38cd8716c5"><span class="math-container" data-stem-formats='{"asciimath":"x ∥ y"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>x</mi>
   <mi>∥</mi>
   <mi>y</mi>
-</math></span>: <span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：<span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>x</mi>
 </math></span> 与 <span class="math-container" data-stem-formats='{"asciimath":"y"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>y</mi>
@@ -3040,18 +3223,18 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 </math></span>、<span class="math-container" data-stem-formats='{"asciimath":"y"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>y</mi>
 </math></span> 是比特串或字节串。</p>
-<p id="_181ef23e-ce42-da5c-15a4-ce2ed9acd345"><span class="math-container" data-stem-formats='{"asciimath":"[k]P"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_4968eb56-3ff5-a225-eeb4-d331822bdf46"><span class="math-container" data-stem-formats='{"asciimath":"[k]P"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mrow>
     <mo>[</mo>
     <mi>k</mi>
     <mo>]</mo>
   </mrow>
   <mi>P</mi>
-</math></span>: 椭圆曲线上点 <span class="math-container" data-stem-formats='{"asciimath":"P"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：椭圆曲线上点 <span class="math-container" data-stem-formats='{"asciimath":"P"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>P</mi>
 </math></span> 的 <span class="math-container" data-stem-formats='{"asciimath":"k"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>k</mi>
-</math></span> 倍点，即 <span class="math-container" data-stem-formats='{"asciimath":"[k]P = P + P + ... + P"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 倍点，即，<span class="math-container" data-stem-formats='{"asciimath":"[k]P = P + P + ... + P"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mrow>
     <mo>[</mo>
     <mi>k</mi>
@@ -3073,7 +3256,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 </math></span> 相加），<span class="math-container" data-stem-formats='{"asciimath":"k"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>k</mi>
 </math></span> 是正整数。</p>
-<p id="_793f7c7f-bd79-dc3e-ff36-a9684a5065fe"><span class="math-container" data-stem-formats='{"asciimath":"[x, y]"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_af8dbd6f-1778-b332-9be6-3cb956813528"><span class="math-container" data-stem-formats='{"asciimath":"[x, y]"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mrow>
     <mo>[</mo>
     <mi>x</mi>
@@ -3081,16 +3264,16 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     <mi>y</mi>
     <mo>]</mo>
   </mrow>
-</math></span>: 大于或等于 <span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：大于或等于 <span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>x</mi>
 </math></span> 且小于或等于 <span class="math-container" data-stem-formats='{"asciimath":"y"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>y</mi>
 </math></span> 的整数的集合。</p>
-<p id="_6e3ac5cb-db30-9edc-44e5-182caaac6c36"><span class="math-container" data-stem-formats='{"asciimath":"⌈x⌉"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_1f191797-13d3-b322-79d1-4571736c7010"><span class="math-container" data-stem-formats='{"asciimath":"⌈x⌉"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>⌈</mi>
   <mi>x</mi>
   <mi>⌉</mi>
-</math></span>: 顶函数，大于或等于 <span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：顶函数，大于或等于 <span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>x</mi>
 </math></span> 的最小整数。例如，<span class="math-container" data-stem-formats='{"asciimath":"⌈7⌉ = 7"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>⌈</mi>
@@ -3105,11 +3288,11 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
   <mo>=</mo>
   <mn>9</mn>
 </math></span>。</p>
-<p id="_013ae8ae-4ae2-b667-8301-1ae80c56de5e"><span class="math-container" data-stem-formats='{"asciimath":"⌊x⌋"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_8ae1f952-5791-127f-4620-b8333aaa5501"><span class="math-container" data-stem-formats='{"asciimath":"⌊x⌋"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>⌊</mi>
   <mi>x</mi>
   <mi>⌋</mi>
-</math></span>: 底函数，小于或等于 <span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：底函数，小于或等于 <span class="math-container" data-stem-formats='{"asciimath":"x"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>x</mi>
 </math></span> 的最大整数。例如，<span class="math-container" data-stem-formats='{"asciimath":"⌊7⌋ = 7"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>⌊</mi>
@@ -3124,7 +3307,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
   <mo>=</mo>
   <mn>8</mn>
 </math></span>。</p>
-<p id="_e1519654-eef1-7086-2ef3-f0425830d2d3"><span class="math-container" data-stem-formats='{"asciimath":"#E(F_q)"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_c5d783e1-f5cc-4f0f-4363-ce43f51562ab"><span class="math-container" data-stem-formats='{"asciimath":"#E(F_q)"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>#</mi>
   <mi>E</mi>
   <mrow>
@@ -3135,7 +3318,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     </msub>
     <mo>)</mo>
   </mrow>
-</math></span>: <span class="math-container" data-stem-formats='{"asciimath":"E(F_q)"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：<span class="math-container" data-stem-formats='{"asciimath":"E(F_q)"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>E</mi>
   <mrow>
     <mo>(</mo>
@@ -3157,7 +3340,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
   </mrow>
 </math></span> 的阶。</p>
 </div>
-<div id="_5dfee0ec-5f03-4b27-7ab0-4f8d116f5f71" data-sc-lang="zh">
+<div id="_0fe2a930-8152-3c3d-9a05-2351de15d27c" data-sc-lang="zh">
 <h1>
 <span class="caption-label">8</span><span class="caption-delim">  </span>算法参数与辅助函数</h1>
 <div id="_d2fbd0d4-aa91-7c09-5ddb-a7dfac77d5f9">
@@ -3285,7 +3468,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 </math></span>。</p>
 <p id="_31621437-2e7f-edbc-dd70-83d7813bf255">用户密钥对的生成算法与公钥验证算法应符合 GM/T 0003.1　2012 第 6 章的规定。</p>
 </div>
-<div id="_bd381ad3-58d2-5914-6f2f-c3a5a7ddd3a5">
+<div id="_bab921e9-8889-e8f6-26b3-8f37183762a5">
 <h2>
 <span class="caption-label">8<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>辅助函数</h2>
 <div id="_2a93082e-188e-22dd-f345-4e31608bbec3">
@@ -3298,10 +3481,10 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 <span class="caption-label">8<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>密码杂凑函数</h3>
 <p id="_97630ad1-0cc9-5d22-0ea6-d56ab95a6507">本部分规定使用国家密码管理局批准的密码杂凑算法，如 SM3 密码杂凑算法。</p>
 </div>
-<div id="_d7467d0b-e059-9934-e3b4-fc9fc9fcf4a0">
+<div id="_d835bead-2d88-3c8f-8684-da1b8c5afb3d">
 <h3>
 <span class="caption-label">8<span class="number-delim">.</span>4<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密钥派生函数</h3>
-<p id="_bd485e6e-3ae5-8a08-8ee7-c2e5822f1d77">密钥派生函数的作用是从一个共享的秘密比特串中派生出密钥数据。在密钥协商过程中，密钥派生函数作用在密钥交换所共享的秘密比特串上，从中产生所需的会话密钥或进一步加密所需的密钥数据。</p>
+<p id="_b9042820-c201-dcc3-6da5-82a6fc9f91a7">密钥派生函数的作用是从一个共享的秘密比特串中派生出密钥数据。在密钥协商过程中，密钥派生函数作用在密钥交换所获共享的秘密比特串上，从中产生所需的会话密钥或进一步加密所需的密钥数据。</p>
 <p id="_6aa2ff9d-3d66-2b4e-9ea2-fdbc55efa75f">密钥派生函数需要调用密码杂凑函数。</p>
 <p id="_1557dd36-46bf-2ee3-765a-a7af4a61de71">设密码杂凑函数为 <span class="math-container" data-stem-formats='{"asciimath":"H_v()"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
@@ -3899,7 +4082,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 <p id="_6cf2e5d1-13b0-2c9f-d3ab-0e3064c9d92c">[FIGURE] 图 2　解密算法流程</p>
 </div>
 </div>
-<div id="_56446be3-4529-c217-4b94-ee6d90be4fb6" class="section-sub" data-sc-lang="zh">
+<div id="_394c8f39-997a-03ff-5e04-c3fcdb151b86" class="section-sub" data-sc-lang="zh">
 <h1 class="annex-title">
 <strong><span class="caption-label"><span class="element-label">附录</span>A</span></strong><br><span class="obligation-text">（资料性）</span><span class="caption-delim"><br><br></span><strong>消息加解密示例</strong>
 </h1>
@@ -3924,7 +4107,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 <p id="_73de0b73-3531-0a78-4d7e-4126dc4383c5">本附录中，所有用 16 进制表示的数，左边为高位，右边为低位。</p>
 <p id="_f4bf059f-f41f-f263-63a2-5abffe9aaf09">本附录中，明文采用 ASCII 编码。</p>
 </div>
-<div id="_c414266f-9114-c66a-a866-d70471749480">
+<div id="_14ba1977-018c-6657-b41d-3d2399d5781c">
 <h2>
 <span class="caption-label">A<span class="number-delim">.</span>2</span><span class="caption-delim">  </span><span class="math-container" data-stem-formats='{"asciimath":"F_p"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
@@ -4074,12 +4257,12 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     <mn>1</mn>
   </msub>
 </math></span>：70CF14F2 0DAF0C4D 777F738D 16B16824 D31EEFB9 DE31EE1F</p>
-<p id="_27ad1d85-5f83-facf-377c-e2d40977ff73">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_34036de1-98c7-40a1-32d6-542c61a6111d">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>C</mi>
     <mn>1</mn>
   </msub>
-</math></span> 选用未压缩的表示形式，点转换为字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 选用未压缩的表示形式，点转换成字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>PC</mtext>
   <mi>∥</mi>
   <msub>
@@ -4460,12 +4643,12 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     <mn>1</mn>
   </msub>
 </math></span>：76CB9264 C2A7E88E 52B19903 FDC47378 F605E368 11F5C074 23A24B84 400F01B8</p>
-<p id="_c2c1bb21-4288-c8c1-a14b-70b8e159ad48">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_dffc6e30-f7be-50cf-b6a0-4970fe341685">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>C</mi>
     <mn>1</mn>
   </msub>
-</math></span> 选用未压缩的表示形式，点转换为字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 选用未压缩的表示形式，点转换成字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>PC</mtext>
   <mi>∥</mi>
   <msub>
@@ -4721,7 +4904,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
   <mi>′</mi>
 </math></span>：656E63 72797074 696F6E20 7374616E 64617264，即为 encryption standard</p>
 </div>
-<div id="_2326a210-6a54-8a99-d84c-9bc8fd33bd5c">
+<div id="_124c714b-e0c6-d8d8-12c6-fed9b99b2dca">
 <h2>
 <span class="caption-label">A<span class="number-delim">.</span>3</span><span class="caption-delim">  </span><span class="math-container" data-stem-formats='{"asciimath":"F_(2^m)"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
@@ -4893,12 +5076,12 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     <mn>1</mn>
   </msub>
 </math></span>：01 7A1EC7C9 BAB0DE07 0522311E 75CD31C3 C4D74150 E84E0A95</p>
-<p id="_4fd3d5bf-1790-e948-df11-f65e6c59e1e3">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_e2b382a5-1738-4872-11c8-248d1c355cf8">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>C</mi>
     <mn>1</mn>
   </msub>
-</math></span> 选用未压缩的表示形式，点转换为字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 选用未压缩的表示形式，点转换成字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>PC</mtext>
   <mi>∥</mi>
   <msub>
@@ -5292,12 +5475,12 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
     <mn>1</mn>
   </msub>
 </math></span>：00 B23B938D C0A94D1D F8F42CF4 5D2D6601 BF638C3D 7DE75A29 F02AFB7E 45E91771</p>
-<p id="_bf7f201a-cf41-61ad-4cd9-47843f27d63d">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_469f90f3-ad68-1bdd-c468-d66432832dbb">在此 <span class="math-container" data-stem-formats='{"asciimath":"C_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>C</mi>
     <mn>1</mn>
   </msub>
-</math></span> 选用未压缩的表示形式，点转换为字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 选用未压缩的表示形式，点转换成字节串的形式为 <span class="math-container" data-stem-formats='{"asciimath":"\"PC\" ∥ x_1 ∥ y_1"}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>PC</mtext>
   <mi>∥</mi>
   <msub>
@@ -5726,7 +5909,7 @@ A.3 <span class="math-container" data-stem-formats='{"asciimath":"F_{2^m}"}'><ma
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> — 2026-12-19 12:57</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> — 2026-12-19 17:41</span>
   </div>
 </footer>
 

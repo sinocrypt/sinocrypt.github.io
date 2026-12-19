@@ -2384,51 +2384,238 @@ h1.gb-cover-title::after {
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2448,10 +2635,10 @@ h1.gb-cover-title::after {
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/6c5707ddbab392eb8220133f60af40033f2590f4356c19bbab1a8d737a4e7932">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0024-2023</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/6c5707ddbab392eb8220133f60af40033f2590f4356c19bbab1a8d737a4e7932">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0024-2023</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2658,7 +2845,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-list-item toc-figures" style="display:none"><a href="#_fa05c228-5e14-bd18-2b28-8146aa28e075" class="toc-link" data-target="_fa05c228-5e14-bd18-2b28-8146aa28e075">图62</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="#_660e5d30-6411-bb26-35f4-03608ac98dad" class="toc-link" data-target="_660e5d30-6411-bb26-35f4-03608ac98dad">图63</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#_e7d81579-37dc-483f-189a-0304b6de756b" class="toc-link" data-target="_e7d81579-37dc-483f-189a-0304b6de756b">图63</a></li>
 
 <li class="toc-list-item toc-figures" style="display:none"><a href="#_8a879062-d4ff-3d6a-0000-0693147c32ee" class="toc-link" data-target="_8a879062-d4ff-3d6a-0000-0693147c32ee">图64</a></li>
 
@@ -3038,9 +3225,9 @@ h1.gb-cover-title::after {
 
 <li class="toc-list-item toc-figures" style="display:none"><a href="#_c0f2b24b-c499-27fa-212b-28070523c6c0" class="toc-link" data-target="_c0f2b24b-c499-27fa-212b-28070523c6c0">图A。28</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="#_53f24a25-5c2d-f8b2-655f-e454e81d3267" class="toc-link" data-target="_53f24a25-5c2d-f8b2-655f-e454e81d3267">图A。29</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#_dd326543-c667-70f6-da73-64797f7c9533" class="toc-link" data-target="_dd326543-c667-70f6-da73-64797f7c9533">图A。29</a></li>
 
-<li class="toc-list-item toc-figures" style="display:none"><a href="#_0f6691fb-5054-92c6-e288-c2e05f1fc8ee" class="toc-link" data-target="_0f6691fb-5054-92c6-e288-c2e05f1fc8ee">图A。30</a></li>
+<li class="toc-list-item toc-figures" style="display:none"><a href="#_9d6f987b-4b8e-d6a7-e02c-94cc50952e66" class="toc-link" data-target="_9d6f987b-4b8e-d6a7-e02c-94cc50952e66">图A。30</a></li>
 
 <li class="toc-list-item toc-figures" style="display:none"><a href="#_5f6d0e10-5813-41cf-a387-eecd6b320ec7" class="toc-link" data-target="_5f6d0e10-5813-41cf-a387-eecd6b320ec7">图A。31</a></li>
 
@@ -3076,7 +3263,7 @@ h1.gb-cover-title::after {
 
 
 
-<li class="toc-level-1"><a href="#_15320543-d29d-18ff-9444-c0542ed52c3e" class="toc-link" data-target="_15320543-d29d-18ff-9444-c0542ed52c3e">前　言</a></li>
+<li class="toc-level-1"><a href="#_a5fe9a97-54b0-647c-edb9-f86c94468f7f" class="toc-link" data-target="_a5fe9a97-54b0-647c-edb9-f86c94468f7f">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
@@ -3086,7 +3273,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-1"><a href="#_e2d5a926-6880-a15b-507b-cebdd7b2e9a0" class="toc-link" data-target="_e2d5a926-6880-a15b-507b-cebdd7b2e9a0">3 目　次</a></li>
 
-<li class="toc-level-1"><a href="#_27808cc3-a80b-2d7e-114d-8e95810b2579" class="toc-link" data-target="_27808cc3-a80b-2d7e-114d-8e95810b2579">4 前　言</a></li>
+<li class="toc-level-1"><a href="#_b72d2d58-80dd-b930-e5c5-73caeaba1835" class="toc-link" data-target="_b72d2d58-80dd-b930-e5c5-73caeaba1835">4 前　言</a></li>
 
 <li class="toc-level-1"><a href="#_17d49487-218e-2b7c-9351-e0c69e415243" class="toc-link" data-target="_17d49487-218e-2b7c-9351-e0c69e415243">5 术语和定义</a></li>
 
@@ -3096,7 +3283,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_4c2d2bf1-eb42-ad4e-12a8-224467d11562" class="toc-link" data-target="_4c2d2bf1-eb42-ad4e-12a8-224467d11562">6.2 缩略语</a></li>
 
-<li class="toc-level-1"><a href="#_70794e05-4577-9204-7cc9-8f17e8e5c7f8" class="toc-link" data-target="_70794e05-4577-9204-7cc9-8f17e8e5c7f8">7 密码算法和密钥种类</a></li>
+<li class="toc-level-1"><a href="#_68c23045-8259-8ca6-0375-dc6e9fda8ed6" class="toc-link" data-target="_68c23045-8259-8ca6-0375-dc6e9fda8ed6">7 密码算法和密钥种类</a></li>
 
 <li class="toc-level-2"><a href="#_d5f3ab91-224a-b055-a51d-b1fd190c2a75" class="toc-link" data-target="_d5f3ab91-224a-b055-a51d-b1fd190c2a75">7.1 密码算法</a></li>
 
@@ -3110,7 +3297,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_0b9afcb2-756f-6fa5-6cd3-1ab12dd681f9" class="toc-link" data-target="_0b9afcb2-756f-6fa5-6cd3-1ab12dd681f9">7.1.5 伪随机函数 PRF</a></li>
 
-<li class="toc-level-2"><a href="#_d4447957-917f-f674-0405-0f6776c2d818" class="toc-link" data-target="_d4447957-917f-f674-0405-0f6776c2d818">7.2 密钥种类</a></li>
+<li class="toc-level-2"><a href="#_b2e6a9c5-9f4b-91bf-b007-682e14f56bb6" class="toc-link" data-target="_b2e6a9c5-9f4b-91bf-b007-682e14f56bb6">7.2 密钥种类</a></li>
 
 <li class="toc-level-3"><a href="#_fcf2840d-dedf-24c5-dfa2-6f54859310ef" class="toc-link" data-target="_fcf2840d-dedf-24c5-dfa2-6f54859310ef">7.2.1 概述</a></li>
 
@@ -3120,11 +3307,11 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_00e8df8c-db3e-b8c2-4183-75cadf1876ba" class="toc-link" data-target="_00e8df8c-db3e-b8c2-4183-75cadf1876ba">7.2.4 工作密钥</a></li>
 
-<li class="toc-level-3"><a href="#_dc6fe2d6-1f76-0a9f-b37e-66306d7e276a" class="toc-link" data-target="_dc6fe2d6-1f76-0a9f-b37e-66306d7e276a">7.2.5 服务端密钥</a></li>
+<li class="toc-level-3"><a href="#_c9ab3958-2770-0d50-dcd0-483023aacd87" class="toc-link" data-target="_c9ab3958-2770-0d50-dcd0-483023aacd87">7.2.5 服务端密钥</a></li>
 
 <li class="toc-level-3"><a href="#_4a2daeb9-1540-7538-4ce2-2ec5a9a26b22" class="toc-link" data-target="_4a2daeb9-1540-7538-4ce2-2ec5a9a26b22">7.2.6 客户端密钥</a></li>
 
-<li class="toc-level-1"><a href="#_ae756aa5-1378-2a8c-33df-a2f1eaa287e5" class="toc-link" data-target="_ae756aa5-1378-2a8c-33df-a2f1eaa287e5">8 协　议</a></li>
+<li class="toc-level-1"><a href="#_3b8c6b5c-29b3-a2c4-3b1d-98d896214976" class="toc-link" data-target="_3b8c6b5c-29b3-a2c4-3b1d-98d896214976">8 协　议</a></li>
 
 <li class="toc-level-2"><a href="#_5cbc6d91-9550-55da-88e0-31a1e754afa8" class="toc-link" data-target="_5cbc6d91-9550-55da-88e0-31a1e754afa8">8.1 概述</a></li>
 
@@ -3140,9 +3327,9 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_76ad3247-7d1d-af01-b696-d37bf5521347" class="toc-link" data-target="_76ad3247-7d1d-af01-b696-d37bf5521347">8.2.5 变体类型</a></li>
 
-<li class="toc-level-2"><a href="#_194b27a6-6fd3-ff33-ac54-1b576d18ee52" class="toc-link" data-target="_194b27a6-6fd3-ff33-ac54-1b576d18ee52">8.3 记录层协议</a></li>
+<li class="toc-level-2"><a href="#_d486b6f6-8339-5155-0512-a810b77939bd" class="toc-link" data-target="_d486b6f6-8339-5155-0512-a810b77939bd">8.3 记录层协议</a></li>
 
-<li class="toc-level-3"><a href="#_ea012d97-24a7-d4fc-f376-4a2d50accc2a" class="toc-link" data-target="_ea012d97-24a7-d4fc-f376-4a2d50accc2a">8.3.1 概述</a></li>
+<li class="toc-level-3"><a href="#_514d80d8-4711-1f57-e938-c9f6310f00a3" class="toc-link" data-target="_514d80d8-4711-1f57-e938-c9f6310f00a3">8.3.1 概述</a></li>
 
 <li class="toc-level-3"><a href="#_920a1716-6eb2-dae7-4ac9-bd439b22f90b" class="toc-link" data-target="_920a1716-6eb2-dae7-4ac9-bd439b22f90b">8.3.2 连接状态</a></li>
 
@@ -3170,9 +3357,9 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_7f1fa008-86dd-61be-437f-e1182e2d6f87" class="toc-link" data-target="_7f1fa008-86dd-61be-437f-e1182e2d6f87">8.5 密码规格变更协议</a></li>
 
-<li class="toc-level-2"><a href="#_af9357ed-04b6-af71-e17a-bc3ee06ddace" class="toc-link" data-target="_af9357ed-04b6-af71-e17a-bc3ee06ddace">8.6 报警协议</a></li>
+<li class="toc-level-2"><a href="#_26f91c3b-7f52-e0af-0b86-86081feb0ee6" class="toc-link" data-target="_26f91c3b-7f52-e0af-0b86-86081feb0ee6">8.6 报警协议</a></li>
 
-<li class="toc-level-3"><a href="#_ac011460-9ebd-9e5e-e448-c83e281f59ab" class="toc-link" data-target="_ac011460-9ebd-9e5e-e448-c83e281f59ab">8.6.1 结构定义</a></li>
+<li class="toc-level-3"><a href="#_a254e26b-1ff5-a6fa-c1a3-a3b9a5c5a297" class="toc-link" data-target="_a254e26b-1ff5-a6fa-c1a3-a3b9a5c5a297">8.6.1 结构定义</a></li>
 
 <li class="toc-level-3"><a href="#_7889bc01-ec11-8a4a-1974-f8257f0faed3" class="toc-link" data-target="_7889bc01-ec11-8a4a-1974-f8257f0faed3">8.6.2 关闭通知</a></li>
 
@@ -3180,7 +3367,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_6a4a618d-f206-b1e1-4c67-b11a26447b9e" class="toc-link" data-target="_6a4a618d-f206-b1e1-4c67-b11a26447b9e">8.6.4 握手协议总览</a></li>
 
-<li class="toc-level-3"><a href="#_63dc7eea-a41f-5262-b53d-b89088e5a937" class="toc-link" data-target="_63dc7eea-a41f-5262-b53d-b89088e5a937">8.6.5 握手协议</a></li>
+<li class="toc-level-3"><a href="#_3dc591d1-8165-5ee2-3312-381118ee49cd" class="toc-link" data-target="_3dc591d1-8165-5ee2-3312-381118ee49cd">8.6.5 握手协议</a></li>
 
 <li class="toc-level-4"><a href="#_16374b98-9dc3-b09f-6984-68c983c778ef" class="toc-link" data-target="_16374b98-9dc3-b09f-6984-68c983c778ef">8.6.5.1 6.4.5.1 结构定义</a></li>
 
@@ -3204,7 +3391,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_4c53392c-b690-e6f3-599f-c4992e68a41d" class="toc-link" data-target="_4c53392c-b690-e6f3-599f-c4992e68a41d">8.6.5.7 6.4.5.8 Client Key Exchange 消息</a></li>
 
-<li class="toc-level-4"><a href="#_ae3a9406-982c-38cb-0903-fcb6b80ae486" class="toc-link" data-target="_ae3a9406-982c-38cb-0903-fcb6b80ae486">8.6.5.8 6.4.5.9 Certificate Verify 消息</a></li>
+<li class="toc-level-4"><a href="#_1c2e2309-16bb-71ef-acd2-41b75c27d8aa" class="toc-link" data-target="_1c2e2309-16bb-71ef-acd2-41b75c27d8aa">8.6.5.8 6.4.5.9 Certificate Verify 消息</a></li>
 
 <li class="toc-level-4"><a href="#_3b98e435-798f-2b8b-33d6-f34a7618351c" class="toc-link" data-target="_3b98e435-798f-2b8b-33d6-f34a7618351c">8.6.5.9 6.4.5.10 Finished 消息</a></li>
 
@@ -3214,7 +3401,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_7843e833-18a5-5b0f-8a52-8fee2d4d5ec7" class="toc-link" data-target="_7843e833-18a5-5b0f-8a52-8fee2d4d5ec7">8.7.2 工作密钥</a></li>
 
-<li class="toc-level-2"><a href="#_9abcc079-9818-60e7-011f-027e76e8928e" class="toc-link" data-target="_9abcc079-9818-60e7-011f-027e76e8928e">8.8 网关到网关协议</a></li>
+<li class="toc-level-2"><a href="#_1debdfce-ea36-51f4-19de-36358c2f1824" class="toc-link" data-target="_1debdfce-ea36-51f4-19de-36358c2f1824">8.8 网关到网关协议</a></li>
 
 <li class="toc-level-3"><a href="#_86228273-1bc6-955a-031e-234150f417cd" class="toc-link" data-target="_86228273-1bc6-955a-031e-234150f417cd">8.8.1 概述</a></li>
 
@@ -3222,11 +3409,11 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_e7850003-f4bb-3f35-d17d-7b4a10c47398" class="toc-link" data-target="_e7850003-f4bb-3f35-d17d-7b4a10c47398">8.8.3 控制报文交换过程</a></li>
 
-<li class="toc-level-3"><a href="#_6352d74e-4c50-2bf6-6a23-60688f5fa1f6" class="toc-link" data-target="_6352d74e-4c50-2bf6-6a23-60688f5fa1f6">8.8.4 数据报文出入站过程</a></li>
+<li class="toc-level-3"><a href="#_bad3720c-ea47-faf5-664b-79943ee842f1" class="toc-link" data-target="_bad3720c-ea47-faf5-664b-79943ee842f1">8.8.4 数据报文出入站过程</a></li>
 
-<li class="toc-level-4"><a href="#_fedeba1c-be36-5b99-a11f-a24785feb9d6" class="toc-link" data-target="_fedeba1c-be36-5b99-a11f-a24785feb9d6">8.8.4.1 6.6.4.1 出站报文处理</a></li>
+<li class="toc-level-4"><a href="#_f7f48a0f-a2b0-e818-c1b7-9259092f66ce" class="toc-link" data-target="_f7f48a0f-a2b0-e818-c1b7-9259092f66ce">8.8.4.1 6.6.4.1 出站报文处理</a></li>
 
-<li class="toc-level-4"><a href="#_2c1d575b-d69f-fde2-e687-029b025f2059" class="toc-link" data-target="_2c1d575b-d69f-fde2-e687-029b025f2059">8.8.4.2 6.6.4.2 入站报文处理</a></li>
+<li class="toc-level-4"><a href="#_bf483505-806f-fa6c-d7fe-42b236d2a38e" class="toc-link" data-target="_bf483505-806f-fa6c-d7fe-42b236d2a38e">8.8.4.2 6.6.4.2 入站报文处理</a></li>
 
 <li class="toc-level-1"><a href="#_f1b65371-db76-78b2-cb64-ccb8a360bfb3" class="toc-link" data-target="_f1b65371-db76-78b2-cb64-ccb8a360bfb3">9 产品要求</a></li>
 
@@ -3278,7 +3465,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-5"><a href="#_be32d283-9730-abd2-d36d-35ac24bb85bc" class="toc-link" data-target="_be32d283-9730-abd2-d36d-35ac24bb85bc">9.3.2.3.2 7.3.2.3.2 设备自检</a></li>
 
-<li class="toc-level-1"><a href="#_609fdd5f-eb34-31d5-b362-6f31f97a9bc1" class="toc-link" data-target="_609fdd5f-eb34-31d5-b362-6f31f97a9bc1">10 产品检测</a></li>
+<li class="toc-level-1"><a href="#_37e5f728-168a-cf3f-3db9-508f3e3ea20e" class="toc-link" data-target="_37e5f728-168a-cf3f-3db9-508f3e3ea20e">10 产品检测</a></li>
 
 <li class="toc-level-2"><a href="#_551df748-e9ee-a2cc-c9f6-e5fa9afd71a7" class="toc-link" data-target="_551df748-e9ee-a2cc-c9f6-e5fa9afd71a7">10.1 产品功能检测</a></li>
 
@@ -3294,13 +3481,13 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_9a0fcc40-d075-b351-c3f1-5f97b7254a59" class="toc-link" data-target="_9a0fcc40-d075-b351-c3f1-5f97b7254a59">10.1.6 密钥更新</a></li>
 
-<li class="toc-level-2"><a href="#_7676a56e-da96-93ce-1e69-79c2ed46e576" class="toc-link" data-target="_7676a56e-da96-93ce-1e69-79c2ed46e576">10.2 产品性能检测</a></li>
+<li class="toc-level-2"><a href="#_103c949a-17fe-b334-9278-94c826a6c9a8" class="toc-link" data-target="_103c949a-17fe-b334-9278-94c826a6c9a8">10.2 产品性能检测</a></li>
 
 <li class="toc-level-3"><a href="#_0cbb77ae-e8ae-3e77-5911-75fbd907510f" class="toc-link" data-target="_0cbb77ae-e8ae-3e77-5911-75fbd907510f">10.2.1 最大并发连接数</a></li>
 
 <li class="toc-level-3"><a href="#_a8ab4cbc-f237-3006-35db-7f5b60cd234a" class="toc-link" data-target="_a8ab4cbc-f237-3006-35db-7f5b60cd234a">10.2.2 每秒新建连接数</a></li>
 
-<li class="toc-level-3"><a href="#_264bdf4b-0dd9-ea2e-4d43-db380c7863f0" class="toc-link" data-target="_264bdf4b-0dd9-ea2e-4d43-db380c7863f0">10.2.3 最大并发用户数</a></li>
+<li class="toc-level-3"><a href="#_0c603a95-1a19-36f5-c2f9-ee484898d44b" class="toc-link" data-target="_0c603a95-1a19-36f5-c2f9-ee484898d44b">10.2.3 最大并发用户数</a></li>
 
 <li class="toc-level-3"><a href="#_f73db4cb-a473-7a1e-5c1e-5228f2619fa1" class="toc-link" data-target="_f73db4cb-a473-7a1e-5c1e-5228f2619fa1">10.2.4 加解密吞吐率</a></li>
 
@@ -3330,7 +3517,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-1"><a href="#_3d27fd57-016e-01a3-4873-1b3de90e04eb" class="toc-link" data-target="_3d27fd57-016e-01a3-4873-1b3de90e04eb">11 判定规则</a></li>
 
-<li class="toc-level-1"><a href="#_4e3b3d0f-88d8-c3d4-6254-c908986a218b" class="toc-link" data-target="_4e3b3d0f-88d8-c3d4-6254-c908986a218b">附录A （资料性） 扩展字段说明</a></li>
+<li class="toc-level-1"><a href="#_3e894f7f-d2a7-7c36-34f0-e58efc856655" class="toc-link" data-target="_3e894f7f-d2a7-7c36-34f0-e58efc856655">附录A （资料性） 扩展字段说明</a></li>
 
 <li class="toc-level-2"><a href="#_b38aa1d7-71e0-dc13-80b3-16576e3acb95" class="toc-link" data-target="_b38aa1d7-71e0-dc13-80b3-16576e3acb95">A.1 SNI 服务器名称指示</a></li>
 
@@ -3338,9 +3525,9 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_af9cdef7-70de-9660-8db1-2d8cbf37de5f" class="toc-link" data-target="_af9cdef7-70de-9660-8db1-2d8cbf37de5f">A.3 Certificate Status Request 证书状态请求</a></li>
 
-<li class="toc-level-2"><a href="#_be7ca6fd-0e65-f0cd-7a69-35d733a0ef95" class="toc-link" data-target="_be7ca6fd-0e65-f0cd-7a69-35d733a0ef95">A.4 Supported Elliptic Curves 支持的椭圆曲线</a></li>
+<li class="toc-level-2"><a href="#_bb90e23c-4359-9815-1be2-39cf150e0509" class="toc-link" data-target="_bb90e23c-4359-9815-1be2-39cf150e0509">A.4 Supported Elliptic Curves 支持的椭圆曲线</a></li>
 
-<li class="toc-level-2"><a href="#_871e5079-7d49-65e0-7ed0-6033d8f0518d" class="toc-link" data-target="_871e5079-7d49-65e0-7ed0-6033d8f0518d">A.5 Signature Algorithm 签名算法</a></li>
+<li class="toc-level-2"><a href="#_55d3b564-2242-7930-2382-43a5bb27a303" class="toc-link" data-target="_55d3b564-2242-7930-2382-43a5bb27a303">A.5 Signature Algorithm 签名算法</a></li>
 
 <li class="toc-level-2"><a href="#_ea000232-73f1-a655-e2b0-be2682d80060" class="toc-link" data-target="_ea000232-73f1-a655-e2b0-be2682d80060">A.6 Application Layer Protocol Negotiation 应用层协议协商</a></li>
 
@@ -3383,11 +3570,7 @@ h1.gb-cover-title::after {
 <section class="theme-intro" aria-label="Publication notices">
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div><hr class="cover-separator" />
 </section>
-<div id="_15320543-d29d-18ff-9444-c0542ed52c3e"><h1 class="foreword-title">前　言</h1><div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span>&nbsp;本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-
-</div>
-<p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
+<div id="_a5fe9a97-54b0-647c-edb9-f86c94468f7f"><h1 class="foreword-title">前　言</h1><p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
 <p id="_a9362ca9-464b-28dd-4dc0-44cf4875a4d0">本文件由密码行业标准化技术委员会归口。</p>
 </div><div id="_d69d6f96-9788-18b5-bda0-ca1374572f0b"><h1>目　次</h1></div><p class="doc-title">
 <span class="title-text">SSL VPN技术规范</span>
@@ -3406,16 +3589,16 @@ h1.gb-cover-title::after {
 <p id="_026f6ad5-babb-4adf-5b92-032144996847">GM/T 0081—2020 SM1 密码算法加密签名消息语法规范</p>
 <p id="_322348ca-b90b-77f9-396d-f6bf0e732f8e">GM/T 0090—2020 标识密码应用标识格式规范</p>
 <p id="_949165cd-9cae-5e57-7cbc-b0688d2ef9b0">GM/Z 4001 密码术语</p>
-</div><div id="_e2d5a926-6880-a15b-507b-cebdd7b2e9a0"><h1><span class="caption-label">3</span><span class="caption-delim">  </span>目　次</h1></div><div id="_27808cc3-a80b-2d7e-114d-8e95810b2579"><h1><span class="caption-label">4</span><span class="caption-delim">  </span>前　言</h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p>
+</div><div id="_e2d5a926-6880-a15b-507b-cebdd7b2e9a0"><h1><span class="caption-label">3</span><span class="caption-delim">  </span>目　次</h1></div><div id="_b72d2d58-80dd-b930-e5c5-73caeaba1835"><h1><span class="caption-label">4</span><span class="caption-delim">  </span>前　言</h1><p id="_386f21db-5998-30bf-76ce-13a52787cdaa">本文件按照 GB/T 1.1—2020《标准化工作导则 第1部分：标准化文件的结构和起草规则》的规定起草。</p>
 <p id="_7bca5421-7c40-e7c9-320c-ab760cef8e3f">本文件代替 GM/T 0024—2014《SSL VPN技术规范》，与 GM/T 0024—2014 相比，除结构调整和编辑性改动外，主要技术变化如下：</p>
 <p id="_689640f0-ce78-e2c5-84db-65deb0b7ea88">a) 增加了 GB/T 36624—2018（见 5.1.2）、GB/T 25069（见第 2 章）、GM/T 0081—2020（见 6.4.5.3 和 6.4.5.4）、GM/T 0090—2020（见 6.4.5.3）和 GM/Z 4001（见第 2 章）；</p>
-<p id="_07f325b1-fd97-417f-465a-d3b0b85bb809">b) 删除了术语“数字证书”（见 2014 年版的 3.1）、“初始化向量值”（见 2014 年版的 3.5）、“SSL协议”（见 2014 年版的 3.6）、“记录”（见 2014 年版的 3.7）、“会话”（见 2014 年版的 3.8）、“SM1算法”（见 2014 年版的 3.9）、“SM2算法”（见 2014 年版的 3.10）、“SM3算法”（见 2014 年版的 3.11）、“SM4算法”（见 2014 年版的 3.12）、“SM9算法”（见 2014 年版的 3.13）、“椭圆曲线密码算法”（见 2014 年版的 3.14）、“RSA算法”（见 2014 年版的 3.15）、“证书认证机构”（见 2014 年版的 3.16）和“密钥管理中心”（见 2014 年版的 3.17）；</p>
+<p id="_9fde8674-f0f0-8946-e0a3-6b7ad0220fdf">b) 删除了术语“数字证书”（见 2014 年版的 3.1）、“初始化向量值”（见 2014 年版的 3.5）、“SSL协议”（见 2014 年版的 3.6）、“载荷”（见 2014 年版的 3.7）、“会话”（见 2014 年版的 3.8）、“SM1算法”（见 2014 年版的 3.9）、“SM2算法”（见 2014 年版的 3.10）、“SM3算法”（见 2014 年版的 3.11）、“SM4算法”（见 2014 年版的 3.12）、“SM9算法”（见 2014 年版的 3.13）、“椭圆曲线密码算法”（见 2014 年版的 3.14）、“RSA算法”（见 2014 年版的 3.15）、“证书认证机构”（见 2014 年版的 3.16）和“密钥管理中心”（见 2014 年版的 3.17）；</p>
 <p id="_02ed050c-fc16-6d39-363f-e879b99008cf">c) 增加了缩略语“AEAD”“ADD”“GCM”“HMAC”“IV”和“TLCP”（见 4.2）；</p>
 <p id="_21167a2a-cf50-1154-39ad-c375e687a256">d) 删除了 SHA 1 算法及 SM1 算法的介绍（见 2014 年版的 5.1.2 和 5.1.3），增加了 GCM 加密模式（见 5.1.2）；</p>
-<p id="_6279cc17-687c-5bb8-7375-e7e467c1cafc">e) 更改了客户端密钥中的签名密钥对应的客户端密码模块产生（例如智能密码钥匙）（见 5.1.6，2014 年版的 6.2.3）；</p>
+<p id="_46f3622d-dcb0-64be-4e50-e0599acd1bc0">e) 更改了客户端密钥中的签名密钥由对应的客户端密码模块产生（例如智能密码钥匙）（见 5.2.6，2014 年版的 5.2.3）；</p>
 <p id="_50129fda-3c13-07b5-7080-db6065a4bd34">f) 增加了密码杂凑算法的描述（见 5.1.3）；</p>
-<p id="_71ce514a-4ad8-354d-52db-215f7fb97bab">g) 增加了伪随机数生成的定义（见 5.1.3b））；</p>
-<p id="_95abde38-d56e-01c2-5b0c-c3d4fada1816">h) 增加了 fixed_iv_length 固定长度访问密钥长度（见 6.3.2）；</p>
+<p id="_7475f383-142e-f2f5-d940-8379b34175a2">g) 增加了对版本号值的定义[见 6.3.3.2b）]；</p>
+<p id="_acdb280c-baf2-f5ed-bdf0-cf806d50da42">h) 增加了 fixed_iv_length 固定的初始向量长度（见 6.3.2）；</p>
 <ol id="_28894af1-88cc-4d6a-608a-57ddb35ac020" class="mn-labeled-list">
   <li id="_a15f29ce-a8a4-d924-d3c4-c45f7b4b6146"><span class="li-label">a)</span><p id="_a23554b2-1222-9a60-bc7d-d570b7fbf9d6">增加了客户端写初始向量 client_write_iv 和服务端写初始向量 server_write_iv（见 6.3.2）；</p>
 
@@ -3423,8 +3606,8 @@ h1.gb-cover-title::after {
 
 </ol><p id="_2b66f4ff-4ec2-9748-d911-7645dd96dd0f">j) 增加了“带关联数据的可鉴别的加密（AEAD）的数据处理”（见 6.3.3.4.4）；</p>
 <p id="_312c6b2e-f52e-58f0-0592-24b288eb2611">k) 更改了表 2“密码套件列表”（见表 2，2014 年版的表 2）；</p>
-<p id="_c79bb47d-232c-e5c0-dba2-e5a595dadb64">l) 增加了是否加密扩展的选择和 extensions 的描述（见 6.4.5.2.1 和 6.4.5.2.2）；</p>
-<p id="_84737de2-4ee8-467c-0086-80dbdaf04359">m) 增加了“Hello发起扩展字段”（见 6.4.5.2.3）；</p>
+<p id="_89a74857-bfd7-ad6e-f8aa-6b0aae6531b0">l) 增加了是否需要扩展的选择和 extensions 的描述（见 6.4.5.2.1 和 6.4.5.2.2）；</p>
+<p id="_732f9fda-70f4-d61b-f374-b1e7e7c02820">m) 增加了“Hello 消息扩展字段”（见 6.4.5.2.3）；</p>
 <p id="_156b4f92-ad3a-090d-5adf-0f349f2db939">n) 更改了 certificate_type 中的一个枚举类型[见 6.4.5.5a)，2014 年版的 6.4.4.4a)]；</p>
 <p id="_a6d5cc4a-c222-7e6e-0245-4b29a5bf9517">o) 增加了 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;client_write_IV\&quot;[SecurityParameters.fixed_iv_length]&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>client_write_IV</mtext>
@@ -3510,8 +3693,8 @@ h1.gb-cover-title::after {
 <p id="_0749bf1e-15f0-a974-c29f-4b1f13443d90">p) 更改了 Client Key Exchange 消息中的 PKCS#1 版本为 2.1（见 6.4.5.8，2014 年版的 6.4.4.7）；</p>
 <p id="_61a6d32b-4e75-e80e-0469-c1031c5fc71d">q) 更改了 Certificate Verify 消息中的 opaque sha1_hash[20]（见 6.4.5.9，2014 年版的 6.4.4.8）；</p>
 <p id="_bd996430-8ef2-d6f0-a71e-ea55603791aa">r) 增加了 Client Hello 消息的扩展字段 client_id（见 6.4.5.2.3）；</p>
-<p id="_4a142d6c-2839-1cca-a7aa-3c6443742d41">s) 增加了 Server Certificate 消息中 ke_parameter 字段的内容定义（见 6.4.5.3）；</p>
-<p id="_aa9f8f8e-3e39-7127-db6c-a0a7a04ee9fd">t) 更改了 Server Key Exchange 消息中 signed_params 中，当密钥交换算法为 IBC 时的内容定义（见 6.4.5.4，2014 年版的 6.4.4.3）；</p>
+<p id="_48714f34-a5b3-f246-f7ec-199ad38e76ef">s) 增加了 Server Certificate 消息中 ibc_parameter 字段的内容定义（见 6.4.5.3）；</p>
+<p id="_3d3a6f95-a2dc-4f3f-2f25-014f65173314">t) 更改了 Server Key Exchange 消息 signed_params 中，当密钥交换算法为 IBC 时的内容定义（见 6.4.5.4，2014 年版的 6.4.4.3）；</p>
 <p id="_4ec33226-9f35-54ec-601e-d49bdcc1efee">u) 删除了“身份鉴别”（见 2014 年版的 7.1.5）；</p>
 <ol id="_bd5cefee-9e2e-9cf5-5da7-39558b764b85" class="mn-labeled-list">
   <li id="_00a09a61-2c8a-80fd-f884-3be7d60be4bf"><span class="li-label">a)</span><p id="_ce30d293-e3db-cf5a-00a1-8c48fc62bb4c">更改了报文流量为“必备”功能（见 7.1.6，2014 年版的 7.1.7）；</p>
@@ -3519,8 +3702,8 @@ h1.gb-cover-title::after {
 </li>
 
 </ol><p id="_c92417a0-bb4a-c0c1-fd80-3218e17b0c55">w) 删除了“客户端主机安全检查”（见 2014 年版的 7.1.8）；</p>
-<ol id="_5693c138-18b0-c711-6a9a-90f19a310e28" class="mn-labeled-list">
-  <li id="_523340ed-07d5-5b7b-55a4-656da268097f"><span class="li-label">a)</span><p id="_8b50b8ed-5d86-002b-ca5a-7487526b124a">更改了服务端密钥的描述（见 7.3.1.1，2014 年版的 7.3.1.1.1）；</p>
+<ol id="_da72fa73-32f0-0b08-fc99-60e2253ff954" class="mn-labeled-list">
+  <li id="_2057bdc3-a865-9a2d-82f0-5bd25f0fb334"><span class="li-label">a)</span><p id="_2852b507-466b-8351-377c-e2fb0746e272">更改了“服务端密钥”的描述（见 7.3.1.1，2014 年版的 7.3.1.1.1）；</p>
 
 </li>
 
@@ -3530,8 +3713,8 @@ h1.gb-cover-title::after {
 <p id="_769e2a33-990f-ce8e-e599-46161f3b1a68">bb) 增加了“扩展字段说明”（见附录 A）。</p>
 <p id="_c03b55d3-6379-bd23-22f2-b1df0cd239db">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p>
 <p id="_e627fb33-4bb9-e0e4-cc78-07445fe33cc4">本文件由密码行业标准化技术委员会提出并归口。</p>
-<p id="_bdaecb72-a91c-c3e6-e9e7-9df99ae53d71">本文件起草单位：格尔软件股份有限公司、北京信安世纪科技股份有限公司、蚂蚁科技集团股份有限公司、飞天诚信股份有限公司、山东渔翁信息技术股份有限公司、山东得安信息技术有限公司、北京天威诚信电子商务服务有限公司、广东省电子商务认证有限公司、北京国脉信安科技有限公司、智巡密码（上海）检测技术有限公司、天融信科技股份公司、山东大学、华为技术有限公司、阿里云计算有限公司、深圳市深信服电子科技有限公司、深圳市奥联科技有限公司、网御神州科技（北京）有限公司、中电科网络安全科技股份有限公司、无锡江南信息安全工程技术中心、长春吉大正元信息技术股份有限公司、北京东方华盾信息技术有限公司、中国国际电子商务有限公司、联想网御科技（北京）有限公司、上海安达通信息安全有限公司。</p>
-<p id="_08c4621d-941d-2882-8983-4542adc6f7a3">本文件主要起草人：刘平、郑遥、汪宗斌、杨洋、李延昭、谭武征、黄斌、朱鹏飞、罗俊、王鹏、胡金山、赵敏、梁宁宁、蒋乐、韩玮、安高峰、孔凡玉、曾建发、但波、韩琳。</p>
+<p id="_bb155e7c-ea5a-af5e-19ab-6d98e63dac73">本文件起草单位：格尔软件股份有限公司、北京信安世纪科技股份有限公司、蚂蚁科技集团股份有限公司、飞天诚信股份有限公司、山东渔翁信息技术股份有限公司、山东得安信息技术有限公司、北京天威诚信电子商务服务有限公司、广东省电子商务认证有限公司、北京国脉信安科技有限公司、智巡密码（上海）检测技术有限公司、天融信科技股份有限公司、山东大学、华为技术有限公司、阿里云计算有限公司、深圳市深信服电子科技有限公司、深圳市奥联科技有限公司、网御神州科技（北京）有限公司、中电科网络安全科技股份有限公司、无锡江南信息安全工程技术中心、长春吉大正元信息技术股份有限公司、北京东方华盾信息技术有限公司、中国国际电子商务有限公司、联想网御科技（北京）有限公司、上海安达通信息安全有限公司。</p>
+<p id="_51534f84-3040-0d53-4dca-4596ac0c3acd">本文件主要起草人：刘平、郑强、汪宗斌、杨洋、李延昭、谭武征、黄敏、朱鹏飞、罗俊、王鹏、胡金山、赵敏、梁宁宁、药乐、韩玮、安高峰、孔凡玉、曾建发、但波、韩琳。</p>
 <p id="_bff620ac-ba44-52b4-c51f-5f03d9ddd960">本文件所代替文件的历次版本发布情况为：</p>
 <p id="_96cbdf5b-bc68-8725-1f3d-469aa07053ef">——2014 年首次发布为 GM/T 0024—2014；</p>
 <p id="_128d3e3d-2dff-b9f8-21a5-d1783aaa73b2">——本次为第一次修订。</p>
@@ -3581,7 +3764,7 @@ h1.gb-cover-title::after {
 <p id="_9bd05487-ea49-951d-3dbf-c6f00f0c5da8">SSL：安全套接层（Secure Sockets Layer）</p>
 <p id="_f4bb4ca6-08f5-3b89-a6bd-59a82eae1aad">TLCP：传输层密码协议（Transport Layer Cryptography Protocol）</p>
 <p id="_770d8116-668e-12fb-9a13-b2618add8771">VPN：虚拟专用网络（Virtual Private Network）</p>
-</div></div><div id="_70794e05-4577-9204-7cc9-8f17e8e5c7f8"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>密码算法和密钥种类</h1><div id="_d5f3ab91-224a-b055-a51d-b1fd190c2a75"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>密码算法</h2><div id="_a2992abc-0bfd-e84e-724a-11f8d4f42199"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>非对称密码算法</h3><p id="_b0ccf5dd-333f-54f5-c1ba-df6b0b109b8f">非对称密码算法包括 ECC 椭圆曲线密码算法 SM2、IBC 标识密码算法 SM9 和 RSA 算法，用于身份鉴别、数字签名、密钥交换。</p>
+</div></div><div id="_68c23045-8259-8ca6-0375-dc6e9fda8ed6"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>密码算法和密钥种类</h1><div id="_d5f3ab91-224a-b055-a51d-b1fd190c2a75"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>密码算法</h2><div id="_a2992abc-0bfd-e84e-724a-11f8d4f42199"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>非对称密码算法</h3><p id="_b0ccf5dd-333f-54f5-c1ba-df6b0b109b8f">非对称密码算法包括 ECC 椭圆曲线密码算法 SM2、IBC 标识密码算法 SM9 和 RSA 算法，用于身份鉴别、数字签名、密钥交换。</p>
 </div><div id="_ee85a0ed-3197-e17e-e3cd-f69885ac0540"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>分组密码算法</h3><p id="_b46c1df3-b36d-5406-5976-6f92955b2c25">分组密码算法包括 SM4 算法，用于密钥交换数据的加密保护和报文数据的加密保护。该算法的工作模式为 GCM 或 CBC 模式。GCM 工作模式应符合 GB/T 36624—2018 的加密机制 5。</p>
 </div><div id="_9e9d42b4-58dd-11bf-9127-22882037bab0"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密码杂凑算法</h3><p id="_65a1e297-1e47-581b-834d-31af6471c801">密码杂凑算法包括 SM3 算法和 SHA256 算法，用于对称密钥生成、完整性校验和数字签名。</p>
 </div><div id="_e6130891-37c7-fa00-7806-9da954b54b2f"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>数据扩展函数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;P_hash\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -3762,13 +3945,13 @@ h1.gb-cover-title::after {
     <mo>)</mo>
   </mrow>
 </math></span>。</p>
-</div></div><div id="_d4447957-917f-f674-0405-0f6776c2d818"><h2><span class="caption-label">7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>密钥种类</h2><div id="_fcf2840d-dedf-24c5-dfa2-6f54859310ef"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_b4338f93-744e-a722-e07d-ad20786c118e">在本文件中采用非对称密码算法进行身份鉴别和密钥交换，身份鉴别通过后协商预主密钥，双方各自计算主密钥，进而推导出工作密钥。使用工作密钥进行加解密和完整性校验。</p>
+</div></div><div id="_b2e6a9c5-9f4b-91bf-b007-682e14f56bb6"><h2><span class="caption-label">7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>密钥种类</h2><div id="_fcf2840d-dedf-24c5-dfa2-6f54859310ef"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_b4338f93-744e-a722-e07d-ad20786c118e">在本文件中采用非对称密码算法进行身份鉴别和密钥交换，身份鉴别通过后协商预主密钥，双方各自计算主密钥，进而推导出工作密钥。使用工作密钥进行加解密和完整性校验。</p>
 </div><div id="_6896761c-f106-85a5-9b5c-33d1ef87a864"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>预主密钥</h3><p id="_2e413b4e-44df-def3-a212-0c7149c79cce">预主密钥（pre_master_secret）是双方协商生成的密钥素材，用于生成主密钥。</p>
 </div><div id="_95726662-b6d8-db6e-fcef-ff2169fd89c0"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>主密钥</h3><p id="_7e2a6318-bb21-203b-3d52-2d03b5ae99cd">主密钥（master_secret）是由预主密钥、客户端随机数、服务端随机数、常量字符串，经计算生成的密钥素材，用于生成工作密钥。</p>
 </div><div id="_00e8df8c-db3e-b8c2-4183-75cadf1876ba"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>工作密钥</h3><p id="_3234fa4f-22fd-831b-fb54-53267c8ed70f">工作密钥包括数据加密密钥和校验密钥。其中数据加密密钥用于数据的加密和解密，校验密钥用于数据的完整性计算和校验。在本文件中，发送方使用的工作密钥称为写密钥，接收方使用的工作密钥称为读密钥。</p>
-</div><div id="_dc6fe2d6-1f76-0a9f-b37e-66306d7e276a"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>服务端密钥</h3><p id="_f9040603-4b9f-2bf8-3e2c-d0498f2bf4e4">服务端密钥为非对称密码算法的密钥对，包括签名密钥对和加密密钥对，用于握手过程中服务端身份鉴别和预主密钥的协商。其中基于证书体系的非对称算法的密钥对，其签名密钥对由 VPN 自身密码模块产生，加密密钥对应该通过 CA 认证中心向 KMC 申请；基于标识体系的非对称密钥对，其签名密钥对和加密密钥对应由 KGC 产生。</p>
+</div><div id="_c9ab3958-2770-0d50-dcd0-483023aacd87"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>服务端密钥</h3><p id="_9ef73fec-da3d-9ae5-9e7a-6044b4ad40fa">服务端密钥为非对称密码算法的密钥对，包括签名密钥对和加密密钥对，用于握手过程中服务端身份鉴别和预主密钥的协商。其中基于证书体系的非对称算法的密钥对，其签名密钥对由 VPN 自身密码模块产生，加密密钥对应通过 CA 认证中心向 KMC 申请；基于标识体系的非对称密钥对，其签名密钥对和加密密钥对应由 KGC 产生。</p>
 </div><div id="_4a2daeb9-1540-7538-4ce2-2ec5a9a26b22"><h3><span class="caption-label">7<span class="number-delim">.</span>2<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>客户端密钥</h3><p id="_21c37d77-c476-ded3-bf8c-c82b086c3d09">客户端密钥为非对称密码算法的密钥对，包括签名密钥对和加密密钥对，用于握手过程中客户端身份鉴别和预主密钥的协商。其中基于证书体系的非对称算法的密钥对，其签名密钥对由对应的客户端密码模块产生（例如智能密码钥匙），加密密钥对应通过 CA 认证中心向 KMC 申请；基于标识体系的非对称密钥对，其签名密钥对和加密密钥对应由 KGC 产生。</p>
-</div></div></div><div id="_ae756aa5-1378-2a8c-33df-a2f1eaa287e5"><h1><span class="caption-label">8</span><span class="caption-delim">  </span>协　议</h1><div id="_5cbc6d91-9550-55da-88e0-31a1e754afa8"><h2><span class="caption-label">8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h2><p id="_0902c4c3-561e-5d08-4a85-179f5707554a">SSL VPN 协议包括记录层协议、密码规格变更协议、报警协议、握手协议和网关到网关协议。记录层协议用于传输数据的分段、压缩及解压缩、加密及解密、完整性校验；密码规格变更协议用于通知安全参数的变更；报警协议用于关闭通知和对错误进行报警；握手协议用于身份鉴别和安全参数协商；网关到网关协议用于建立网关到网关的传输层隧道。</p>
+</div></div></div><div id="_3b8c6b5c-29b3-a2c4-3b1d-98d896214976"><h1><span class="caption-label">8</span><span class="caption-delim">  </span>协　议</h1><div id="_5cbc6d91-9550-55da-88e0-31a1e754afa8"><h2><span class="caption-label">8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h2><p id="_0902c4c3-561e-5d08-4a85-179f5707554a">SSL VPN 协议包括记录层协议、密码规格变更协议、报警协议、握手协议和网关到网关协议。记录层协议用于传输数据的分段、压缩及解压缩、加密及解密、完整性校验；密码规格变更协议用于通知安全参数的变更；报警协议用于关闭通知和对错误进行报警；握手协议用于身份鉴别和安全参数协商；网关到网关协议用于建立网关到网关的传输层隧道。</p>
 </div><div id="_f9bda2a9-25d2-9168-eaf5-731bc3d08990"><h2><span class="caption-label">8<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>数据类型定义</h2><div id="_56e9c764-cadb-5e87-e51d-0ef9da8a087e"><h3><span class="caption-label">8<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>基本数据类型</h3><p id="_df348e20-1d28-987d-4d41-770ddf65be0d">定义了六种基本数据类型，分别为 opaque、uint8、uint16、uint24、uint32、uint64，所有类型都以网络字节顺序表示，最小数据的大小是一个 8 位字节。</p>
 <p id="_e1b06028-0eb0-4d2c-cf2e-e8a3dd39ebac">opaque:任意类型数据,1 个字节;</p>
 <p id="_ed8c16b5-d878-5175-5cd6-c853aad1ca35">uint8:无符号的 8 位整数,1 个字节;</p>
@@ -3780,8 +3963,8 @@ h1.gb-cover-title::after {
 </div><div id="_fa4e6e94-bcbc-506f-62af-f46ebd9120d7"><h3><span class="caption-label">8<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>枚举类型</h3><p id="_3911499f-7b00-48f1-701d-2826b3a6ff0f">枚举（Enumerateds）是一系列特定值的字段集合，通常每个字段都包括一个名称和值。如果包含一个未命名的值，这个值表示指定的最大值。如果只包含了名称而不定义值，只能用来指代状态值，不能在实际编码中使用。例如，enum{red(0), green(1), (255)}color。枚举变量大小为能容纳最大枚举值的最小字节数。</p>
 </div><div id="_c1b492c0-59b3-f1ce-de10-4079caabfa34"><h3><span class="caption-label">8<span class="number-delim">.</span>2<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>结构类型</h3><p id="_f45e2cd7-d126-c039-941c-00d2d7927a0b">结构类型（Constructed Types）用 struct 来定义。struct 中的字段按照先后顺序串联起来进行编码。如果一个 struct 包含于另一个 struct 中，则可省略该 struct 的名字。</p>
 </div><div id="_76ad3247-7d1d-af01-b696-d37bf5521347"><h3><span class="caption-label">8<span class="number-delim">.</span>2<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>变体类型</h3><p id="_3ec6644a-aa42-07c1-3729-2d4a7190d04d">变体（Variants）类型用 select、case 来定义，用于定义依赖外部信息而变化的结构，类似于 C 语言中的 union 或 ASN.1 的 CHOICE。</p>
-</div></div><div id="_194b27a6-6fd3-ff33-ac54-1b576d18ee52"><h2><span class="caption-label">8<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>记录层协议</h2><div id="_ea012d97-24a7-d4fc-f376-4a2d50accc2a"><h3><span class="caption-label">8<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_3991e859-e4b0-ab93-c721-1e9b703f4635">记录层协议是分层次的，每一层都包括长度字段、描述字段和内容字段。记录层协议接收将要被传输的消息，将数据分块、压缩（可选）、计算 HMAC、加密，然后传输。接收到的数据经过解密、验证、解压缩（可选）、重新封装然后传送给高层应用。</p>
-<p id="_383e5784-0cef-e5e3-03d3-8b5f765d641a">记录层协议包括，握手，报警，密码规格变更和网关到网关协议。为了支持协议的扩展，记录层协议可支持其他的记录类型。任何新的记录类型都应在针对上述类型分配的内容类型值之外去分配。如果接收到一个不能识别的记录类型应忽略。</p>
+</div></div><div id="_d486b6f6-8339-5155-0512-a810b77939bd"><h2><span class="caption-label">8<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>记录层协议</h2><div id="_514d80d8-4711-1f57-e938-c9f6310f00a3"><h3><span class="caption-label">8<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_3991e859-e4b0-ab93-c721-1e9b703f4635">记录层协议是分层次的，每一层都包括长度字段、描述字段和内容字段。记录层协议接收将要被传输的消息，将数据分块、压缩（可选）、计算 HMAC、加密，然后传输。接收到的数据经过解密、验证、解压缩（可选）、重新封装然后传送给高层应用。</p>
+<p id="_069083ae-8872-cd90-e11e-69460c0fbe7e">记录层协议包括：握手，报警，密码规格变更和网关到网关协议。为了支持协议的扩展，记录层协议可支持其他的记录类型。任何新的记录类型都应在针对上述类型分配的内容类型值之外去分配。如果接收到一个不能识别的记录类型应忽略。</p>
 </div><div id="_920a1716-6eb2-dae7-4ac9-bd439b22f90b"><h3><span class="caption-label">8<span class="number-delim">.</span>3<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>连接状态</h3><p id="_3dbf4b62-755c-3720-a6e4-004745fc2e80">连接状态是记录层协议的操作环境。包括四种典型的连接状态：当前读与写状态，未决的读与写状态。其中，读表示接收数据，写表示发送数据。所有记录都是在当前读与写状态下处理的。未决状态的安全参数可由握手协议设定，而密码规格变更消息可使未决状态变为当前状态。除了最初的当前状态外，当前状态应包含经过协商的安全参数。</p>
 <p id="_34835b73-e801-e97b-0388-db70f0e823c9">连接状态的安全参数结构如下：</p>
 <p id="_59fb316b-c73e-2911-773e-8dc0a4a04616">struct {</p>
@@ -4439,7 +4622,7 @@ h1.gb-cover-title::after {
 
 </figure>
 <p id="_4cb74ef5-65aa-3f07-238d-2c9832dafd9c">} ChangeCipherSpec;</p>
-</div><div id="_af9357ed-04b6-af71-e17a-bc3ee06ddace"><h2><span class="caption-label">8<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>报警协议</h2><div id="_ac011460-9ebd-9e5e-e448-c83e281f59ab"><h3><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>结构定义</h3><p id="_c1cc488e-00f9-646a-4063-aefff23534fd">报警协议用于关闭连接的通知以及对整个连接过程中出现的错误进行报警。其中关闭通知由发起者发送，错误报警由错误的发现者发送。该协议由一条消息组成，该消息用当前的压缩算法压缩并用当前的密码规格加密，如果是首次协商，该消息为明文。</p>
+</div><div id="_26f91c3b-7f52-e0af-0b86-86081feb0ee6"><h2><span class="caption-label">8<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>报警协议</h2><div id="_a254e26b-1ff5-a6fa-c1a3-a3b9a5c5a297"><h3><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>结构定义</h3><p id="_c1cc488e-00f9-646a-4063-aefff23534fd">报警协议用于关闭连接的通知以及对整个连接过程中出现的错误进行报警。其中关闭通知由发起者发送，错误报警由错误的发现者发送。该协议由一条消息组成，该消息用当前的压缩算法压缩并用当前的密码规格加密，如果是首次协商，该消息为明文。</p>
 <p id="_0c369113-635c-29ea-e350-b88656511e2c">报警消息的长度为两个字节，分别为报警级别和报警内容。</p>
 <p id="_71de3c84-f811-2a12-3df5-bea25a72487c">报警消息结构定义如下：</p>
 <p id="_e0534a80-ed1b-3096-d449-93aadab89d80">enum { warning(1), fatal(2), (255) } AlertLevel;</p>
@@ -4540,8 +4723,8 @@ h1.gb-cover-title::after {
 <figcaption><span class="caption-label"><span class="element-label">图</span>62</span></figcaption>
 
 </figure>
-<figure id="_660e5d30-6411-bb26-35f4-03608ac98dad" class="figure">
-<pre id="_63946e9d-b008-73ea-cb6c-925812543215">decyrpt_error(51),</pre>
+<figure id="_e7d81579-37dc-483f-189a-0304b6de756b" class="figure">
+<pre id="_3bf2dfbc-4dc6-4b60-15ab-7f8fbdad3240">decrypt_error(51),</pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>63</span></figcaption>
 
@@ -4656,7 +4839,7 @@ h1.gb-cover-title::after {
 <p id="_062bdf12-3638-6b60-befc-fc307180c177">如果客户端和服务端决定重用之前的会话，可不必重新协商安全参数。客户端发送客户端 hello 消息，并且带上要重用的会话标识。如果服务端有匹配的会话存在，服务端则使用相应的会话状态接受连接，发送一个具有相同会话标识的服务端 hello 消息。然后客户端和服务端各自发送密码规格变更消息和握手结束消息。至此握手过程结束，服务端和客户端可开始数据安全传输。如果服务端没有匹配的会话标识，服务端会生成一个新的会话标识进行一个完整的握手过程。</p>
 <p id="_a5971394-521f-3648-d1f3-9e431979b446">会话重用的握手消息流程见图 2。</p>
 <p id="_8997ee84-1d82-e1c0-38b7-d4c0e68f4192">[FIGURE] 图 2 重用的握手消息流程</p>
-</div><div id="_63dc7eea-a41f-5262-b53d-b89088e5a937"><h3><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>握手协议</h3><div id="_16374b98-9dc3-b09f-6984-68c983c778ef"><h4><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.4.5.1 结构定义</h4><p id="_8f6ad4d6-80df-ec0f-b637-c436118f9a7c">握手协议是在记录层协议之上的协议，用于协商安全参数。握手协议的消息通过记录层协议传输。</p>
+</div><div id="_3dc591d1-8165-5ee2-3312-381118ee49cd"><h3><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>握手协议</h3><div id="_16374b98-9dc3-b09f-6984-68c983c778ef"><h4><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.4.5.1 结构定义</h4><p id="_8f6ad4d6-80df-ec0f-b637-c436118f9a7c">握手协议是在记录层协议之上的协议，用于协商安全参数。握手协议的消息通过记录层协议传输。</p>
 <p id="_ec34eebe-6d39-48e5-bbe5-86312f6c9470">握手消息结构定义如下：</p>
 <p id="_dba416e9-5594-2e76-c9cf-28a4e7c75ee2">struct {</p>
 <figure id="_86b36e3c-4f3a-b717-43bb-0a17f2ce42ad" class="figure">
@@ -5459,7 +5642,7 @@ h1.gb-cover-title::after {
 <p id="_ab1fcae6-6e61-ad23-0e1a-bb163a9410c3">客户端所支持的版本号。服务端要检查这个值是否跟客户端 hello 消息中所发送的值相匹配。</p>
 <p id="_c9fced12-efb5-79e4-d2dc-6d29c329d73b">2) random</p>
 <p id="_1be3ca79-dc35-c161-cc13-e74d1f507ad8">46 字节的随机数。</p>
-</div><div id="_ae3a9406-982c-38cb-0903-fcb6b80ae486"><h4><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>5<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>6.4.5.9 Certificate Verify 消息</h4><p id="_05a5a3b2-802f-754c-feb5-9b5d1f6e0f10">本消息为证书校验消息。</p>
+</div><div id="_1c2e2309-16bb-71ef-acd2-41b75c27d8aa"><h4><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>5<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>6.4.5.9 Certificate Verify 消息</h4><p id="_05a5a3b2-802f-754c-feb5-9b5d1f6e0f10">本消息为证书校验消息。</p>
 <p id="_b61b33a3-df07-58df-d790-fc2cdd8845ae">该消息用于鉴别客户端是否为证书的合法持有者，只有 Client Certificate 消息发送时才发送此消息，紧随于客户端密钥交换消息之后。</p>
 <p id="_f4d5b41b-f10c-0bde-9ab0-851964c79eef">证书校验消息的数据结构如下：</p>
 <p id="_84ab6221-c8d5-825c-f611-ea06238f1563">struct {</p>
@@ -5601,7 +5784,7 @@ h1.gb-cover-title::after {
 
 </figure>
 <p id="_7ff147d6-b8a2-5cfc-b4d3-7890e6a3b5a4">} Signature;</p>
-<p id="_2f56636a-ce98-1226-2cad-fc86ee4be242">sm3_hash 和 sha256_hash 是指 hash 运算的结果，运算的内容是自客户端 hello 消息开始直到本消息为止（不包括本消息）的所有与握手有关的消息（加密证书要也在签名计算中），包括握手消息的类型和长度域。</p>
+<p id="_5edd7c9c-2b7d-e599-58e4-3b7d5372bde6">sm3_hash 和 sha256_hash 是指 hash 运算的结果，运算的内容是自客户端 hello 消息开始直到本消息为止（不包括本消息）的所有与握手有关的消息（加密证书要包在签名计算中），包括握手消息的类型和长度域。</p>
 <p id="_f594539a-8a5b-f1cd-f62a-217054084a6f">当使用 SM2 算法签名时，使用客户端的签名密钥，应符合 GM/T 0009 和 GM/T 0010。</p>
 </div><div id="_3b98e435-798f-2b8b-33d6-f34a7618351c"><h4><span class="caption-label">8<span class="number-delim">.</span>6<span class="number-delim">.</span>5<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>6.4.5.10 Finished 消息</h4><p id="_448ff938-63b3-6b74-93f4-778dd9029539">本消息为握手结束消息。</p>
 <p id="_ccb6a2be-6b3c-2f65-56ba-73d67a92d54f">服务端和客户端各自在密码规格变更消息之后发送本消息，用于验证密钥交换过程是否成功，并校验握手过程的完整性。</p>
@@ -6053,7 +6236,7 @@ h1.gb-cover-title::after {
     <mo>]</mo>
   </mrow>
 </math></span></p>
-</div></div><div id="_9abcc079-9818-60e7-011f-027e76e8928e"><h2><span class="caption-label">8<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>网关到网关协议</h2><div id="_86228273-1bc6-955a-031e-234150f417cd"><h3><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_5e8a79a9-916d-cff8-114c-ad746d92c9e4">网关到网关协议定义了 SSL VPN 之间建立网关到网关的传输层隧道，对 IP 数据报文进行安全传输时所采用的报文格式（包括控制报文与数据报文），以及控制报文交换过程和数据报文封装过程。网关到网关协议采用记录层协议作为底层的承载协议，和握手协议在同一层次，使用 80 作为协议类型编号，详见 6.3.3.2。网关到网关协议在当前的连接状态之下进行传输数据的处理。</p>
+</div></div><div id="_1debdfce-ea36-51f4-19de-36358c2f1824"><h2><span class="caption-label">8<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>网关到网关协议</h2><div id="_86228273-1bc6-955a-031e-234150f417cd"><h3><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_5e8a79a9-916d-cff8-114c-ad746d92c9e4">网关到网关协议定义了 SSL VPN 之间建立网关到网关的传输层隧道，对 IP 数据报文进行安全传输时所采用的报文格式（包括控制报文与数据报文），以及控制报文交换过程和数据报文封装过程。网关到网关协议采用记录层协议作为底层的承载协议，和握手协议在同一层次，使用 80 作为协议类型编号，详见 6.3.3.2。网关到网关协议在当前的连接状态之下进行传输数据的处理。</p>
 </div><div id="_c8cfde2d-2a34-1c96-4d1f-09959b1a7a37"><h3><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>协议报文格式</h3><p id="_9a956cf1-bae2-69d5-758b-4e59cde525a1">网关到网关协议包括两种协议报文，控制报文和数据报文。定义如下：</p>
 <p id="_b4c871d1-f421-0c9c-bb68-00e137583583">enum { command(0), data(1), (255) } Site2SiteContentType;</p>
 <p id="_e802adca-b44b-790a-9fce-d02d94b22098">struct {</p>
@@ -6200,9 +6383,9 @@ h1.gb-cover-title::after {
 <p id="_a70180e0-a990-338e-fbef-d860fc9151ea">网关到网关数据报文，内容为原始的完整 IP 报文。</p>
 </div><div id="_e7850003-f4bb-3f35-d17d-7b4a10c47398"><h3><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>控制报文交换过程</h3><p id="_d60a7ae3-3673-5ccf-f253-1d85885b7571">控制报文的交换过程由通信双方的任何一方发起，通知对方自己所保护的网络信息。在握手协议完成之后可发送控制报文，使用握手协议协商好的安全参数保护控制报文。</p>
 <p id="_c525529e-ae47-e2b1-dfcc-3ef04224c9d6">在网关到网关的数据报文传输过程中，如果接收到新的传递保护域的控制报文，将触发该连接的重用过程，详见 6.4.4。</p>
-</div><div id="_6352d74e-4c50-2bf6-6a23-60688f5fa1f6"><h3><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>数据报文出入站过程</h3><p id="_204985f8-9281-b47c-2af5-1b429475eeb5">SSL VPN 网关之间通过握手协议建立 SSL 连接，并将该连接与本地和对端的保护域进行绑定。出入站的 IP 报文应与对端和本地的保护域进行匹配。本地和对端保护域可通过控制报文获取，也可人工配置。</p>
-<div id="_fedeba1c-be36-5b99-a11f-a24785feb9d6"><h4><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.6.4.1 出站报文处理</h4><p id="_d2a5308f-095c-2679-ac62-60577744e1c0">本地保护域内的 IP 报文在通过 SSL VPN 转发时，SSL VPN 根据该报文的目 的 IP 地址和源 IP 地址信息查找匹配的对端保护域及本地保护域，获取相应的有效 SSL 连接。然后将整个 IP 报文作为记录层的数据内容封装在该连接的记录层之上，通过记录层传送，封装格式详见 6.3.3。如果没有相应的有效连接，则触发新的握手过程或者该连接的重用过程，详见 6.4.4，协商建立或者更新相应的连接。如果查找不到相应的保护域，根据本地安全策略丢弃该报文或者进行其他处理。</p>
-</div><div id="_2c1d575b-d69f-fde2-e687-029b025f2059"><h4><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>6.6.4.2 入站报文处理</h4><p id="_ef81c93d-e499-836b-f661-de5db376f183">对入站的数据报文进行解密、校验、解压缩操作，然后对于恢复出的 IP 报文，首先根据目 的 IP 地址和源 IP 地址信息查找匹配的本地保护域及对端保护域，并检查和该 SSL 连接的绑定关系是否一致，对于查找到对应保护域并符合绑定关系的 IP 报文，进行路由和转发。如果查找不到相应的保护域或者不符合绑定关系的 IP 报文，根据本地安全策略丢弃该报文或者进行其他处理。</p>
+</div><div id="_bad3720c-ea47-faf5-664b-79943ee842f1"><h3><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>数据报文出入站过程</h3><p id="_204985f8-9281-b47c-2af5-1b429475eeb5">SSL VPN 网关之间通过握手协议建立 SSL 连接，并将该连接与本地和对端的保护域进行绑定。出入站的 IP 报文应与对端和本地的保护域进行匹配。本地和对端保护域可通过控制报文获取，也可人工配置。</p>
+<div id="_f7f48a0f-a2b0-e818-c1b7-9259092f66ce"><h4><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.6.4.1 出站报文处理</h4><p id="_797b3723-78d8-ce13-2b56-32e6c294cb4d">本地保护域内的 IP 报文在通过 SSL VPN 转发时，SSL VPN 根据该报文的目的 IP 地址和源 IP 地址信息查找匹配的对端保护域及本地保护域，获取相应的有效 SSL 连接。然后将整个 IP 报文作为记录层的数据内容封装在该连接的记录层之上，通过记录层传送，封装格式详见 6.3.3。如果没有相应的有效连接，则触发新的握手过程或者该连接的重用过程，详见 6.4.4，协商建立或者更新相应的连接。如果查找不到相应的保护域，根据本地安全策略丢弃该报文或者进行其他处理。</p>
+</div><div id="_bf483505-806f-fa6c-d7fe-42b236d2a38e"><h4><span class="caption-label">8<span class="number-delim">.</span>8<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>6.6.4.2 入站报文处理</h4><p id="_eb8d1cb3-e9a0-34d1-6d4c-ae2fbfe9a9cf">对入站的数据报文进行解密、校验、解压缩操作，然后对于恢复出的 IP 报文，首先根据目的 IP 地址和源 IP 地址信息查找匹配的本地保护域及对端保护域，并检查和该 SSL 连接的绑定关系是否一致，对于查找到对应保护域并符合绑定关系的 IP 报文，进行路由和转发。如果查找不到相应的保护域或者不符合绑定关系的 IP 报文，根据本地安全策略丢弃该报文或者进行其他处理。</p>
 </div></div></div></div><div id="_f1b65371-db76-78b2-cb64-ccb8a360bfb3"><h1><span class="caption-label">9</span><span class="caption-delim">  </span>产品要求</h1><div id="_2a70cef1-f876-c3f8-9f72-775141249817"><h2><span class="caption-label">9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>产品功能要求</h2><div id="_09d6e9db-9520-d4c4-b52d-930cc6f61dba"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>工作模式</h3><p id="_e3d90eb6-b975-7515-3ae2-94422f1bad3f">SSL VPN 产品工作模式分为客户端-服务端模式和网关-网关模式两种。其中客户端-服务端模式是必备模式，网关-网关模式是可选模式，两种模式都应按照第 6 章的要求正确实现。</p>
 </div><div id="_de908df2-0ad4-0559-45f4-41af656c07d4"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>随机数功能</h3><p id="_06167c17-4803-6459-3e35-2b62eff32196">SSL VPN 产品应具有随机数生成功能，其随机数应由多路硬件噪声源产生。</p>
 </div><div id="_bf7b679b-2b2b-c3bf-17c5-2dc36280b027"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密钥交换</h3><p id="_ba21be43-5729-3b60-2777-142175e21948">SSL VPN 产品应具有密钥交换功能，通过协商产生工作密钥。</p>
@@ -6238,15 +6421,15 @@ h1.gb-cover-title::after {
 <p id="_cb048cbf-5095-d977-205a-346c5885e959">使用错误口令或非法身份登录的次数限制应小于或等于 8。</p>
 </div><div id="_41cde993-94ca-66df-f6fd-b8d41d0402ab"><h4><span class="caption-label">9<span class="number-delim">.</span>3<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>7.3.2.3 设备管理</h4><div id="_89a2189e-5662-7c92-0122-533456017b88"><h5><span class="caption-label">9<span class="number-delim">.</span>3<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.3.2.3.1 设备初始化</h5><p id="_024e0531-5cf3-6ffe-e763-6d71c78eb8c8">SSL VPN 产品的初始化，除必须由厂商进行的操作外，系统配置、密钥的生成和管理、管理员的产生均应由用户完成。</p>
 </div><div id="_be32d283-9730-abd2-d36d-35ac24bb85bc"><h5><span class="caption-label">9<span class="number-delim">.</span>3<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>7.3.2.3.2 设备自检</h5><p id="_0e67d01a-ccf0-b285-2403-791809dd9cd2">应对密码运算部件、关键部件（包括随机数生成器等）进行正确性检查、敏感信息进行完整性检查，在检查不通过时应报警并停止工作。</p>
-</div></div></div></div></div><div id="_609fdd5f-eb34-31d5-b362-6f31f97a9bc1"><h1><span class="caption-label">10</span><span class="caption-delim">  </span>产品检测</h1><div id="_551df748-e9ee-a2cc-c9f6-e5fa9afd71a7"><h2><span class="caption-label">10<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>产品功能检测</h2><div id="_72f5e167-1908-0e51-7276-9408a25836d6"><h3><span class="caption-label">10<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>工作模式</h3><p id="_04deb71d-9fe2-b21e-c7ce-31cbea1ed070">在客户端-服务端工作模式下，客户端应能通过服务端访问到受保护内网服务器。在网关-网关工作模式下，一个网关保护的客户主机应能访问到另一个网关保护的内网服务器。检测结果应符合 7.1.1 的要求。</p>
+</div></div></div></div></div><div id="_37e5f728-168a-cf3f-3db9-508f3e3ea20e"><h1><span class="caption-label">10</span><span class="caption-delim">  </span>产品检测</h1><div id="_551df748-e9ee-a2cc-c9f6-e5fa9afd71a7"><h2><span class="caption-label">10<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>产品功能检测</h2><div id="_72f5e167-1908-0e51-7276-9408a25836d6"><h3><span class="caption-label">10<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>工作模式</h3><p id="_04deb71d-9fe2-b21e-c7ce-31cbea1ed070">在客户端-服务端工作模式下，客户端应能通过服务端访问到受保护内网服务器。在网关-网关工作模式下，一个网关保护的客户主机应能访问到另一个网关保护的内网服务器。检测结果应符合 7.1.1 的要求。</p>
 </div><div id="_671c75ff-b8df-8837-adc0-6d86f1119778"><h3><span class="caption-label">10<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>随机数功能</h3><p id="_af71827f-aa9a-bf0d-89a5-cf1bbe197149">按照 GM/T 0005 的要求对随机数进行检测，检测结果应符合 7.1.2 的要求。</p>
 </div><div id="_b36d5d77-38a6-f2cd-8e2e-f60768d09994"><h3><span class="caption-label">10<span class="number-delim">.</span>1<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密钥交换</h3><p id="_0a85945e-5128-0914-749b-96c1e0560224">密钥交换协议应按照 6.4 的要求进行。检测结果应符合 7.1.3 的要求。</p>
 </div><div id="_79d6b10c-d75b-f448-cf6c-371d28096063"><h3><span class="caption-label">10<span class="number-delim">.</span>1<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>安全报文传输</h3><p id="_c71911be-31d4-bcc2-4ed9-3e895959411b">安全报文封装协议应按照 6.3 的要求进行。检测结果应符合 7.1.4 的要求。</p>
 </div><div id="_724cc27c-ac42-9ac5-f9b9-30b43ddbb6f6"><h3><span class="caption-label">10<span class="number-delim">.</span>1<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>访问控制</h3><p id="_b5a39120-c811-c54d-00d0-1d2ec655855b">从客户端访问服务端保护的内网服务器，应只能访问到授权的资源。检测结果应符合 7.1.5 的要求。</p>
 </div><div id="_9a0fcc40-d075-b351-c3f1-5f97b7254a59"><h3><span class="caption-label">10<span class="number-delim">.</span>1<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>密钥更新</h3><p id="_954b8515-d519-4489-c7f3-b503c432d5ae">密钥更新应按照 6.5 的要求进行。检测结果应符合 7.1.6 的要求。</p>
-</div></div><div id="_7676a56e-da96-93ce-1e69-79c2ed46e576"><h2><span class="caption-label">10<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>产品性能检测</h2><div id="_0cbb77ae-e8ae-3e77-5911-75fbd907510f"><h3><span class="caption-label">10<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>最大并发连接数</h3><p id="_75011818-077c-5779-0f92-201894011569">最大并发连接数是指在同一时刻能与服务器进行交互的连接的最大数量。在检测平台模拟多个客户端行为，与服务端进行 TLCP 连接并保持，然后不断增加客户端，并重复此过程，直到无法建立并保持连接为止。取已经接入的 TLCP 连接数目为测试结果。</p>
+</div></div><div id="_103c949a-17fe-b334-9278-94c826a6c9a8"><h2><span class="caption-label">10<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>产品性能检测</h2><div id="_0cbb77ae-e8ae-3e77-5911-75fbd907510f"><h3><span class="caption-label">10<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>最大并发连接数</h3><p id="_75011818-077c-5779-0f92-201894011569">最大并发连接数是指在同一时刻能与服务器进行交互的连接的最大数量。在检测平台模拟多个客户端行为，与服务端进行 TLCP 连接并保持，然后不断增加客户端，并重复此过程，直到无法建立并保持连接为止。取已经接入的 TLCP 连接数目为测试结果。</p>
 </div><div id="_a8ab4cbc-f237-3006-35db-7f5b60cd234a"><h3><span class="caption-label">10<span class="number-delim">.</span>2<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>每秒新建连接数</h3><p id="_cb7e8f9c-36e8-c435-1292-44764c0f725a">在检测平台模拟多个客户端行为，并发与服务端建立 TLCP 会话。重复此过程一段时间，取每秒建立 SSL 会话数目的平均值作为测试结果。</p>
-</div><div id="_264bdf4b-0dd9-ea2e-4d43-db380c7863f0"><h3><span class="caption-label">10<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>最大并发用户数</h3><p id="_3c209bc3-57da-a763-506f-f19dde982148">最大并发用户数是指在同一时刻能与服务器进行交互的在线用户的最大数量。这些用户的最大特征是和服务器产生了交互，这种交互既可以是单向的传输数据，也可以是双向的传送数据。在检测平台模拟多个客户端行为，与服务端建立 TLCP 会话，在这个会话上，从内网服务器下载 512 字节页面的数据，并在内网服务器上设置页面延时，以保证在整个负载增加的过程中每一个会话均被保持且有数据通过。然后，不断增加客户端，并重复此过程，取负载稳定期的平均并发会话数作为测试结果。</p>
+</div><div id="_0c603a95-1a19-36f5-c2f9-ee484898d44b"><h3><span class="caption-label">10<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>最大并发用户数</h3><p id="_2212072d-668f-faf8-b749-d1c72c30b18a">最大并发用户数是指在同一时刻能与服务器进行交互的在线用户的最大数量。这些用户的最大特征是和服务器产生了交互，这种交互既可以是单向的传输数据，也可以是双向的传送数据。在检测平台模拟多个客户端行为，与服务端建立 TLCP 会话，在这个会话上，从内网服务器下载 512 字节页面的数据，并在内网服务器上设置页面延迟，以保证在整个负载增加的过程中每一个会话均被保持且有数据通过。然后，不断增加客户端，并重复此过程，取负载稳定期的平均并发会话数作为测试结果。</p>
 </div><div id="_f73db4cb-a473-7a1e-5c1e-5228f2619fa1"><h3><span class="caption-label">10<span class="number-delim">.</span>2<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>加解密吞吐率</h3><p id="_c368c7d2-8c9b-601b-ff7b-d26b96a51881">在检测平台模拟多个客户端行为，与服务端建立 TLCP 会话。在这个会话上，从内网服务器下载 1MB 数据，重复以上步骤，直到每个用户成功下载 20MB 大小的数据。然后向内网服务器上传 1MB 数据，重复以上步骤，直到每个用户成功上传 20MB 大小的数据。取内网服务器收发数据的平均速率作为测试结果。</p>
 </div></div><div id="_39546233-a4cd-b72d-fa0a-f0eb626b7679"><h2><span class="caption-label">10<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>安全管理检测</h2><div id="_951098ca-0905-ea85-eda7-cf2cafb27a75"><h3><span class="caption-label">10<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>安全检测</h3><div id="_5e02c469-9352-d9d8-2ca0-45bc3ed6ecbc"><h4><span class="caption-label">10<span class="number-delim">.</span>3<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>8.3.1.1 密钥安全</h4><p id="_ce9a517e-cadf-dfa0-d1c3-83164c577e3c">对密钥进行管理以确保密钥安全。在被测设备的管理界面上进行设备密钥的产生或导入、备份和恢复以及更新操作。密钥的检测结果应符合 7.3.1.1 的要求。</p>
 </div><div id="_c1a2e489-7a86-396d-249b-35381d960bd5"><h4><span class="caption-label">10<span class="number-delim">.</span>3<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>8.3.1.2 数据配置安全</h4><p id="_d634d75a-cd14-d1d0-b84f-097fe807287a">所有的配置数据应保证其在设备中的完整性、可靠性。应有管理界面对配置数据进行配置和管理，管理员进入管理界面应通过身份鉴别。检测结果应符合 7.3.1.2 的要求。</p>
@@ -6257,7 +6440,7 @@ h1.gb-cover-title::after {
 </div><div id="_8f6d46da-96be-288b-d69b-77df9921040b"><h4><span class="caption-label">10<span class="number-delim">.</span>3<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>8.3.2.3 设备管理</h4><div id="_df197876-4b61-ec57-a3b3-8a35cca89923"><h5><span class="caption-label">10<span class="number-delim">.</span>3<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>8.3.2.3.1 设备初始化</h5><p id="_f2634972-d711-dd87-3354-1ea911a042a0">对设备进行初始化操作，结果应符合相应产品规范的要求。检测结果应符合 7.3.2.3.1 的要求。</p>
 </div><div id="_4a887156-0042-7fe7-6b39-660b1986dc5a"><h5><span class="caption-label">10<span class="number-delim">.</span>3<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>8.3.2.3.2 设备自检</h5><p id="_91b60557-6363-589d-6a90-cb1e2767d29f">对设备进行自检操作，产品检测结果应符合相应产品规范的要求。检测结果应符合 7.3.2.3.2 的要求。</p>
 </div></div></div></div></div><div id="_3d27fd57-016e-01a3-4873-1b3de90e04eb"><h1><span class="caption-label">11</span><span class="caption-delim">  </span>判定规则</h1><p id="_df419129-dc76-b938-7c57-e58062a047ff">本文件中，8.1 和 8.3（除 8.3.1.2）中的任意一项不合格，判定为产品密码检测不合格。</p>
-</div><div id="_4e3b3d0f-88d8-c3d4-6254-c908986a218b" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>A</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>扩展字段说明</strong></h1><div id="_b38aa1d7-71e0-dc13-80b3-16576e3acb95"><h2><span class="caption-label">A<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>SNI 服务器名称指示</h2><p id="_f4c82cb7-114c-2729-e331-73476b16f0ec">SNI 扩展字段的定义：</p>
+</div><div id="_3e894f7f-d2a7-7c36-34f0-e58efc856655" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>A</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>扩展字段说明</strong></h1><div id="_b38aa1d7-71e0-dc13-80b3-16576e3acb95"><h2><span class="caption-label">A<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>SNI 服务器名称指示</h2><p id="_f4c82cb7-114c-2729-e331-73476b16f0ec">SNI 扩展字段的定义：</p>
 <p id="_9fa988cc-a390-c657-fc02-3a5e67eacae5">struct {</p>
 <figure id="_2b3135b8-0359-23af-0c24-00abd3abf5aa" class="figure">
 <pre id="_54ee0500-7ae8-437a-745c-862b850196be">NameType name_type;</pre>
@@ -6444,7 +6627,7 @@ h1.gb-cover-title::after {
 <p id="_d5320129-e066-ddbd-91f1-2eefb53f94df">} CertificateStatus;</p>
 <p id="_ccc68f5c-17c4-4c99-29ad-5544ebe88951">opaque OCSPResponse&lt;1..2^24-1&gt;;</p>
 <p id="_718c069c-7d62-860d-2993-e0cb19479f04">其中，OCSPResponse 应包括完整的 OCSP 应答内容。</p>
-</div><div id="_be7ca6fd-0e65-f0cd-7a69-35d733a0ef95"><h2><span class="caption-label">A<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>Supported Elliptic Curves 支持的椭圆曲线</h2><p id="_048c450d-7aa4-c2da-17f4-c6ee8a0af137">Supported Elliptic Curves 定义：</p>
+</div><div id="_bb90e23c-4359-9815-1be2-39cf150e0509"><h2><span class="caption-label">A<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>Supported Elliptic Curves 支持的椭圆曲线</h2><p id="_048c450d-7aa4-c2da-17f4-c6ee8a0af137">Supported Elliptic Curves 定义：</p>
 <p id="_3697be4e-b85d-932d-53de-1c066c7215e3">enum {</p>
 <figure id="_5f9ddd5c-ac21-125f-45c6-a65b41ec88f8" class="figure">
 <pre id="_cbe2aacf-c1a9-5a11-9e0a-dcc457fc6bf9">deprecated(1..22),</pre>
@@ -6458,14 +6641,14 @@ h1.gb-cover-title::after {
 <figcaption><span class="caption-label"><span class="element-label">图</span>A<span class="number-delim">。</span>28</span></figcaption>
 
 </figure>
-<figure id="_53f24a25-5c2d-f8b2-655f-e454e81d3267" class="figure">
-<pre id="_e7083116-1289-9c4d-2320-f0da3e4bca5f">reserved ({0xFE00..0xFFFE}),</pre>
+<figure id="_dd326543-c667-70f6-da73-64797f7c9533" class="figure">
+<pre id="_aa6d2ff8-5145-a89c-0112-9fd8027261c2">reserved (0xFE00..0xFEFF),</pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>A<span class="number-delim">。</span>29</span></figcaption>
 
 </figure>
-<figure id="_0f6691fb-5054-92c6-e288-c2e05f1fc8ee" class="figure">
-<pre id="_9b0dae4c-6fa5-1d56-8f23-024c44f696f4">deprecated ({0xFF01..0xFF02}),</pre>
+<figure id="_9d6f987b-4b8e-d6a7-e02c-94cc50952e66" class="figure">
+<pre id="_a3996646-ee2f-6e9d-9b3c-c379b858bbc6">deprecated(0xFF01..0xFF02),</pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>A<span class="number-delim">。</span>30</span></figcaption>
 
@@ -6486,7 +6669,7 @@ h1.gb-cover-title::after {
 </figure>
 <p id="_9aafffde-6877-2a9f-0a43-b61631b2b610">} NamedCurveList;</p>
 <p id="_01889169-83df-080b-bd42-cb121820229a">服务器应从客户端支持的椭圆曲线列表中选择一个曲线进行后续的握手流程。</p>
-</div><div id="_871e5079-7d49-65e0-7ed0-6033d8f0518d"><h2><span class="caption-label">A<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>Signature Algorithm 签名算法</h2><p id="_58c7be5e-0ebe-6d2f-7360-d654415f1bc6">Signature Algorithm 定义：</p>
+</div><div id="_55d3b564-2242-7930-2382-43a5bb27a303"><h2><span class="caption-label">A<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>Signature Algorithm 签名算法</h2><p id="_58c7be5e-0ebe-6d2f-7360-d654415f1bc6">Signature Algorithm 定义：</p>
 <p id="_fc7b28f1-37d2-c2a5-8b6a-54095f9780e8">enum {</p>
 <figure id="_40d06986-fe6a-a030-465c-343f1a54b6af" class="figure">
 <pre id="_91b021a6-7ca3-b90a-45c3-988fad3c1891">none(0), sha224(3), sha256(4), sha384(5),</pre>
@@ -6518,7 +6701,7 @@ h1.gb-cover-title::after {
 <p id="_02bf3b92-09e6-7203-5ea4-d9823b118ba0">} SignatureAndHashAlgorithm;</p>
 <p id="_d6c5d02e-7672-a934-7efd-0fb9dd2c33b9">SignatureAndHashAlgorithm</p>
 <p id="_410957b9-a6d6-2b3c-fa1b-fe7105d195ac">supported_signature_algorithms&lt;2..2^16-2&gt;;</p>
-<p id="_90c6e74c-6eb0-1804-9402-2c97f1c2ae2e">客户端在使用商 用密码算法进行协商时，应发送 Signature Algorithm 扩展并指定 HashAlgorithm 为 SM3,指定 SignatureAlgorithm 为 SM2。</p>
+<p id="_e8115d15-f320-df7c-4e89-ebd02c72e3a7">客户端在使用商用密码算法进行协商时，应发送 Signature Algorithm 扩展并指定 HashAlgorithm 为 SM3,指定 SignatrueAlgorithm 为 SM2。</p>
 </div><div id="_ea000232-73f1-a655-e2b0-be2682d80060"><h2><span class="caption-label">A<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>Application Layer Protocol Negotiation 应用层协议协商</h2><p id="_24439c8a-23ac-1eac-0c4b-1a8c948277ec">enum {</p>
 <figure id="_0c11761f-0660-d883-b2a7-de8e205b546c" class="figure">
 <pre id="_22615022-7763-0f92-a2bb-521859858559">application_layer_protocol_negotiation(16), (65535)</pre>
@@ -6587,7 +6770,7 @@ h1.gb-cover-title::after {
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 13:06</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 17:50</span>
   </div>
 </footer>
 

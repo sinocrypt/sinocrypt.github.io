@@ -2384,51 +2384,238 @@ h1.gb-cover-title::after {
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2448,10 +2635,10 @@ h1.gb-cover-title::after {
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/d3197c0066faea17d8930e5fdffca44f61f8627326742ab4780b338de6d8f63b">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0033-2023</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/d3197c0066faea17d8930e5fdffca44f61f8627326742ab4780b338de6d8f63b">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0033-2023</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2537,7 +2724,7 @@ h1.gb-cover-title::after {
 <li class="toc-list-header" data-list="tables"><button class="toc-list-toggle" aria-expanded="false"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="2" width="14" height="12" rx="1"/><line x1="1" y1="6" x2="15" y2="6"/><line x1="1" y1="10" x2="15" y2="10"/><line x1="7" y1="2" x2="7" y2="14"/></svg>Tables <span class="toc-list-count">(2)</span></button></li>
 
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="#_4b1678b8-fecb-9af4-eae2-c63b65c0f7a1" class="toc-link" data-target="_4b1678b8-fecb-9af4-eae2-c63b65c0f7a1">表1　表1 时间戳服务接口的常量定义</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#_e0ccd10a-0394-a62f-9985-e011f67a311c" class="toc-link" data-target="_e0ccd10a-0394-a62f-9985-e011f67a311c">表1　表1 时间戳服务接口的常量定义</a></li>
 
 <li class="toc-list-item toc-tables" style="display:none"><a href="#_c63f226e-bb34-51f1-88bf-11ae95427734" class="toc-link" data-target="_c63f226e-bb34-51f1-88bf-11ae95427734">表A。1　表A.1 时间戳服务接口错误代码定义</a></li>
 
@@ -2548,25 +2735,25 @@ h1.gb-cover-title::after {
 
 
 
-<li class="toc-level-1"><a href="#_15320543-d29d-18ff-9444-c0542ed52c3e" class="toc-link" data-target="_15320543-d29d-18ff-9444-c0542ed52c3e">前　言</a></li>
+<li class="toc-level-1"><a href="#_b8969191-62aa-586e-81b7-872ed37f30c4" class="toc-link" data-target="_b8969191-62aa-586e-81b7-872ed37f30c4">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
 <li class="toc-level-1"><a href="#_6cc5f6f4-431f-29d0-c751-41fb81548f02" class="toc-link" data-target="_6cc5f6f4-431f-29d0-c751-41fb81548f02">1 范　围</a></li>
 
-<li class="toc-level-1"><a href="#_0f839dbc-beeb-c808-0b36-3605ff508f7e" class="toc-link" data-target="_0f839dbc-beeb-c808-0b36-3605ff508f7e">2 规范性引用文件</a></li>
+<li class="toc-level-1"><a href="#_d5fe2cf8-5d74-6648-f313-ddc485151082" class="toc-link" data-target="_d5fe2cf8-5d74-6648-f313-ddc485151082">2 规范性引用文件</a></li>
 
 <li class="toc-level-1"><a href="#_206b0e87-058e-2f82-6e68-8d8f250a531e" class="toc-link" data-target="_206b0e87-058e-2f82-6e68-8d8f250a531e">3 术语和定义</a></li>
 
 <li class="toc-level-1"><a href="#_fe843aa8-d1d3-7f51-ccda-33239824b8dc" class="toc-link" data-target="_fe843aa8-d1d3-7f51-ccda-33239824b8dc">4 缩略语</a></li>
 
-<li class="toc-level-1"><a href="#_3af08399-5021-90c0-9171-91219aa0b450" class="toc-link" data-target="_3af08399-5021-90c0-9171-91219aa0b450">5 标识和常量</a></li>
+<li class="toc-level-1"><a href="#_f9b102f0-4741-39f9-ec75-49f09f147d3e" class="toc-link" data-target="_f9b102f0-4741-39f9-ec75-49f09f147d3e">5 标识和常量</a></li>
 
 <li class="toc-level-2"><a href="#_730f12a1-9531-a66c-73db-0352b726cd3a" class="toc-link" data-target="_730f12a1-9531-a66c-73db-0352b726cd3a">5.1 标识定义</a></li>
 
 <li class="toc-level-2"><a href="#_eba99c9d-b0cc-beb7-fc6c-7716827853f0" class="toc-link" data-target="_eba99c9d-b0cc-beb7-fc6c-7716827853f0">5.2 密码服务接口</a></li>
 
-<li class="toc-level-2"><a href="#_d4333b31-fe9e-829c-09ef-794c8a5ad8b8" class="toc-link" data-target="_d4333b31-fe9e-829c-09ef-794c8a5ad8b8">5.3 时间戳服务接口常量定义</a></li>
+<li class="toc-level-2"><a href="#_ac0bbf2b-ba74-ab31-41c5-aa1606d60deb" class="toc-link" data-target="_ac0bbf2b-ba74-ab31-41c5-aa1606d60deb">5.3 时间戳服务接口常量定义</a></li>
 
 <li class="toc-level-1"><a href="#_5fa6db3f-f5c7-e32f-0b91-e7f436488e7d" class="toc-link" data-target="_5fa6db3f-f5c7-e32f-0b91-e7f436488e7d">6 时间戳服务描述</a></li>
 
@@ -2574,25 +2761,25 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_a1c4b91b-64fb-e415-e2f2-e88ad39fa351" class="toc-link" data-target="_a1c4b91b-64fb-e415-e2f2-e88ad39fa351">6.2 时间戳服务接口的逻辑结构</a></li>
 
-<li class="toc-level-1"><a href="#_f806f970-2137-266e-14ec-ac28ec7582d6" class="toc-link" data-target="_f806f970-2137-266e-14ec-ac28ec7582d6">7 时间戳的请求和响应格式</a></li>
+<li class="toc-level-1"><a href="#_ffd02191-1c39-a36a-c617-1ee7ae8edfc7" class="toc-link" data-target="_ffd02191-1c39-a36a-c617-1ee7ae8edfc7">7 时间戳的请求和响应格式</a></li>
 
-<li class="toc-level-2"><a href="#_2130b03a-9106-12fb-145a-24b04ab71eb5" class="toc-link" data-target="_2130b03a-9106-12fb-145a-24b04ab71eb5">7.1 请求格式</a></li>
+<li class="toc-level-2"><a href="#_4e8ee630-9d8c-6b39-19eb-fb903ca4babc" class="toc-link" data-target="_4e8ee630-9d8c-6b39-19eb-fb903ca4babc">7.1 请求格式</a></li>
 
-<li class="toc-level-2"><a href="#_32509fc3-2bdf-63e2-c1f9-e697563a3764" class="toc-link" data-target="_32509fc3-2bdf-63e2-c1f9-e697563a3764">7.2 响应格式</a></li>
+<li class="toc-level-2"><a href="#_df8f2be2-25bb-3280-4435-b79f8d611a24" class="toc-link" data-target="_df8f2be2-25bb-3280-4435-b79f8d611a24">7.2 响应格式</a></li>
 
-<li class="toc-level-1"><a href="#_78320c9b-ee73-e63f-3082-005b6102cab7" class="toc-link" data-target="_78320c9b-ee73-e63f-3082-005b6102cab7">8 时间戳服务接口的通信方式及格式</a></li>
+<li class="toc-level-1"><a href="#_e3e91fcf-5426-9d5b-b88b-b480553ebbe2" class="toc-link" data-target="_e3e91fcf-5426-9d5b-b88b-b480553ebbe2">8 时间戳服务接口的通信方式及格式</a></li>
 
 <li class="toc-level-2"><a href="#_26f94ae4-31d5-478e-d8ff-f10873295bfb" class="toc-link" data-target="_26f94ae4-31d5-478e-d8ff-f10873295bfb">8.1 电子邮件方式</a></li>
 
 <li class="toc-level-2"><a href="#_258a2f38-3abd-dc10-0065-d301e104c2aa" class="toc-link" data-target="_258a2f38-3abd-dc10-0065-d301e104c2aa">8.2 文件方式</a></li>
 
-<li class="toc-level-2"><a href="#_67dfe624-213d-c398-15ae-6ed668cf0433" class="toc-link" data-target="_67dfe624-213d-c398-15ae-6ed668cf0433">8.3 Socket方式</a></li>
+<li class="toc-level-2"><a href="#_c0efbbba-bf88-31e3-fae8-769ce382680a" class="toc-link" data-target="_c0efbbba-bf88-31e3-fae8-769ce382680a">8.3 Socket方式</a></li>
 
 <li class="toc-level-2"><a href="#_006f7ddb-a1cc-2fcd-3ffe-4cf9a3432cb3" class="toc-link" data-target="_006f7ddb-a1cc-2fcd-3ffe-4cf9a3432cb3">8.4 HTTPS/HTTP方式</a></li>
 
 <li class="toc-level-2"><a href="#_f462bad3-cff5-2924-2296-a85d55299d2e" class="toc-link" data-target="_f462bad3-cff5-2924-2296-a85d55299d2e">8.5 SOAP方式</a></li>
 
-<li class="toc-level-1"><a href="#_adfe65e6-5bf0-9996-1772-2c3a46b80d06" class="toc-link" data-target="_adfe65e6-5bf0-9996-1772-2c3a46b80d06">9 时间戳服务接口组成和功能说明</a></li>
+<li class="toc-level-1"><a href="#_2c959081-9c0b-b9a7-2a4a-81b1a1547ec4" class="toc-link" data-target="_2c959081-9c0b-b9a7-2a4a-81b1a1547ec4">9 时间戳服务接口组成和功能说明</a></li>
 
 <li class="toc-level-2"><a href="#_3bc438d7-2f0d-272c-7461-e227bbab5687" class="toc-link" data-target="_3bc438d7-2f0d-272c-7461-e227bbab5687">9.1 接口组成</a></li>
 
@@ -2600,13 +2787,13 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_d6210fdd-25d1-c914-3e43-ab65247ba822" class="toc-link" data-target="_d6210fdd-25d1-c914-3e43-ab65247ba822">9.3 清除环境函数</a></li>
 
-<li class="toc-level-2"><a href="#_6e650867-f767-03ef-241c-6199a200e156" class="toc-link" data-target="_6e650867-f767-03ef-241c-6199a200e156">9.4 生成时间戳请求</a></li>
+<li class="toc-level-2"><a href="#_97812907-41e3-9ef3-0883-6284354fd442" class="toc-link" data-target="_97812907-41e3-9ef3-0883-6284354fd442">9.4 生成时间戳请求</a></li>
 
-<li class="toc-level-2"><a href="#_3bdc048a-d6b3-902f-bfdf-c3402a191ec5" class="toc-link" data-target="_3bdc048a-d6b3-902f-bfdf-c3402a191ec5">9.5 生成时间戳响应</a></li>
+<li class="toc-level-2"><a href="#_88436be2-d67b-4134-2d48-49a4cd998386" class="toc-link" data-target="_88436be2-d67b-4134-2d48-49a4cd998386">9.5 生成时间戳响应</a></li>
 
 <li class="toc-level-2"><a href="#_f25a2f80-c4f2-9db7-94b8-9a28e59f3709" class="toc-link" data-target="_f25a2f80-c4f2-9db7-94b8-9a28e59f3709">9.6 获取时间戳响应的状态信息</a></li>
 
-<li class="toc-level-2"><a href="#_bd9b485a-40e4-5370-2af5-8f83561fbf25" class="toc-link" data-target="_bd9b485a-40e4-5370-2af5-8f83561fbf25">9.7 验证时间戳有效性</a></li>
+<li class="toc-level-2"><a href="#_93d92ef4-b07f-dddd-d6ee-b902bc0a1d52" class="toc-link" data-target="_93d92ef4-b07f-dddd-d6ee-b902bc0a1d52">9.7 验证时间戳有效性</a></li>
 
 <li class="toc-level-2"><a href="#_366a42fb-1668-c07e-7b8c-0facee955168" class="toc-link" data-target="_366a42fb-1668-c07e-7b8c-0facee955168">9.8 获取时间戳主要信息</a></li>
 
@@ -2614,7 +2801,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-1"><a href="#_b015cdce-535a-551a-2e59-a54612a47cc7" class="toc-link" data-target="_b015cdce-535a-551a-2e59-a54612a47cc7">附录A （规范性） 时间戳服务接口错误代码定义</a></li>
 
-<li class="toc-level-1"><a href="#_2d84089f-7792-f686-66fd-26fd0fd06dd3" class="toc-link" data-target="_2d84089f-7792-f686-66fd-26fd0fd06dd3">附录B （资料性） 时间戳服务接口应用示例</a></li>
+<li class="toc-level-1"><a href="#_e8385337-485b-55cf-15f0-6d961af9c503" class="toc-link" data-target="_e8385337-485b-55cf-15f0-6d961af9c503">附录B （资料性） 时间戳服务接口应用示例</a></li>
 
 
 
@@ -2651,20 +2838,38 @@ h1.gb-cover-title::after {
 <section class="theme-intro" aria-label="Publication notices">
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div><hr class="cover-separator" />
 </section>
-<div id="_15320543-d29d-18ff-9444-c0542ed52c3e"><h1 class="foreword-title">前　言</h1><div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span>&nbsp;本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+<div id="_b8969191-62aa-586e-81b7-872ed37f30c4"><h1 class="foreword-title">前　言</h1><p id="_ec81de78-d90b-bea6-6721-a33803383858">本文件按照GB/T 1.1—2020《标准化工作导则　第1部分：标准化文件的结构和起草规则》的规定起草。</p>
+<p id="_71986700-c706-61aa-dfd1-778eec723402">本文件代替GM/T 0033—2014《时间戳接口规范》，与GM/T 0033—2014相比，除结构调整和编辑性改动外，主要技术变化如下：</p>
+<p id="_faa30af7-b4d7-bbe2-6566-3bb844a1a2c5">a) 增加了规范性引用文件GM/T 0054（见7.1）、GM/T 0081（见7.2）、GM/Z 4001（见第3章）、RFC 5035（见7.1）、RFC 6211（见7.1），删除了规范性引用文件GM/T 0006（见2014年版的5.1）、RFC 3066（见2014年版的7.2），将规范性引用文件GM/T 0010更改为GB/T 35275（见7.1、2014年版的7.2），将规范性引用文件RFC 3369更改为GB/T 31503（见7.2、2014年版的7.2）；</p>
+<p id="_33f3771d-d10b-5bc5-0bfc-0a07a9250d6d">b) 删除了术语“证书认证机构”（见2014年版的3.1）、“密码杂凑算法”（见2014年版的3.2）、“数字签名”（见2014年版的3.3）、“SM2算法”（见2014年版的3.4）、“时间戳”（见2014年版的3.5）、“时间戳系统”（见2014年版的3.6）；</p>
+<p id="_772ebba9-a61b-2505-dea7-c6b2524784a3">c) 增加了缩略语“TSA”“HTTPS”（见第4章、2014年版的第4章）；</p>
+<p id="_383283c2-7ac3-9f2e-4ca9-f1b134ec891d">d) 更改了图1（见6.1、2014年版的6.1）；</p>
+<p id="_a2ebd7ae-9a26-b010-ba3a-bc115b0dc5e2">e) 更改了时间戳请求格式中杂凑算法标识的定义，增加了时间戳响应中对算法保护域的要求（见7.1、7.2、2014年版的7.1、7.2）；</p>
+<p id="_a93559c8-9e94-c023-589b-fbc3e034534c">f) 更改了8.4的名称，由“HTTP方式”改为“HTTPS/HTTP方式”（见8.4、2014年版的8.4）；</p>
+<p id="_aa1a431e-7ff5-e82c-25c4-2d0123766449">g) 增加了“获取时间戳响应状态信息”函数STF_GetTSStatus（见9.7）；</p>
+<p id="_5ae22f13-a85b-a863-3129-3932b88f7992">h) 更改了STF_CreateTSRequest、STF_CreateTSResponse和STF_VerifyTSValidity的参数，用以支持更多的时间戳请求的扩展（见9.4、9.5、9.6、2014年版的9.4、9.5、9.6）；</p>
+<ol id="_6d046f71-362f-5e9a-58a5-b430c3ba7aa0" class="mn-labeled-list">
+  <li id="_cd7ad047-bfe6-f1a1-8d59-d6d629e0897c"><span class="li-label">a)</span><p id="_76144c6f-d105-101b-a5c5-bca7f5f7d65f">增加了时间戳错误码STF_TS_ITEM_NOT_EXIST的定义（见附录A）。</p>
 
-</div>
-<p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
-<p id="_a9362ca9-464b-28dd-4dc0-44cf4875a4d0">本文件由密码行业标准化技术委员会归口。</p>
+</li>
+
+</ol><p id="_0386132c-5b93-4bc3-9038-b800abd7c94a">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p>
+<p id="_fe8d52fa-fa09-7818-113c-c1a8299e4b0d">本文件由密码行业标准化技术委员会提出并归口。</p>
+<p id="_0a62323c-957f-c274-2107-e13a9100c545">本文件起草单位：上海市数字证书认证中心有限公司、北京数字认证股份有限公司、格尔软件股份有限公司、长春吉大正元信息技术股份有限公司、北京海泰方圆科技股份有限公司、无锡江南信息安全工程技术中心、中电科网络安全科技股份有限公司、兴唐通信科技有限公司、上海颐东网络信息有限公司、万达信息股份有限公司、飞天诚信科技股份有限公司、北京华大智宝电子系统有限公司、北京握奇智能科技有限公司、山东得安信息技术有限公司、国家信息安全工程技术研究中心、国家密码管理局商用密码检测中心、三未信安科技股份有限公司。</p>
+<p id="_c24afd1c-ae18-4281-cf9d-a151a24740aa">本文件主要起草人：刘平、刘承、崔久强、李述胜、谭武征、赵丽丽、柳增寿、徐强、李元正、王妮娜、夏东山、李海杰、于华章、陈跃、胡俊义、孔凡玉、袁峰、李志伟、冯晔、王玉林、掌晓愚、李沁芸、郝波、许永欣、王腾飞、胡伯良、李国友、顾伟平。</p>
+<p id="_87865e15-05a4-8239-fbe2-284dc93fcd49">本文件及其所代替文件的历次版本发布情况为：</p>
+<p id="_55ceb0e9-6e4b-5768-c67d-98b5e2df37c6">——2014年首次发布为GM/T 0033—2014；</p>
+<p id="_4bc10dac-d17f-7bb2-e982-eff12ad921ec">——本次为第一次修订。</p>
+<p id="_c02e2579-3dbc-eae0-3f8a-8d24d0c6992b">本文件由密码行业标准化技术委员会提出。</p>
+<p id="_807d72f0-89bb-ae5e-789f-d263640780b0">本文件由密码行业标准化技术委员会归口。</p>
 </div><div id="_d69d6f96-9788-18b5-bda0-ca1374572f0b"><h1>目　次</h1></div><p class="doc-title">
 <span class="title-text">时间戳接口规范</span>
 </p>
 <div id="_6cc5f6f4-431f-29d0-c751-41fb81548f02"><h1><span class="caption-label">1</span><span class="caption-delim">  </span>范　围</h1><p id="_3876a381-217b-4625-668c-eba3eb3ceb7c">本文件规定了时间戳服务接口的请求和响应消息的格式、传输方式和时间戳服务接口函数。</p>
 <p id="_57e4c350-929a-1b35-18d1-d884bf97ab3f">本文件适用于基于公钥密码应用技术体系框架内的时间戳服务相关产品的研制。</p>
-</div><div id="_0f839dbc-beeb-c808-0b36-3605ff508f7e"><h1 class="section-sub"><span class="caption-label">2</span><span class="caption-delim">  </span>规范性引用文件</h1><p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
+</div><div id="_d5fe2cf8-5d74-6648-f313-ddc485151082"><h1 class="section-sub"><span class="caption-label">2</span><span class="caption-delim">  </span>规范性引用文件</h1><p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
 <p id="_f34bee45-11cd-b6d3-ce0c-3678a28d1457">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
-<p id="_4e058a09-af14-f761-5f3d-41c47359308c">GB/T 20520 信息安全技术 公钥基础设施 时间戳规范<br /> GB/T 31503 信息安全技术 电子文件密码应用格式规范<br /> GB/T 35275 信息安全技术 SM2密码算法加密签名消息语法规范<br /> GM/T 0019 通用密码服务接口规范<br /> GM/T 0028 密码模块安全技术要求<br /> GM/T 0081 SM9密码算法加密签名消息语法规范<br /> GM/Z 4001 密码术语<br /> RFC 3161 Internet X.509公钥基础设施时间戳协议（TSP）[Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)]<br /> RFC 5035 增强安全服务（ESS）更新：添加CertID算法支持[Enhanced Security Services (ESS) Update: Adding CertID Algorithm Agilily]<br /> RFC 6211 加密消息语法（CMS）算法标识符保护属性[Cryptographic Message Syntax (CMS) Algorithm Identifier Protection Attribute]</p>
+<p id="_b6e81cc3-8c6d-304e-8190-ec083bb76539">GB/T 20520 信息安全技术 公钥基础设施 时间戳规范<br /> GB/T 31503 信息安全技术 电子文档加密与签名消息语法<br /> GB/T 35275 信息安全技术 SM2密码算法加密签名消息语法规范<br /> GM/T 0019 通用密码服务接口规范<br /> GM/T 0028 密码模块安全技术要求<br /> GM/T 0081 SM9密码算法加密签名消息语法规范<br /> GM/Z 4001 密码术语<br /> RFC 3161 Internet X.509公钥基础设施时间戳协议（TSP）[Internet X.509 Public Key Infrastructure Time-Stamp Protocol (TSP)]<br /> RFC 5035 增强安全服务（ESS）更新：增加CertID算法灵活性[Enhanced Security Services (ESS) Update: Adding CertID Algorithm Agility]<br /> RFC 6211 加密消息语法（CMS）算法标识符保护属性[Cryptographic Message Syntax (CMS) Algorithm Identifier Protection Attribute]</p>
 </div><div id="_206b0e87-058e-2f82-6e68-8d8f250a531e"><h1><span class="caption-label">3</span><span class="caption-delim">  </span>术语和定义</h1><p id="_bfb598b0-3706-39f5-541d-10d5ce1da914">本文件不提供术语和定义。</p>
 <p id="_fb1fbb0f-f228-8b2c-f414-497e4f9b596b">GM/Z 4001界定的以及下列术语和定义适用于本文件。</p>
 <p id="_3ef7e1e4-fb74-eaac-c485-b2a357f790f4">3.1</p>
@@ -2673,16 +2878,16 @@ h1.gb-cover-title::after {
 <p id="_4b3fb642-0a82-15df-eee9-8b30265629df">注：由用户提供文件，时间戳系统给此文件签发时间戳。</p>
 </div><div id="_fe843aa8-d1d3-7f51-ccda-33239824b8dc"><h1><span class="caption-label">4</span><span class="caption-delim">  </span>缩略语</h1><p id="_a72f4f70-e68d-dadd-1d8f-299a6fb0bfac">下列缩略语适用于本文件。</p>
 <p id="_13fd6d82-aa62-65e9-7a1f-08ff943fa9da">DER　可区分编码规则（Distinguished Encoding Rules）<br /> HTTP　超文本传输协议（HyperText Transfer Protocol）<br /> HTTPS　基于安全套接层的超文本传输协议（HyperText Transfer Protocol over Secure Sockets Layer）<br /> MIME　多用途网络邮件扩充协议（Multipurpose Internet Mail Extension）<br /> PKI　公钥基础设施（Public Key Infrastructure）<br /> SOAP　简单对象访问协议（Simple Object Access Protocol）<br /> TSA　时间戳机构（Time Stamp Authority）</p>
-</div><div id="_3af08399-5021-90c0-9171-91219aa0b450"><h1><span class="caption-label">5</span><span class="caption-delim">  </span>标识和常量</h1><div id="_730f12a1-9531-a66c-73db-0352b726cd3a"><h2><span class="caption-label">5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>标识定义</h2><p id="_0c935d31-6543-6eb1-5088-a597e99f7871">使用到的一般常量、标识按照GB/T 20520中的定义。</p>
+</div><div id="_f9b102f0-4741-39f9-ec75-49f09f147d3e"><h1><span class="caption-label">5</span><span class="caption-delim">  </span>标识和常量</h1><div id="_730f12a1-9531-a66c-73db-0352b726cd3a"><h2><span class="caption-label">5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>标识定义</h2><p id="_0c935d31-6543-6eb1-5088-a597e99f7871">使用到的一般常量、标识按照GB/T 20520中的定义。</p>
 </div><div id="_eba99c9d-b0cc-beb7-fc6c-7716827853f0"><h2><span class="caption-label">5<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>密码服务接口</h2><p id="_eb05d4e0-876d-405a-bd5a-c59c15a78d9d">调用的密码服务接口应符合GM/T 0019。</p>
-</div><div id="_d4333b31-fe9e-829c-09ef-794c8a5ad8b8"><h2><span class="caption-label">5<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>时间戳服务接口常量定义</h2><p id="_d9680c2e-8b53-1a76-711b-176c8ea75114">时间戳服务接口的常量定义见表1。</p>
+</div><div id="_ac0bbf2b-ba74-ab31-41c5-aa1606d60deb"><h2><span class="caption-label">5<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>时间戳服务接口常量定义</h2><p id="_d9680c2e-8b53-1a76-711b-176c8ea75114">时间戳服务接口的常量定义见表1。</p>
 <div class="table-scroll-wrapper">
   <div class="table-caption"><span class="caption-label"><span class="element-label">表</span>1</span><span class="caption-delim">　</span>表1 时间戳服务接口的常量定义</div>
-<table id="_4b1678b8-fecb-9af4-eae2-c63b65c0f7a1" class="table-block">
+<table id="_e0ccd10a-0394-a62f-9985-e011f67a311c" class="table-block">
   
   
   <thead><tr><th><p>宏描述</p></th><th><p>预定义值</p></th><th><p>说明</p></th></tr></thead>
-  <tbody><tr><td><p>STF_TIME_OF_STAMP</p></td><td><p>0x00000001</p></td><td><p>签发时间</p></td></tr><tr><td><p>STF_CN_OF_TSSIGNER</p></td><td><p>0x00000002</p></td><td><p>签发者的通用名</p></td></tr><tr><td><p>STF_ORIGINAL_DATA_HASH</p></td><td><p>0x00000003</p></td><td><p>生成时间戳请求时使用的原始消息的Hash值</p></td></tr><tr><td><p>STF_CERT_OF_TSSERVER</p></td><td><p>0x00000004</p></td><td><p>时间戳服务器的证书</p></td></tr><tr><td><p>STF_CERTCHAIN_OF_TSSERVER</p></td><td><p>0x00000005</p></td><td><p>时间戳服务器的证书链</p></td></tr><tr><td><p>STF_SOURCE_OF_TIME</p></td><td><p>0x00000006</p></td><td><p>时间源的来源</p></td></tr><tr><td><p>STF_TIME_PRECISION</p></td><td><p>0x00000007</p></td><td><p>时间精度</p></td></tr><tr><td><p>STF_RESPONSE_TYPE</p></td><td><p>0x00000008</p></td><td><p>响应方式</p></td></tr><tr><td><p>STF_SUBJECT_COUNTRY_OF_TSSIGNER</p></td><td><p>0x00000009</p></td><td><p>签发者国家</p></td></tr><tr><td><p>STF_SUBJECT_ORGANIZATION_OF_TSSIGNER</p></td><td><p>0x0000000A</p></td><td><p>签发者组织</p></td></tr><tr><td><p>STF_SUBJECT_CITY_OF_TSSIGNER</p></td><td><p>0x0000000B</p></td><td><p>签发者城市</p></td></tr><tr><td><p>STF_SUBJECT_EMAIL_OF_TSSIGNER</p></td><td><p>0x0000000C</p></td><td><p>签发者联系用电子信箱</p></td></tr><tr><td><p>STF_POLICY_OF_TSA</p></td><td><p>0x0000000D</p></td><td><p>TSA策略标识</p></td></tr><tr><td><p>STF_NONCE</p></td><td><p>0x0000000E</p></td><td><p>随机数</p></td></tr><tr><td><p>STF_EXTENSIONS</p></td><td><p>0x0000000F</p></td><td><p>时间戳请求/响应中的扩展域</p></td></tr><tr><td><p>STF_CERTSN_OF_TSSERVER</p></td><td><p>0x00000010</p></td><td><p>时间戳服务器证书序列号</p></td></tr><tr><td></td><td><p>0x00000011—0x000000FF</p></td><td><p>为其他标识保留</p></td></tr></tbody>
+  <tbody><tr><td><p>STF_TIME_OF_STAMP</p></td><td><p>0x00000001</p></td><td><p>签发时间</p></td></tr><tr><td><p>STF_CN_OF_TSSIGNER</p></td><td><p>0x00000002</p></td><td><p>签发者的通用名</p></td></tr><tr><td><p>STF_ORIGINAL_DATA_HASH</p></td><td><p>0x00000003</p></td><td><p>生成时间戳请求时使用的原始消息的Hash值</p></td></tr><tr><td><p>STF_CERT_OF_TSSERVER</p></td><td><p>0x00000004</p></td><td><p>时间戳服务器的证书</p></td></tr><tr><td><p>STF_CERTCHAIN_OF_TSSERVER</p></td><td><p>0x00000005</p></td><td><p>时间戳服务器的证书链</p></td></tr><tr><td><p>STF_SOURCE_OF_TIME</p></td><td><p>0x00000006</p></td><td><p>时间源的来源</p></td></tr><tr><td><p>STF_TIME_PRECISION</p></td><td><p>0x00000007</p></td><td><p>时间精度</p></td></tr><tr><td><p>STF_RESPONSE_TYPE</p></td><td><p>0x00000008</p></td><td><p>响应方式</p></td></tr><tr><td><p>STF_SUBJECT_COUNTRY_OF_TSSIGNER</p></td><td><p>0x00000009</p></td><td><p>签发者国家</p></td></tr><tr><td><p>STF_SUBJECT_ORGANIZATION_OF_TSSIGNER</p></td><td><p>0x0000000A</p></td><td><p>签发者组织</p></td></tr><tr><td><p>STF_SUBJECT_CITY_OF_TSSIGNER</p></td><td><p>0x0000000B</p></td><td><p>签发者城市</p></td></tr><tr><td><p>STF_SUBJECT_EMAIL_OF_TSSIGNER</p></td><td><p>0x0000000C</p></td><td><p>签发者联系用电子信箱</p></td></tr><tr><td><p>STF_POLICY_OF_TSA</p></td><td><p>0x0000000D</p></td><td><p>TSA策略标识</p></td></tr><tr><td><p>STF_NONCE</p></td><td><p>0x0000000E</p></td><td><p>随机数</p></td></tr><tr><td><p>STF_EXTENSIONS</p></td><td><p>0x0000000F</p></td><td><p>时间戳请求/响应中的扩展域</p></td></tr><tr><td><p>STF_CERTSN_OF_TSSERVER</p></td><td><p>0x00000010</p></td><td><p>时间戳服务器证书序列号</p></td></tr><tr><td></td><td><p>0x00000011～0x000000FF</p></td><td><p>为其他标识保留</p></td></tr></tbody>
   
 </table>
 </div></div></div><div id="_5fa6db3f-f5c7-e32f-0b91-e7f436488e7d"><h1><span class="caption-label">6</span><span class="caption-delim">  </span>时间戳服务描述</h1><div id="_7af9ff04-2d34-1f79-e793-8352b8cf381d"><h2><span class="caption-label">6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>时间戳服务接口在公钥密码应用技术体系框架中的位置</h2><p id="_517d0ecb-2c24-2e01-1622-9618d791c86c">本文件规定的时间戳服务接口在上层应用和典型密码应用支撑层之间及典型密码应用支撑层与基础设施安全支撑平台之间提供了时间戳请求和响应的生成、解析、验证接口的定义。</p>
@@ -2691,7 +2896,7 @@ h1.gb-cover-title::after {
 </div><div id="_a1c4b91b-64fb-e415-e2f2-e88ad39fa351"><h2><span class="caption-label">6<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>时间戳服务接口的逻辑结构</h2><p id="_0041ffab-fb2b-795c-5fec-a1e595150164">时间戳服务接口位于应用层和通用密码服务接口层之间，应用通过调用时间戳服务接口获取时间戳服务；时间戳服务接口通过通用密码层提供的相应密码服务接口获取签发时间戳所需要的密钥和密码运算能力。</p>
 <p id="_1b650cfb-7180-1b5e-e19c-99547d1f12a9">时间戳服务接口的逻辑结构如图2所示。</p>
 <p id="_17ba0f64-b599-2939-9c54-31678ab3d472">[FIGURE] 图2 时间戳服务接口逻辑结构</p>
-</div></div><div id="_f806f970-2137-266e-14ec-ac28ec7582d6"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>时间戳的请求和响应格式</h1><div id="_2130b03a-9106-12fb-145a-24b04ab71eb5"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>请求格式</h2><p id="_049f7ec0-0083-2762-50a9-4541ddb3b990">定义时间戳请求的ASN.1数据格式如下：</p>
+</div></div><div id="_ffd02191-1c39-a36a-c617-1ee7ae8edfc7"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>时间戳的请求和响应格式</h1><div id="_4e8ee630-9d8c-6b39-19eb-fb903ca4babc"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>请求格式</h2><p id="_049f7ec0-0083-2762-50a9-4541ddb3b990">定义时间戳请求的ASN.1数据格式如下：</p>
 <figure id="_0015fdb0-dab2-2f99-4653-560016d49c23" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>TimeStampReq ::= SEQUENCE {
     version         INTEGER { v2(2) },
@@ -2715,13 +2920,13 @@ h1.gb-cover-title::after {
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>2</span></figcaption>
 </figure>
-<p id="_90a3b086-ff27-1ebf-28e5-2ff6123b7b35">在hashAlgorithm域中表示的算法应使用GM/T 0028中的算法，并在返回消息中设置“badAlg”的pkiStatusInfo结构。</p>
-<p id="_08c56735-eaec-d7d0-590b-d05af395637b">——reqPolicy域表示安全策略。安全策略由TSA提供，用户可选择需要的安全策略设置该域。reqPolicy的类型是TSAPolicyId。TSAPolicyId按照RFC 3161中的定义。</p>
+<p id="_c5f45f6f-d215-b04e-be54-55bda368c514">在hashAlgorithm域中表示的算法应使用GM/T 0028中的算法，并在返回消息中设置‘badAlg’的pkiStatusInfo结构。</p>
+<p id="_d201db48-cd8d-327b-90ff-8402763b05bd">——reqPolicy域表示安全策略。安全策略由TSA提供，用户可选择需要的安全策略设置该域。reqPolicy的类型是TSAPolicyId，TSAPolicyId按照RFC 3161中的定义。</p>
 <p id="_fa2a6262-bf49-fa8e-4883-17c8fa09492e">——nonce域是一个随机数，用于在没有可靠的本地时钟的情况下检验响应消息的合法性并防止重放攻击。</p>
 <p id="_ce3e1a71-bc5e-aa81-7bc5-3abf9780c5a0">——certReq域用于请求TSA公钥证书。如果为true，则TSA应在响应消息中给出其公钥签名证书。SignerInfo及Attribute结构按照GB/T 35275中的定义，在时间戳响应消息中包含SignerInfo结构，SignedInfo结构中包含多个被签名的Attribute结构，其中应存在一项Attribute结构，其值类型为CMSAlgorithmProtection，CMSAlgorithmProtection按照RFC 6211中的定义。当certReq值为true时，应存在一项Attribute结构，其值类型为SigningCertificateV2。SigningCertificateV2按照RFC 5035中的定义。TSA的公钥签名证书应由响应消息中SigningCertificateV2部分包含的ESSCertIDv2域唯一确定。ESSCertIDv2按照RFC 5035中的定义。TSA的公钥签名证书存放在响应消息中SignedData部分的Certificates域中。</p>
-<p id="_46ec8e47-9719-cb13-a85c-dbde273fdc61">——extensions为扩展，用于为申请消息添加额外信息。对于其中任何一个扩展，无论其是否为关键扩展，当它在请求消息中出现且又无法被TSA识别时，TSA应不为该请求生成时间戳，并且返回一个失败消息（unacceptedExtension）。</p>
+<p id="_730aed2f-f511-ce8d-7e7f-64d9a009a7be">——extensions为扩展域，用于为申请消息添加额外信息。对于其中任何一个扩展，无论其是否为关键扩展，当它在请求消息中出现且又无法被TSA识别时，TSA应不为该请求生成时间戳，并且返回一个失败消息（unacceptedExtension）。</p>
 <p id="_23758c88-ef71-2493-ee8d-fc2dedeccccc">时间戳请求消息不必给出请求方的身份标识。如果TSA需要鉴别请求方的身份，应对请求方进行身份鉴别，采用何种身份鉴别机制不在本文件中规定。</p>
-</div><div id="_32509fc3-2bdf-63e2-c1f9-e697563a3764"><h2><span class="caption-label">7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>响应格式</h2><p id="_f19b2c6c-9ddc-b2aa-9fa4-8e89124af354">TSA在收到申请消息后，应返回响应消息。</p>
+</div><div id="_df8f2be2-25bb-3280-4435-b79f8d611a24"><h2><span class="caption-label">7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>响应格式</h2><p id="_f19b2c6c-9ddc-b2aa-9fa4-8e89124af354">TSA在收到申请消息后，应返回响应消息。</p>
 <p id="_ed4e9633-d199-a1db-0336-13677dab1358">定义时间戳响应消息的ASN.1数据格式如下：</p>
 <figure id="_169a20ad-a597-f299-f04d-7c3bda24c715" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>TimeStampResp ::= SEQUENCE {
@@ -2773,9 +2978,9 @@ h1.gb-cover-title::after {
 </figure>
 <p id="_c8745d3f-7b6d-2bdc-4740-54e95a8b16ac">failInfo不能有除PKIFailureInfo外的其他值，请求方如果收到一个未能识别的值，必须报告错误。</p>
 <p id="_aa597eae-6feb-9255-5398-2a6b8bc1be1c">TimeStampToken是一个ContentInfo结构。当公钥算法为SM2时，ContentInfo结构按照GB/T 35275中的定义；当公钥算法为SM9时，ContentInfo结构按照GM/T 0081中的定义；当公钥算法为RSA时，ContentInfo结构按照GB/T 31503中的定义。该结构中content type是一个SignedData content type，具体值如下：</p>
-<figure id="_bb224862-16e9-d92d-1c4a-cdd6957dced1" class="sourcecode" spellcheck="false" translation="no">
+<figure id="_38c24a99-966d-dcac-7567-6534a5341151" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>TimeStampToken ::= ContentInfo
-    ——content type为id-signedData
+    ——contentType为id-signedData
     ——content为SignedData</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>7</span></figcaption>
@@ -2800,19 +3005,19 @@ h1.gb-cover-title::after {
 </figure>
 <p id="_8d844ccb-6700-4b27-aaf6-0d0ed6896043">TSTInfo的各项解释如下。</p>
 <p id="_b4ef41bb-5e1d-3047-9c7d-3cb72d28f584">——version域指明时间戳的版本号。</p>
-<p id="_fb61d1c4-dfac-ccd2-cfc8-8f786435e8a1">——policy域指明响应消息根据TSA的哪个策略生成的。如果类似域（reqPolicy）出现在TimeStampReq中，该域应有相同的值，否则status应返回unacceptedPolicy，policy可包含但不局限于下列类型的信息：</p>
-<ul id="_113a176f-3304-f27d-6e67-f612ea0e31ca" class="mn-labeled-list">
-  <li id="_5372bb43-2ce6-4a19-578e-730f03954891"><span class="li-label">—</span><p id="_072a71ba-b2ac-aae6-981a-a314797d8247">该时间戳的使用条件；</p>
+<p id="_caa3d938-2b50-7211-4a02-4ef8d16946c7">——policy域指明响应消息根据TSA的哪个策略生成的。如果类似的域（reqPolicy）出现在TimeStampReq中，该域应有相同的值，否则status应返回unacceptedPolicy，policy可包含但不仅限于下列类型的信息：</p>
+<ul id="_32e576e3-a82f-9b99-9c1a-8f65bda5ad09" class="mn-labeled-list">
+  <li id="_a34170c1-e9ff-8f0d-5e11-90c33785b1de"><span class="li-label">—</span><p id="_072a71ba-b2ac-aae6-981a-a314797d8247">该时间戳的使用条件；</p>
 
 </li>
-<li id="_12896578-53d4-2eaf-ee6d-93cd6284bed8"><span class="li-label">—</span><p id="_937ce74c-47f6-45e2-551e-23ecf630cb1f">时间戳日志的有效性：可用于后继增强时间戳的可信度。</p>
+<li id="_ae76b6c9-f493-bf53-9f37-1d2afc739e0a"><span class="li-label">—</span><p id="_9c86f8f9-d12d-9755-2db7-257d0f2baf5a">时间戳日志的有效性，可用于后续增强时间戳的可信度。</p>
 
 </li>
 
 </ul><p id="_ea7f887a-e3bc-4642-4e20-c3696e327f0e">——messageImprint应同TimeStampReq中类似的域有相同的值，前提是杂凑值的长度与hashAlgorithm标识的算法预期的长度相同。</p>
 <p id="_9c40de6e-26ce-de18-82ec-d82e5da91473">——serialNumber域是TSA分配的一个整数。一个特定的TSA发出的每一个时间戳，serialNumber应是唯一的（即TSA的名字和序列号可以确定一个时间戳标识）。应注意的是，即使经历一个可能的服务中断（例如崩溃）后，该特性也应保留。</p>
 <p id="_dd9a6663-2a73-5699-672c-2813952900e4">——genTime是TSA创建时间戳的时间。应用UTC时间表示，以减少使用本地时区造成的混乱。</p>
-<p id="_675967b4-2ae5-6b09-941a-f0610f90b594">——accuracy表示时间可能出现的最大误差，genTime加上accuracy的值，可以求得TSA创建这个时间戳的时间上限，同理，减去accuracy是TSA创建时间戳的时间下限，具体定义如下。</p>
+<p id="_7a0cf41d-7799-d08a-6065-680940dcb6ca">——accuracy表示时间可能出现的最大误差，genTime加上accuracy的值，可以求得TSA创建这个时间戳的时间上限；同理，减去accuracy是TSA创建时间戳的时间下限，具体定义如下。</p>
 <figure id="_fd9534bd-bab3-ca37-49ae-96bd2f8f2f90" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>Accuracy ::= SEQUENCE{
     seconds  INTEGER               OPTIONAL,  ——s
@@ -2823,11 +3028,11 @@ h1.gb-cover-title::after {
 <figcaption><span class="caption-label"><span class="element-label">图</span>9</span></figcaption>
 </figure>
 <p id="_e7e025f2-7b05-af75-6d17-6480bbc89967">如果seconds、millis或者micros未出现，则未出现域的值应被视为0。当accuracy这个可选项不出现时，精确度可以从其他途径得到，例如TSAPolicyId。</p>
-<p id="_40c38db8-f88a-d784-2d2f-09a7b09943fb">——ordering表示时间排序条件。若ordering域出现，或者ordering域出现但被置为false，则genTime域从同一TSA创建时间戳的时间，在这种情况下，当两个时间戳中第一个的genTime与第二个的genTime之差大于这两个genTime的精确度的和，同一个TSA或者不同的TSA签发的时间戳标志才有可能排序。如果ordering域出现并放置为true，同一个TSA发的第一个时间戳都可以依据genTime排序，而不必考虑genTime精确度。</p>
-<p id="_95329a3e-6779-8b6e-b5d7-b6d0c22bad69">——nonce若想在TimeStampReq中出现，则此处也应出现，其值应等于TimeStampReq中的值。</p>
-<p id="_a295ea74-4a5f-cc23-080e-a6c5bef3779f">——tsa域是为识别TSA名字提供的一个不经意，若出现应与验证时间戳的证书里的subjectName中的第一个相同。</p>
-<p id="_f0171c49-a37c-76e5-afe0-7d1fff8c776d">——extensions（扩展）域是为请求添加额外的信息而采用的一种可选的假态。特殊的扩展类型可以在组织或者团体进行交易声明注册。</p>
-</div></div><div id="_78320c9b-ee73-e63f-3082-005b6102cab7"><h1><span class="caption-label">8</span><span class="caption-delim">  </span>时间戳服务接口的通信方式及格式</h1><div id="_26f94ae4-31d5-478e-d8ff-f10873295bfb"><h2><span class="caption-label">8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>电子邮件方式</h2><p id="_2edda9be-a6a7-2ab4-c385-200050c66b36">采用电子邮件方式时，用户使用电子邮件向一个TSA指定的电子邮件地址发送时间戳申请，TSA将颁发的时间戳通过电子邮件返回给用户。申请与颁发应使用以下MIME对象。</p>
+<p id="_8c992a42-8b7d-0c35-11d3-4cab4efecbad">——ordering表示时间戳排序条件。若ordering域不出现，或者ordering域出现但被置为false，则genTime域表示TSA创建时间戳的时间。在这种情况下，当两个时间戳中第一个的genTime与第二个的genTime之差大于这两个genTime的精确度的和，同一个TSA或者不同的TSA签发的时间戳标志才有可能排序。如果ordering域出现并被置为true，同一个TSA发的每一个时间戳都可以依据genTime排序，而不必考虑genTime精确度。</p>
+<p id="_0e06cb7e-aa09-f481-5c38-5dd2a0151660">——nonce域若在TimeStampReq中出现，则此处也应出现，其值应等于TimeStampReq中的值。</p>
+<p id="_b5251cd8-91d4-72a4-6e6b-51df11718590">——tsa域是为鉴别TSA名字提供的一个线索，若出现应与验证时间戳的证书里的subject names中第一个相同。</p>
+<p id="_a1661f40-17c9-6ae3-89da-3fc536f145bb">——extensions（扩展）域是为将来增加额外的信息而采用的一种通常的做法。特殊的扩展类型可以由组织或者团体自行定义并声明注册。</p>
+</div></div><div id="_e3e91fcf-5426-9d5b-b88b-b480553ebbe2"><h1><span class="caption-label">8</span><span class="caption-delim">  </span>时间戳服务接口的通信方式及格式</h1><div id="_26f94ae4-31d5-478e-d8ff-f10873295bfb"><h2><span class="caption-label">8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>电子邮件方式</h2><p id="_2edda9be-a6a7-2ab4-c385-200050c66b36">采用电子邮件方式时，用户使用电子邮件向一个TSA指定的电子邮件地址发送时间戳申请，TSA将颁发的时间戳通过电子邮件返回给用户。申请与颁发应使用以下MIME对象。</p>
 <p id="_eb5e3d0a-e9e4-48f3-1fef-69366ea9ff8e">a) 申请消息</p>
 <figure id="_4d50cba4-6471-4824-8274-91cd616ae545" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>Content-Type:application/timestamp-query
@@ -2845,7 +3050,7 @@ Content-Transfer-Encoding:base64
 <figcaption><span class="caption-label"><span class="element-label">图</span>11</span></figcaption>
 </figure>
 </div><div id="_258a2f38-3abd-dc10-0065-d301e104c2aa"><h2><span class="caption-label">8<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>文件方式</h2><p id="_450ade99-e310-16ee-5fc7-67e1afa7e8a1">采用文件方式时，用户将申请消息保存在一个扩展名为.tsq的文件中传送给TSA，TSA将产生的响应消息保存在一个扩展名为.tsr的文件中返回给用户。请求文件和响应文件应只包含消息的DER编码。</p>
-</div><div id="_67dfe624-213d-c398-15ae-6ed668cf0433"><h2><span class="caption-label">8<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>Socket方式</h2><p id="_90a6e115-71d7-aa84-5c05-c67a32061679">采用Socket方式时，用户与TSA应通过安全的socket传输申请消息和响应消息。通信的消息格式应符合RFC 3161 4.3中的格式和定义。</p>
+</div><div id="_c0efbbba-bf88-31e3-fae8-769ce382680a"><h2><span class="caption-label">8<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>Socket方式</h2><p id="_0e346043-361a-3bad-8c2d-14dc2b7c8c2e">采用Socket方式时，用户与TSA应通过安全的socket传输申请消息和响应消息。通信的消息格式应符合RFC 3161 3.3中的格式和定义。</p>
 </div><div id="_006f7ddb-a1cc-2fcd-3ffe-4cf9a3432cb3"><h2><span class="caption-label">8<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>HTTPS/HTTP方式</h2><p id="_bdd2f16d-5df7-4477-b58d-1d982d784179">采用HTTPS/HTTP方式时，用户通过HTTPS/HTTP协议将申请消息发送给TSA，TSA通过HTTPS/HTTP协议返回响应消息。</p>
 <p id="_03fd36dc-ff25-33f9-63b7-0d1cdbe5340f">使用HTTPS/HTTP协议传输时间戳申请和响应消息使用的MIME对象如下。</p>
 <p id="_5c26090e-112f-e757-c65b-b81ad232d849">a) 申请消息</p>
@@ -2884,7 +3089,7 @@ Content-Transfer-Encoding:base64
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>15</span></figcaption>
 </figure>
-</div></div><div id="_adfe65e6-5bf0-9996-1772-2c3a46b80d06"><h1><span class="caption-label">9</span><span class="caption-delim">  </span>时间戳服务接口组成和功能说明</h1><div id="_3bc438d7-2f0d-272c-7461-e227bbab5687"><h2><span class="caption-label">9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>接口组成</h2><p id="_520a1b41-cebf-d601-8607-424d67d63fbc">规定的时间戳服务接口共提供8个与时间戳服务有关的函数：</p>
+</div></div><div id="_2c959081-9c0b-b9a7-2a4a-81b1a1547ec4"><h1><span class="caption-label">9</span><span class="caption-delim">  </span>时间戳服务接口组成和功能说明</h1><div id="_3bc438d7-2f0d-272c-7461-e227bbab5687"><h2><span class="caption-label">9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>接口组成</h2><p id="_520a1b41-cebf-d601-8607-424d67d63fbc">规定的时间戳服务接口共提供8个与时间戳服务有关的函数：</p>
 <figure id="_cc50e8fd-4a5e-e2f3-f359-0d61730d377e" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>——环境函数（用于创建和释放应用进程中时间戳服务接口的上下文的特定属性值）
     初始化环境      STF_InitEnvironment
@@ -2920,7 +3125,7 @@ Content-Transfer-Encoding:base64
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>18</span></figcaption>
 </figure>
-</div><div id="_6e650867-f767-03ef-241c-6199a200e156"><h2><span class="caption-label">9<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>生成时间戳请求</h2><figure id="_ea73137f-5950-2c3b-53ba-c015d1a32070" class="sourcecode" spellcheck="false" translation="no">
+</div><div id="_97812907-41e3-9ef3-0883-6284354fd442"><h2><span class="caption-label">9<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>生成时间戳请求</h2><figure id="_b64eba97-baca-b2a5-e47a-bedadb885f8d" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>原型：  SGD_UINT32 STF_CreateTSRequest(void *        hTSHandle,
                                        SGD_UINT8     *pucInData,
                                        SGD_UINT32    uiInDataLength,
@@ -2934,7 +3139,7 @@ Content-Transfer-Encoding:base64
                                        SGD_UINT32    uiReqPolicyLength,
                                        SGD_UINT8     *pucTSRequest,
                                        SGD_UINT32    *puiTSRequestLength);
-描述：  用指定算法对时间戳请求信息进行密码杂凑运算，生成时间戳请求包。
+描述：  用指定算法对时间戳请求信息indata进行密码杂凑运算，生成时间戳请求包。
 参数：  hTSHandle [IN]:时间戳环境句柄
         pucInData [IN]:需要加盖时间戳的用户信息
         uiInDataLength [IN]:用户信息的长度，以字节为单位
@@ -2950,14 +3155,14 @@ Content-Transfer-Encoding:base64
         puiTSRequestLength [IN/OUT]:时间戳请求的长度，以字节为单位
 返回值：STF_TS_OK:成功
         其他:失败
-备注：  uiReqType：0代表时间戳响应应包含时间戳服务器的证书，1代表时间戳响应不包含时间戳服务器的证书；
+备注：  uiReqType：0代表时间戳响应应包含时间戳服务器的证书，1代表时间戳响应不包含时间戳服务器的证书。
         pucNonce：在时间戳请求TimeStampReq中Nonce是可选的，当时间戳请求中不包含Nonce时，该变量取值为空指针NULL，uiNonceLength取值为0。
         pucReqPolicy：在时间戳请求TimeStampReq中reqPolicy是可选的，当时间戳请求中不包含reqPolicy时，该变量取值为空指针NULL，uiReqPolicyLength取值为0。
         puiTSRequestLength[IN/OUT]：入口值为指定的用于存放时间戳请求的字符数组的最大长度，出口值为时间戳请求的实际长度。</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>19</span></figcaption>
 </figure>
-</div><div id="_3bdc048a-d6b3-902f-bfdf-c3402a191ec5"><h2><span class="caption-label">9<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>生成时间戳响应</h2><figure id="_7f90db87-aa5e-1c5f-19b4-425fc63f9374" class="sourcecode" spellcheck="false" translation="no">
+</div><div id="_88436be2-d67b-4134-2d48-49a4cd998386"><h2><span class="caption-label">9<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>生成时间戳响应</h2><figure id="_99cd1374-f74e-651a-1df5-4f225742d072" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>原型：  SGD_UINT32 STF_CreateTSResponse(void *        hTSHandle,
                                         SGD_UINT8     *pucTSRequest,
                                         SGD_UINT32    uiTSRequestLength,
@@ -2981,7 +3186,7 @@ Content-Transfer-Encoding:base64
         puiTSResponseLength [IN/OUT]:时间戳响应的长度
 返回值：STF_TS_OK:成功
         其他:失败
-备注：  pucTSCert：表示TSA的签名证书，DER编码格式，在时间戳请求中可能会要求TSA在响应中包含TSA的签名证书，此外在计算时间戳响应中包含的ESSCertIDv2时，也要用到TSA的证书。
+备注：  pucTSCert：表示TSA的签名证书，DER编码格式。在时间戳请求中可能会要求TSA在响应中包含TSA的签名证书，此外在计算时间戳响应中包含的ESSCertIDv2时，也要用到TSA的证书。
         puiTSResponseLength [IN/OUT]：入口值为指定的用于存放时间戳的字符数组的最大长度，出口值为时间戳的实际长度。</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>20</span></figcaption>
@@ -3002,7 +3207,7 @@ Content-Transfer-Encoding:base64
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>21</span></figcaption>
 </figure>
-</div><div id="_bd9b485a-40e4-5370-2af5-8f83561fbf25"><h2><span class="caption-label">9<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>验证时间戳有效性</h2><figure id="_50df0c04-9dc1-276d-481e-e4f2d66ab0aa" class="sourcecode" spellcheck="false" translation="no">
+</div><div id="_93d92ef4-b07f-dddd-d6ee-b902bc0a1d52"><h2><span class="caption-label">9<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>验证时间戳有效性</h2><figure id="_69f6a59b-5090-5bb3-f9ad-892e6104fc59" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>原型：  SGD_UINT32 STF_VerifyTSValidity(void *        hTSHandle,
                                         SGD_UINT8     *pucTSResponse,
                                         SGD_UINT32    uiTSResponseLength,
@@ -3016,7 +3221,7 @@ Content-Transfer-Encoding:base64
         pucTSResponse [IN]:获取的时间戳响应
         uiTSResponseLength [IN]:时间戳响应的长度
         pucInDataHash [IN]:生成时间戳请求时使用的原始数据的杂凑值
-        uiInDataHashLength [IN]:生成时间戳请求时使用的原始数据杂凑值长度
+        uiInDataHashLength [IN]:生成时间戳请求时使用的原始数据的杂凑值长度
         uiHashAlgID [IN]:生成时间戳请求时使用的密码杂凑算法
         pucTSCert [IN]:TSA的证书，DER编码格式
         uiTSCertLength [IN]:TSA证书的长度
@@ -3100,13 +3305,13 @@ Content-Transfer-Encoding:base64
   <tbody><tr><td><p>STF_TS_OK</p></td><td><p>0×0</p></td><td><p>正常返回</p></td></tr><tr><td><p>STF_TS_ERROR_BASE</p></td><td><p>0x04000000</p></td><td><p>错误码基础值</p></td></tr><tr><td><p>STF_TS_INDATA_TOOLONG</p></td><td><p>0x04000001</p></td><td><p>输入的用户信息超出规定范围</p></td></tr><tr><td><p>STF_TS_NOT_ENOUGH_MEMORY</p></td><td><p>0x04000002</p></td><td><p>分配给tsrequest的内存空间不够</p></td></tr><tr><td><p>STF_TS_SERVER_ERROR</p></td><td><p>0x04000003</p></td><td><p>找不到服务器或超时响应</p></td></tr><tr><td><p>STF_TS_MALFORMAT</p></td><td><p>0x04000004</p></td><td><p>时间戳格式错误</p></td></tr><tr><td><p>STF_TS_INVALID_ITEM</p></td><td><p>0x04000005</p></td><td><p>输入域编号无效</p></td></tr><tr><td><p>STF_TS_INVALID_SIGNATURE</p></td><td><p>0x04000006</p></td><td><p>签名无效</p></td></tr><tr><td><p>STF_TS_INVALID_ALG</p></td><td><p>0x04000007</p></td><td><p>申请使用了不支持的算法</p></td></tr><tr><td><p>STF_TS_INVALID_REQUEST</p></td><td><p>0x04000008</p></td><td><p>非法的申请</p></td></tr><tr><td><p>STF_TS_INVALID_DATAFORMAT</p></td><td><p>0x04000009</p></td><td><p>数据格式错误</p></td></tr><tr><td><p>STF_TS_TIME_NOT_AVAILABLE</p></td><td><p>0x0400000A</p></td><td><p>TSA的可信时间源出现问题</p></td></tr><tr><td><p>STF_TS_UNACCEPTED_POLICY</p></td><td><p>0x0400000B</p></td><td><p>不支持申请消息中声明的策略</p></td></tr><tr><td><p>STF_TS_UNACCEPTED_EXTENSION</p></td><td><p>0x0400000C</p></td><td><p>申请消息中包括了不支持的扩展</p></td></tr><tr><td><p>STF_TS_ADDINFO_NOT_AVAILABLE</p></td><td><p>0x0400000D</p></td><td><p>有不理解或不可用的附加信息</p></td></tr><tr><td><p>STF_TS_SYSTEM_FAILURE</p></td><td><p>0x0400000E</p></td><td><p>系统内部错误</p></td></tr><tr><td><p>STF_TS_ITEM_NOT_EXIST</p></td><td><p>0x0400000F</p></td><td><p>输入域的值不存在</p></td></tr><tr><td><p>……</p></td><td><p>0x04000010～0x040000FF</p></td><td><p>预留</p></td></tr></tbody>
   
 </table>
-</div></div><div id="_2d84089f-7792-f686-66fd-26fd0fd06dd3" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>B</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>时间戳服务接口应用示例</strong></h1><p id="_ad62de37-4c4d-1894-5ca6-2486f0e0b7f3">以下例子说明函数的一般使用方法和次序。假设使用STF的时间戳服务，对一段信息加盖时间戳；并对获取到的时间戳信息进行解析和验证。</p>
+</div></div><div id="_e8385337-485b-55cf-15f0-6d961af9c503" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>B</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>时间戳服务接口应用示例</strong></h1><p id="_ad62de37-4c4d-1894-5ca6-2486f0e0b7f3">以下例子说明函数的一般使用方法和次序。假设使用STF的时间戳服务，对一段信息加盖时间戳；并对获取到的时间戳信息进行解析和验证。</p>
 <p id="_f20c8e98-a041-5236-ebdd-75e6a8e05da1">时间戳请求方主要程序代码如下：</p>
-<figure id="_6d61628c-fe8d-ba98-f685-e3ee26ea3848" class="sourcecode" spellcheck="false" translation="no">
+<figure id="_beeb6ea0-75ea-db52-97b9-e0b6ac073610" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>#define SGD_SM3 (1)
 void * handle;
 SGD_UINT32 retcode;
-SGD_UINT8 message[128]="hiShecaI'll5uurgooddone";
+SGD_UINT8 message[128]="hiShecaLcIl5uurgooddone";
 //要加盖时间戳的原始信息
 SGD_UINT8 tsrequest[5120], tsresponse[5120];
 SGD_UINT32 tsrequestlength=5120, tsresponselength=5120, tsresponsestatus;
@@ -3238,7 +3443,7 @@ STF_ClearEnvironment(handle);</code></pre>
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 13:08</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 17:53</span>
   </div>
 </footer>
 

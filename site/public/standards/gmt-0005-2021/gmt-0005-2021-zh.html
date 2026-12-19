@@ -2384,51 +2384,238 @@ h1.gb-cover-title::after {
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2448,10 +2635,10 @@ h1.gb-cover-title::after {
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/25e9dbda1b52fd03142b15351a95cc1ec12a3ded8ecf243688f82c29e3af93ed">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0005-2021</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/25e9dbda1b52fd03142b15351a95cc1ec12a3ded8ecf243688f82c29e3af93ed">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0005-2021</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2564,7 +2751,7 @@ h1.gb-cover-title::after {
 
 
 
-<li class="toc-level-1"><a href="#_15320543-d29d-18ff-9444-c0542ed52c3e" class="toc-link" data-target="_15320543-d29d-18ff-9444-c0542ed52c3e">前　言</a></li>
+<li class="toc-level-1"><a href="#_a5fe9a97-54b0-647c-edb9-f86c94468f7f" class="toc-link" data-target="_a5fe9a97-54b0-647c-edb9-f86c94468f7f">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
@@ -2574,13 +2761,13 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-1"><a href="#_380aa10f-7343-8a19-e2c0-0778401feb3d" class="toc-link" data-target="_380aa10f-7343-8a19-e2c0-0778401feb3d">3 目　次</a></li>
 
-<li class="toc-level-1"><a href="#_14e01dd7-360a-c217-e71e-6b3eb21f1a3a" class="toc-link" data-target="_14e01dd7-360a-c217-e71e-6b3eb21f1a3a">4 前　言</a></li>
+<li class="toc-level-1"><a href="#_0e284b32-72d2-8046-467e-bafe3e63bb88" class="toc-link" data-target="_0e284b32-72d2-8046-467e-bafe3e63bb88">4 前　言</a></li>
 
 <li class="toc-level-1"><a href="#_617598c1-5e55-c81d-282f-0c744a24b9af" class="toc-link" data-target="_617598c1-5e55-c81d-282f-0c744a24b9af">5 术语和定义</a></li>
 
-<li class="toc-level-1"><a href="#_792d36bc-eccd-df72-8a06-d70ae670d398" class="toc-link" data-target="_792d36bc-eccd-df72-8a06-d70ae670d398">6 符　号</a></li>
+<li class="toc-level-1"><a href="#_26531a93-959d-b86a-3e13-ff007774c34b" class="toc-link" data-target="_26531a93-959d-b86a-3e13-ff007774c34b">6 符　号</a></li>
 
-<li class="toc-level-1"><a href="#_8dc9af4f-f3a9-5782-97fe-c3faebfb7f55" class="toc-link" data-target="_8dc9af4f-f3a9-5782-97fe-c3faebfb7f55">7 随机性检测方法</a></li>
+<li class="toc-level-1"><a href="#_151cd48f-a8c9-6b86-a5c7-7b2a9b2d766a" class="toc-link" data-target="_151cd48f-a8c9-6b86-a5c7-7b2a9b2d766a">7 随机性检测方法</a></li>
 
 <li class="toc-level-2"><a href="#_b91cb383-f216-635d-1864-b27f3662f3d5" class="toc-link" data-target="_b91cb383-f216-635d-1864-b27f3662f3d5">7.1 单比特频数检测方法</a></li>
 
@@ -2606,13 +2793,13 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_d63febd1-1883-b8e0-cdcc-614efd0f67dc" class="toc-link" data-target="_d63febd1-1883-b8e0-cdcc-614efd0f67dc">7.3.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_c32ae6a2-4f5f-c833-a2e2-c3aaf77d2b90" class="toc-link" data-target="_c32ae6a2-4f5f-c833-a2e2-c3aaf77d2b90">7.4 重叠子序列检测方法</a></li>
+<li class="toc-level-2"><a href="#_9c14035c-6589-65e1-c61d-3d66521caba5" class="toc-link" data-target="_9c14035c-6589-65e1-c61d-3d66521caba5">7.4 重叠子序列检测方法</a></li>
 
 <li class="toc-level-3"><a href="#_ad443901-3912-c940-243c-6eae711ad2c8" class="toc-link" data-target="_ad443901-3912-c940-243c-6eae711ad2c8">7.4.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_26370cab-1f1c-ff22-1aac-186b56490832" class="toc-link" data-target="_26370cab-1f1c-ff22-1aac-186b56490832">7.4.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_2f37e9e8-0f36-cb0b-c290-824d81977481" class="toc-link" data-target="_2f37e9e8-0f36-cb0b-c290-824d81977481">7.4.2 检测步骤</a></li>
 
-<li class="toc-level-3"><a href="#_5d55ceaa-f46f-3661-6532-8f662969e4ee" class="toc-link" data-target="_5d55ceaa-f46f-3661-6532-8f662969e4ee">7.4.3 结果判定</a></li>
+<li class="toc-level-3"><a href="#_a857f9f1-6870-2dd3-af53-0db16d506d3a" class="toc-link" data-target="_a857f9f1-6870-2dd3-af53-0db16d506d3a">7.4.3 结果判定</a></li>
 
 <li class="toc-level-2"><a href="#_e7274d11-635b-2d0a-63f9-306c9b13b84e" class="toc-link" data-target="_e7274d11-635b-2d0a-63f9-306c9b13b84e">7.5 游程总数检测方法</a></li>
 
@@ -2622,19 +2809,19 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_037e0420-39e7-3c90-1ded-69c825fc85f2" class="toc-link" data-target="_037e0420-39e7-3c90-1ded-69c825fc85f2">7.5.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_e282d6f5-9353-442a-3ca2-cad31a75cd47" class="toc-link" data-target="_e282d6f5-9353-442a-3ca2-cad31a75cd47">7.6 游程分布检测方法</a></li>
+<li class="toc-level-2"><a href="#_40f3d5c0-224f-cf12-2511-36637b6bf44f" class="toc-link" data-target="_40f3d5c0-224f-cf12-2511-36637b6bf44f">7.6 游程分布检测方法</a></li>
 
 <li class="toc-level-3"><a href="#_d5fe1541-36b7-ddf4-cc9e-4436fc84a923" class="toc-link" data-target="_d5fe1541-36b7-ddf4-cc9e-4436fc84a923">7.6.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_f6d1e748-e312-fe0c-b3d5-fe91d8840578" class="toc-link" data-target="_f6d1e748-e312-fe0c-b3d5-fe91d8840578">7.6.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_45fc34b4-4589-0f08-4e42-cc4f0676b8a9" class="toc-link" data-target="_45fc34b4-4589-0f08-4e42-cc4f0676b8a9">7.6.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_43009244-22a6-4460-1016-18acd8f8bd68" class="toc-link" data-target="_43009244-22a6-4460-1016-18acd8f8bd68">7.6.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_158464b6-37d0-b814-07e4-a8672905159c" class="toc-link" data-target="_158464b6-37d0-b814-07e4-a8672905159c">7.7 块内最大游程检测方法</a></li>
+<li class="toc-level-2"><a href="#_c2a5449a-a5cd-1f9a-14d6-6354c69efb89" class="toc-link" data-target="_c2a5449a-a5cd-1f9a-14d6-6354c69efb89">7.7 块内最大游程检测方法</a></li>
 
-<li class="toc-level-3"><a href="#_cc96fb1d-1e9d-39a3-21e4-3079935b737a" class="toc-link" data-target="_cc96fb1d-1e9d-39a3-21e4-3079935b737a">7.7.1 概述</a></li>
+<li class="toc-level-3"><a href="#_2acd6065-e9d8-4342-07b4-ea92d5accab2" class="toc-link" data-target="_2acd6065-e9d8-4342-07b4-ea92d5accab2">7.7.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_f9db7c55-2df6-8e1c-d00d-1c44c84a6b91" class="toc-link" data-target="_f9db7c55-2df6-8e1c-d00d-1c44c84a6b91">7.7.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_7c13ee4e-0c9c-1f0c-9bf9-5ed6d1ed2bac" class="toc-link" data-target="_7c13ee4e-0c9c-1f0c-9bf9-5ed6d1ed2bac">7.7.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_f3d11f52-20e7-c0ae-e58e-88df55376944" class="toc-link" data-target="_f3d11f52-20e7-c0ae-e58e-88df55376944">7.7.3 结果判定</a></li>
 
@@ -2646,67 +2833,67 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_8dade21c-547e-b228-23dd-d79657d6ff65" class="toc-link" data-target="_8dade21c-547e-b228-23dd-d79657d6ff65">7.8.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_6ee8c86b-6720-99a1-4097-10f09b46ff21" class="toc-link" data-target="_6ee8c86b-6720-99a1-4097-10f09b46ff21">7.9 自相关检测方法</a></li>
+<li class="toc-level-2"><a href="#_b67a2f8c-f4dd-b475-1cca-bb58328a17dd" class="toc-link" data-target="_b67a2f8c-f4dd-b475-1cca-bb58328a17dd">7.9 自相关检测方法</a></li>
 
 <li class="toc-level-3"><a href="#_6f01ca06-77ad-21b5-ceb8-30024a955265" class="toc-link" data-target="_6f01ca06-77ad-21b5-ceb8-30024a955265">7.9.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_a124c7f5-b26c-4bbf-d2e1-272cf52194e6" class="toc-link" data-target="_a124c7f5-b26c-4bbf-d2e1-272cf52194e6">7.9.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_60ca8740-647a-b2ca-f4a8-cce900ddafef" class="toc-link" data-target="_60ca8740-647a-b2ca-f4a8-cce900ddafef">7.9.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_719b432c-7146-3333-86e9-22b3a1d44c91" class="toc-link" data-target="_719b432c-7146-3333-86e9-22b3a1d44c91">7.9.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_cdb71aad-6bf8-3cbd-0ee4-6ed27937c802" class="toc-link" data-target="_cdb71aad-6bf8-3cbd-0ee4-6ed27937c802">7.10 矩阵秩检测方法</a></li>
+<li class="toc-level-2"><a href="#_7975abdc-82ea-0145-ab0b-9f4b31266d50" class="toc-link" data-target="_7975abdc-82ea-0145-ab0b-9f4b31266d50">7.10 矩阵秩检测方法</a></li>
 
-<li class="toc-level-3"><a href="#_92c324c2-d291-701b-a594-af122613848a" class="toc-link" data-target="_92c324c2-d291-701b-a594-af122613848a">7.10.1 概述</a></li>
+<li class="toc-level-3"><a href="#_494f98e3-476f-791d-0a08-bc0b45677056" class="toc-link" data-target="_494f98e3-476f-791d-0a08-bc0b45677056">7.10.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_5b37fc49-b39d-f144-f6eb-4680f4871aea" class="toc-link" data-target="_5b37fc49-b39d-f144-f6eb-4680f4871aea">7.10.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_87ff05ca-a23e-0db6-95bb-0d267beb7f48" class="toc-link" data-target="_87ff05ca-a23e-0db6-95bb-0d267beb7f48">7.10.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_5e1b44f6-c6db-3f54-a2c6-6ce079f1a29c" class="toc-link" data-target="_5e1b44f6-c6db-3f54-a2c6-6ce079f1a29c">7.10.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_987fec49-7539-b85a-8544-2503ff57be14" class="toc-link" data-target="_987fec49-7539-b85a-8544-2503ff57be14">7.11 累加和检测方法</a></li>
+<li class="toc-level-2"><a href="#_db0dac8f-9bff-87af-8356-8e9e1978604e" class="toc-link" data-target="_db0dac8f-9bff-87af-8356-8e9e1978604e">7.11 累加和检测方法</a></li>
 
-<li class="toc-level-3"><a href="#_66ea482b-6b67-277b-d673-c9b8a0117718" class="toc-link" data-target="_66ea482b-6b67-277b-d673-c9b8a0117718">7.11.1 概述</a></li>
+<li class="toc-level-3"><a href="#_7aa7de43-bf08-7144-a898-d09ccd3f532f" class="toc-link" data-target="_7aa7de43-bf08-7144-a898-d09ccd3f532f">7.11.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_6a9aa7bf-de6a-d986-4f91-720aa74a5163" class="toc-link" data-target="_6a9aa7bf-de6a-d986-4f91-720aa74a5163">7.11.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_65ce6b3b-b5c8-09f2-8ee3-9be4117b4a3e" class="toc-link" data-target="_65ce6b3b-b5c8-09f2-8ee3-9be4117b4a3e">7.11.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_48623621-c520-2090-e2c8-5c8ca116b843" class="toc-link" data-target="_48623621-c520-2090-e2c8-5c8ca116b843">7.11.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_79b65319-881c-a2c7-ac59-915fa313afa9" class="toc-link" data-target="_79b65319-881c-a2c7-ac59-915fa313afa9">7.12 近似熵检测方法</a></li>
+<li class="toc-level-2"><a href="#_66b24996-ca76-ba70-27f5-12a59e90c513" class="toc-link" data-target="_66b24996-ca76-ba70-27f5-12a59e90c513">7.12 近似熵检测方法</a></li>
 
-<li class="toc-level-3"><a href="#_565fecd7-85e3-ab24-1042-55fcacfe5c9a" class="toc-link" data-target="_565fecd7-85e3-ab24-1042-55fcacfe5c9a">7.12.1 概述</a></li>
+<li class="toc-level-3"><a href="#_eeb27e12-b635-54f3-5411-c4e357d41568" class="toc-link" data-target="_eeb27e12-b635-54f3-5411-c4e357d41568">7.12.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_76ad412b-4ff1-27c0-47ef-0c7b011e3fef" class="toc-link" data-target="_76ad412b-4ff1-27c0-47ef-0c7b011e3fef">7.12.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_61f28b80-38c2-a381-04bf-b1f12cbd19be" class="toc-link" data-target="_61f28b80-38c2-a381-04bf-b1f12cbd19be">7.12.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_589bbfdd-e370-4422-2e10-59dd3a875878" class="toc-link" data-target="_589bbfdd-e370-4422-2e10-59dd3a875878">7.12.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_ec0764aa-3231-0a01-4a53-151841ea717d" class="toc-link" data-target="_ec0764aa-3231-0a01-4a53-151841ea717d">7.13 线性复杂度检测方法</a></li>
+<li class="toc-level-2"><a href="#_366ea6fa-0d12-2bc5-0904-f4e1cdc4edab" class="toc-link" data-target="_366ea6fa-0d12-2bc5-0904-f4e1cdc4edab">7.13 线性复杂度检测方法</a></li>
 
-<li class="toc-level-3"><a href="#_07127c82-a0d8-8b06-1b47-bc4630fe35a3" class="toc-link" data-target="_07127c82-a0d8-8b06-1b47-bc4630fe35a3">7.13.1 概述</a></li>
+<li class="toc-level-3"><a href="#_4333de07-d76d-6500-197b-b9694dade680" class="toc-link" data-target="_4333de07-d76d-6500-197b-b9694dade680">7.13.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_65eeb18b-134c-7e65-ee8e-ca48886c3f1e" class="toc-link" data-target="_65eeb18b-134c-7e65-ee8e-ca48886c3f1e">7.13.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_54459e3a-20fc-ee64-4a9e-1fe2fc61d0cb" class="toc-link" data-target="_54459e3a-20fc-ee64-4a9e-1fe2fc61d0cb">7.13.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_a0126ed7-aa5d-9483-4935-e6abefff0a52" class="toc-link" data-target="_a0126ed7-aa5d-9483-4935-e6abefff0a52">7.13.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_44144dc8-edfe-6b96-584d-59121e2ac977" class="toc-link" data-target="_44144dc8-edfe-6b96-584d-59121e2ac977">7.14 Maurer通用统计检测方法</a></li>
+<li class="toc-level-2"><a href="#_21f74b63-6aee-22f5-0a03-6d2d7e1f277f" class="toc-link" data-target="_21f74b63-6aee-22f5-0a03-6d2d7e1f277f">7.14 Maurer通用统计检测方法</a></li>
 
 <li class="toc-level-3"><a href="#_0a803ea8-6def-9091-925c-9fd022cddd1d" class="toc-link" data-target="_0a803ea8-6def-9091-925c-9fd022cddd1d">7.14.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_aed1efc5-88e2-3d0a-2e9a-bd98759dfbf6" class="toc-link" data-target="_aed1efc5-88e2-3d0a-2e9a-bd98759dfbf6">7.14.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_b79d2af7-d06a-63d1-a2cd-8042de206dec" class="toc-link" data-target="_b79d2af7-d06a-63d1-a2cd-8042de206dec">7.14.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_08b75c79-2ad8-b84f-b025-e09491a116fa" class="toc-link" data-target="_08b75c79-2ad8-b84f-b025-e09491a116fa">7.14.3 结果判定</a></li>
 
-<li class="toc-level-2"><a href="#_02feef29-3ad8-cca1-1ddd-8cb4c14d5d3a" class="toc-link" data-target="_02feef29-3ad8-cca1-1ddd-8cb4c14d5d3a">7.15 离散傅立叶检测方法</a></li>
+<li class="toc-level-2"><a href="#_74d17321-87d6-be9c-f658-001265bcdb79" class="toc-link" data-target="_74d17321-87d6-be9c-f658-001265bcdb79">7.15 离散傅立叶检测方法</a></li>
 
 <li class="toc-level-3"><a href="#_d7189601-d2d9-73e5-f439-ff6c93799838" class="toc-link" data-target="_d7189601-d2d9-73e5-f439-ff6c93799838">7.15.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_a64cdc9f-26ba-3442-ab45-fc658f73a301" class="toc-link" data-target="_a64cdc9f-26ba-3442-ab45-fc658f73a301">7.15.2 检测步骤</a></li>
+<li class="toc-level-3"><a href="#_18f3fc3c-565e-a2f7-2787-fb37fe1ef416" class="toc-link" data-target="_18f3fc3c-565e-a2f7-2787-fb37fe1ef416">7.15.2 检测步骤</a></li>
 
 <li class="toc-level-3"><a href="#_60b28689-bc70-f2c0-ef4d-4011ffdf7b86" class="toc-link" data-target="_60b28689-bc70-f2c0-ef4d-4011ffdf7b86">7.15.3 结果判定</a></li>
 
-<li class="toc-level-1"><a href="#_3c669eb4-d82d-7e2d-80f8-66e862c85420" class="toc-link" data-target="_3c669eb4-d82d-7e2d-80f8-66e862c85420">8 随机性检测判定</a></li>
+<li class="toc-level-1"><a href="#_f5e45c07-8cb2-5f3e-b910-22eab94d4607" class="toc-link" data-target="_f5e45c07-8cb2-5f3e-b910-22eab94d4607">8 随机性检测判定</a></li>
 
-<li class="toc-level-2"><a href="#_560cb8e3-7004-a1a0-c458-ec68a7540065" class="toc-link" data-target="_560cb8e3-7004-a1a0-c458-ec68a7540065">8.1 概述</a></li>
+<li class="toc-level-2"><a href="#_fbe9881e-f119-7340-2b3b-0260d21b1aa3" class="toc-link" data-target="_fbe9881e-f119-7340-2b3b-0260d21b1aa3">8.1 概述</a></li>
 
-<li class="toc-level-2"><a href="#_2a6934a7-5bf3-8eb0-e84a-5ecb0adf3bfc" class="toc-link" data-target="_2a6934a7-5bf3-8eb0-e84a-5ecb0adf3bfc">8.2 样本通过率判定</a></li>
+<li class="toc-level-2"><a href="#_112c1ed8-3766-e669-0af3-1e48207b496f" class="toc-link" data-target="_112c1ed8-3766-e669-0af3-1e48207b496f">8.2 样本通过率判定</a></li>
 
 <li class="toc-level-2"><a href="#_1800e695-2f38-fcc8-2f7b-613a976d81b5" class="toc-link" data-target="_1800e695-2f38-fcc8-2f7b-613a976d81b5">8.3 样本分布均匀性判定</a></li>
 
@@ -2720,15 +2907,15 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_5a142d4b-dfe1-08c4-cd9a-a3f0d8fb6598" class="toc-link" data-target="_5a142d4b-dfe1-08c4-cd9a-a3f0d8fb6598">A.3 100 000 000 比特样本检测建议</a></li>
 
-<li class="toc-level-1"><a href="#_747166a0-4a6c-6f20-887c-ccfa49e570c4" class="toc-link" data-target="_747166a0-4a6c-6f20-887c-ccfa49e570c4">附录B （资料性） 随机性检测原理</a></li>
+<li class="toc-level-1"><a href="#_2280cf14-f8bc-e0e1-91fc-20b368b85d63" class="toc-link" data-target="_2280cf14-f8bc-e0e1-91fc-20b368b85d63">附录B （资料性） 随机性检测原理</a></li>
 
-<li class="toc-level-2"><a href="#_288cf593-5ff7-93f0-460e-4205f8170cb7" class="toc-link" data-target="_288cf593-5ff7-93f0-460e-4205f8170cb7">B.1 单比特频数检测</a></li>
+<li class="toc-level-2"><a href="#_e413ce72-8212-03b8-eb53-d335317d24b7" class="toc-link" data-target="_e413ce72-8212-03b8-eb53-d335317d24b7">B.1 单比特频数检测</a></li>
 
 <li class="toc-level-2"><a href="#_4fde770a-92e6-44ee-74d3-66c8a75435ca" class="toc-link" data-target="_4fde770a-92e6-44ee-74d3-66c8a75435ca">B.2 块内频数检测</a></li>
 
 <li class="toc-level-2"><a href="#_3ea27bad-f342-de80-a19c-a5368616a7ec" class="toc-link" data-target="_3ea27bad-f342-de80-a19c-a5368616a7ec">B.3 扑克检测</a></li>
 
-<li class="toc-level-2"><a href="#_cfeadafd-1b08-dbb4-58f2-e99fd6447950" class="toc-link" data-target="_cfeadafd-1b08-dbb4-58f2-e99fd6447950">B.4 重叠子序列检测</a></li>
+<li class="toc-level-2"><a href="#_2277d611-e0e4-10e9-9339-c93d4d19fb6b" class="toc-link" data-target="_2277d611-e0e4-10e9-9339-c93d4d19fb6b">B.4 重叠子序列检测</a></li>
 
 <li class="toc-level-2"><a href="#_43ba8b30-314f-04cb-cdb8-6725eba8e5be" class="toc-link" data-target="_43ba8b30-314f-04cb-cdb8-6725eba8e5be">B.5 游程总数检测</a></li>
 
@@ -2738,39 +2925,39 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_a8393cfd-411a-bbc8-d6d4-49ff39219555" class="toc-link" data-target="_a8393cfd-411a-bbc8-d6d4-49ff39219555">B.8 二元推导检测</a></li>
 
-<li class="toc-level-2"><a href="#_19c1bfc6-0d36-be10-ff21-e8370e28b68b" class="toc-link" data-target="_19c1bfc6-0d36-be10-ff21-e8370e28b68b">B.9 自相关检测</a></li>
+<li class="toc-level-2"><a href="#_89532e4c-63a4-18c3-5d5d-3c157cffabd7" class="toc-link" data-target="_89532e4c-63a4-18c3-5d5d-3c157cffabd7">B.9 自相关检测</a></li>
 
-<li class="toc-level-2"><a href="#_5433a483-6850-1a1e-790b-666c8e0d9cb6" class="toc-link" data-target="_5433a483-6850-1a1e-790b-666c8e0d9cb6">B.10 矩阵秩检测</a></li>
+<li class="toc-level-2"><a href="#_0fdfb8f1-cad5-1d95-2820-6c7aaf7af56f" class="toc-link" data-target="_0fdfb8f1-cad5-1d95-2820-6c7aaf7af56f">B.10 矩阵秩检测</a></li>
 
-<li class="toc-level-2"><a href="#_2e00f3e9-841d-1d99-9139-00468cf25822" class="toc-link" data-target="_2e00f3e9-841d-1d99-9139-00468cf25822">B.11 累加和检测</a></li>
+<li class="toc-level-2"><a href="#_6ebf1292-99a9-80c9-3362-4fd43c0ac73f" class="toc-link" data-target="_6ebf1292-99a9-80c9-3362-4fd43c0ac73f">B.11 累加和检测</a></li>
 
-<li class="toc-level-2"><a href="#_25169da5-c857-f4ac-93aa-43214fb5de26" class="toc-link" data-target="_25169da5-c857-f4ac-93aa-43214fb5de26">B.12 近似熵检测</a></li>
+<li class="toc-level-2"><a href="#_9ae19e90-cd52-27b6-0523-19ba596c2cc8" class="toc-link" data-target="_9ae19e90-cd52-27b6-0523-19ba596c2cc8">B.12 近似熵检测</a></li>
 
-<li class="toc-level-2"><a href="#_b8b72a1d-f9dc-8ff7-1155-c02d71cf9960" class="toc-link" data-target="_b8b72a1d-f9dc-8ff7-1155-c02d71cf9960">B.13 线性复杂度检测</a></li>
+<li class="toc-level-2"><a href="#_400f0757-ef7f-e226-270b-6108ae49bc6e" class="toc-link" data-target="_400f0757-ef7f-e226-270b-6108ae49bc6e">B.13 线性复杂度检测</a></li>
 
-<li class="toc-level-2"><a href="#_859e6bfb-243a-75ce-5941-8326307841a4" class="toc-link" data-target="_859e6bfb-243a-75ce-5941-8326307841a4">B.14 Maurer 通用统计检测</a></li>
+<li class="toc-level-2"><a href="#_210cae14-cbf4-a154-b11f-53f3c57bd8f0" class="toc-link" data-target="_210cae14-cbf4-a154-b11f-53f3c57bd8f0">B.14 Maurer 通用统计检测</a></li>
 
 <li class="toc-level-2"><a href="#_621b0158-1469-cf42-c0ea-b5cef034f3a3" class="toc-link" data-target="_621b0158-1469-cf42-c0ea-b5cef034f3a3">B.15 离散傅立叶检测</a></li>
 
-<li class="toc-level-1"><a href="#_b86bc2a8-2784-e5ff-6979-c9f58362b0ff" class="toc-link" data-target="_b86bc2a8-2784-e5ff-6979-c9f58362b0ff">附录C （资料性） 随机性检测结果示例</a></li>
+<li class="toc-level-1"><a href="#_6c5f1529-65fb-f897-da79-d0686a27c0e0" class="toc-link" data-target="_6c5f1529-65fb-f897-da79-d0686a27c0e0">附录C （资料性） 随机性检测结果示例</a></li>
 
-<li class="toc-level-2"><a href="#_d0dee64c-19f2-e9df-63cb-f46d4fd37c82" class="toc-link" data-target="_d0dee64c-19f2-e9df-63cb-f46d4fd37c82">C.1 单比特频数检测</a></li>
+<li class="toc-level-2"><a href="#_511a8280-a8bc-4567-c9a2-8601ad84db5a" class="toc-link" data-target="_511a8280-a8bc-4567-c9a2-8601ad84db5a">C.1 单比特频数检测</a></li>
 
 <li class="toc-level-2"><a href="#_d92c1e90-9d80-f96b-ead5-73fd17d3928b" class="toc-link" data-target="_d92c1e90-9d80-f96b-ead5-73fd17d3928b">C.2 块内频数检测</a></li>
 
-<li class="toc-level-2"><a href="#_cbb25dc4-e0d6-eff6-cdf3-02226718b675" class="toc-link" data-target="_cbb25dc4-e0d6-eff6-cdf3-02226718b675">C.3 扑克检测</a></li>
+<li class="toc-level-2"><a href="#_63c7368e-1bf2-d730-82ea-3af1efdb9bbb" class="toc-link" data-target="_63c7368e-1bf2-d730-82ea-3af1efdb9bbb">C.3 扑克检测</a></li>
 
-<li class="toc-level-2"><a href="#_dabd534e-c28c-cd85-8a25-ccc492abd773" class="toc-link" data-target="_dabd534e-c28c-cd85-8a25-ccc492abd773">C.4 重叠子序列检测</a></li>
+<li class="toc-level-2"><a href="#_084d62f3-a90a-a74f-342f-5cfffab5474c" class="toc-link" data-target="_084d62f3-a90a-a74f-342f-5cfffab5474c">C.4 重叠子序列检测</a></li>
 
-<li class="toc-level-2"><a href="#_3cbca5e1-c003-197b-6ec7-e8543b514b9f" class="toc-link" data-target="_3cbca5e1-c003-197b-6ec7-e8543b514b9f">C.5 游程总数检测</a></li>
+<li class="toc-level-2"><a href="#_dee72997-efdc-078d-1296-cb9809bf2220" class="toc-link" data-target="_dee72997-efdc-078d-1296-cb9809bf2220">C.5 游程总数检测</a></li>
 
-<li class="toc-level-2"><a href="#_39ae6c53-9d32-00fe-d177-24b6109c7afd" class="toc-link" data-target="_39ae6c53-9d32-00fe-d177-24b6109c7afd">C.6 游程分布检测</a></li>
+<li class="toc-level-2"><a href="#_7b9d7e8a-ba55-0f47-4f8a-fcc5a8afb9a3" class="toc-link" data-target="_7b9d7e8a-ba55-0f47-4f8a-fcc5a8afb9a3">C.6 游程分布检测</a></li>
 
-<li class="toc-level-2"><a href="#_4f3555a0-3d24-eb5f-bb8b-0685f744adc2" class="toc-link" data-target="_4f3555a0-3d24-eb5f-bb8b-0685f744adc2">C.7 块内最大游程检测</a></li>
+<li class="toc-level-2"><a href="#_9a628fa6-cbe2-ff26-b13d-0bb09fb8ee76" class="toc-link" data-target="_9a628fa6-cbe2-ff26-b13d-0bb09fb8ee76">C.7 块内最大游程检测</a></li>
 
-<li class="toc-level-2"><a href="#_e9ef0c84-4dfa-6be7-6c83-3941864a679c" class="toc-link" data-target="_e9ef0c84-4dfa-6be7-6c83-3941864a679c">C.8 二元推导检测</a></li>
+<li class="toc-level-2"><a href="#_111b0bd6-d36d-ffa1-e212-7153282423bf" class="toc-link" data-target="_111b0bd6-d36d-ffa1-e212-7153282423bf">C.8 二元推导检测</a></li>
 
-<li class="toc-level-2"><a href="#_cc367841-56f3-c7b6-e81d-036b19accada" class="toc-link" data-target="_cc367841-56f3-c7b6-e81d-036b19accada">C.9 自相关检测</a></li>
+<li class="toc-level-2"><a href="#_eed21a24-fda4-8597-6cf7-2f281347c523" class="toc-link" data-target="_eed21a24-fda4-8597-6cf7-2f281347c523">C.9 自相关检测</a></li>
 
 <li class="toc-level-2"><a href="#_b0bf2c12-5019-019d-47e4-6816ef9fc3f8" class="toc-link" data-target="_b0bf2c12-5019-019d-47e4-6816ef9fc3f8">C.10 矩阵秩检测</a></li>
 
@@ -2821,11 +3008,7 @@ h1.gb-cover-title::after {
 <section class="theme-intro" aria-label="Publication notices">
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div><hr class="cover-separator" />
 </section>
-<div id="_15320543-d29d-18ff-9444-c0542ed52c3e"><h1 class="foreword-title">前　言</h1><div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span>&nbsp;本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-
-</div>
-<p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
+<div id="_a5fe9a97-54b0-647c-edb9-f86c94468f7f"><h1 class="foreword-title">前　言</h1><p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
 <p id="_a9362ca9-464b-28dd-4dc0-44cf4875a4d0">本文件由密码行业标准化技术委员会归口。</p>
 </div><div id="_d69d6f96-9788-18b5-bda0-ca1374572f0b"><h1>目　次</h1></div><p class="doc-title">
 <span class="title-text">随机性检测规范</span>
@@ -2834,10 +3017,10 @@ h1.gb-cover-title::after {
 </div><div id="_acbd057d-b2cf-58b8-556d-e0bbe673232f"><h1 class="section-sub"><span class="caption-label">2</span><span class="caption-delim">  </span>规范性引用文件</h1><p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
 <p id="_e3841f14-a1d9-0fd3-4f70-05c99ad50556">本文件没有规范性引用文件。</p>
 </div><div id="_380aa10f-7343-8a19-e2c0-0778401feb3d"><h1><span class="caption-label">3</span><span class="caption-delim">  </span>目　次</h1><p id="_9bf4f60f-f116-9fa9-307d-af3fe7c2570f">前言 …… I 1 范围 …… 1 2 规范性引用文件 …… 1 3 术语和定义 …… 1 4 符号 …… 2 5 随机性检测方法 …… 3 5.1 单比特频数检测方法 …… 3 5.2 块内频数检测方法 …… 3 5.3 扑克检测方法 …… 4 5.4 重叠子序列检测方法 …… 4 5.5 游程总数检测方法 …… 5 5.6 游程分布检测方法 …… 6 5.7 块内最大游程检测方法 …… 6 5.8 二元推导检测方法 …… 7 5.9 自相关检测方法 …… 8 5.10 矩阵秩检测方法 …… 8 5.11 累加和检测方法 …… 9 5.12 近似熵检测方法 …… 9 5.13 线性复杂度检测方法 …… 10 5.14 Maurer通用统计检测方法 …… 11 5.15 离散傅立叶检测方法 …… 12 6 随机性检测判定 …… 12 6.1 概述 …… 12 6.2 样本通过率判定 …… 13 6.3 样本分布均匀性判定 …… 13 6.4 随机性检测结果判定 …… 13 附录A（规范性）样本长度及检测设置 …… 14 附录B（资料性）随机性检测原理 …… 16 附录C（资料性）随机性检测结果示例 …… 23</p>
-</div><div id="_14e01dd7-360a-c217-e71e-6b3eb21f1a3a"><h1><span class="caption-label">4</span><span class="caption-delim">  </span>前　言</h1><p id="_ed1b595f-2fc8-c6f5-f6f8-dc2aea2320d8">本文件依据GB/T 1.1—2020给出的规则起草。</p>
+</div><div id="_0e284b32-72d2-8046-467e-bafe3e63bb88"><h1><span class="caption-label">4</span><span class="caption-delim">  </span>前　言</h1><p id="_ed1b595f-2fc8-c6f5-f6f8-dc2aea2320d8">本文件依据GB/T 1.1—2020给出的规则起草。</p>
 <p id="_b5c4ce38-7f1d-9204-3d8b-0c7d2689b7de">本文件代替GM/T 0005—2012《随机性检测规范》，对随机性检测进行规范，为二元序列的随机性检测工作提供科学依据。与GM/T 0005—2012相比，除编辑性修改外主要技术变化如下：</p>
 <p id="_a4c63760-37ff-ad5d-318f-1092b8ffeae4">a) 本文件适用范围由“适用于对随机数发生器产生的二元序列的随机性检测”改为“适用于对二元序列的随机性检测”（见第1章和2012年版的第1章）；</p>
-<p id="_b185097c-655e-402a-710f-9ca81fdcdc2f">b) 删除了“随机数发生器”、“P值”、游程”的术语以及“单比特频数检测”等15个检测项的术语定义（见2012年版的第2章），新增了术语“样本集”（见3.6）；</p>
+<p id="_bdfba549-60e4-b538-da34-dd6a5ebccd16">b) 删除了“随机数发生器”、“P值”、“游程”的术语以及“单比特频数检测”等15个检测项的术语定义（见2012年版的第2章），新增了术语“样本集”（见3.6）；</p>
 <p id="_1daa5e40-8a8d-b516-2bd6-da42f6202532">c) 修改了符号 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;α&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>α</mi>
 </math></span>、<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -2876,18 +3059,21 @@ h1.gb-cover-title::after {
 
 </li>
 
-</ol><p id="_db1291f8-a458-2878-b661-6b821cff985b">j) 新增三种样本长度及检测设置表（见附录A.1、A.2、A.3）；</p>
+</ol><p id="_8663146d-202d-e659-a01d-c3fefac55106">j) 新增三种样本长度及检测设置表（见附表A.1、A.2、A.3）；</p>
 <p id="_f80c1ec6-c8ce-1673-3d94-95d441e2b2cd">k) 删除“随机性检测结果分析表”（见2012年版的附录C）；</p>
 <p id="_c83bcdcd-c8f0-0bd3-88c2-48b8f3879aaf">l) 随机性检测原理调整为附录B（见附录B及2012年版的附录A）；</p>
-<p id="_dbb7523e-3ef1-8cc4-1251-dd1abae34d3c">m) 修改块内最大游程的 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
-  <mi>π</mi>
-</math></span> 取值（见附录B.4及2012年版的附录A.3）；</p>
+<p id="_7059720d-94ae-5ec2-bc85-26e4f3704a35">m) 修改块内最大游程的 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>π</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> 取值（见附表B.4及2012年版的附表A.3）；</p>
 <p id="_6d30c025-5870-ec7f-e144-e9ab7b2a4373">n) 新增随机性检测结果示例（见附录C）。</p>
 <p id="_38351de9-6f15-e253-75d9-08c02ee48ebf">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别这些专利的责任。</p>
-<p id="_10cbd8e7-5b06-684b-3db1-2cb8c9f9eb3a">本文件的附录A是规范性附录，本标准的附录B、附录C是资料性附录。</p>
+<p id="_4d4bf3c5-f2d3-5d9a-e452-9f9487debe00">本文件的附录A是规范性附录。本标准的附录B、附录C是资料性附录。</p>
 <p id="_6c3027e9-23db-ca7c-752e-b0e2741492b0">本文件由密码行业标准化技术委员会提出并归口。</p>
 <p id="_b0bc8154-608e-6586-c711-771928868e96">本文件起草单位：国家密码管理局商用密码检测中心、中国科学院软件研究所、中国科学院信息工程研究所、北京宏思电子技术有限责任公司、浙江大学。</p>
-<p id="_7c16a655-340d-f0c9-04ba-f2949feac789">本文件主要起草人：罗鹏、毛颖、陈华、范丽敏、马原、李亚威、张文婧、沈海斌、陈美会、朱少峰、张贺、东双怡。</p>
+<p id="_fb4c0529-a768-ee8b-c1fc-a7998adb5beb">本文件主要起草人：罗鹏、毛颖颖、陈华、范丽敏、马原、李亚威、张文婧、沈海斌、陈美会、朱少峰、张贺、朱双怡。</p>
 <p id="_f4c89764-0b2e-7575-f8d4-2a1eed24e2f3">本文件的历次版本发布情况为：</p>
 <p id="_bcf65b71-9a90-7f9e-2fdc-4c067afe1cde">——GM/T 0005—2012。</p>
 </div><div id="_617598c1-5e55-c81d-282f-0c744a24b9af"><h1><span class="caption-label">5</span><span class="caption-delim">  </span>术语和定义</h1><p id="_3021046e-c023-760c-284a-c7c1b3822fd1">下列术语和定义适用于本文件。</p>
@@ -2939,7 +3125,7 @@ h1.gb-cover-title::after {
 <p><strong>检测参数</strong></p>
 <p><strong>test parameter</strong></p>
 <p id="_67e48ad0-a6d7-0f4f-d146-e8a6d7fffd18">随机性检测需要设定的参数。</p>
-</div></div><div id="_792d36bc-eccd-df72-8a06-d70ae670d398"><h1><span class="caption-label">6</span><span class="caption-delim">  </span>符　号</h1><p id="_dde70b93-0c09-b774-179a-63b3094447ad">下列符号适用于本文件。</p>
+</div></div><div id="_26531a93-959d-b86a-3e13-ff007774c34b"><h1><span class="caption-label">6</span><span class="caption-delim">  </span>符　号</h1><p id="_dde70b93-0c09-b774-179a-63b3094447ad">下列符号适用于本文件。</p>
 <p id="_2c6124c4-9fdb-5ec8-a0fa-ccc40d71ae0a"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;d&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>d</mi>
 </math></span>：自相关检测中序列逻辑左移的位数。</p>
@@ -3070,14 +3256,14 @@ h1.gb-cover-title::after {
 <p id="_744269fe-1653-3681-1f94-7b6b32c5c38d"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;min\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>min</mtext>
 </math></span>：从若干个元素中取最小值。</p>
-<p id="_e224abe8-fe96-d93f-eba9-888fe28d3c50"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Φ(x)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_1f936550-faef-f13b-f0d6-7698b3b56517"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Φ(x)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>Φ</mi>
   <mrow>
     <mo>(</mo>
     <mi>x</mi>
     <mo>)</mo>
   </mrow>
-</math></span>：标准正态分布累积分布函数。</p>
+</math></span>：标准正态分布的累积分布函数。</p>
 <p id="_0532e82c-5935-11c0-cb37-65ea66b5ad34"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
@@ -3115,14 +3301,14 @@ h1.gb-cover-title::after {
     <mo>)</mo>
   </mrow>
 </math></span>：待检二元序列的近似熵。</p>
-<p id="_264dd690-9807-5ab5-aed5-d5e1d8b1cfa4"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;modulus\&quot;(x)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_d5ad88b1-e134-025a-1add-4aac7d1afbf0"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;modulus\&quot;(x)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>modulus</mtext>
   <mrow>
     <mo>(</mo>
     <mi>x</mi>
     <mo>)</mo>
   </mrow>
-</math></span>：用来计算复数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;x&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>：用来计算复系数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;x&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>x</mi>
 </math></span> 的模值的运算。</p>
 <p id="_4db016bd-3dc5-044c-dcb0-86d089ab57ec"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;∇Ψ^2_m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -3148,7 +3334,7 @@ h1.gb-cover-title::after {
     <mi>m</mi>
   </msub>
 </math></span>：重叠子序列检测中的第二个统计值。</p>
-</div><div id="_8dc9af4f-f3a9-5782-97fe-c3faebfb7f55"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>随机性检测方法</h1><div id="_b91cb383-f216-635d-1864-b27f3662f3d5"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>单比特频数检测方法</h2><div id="_fd5fef5a-55f3-146d-ff7e-256310d31e49"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_da2007fd-573d-697a-a097-78f40e14a66a">单比特频数检测是最基本的检测，用来检测一个二元序列中 0 和 1 的个数是否相近。随机序列应具有较好的0、1平衡性。</p>
+</div><div id="_151cd48f-a8c9-6b86-a5c7-7b2a9b2d766a"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>随机性检测方法</h1><div id="_b91cb383-f216-635d-1864-b27f3662f3d5"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>单比特频数检测方法</h2><div id="_fd5fef5a-55f3-146d-ff7e-256310d31e49"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_da2007fd-573d-697a-a097-78f40e14a66a">单比特频数检测是最基本的检测，用来检测一个二元序列中 0 和 1 的个数是否相近。随机序列应具有较好的0、1平衡性。</p>
 </div><div id="_2d244462-f80e-c931-6782-033d04c3ba1b"><h3><span class="caption-label">7<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_ad859369-5f2a-af5f-0c61-e8d47a7c8546">单比特频数检测步骤如下。</p>
 <p id="_50d9d2f3-5730-7062-6170-c7dacb497a9c">第一步：该检测将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
@@ -3561,7 +3747,7 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过扑克检测，否则未通过扑克检测。</p>
-</div></div><div id="_c32ae6a2-4f5f-c833-a2e2-c3aaf77d2b90"><h2><span class="caption-label">7<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>重叠子序列检测方法</h2><div id="_ad443901-3912-c940-243c-6eae711ad2c8"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_5bd4e769-2004-13b5-cc71-263d1677d3a4">对任意的正整数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_9c14035c-6589-65e1-c61d-3d66521caba5"><h2><span class="caption-label">7<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>重叠子序列检测方法</h2><div id="_ad443901-3912-c940-243c-6eae711ad2c8"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_5bd4e769-2004-13b5-cc71-263d1677d3a4">对任意的正整数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span>，长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
@@ -3579,10 +3765,10 @@ h1.gb-cover-title::after {
 </math></span> 位子序列。对随机二元序列来说，由于其具有均匀性，故 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span> 位可叠加子序列的每一类模式出现的概率应该接近。</p>
-</div><div id="_26370cab-1f1c-ff22-1aac-186b56490832"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_4593d3f2-57c9-8206-1059-c73183647a89">重叠子序列检测步骤如下。</p>
-<p id="_d6067bb3-d9b3-e2d6-2179-dc08c3468b7c">第一步：由待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_2f37e9e8-0f36-cb0b-c290-824d81977481"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_4593d3f2-57c9-8206-1059-c73183647a89">重叠子序列检测步骤如下。</p>
+<p id="_55583e11-d358-219a-6baf-ea5d87336694">第一步：由待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
-</math></span> 构造一个新序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&#39;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 构造一个新的序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&#39;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>′</mo>
 </math></span>，构造方法如下：将序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -4071,7 +4257,7 @@ h1.gb-cover-title::after {
     </mrow>
   </mrow>
 </math></span>。</p>
-<p id="_7eb55669-04ce-99e4-fc17-3f39db7d8105">第五步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value1\&quot; = \&quot;igamc\&quot;(2^(m-1), ∇Ψ^2_m/2)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_7da01928-ea8a-5751-088a-30c6f76e9ba0">第五步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value1\&quot; = \&quot;igamc\&quot;(2^(m-2), ∇Ψ^2_m/2)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mtext>value1</mtext>
@@ -4085,7 +4271,7 @@ h1.gb-cover-title::after {
         <mrow>
           <mi>m</mi>
           <mo>−</mo>
-          <mn>1</mn>
+          <mn>2</mn>
         </mrow>
       </msup>
       <mo>,</mo>
@@ -4135,19 +4321,17 @@ h1.gb-cover-title::after {
   </mfrac>
   <mo>)</mo>
 </math></span>。</p>
-<p id="_1f9ef99c-8874-5bae-a1b0-ffbb8355d778">第六步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q_\&quot;value1\&quot; = 1 - P_\&quot;value1\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_050ec3a2-ab11-9e05-83f2-b2c7554392a6">第六步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q_\&quot;value1\&quot; = P_\&quot;value1\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>Q</mi>
     <mtext>value1</mtext>
   </msub>
   <mo>=</mo>
-  <mn>1</mn>
-  <mo>−</mo>
   <msub>
     <mi>P</mi>
     <mtext>value1</mtext>
   </msub>
-</math></span>、<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q_\&quot;value2\&quot; = P_\&quot;value2\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q_\&quot;value2\&quot; = P_\&quot;value2\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>Q</mi>
     <mtext>value2</mtext>
@@ -4159,7 +4343,7 @@ h1.gb-cover-title::after {
   </msub>
 </math></span>。</p>
 <p id="_f4bbdc5a-4ab6-2f41-a11b-82fffb01e635">检测设置按附录A要求，检测原理见B.4。</p>
-</div><div id="_5d55ceaa-f46f-3661-6532-8f662969e4ee"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>结果判定</h3><p id="_fd723df0-43ab-df55-1ba2-c0c68af77c54">将5.4.2中计算得出的两个结果 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value1\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_a857f9f1-6870-2dd3-af53-0db16d506d3a"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>结果判定</h3><p id="_bd58f693-9cd6-3072-4719-0a639eb8c3e1">将5.4.2中计算得出的两个结果 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value1\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mtext>value1</mtext>
@@ -4171,7 +4355,7 @@ h1.gb-cover-title::after {
   </msub>
 </math></span> 分别与 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;α&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>α</mi>
-</math></span> 进行比较，如果 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value1\&quot; &gt;= α&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 进行比较。如果 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value1\&quot; &gt;= α&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mtext>value1</mtext>
@@ -4188,7 +4372,7 @@ h1.gb-cover-title::after {
     <mi>P</mi>
     <mtext>value1</mtext>
   </msub>
-</math></span> 的重叠子序列检测；如果 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value2\&quot; &gt;= α&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 的重叠子序列检测；如 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value2\&quot; &gt;= α&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mtext>value2</mtext>
@@ -4419,9 +4603,9 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过游程总数检测，否则未通过游程总数检测。</p>
-</div></div><div id="_e282d6f5-9353-442a-3ca2-cad31a75cd47"><h2><span class="caption-label">7<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>游程分布检测方法</h2><div id="_d5fe1541-36b7-ddf4-cc9e-4436fc84a923"><h3><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_696bb05f-8eb5-ed1e-ad51-b20c99cef919">游程分布检测用于检测序列中相同长度游程分布是否均匀，随机的序列中，相同长度的游程数目应该接近一致，且游程长度每增加一比特，游程数目应接近减半。</p>
-</div><div id="_f6d1e748-e312-fe0c-b3d5-fe91d8840578"><h3><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_c975f06d-5c0f-7ccc-5e51-2530d56bf48d">游程分布检测步骤如下。</p>
-<p id="_40caaf85-a640-67b7-623c-0f6657dbe27f">第一步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;e_i = (n-i+3)/2^i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_40f3d5c0-224f-cf12-2511-36637b6bf44f"><h2><span class="caption-label">7<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>游程分布检测方法</h2><div id="_d5fe1541-36b7-ddf4-cc9e-4436fc84a923"><h3><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_696bb05f-8eb5-ed1e-ad51-b20c99cef919">游程分布检测用于检测序列中相同长度游程分布是否均匀，随机的序列中，相同长度的游程数目应该接近一致，且游程长度每增加一比特，游程数目应接近减半。</p>
+</div><div id="_45fc34b4-4589-0f08-4e42-cc4f0676b8a9"><h3><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_c975f06d-5c0f-7ccc-5e51-2530d56bf48d">游程分布检测步骤如下。</p>
+<p id="_0307b9f6-1087-0856-a075-e6f33cc01514">第一步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;e_i = (n-i+3)/2^(i+2)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>e</mi>
     <mi>i</mi>
@@ -4437,7 +4621,11 @@ h1.gb-cover-title::after {
     </mrow>
     <msup>
       <mn>2</mn>
-      <mi>i</mi>
+      <mrow>
+        <mi>i</mi>
+        <mo>+</mo>
+        <mn>2</mn>
+      </mrow>
     </msup>
   </mfrac>
 </math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;1 &lt;= i &lt;= n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -4458,14 +4646,14 @@ h1.gb-cover-title::after {
 </math></span> 的最大正整数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>i</mi>
 </math></span>。</p>
-<p id="_848257dc-d37e-a59a-6d7d-d97c3a65c837">第二步：统计待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_04269775-1c7a-12da-d070-b0ea7746eb80">第二步：统计待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
 </math></span> 中每一个游程的长度。变量 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;b_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>b</mi>
     <mi>i</mi>
   </msub>
-</math></span>、<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;g_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;g_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>g</mi>
     <mi>i</mi>
@@ -4682,7 +4870,7 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过游程分布检测，否则未通过游程分布检测。</p>
-</div></div><div id="_158464b6-37d0-b814-07e4-a8672905159c"><h2><span class="caption-label">7<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>块内最大游程检测方法</h2><div id="_cc96fb1d-1e9d-39a3-21e4-3079935b737a"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_842ae2b1-bea6-557c-6501-6610b58ac262">块内最大游程检测方法分别对块内最大“1”游程和块内最大“0”游程两种模式进行检测。将待检序列划分成 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_c2a5449a-a5cd-1f9a-14d6-6354c69efb89"><h2><span class="caption-label">7<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>块内最大游程检测方法</h2><div id="_2acd6065-e9d8-4342-07b4-ea92d5accab2"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_14691ad7-d5a8-d5b8-b1f1-8ce68a1b5b73">块内最大游程检测方法分别对块内最大“1”游程和块内最大“0”游程两种模式进行检测。将待检序列划分成 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>N</mi>
 </math></span> 个长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
@@ -4692,8 +4880,8 @@ h1.gb-cover-title::after {
   <mi>N</mi>
   <mo>⋅</mo>
   <mi>m</mi>
-</math></span>。统计各个子列中的最长“1”游程长度和最长“0”游程长度，根据各个子序列中最大“1”游程、最大“0”游程的分布来评价待检序列的随机性。</p>
-</div><div id="_f9db7c55-2df6-8e1c-d00d-1c44c84a6b91"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_07d8ebb1-ea7a-6e53-b72e-75d81bd322fb">块内最大“1”/“0”游程的检测步骤如下。</p>
+</math></span>，统计各个子序列中的最长“1”游程长度和最长“0”游程长度，根据各个子序列中最大“1”游程、最大“0”游程的分布来评价待检序列的随机性。</p>
+</div><div id="_7c13ee4e-0c9c-1f0c-9bf9-5ed6d1ed2bac"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_07d8ebb1-ea7a-6e53-b72e-75d81bd322fb">块内最大“1”/“0”游程的检测步骤如下。</p>
 <p id="_af4fe5ef-e7dd-39a4-9032-8d1701c4738c">第一步：将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
 </math></span> 划分成 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N = ⌊n/m⌋&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -4708,14 +4896,14 @@ h1.gb-cover-title::after {
 </math></span> 个长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span> 的非重叠子序列，舍弃多余的位不用。</p>
-<p id="_acace547-8371-fbd5-8fd1-dfa11f95c9a0">第二步：设 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;K+1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_d1b59b20-8a54-ea3e-212c-6666157aafa2">第二步：设置 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;K+1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>K</mi>
   <mo>+</mo>
   <mn>1</mn>
 </math></span> 个集合（<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;K&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>K</mi>
 </math></span> 的取值见表B.2），计算每一个子序列中最大“1”/“0”游程的长度，参照表B.3的规则将其归入相应的集合中。</p>
-<p id="_b87271cc-f917-9fec-5b32-ff4050b8ce52">第三步：计算统计值 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;V = sum_(i=0)^K (v_i - Nπ_i)^2/(Nπ_i)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_f3348a75-0713-ae1e-0f61-3345eadc22e4">第三步：计算统计值 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;V = sum_(i=0)^K (v_i - Nπ_i)^2/(Nπ_i)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>V</mi>
   <mo>=</mo>
   <mrow>
@@ -4767,7 +4955,7 @@ h1.gb-cover-title::after {
     <mi>π</mi>
     <mi>i</mi>
   </msub>
-</math></span> 的定义见本文件附录B.4。</p>
+</math></span> 的定义见本文件附表B.4。</p>
 <p id="_f4e6a39d-b0dc-09c6-f946-c065ca86769f">第四步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot; = \&quot;igamc\&quot;(K/2, V/2)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
@@ -4989,13 +5177,13 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过二元推导检测，否则未通过二元推导检测。</p>
-</div></div><div id="_6ee8c86b-6720-99a1-4097-10f09b46ff21"><h2><span class="caption-label">7<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>自相关检测方法</h2><div id="_6f01ca06-77ad-21b5-ceb8-30024a955265"><h3><span class="caption-label">7<span class="number-delim">.</span>9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_6e1a6656-466e-d857-fd16-7e08d274337d">自相关检测用来检测待检序列与将其左移（逻辑左移）<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;d&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_b67a2f8c-f4dd-b475-1cca-bb58328a17dd"><h2><span class="caption-label">7<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>自相关检测方法</h2><div id="_6f01ca06-77ad-21b5-ceb8-30024a955265"><h3><span class="caption-label">7<span class="number-delim">.</span>9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_6e1a6656-466e-d857-fd16-7e08d274337d">自相关检测用来检测待检序列与将其左移（逻辑左移）<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;d&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>d</mi>
 </math></span> 位后所得新序列的关联程度。一个随机序列应该和将其左移任意位所得的新序列都是独立的，故其关联程度也应该很低，即初始序列与将其左移 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;d&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>d</mi>
 </math></span> 位后所得新序列进行异或操作形成的新序列中，0、1的个数应该接近一致。</p>
-</div><div id="_a124c7f5-b26c-4bbf-d2e1-272cf52194e6"><h3><span class="caption-label">7<span class="number-delim">.</span>9<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_03b255d6-788e-9f94-2594-76948a6e257a">自相关检测步骤如下。</p>
-<p id="_320fe099-5190-e284-9315-a873dc11df36">第一步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;A(d) = sum_(i=1)^(n-d+1) (ε_i oplus ε_(i+d))&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_60ca8740-647a-b2ca-f4a8-cce900ddafef"><h3><span class="caption-label">7<span class="number-delim">.</span>9<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_03b255d6-788e-9f94-2594-76948a6e257a">自相关检测步骤如下。</p>
+<p id="_ec6f6c8f-0df3-080d-98b7-400d67d71b9e">第一步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;A(d) = sum_(i=0)^(n-d-1) (ε_i oplus ε_(i+d))&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>A</mi>
   <mrow>
     <mo>(</mo>
@@ -5009,13 +5197,13 @@ h1.gb-cover-title::after {
       <mrow>
         <mi>i</mi>
         <mo>=</mo>
-        <mn>1</mn>
+        <mn>0</mn>
       </mrow>
       <mrow>
         <mi>n</mi>
         <mo>−</mo>
         <mi>d</mi>
-        <mo>+</mo>
+        <mo>−</mo>
         <mn>1</mn>
       </mrow>
     </munderover>
@@ -5135,8 +5323,8 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过自相关检测，否则未通过自相关检测。</p>
-</div></div><div id="_cdb71aad-6bf8-3cbd-0ee4-6ed27937c802"><h2><span class="caption-label">7<span class="number-delim">.</span>10</span><span class="caption-delim">  </span>矩阵秩检测方法</h2><div id="_92c324c2-d291-701b-a594-af122613848a"><h3><span class="caption-label">7<span class="number-delim">.</span>10<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_074d149a-383f-c01c-aefe-4b80976bffe6">矩阵秩检测用来检测待检序列中给定长度的子序列之间的线性独立性。由待检序列构造矩阵，然后检测矩阵的行或列之间的线性独立性。矩阵秩的偏移程度可以给出关于线性独立性的量的认识，从而影响对二元序列随机性好坏的评价。</p>
-</div><div id="_5b37fc49-b39d-f144-f6eb-4680f4871aea"><h3><span class="caption-label">7<span class="number-delim">.</span>10<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_da44f84e-6d0d-7c9f-ca6c-a1a7cf3c1f62">矩阵秩检测步骤如下。</p>
+</div></div><div id="_7975abdc-82ea-0145-ab0b-9f4b31266d50"><h2><span class="caption-label">7<span class="number-delim">.</span>10</span><span class="caption-delim">  </span>矩阵秩检测方法</h2><div id="_494f98e3-476f-791d-0a08-bc0b45677056"><h3><span class="caption-label">7<span class="number-delim">.</span>10<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_5eda38d7-b264-3506-65ba-e0934ea76b98">矩阵秩检测用来检测待检序列中给定长度的子序列之间的线性独立性。由待检序列构造矩阵，然后检测矩阵的行或列之间的线性独立性，矩阵秩的偏移程度可以给出关于线性独立性的量的认识，从而影响对二元序列随机性好坏的评价。</p>
+</div><div id="_87ff05ca-a23e-0db6-95bb-0d267beb7f48"><h3><span class="caption-label">7<span class="number-delim">.</span>10<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_da44f84e-6d0d-7c9f-ca6c-a1a7cf3c1f62">矩阵秩检测步骤如下。</p>
 <p id="_a2fd6788-9b19-1547-b9b3-30ecaf18850a">第一步：将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
 </math></span> 分成大小为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;32*32&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -5183,7 +5371,7 @@ h1.gb-cover-title::after {
   <mo>,</mo>
   <mi>N</mi>
 </math></span>）。</p>
-<p id="_ff374193-ec5c-d786-d87e-327e40e9d2d3">第三步：令 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F_M&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_d50a9546-6cbe-a9a1-3bce-f30c7081ca94">第三步：令 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F_M&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>F</mi>
     <mi>M</mi>
@@ -5213,7 +5401,7 @@ h1.gb-cover-title::after {
       <mn>1</mn>
     </mrow>
   </msub>
-</math></span> 为秩小于于 31 的矩阵的个数。</p>
+</math></span> 为秩小于 31 的矩阵的个数。</p>
 <p id="_2a5ae8c5-42a3-1ea6-9e39-b9b2541224d7">第四步：计算统计值</p>
 <p id="_557c94d3-e30c-5cf6-76ba-1c389ea23608"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;V = (F_M - 0.2888N)^2/(0.2888N) + (F_(M-1) - 0.5776N)^2/(0.5776N) + (N - F_M - F_(M-1) - 0.1336N)^2/(0.1336N)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>V</mi>
@@ -5341,8 +5529,8 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过矩阵秩检测，否则未通过矩阵秩检测。</p>
-</div></div><div id="_987fec49-7539-b85a-8544-2503ff57be14"><h2><span class="caption-label">7<span class="number-delim">.</span>11</span><span class="caption-delim">  </span>累加和检测方法</h2><div id="_66ea482b-6b67-277b-d673-c9b8a0117718"><h3><span class="caption-label">7<span class="number-delim">.</span>11<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_c7fb4f12-256f-32e1-8358-367c6344599f">累加和检测方法分别对向前累加和、后向累加和两种模式进行检测。向前累加和检测从待检序列第1比特开始，逐比特向后计算，后向累加和检测从待检序列最后1比特开始，逐比特向前计算，通过判断待检序列的各个子序列中最大的偏移（与 0 之间），也就是最大累加和与一个随机序列应具有的最大偏移相比较，以判断待检序列的随机性。</p>
-</div><div id="_6a9aa7bf-de6a-d986-4f91-720aa74a5163"><h3><span class="caption-label">7<span class="number-delim">.</span>11<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_2a5e06dd-122c-3cbd-e6b5-6fdb503551b1">累加和检测步骤如下。</p>
+</div></div><div id="_db0dac8f-9bff-87af-8356-8e9e1978604e"><h2><span class="caption-label">7<span class="number-delim">.</span>11</span><span class="caption-delim">  </span>累加和检测方法</h2><div id="_7aa7de43-bf08-7144-a898-d09ccd3f532f"><h3><span class="caption-label">7<span class="number-delim">.</span>11<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_1a36a2a4-66af-e347-db98-ab2781581f06">累加和检测方法分别对前向累加和、后向累加和两种模式进行检测。前向累加和检测从待检序列第1比特开始，逐比特向后计算，后向累加和检测从待检序列最后1比特开始，逐比特向前计算，通过判断待检序列的各个子序列中最大的偏移（与 0 之间），也就是最大累加和与一个随机序列应具有的最大偏移相比较，以判断待检序列的随机性。</p>
+</div><div id="_65ce6b3b-b5c8-09f2-8ee3-9be4117b4a3e"><h3><span class="caption-label">7<span class="number-delim">.</span>11<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_2a5e06dd-122c-3cbd-e6b5-6fdb503551b1">累加和检测步骤如下。</p>
 <p id="_d3134f37-d2f9-f0ff-4958-a9bc8e81f58d">第一步：将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
 </math></span> 中的 0 和 1 分别转换为-1 和 1，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;X_i = 2ε_i - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -5401,7 +5589,7 @@ h1.gb-cover-title::after {
   <mo>|</mo>
 </math></span>。</p>
 <p id="_6179d7b7-3551-82ce-9f55-803ebc448551">第四步：计算</p>
-<p id="_5a28b45c-ecbe-32be-c180-212f749e99e0"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot; = 1 - sum_(k=-(n-1)/4+1)^((n-1)/4) [Φ((4k+1)z/sqrt(n)) - Φ((4k-1)z/sqrt(n))] + sum_(k=-(n-3)/4+1)^((n-3)/4) [Φ((4k+3)z/sqrt(n)) - Φ((4k+1)z/sqrt(n))]&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_6b559b6b-899e-0d56-9bc0-8fe15cd91bb2"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot; = 1 - sum_(i=(-(n/z)+1)/4)^(((n/z)-1)/4) [Φ((4i+1)z/sqrt(n)) - Φ((4i-1)z/sqrt(n))] + sum_(i=(-(n/z)-3)/4)^(((n/z)-1)/4) [Φ((4i+3)z/sqrt(n)) - Φ((4i+1)z/sqrt(n))]&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mtext>value</mtext>
@@ -5413,23 +5601,35 @@ h1.gb-cover-title::after {
     <munderover>
       <mo>∑</mo>
       <mrow>
-        <mi>k</mi>
+        <mi>i</mi>
         <mo>=</mo>
-        <mo>−</mo>
         <mfrac>
           <mrow>
-            <mi>n</mi>
             <mo>−</mo>
+            <mrow>
+              <mo>(</mo>
+              <mfrac>
+                <mi>n</mi>
+                <mi>z</mi>
+              </mfrac>
+              <mo>)</mo>
+            </mrow>
+            <mo>+</mo>
             <mn>1</mn>
           </mrow>
           <mn>4</mn>
         </mfrac>
-        <mo>+</mo>
-        <mn>1</mn>
       </mrow>
       <mfrac>
         <mrow>
-          <mi>n</mi>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mi>n</mi>
+              <mi>z</mi>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
           <mo>−</mo>
           <mn>1</mn>
         </mrow>
@@ -5444,7 +5644,7 @@ h1.gb-cover-title::after {
         <mrow>
           <mo>(</mo>
           <mn>4</mn>
-          <mi>k</mi>
+          <mi>i</mi>
           <mo>+</mo>
           <mn>1</mn>
           <mo>)</mo>
@@ -5464,7 +5664,7 @@ h1.gb-cover-title::after {
         <mrow>
           <mo>(</mo>
           <mn>4</mn>
-          <mi>k</mi>
+          <mi>i</mi>
           <mo>−</mo>
           <mn>1</mn>
           <mo>)</mo>
@@ -5485,25 +5685,37 @@ h1.gb-cover-title::after {
     <munderover>
       <mo>∑</mo>
       <mrow>
-        <mi>k</mi>
+        <mi>i</mi>
         <mo>=</mo>
-        <mo>−</mo>
         <mfrac>
           <mrow>
-            <mi>n</mi>
+            <mo>−</mo>
+            <mrow>
+              <mo>(</mo>
+              <mfrac>
+                <mi>n</mi>
+                <mi>z</mi>
+              </mfrac>
+              <mo>)</mo>
+            </mrow>
             <mo>−</mo>
             <mn>3</mn>
           </mrow>
           <mn>4</mn>
         </mfrac>
-        <mo>+</mo>
-        <mn>1</mn>
       </mrow>
       <mfrac>
         <mrow>
-          <mi>n</mi>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mi>n</mi>
+              <mi>z</mi>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
           <mo>−</mo>
-          <mn>3</mn>
+          <mn>1</mn>
         </mrow>
         <mn>4</mn>
       </mfrac>
@@ -5516,7 +5728,7 @@ h1.gb-cover-title::after {
         <mrow>
           <mo>(</mo>
           <mn>4</mn>
-          <mi>k</mi>
+          <mi>i</mi>
           <mo>+</mo>
           <mn>3</mn>
           <mo>)</mo>
@@ -5536,7 +5748,7 @@ h1.gb-cover-title::after {
         <mrow>
           <mo>(</mo>
           <mn>4</mn>
-          <mi>k</mi>
+          <mi>i</mi>
           <mo>+</mo>
           <mn>1</mn>
           <mo>)</mo>
@@ -5580,7 +5792,7 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过累加和检测，否则未通过累加和检测。</p>
-</div></div><div id="_79b65319-881c-a2c7-ac59-915fa313afa9"><h2><span class="caption-label">7<span class="number-delim">.</span>12</span><span class="caption-delim">  </span>近似熵检测方法</h2><div id="_565fecd7-85e3-ab24-1042-55fcacfe5c9a"><h3><span class="caption-label">7<span class="number-delim">.</span>12<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_cffb2515-2dcc-df29-767c-e548304ce4aa">近似熵检测通过比较 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_66b24996-ca76-ba70-27f5-12a59e90c513"><h2><span class="caption-label">7<span class="number-delim">.</span>12</span><span class="caption-delim">  </span>近似熵检测方法</h2><div id="_eeb27e12-b635-54f3-5411-c4e357d41568"><h3><span class="caption-label">7<span class="number-delim">.</span>12<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_691c8f84-df0c-1cdb-6dc8-16f35e9508b0">近似熵检测通过比较 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span> 位可重叠子序列模式的频数和 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m+1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
@@ -5592,7 +5804,7 @@ h1.gb-cover-title::after {
   <mi>m</mi>
   <mo>+</mo>
   <mn>1</mn>
-</math></span> 位可重叠子序列模式之间的频数差异，差异值较小则表明待检序列具有规律性和连续性；差异值较大则表明待检序列具有不规则性和不连续性。对任意一个 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 位可重叠子序列模式之间的频数差异，差异值较小则表明待检序列具有规则性和连续性；差异值较大则表明待检序列具有不规则性和不连续性。对任意一个 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span> 来说，随机序列的近似熵应该近似等于 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ln 2&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mrow>
@@ -5603,10 +5815,10 @@ h1.gb-cover-title::after {
     </mrow>
   </mrow>
 </math></span>。</p>
-</div><div id="_76ad412b-4ff1-27c0-47ef-0c7b011e3fef"><h3><span class="caption-label">7<span class="number-delim">.</span>12<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_ce1808e4-608d-a19b-ddcd-517929377063">近似熵检测步骤如下。</p>
-<p id="_f72a0892-3d14-aaeb-3e14-54f31da4d303">第一步：由待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_61f28b80-38c2-a381-04bf-b1f12cbd19be"><h3><span class="caption-label">7<span class="number-delim">.</span>12<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_ce1808e4-608d-a19b-ddcd-517929377063">近似熵检测步骤如下。</p>
+<p id="_1466b51b-cb29-e3c9-426a-cb066f55a6f5">第一步：由待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
-</math></span> 构造一个新序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&#39;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 构造一个新的序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&#39;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>′</mo>
 </math></span>，构造方法如下：将序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -5617,7 +5829,7 @@ h1.gb-cover-title::after {
   <mn>1</mn>
 </math></span> 位数据添加到序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
-</math></span> 的结尾即可得 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&#39;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 的结尾即可得到 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&#39;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>′</mo>
 </math></span>，新序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&#39;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -5739,7 +5951,7 @@ h1.gb-cover-title::after {
     <mi>m</mi>
   </msub>
 </math></span> 对应的十进制数值。</p>
-<p id="_0f5adaa8-cc9c-fdca-a69e-cb445c5e70f8">第四步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;φ^(m) = sum_(j=0)^(2^m-1) C_j^m ln C_j^m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_a5931be9-16a2-fbc6-0e7f-c0172a28de44">第四步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;φ^(m) = sum_(i=0)^(2^m-1) C_i^m ln C_i^m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msup>
     <mi>φ</mi>
     <mi>m</mi>
@@ -5749,7 +5961,7 @@ h1.gb-cover-title::after {
     <munderover>
       <mo>∑</mo>
       <mrow>
-        <mi>j</mi>
+        <mi>i</mi>
         <mo>=</mo>
         <mn>0</mn>
       </mrow>
@@ -5764,7 +5976,7 @@ h1.gb-cover-title::after {
     </munderover>
     <msubsup>
       <mi>C</mi>
-      <mi>j</mi>
+      <mi>i</mi>
       <mi>m</mi>
     </msubsup>
   </mrow>
@@ -5776,21 +5988,21 @@ h1.gb-cover-title::after {
         <mi>C</mi>
       </mrow>
     </mrow>
-    <mi>j</mi>
+    <mi>i</mi>
     <mi>m</mi>
   </msubsup>
-</math></span>，如果 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_j^m = 0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，如果 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_i^m = 0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msubsup>
     <mi>C</mi>
-    <mi>j</mi>
+    <mi>i</mi>
     <mi>m</mi>
   </msubsup>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>，则定义 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_j^m ln C_j^m = 0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，则定义 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_i^m ln C_i^m = 0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msubsup>
     <mi>C</mi>
-    <mi>j</mi>
+    <mi>i</mi>
     <mi>m</mi>
   </msubsup>
   <msubsup>
@@ -5801,7 +6013,7 @@ h1.gb-cover-title::after {
         <mi>C</mi>
       </mrow>
     </mrow>
-    <mi>j</mi>
+    <mi>i</mi>
     <mi>m</mi>
   </msubsup>
   <mo>=</mo>
@@ -5920,7 +6132,7 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过近似熵检测，否则未通过近似熵检测。</p>
-</div></div><div id="_ec0764aa-3231-0a01-4a53-151841ea717d"><h2><span class="caption-label">7<span class="number-delim">.</span>13</span><span class="caption-delim">  </span>线性复杂度检测方法</h2><div id="_07127c82-a0d8-8b06-1b47-bc4630fe35a3"><h3><span class="caption-label">7<span class="number-delim">.</span>13<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_8f308edc-962f-d444-5bbe-b72fa203446b">线性复杂度检测用于检测各等长子序列的线性复杂度分布是否符合随机性的要求。将待检序列划分成 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_366ea6fa-0d12-2bc5-0904-f4e1cdc4edab"><h2><span class="caption-label">7<span class="number-delim">.</span>13</span><span class="caption-delim">  </span>线性复杂度检测方法</h2><div id="_4333de07-d76d-6500-197b-b9694dade680"><h3><span class="caption-label">7<span class="number-delim">.</span>13<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_7de4babf-492a-27d2-aa97-7c6a5cdc1a9a">线性复杂度检测用于检测各等长子序列的线性复杂度分布是否符合随机性的要求。将待检序列划分成 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>N</mi>
 </math></span> 个长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
@@ -5930,7 +6142,7 @@ h1.gb-cover-title::after {
   <mi>N</mi>
   <mo>⋅</mo>
   <mi>m</mi>
-</math></span>。然后利用 Berlekamp-Massey 算法计算每个子序列的线性复杂度 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;L_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，然后利用 Berlekamp-Massey 算法计算每个子序列的线性复杂度 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;L_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>L</mi>
     <mi>i</mi>
@@ -5941,7 +6153,7 @@ h1.gb-cover-title::after {
     <mi>i</mi>
   </msub>
 </math></span> 的分布情况判断待检二元序列的随机性。</p>
-</div><div id="_65eeb18b-134c-7e65-ee8e-ca48886c3f1e"><h3><span class="caption-label">7<span class="number-delim">.</span>13<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_cd655e04-d768-88b1-0381-7e36f675598c">线性复杂度检测步骤如下。</p>
+</div><div id="_54459e3a-20fc-ee64-4a9e-1fe2fc61d0cb"><h3><span class="caption-label">7<span class="number-delim">.</span>13<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_66d444ef-4af9-35a9-adca-a3dbb13c2f66">线性复杂度检测步骤如下：</p>
 <p id="_593d44e8-1394-16c6-60dd-13431113515d">第一步：将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
 </math></span> 划分为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N = ⌊n/m⌋&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -6180,7 +6392,7 @@ h1.gb-cover-title::after {
     <mn>6</mn>
   </msub>
 </math></span> 加 1。</p>
-<p id="_9fb52f58-8dd6-0506-6117-b2cedebd8a7d">第六步：计算统计值 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;V = sum_(i=0)^5 (v_i - Nπ_i)^2/(Nπ_i)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_ce380322-14f0-651d-d8f0-e369f84d9a2c">第六步：计算统计值 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;V = sum_(i=0)^6 (v_i - Nπ_i)^2/(Nπ_i)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>V</mi>
   <mo>=</mo>
   <mrow>
@@ -6191,7 +6403,7 @@ h1.gb-cover-title::after {
         <mo>=</mo>
         <mn>0</mn>
       </mrow>
-      <mn>5</mn>
+      <mn>6</mn>
     </munderover>
     <mfrac>
       <msup>
@@ -6226,7 +6438,7 @@ h1.gb-cover-title::after {
     <mi>i</mi>
   </msub>
 </math></span> 值为：</p>
-<p id="_3366297d-e699-b162-a4d6-f558fd304744"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_0 = 0.010417&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_7a6f03bb-439c-4521-8626-3a6b31745662"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_0 = 0.010417&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>π</mi>
     <mn>0</mn>
@@ -6240,20 +6452,20 @@ h1.gb-cover-title::after {
   </msub>
   <mo>=</mo>
   <mn>0,031 250</mn>
-</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_2 = 0.125000&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_2 = 0.125&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>π</mi>
     <mn>2</mn>
   </msub>
   <mo>=</mo>
-  <mn>0,125 000</mn>
-</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_3 = 0.5000&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <mn>0,125</mn>
+</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_3 = 0.500&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>π</mi>
     <mn>3</mn>
   </msub>
   <mo>=</mo>
-  <mn>0,500 0</mn>
+  <mn>0,500</mn>
 </math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_4 = 0.250&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>π</mi>
@@ -6321,8 +6533,8 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过线性复杂度检测，否则未通过线性复杂度检测。</p>
-</div></div><div id="_44144dc8-edfe-6b96-584d-59121e2ac977"><h2><span class="caption-label">7<span class="number-delim">.</span>14</span><span class="caption-delim">  </span>Maurer通用统计检测方法</h2><div id="_0a803ea8-6def-9091-925c-9fd022cddd1d"><h3><span class="caption-label">7<span class="number-delim">.</span>14<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_b78386f8-77d4-ae98-c066-7d2032b8943f">Maurer 通用统计检测用于检测待检序列能否被无损压缩。因为随机序列是不能被显著压缩，因此如果待检序列能被显著地压缩，则认为该序列不随机。</p>
-</div><div id="_aed1efc5-88e2-3d0a-2e9a-bd98759dfbf6"><h3><span class="caption-label">7<span class="number-delim">.</span>14<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_22de775b-1eea-a576-9e97-f110a00113f8">Maurer 通用统计检测步骤如下：</p>
+</div></div><div id="_21f74b63-6aee-22f5-0a03-6d2d7e1f277f"><h2><span class="caption-label">7<span class="number-delim">.</span>14</span><span class="caption-delim">  </span>Maurer通用统计检测方法</h2><div id="_0a803ea8-6def-9091-925c-9fd022cddd1d"><h3><span class="caption-label">7<span class="number-delim">.</span>14<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_b78386f8-77d4-ae98-c066-7d2032b8943f">Maurer 通用统计检测用于检测待检序列能否被无损压缩。因为随机序列是不能被显著压缩，因此如果待检序列能被显著地压缩，则认为该序列不随机。</p>
+</div><div id="_b79d2af7-d06a-63d1-a2cd-8042de206dec"><h3><span class="caption-label">7<span class="number-delim">.</span>14<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_22de775b-1eea-a576-9e97-f110a00113f8">Maurer 通用统计检测步骤如下：</p>
 <p id="_8caa98d3-2f70-cdba-3938-001a2fef982f">第一步：将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
 </math></span> 分成两部分：初始序列和测试序列。初始序列包括 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -6385,7 +6597,7 @@ h1.gb-cover-title::after {
 </math></span> 个 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;L&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>L</mi>
 </math></span> 位子序列的十进制表示。</p>
-<p id="_fc885311-abad-2c29-a118-c7eea9b549e2">第三步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;sum\&quot; = sum_(i=Q+1)^(Q+K) log_2(i - T_j)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_f1583598-1f02-21e9-61fa-3c81e4fe41e1">第三步：计算 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;sum\&quot; = sum_(i=Q+1)^(Q+K) log_2(i - T_j)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>sum</mtext>
   <mo>=</mo>
   <mrow>
@@ -6432,7 +6644,7 @@ h1.gb-cover-title::after {
   </msub>
 </math></span> 表示当前表中第 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;j&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>j</mi>
-</math></span> 个元素值，在遍历第 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 个元素的值，在遍历第 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>i</mi>
 </math></span> 个（<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q+1 &lt;= i &lt;= Q+K&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>Q</mi>
@@ -6545,13 +6757,13 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过 Maurer 通用统计检测，否则未通过 Maurer 通用统计检测。</p>
-</div></div><div id="_02feef29-3ad8-cca1-1ddd-8cb4c14d5d3a"><h2><span class="caption-label">7<span class="number-delim">.</span>15</span><span class="caption-delim">  </span>离散傅立叶检测方法</h2><div id="_d7189601-d2d9-73e5-f439-ff6c93799838"><h3><span class="caption-label">7<span class="number-delim">.</span>15<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_af66ffae-1ef6-c452-ac69-0a3294e95e1f">离散傅立叶检测使用频谱的方法来检测序列的随机性。对待检序列进行傅立叶变换后可以得到尖峰高度，根据随机性的假设，这个尖峰高度不能超过某个门限值（与序列长度 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_74d17321-87d6-be9c-f658-001265bcdb79"><h2><span class="caption-label">7<span class="number-delim">.</span>15</span><span class="caption-delim">  </span>离散傅立叶检测方法</h2><div id="_d7189601-d2d9-73e5-f439-ff6c93799838"><h3><span class="caption-label">7<span class="number-delim">.</span>15<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_af66ffae-1ef6-c452-ac69-0a3294e95e1f">离散傅立叶检测使用频谱的方法来检测序列的随机性。对待检序列进行傅立叶变换后可以得到尖峰高度，根据随机性的假设，这个尖峰高度不能超过某个门限值（与序列长度 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
 </math></span> 有关），否则将其归入不正常的范围；如果不正常的尖峰个数超过了允许值，即可认为待检序列是不随机的。</p>
-</div><div id="_a64cdc9f-26ba-3442-ab45-fc658f73a301"><h3><span class="caption-label">7<span class="number-delim">.</span>15<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_0d57511d-c9b0-de7c-1a64-7e3d587c0f2d">离散傅立叶检测步骤如下：</p>
-<p id="_cc407123-6816-0306-5af8-678339c5e2c2">第一步：将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_18f3fc3c-565e-a2f7-2787-fb37fe1ef416"><h3><span class="caption-label">7<span class="number-delim">.</span>15<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>检测步骤</h3><p id="_0d57511d-c9b0-de7c-1a64-7e3d587c0f2d">离散傅立叶检测步骤如下：</p>
+<p id="_80d5c4cf-68c2-6e26-bdbb-67be381c4ff5">第一步：将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
-</math></span> 中的 0 和 1 分别转换成1和1，得到新序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;X_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 中的 0 和 1 分别转换成-1 和 1，得到新序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;X_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>X</mi>
     <mn>1</mn>
@@ -6580,34 +6792,35 @@ h1.gb-cover-title::after {
   <mo>−</mo>
   <mn>1</mn>
 </math></span>。</p>
-<p id="_420734bd-7328-c79f-c1bc-79ade30e70ae">第二步：对新序列进行傅立叶变换，得到一系列的复数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_f9e199ba-5865-2e71-eb1c-879a0f2fd01d">第二步：对新序列进行傅立叶变换，得到一系列的复数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>f</mi>
+    <mn>0</mn>
+  </msub>
+</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>f</mi>
     <mn>1</mn>
   </msub>
-</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_2&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，…，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_(n-1)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>f</mi>
-    <mn>2</mn>
-  </msub>
-</math></span>，…，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_(n/2)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
-  <msub>
-    <mi>f</mi>
-    <mfrac>
+    <mrow>
       <mi>n</mi>
-      <mn>2</mn>
-    </mfrac>
+      <mo>−</mo>
+      <mn>1</mn>
+    </mrow>
   </msub>
 </math></span>。</p>
-<p id="_792c3a39-9ffe-c327-4eb9-d81ae2f6b5b8">第三步：对每一个 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_j&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_9c9ad615-bf49-0bee-223b-954bec906fb0">第三步：对每一个 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_j&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>f</mi>
     <mi>j</mi>
   </msub>
-</math></span>，计算其系数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;mod\&quot;_i = \&quot;modulus\&quot;(f_j) = |f_j|&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，计算其系数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;mod\&quot;_j = \&quot;modulus\&quot;(f_j) = |f_j|&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mtext>mod</mtext>
-    <mi>i</mi>
+    <mi>j</mi>
   </msub>
   <mo>=</mo>
   <mtext>modulus</mtext>
@@ -6666,10 +6879,10 @@ h1.gb-cover-title::after {
     <mn>2</mn>
   </mfrac>
 </math></span>。</p>
-<p id="_aeba0f15-ce77-5ce2-ecf9-03d8ed3303e4">第六步：计算系数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;mod\&quot;_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_1816acb6-cecd-18da-7c2a-78e0a77f20d8">第六步：计算系数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;mod\&quot;_j&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mtext>mod</mtext>
-    <mi>i</mi>
+    <mi>j</mi>
   </msub>
 </math></span> 小于门限值 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;T&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>T</mi>
@@ -6770,9 +6983,9 @@ h1.gb-cover-title::after {
   <mi>≥</mi>
   <mi>α</mi>
 </math></span>，则认为待检序列通过离散傅立叶检测，否则未通过离散傅立叶检测。</p>
-</div></div></div><div id="_3c669eb4-d82d-7e2d-80f8-66e862c85420"><h1><span class="caption-label">8</span><span class="caption-delim">  </span>随机性检测判定</h1><div id="_560cb8e3-7004-a1a0-c458-ec68a7540065"><h2><span class="caption-label">8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h2><p id="_a4289137-536c-973d-534e-d2ae41961273">应采用第 5 章规定的 15 种随机性检测方法和附录A规定的检测设置对二元序列样本集进行随机性检测。一种随机性检测方法对应至少一个随机性检测项目，其中如某一项随机性检测方法采用不同检测参数设置（详见附录A），或具有不同检测模式（如块内最大游程检测方法、累加和检测方法），或具有多个统计值（如重叠子序列检测方法），应作为单独的随机性检测项目进行检测，并分别对二元序列样本集的每个检测项目的样本通过率、分布均匀性进行合格判定。比如累加和检测方法包括向前累加和、后向累加和两种模式，向前累加和、后向累加和应作为 2 个独立的检测项目进行检测，并分别对二元序列样本集中向前累加和、后向累加和的样本通过率、分布均匀性进行合格判定。</p>
+</div></div></div><div id="_f5e45c07-8cb2-5f3e-b910-22eab94d4607"><h1><span class="caption-label">8</span><span class="caption-delim">  </span>随机性检测判定</h1><div id="_fbe9881e-f119-7340-2b3b-0260d21b1aa3"><h2><span class="caption-label">8<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h2><p id="_7d942d35-697b-4ac7-287c-24e6ef70ffca">应采用第 5 章规定的 15 种随机性检测方法和附录A规定的检测设置对二元序列样本集进行随机性检测。一种随机性检测方法对应至少一个随机性检测项目，其中如某一项随机性检测方法采用不同检测参数设置（详见附录A），或具有不同检测模式（如块内最大游程检测方法、累加和检测方法），或具有多个统计值（如重叠子序列检测方法），应作为单独的随机性检测项目进行检测，并分别对二元序列样本集的每个检测项目的样本通过率、分布均匀性进行合格判定。比如累加和检测方法包括前向累加和、后向累加和两种模式，前向累加和、后向累加和应作为 2 个独立的检测项目进行检测，并分别对二元序列样本集中前向累加和、后向累加和的样本通过率、分布均匀性进行合格判定。</p>
 <p id="_ca87ee81-87f0-7e8b-2f15-0831dc0e8d71">本文件确定二元序列样本集中的样本数量为 1000。</p>
-</div><div id="_2a6934a7-5bf3-8eb0-e84a-5ecb0adf3bfc"><h2><span class="caption-label">8<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>样本通过率判定</h2><p id="_1f1e3907-a631-6faf-365d-6f71bcc2f70c">对于每一个随机性检测项目，统计二元序列样本集中 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_112c1ed8-3766-e669-0af3-1e48207b496f"><h2><span class="caption-label">8<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>样本通过率判定</h2><p id="_1f1e3907-a631-6faf-365d-6f71bcc2f70c">对于每一个随机性检测项目，统计二元序列样本集中 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mtext>value</mtext>
@@ -6784,7 +6997,7 @@ h1.gb-cover-title::after {
   <mo>=</mo>
   <mn>0,01</mn>
 </math></span>。</p>
-<p id="_04cb1f3c-eeb9-44a8-aec3-b16a7add90d9">记样本数量为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;s&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_dd9f3dcb-834a-1a1a-741f-e93e73e90fb8">记样本数量为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;s&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>s</mi>
 </math></span>，当通过某检测项目的样本个数大于或等于 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;s(1 - α - 3 sqrt(α(1-α)/s))&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>s</mi>
@@ -6810,7 +7023,7 @@ h1.gb-cover-title::after {
     </msqrt>
     <mo>)</mo>
   </mrow>
-</math></span> 时，认为该样本集通过该项检测，否则未通过该项检测。例如，样本数量为 1000 个，则通过该检测项目的样本个数应大于或等于981。</p>
+</math></span> 时，认为该样本集通过该项检测，否则未通过此项检测。例如，样本数量为 1000 个，则通过该检测项目的样本个数应大于或等于981。</p>
 </div><div id="_1800e695-2f38-fcc8-2f7b-613a976d81b5"><h2><span class="caption-label">8<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>样本分布均匀性判定</h2><p id="_3bafbc73-554e-ae6b-f5db-d104efd34158">对于每一个随机性检测项目，二元序列样本集中各样本的 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q_\&quot;value\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>Q</mi>
@@ -7151,14 +7364,14 @@ h1.gb-cover-title::after {
 </math></span></p></td></tr><tr><td><p>15</p></td><td><p>离散傅立叶检测</p></td><td><p>—</p></td></tr></tbody>
   
 </table>
-</div></div></div><div id="_747166a0-4a6c-6f20-887c-ccfa49e570c4" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>B</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>随机性检测原理</strong></h1><div id="_288cf593-5ff7-93f0-460e-4205f8170cb7"><h2><span class="caption-label">B<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>单比特频数检测</h2><p id="_47c06081-0211-689e-4853-6416f84763ec">单比特频数检测是最基本的检测，用来检测一个二元序列中 0 和 1 的个数是否相近。已知一个长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div></div><div id="_2280cf14-f8bc-e0e1-91fc-20b368b85d63" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>B</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>随机性检测原理</strong></h1><div id="_e413ce72-8212-03b8-eb53-d335317d24b7"><h2><span class="caption-label">B<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>单比特频数检测</h2><p id="_37de8045-3de2-4d81-2a54-e8251abce939">单比特频数检测是最基本的检测，用来检测一个二元序列中 0 和 1 的个数是否相近。已知一个长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
 </math></span> 的二元序列，令 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n_0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>n</mi>
     <mn>0</mn>
   </msub>
-</math></span>、<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>n</mi>
     <mn>1</mn>
@@ -7442,7 +7655,7 @@ h1.gb-cover-title::after {
     <mn>2</mn>
   </msup>
 </math></span> 分布。</p>
-</div><div id="_cfeadafd-1b08-dbb4-58f2-e99fd6447950"><h2><span class="caption-label">B<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>重叠子序列检测</h2><p id="_eef2cefc-fa84-e417-b3ab-1d8f1484207e">对任意的正整数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_2277d611-e0e4-10e9-9339-c93d4d19fb6b"><h2><span class="caption-label">B<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>重叠子序列检测</h2><p id="_1d3d36fe-eff6-17a8-7ad6-97926f4b3c69">对任意的正整数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span>，长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
@@ -7459,7 +7672,7 @@ h1.gb-cover-title::after {
   <mi>m</mi>
 </math></span> 位子序列。对随机二元序列来说，由于其具有均匀性，故 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
-</math></span> 位可重叠子序列的每一类模式出现的概率应该接近。</p>
+</math></span> 位可重叠子序列的每一类模式出现的概率应接近。</p>
 <p id="_eb1e46c5-6860-7eeb-4e82-12ecfdc80b1c">在重叠子序列检测中，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span> 位子序列共有 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;2^m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -7799,7 +8012,7 @@ h1.gb-cover-title::after {
     </mrow>
   </mrow>
 </math></span>，</p>
-<p id="_22ce5d57-d32a-87a8-cfdf-ce254f4f2fc7"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;∇^2 Ψ^2_m = Ψ^2_m - 2Ψ^2_(m-1) + Ψ^2_(m-2)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_a01e1ce3-91d2-b01e-05e6-4625728398b2"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;∇^2 Ψ^2_m = Ψ^2_m - 2Ψ^2_(m-1) + Ψ^2_(m-2)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msup>
     <mi>∇</mi>
     <mn>2</mn>
@@ -7850,7 +8063,7 @@ h1.gb-cover-title::after {
       </mrow>
     </mrow>
   </mrow>
-</math></span>。</p>
+</math></span>，</p>
 <p id="_7a7f83cc-3d3f-67bb-d3f0-cae6be4d2f92">其中，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Ψ^2_0 = Ψ^2_(-1) = 0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <msup>
@@ -8569,10 +8782,10 @@ h1.gb-cover-title::after {
     <mo>)</mo>
   </mrow>
 </math></span> 应该服从标准正态分布。</p>
-</div><div id="_19c1bfc6-0d36-be10-ff21-e8370e28b68b"><h2><span class="caption-label">B<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>自相关检测</h2><p id="_777de275-6383-6c5d-da57-d3df7b8fc192">自相关检测用来检测待检序列与将其左移（逻辑左移）<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;d&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_89532e4c-63a4-18c3-5d5d-3c157cffabd7"><h2><span class="caption-label">B<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>自相关检测</h2><p id="_777de275-6383-6c5d-da57-d3df7b8fc192">自相关检测用来检测待检序列与将其左移（逻辑左移）<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;d&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>d</mi>
 </math></span> 位后所得新序列的关联程度。一个随机序列应该和将其左移任意位所得的新序列都是独立的，故其关联程度也应该很低。</p>
-<p id="_7248d1b9-40b6-4266-d569-02ec32d4b066">令 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;A(d) = sum_(i=1)^(n-d+1) (ε_i oplus ε_(i+d))&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_8faaf73e-25f3-909e-24ad-fb502b42028e">令 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;A(d) = sum_(i=0)^(n-d-1) (ε_i oplus ε_(i+d))&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>A</mi>
   <mrow>
     <mo>(</mo>
@@ -8586,13 +8799,13 @@ h1.gb-cover-title::after {
       <mrow>
         <mi>i</mi>
         <mo>=</mo>
-        <mn>1</mn>
+        <mn>0</mn>
       </mrow>
       <mrow>
         <mi>n</mi>
         <mo>−</mo>
         <mi>d</mi>
-        <mo>+</mo>
+        <mo>−</mo>
         <mn>1</mn>
       </mrow>
     </munderover>
@@ -8650,7 +8863,7 @@ h1.gb-cover-title::after {
     </msqrt>
   </mfrac>
 </math></span> 应服从标准正态分布。</p>
-</div><div id="_5433a483-6850-1a1e-790b-666c8e0d9cb6"><h2><span class="caption-label">B<span class="number-delim">.</span>10</span><span class="caption-delim">  </span>矩阵秩检测</h2><p id="_a609adf6-341a-9f10-14ff-278fb177c003">矩阵秩检测用来检测待检序列中给定长度的子序列之间的线性独立性。由待检序列构造矩阵，然后检测矩阵的行或列之间的线性独立性。矩阵秩的偏移程度可以给出关于线性独立性的量的认识，从而影响对序列随机性好坏的评价。</p>
+</div><div id="_0fdfb8f1-cad5-1d95-2820-6c7aaf7af56f"><h2><span class="caption-label">B<span class="number-delim">.</span>10</span><span class="caption-delim">  </span>矩阵秩检测</h2><p id="_fc91e077-ea7d-83c6-928b-2dd62525c5b5">矩阵秩检测用来检测待检序列中给定长度的子序列之间的线性独立性。由待检序列构造矩阵，然后检测矩阵的行或列之间的线性独立性，矩阵秩的偏移程度可以给出关于线性独立性的量的认识，从而影响对序列随机性好坏的评价。</p>
 <p id="_4bbb5df4-ecab-a915-e151-1651e36a0afc">对于一个 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;M×Q&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>M</mi>
   <mi>×</mi>
@@ -8699,7 +8912,7 @@ h1.gb-cover-title::after {
     <mi>r</mi>
   </msub>
 </math></span> 应为：</p>
-<p id="_269b0be4-419f-e95b-9f6b-6da046011e5d"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;p_r = 2^((Q+M-2r)M) prod_(i=0)^(r-1) ((1-2^(i-Q))(1-2^(i-M))/(1-2^(i-r)))&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_4c1dc97c-e5bc-14d9-ed06-2f2784d8eed9"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;p_r = 2^(r(Q+M-r)-MQ) prod_(i=0)^(r-1) ((1-2^(i-Q))(1-2^(i-M))/(1-2^(i-r)))&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>p</mi>
     <mi>r</mi>
@@ -8708,17 +8921,19 @@ h1.gb-cover-title::after {
   <msup>
     <mn>2</mn>
     <mrow>
+      <mi>r</mi>
       <mrow>
         <mo>(</mo>
         <mi>Q</mi>
         <mo>+</mo>
         <mi>M</mi>
         <mo>−</mo>
-        <mn>2</mn>
         <mi>r</mi>
         <mo>)</mo>
       </mrow>
+      <mo>−</mo>
       <mi>M</mi>
+      <mi>Q</mi>
     </mrow>
   </msup>
   <mrow>
@@ -8919,7 +9134,7 @@ h1.gb-cover-title::after {
 </math></span> 分布。其中，0.2888、0.5776 和 0.1336 分别为秩为 32、31 以及小于 31 的矩阵概率，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>N</mi>
 </math></span> 为由序列构造的矩阵的总个数。</p>
-</div><div id="_2e00f3e9-841d-1d99-9139-00468cf25822"><h2><span class="caption-label">B<span class="number-delim">.</span>11</span><span class="caption-delim">  </span>累加和检测</h2><p id="_b12b8d78-3300-fae3-4227-b126e9d8330c">累加和检测将待检序列的各个子序列中最大的偏移（与 0 之间），也就是最大累加和与一个随机序列应具有的最大偏移相比较，以判断待检序列的最大偏移是过大还是过小。实际上，随机序列的最大偏移应该接近 0，所以累加和不能过大，也不能过小（累加和可以是负数）。根据最大偏移值来判断待检序列的随机程度。</p>
+</div><div id="_6ebf1292-99a9-80c9-3362-4fd43c0ac73f"><h2><span class="caption-label">B<span class="number-delim">.</span>11</span><span class="caption-delim">  </span>累加和检测</h2><p id="_b12b8d78-3300-fae3-4227-b126e9d8330c">累加和检测将待检序列的各个子序列中最大的偏移（与 0 之间），也就是最大累加和与一个随机序列应具有的最大偏移相比较，以判断待检序列的最大偏移是过大还是过小。实际上，随机序列的最大偏移应该接近 0，所以累加和不能过大，也不能过小（累加和可以是负数）。根据最大偏移值来判断待检序列的随机程度。</p>
 <p id="_81239527-62f5-68b1-fca9-728e86b1fb67">将待检序列 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
 </math></span> 中的 0 和 1 分别转换为-1 和 1，构造随机变量 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;X_i = 2ε_i - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -9160,7 +9375,7 @@ h1.gb-cover-title::after {
     <mtext>value</mtext>
   </msub>
 </math></span>：</p>
-<p id="_e161c223-4c04-a26c-e39d-be68820765ed"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P(max_(1 &lt;= i &lt;= n) |S_i| &gt;= z) = 1 - sum_(i=(-n/z+1))^(n/z) P((4i-1)z &lt; S_i &lt; (4i+1)z) + sum_(i=(-n/z-3))^(n/z-1) P((4i+1)z &lt; S_i &lt; (4i+3)z)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_3645faf5-8266-e814-7acf-b7eaba71d43c"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P(max_(1 &lt;= i &lt;= n) |S_i| &gt;= z) = 1 - sum_(i=-infty)^(+infty) P((4i-1)z &lt; S_n &lt; (4i+1)z) + sum_(i=-infty)^(+infty) P((4i+1)z &lt; S_n &lt; (4i+3)z)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>P</mi>
   <mrow>
     <mo>(</mo>
@@ -9196,22 +9411,13 @@ h1.gb-cover-title::after {
       <mrow>
         <mi>i</mi>
         <mo>=</mo>
-        <mrow>
-          <mo>(</mo>
-          <mo>−</mo>
-          <mfrac>
-            <mi>n</mi>
-            <mi>z</mi>
-          </mfrac>
-          <mo>+</mo>
-          <mn>1</mn>
-          <mo>)</mo>
-        </mrow>
+        <mo>−</mo>
+        <mo>∞</mo>
       </mrow>
-      <mfrac>
-        <mi>n</mi>
-        <mi>z</mi>
-      </mfrac>
+      <mrow>
+        <mo>+</mo>
+        <mo>∞</mo>
+      </mrow>
     </munderover>
     <mi>P</mi>
   </mrow>
@@ -9229,7 +9435,7 @@ h1.gb-cover-title::after {
     <mo>&lt;</mo>
     <msub>
       <mi>S</mi>
-      <mi>i</mi>
+      <mi>n</mi>
     </msub>
     <mo>&lt;</mo>
     <mrow>
@@ -9250,25 +9456,12 @@ h1.gb-cover-title::after {
       <mrow>
         <mi>i</mi>
         <mo>=</mo>
-        <mrow>
-          <mo>(</mo>
-          <mo>−</mo>
-          <mfrac>
-            <mi>n</mi>
-            <mi>z</mi>
-          </mfrac>
-          <mo>−</mo>
-          <mn>3</mn>
-          <mo>)</mo>
-        </mrow>
+        <mo>−</mo>
+        <mo>∞</mo>
       </mrow>
       <mrow>
-        <mfrac>
-          <mi>n</mi>
-          <mi>z</mi>
-        </mfrac>
-        <mo>−</mo>
-        <mn>1</mn>
+        <mo>+</mo>
+        <mo>∞</mo>
       </mrow>
     </munderover>
     <mi>P</mi>
@@ -9287,7 +9480,7 @@ h1.gb-cover-title::after {
     <mo>&lt;</mo>
     <msub>
       <mi>S</mi>
-      <mi>i</mi>
+      <mi>n</mi>
     </msub>
     <mo>&lt;</mo>
     <mrow>
@@ -9302,7 +9495,7 @@ h1.gb-cover-title::after {
     <mo>)</mo>
   </mrow>
 </math></span></p>
-<p id="_bb948a5f-1261-dcf4-349d-08597b229025"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot; = 1 - sum_(i=(-(n-1)/4+1))^((n-1)/4) [Φ((4i+1)z/sqrt(n)) - Φ((4i-1)z/sqrt(n))] + sum_(i=(-(n-3)/4+1))^((n-3)/4) [Φ((4i+3)z/sqrt(n)) - Φ((4i+1)z/sqrt(n))]&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_d548afcd-bbd2-bae8-ec14-d669a79aa007"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;P_\&quot;value\&quot; = 1 - sum_(i=(-(n/z)+1)/4)^(((n/z)-1)/4) [Φ((4i+1)z/sqrt(n)) - Φ((4i-1)z/sqrt(n))] + sum_(i=(-(n/z)-3)/4)^(((n/z)-1)/4) [Φ((4i+3)z/sqrt(n)) - Φ((4i+1)z/sqrt(n))]&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>P</mi>
     <mtext>value</mtext>
@@ -9316,25 +9509,33 @@ h1.gb-cover-title::after {
       <mrow>
         <mi>i</mi>
         <mo>=</mo>
-        <mrow>
-          <mo>(</mo>
-          <mo>−</mo>
-          <mfrac>
+        <mfrac>
+          <mrow>
+            <mo>−</mo>
             <mrow>
-              <mi>n</mi>
-              <mo>−</mo>
-              <mn>1</mn>
+              <mo>(</mo>
+              <mfrac>
+                <mi>n</mi>
+                <mi>z</mi>
+              </mfrac>
+              <mo>)</mo>
             </mrow>
-            <mn>4</mn>
-          </mfrac>
-          <mo>+</mo>
-          <mn>1</mn>
-          <mo>)</mo>
-        </mrow>
+            <mo>+</mo>
+            <mn>1</mn>
+          </mrow>
+          <mn>4</mn>
+        </mfrac>
       </mrow>
       <mfrac>
         <mrow>
-          <mi>n</mi>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mi>n</mi>
+              <mi>z</mi>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
           <mo>−</mo>
           <mn>1</mn>
         </mrow>
@@ -9392,27 +9593,35 @@ h1.gb-cover-title::after {
       <mrow>
         <mi>i</mi>
         <mo>=</mo>
-        <mrow>
-          <mo>(</mo>
-          <mo>−</mo>
-          <mfrac>
+        <mfrac>
+          <mrow>
+            <mo>−</mo>
             <mrow>
-              <mi>n</mi>
-              <mo>−</mo>
-              <mn>3</mn>
+              <mo>(</mo>
+              <mfrac>
+                <mi>n</mi>
+                <mi>z</mi>
+              </mfrac>
+              <mo>)</mo>
             </mrow>
-            <mn>4</mn>
-          </mfrac>
-          <mo>+</mo>
-          <mn>1</mn>
-          <mo>)</mo>
-        </mrow>
+            <mo>−</mo>
+            <mn>3</mn>
+          </mrow>
+          <mn>4</mn>
+        </mfrac>
       </mrow>
       <mfrac>
         <mrow>
-          <mi>n</mi>
+          <mrow>
+            <mo>(</mo>
+            <mfrac>
+              <mi>n</mi>
+              <mi>z</mi>
+            </mfrac>
+            <mo>)</mo>
+          </mrow>
           <mo>−</mo>
-          <mn>3</mn>
+          <mn>1</mn>
         </mrow>
         <mn>4</mn>
       </mfrac>
@@ -9462,7 +9671,7 @@ h1.gb-cover-title::after {
     </mrow>
   </mrow>
 </math></span></p>
-</div><div id="_25169da5-c857-f4ac-93aa-43214fb5de26"><h2><span class="caption-label">B<span class="number-delim">.</span>12</span><span class="caption-delim">  </span>近似熵检测</h2><p id="_c7ccc923-dd6f-0298-0f9c-d1756337f68b">近似熵检测通过比较 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_9ae19e90-cd52-27b6-0523-19ba596c2cc8"><h2><span class="caption-label">B<span class="number-delim">.</span>12</span><span class="caption-delim">  </span>近似熵检测</h2><p id="_c7ccc923-dd6f-0298-0f9c-d1756337f68b">近似熵检测通过比较 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span> 位可重叠子序列模式的频数和 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m+1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
@@ -9529,7 +9738,7 @@ h1.gb-cover-title::after {
 </math></span> 个 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
 </math></span> 位可重叠子序列，令</p>
-<p id="_86851583-1869-3ea3-7cf3-ccb88699009b"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_i^m = 1/n ⟨j: 1 &lt;= j &lt;= n, Y_j(m) = Y_i(m)⟩ = π_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_cbabfb88-cf12-5524-1858-05f3d9e01fb8"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_i^m = 1/n ⟨j: 1 &lt;= j &lt;= n, Y_j(m) = Y_i(m)⟩ = π_l&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msubsup>
     <mi>C</mi>
     <mi>i</mi>
@@ -9572,10 +9781,10 @@ h1.gb-cover-title::after {
   <mo>=</mo>
   <msub>
     <mi>π</mi>
-    <mi>i</mi>
+    <mi>l</mi>
   </msub>
 </math></span></p>
-<p id="_72c9fed6-6d6a-265c-83e1-379c6a2ec425"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;φ^(m) = sum_(i=1)^(2^m) π_i ln π_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_2e2546f4-bf14-94cc-d72b-f0f0a2d57f0d"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;φ^(m) = sum_(l=1)^(2^m) π_l ln π_l&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msup>
     <mi>φ</mi>
     <mi>m</mi>
@@ -9585,7 +9794,7 @@ h1.gb-cover-title::after {
     <munderover>
       <mo>∑</mo>
       <mrow>
-        <mi>i</mi>
+        <mi>l</mi>
         <mo>=</mo>
         <mn>1</mn>
       </mrow>
@@ -9596,7 +9805,7 @@ h1.gb-cover-title::after {
     </munderover>
     <msub>
       <mi>π</mi>
-      <mi>i</mi>
+      <mi>l</mi>
     </msub>
   </mrow>
   <msub>
@@ -9607,10 +9816,10 @@ h1.gb-cover-title::after {
         <mi>π</mi>
       </mrow>
     </mrow>
-    <mi>i</mi>
+    <mi>l</mi>
   </msub>
 </math></span></p>
-<p id="_c8fe3510-0762-376d-93c3-ddc663822a15">式中：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_i^m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_216f4fba-9187-9656-c95c-1159cb1335f4">式中：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;C_i^m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msubsup>
     <mi>C</mi>
     <mi>i</mi>
@@ -9626,10 +9835,10 @@ h1.gb-cover-title::after {
     <mi>m</mi>
     <mo>)</mo>
   </mrow>
-</math></span> 在待检序列中出现的相对频数，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 在待检序列中出现的相对频数，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;π_l&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>π</mi>
-    <mi>i</mi>
+    <mi>l</mi>
   </msub>
 </math></span> 表示模式 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;l = (i_1, i_2, ..., i_m)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>l</mi>
@@ -9784,7 +9993,7 @@ h1.gb-cover-title::after {
     <mn>2</mn>
   </msup>
 </math></span> 分布。</p>
-</div><div id="_b8b72a1d-f9dc-8ff7-1155-c02d71cf9960"><h2><span class="caption-label">B<span class="number-delim">.</span>13</span><span class="caption-delim">  </span>线性复杂度检测</h2><p id="_3bc13c49-ad28-fd0a-0a04-91019c265f51">将待检序列划分成 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_400f0757-ef7f-e226-270b-6108ae49bc6e"><h2><span class="caption-label">B<span class="number-delim">.</span>13</span><span class="caption-delim">  </span>线性复杂度检测</h2><p id="_3bc13c49-ad28-fd0a-0a04-91019c265f51">将待检序列划分成 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;N&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>N</mi>
 </math></span> 个长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;m&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>m</mi>
@@ -9930,7 +10139,7 @@ h1.gb-cover-title::after {
   <mo>=</mo>
   <mi>N</mi>
 </math></span>。</p>
-<p id="_df457da1-82cf-c1ea-0b1a-14635f204216">统计值 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;V = sum_(i=1)^K (v_i - Nπ_i)^2/(Nπ_i)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_40bacf61-a218-2836-dcfa-a4af464d9f52">统计值 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;V = sum_(i=0)^K (v_i - Nπ_i)^2/(Nπ_i)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>V</mi>
   <mo>=</mo>
   <mrow>
@@ -9939,7 +10148,7 @@ h1.gb-cover-title::after {
       <mrow>
         <mi>i</mi>
         <mo>=</mo>
-        <mn>1</mn>
+        <mn>0</mn>
       </mrow>
       <mi>K</mi>
     </munderover>
@@ -10174,9 +10383,9 @@ h1.gb-cover-title::after {
   <mn>0,020 833</mn>
 </math></span>。</p>
 <p id="_19747296-6db9-8d38-e00e-f4af495d7c8c">1) 见 The Handbook of Applied Cryptography, A.Menezes, P.Van Oorschot and S.Vanstone, CRC Press, 1997.</p>
-</div><div id="_859e6bfb-243a-75ce-5941-8326307841a4"><h2><span class="caption-label">B<span class="number-delim">.</span>14</span><span class="caption-delim">  </span>Maurer 通用统计检测</h2><p id="_83aa48d6-034a-b5e7-ef85-09f5cb23698a">Maurer 通用统计（简称通用统计）检测主要检测待检序列能否被无损压缩。如果待检序列能被显著地压缩，则认为该序列是不随机的，因为随机序列是不能被显著压缩的。</p>
-<p id="_24f18510-d4d9-6d5d-5a0e-348777a7bad1">通用统计检测可以用来检测待检序列多方面的特性，但这并不意味着通用统计检测是前面几个检测的拼装。通用统计检测完全采取了和其他检测所不同的方法，可以检测待检序列某些统计上的缺陷。一个序列可以通过通用统计检测当且仅当这个序列是不可压缩的。</p>
-<p id="_126729f8-ddf1-3a67-13f6-fd2df34bee89">通用统计检测需要的数据量很大，它将序列分成长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;L&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_210cae14-cbf4-a154-b11f-53f3c57bd8f0"><h2><span class="caption-label">B<span class="number-delim">.</span>14</span><span class="caption-delim">  </span>Maurer 通用统计检测</h2><p id="_83aa48d6-034a-b5e7-ef85-09f5cb23698a">Maurer 通用统计（简称通用统计）检测主要检测待检序列能否被无损压缩。如果待检序列能被显著地压缩，则认为该序列是不随机的，因为随机序列是不能被显著压缩的。</p>
+<p id="_3991b2b4-cc27-7623-f132-2c9c1f21b1c7">通用统计检测可以用来检测待检序列多方面的特性，但这并不意味着通用统计检测是前面几个检测的拼装，通用统计检测完全采取了和其他检测所不同的方法，可以检测待检序列某些统计上的缺陷。一个序列可以通过通用统计检测当且仅当这个序列是不可压缩的。</p>
+<p id="_b437bc29-1411-b63d-d294-1a7bcf4a98a1">通用统计检测需要的数据量很大，它将序列分成长度为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;L&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>L</mi>
 </math></span> 的子序列，然后将待检序列分成两部分：初始序列和检测序列。初始序列包括 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;Q&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>Q</mi>
@@ -10203,7 +10412,7 @@ h1.gb-cover-title::after {
   </msup>
 </math></span>。因此，序列长度 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
-</math></span> 应该大于或等于 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;10*2^L*L + 1 000*2^L*L&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 应大于或等于 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;10*2^L*L + 1 000*2^L*L&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mn>10</mn>
   <mo>⋅</mo>
   <msup>
@@ -10362,7 +10571,7 @@ h1.gb-cover-title::after {
   </msub>
   <mi>i</mi>
 </math></span></p>
-<p id="_9cc7c8d2-739e-1fd8-ded4-63b0c23eb825">实际上，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_858fde2b-1d17-8db4-ba59-c116f0056ea8">实际上，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;f_n&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>f</mi>
     <mi>n</mi>
@@ -10373,12 +10582,12 @@ h1.gb-cover-title::after {
     <mn>2</mn>
   </msub>
   <mi>G</mi>
-</math></span> 的期望值，其中 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;G = G_i&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 的期望值，其中 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;G = G_L&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>G</mi>
   <mo>=</mo>
   <msub>
     <mi>G</mi>
-    <mi>i</mi>
+    <mi>L</mi>
   </msub>
 </math></span> 是参数为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;1 - 2^(-L)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mn>1</mn>
@@ -10862,11 +11071,11 @@ h1.gb-cover-title::after {
     </msqrt>
   </mfrac>
 </math></span> 应服从标准正态分布。</p>
-</div></div><div id="_b86bc2a8-2784-e5ff-6979-c9f58362b0ff" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>C</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>随机性检测结果示例</strong></h1><div id="_d0dee64c-19f2-e9df-63cb-f46d4fd37c82"><h2><span class="caption-label">C<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>单比特频数检测</h2><p id="_fbabbc48-e234-d356-8dd7-67864cb3fbe5">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_6c5f1529-65fb-f897-da79-d0686a27c0e0" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>C</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>随机性检测结果示例</strong></h1><div id="_511a8280-a8bc-4567-c9a2-8601ad84db5a"><h2><span class="caption-label">C<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>单比特频数检测</h2><p id="_1dc9d46e-7c71-acbf-f1df-e87d162abaa1">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_a6800f6d-1cc1-bc6e-c184-47797cb89734"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -10938,11 +11147,11 @@ h1.gb-cover-title::after {
   <mn>0,706</mn>
   <mn>438</mn>
 </math></span></p>
-</div><div id="_cbb25dc4-e0d6-eff6-cdf3-02226718b675"><h2><span class="caption-label">C<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>扑克检测</h2><p id="_dfc62eb1-76cd-19ca-16c5-cd5eb02ab65e">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_63c7368e-1bf2-d730-82ea-3af1efdb9bbb"><h2><span class="caption-label">C<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>扑克检测</h2><p id="_88cf0482-7e4c-0cad-13dc-18bcd00d4621">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_19becb87-ba6a-c6ca-f985-35b3a92e2ca6"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -10975,11 +11184,11 @@ h1.gb-cover-title::after {
   <mn>0,213</mn>
   <mn>734</mn>
 </math></span></p>
-</div><div id="_dabd534e-c28c-cd85-8a25-ccc492abd773"><h2><span class="caption-label">C<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>重叠子序列检测</h2><p id="_48becf1f-dda4-d318-152c-ace559256a16">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_084d62f3-a90a-a74f-342f-5cfffab5474c"><h2><span class="caption-label">C<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>重叠子序列检测</h2><p id="_37d7d3a5-3a4b-f189-7507-9c9e2012bc41">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_91798167-17f9-9eee-994f-588c9598c3f7"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -11055,11 +11264,11 @@ h1.gb-cover-title::after {
   <mn>0,723</mn>
   <mn>674</mn>
 </math></span></p>
-</div><div id="_3cbca5e1-c003-197b-6ec7-e8543b514b9f"><h2><span class="caption-label">C<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>游程总数检测</h2><p id="_5ff49e5a-3058-8647-a2c8-4a6a999ce752">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_dee72997-efdc-078d-1296-cb9809bf2220"><h2><span class="caption-label">C<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>游程总数检测</h2><p id="_a4012fcd-a1a9-25b5-1e85-907195001300">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_b7c65589-68e3-58ab-fa50-c72b4b844c76"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -11094,11 +11303,11 @@ h1.gb-cover-title::after {
   <mn>0,310</mn>
   <mn>364</mn>
 </math></span></p>
-</div><div id="_39ae6c53-9d32-00fe-d177-24b6109c7afd"><h2><span class="caption-label">C<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>游程分布检测</h2><p id="_fa3af02c-9da9-9102-065f-fd7c221e5a17">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_7b9d7e8a-ba55-0f47-4f8a-fcc5a8afb9a3"><h2><span class="caption-label">C<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>游程分布检测</h2><p id="_47e27aa3-45e6-7f56-4b02-f9b663f267a3">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_3c10c60c-9d6c-177a-dabf-deefecf96033"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -11127,12 +11336,12 @@ h1.gb-cover-title::after {
   <mn>0,970</mn>
   <mn>152</mn>
 </math></span></p>
-</div><div id="_4f3555a0-3d24-eb5f-bb8b-0685f744adc2"><h2><span class="caption-label">C<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>块内最大游程检测</h2><p id="_165e0677-70aa-0167-23c5-0818d6704690">（1）块内最大“1”游程检测</p>
-<p id="_6ca45bb8-cd73-3637-02f8-ecfe7517ee70">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_9a628fa6-cbe2-ff26-b13d-0bb09fb8ee76"><h2><span class="caption-label">C<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>块内最大游程检测</h2><p id="_165e0677-70aa-0167-23c5-0818d6704690">（1）块内最大“1”游程检测</p>
+<p id="_1ede9105-36ee-fc50-eef0-d8421a0008cc">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_161c88af-2e37-388c-27ab-30b77e5948b3"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -11162,11 +11371,11 @@ h1.gb-cover-title::after {
   <mn>598</mn>
 </math></span></p>
 <p id="_475ce3b6-4e6e-2e19-6bdd-9ac341cd294b">（2）块内最大“0”游程检测</p>
-<p id="_e39f4e65-407a-f45d-fbd0-add5457ae288">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_cd09dd2e-d16f-a458-5150-15c1577ca8d3">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_d277bede-b355-da8d-e254-45c726cf5120"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -11195,11 +11404,11 @@ h1.gb-cover-title::after {
   <mn>0,839</mn>
   <mn>299</mn>
 </math></span></p>
-</div><div id="_e9ef0c84-4dfa-6be7-6c83-3941864a679c"><h2><span class="caption-label">C<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>二元推导检测</h2><p id="_febc3547-8cea-496e-bd97-90964d15c8bd">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_111b0bd6-d36d-ffa1-e212-7153282423bf"><h2><span class="caption-label">C<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>二元推导检测</h2><p id="_16ee5381-5fc4-74ae-398a-e02b42cd2aa9">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_e85d6324-d43d-e2e6-446a-488608d839f1"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -11234,11 +11443,11 @@ h1.gb-cover-title::after {
   <mn>0,980</mn>
   <mn>166</mn>
 </math></span></p>
-</div><div id="_cc367841-56f3-c7b6-e81d-036b19accada"><h2><span class="caption-label">C<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>自相关检测</h2><p id="_774abf3e-b8f0-8e34-6930-42793ea112da">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 11001100000101010110110001001100111000000000001001001101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_eed21a24-fda4-8597-6cf7-2f281347c523"><h2><span class="caption-label">C<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>自相关检测</h2><p id="_a3f8485f-3eed-b6bd-6fbf-b8ae77f8fd86">输入：<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;ε = 1100110000010101011011000100110011100000000000100100110101010001&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>ε</mi>
   <mo>=</mo>
-  <mn>11 001 100 000 101 010 110 110 001 001 100 111 000 000 000 001 001 001 101 010 001</mn>
-</math></span> 00010011110101101000000110101111100110011100110111000101100010</p>
+  <mn>1 100 110 000 010 101 011 011 000 100 110 011 100 000 000 000 100 100 110 101 010 001</mn>
+</math></span> 0001001111010110100000001101011111001100111001101101100010110010</p>
 <p id="_8c0026af-26c7-2fec-21c3-a473834c52c3"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;n = 128&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>n</mi>
   <mo>=</mo>
@@ -11666,7 +11875,7 @@ h1.gb-cover-title::after {
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 13:00</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 17:44</span>
   </div>
 </footer>
 
