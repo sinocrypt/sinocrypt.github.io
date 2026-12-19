@@ -2384,51 +2384,238 @@ h1.gb-cover-title::after {
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2448,10 +2635,10 @@ h1.gb-cover-title::after {
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/4242db5fbfd4c868ef4e387d68c25100">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0002-2012</a> · <a href="https://www.oscca.gov.cn/sca/xxgk/2012-03/21/content_1002392.shtml">publication announcement (发布公告)</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/4242db5fbfd4c868ef4e387d68c25100">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0002-2012</a> · <a href="https://www.oscca.gov.cn/sca/xxgk/2012-03/21/content_1002392.shtml">publication announcement (发布公告)</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2548,7 +2735,7 @@ h1.gb-cover-title::after {
 
 
 
-<li class="toc-level-1"><a href="#_e18956c4-5c0c-ab01-4687-d31e9d794e58" class="toc-link" data-target="_e18956c4-5c0c-ab01-4687-d31e9d794e58">前　言</a></li>
+<li class="toc-level-1"><a href="#_2438fb8f-eac1-2688-f8fc-9199e35d8339" class="toc-link" data-target="_2438fb8f-eac1-2688-f8fc-9199e35d8339">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
@@ -2572,17 +2759,17 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_0dbd5442-1a6a-d324-0f10-886599bbf4b0" class="toc-link" data-target="_0dbd5442-1a6a-d324-0f10-886599bbf4b0">8.2 合成置换 T</a></li>
 
-<li class="toc-level-1"><a href="#_efc8465d-490a-0ddb-34f9-4d6567295ea0" class="toc-link" data-target="_efc8465d-490a-0ddb-34f9-4d6567295ea0">9 算法描述</a></li>
+<li class="toc-level-1"><a href="#_8070838a-c39c-7a0d-c6e8-d55ba956b8d9" class="toc-link" data-target="_8070838a-c39c-7a0d-c6e8-d55ba956b8d9">9 算法描述</a></li>
 
-<li class="toc-level-2"><a href="#_0ecbdd6b-123c-77c9-fede-a54705a8d5aa" class="toc-link" data-target="_0ecbdd6b-123c-77c9-fede-a54705a8d5aa">9.1 加密算法</a></li>
+<li class="toc-level-2"><a href="#_4399904a-7cde-26a8-7c57-935afaf45dfe" class="toc-link" data-target="_4399904a-7cde-26a8-7c57-935afaf45dfe">9.1 加密算法</a></li>
 
 <li class="toc-level-2"><a href="#_ca1d4433-7d77-8f42-5f25-4783528543c6" class="toc-link" data-target="_ca1d4433-7d77-8f42-5f25-4783528543c6">9.2 解密算法</a></li>
 
-<li class="toc-level-2"><a href="#_9839136b-87b2-0e5f-a918-1962f0bb9085" class="toc-link" data-target="_9839136b-87b2-0e5f-a918-1962f0bb9085">9.3 密钥扩展算法</a></li>
+<li class="toc-level-2"><a href="#_adfe92ef-66ec-1291-92d1-0b1d83fa1aef" class="toc-link" data-target="_adfe92ef-66ec-1291-92d1-0b1d83fa1aef">9.3 密钥扩展算法</a></li>
 
-<li class="toc-level-1"><a href="#_daf48b34-7078-1a2e-8534-48f04380e025" class="toc-link" data-target="_daf48b34-7078-1a2e-8534-48f04380e025">附录A （资料性） 运算示例</a></li>
+<li class="toc-level-1"><a href="#_20de232c-c13a-c4f0-dc38-b292c7cd0405" class="toc-link" data-target="_20de232c-c13a-c4f0-dc38-b292c7cd0405">附录A （资料性） 运算示例</a></li>
 
-<li class="toc-level-2"><a href="#_005553d0-e714-6b87-09d9-e0c22a0644f4" class="toc-link" data-target="_005553d0-e714-6b87-09d9-e0c22a0644f4">A.1 示例 1</a></li>
+<li class="toc-level-2"><a href="#_e65057b0-877d-215c-bdd2-812439af42ea" class="toc-link" data-target="_e65057b0-877d-215c-bdd2-812439af42ea">A.1 示例 1</a></li>
 
 <li class="toc-level-2"><a href="#_85174b96-55a9-f40c-45c3-6188b6906204" class="toc-link" data-target="_85174b96-55a9-f40c-45c3-6188b6906204">A.2 示例 2</a></li>
 
@@ -2621,11 +2808,7 @@ h1.gb-cover-title::after {
 <section class="theme-intro" aria-label="Publication notices">
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div><hr class="cover-separator" />
 </section>
-<div id="_e18956c4-5c0c-ab01-4687-d31e9d794e58"><h1 class="foreword-title">前　言</h1><div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span>&nbsp;本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-
-</div>
-<p id="_8e354c36-1805-1c94-55d9-3e264ce3278a">本文件由国家密码管理局提出。</p>
+<div id="_2438fb8f-eac1-2688-f8fc-9199e35d8339"><h1 class="foreword-title">前　言</h1><p id="_8e354c36-1805-1c94-55d9-3e264ce3278a">本文件由国家密码管理局提出。</p>
 <p id="_cb4446d1-b245-5285-45b9-6ab5244cd4db">本文件由国家密码管理局归口。</p>
 </div><div id="_d69d6f96-9788-18b5-bda0-ca1374572f0b"><h1>目　次</h1></div><p class="doc-title">
 <span class="title-text">SM4分组密码算法</span>
@@ -3117,7 +3300,7 @@ h1.gb-cover-title::after {
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>4</span></figcaption>
 </figure>
-</div></div><div id="_efc8465d-490a-0ddb-34f9-4d6567295ea0"><h1><span class="caption-label">9</span><span class="caption-delim">  </span>算法描述</h1><div id="_0ecbdd6b-123c-77c9-fede-a54705a8d5aa"><h2><span class="caption-label">9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>加密算法</h2><p id="_c6e9991f-467f-733f-b205-7a5289eec286">本加密算法由 32 次迭代运算和 1 次反序变换 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;R&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_8070838a-c39c-7a0d-c6e8-d55ba956b8d9"><h1><span class="caption-label">9</span><span class="caption-delim">  </span>算法描述</h1><div id="_4399904a-7cde-26a8-7c57-935afaf45dfe"><h2><span class="caption-label">9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>加密算法</h2><p id="_c6e9991f-467f-733f-b205-7a5289eec286">本加密算法由 32 次迭代运算和 1 次反序变换 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;R&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>R</mi>
 </math></span> 组成。</p>
 <p id="_57011a97-8a3f-b9ad-e5ce-88d1c1a41845">设明文输入为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;(X_0, X_1, X_2, X_3) in (Z_2^32)^4&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
@@ -3226,8 +3409,8 @@ h1.gb-cover-title::after {
 <figcaption><span class="caption-label"><span class="element-label">图</span>5</span></figcaption>
 </figure>
 <p id="_3e4b0f0d-85a7-3a06-0d37-655480f6f746">（2）反序变换：</p>
-<figure id="_c8c230f6-2831-9756-3cb4-ee2ffccd04ea" class="sourcecode" spellcheck="false" translation="no">
-<pre><code>(Y0, Y1, Y2, Y3) = R(X35, X34, X33, X32) = (X32, X33, X34, X35)</code></pre>
+<figure id="_71089d35-f1c0-aadf-5cb2-835db4484f69" class="sourcecode" spellcheck="false" translation="no">
+<pre><code>(Y0, Y1, Y2, Y3) = R(X32, X33, X34, X35) = (X35, X34, X33, X32)</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>6</span></figcaption>
 </figure>
@@ -3256,7 +3439,7 @@ h1.gb-cover-title::after {
     <mo>)</mo>
   </mrow>
 </math></span>。</p>
-</div><div id="_9839136b-87b2-0e5f-a918-1962f0bb9085"><h2><span class="caption-label">9<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密钥扩展算法</h2><p id="_6a6d49dd-cb09-21ec-9596-8cb428aeea2c">本算法轮密钥由加密密钥通过密钥扩展算法生成。</p>
+</div><div id="_adfe92ef-66ec-1291-92d1-0b1d83fa1aef"><h2><span class="caption-label">9<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密钥扩展算法</h2><p id="_6a6d49dd-cb09-21ec-9596-8cb428aeea2c">本算法轮密钥由加密密钥通过密钥扩展算法生成。</p>
 <p id="_d3e459ca-0fc4-0462-2a23-ee2f3b0b8073">加密密钥 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;MK=(MK_0, MK_1, MK_2, MK_3) in (Z_2^32)^4&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>M</mi>
   <mi>K</mi>
@@ -3481,11 +3664,11 @@ rk(i) = K(i+4) = Ki ⊕ T'(K(i+1) ⊕ K(i+2) ⊕ K(i+3) ⊕ CKi),  i=0,1,…,31<
   <mo>,</mo>
   <mn>31</mn>
 </math></span>）具体值为：</p>
-<figure id="_c0225fe5-ad37-b981-858f-584fd528496a" class="sourcecode" spellcheck="false" translation="no">
+<figure id="_2e0ab481-3e9b-77ef-4320-7d263f04298e" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>00070E15, 1C232A31, 383F464D, 545B6269,
 70777E85, 8C939AA1, A8AFB6BD, C4CBD2D9,
 E0E7EEF5, FC030A11, 181F262D, 343B4249,
-50575E65, 6C737B81, 888F969D, A4ABB2B9,
+50575E65, 6C737A81, 888F969D, A4ABB2B9,
 C0C7CED5, DCE3EAF1, F8FF060D, 141B2229,
 30373E45, 4C535A61, 686F767D, 848B9299,
 A0A7AEB5, BCC3CAD1, D8DFE6ED, F4FB0209,
@@ -3493,11 +3676,11 @@ A0A7AEB5, BCC3CAD1, D8DFE6ED, F4FB0209,
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>10</span></figcaption>
 </figure>
-</div></div><div id="_daf48b34-7078-1a2e-8534-48f04380e025" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>A</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>运算示例</strong></h1><div id="_005553d0-e714-6b87-09d9-e0c22a0644f4"><h2><span class="caption-label">A<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>示例 1</h2><p id="_c70d99ab-51cd-7314-943e-09812eddc304">本部分为 SM4 分组密码算法对一组明文进行加密的运算示例。</p>
+</div></div><div id="_20de232c-c13a-c4f0-dc38-b292c7cd0405" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>A</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>运算示例</strong></h1><div id="_e65057b0-877d-215c-bdd2-812439af42ea"><h2><span class="caption-label">A<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>示例 1</h2><p id="_c70d99ab-51cd-7314-943e-09812eddc304">本部分为 SM4 分组密码算法对一组明文进行加密的运算示例。</p>
 <p id="_4bf7021f-0ffe-d991-9141-adaff36f8b1a">输入明文：01 23 45 67 89 AB CD EF FE DC BA 98 76 54 32 10</p>
 <p id="_a440bfa8-6564-cb74-54a1-657f21b5e3a7">输入密钥：01 23 45 67 89 AB CD EF FE DC BA 98 76 54 32 10</p>
 <p id="_b07cea03-7ce4-fff9-7554-dfb64c19e8ed">轮密钥与每轮输出状态：</p>
-<figure id="_58c6a093-03af-3ce4-668e-acc99ef0124b" class="sourcecode" spellcheck="false" translation="no">
+<figure id="_69d1d53a-e20d-11bd-8b0b-aeff3a9a7043" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>rk[ 0]=F12186F9   X[ 4]=27FAD345
 rk[ 1]=41662B61   X[ 5]=A18B4CB2
 rk[ 2]=5A6AB19A   X[ 6]=11C1E22A
@@ -3511,7 +3694,7 @@ rk[ 9]=B7584DED   X[13]=42DD0F19
 rk[10]=C30753ED   X[14]=B8A5DA02
 rk[11]=7EE55B57   X[15]=907127FA
 rk[12]=6988608C   X[16]=8B952B83
-rk[13]=30D895B7   X[17]=D42BCF59
+rk[13]=30D895B7   X[17]=D42B7C59
 rk[14]=44BA14AF   X[18]=2FFC5831
 rk[15]=104495A1   X[19]=F69E6888
 rk[16]=D120B428   X[20]=AF2432C4
@@ -3585,7 +3768,7 @@ rk[31]=9124A012   X[35]=681EDF34</code></pre>
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 12:55</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 17:39</span>
   </div>
 </footer>
 

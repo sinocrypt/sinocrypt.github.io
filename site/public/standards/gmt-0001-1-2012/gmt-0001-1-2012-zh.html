@@ -2384,51 +2384,238 @@ h1.gb-cover-title::after {
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2448,10 +2635,10 @@ h1.gb-cover-title::after {
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/b87b18ad61237cb76aa3f50bee7e859f">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0001.1-2012</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/b87b18ad61237cb76aa3f50bee7e859f">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0001.1-2012</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2572,7 +2759,7 @@ h1.gb-cover-title::after {
 
 
 
-<li class="toc-level-1"><a href="#_e18956c4-5c0c-ab01-4687-d31e9d794e58" class="toc-link" data-target="_e18956c4-5c0c-ab01-4687-d31e9d794e58">前　言</a></li>
+<li class="toc-level-1"><a href="#_2438fb8f-eac1-2688-f8fc-9199e35d8339" class="toc-link" data-target="_2438fb8f-eac1-2688-f8fc-9199e35d8339">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
@@ -2594,45 +2781,45 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_7ba6bc23-d5b0-b6e8-5c4f-9f2479898756" class="toc-link" data-target="_7ba6bc23-d5b0-b6e8-5c4f-9f2479898756">4.5 高低位顺序 bit ordering</a></li>
 
-<li class="toc-level-1"><a href="#_50441fd2-d02e-768f-4f63-c0a828206610" class="toc-link" data-target="_50441fd2-d02e-768f-4f63-c0a828206610">5 符号和缩略语</a></li>
+<li class="toc-level-1"><a href="#_300f1bc4-65a2-9cb7-d315-4ac7ac313885" class="toc-link" data-target="_300f1bc4-65a2-9cb7-d315-4ac7ac313885">5 符号和缩略语</a></li>
 
-<li class="toc-level-2"><a href="#_f3085f76-ec2b-0984-92b7-a9d4d8a16d04" class="toc-link" data-target="_f3085f76-ec2b-0984-92b7-a9d4d8a16d04">5.1 运算符</a></li>
+<li class="toc-level-2"><a href="#_9887e4db-335d-1e44-7e18-0bca97673666" class="toc-link" data-target="_9887e4db-335d-1e44-7e18-0bca97673666">5.1 运算符</a></li>
 
-<li class="toc-level-2"><a href="#_21245ba5-9408-77ce-8579-41c9d878f474" class="toc-link" data-target="_21245ba5-9408-77ce-8579-41c9d878f474">5.2 符号</a></li>
+<li class="toc-level-2"><a href="#_c701b673-849e-bbb9-e44f-9336ae142275" class="toc-link" data-target="_c701b673-849e-bbb9-e44f-9336ae142275">5.2 符号</a></li>
 
 <li class="toc-level-2"><a href="#_1ca6e49b-40da-7b5e-293c-32c169e740f8" class="toc-link" data-target="_1ca6e49b-40da-7b5e-293c-32c169e740f8">5.3 缩略语</a></li>
 
-<li class="toc-level-1"><a href="#_bd3d8e34-c35a-d949-121d-40be069c485a" class="toc-link" data-target="_bd3d8e34-c35a-d949-121d-40be069c485a">6 算法描述</a></li>
+<li class="toc-level-1"><a href="#_d5dc6f76-b762-c77a-b05b-d98b46af9dbb" class="toc-link" data-target="_d5dc6f76-b762-c77a-b05b-d98b46af9dbb">6 算法描述</a></li>
 
 <li class="toc-level-2"><a href="#_66ddd926-74f6-2aff-0664-5e078ebf15f5" class="toc-link" data-target="_66ddd926-74f6-2aff-0664-5e078ebf15f5">6.1 算法整体结构</a></li>
 
-<li class="toc-level-2"><a href="#_a1e67319-9f1b-2e1d-c2d6-eccda9f758d2" class="toc-link" data-target="_a1e67319-9f1b-2e1d-c2d6-eccda9f758d2">6.2 线性反馈移位寄存器 LFSR</a></li>
+<li class="toc-level-2"><a href="#_17ffee19-eab5-ca66-492d-ddcb67fddc16" class="toc-link" data-target="_17ffee19-eab5-ca66-492d-ddcb67fddc16">6.2 线性反馈移位寄存器 LFSR</a></li>
 
 <li class="toc-level-3"><a href="#_ff1db368-8734-2bbb-e861-1bf1e2a5a506" class="toc-link" data-target="_ff1db368-8734-2bbb-e861-1bf1e2a5a506">6.2.1 概述</a></li>
 
-<li class="toc-level-3"><a href="#_9659ef66-c877-2184-d827-0b5eb2e76706" class="toc-link" data-target="_9659ef66-c877-2184-d827-0b5eb2e76706">6.2.2 初始化模式</a></li>
+<li class="toc-level-3"><a href="#_19763fbe-c312-ce84-4466-03e6484060da" class="toc-link" data-target="_19763fbe-c312-ce84-4466-03e6484060da">6.2.2 初始化模式</a></li>
 
 <li class="toc-level-3"><a href="#_ed4ea88e-ff7f-3c1a-e3b5-ec1cbaca0b9c" class="toc-link" data-target="_ed4ea88e-ff7f-3c1a-e3b5-ec1cbaca0b9c">6.2.3 工作模式</a></li>
 
 <li class="toc-level-2"><a href="#_16e5dccb-b049-4d83-eb96-e6e2e6a83094" class="toc-link" data-target="_16e5dccb-b049-4d83-eb96-e6e2e6a83094">6.3 比特重组 BR</a></li>
 
-<li class="toc-level-2"><a href="#_9fb19bfe-af2d-1fa6-7f8f-e3b438564e8c" class="toc-link" data-target="_9fb19bfe-af2d-1fa6-7f8f-e3b438564e8c">6.4 非线性函数 F</a></li>
+<li class="toc-level-2"><a href="#_d719ca96-ae86-0bd6-550e-580f4c0e8fbc" class="toc-link" data-target="_d719ca96-ae86-0bd6-550e-580f4c0e8fbc">6.4 非线性函数 F</a></li>
 
 <li class="toc-level-2"><a href="#_b29816d8-edc2-3408-937e-ee6711c91e49" class="toc-link" data-target="_b29816d8-edc2-3408-937e-ee6711c91e49">6.5 密钥装入</a></li>
 
-<li class="toc-level-2"><a href="#_0ba7d684-1881-f630-7461-17d34ecac696" class="toc-link" data-target="_0ba7d684-1881-f630-7461-17d34ecac696">6.6 算法运行</a></li>
+<li class="toc-level-2"><a href="#_fdb2bf46-aaea-f93c-1cd6-686de4ccef3f" class="toc-link" data-target="_fdb2bf46-aaea-f93c-1cd6-686de4ccef3f">6.6 算法运行</a></li>
 
-<li class="toc-level-3"><a href="#_5b37a36e-d858-456f-c6d3-c0d816191156" class="toc-link" data-target="_5b37a36e-d858-456f-c6d3-c0d816191156">6.6.1 初始化阶段</a></li>
+<li class="toc-level-3"><a href="#_81a5ee53-d7e6-6f8c-8ba4-c04ddbeecc70" class="toc-link" data-target="_81a5ee53-d7e6-6f8c-8ba4-c04ddbeecc70">6.6.1 初始化阶段</a></li>
 
 <li class="toc-level-3"><a href="#_44e715a1-ead5-95f2-8de0-f92a1746fc9d" class="toc-link" data-target="_44e715a1-ead5-95f2-8de0-f92a1746fc9d">6.6.2 工作阶段</a></li>
 
-<li class="toc-level-1"><a href="#_f3c82d44-863f-8044-749f-59fb469782d2" class="toc-link" data-target="_f3c82d44-863f-8044-749f-59fb469782d2">附录A （规范性） S 盒</a></li>
+<li class="toc-level-1"><a href="#_f2622f11-19b6-c5de-ee9b-aaf1ee8d71ae" class="toc-link" data-target="_f2622f11-19b6-c5de-ee9b-aaf1ee8d71ae">附录A （规范性） S 盒</a></li>
 
-<li class="toc-level-1"><a href="#_c484ba74-dd88-6b90-76ef-97bb276c1d0b" class="toc-link" data-target="_c484ba74-dd88-6b90-76ef-97bb276c1d0b">附录B （资料性） 模 2^31 - 1 乘法和模 2^31 - 1 加法的实现</a></li>
+<li class="toc-level-1"><a href="#_bf912ee6-8d6b-d607-2af5-5b4ed387f2d6" class="toc-link" data-target="_bf912ee6-8d6b-d607-2af5-5b4ed387f2d6">附录B （资料性） 模 2^31 - 1 乘法和模 2^31 - 1 加法的实现</a></li>
 
-<li class="toc-level-2"><a href="#_a06b9445-2886-5ff1-291b-6c4ed05d5c90" class="toc-link" data-target="_a06b9445-2886-5ff1-291b-6c4ed05d5c90">B.1 模 2^31 - 1 乘法</a></li>
+<li class="toc-level-2"><a href="#_dd6d3c2a-0c6d-5a90-df02-b3e1fe4fade3" class="toc-link" data-target="_dd6d3c2a-0c6d-5a90-df02-b3e1fe4fade3">B.1 模 2^31 - 1 乘法</a></li>
 
-<li class="toc-level-2"><a href="#_6ccc763b-b30a-0efb-1543-b3e15907975b" class="toc-link" data-target="_6ccc763b-b30a-0efb-1543-b3e15907975b">B.2 模 2^31 - 1 加法</a></li>
+<li class="toc-level-2"><a href="#_b3d816c6-99c7-594e-308d-0f6e8d0ba8aa" class="toc-link" data-target="_b3d816c6-99c7-594e-308d-0f6e8d0ba8aa">B.2 模 2^31 - 1 加法</a></li>
 
 <li class="toc-level-1"><a href="#_151bbb34-3756-3beb-1974-5c7641504f9d" class="toc-link" data-target="_151bbb34-3756-3beb-1974-5c7641504f9d">附录C （资料性） 算法计算实例</a></li>
 
@@ -2642,7 +2829,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_24816028-6f5b-f86c-a2da-8e2e8f924a1d" class="toc-link" data-target="_24816028-6f5b-f86c-a2da-8e2e8f924a1d">C.3 测试向量 3（随机）</a></li>
 
-<li class="toc-level-1"><a href="#_e96d1b06-aff1-2e57-f148-617f062e99a3" class="toc-link" data-target="_e96d1b06-aff1-2e57-f148-617f062e99a3">参考文献</a></li>
+<li class="toc-level-1"><a href="#_d64bdf53-eac9-a02c-7ec2-2d58c44697d2" class="toc-link" data-target="_d64bdf53-eac9-a02c-7ec2-2d58c44697d2">参考文献</a></li>
 
 
 
@@ -2679,11 +2866,7 @@ h1.gb-cover-title::after {
 <section class="theme-intro" aria-label="Publication notices">
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div><hr class="cover-separator" />
 </section>
-<div id="_e18956c4-5c0c-ab01-4687-d31e9d794e58"><h1 class="foreword-title">前　言</h1><div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span>&nbsp;本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-
-</div>
-<p id="_8e354c36-1805-1c94-55d9-3e264ce3278a">本文件由国家密码管理局提出。</p>
+<div id="_2438fb8f-eac1-2688-f8fc-9199e35d8339"><h1 class="foreword-title">前　言</h1><p id="_8e354c36-1805-1c94-55d9-3e264ce3278a">本文件由国家密码管理局提出。</p>
 <p id="_cb4446d1-b245-5285-45b9-6ab5244cd4db">本文件由国家密码管理局归口。</p>
 </div><div id="_d69d6f96-9788-18b5-bda0-ca1374572f0b"><h1>目　次</h1></div><p class="doc-title">
 <span class="title-text">祖冲之序列密码算法 第1部分：算法描述</span>
@@ -2713,11 +2896,11 @@ h1.gb-cover-title::after {
 <p id="_ed1f647c-880f-e12d-967d-ee474e8928d9">本部分主要使用 31 比特字和 32 比特字。</p>
 </div><div id="_07a7615b-32c7-c9a7-e53b-f7a705e6e092"><h2><span class="caption-label">4<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>字表示 word representation</h2><p id="_8bb2dcc8-0275-0ac3-fe97-4b2cfda4ab21">本部分字默认采用十进制表示。当字采用其他进制表示时，总是在字的表示之前或之后添加指示符。例如，前缀 0x 指示字采用十六进制表示，后缀下角标 2 指示该字采用二进制表示。</p>
 </div><div id="_7ba6bc23-d5b0-b6e8-5c4f-9f2479898756"><h2><span class="caption-label">4<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>高低位顺序 bit ordering</h2><p id="_bcd16731-5947-ca18-a1d5-94f48ed574fa">本部分规定字的最高位总是位于字表示中的最左边，最低位总是位于字表示中的最右边。</p>
-</div></div><div id="_50441fd2-d02e-768f-4f63-c0a828206610"><h1><span class="caption-label">5</span><span class="caption-delim">  </span>符号和缩略语</h1><div id="_f3085f76-ec2b-0984-92b7-a9d4d8a16d04"><h2><span class="caption-label">5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>运算符</h2><figure id="_21427c45-ef43-a3b5-9467-b006fed3870d" class="sourcecode" spellcheck="false" translation="no">
+</div></div><div id="_300f1bc4-65a2-9cb7-d315-4ac7ac313885"><h1><span class="caption-label">5</span><span class="caption-delim">  </span>符号和缩略语</h1><div id="_9887e4db-335d-1e44-7e18-0bca97673666"><h2><span class="caption-label">5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>运算符</h2><figure id="_42a91ce6-5ebb-9560-fc12-a8a1bc0e1678" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>+        算术加法运算
 mod      整数取余运算
 ⊕        按比特位逐位异或运算
-⊞        模 2^31 加法运算（原文为方框内的双竖线符号）
+⊞        模 2^32 加法运算
 ||       字符串连接符
 ·H       取字的最高 16 比特
 ·L       取字的最低 16 比特
@@ -2727,8 +2910,8 @@ a→b      向量 a 赋值给向量 b，即按分量逐分量赋值</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>2</span></figcaption>
 </figure>
-</div><div id="_21245ba5-9408-77ce-8579-41c9d878f474"><h2><span class="caption-label">5<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>符号</h2><p id="_548f5402-601a-52a0-dd64-f773026046e5">下列符号适用于本部分：</p>
-<figure id="_0f90ccd5-2a04-2210-9dc3-3fca569ae0c4" class="sourcecode" spellcheck="false" translation="no">
+</div><div id="_c701b673-849e-bbb9-e44f-9336ae142275"><h2><span class="caption-label">5<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>符号</h2><p id="_548f5402-601a-52a0-dd64-f773026046e5">下列符号适用于本部分：</p>
+<figure id="_63f479d7-2034-3348-134f-1124d73ec128" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>s0,s1,s2,…,s15   线性反馈移位寄存器的 16 个 31 比特寄存器单元变量
 X0,X1,X2,X3      比特重组输出的 4 个 32 比特字
 R1,R2            非线性函数 F 的 2 个 32 比特记忆单元变量
@@ -2736,7 +2919,7 @@ W                非线性函数 F 输出的 32 比特字
 Z                算法每拍输出的 32 比特密钥字
 k                初始种子密钥
 iv               初始向量
-D                用于算法初始化的字串常量</code></pre>
+D                用于算法初始化的字符串常量</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>3</span></figcaption>
 </figure>
@@ -2749,11 +2932,11 @@ F      非线性函数</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>4</span></figcaption>
 </figure>
-</div></div><div id="_bd3d8e34-c35a-d949-121d-40be069c485a"><h1><span class="caption-label">6</span><span class="caption-delim">  </span>算法描述</h1><div id="_66ddd926-74f6-2aff-0664-5e078ebf15f5"><h2><span class="caption-label">6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>算法整体结构</h2><p id="_0bf6b08b-813d-212a-9df7-4eb17182b509">祖冲之算法逻辑上分为上中下三层，见图 1。上层是 16 级线性反馈移位寄存器（LFSR）；中层是比特重组（BR）；下层是非线性函数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div><div id="_d5dc6f76-b762-c77a-b05b-d98b46af9dbb"><h1><span class="caption-label">6</span><span class="caption-delim">  </span>算法描述</h1><div id="_66ddd926-74f6-2aff-0664-5e078ebf15f5"><h2><span class="caption-label">6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>算法整体结构</h2><p id="_0bf6b08b-813d-212a-9df7-4eb17182b509">祖冲之算法逻辑上分为上中下三层，见图 1。上层是 16 级线性反馈移位寄存器（LFSR）；中层是比特重组（BR）；下层是非线性函数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>F</mi>
 </math></span>。</p>
 <p id="_d0334ce5-efa5-b4c4-315d-0e7bf812e3c7">[FIGURE] 图 1 祖冲之算法结构图</p>
-</div><div id="_a1e67319-9f1b-2e1d-c2d6-eccda9f758d2"><h2><span class="caption-label">6<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>线性反馈移位寄存器 LFSR</h2><div id="_ff1db368-8734-2bbb-e861-1bf1e2a5a506"><h3><span class="caption-label">6<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_6a111abc-41de-e8e1-2534-e5455b3cd3f7">LFSR 包括 16 个 31 比特寄存器单元变量 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;s_0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_17ffee19-eab5-ca66-492d-ddcb67fddc16"><h2><span class="caption-label">6<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>线性反馈移位寄存器 LFSR</h2><div id="_ff1db368-8734-2bbb-e861-1bf1e2a5a506"><h3><span class="caption-label">6<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>概述</h3><p id="_6a111abc-41de-e8e1-2534-e5455b3cd3f7">LFSR 包括 16 个 31 比特寄存器单元变量 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;s_0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>s</mi>
     <mn>0</mn>
@@ -2770,20 +2953,19 @@ F      非线性函数</code></pre>
   </msub>
 </math></span>。</p>
 <p id="_a39abdf1-cb19-81ac-a900-333eef896b72">LFSR 的运行模式有 2 种：初始化模式和工作模式。</p>
-</div><div id="_9659ef66-c877-2184-d827-0b5eb2e76706"><h3><span class="caption-label">6<span class="number-delim">.</span>2<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>初始化模式</h3><p id="_c09bd627-0855-cb2a-69f3-2b64b290c4d4">在初始化模式下，LFSR 接收一个 31 比特字 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;u&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_19763fbe-c312-ce84-4466-03e6484060da"><h3><span class="caption-label">6<span class="number-delim">.</span>2<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>初始化模式</h3><p id="_1fdaa7ad-f25c-b989-a49f-f319c49bb7c8">在初始化模式下，LFSR 接收一个 31 比特字 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;u&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>u</mi>
-</math></span>，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;u&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>。<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;u&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>u</mi>
 </math></span> 是由非线性函数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>F</mi>
 </math></span> 的 32 比特输出 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;W&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>W</mi>
-</math></span> 通过舍弃最低位比特得到，即 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;u = W &gt;&gt;&gt; 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 通过舍弃最低位比特得到，即 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;u = W &gt;&gt; 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>u</mi>
   <mo>=</mo>
   <mi>W</mi>
   <mi>〉</mi>
-  <mo>&gt;</mo>
   <mn>1</mn>
 </math></span>。在初始化模式下，LFSR 计算过程如下：</p>
 <figure id="_033abbcd-d50c-b3af-7790-1137c0f8b119" class="sourcecode" spellcheck="false" translation="no">
@@ -2840,7 +3022,7 @@ F      非线性函数</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>7</span></figcaption>
 </figure>
-</div><div id="_9fb19bfe-af2d-1fa6-7f8f-e3b438564e8c"><h2><span class="caption-label">6<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>非线性函数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_d719ca96-ae86-0bd6-550e-580f4c0e8fbc"><h2><span class="caption-label">6<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>非线性函数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>F</mi>
 </math></span></h2><p id="_20a59c0c-7bf7-5b49-4611-8807b4d4a659"><span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;F&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>F</mi>
@@ -2889,9 +3071,9 @@ F      非线性函数</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>8</span></figcaption>
 </figure>
-<p id="_6266f0b9-5427-fc62-8699-b87a5d38720e">其中 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_e7d05e9f-75ca-10a9-d077-bba9a6956915">其中 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>S</mi>
-</math></span> 为 32 比特的 S 盒变换，定义在附录 A 中给出，<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;L_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 为 32 比特的 S 盒变换，定义在附录 A 中给出；<span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;L_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>L</mi>
     <mn>1</mn>
@@ -2902,8 +3084,8 @@ F      非线性函数</code></pre>
     <mn>2</mn>
   </msub>
 </math></span> 为 32 比特线性变换，定义如下：</p>
-<figure id="_62240571-81f0-79f0-2a4a-6f36dc6c2047" class="sourcecode" spellcheck="false" translation="no">
-<pre><code>L1(X)＝X⊕(X&lt;&lt;&lt;2)⊕(X&lt;&lt;&lt;10)⊕(X&lt;&lt;&lt;18)⊕(X&lt;&lt;&lt;24)；
+<figure id="_59004727-7e42-611f-0582-8b008edea162" class="sourcecode" spellcheck="false" translation="no">
+<pre><code>L1(X)＝X⊕(X&lt;&lt;&lt;2)⊕(X&lt;&lt;&lt;10)⊕(X&lt;&lt;&lt;18)⊕(X&lt;&lt;&lt;24)，
 L2(X)＝X⊕(X&lt;&lt;&lt;8)⊕(X&lt;&lt;&lt;14)⊕(X&lt;&lt;&lt;22)⊕(X&lt;&lt;&lt;30)。</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>9</span></figcaption>
@@ -3018,7 +3200,7 @@ d15 ＝100011110101100₂。</code></pre>
     <mi>i</mi>
   </msub>
 </math></span>。</p>
-</div><div id="_0ba7d684-1881-f630-7461-17d34ecac696"><h2><span class="caption-label">6<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>算法运行</h2><div id="_5b37a36e-d858-456f-c6d3-c0d816191156"><h3><span class="caption-label">6<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>初始化阶段</h3><p id="_488569f1-caf1-add5-9887-047a2fa37582">首先把 128 比特的初始密钥 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;k&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_fdb2bf46-aaea-f93c-1cd6-686de4ccef3f"><h2><span class="caption-label">6<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>算法运行</h2><div id="_81a5ee53-d7e6-6f8c-8ba4-c04ddbeecc70"><h3><span class="caption-label">6<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>初始化阶段</h3><p id="_488569f1-caf1-add5-9887-047a2fa37582">首先把 128 比特的初始密钥 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;k&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>k</mi>
 </math></span> 和 128 比特的初始向量 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;\&quot;iv\&quot;&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mtext>iv</mtext>
@@ -3049,10 +3231,10 @@ d15 ＝100011110101100₂。</code></pre>
   </msub>
 </math></span> 为全 0。然后执行下述操作：</p>
 <p id="_59367652-f0d6-4d28-9d1b-66cf85560eb0">重复执行下述过程 32 次：</p>
-<figure id="_319d9694-b2e8-fa31-59ac-df3a2d1f0fa2" class="sourcecode" spellcheck="false" translation="no">
+<figure id="_c112ce54-d87e-17cb-7530-0ef150cc5eb4" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>(1) BitReconstruction()；
 (2) W＝F(X0,X1,X2)；
-(3) LFSRWithInitialisationMode(W&gt;&gt;&gt;1)。</code></pre>
+(3) LFSRWithInitialisationMode(W&gt;&gt;1)。</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>14</span></figcaption>
 </figure>
@@ -3078,7 +3260,7 @@ d15 ＝100011110101100₂。</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>16</span></figcaption>
 </figure>
-</div></div></div><div id="_f3c82d44-863f-8044-749f-59fb469782d2" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>A</span></strong><br /><span class="obligation-text">（规范性）</span><span class="caption-delim"><br /><br /></span><strong>S 盒</strong></h1><p id="_5037023d-b43c-eadc-70cb-1f8cc0a83492">32 比特 S 盒 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div></div></div><div id="_f2622f11-19b6-c5de-ee9b-aaf1ee8d71ae" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>A</span></strong><br /><span class="obligation-text">（规范性）</span><span class="caption-delim"><br /><br /></span><strong>S 盒</strong></h1><p id="_595265d9-2fa1-af19-9ea9-0dd06bc9af19">32 比特 S 盒 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>S</mi>
 </math></span> 由 4 个小的 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;8×8&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mn>8</mn>
@@ -3165,7 +3347,17 @@ d15 ＝100011110101100₂。</code></pre>
   <mi>h</mi>
 </math></span> 行和第 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;l&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>l</mi>
-</math></span> 列交叉的元素即为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S_0(x)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 列交叉的元素即为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S_0&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mn>0</mn>
+  </msub>
+</math></span>（或 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S_1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+  <msub>
+    <mi>S</mi>
+    <mn>1</mn>
+  </msub>
+</math></span>）的输出 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;S_0(x)&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msub>
     <mi>S</mi>
     <mn>0</mn>
@@ -3289,7 +3481,7 @@ Y＝y0 || y1 || y2 || y3，</code></pre>
     <mn>1</mn>
   </msub>
 </math></span> 盒数据均为十六进制表示。</p>
-</div><div id="_c484ba74-dd88-6b90-76ef-97bb276c1d0b" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>B</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>模 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;2^31 - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_bf912ee6-8d6b-d607-2af5-5b4ed387f2d6" class="section-sub"><h1 class="annex-title"><strong><span class="caption-label"><span class="element-label">附录</span>B</span></strong><br /><span class="obligation-text">（资料性）</span><span class="caption-delim"><br /><br /></span><strong>模 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;2^31 - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mstyle mathvariant="bold">
     <msup>
       <mn>2</mn>
@@ -3307,7 +3499,7 @@ Y＝y0 || y1 || y2 || y3，</code></pre>
     <mo>−</mo>
     <mn>1</mn>
   </mstyle>
-</math></span> 加法的实现</strong></h1><div id="_a06b9445-2886-5ff1-291b-6c4ed05d5c90"><h2><span class="caption-label">B<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>模 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;2^31 - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span> 加法的实现</strong></h1><div id="_dd6d3c2a-0c6d-5a90-df02-b3e1fe4fade3"><h2><span class="caption-label">B<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>模 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;2^31 - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msup>
     <mn>2</mn>
     <mn>31</mn>
@@ -3362,8 +3554,8 @@ Y＝y0 || y1 || y2 || y3，</code></pre>
     <mi>k</mi>
   </msup>
 </math></span>，则</p>
-<figure id="_8a9665ac-bdfa-639e-efca-527ff655c3af" class="sourcecode" spellcheck="false" translation="no">
-<pre><code>ab mod(2^31－1)＝(a&lt;&lt;&lt;₃₁i)＋(a&lt;&lt;&lt;₃₁j)＋(a&lt;&lt;&lt;₃₁k) mod(2^31－1)。</code></pre>
+<figure id="_62bfb5b7-de66-2a83-37a7-4d90a3feb65a" class="sourcecode" spellcheck="false" translation="no">
+<pre><code>ab mod(2^31－1)＝(a&lt;&lt;&lt;₃₁i)＋(a&lt;&lt;&lt;₃₁j)＋(a&lt;&lt;&lt;₃₁k) mod(2^31－1)，</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>B<span class="number-delim">。</span>1</span></figcaption>
 </figure>
@@ -3374,7 +3566,7 @@ Y＝y0 || y1 || y2 || y3，</code></pre>
     <mn>31</mn>
   </msub>
 </math></span> 表示 31 比特左循环移位运算。</p>
-</div><div id="_6ccc763b-b30a-0efb-1543-b3e15907975b"><h2><span class="caption-label">B<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>模 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;2^31 - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</div><div id="_b3d816c6-99c7-594e-308d-0f6e8d0ba8aa"><h2><span class="caption-label">B<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>模 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;2^31 - 1&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <msup>
     <mn>2</mn>
     <mn>31</mn>
@@ -3412,9 +3604,9 @@ Y＝y0 || y1 || y2 || y3，</code></pre>
     </mrow>
   </mrow>
 </math></span> 可以通过下面的两步计算实现：</p>
-<figure id="_b456f593-f255-cc37-3541-a10674f9d8eb" class="sourcecode" spellcheck="false" translation="no">
+<figure id="_213969da-b502-4c4a-3ad7-4a3bae291c66" class="sourcecode" spellcheck="false" translation="no">
 <pre><code>1) c＝a＋b；
-2) c＝(c&amp;0x7FFFFFFF)＋(c&gt;&gt;&gt;31)。</code></pre>
+2) c＝(c&amp;0x7FFFFFFF)＋(c&gt;&gt;31)。</code></pre>
 
 <figcaption><span class="caption-label"><span class="element-label">图</span>B<span class="number-delim">。</span>2</span></figcaption>
 </figure>
@@ -4256,10 +4448,10 @@ R2：bf0e0ffc</code></pre>
   
 </table>
 </div><p id="_9c6dca24-abeb-00de-dbf9-077b3a4c3752">注：上述祖冲之算法计算实例中数据全部采用十六进制表示。</p>
-</div></div><div id="_e96d1b06-aff1-2e57-f148-617f062e99a3"><h1 class="section-sub">参考文献</h1><p id="_5fa67214-6d51-e303-bda5-06a7a4c90323">[1] ETSI/SAGE TS 35.221, Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 1:128-EEA3 and 128-EIA3 Specification.</p>
-<p id="_b653ab5a-a7d9-e1ba-eac7-a0099ea01c8e">[2] ETSI/SAGE TS 35.222, Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 2:ZUC Specification.</p>
-<p id="_4ab518cb-7348-1197-3c1d-6f7875d69bb7">[3] ETSI/SAGE TS 35.223, Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 3:Implementor’s Test Data.</p>
-<p id="_785ef2ce-7a54-ce6e-833c-0e42be01fb45">[4] ETSI/SAGE TR 35.924, Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 4:Design and Evaluation Report.</p>
+</div></div><div id="_d64bdf53-eac9-a02c-7ec2-2d58c44697d2"><h1 class="section-sub">参考文献</h1><p id="_491cec46-125a-b6c3-edcd-93208d083dc6">[1] ETSI/SAGE TS 35.221. Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 1:128-EEA3 and 128-EIA3 Specification.</p>
+<p id="_b115faec-dca0-0aa0-61e3-26ef766c4a0d">[2] ETSI/SAGE TS 35.222. Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 2:ZUC Specification.</p>
+<p id="_4d18b86f-2d57-9146-bbfe-73e4f74d8aa1">[3] ETSI/SAGE TS 35.223. Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 3:Implementor’s Test Data.</p>
+<p id="_c0fe42fe-fb09-f5c7-1417-aa740bd7f538">[4] ETSI/SAGE TR 35.924. Specification of the 3GPP Confidentiality and Integrity Algorithms 128-EEA3 &amp; 128-EIA3. Document 4:Design and Evaluation Report.</p>
 </div></main>
 
   </main>
@@ -4307,7 +4499,7 @@ R2：bf0e0ffc</code></pre>
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 12:52</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 17:36</span>
   </div>
 </footer>
 

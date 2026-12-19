@@ -2384,51 +2384,238 @@ h1.gb-cover-title::after {
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2448,10 +2635,10 @@ h1.gb-cover-title::after {
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/7f33f9e16a3189739380b04fc6d15e66">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0048-2016</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/7f33f9e16a3189739380b04fc6d15e66">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0048-2016</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2548,7 +2735,7 @@ h1.gb-cover-title::after {
 
 
 
-<li class="toc-level-1"><a href="#_15320543-d29d-18ff-9444-c0542ed52c3e" class="toc-link" data-target="_15320543-d29d-18ff-9444-c0542ed52c3e">前　言</a></li>
+<li class="toc-level-1"><a href="#_a5fe9a97-54b0-647c-edb9-f86c94468f7f" class="toc-link" data-target="_a5fe9a97-54b0-647c-edb9-f86c94468f7f">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
@@ -2580,9 +2767,9 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_1d0d3184-61e2-18c8-f34b-b6f774f1b81a" class="toc-link" data-target="_1d0d3184-61e2-18c8-f34b-b6f774f1b81a">8.3 安全性检测</a></li>
 
-<li class="toc-level-1"><a href="#_bf3d3942-7292-af95-1120-2d690b26d06d" class="toc-link" data-target="_bf3d3942-7292-af95-1120-2d690b26d06d">9 检测方法</a></li>
+<li class="toc-level-1"><a href="#_e0781b79-80b9-3a73-f42f-aa5ea56f6fc1" class="toc-link" data-target="_e0781b79-80b9-3a73-f42f-aa5ea56f6fc1">9 检测方法</a></li>
 
-<li class="toc-level-2"><a href="#_e734c029-4773-6008-8aac-fbd7948bdfe6" class="toc-link" data-target="_e734c029-4773-6008-8aac-fbd7948bdfe6">9.1 功能检测</a></li>
+<li class="toc-level-2"><a href="#_f2e97447-e13d-14ca-a1d8-60c99e17849a" class="toc-link" data-target="_f2e97447-e13d-14ca-a1d8-60c99e17849a">9.1 功能检测</a></li>
 
 <li class="toc-level-3"><a href="#_2bcc9cba-15c1-a6ad-e49b-fb1343836e07" class="toc-link" data-target="_2bcc9cba-15c1-a6ad-e49b-fb1343836e07">9.1.1 设备管理</a></li>
 
@@ -2590,7 +2777,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_c8cc157b-a6ea-7001-2f46-590b3f343b1e" class="toc-link" data-target="_c8cc157b-a6ea-7001-2f46-590b3f343b1e">9.1.1.2 7.1.1.2 获取设备信息</a></li>
 
-<li class="toc-level-3"><a href="#_455f6b44-04ba-91de-670f-3a9ab0145ae9" class="toc-link" data-target="_455f6b44-04ba-91de-670f-3a9ab0145ae9">9.1.2 访问控制</a></li>
+<li class="toc-level-3"><a href="#_2e3ccd23-fd34-7c75-fa97-f10eae4cb412" class="toc-link" data-target="_2e3ccd23-fd34-7c75-fa97-f10eae4cb412">9.1.2 访问控制</a></li>
 
 <li class="toc-level-4"><a href="#_8687dbea-c6bf-ee6f-0f34-884f8d961c7a" class="toc-link" data-target="_8687dbea-c6bf-ee6f-0f34-884f8d961c7a">9.1.2.1 7.1.2.1 设备认证</a></li>
 
@@ -2598,11 +2785,11 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_6ae32bf8-bf0d-8854-4f1b-4cbb0f5fbabe" class="toc-link" data-target="_6ae32bf8-bf0d-8854-4f1b-4cbb0f5fbabe">9.1.2.3 7.1.2.3 获取 PIN 信息</a></li>
 
-<li class="toc-level-4"><a href="#_c476a6e1-1279-bb6c-b6ec-4ab2b4e26a78" class="toc-link" data-target="_c476a6e1-1279-bb6c-b6ec-4ab2b4e26a78">9.1.2.4 7.1.2.4 修改 PIN</a></li>
+<li class="toc-level-4"><a href="#_7e2d1ac2-f199-806c-7212-7f9ba63cd49a" class="toc-link" data-target="_7e2d1ac2-f199-806c-7212-7f9ba63cd49a">9.1.2.4 7.1.2.4 修改 PIN</a></li>
 
-<li class="toc-level-4"><a href="#_e7d84b8b-943f-9120-94d0-2324d34b38d2" class="toc-link" data-target="_e7d84b8b-943f-9120-94d0-2324d34b38d2">9.1.2.5 7.1.2.5 校验 PIN</a></li>
+<li class="toc-level-4"><a href="#_ba61d37f-31c4-5460-51a2-5b6775836347" class="toc-link" data-target="_ba61d37f-31c4-5460-51a2-5b6775836347">9.1.2.5 7.1.2.5 校验 PIN</a></li>
 
-<li class="toc-level-4"><a href="#_533b66e9-d5be-c9b9-099d-f7bd23a276c6" class="toc-link" data-target="_533b66e9-d5be-c9b9-099d-f7bd23a276c6">9.1.2.6 7.1.2.6 解锁 PIN</a></li>
+<li class="toc-level-4"><a href="#_47926606-1136-8b2f-4b5e-5bd213b2bf32" class="toc-link" data-target="_47926606-1136-8b2f-4b5e-5bd213b2bf32">9.1.2.6 7.1.2.6 解锁 PIN</a></li>
 
 <li class="toc-level-4"><a href="#_ab784f5e-f04f-16ff-dadf-9976b240c2b7" class="toc-link" data-target="_ab784f5e-f04f-16ff-dadf-9976b240c2b7">9.1.2.7 7.1.2.7 清除应用安全状态</a></li>
 
@@ -2650,7 +2837,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_6e83dc87-827f-fa29-d563-5e0f7a152039" class="toc-link" data-target="_6e83dc87-827f-fa29-d563-5e0f7a152039">9.1.5.8 7.1.5.8 导出数字证书</a></li>
 
-<li class="toc-level-3"><a href="#_fb6c9692-7b61-8d2c-53c6-027a8fc7731c" class="toc-link" data-target="_fb6c9692-7b61-8d2c-53c6-027a8fc7731c">9.1.6 密码服务</a></li>
+<li class="toc-level-3"><a href="#_b90bd9bb-caa7-1040-aebb-dfb228b43dbd" class="toc-link" data-target="_b90bd9bb-caa7-1040-aebb-dfb228b43dbd">9.1.6 密码服务</a></li>
 
 <li class="toc-level-4"><a href="#_7797463d-15e2-5559-fc25-30a36da0a241" class="toc-link" data-target="_7797463d-15e2-5559-fc25-30a36da0a241">9.1.6.1 7.1.6.1 生成随机数</a></li>
 
@@ -2694,7 +2881,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_966236f9-42c0-6394-fae4-26725d748f98" class="toc-link" data-target="_966236f9-42c0-6394-fae4-26725d748f98">9.1.6.21 7.1.6.21 加密初始化</a></li>
 
-<li class="toc-level-4"><a href="#_d52092da-4c1a-a359-fe5c-e3c78e96e50f" class="toc-link" data-target="_d52092da-4c1a-a359-fe5c-e3c78e96e50f">9.1.6.22 7.1.6.22 单组数据加密</a></li>
+<li class="toc-level-4"><a href="#_d127dc9d-e42f-a9fc-fea0-7bbf64cc896b" class="toc-link" data-target="_d127dc9d-e42f-a9fc-fea0-7bbf64cc896b">9.1.6.22 7.1.6.22 单组数据加密</a></li>
 
 <li class="toc-level-4"><a href="#_a1dbc1c4-e699-ca4e-82c5-9ee97d7f6985" class="toc-link" data-target="_a1dbc1c4-e699-ca4e-82c5-9ee97d7f6985">9.1.6.23 7.1.6.23 多组数据加密</a></li>
 
@@ -2702,7 +2889,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_f713997b-266d-cde9-70c9-e4d5ca9a8d89" class="toc-link" data-target="_f713997b-266d-cde9-70c9-e4d5ca9a8d89">9.1.6.25 7.1.6.25 解密初始化</a></li>
 
-<li class="toc-level-4"><a href="#_d274d275-c60e-9b06-154a-83d4bd28a94d" class="toc-link" data-target="_d274d275-c60e-9b06-154a-83d4bd28a94d">9.1.6.26 7.1.6.26 单组数据解密</a></li>
+<li class="toc-level-4"><a href="#_3a4736a0-59c6-8812-3dd0-b1e61b4ff384" class="toc-link" data-target="_3a4736a0-59c6-8812-3dd0-b1e61b4ff384">9.1.6.26 7.1.6.26 单组数据解密</a></li>
 
 <li class="toc-level-4"><a href="#_bacf13c0-8251-cf4c-5416-a0063b63c7d3" class="toc-link" data-target="_bacf13c0-8251-cf4c-5416-a0063b63c7d3">9.1.6.27 7.1.6.27 多组数据解密</a></li>
 
@@ -2710,17 +2897,17 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_a7f52e6f-24ea-1845-459d-e529197cc7dd" class="toc-link" data-target="_a7f52e6f-24ea-1845-459d-e529197cc7dd">9.1.6.29 7.1.6.29 密码杂凑初始化</a></li>
 
-<li class="toc-level-4"><a href="#_a4bfd9f7-0de5-2582-6aa5-9dcce19519cd" class="toc-link" data-target="_a4bfd9f7-0de5-2582-6aa5-9dcce19519cd">9.1.6.30 7.1.6.30 单组数据密码杂凑</a></li>
+<li class="toc-level-4"><a href="#_b35b0af8-ae0c-650c-80a2-8fc6fb8db66f" class="toc-link" data-target="_b35b0af8-ae0c-650c-80a2-8fc6fb8db66f">9.1.6.30 7.1.6.30 单组数据密码杂凑</a></li>
 
-<li class="toc-level-4"><a href="#_c00b0bb6-c4cf-c4a9-cc2b-7a728b6cc932" class="toc-link" data-target="_c00b0bb6-c4cf-c4a9-cc2b-7a728b6cc932">9.1.6.31 7.1.6.31 多组数据密码杂凑</a></li>
+<li class="toc-level-4"><a href="#_0961e329-fdaf-eaf4-de8b-e31da1e118e8" class="toc-link" data-target="_0961e329-fdaf-eaf4-de8b-e31da1e118e8">9.1.6.31 7.1.6.31 多组数据密码杂凑</a></li>
 
 <li class="toc-level-4"><a href="#_3243b043-230d-22ed-9f4f-067b1a369358" class="toc-link" data-target="_3243b043-230d-22ed-9f4f-067b1a369358">9.1.6.32 7.1.6.32 结束密码杂凑</a></li>
 
 <li class="toc-level-4"><a href="#_93cd3204-4f28-85ad-19aa-a00ef95e7a6b" class="toc-link" data-target="_93cd3204-4f28-85ad-19aa-a00ef95e7a6b">9.1.6.33 7.1.6.33 消息鉴别码运算初始化</a></li>
 
-<li class="toc-level-4"><a href="#_26edb022-4928-3698-1a61-dd084ab32a10" class="toc-link" data-target="_26edb022-4928-3698-1a61-dd084ab32a10">9.1.6.34 7.1.6.34 单组数据消息鉴别码运算</a></li>
+<li class="toc-level-4"><a href="#_057acf0e-6f8f-d3c1-87f9-6cc1a5c2be6b" class="toc-link" data-target="_057acf0e-6f8f-d3c1-87f9-6cc1a5c2be6b">9.1.6.34 7.1.6.34 单组数据消息鉴别码运算</a></li>
 
-<li class="toc-level-4"><a href="#_c332d86e-db83-d13d-059d-4958a933443a" class="toc-link" data-target="_c332d86e-db83-d13d-059d-4958a933443a">9.1.6.35 7.1.6.35 多组数据消息鉴别码运算</a></li>
+<li class="toc-level-4"><a href="#_6e29138e-3fc6-4bd3-f57f-d5c9e54c35ea" class="toc-link" data-target="_6e29138e-3fc6-4bd3-f57f-d5c9e54c35ea">9.1.6.35 7.1.6.35 多组数据消息鉴别码运算</a></li>
 
 <li class="toc-level-4"><a href="#_04d50fa7-133a-9fab-54e2-42091ee976fd" class="toc-link" data-target="_04d50fa7-133a-9fab-54e2-42091ee976fd">9.1.6.36 7.1.6.36 结束消息鉴别码运算</a></li>
 
@@ -2728,7 +2915,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_054d105f-5347-e12e-6c8e-20fef2e5dbf8" class="toc-link" data-target="_054d105f-5347-e12e-6c8e-20fef2e5dbf8">9.1.6.38 7.1.6.38 随机数质量检测</a></li>
 
-<li class="toc-level-4"><a href="#_8c742647-e3c0-9d04-dab6-294355893ed8" class="toc-link" data-target="_8c742647-e3c0-9d04-dab6-294355893ed8">9.1.6.39 7.1.6.39 素性检测</a></li>
+<li class="toc-level-4"><a href="#_e9dd4cc0-6460-1a64-8390-4eac398b24bf" class="toc-link" data-target="_e9dd4cc0-6460-1a64-8390-4eac398b24bf">9.1.6.39 7.1.6.39 素性检测</a></li>
 
 <li class="toc-level-2"><a href="#_81601f22-a569-3967-2a0c-a93d77401fab" class="toc-link" data-target="_81601f22-a569-3967-2a0c-a93d77401fab">9.2 性能检测</a></li>
 
@@ -2783,11 +2970,7 @@ h1.gb-cover-title::after {
 <section class="theme-intro" aria-label="Publication notices">
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div><hr class="cover-separator" />
 </section>
-<div id="_15320543-d29d-18ff-9444-c0542ed52c3e"><h1 class="foreword-title">前　言</h1><div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span>&nbsp;本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-
-</div>
-<p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
+<div id="_a5fe9a97-54b0-647c-edb9-f86c94468f7f"><h1 class="foreword-title">前　言</h1><p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
 <p id="_a9362ca9-464b-28dd-4dc0-44cf4875a4d0">本文件由密码行业标准化技术委员会归口。</p>
 </div><div id="_d69d6f96-9788-18b5-bda0-ca1374572f0b"><h1>目　次</h1></div><p class="doc-title">
 <span class="title-text">智能密码钥匙密码检测规范</span>
@@ -2949,7 +3132,7 @@ h1.gb-cover-title::after {
 <p id="_d8cb7fad-8a37-3868-d136-641ba34032af">——杂凑算法性能。</p>
 </div><div id="_1d0d3184-61e2-18c8-f34b-b6f774f1b81a"><h2><span class="caption-label">8<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>安全性检测</h2><p id="_79d8b622-b111-34b3-c060-d5cd0d6576d6">智能密码钥匙安全检测的目的是检测智能密码钥匙在设计和实现过程中的安全性，具体包括：规格，接口，角色、服务和鉴别，软件和固件安全，运行环境，物理安全，非入侵式攻击安全，敏感安全参数管理，自测试，生命周期保障，以及对其他攻击的缓解。</p>
 <p id="_112a8fc2-b967-73bd-e169-f60d6cea1839">智能密码钥匙的安全性应满足 GM/T 0028，并按照 GM/T 0039 对其安全性进行检测和评估。</p>
-</div></div><div id="_bf3d3942-7292-af95-1120-2d690b26d06d"><h1><span class="caption-label">9</span><span class="caption-delim">  </span>检测方法</h1><div id="_e734c029-4773-6008-8aac-fbd7948bdfe6"><h2><span class="caption-label">9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>功能检测</h2><div id="_2bcc9cba-15c1-a6ad-e49b-fb1343836e07"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>设备管理</h3><div id="_c7cdb50b-cbbb-f8b5-197b-df468d1e94cf"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.1.1.1 设置设备标签</h4><p id="_550d3b1a-6efa-81d6-074d-dede522f0906">检测目的：</p>
+</div></div><div id="_e0781b79-80b9-3a73-f42f-aa5ea56f6fc1"><h1><span class="caption-label">9</span><span class="caption-delim">  </span>检测方法</h1><div id="_f2e97447-e13d-14ca-a1d8-60c99e17849a"><h2><span class="caption-label">9<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>功能检测</h2><div id="_2bcc9cba-15c1-a6ad-e49b-fb1343836e07"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>设备管理</h3><div id="_c7cdb50b-cbbb-f8b5-197b-df468d1e94cf"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.1.1.1 设置设备标签</h4><p id="_550d3b1a-6efa-81d6-074d-dede522f0906">检测目的：</p>
 <p id="_0f0e7876-07a8-2bc0-f280-1ac57ba93930">验证是否能正确设置或修改设备的标签。</p>
 <p id="_a7f7be5a-58f8-007f-db0a-8b2f97248a68">检测条件：</p>
 <p id="_e96b62f0-2f50-fbcf-2d63-8d9b8e3db9b1">检测样品处于出厂状态。</p>
@@ -2969,7 +3152,7 @@ h1.gb-cover-title::after {
 <p id="_739f2137-6aee-069f-87fc-07b69005fde4">检测样品处于出厂状态。</p>
 <p id="_ea951f47-f08e-3a71-ecf7-89719f1f4168">检测过程：</p>
 <p id="_3a1bf09e-b139-7314-2470-c073e2746cb7">本检测项作为 7.1.1.1 的一部分进行检测。</p>
-</div></div><div id="_455f6b44-04ba-91de-670f-3a9ab0145ae9"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>访问控制</h3><div id="_8687dbea-c6bf-ee6f-0f34-884f8d961c7a"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.1.2.1 设备认证</h4><p id="_ce790138-fce7-e627-53c1-4e735317bb45">检测目的：</p>
+</div></div><div id="_2e3ccd23-fd34-7c75-fa97-f10eae4cb412"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>访问控制</h3><div id="_8687dbea-c6bf-ee6f-0f34-884f8d961c7a"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.1.2.1 设备认证</h4><p id="_ce790138-fce7-e627-53c1-4e735317bb45">检测目的：</p>
 <p id="_8c30c5a3-6d52-5e3e-ba2d-4ac3ccdc05a0">验证设备是否能正确对应用程序进行认证。</p>
 <p id="_63cbc5ab-8e92-fa45-08c5-9686c83f3e42">检测条件：</p>
 <p id="_1f9d6247-b746-bd2c-7b35-689ee40ca7f2">检测样品处于出厂状态，当前设备认证密钥已知。</p>
@@ -3019,7 +3202,7 @@ h1.gb-cover-title::after {
 <p id="_c3ff4c3f-2180-663b-544b-728e9104b8f4">无。</p>
 <p id="_79d1dffa-b9d3-33ec-e605-3f9538ff6650">通过标准：</p>
 <p id="_6424907c-2511-088b-6072-9c2c9c881bf3">正常情况检测和异常情况检测均得到预期结果。</p>
-</div><div id="_c476a6e1-1279-bb6c-b6ec-4ab2b4e26a78"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>7.1.2.4 修改 PIN</h4><p id="_e2446447-7ca5-cb8d-790c-490997b84a32">检测目的：</p>
+</div><div id="_7e2d1ac2-f199-806c-7212-7f9ba63cd49a"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>7.1.2.4 修改 PIN</h4><p id="_e2446447-7ca5-cb8d-790c-490997b84a32">检测目的：</p>
 <p id="_0a17e001-8dab-20ac-28e0-353685dba8c7">验证是否能正确修改指定应用的管理员 PIN 或用户 PIN。</p>
 <p id="_0a31f5fc-6c96-ae65-e5ca-593b433ac46a">检测条件：</p>
 <p id="_f441249b-a14e-d4a4-d24f-02f919f6b16e">检测样品存在至少一个用户 PIN 未锁定、创建文件需要验证用户 PIN 的应用，应用名称和用户 PIN 已知；存在至少一个管理员 PIN 未锁定、创建文件需要验证管理员 PIN 的应用，应用名称和管理员 PIN 已知。</p>
@@ -3034,13 +3217,13 @@ h1.gb-cover-title::after {
 <p id="_a4911cfb-839e-6bda-0718-697fb2ae63e2">b)　异常情况检测</p>
 <p id="_3ae6feb3-db23-d866-ee3a-d7eb1647b1b6">1)　使用错误的原用户 PIN，应不成功；</p>
 <p id="_3d4cccf6-0003-57e7-9e88-803815ee105e">2)　修改用户 PIN 成功后；再使用修改前的用户 PIN 作为原用户 PIN 修改用户 PIN，应不成功；</p>
-<p id="_b92a507d-c337-ba5e-ed1a-f95b6c54cd69">3)　发送 GM/T 0017—2012 所规定的 VerifyPIN 指令，使用错误的用户 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次修改用户 PIN，应不成功；</p>
+<p id="_1c0b748c-9c8e-ac5f-89ac-e2eb6cb13f99">3)　发送 GM/T 0017—2012 所规定的 VeryfyPIN 指令，使用错误的用户 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次修改用户 PIN，应不成功；</p>
 <p id="_b59c7276-453c-e42c-96c2-10adee12a01a">4)　使用错误的原管理员 PIN 修改管理员 PIN，应不成功；</p>
 <p id="_f3c91f90-4621-c990-1576-c15f743c3c93">5)　修改管理员 PIN 成功后；再使用修改前的管理员 PIN 作为原管理员 PIN 修改管理员 PIN，应不成功；</p>
-<p id="_c3ce4fac-21b6-30b6-6b22-72cf9b41109b">6)　发送 GM/T 0017—2012 所规定的 VerifyPIN 指令，使用错误的管理员 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次修改管理员 PIN，应不成功。</p>
+<p id="_f647f4eb-67c6-a0f5-fa5a-a013336d86df">6)　发送 GM/T 0017—2012 所规定的 VeryfyPin 指令，使用错误的管理员 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次修改管理员 PIN，应不成功。</p>
 <p id="_a6a5810d-ffe1-91e5-4bac-5df67f7c318b">通过标准：</p>
 <p id="_f2046e90-c404-3d78-7146-5d58df9778a1">正常情况检测和异常情况检测均得到预期结果。</p>
-</div><div id="_e7d84b8b-943f-9120-94d0-2324d34b38d2"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>7.1.2.5 校验 PIN</h4><p id="_cb9d363a-7672-4062-8c04-3ba43d2d403a">检测目的：</p>
+</div><div id="_ba61d37f-31c4-5460-51a2-5b6775836347"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>7.1.2.5 校验 PIN</h4><p id="_cb9d363a-7672-4062-8c04-3ba43d2d403a">检测目的：</p>
 <p id="_a667c405-a597-1fed-0a1f-f5b4723d1986">验证是否能正确校验指定应用的管理员 PIN 或用户 PIN。</p>
 <p id="_59397012-7696-5527-569c-3a99a67ed0e9">检测条件：</p>
 <p id="_8a96e2b6-fc61-7115-0e30-0aa9c9281ef3">检测样品存在至少一个用户 PIN 未锁定、创建文件需要验证用户 PIN 的应用，应用名称和用户 PIN 已知；存在至少一个管理员 PIN 未锁定、创建文件需要验证管理员 PIN 的应用，应用名称和管理员 PIN 已知。</p>
@@ -3058,24 +3241,24 @@ h1.gb-cover-title::after {
 <p id="_e6ee7c32-f3be-6d82-a89d-613f1b8c396c">——步骤 4：发送 GM/T 0017—2012 所规定的 EnumFiles 指令，应成功，获取的文件列表中包含步骤 3 所使用的文件名称。</p>
 <p id="_e85d0736-8c16-d594-b54e-5746e6469f9b">b)　异常情况检测</p>
 <p id="_f2dcdbdd-1d36-4706-776e-40f29db7f07a">1)　使用错误的用户 PIN 校验用户 PIN，应不成功；</p>
-<p id="_3e3deca6-d250-b3a0-bdb9-d845129e590e">2)　发送 GM/T 0017—2012 所规定的 VerifyPIN 指令，使用错误的用户 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次校验正确的用户 PIN，应不成功；</p>
+<p id="_b58187fc-18f1-98be-ae90-b502726ab23b">2)　发送 GM/T 0017—2012 所规定的 VeryfyPIN 指令，使用错误的用户 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次校验正确的用户 PIN，应不成功；</p>
 <p id="_0e98655c-60b0-054f-be5d-2277a16221bc">3)　使用错误的管理员 PIN 执行校验管理员 PIN，应不成功；</p>
-<p id="_8d50d979-affd-666f-d67b-d0e0adb599fa">4)　发送 GM/T 0017—2012 所规定的 VerifyPIN 指令，使用错误的管理员 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次校验正确的管理员 PIN，应不成功；</p>
+<p id="_9e4f7b5f-78ff-d6db-ff55-f4dde6b87cc5">4)　发送 GM/T 0017—2012 所规定的 VeryfyPIN 指令，使用错误的管理员 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；再次校验正确的管理员 PIN，应不成功；</p>
 <p id="_078b37e2-96d5-8972-e4ae-d0c976c5c82c">5)　校验用户 PIN/管理员 PIN 成功后清除安全状态，后续操作应不成功。</p>
 <p id="_12a3b0ad-6d5b-508a-0747-7b5a24b06f47">通过标准：</p>
 <p id="_d9fa6cf4-4e2a-c29c-d0ba-8e0f617fde00">正常情况检测和异常情况检测均得到预期结果。</p>
-</div><div id="_533b66e9-d5be-c9b9-099d-f7bd23a276c6"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>7.1.2.6 解锁 PIN</h4><p id="_3c841209-b319-a4cb-2748-588e2900a945">检测目的：</p>
+</div><div id="_47926606-1136-8b2f-4b5e-5bd213b2bf32"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>7.1.2.6 解锁 PIN</h4><p id="_3c841209-b319-a4cb-2748-588e2900a945">检测目的：</p>
 <p id="_bf96bc70-7ef6-a2e9-ff63-63069da5ec88">验证是否能正确解锁指定应用已锁定的用户 PIN。</p>
 <p id="_08f7dbdb-fd72-cfd8-c7d0-980061c492c7">检测条件：</p>
 <p id="_beddd239-2848-0d06-476d-7b6ad46e77e8">检测样品管理员 PIN 未锁定、创建文件需要验证用户 PIN 的应用存在，应用名称、管理员 PIN 和用户 PIN 已知。</p>
 <p id="_c3d80b4c-7e6d-71a8-1887-ccc6977c2104">检测过程：</p>
 <p id="_b83c7dd8-2e2c-f94a-3e96-c228de00e256">a)　正常情况检测</p>
-<p id="_5e4ea24e-9926-f4e0-7a33-e7a1f0ca2e4a">1)　步骤 1：发送 GM/T 0017—2012 所规定的 VerifyPIN 指令，使用错误的用户 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；</p>
+<p id="_32290622-cd1b-f866-b36f-251b5095ae9a">1)　步骤 1：发送 GM/T 0017—2012 所规定的 VeryfyPIN 指令，使用错误的用户 PIN 验证，重复操作，直到响应“PIN 码锁定“状态码；</p>
 <p id="_be3f6f35-53c6-c746-0559-7dbed159578c">2)　步骤 2：发送 GM/T 0017—2012 所规定的 UnblockPIN 指令，使用正确的管理员 PIN，新用户 PIN 与原用户 PIN 不同；</p>
 <p id="_9afece63-f1b9-dbeb-d05a-e4fa92d1f1d8">3)　步骤 3：使用新用户 PIN 作为正确的用户 PIN，执行校验用户 PIN 检测，应取得预期结果。</p>
 <p id="_cbc4b242-e393-0adc-4128-10f1ac75070f">b)　异常情况检测</p>
 <p id="_98befe98-4482-ec01-d361-f16377069417">1)　在步骤 2 使用错误的管理员 PIN，应不成功；</p>
-<p id="_6800f804-5f50-6ff0-1aef-78bc278d4be1">2)　发送 GM/T 0017—2012 所规定的 VerifyPIN 指令校验管理员 PIN，使用错误的管理员 PIN，重复操作，直到响应“PIN 码锁定“状态码；再解锁用户 PIN，应不成功。</p>
+<p id="_a7d8f94b-6889-a1f3-d3c7-2a2b8b34904a">2)　发送 GM/T 0017—2012 所规定的 VeryfyPIN 指令校验管理员 PIN，使用错误的管理员 PIN，重复操作，直到响应“PIN 码锁定“状态码；再解锁用户 PIN，应不成功。</p>
 <p id="_4c0e6a0a-ec22-2987-b1e5-955507e059e7">通过标准：</p>
 <p id="_611fa534-ec99-dab7-0558-7a93ba4a0037">正常情况检测和异常情况检测均得到预期结果。</p>
 </div><div id="_ab784f5e-f04f-16ff-dadf-9976b240c2b7"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>2<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>7.1.2.7 清除应用安全状态</h4><p id="_9256acac-763c-d0aa-4003-9ef89b35e30a">检测目的：</p>
@@ -3322,7 +3505,7 @@ h1.gb-cover-title::after {
 <p id="_76edb491-1edd-2e20-d5d3-0c20340bb3e1">4)　容器内不存在对应类型的数字证书，应不成功。</p>
 <p id="_a05e118e-d496-2927-d1a0-67f154b60c7e">通过标准：</p>
 <p id="_1faf9c98-ad45-ec01-32b9-aeb963848850">正常情况检测和异常情况检测均得到预期结果。</p>
-</div></div><div id="_fb6c9692-7b61-8d2c-53c6-027a8fc7731c"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>密码服务</h3><div id="_7797463d-15e2-5559-fc25-30a36da0a241"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.1.6.1 生成随机数</h4><p id="_6741ff40-d6d3-4491-7241-6daf3ef9cb49">检测目的：</p>
+</div></div><div id="_b90bd9bb-caa7-1040-aebb-dfb228b43dbd"><h3><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>密码服务</h3><div id="_7797463d-15e2-5559-fc25-30a36da0a241"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.1.6.1 生成随机数</h4><p id="_6741ff40-d6d3-4491-7241-6daf3ef9cb49">检测目的：</p>
 <p id="_8ba315d9-92b5-be76-ed09-a3187cf94e7c">验证是否能正确生成指定长度的随机数。</p>
 <p id="_1502c256-a0fe-245a-c295-f09d0fa5a6fd">检测条件：</p>
 <p id="_8ccdcc5f-59d5-5b6b-0eb5-1b377e862c5c">检测样品处于出厂状态。</p>
@@ -3623,13 +3806,13 @@ h1.gb-cover-title::after {
 <p id="_b283560a-a4a5-da49-6edc-c275c19b6e8b">用于对称加密的会话密钥已导入，参考数据（包括源数据和目标数据）已准备好。</p>
 <p id="_ed531053-a4e9-0f30-5246-815ee1227616">检测过程：</p>
 <p id="_d97dd47e-b963-b3ff-a3cf-6e8312250055">本检测项作为 7.1.6.18 的一部分进行检测。</p>
-</div><div id="_d52092da-4c1a-a359-fe5c-e3c78e96e50f"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>22</span><span class="caption-delim">  </span>7.1.6.22 单组数据加密</h4><p id="_89f79660-e6e0-8d23-4e48-94bb0bdbaddc">检测目的：</p>
+</div><div id="_d127dc9d-e42f-a9fc-fea0-7bbf64cc896b"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>22</span><span class="caption-delim">  </span>7.1.6.22 单组数据加密</h4><p id="_89f79660-e6e0-8d23-4e48-94bb0bdbaddc">检测目的：</p>
 <p id="_f3a4f179-58fd-387e-88da-260cdb4a025b">验证是否能正确进行分组密码加密运算，包括 ECB 和 CBC 模式。</p>
 <p id="_6e55340b-220f-d5b5-1c8d-8fdae1145e55">检测条件：</p>
 <p id="_f18368ac-2202-a26d-a0e6-413759196ec0">用于对称加密的会话密钥已导入，参考数据（包括源数据和目标数据）已准备好。</p>
 <p id="_c12274b9-3eda-05c9-aeb5-e29c92f77bbd">检测过程：</p>
 <p id="_cbe3c8cd-dc50-eeb9-eef1-275716eb3d82">a)　正常情况检测</p>
-<p id="_fd043139-ca3f-c01d-9676-475c15dd6cb8">1)　步骤 1：选择至少 10 组参考数据，对各数据依次执行步骤 2～步骤 3；</p>
+<p id="_5d53cf4b-5a83-ac48-d9d2-900df2a2c045">1)　步骤 1：选择至少 10 组参考数据，对各组数据依次执行步骤 2～步骤 3；</p>
 <p id="_1c20cfa1-c486-8683-3c94-9f85a95d22f8">2)　步骤 2：发送 GM/T 0017—2012 所规定的 EncryptInit 指令，算法标识至少支持 GM/T 0006 所规定的 SGD_SM4_ECB 和 SGD_SM4_CBC；</p>
 <p id="_d1dc228c-8fe8-ebfa-4336-599880ffb0cf">3)　步骤 3：发送 GM/T 0017—2012 所规定的 Encrypt 指令，对源数据进行加密，并输出加密结果；</p>
 <p id="_50ece991-1c2c-3d79-295c-b3a3b8048ce6">4)　步骤 4：步骤 3 返回的加密结果和目标数据进行比对，应完全一致。</p>
@@ -3663,13 +3846,13 @@ h1.gb-cover-title::after {
 <p id="_e51a5d05-48f2-9d0a-bf32-5de8c121d41a">用于对称解密的会话密钥已导入，参考数据（包括源数据和目标数据）已准备好。</p>
 <p id="_dc650399-6878-7901-5ec2-cab45c18f256">检测过程：</p>
 <p id="_287a0ade-227f-7cf0-5ade-b2bb4282985e">本检测项作为 7.1.6.18 的一部分进行检测。</p>
-</div><div id="_d274d275-c60e-9b06-154a-83d4bd28a94d"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>26</span><span class="caption-delim">  </span>7.1.6.26 单组数据解密</h4><p id="_571f48b3-0d9c-dc2a-174a-5ad9a0046903">检测目的：</p>
+</div><div id="_3a4736a0-59c6-8812-3dd0-b1e61b4ff384"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>26</span><span class="caption-delim">  </span>7.1.6.26 单组数据解密</h4><p id="_571f48b3-0d9c-dc2a-174a-5ad9a0046903">检测目的：</p>
 <p id="_16a82c61-d608-1a39-dc6c-21fe31996427">验证是否能正确进行单组密码解密运算，包括 ECB 和 CBC 模式。</p>
 <p id="_e9c52ebb-1675-0c6a-7420-65c720081b20">检测条件：</p>
 <p id="_c0a7ae38-ca6d-c528-abfc-50a0b0f38a26">用于对称解密的会话密钥已导入，参考数据（包括源数据和目标数据）已准备好。</p>
 <p id="_ec2788b3-f641-3b99-da80-e6748b1c7e05">检测过程：</p>
 <p id="_c573fadf-1551-823f-a59d-6491c7b1a718">a)　正常情况检测</p>
-<p id="_5d16e824-650b-ccab-00e0-b8a398f29f21">1)　步骤 1：选择至少 10 组参考数据，对各数据依次执行步骤 2～步骤 3；</p>
+<p id="_826352b7-76f4-8607-312c-979168aa0a5b">1)　步骤 1：选择至少 10 组参考数据，对各组数据依次执行步骤 2～步骤 3；</p>
 <p id="_fec79f8b-d945-7017-6cf9-0ee2e57e2b0a">2)　步骤 2：发送 GM/T 0017—2012 所规定的 DecryptInit 指令，算法标识至少支持 GM/T 0006 所规定的 SGD_SM4_ECB 和 SGD_SM4_CBC；</p>
 <p id="_4eb7f42d-5d5c-b91b-3793-f729d3b876b9">3)　步骤 3：发送 GM/T 0017—2012 所规定的 Decrypt 指令，对源数据进行解密，并输出解密结果；</p>
 <p id="_12ff5863-6fc4-0b00-a1c0-d8a4bad76a5b">4)　步骤 4：步骤 3 返回的解密结果和目标数据进行比对，应完全一致。</p>
@@ -3703,26 +3886,26 @@ h1.gb-cover-title::after {
 <p id="_25958fc6-c4fb-a104-d8e5-12ed42a54287">参考数据，包括源数据和对应 GM/T 0017—2012 所规定算法的目标数据。</p>
 <p id="_23ba7afc-af32-a088-0e3d-0c7c821009f6">检测过程：</p>
 <p id="_f9d42a96-d0b1-a3ee-f103-31d590d055e1">本检测项作为 7.1.6.18 的一部分进行检测。</p>
-</div><div id="_a4bfd9f7-0de5-2582-6aa5-9dcce19519cd"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>30</span><span class="caption-delim">  </span>7.1.6.30 单组数据密码杂凑</h4><p id="_6cef14d4-8970-3d7d-0170-0b2e7795c096">检测目的：</p>
+</div><div id="_b35b0af8-ae0c-650c-80a2-8fc6fb8db66f"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>30</span><span class="caption-delim">  </span>7.1.6.30 单组数据密码杂凑</h4><p id="_6cef14d4-8970-3d7d-0170-0b2e7795c096">检测目的：</p>
 <p id="_dbef2d50-67e3-de25-940e-63b98e1e0891">验证是否能正确对单组数据进行密码杂凑运算。</p>
 <p id="_f1dbc558-e7c5-9b29-9615-3044be427861">检测条件：</p>
 <p id="_af21d022-ff31-ce2b-9482-39ffd8820f38">参考数据，包括源数据和对应 GM/T 0017—2012 所规定算法的目标数据。</p>
 <p id="_59ac912a-f616-dfd6-cee1-7a6c162df451">检测过程：</p>
 <p id="_4c5686b1-b3da-4b31-70ab-ae656cd5b69f">a)　正常情况检测</p>
-<p id="_e8de405e-c09f-0a85-a4ac-ab83d9d7a5c2">1)　步骤 1：选择至少 10 组参考数据，对各数据依次执行步骤 2～步骤 3；</p>
+<p id="_25dd185a-efb9-2a32-9a2f-e0670be28d14">1)　步骤 1：选择至少 10 组参考数据，对各组数据依次执行步骤 2～步骤 3；</p>
 <p id="_901631ab-4e84-07a4-3a76-2a41725cea72">2)　步骤 2：发送 GM/T 0017—2012 所规定的 DigestInit 指令，设置摘要算法，所使用的算法包括 SM3 以及样品支持的算法；</p>
 <p id="_005ce1c0-a5dc-6760-b7b6-a40c269fd7c6">3)　步骤 3：发送 GM/T 0017—2012 所规定的 Digest 指令，使用预设的参考源数据计算杂凑值，其响应中包含的杂凑值应与对应的参考结果数据相符。</p>
 <p id="_b2a0a43b-e077-0c13-0c89-be54ea94c864">b)　异常情况检测</p>
 <p id="_dc801a16-c53a-4439-36f5-e049707c0770">无。</p>
 <p id="_50ae60e4-b4fa-bb1e-48ce-cc9b3267c526">通过标准：</p>
 <p id="_d49fb90a-d3df-5e35-1283-d6c9f89cf7bc">正常情况检测得到预期结果。</p>
-</div><div id="_c00b0bb6-c4cf-c4a9-cc2b-7a728b6cc932"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>31</span><span class="caption-delim">  </span>7.1.6.31 多组数据密码杂凑</h4><p id="_1789be5e-82a6-e657-8344-a1e89b4b933c">检测目的：</p>
-<p id="_1347ae2e-4341-a959-1a92-4a00b1cc2600">验证是否能正确对多组数据进行密码杂凑运算。</p>
+</div><div id="_0961e329-fdaf-eaf4-de8b-e31da1e118e8"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>31</span><span class="caption-delim">  </span>7.1.6.31 多组数据密码杂凑</h4><p id="_1789be5e-82a6-e657-8344-a1e89b4b933c">检测目的：</p>
+<p id="_7b985684-8b16-0909-bd25-2b6453bf9fbc">验证是否能正确队对多组数据进行密码杂凑运算。</p>
 <p id="_23124498-d4d8-01a4-27b4-c64b9e7caff5">检测条件：</p>
 <p id="_609d9032-b19c-9ca8-1213-386bf4e82b5c">参考数据，源数据和对应 GM/T 0017—2012 所规定算法的结果数据。</p>
 <p id="_2ac69c15-fd82-a846-95ec-b881728f5eba">检测过程：</p>
 <p id="_b47979dd-0294-8d44-b2a3-26fb705ea6ef">a)　正常情况检测</p>
-<p id="_f437f0ac-aaca-8a1c-7bc1-3639fbfadf4e">1)　步骤 1：选择至少 10 组参考数据，对各数据依次执行步骤 2～步骤 4；</p>
+<p id="_beb9dd38-6030-01c9-64ba-778e9a305fdc">1)　步骤 1：选择至少 10 组参考数据，对各组数据依次执行步骤 2～步骤 4；</p>
 <p id="_aebb7283-e0f0-eca5-5207-aed499928451">2)　步骤 2：发送 GM/T 0017—2012 所规定的 DigestInit 指令，设置摘要算法，所使用的算法包括 SM3 以及样品支持的算法；</p>
 <p id="_4aefaf0d-e14d-8464-fe90-73fbeebf802d">3)　步骤 3：依次发送多条 GM/T 0017—2012 所规定的 DigestUpdate 指令，分段发送预设的参考源数据，直到全部发送完毕，条数不少于 3 条；</p>
 <p id="_eca22098-1171-66cb-d93e-193707f96f18">4)　步骤 4：发送 GM/T 0017—2012 所规定的 DigestFinal 指令，其响应中包含的杂凑值应与对应的参考结果数据相符。</p>
@@ -3742,13 +3925,13 @@ h1.gb-cover-title::after {
 <p id="_f8737744-69b1-c39c-9ea2-5edd2d1084a8">参考数据，包括源数据、密钥、参数和对应 GM/T 0017—2012 所规定算法的结果数据；至少存在一个可导入密钥的应用及容器。</p>
 <p id="_2e834bbc-2072-5622-b9ed-6985b4f0bb8e">检测过程：</p>
 <p id="_ec2ff472-bea7-3da4-e6c3-cbf52abb58cc">本检测项作为 7.1.6.18 的一部分进行检测。</p>
-</div><div id="_26edb022-4928-3698-1a61-dd084ab32a10"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>34</span><span class="caption-delim">  </span>7.1.6.34 单组数据消息鉴别码运算</h4><p id="_f0e90778-db00-6162-fd97-b705d27f13f9">检测目的：</p>
+</div><div id="_057acf0e-6f8f-d3c1-87f9-6cc1a5c2be6b"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>34</span><span class="caption-delim">  </span>7.1.6.34 单组数据消息鉴别码运算</h4><p id="_f0e90778-db00-6162-fd97-b705d27f13f9">检测目的：</p>
 <p id="_be7f3ac5-2689-fbef-0d68-9dbcf6f25d33">验证是否能正确进行单组数据消息鉴别码运算。</p>
 <p id="_8be6b8a4-5f00-0e5e-145e-e45a53ce95d8">检测条件：</p>
 <p id="_25e78801-a5a3-3dff-3410-dfd4b59ff028">参考数据，包括源数据、密钥、参数和对应 GM/T 0017—2012 所规定算法的结果数据；至少存在一个可导入密钥的应用及容器。</p>
 <p id="_0901d6ff-0f27-eb1b-16ef-55db6eaadc23">检测过程：</p>
 <p id="_3d67e36b-c682-891d-3805-80d00b07371c">a)　正常情况检测</p>
-<p id="_5fd95516-e897-d6b5-af8f-a5e7578980de">1)　步骤 1：选择至少 10 组参考数据，对各数据依次执行步骤 2～步骤 3；</p>
+<p id="_91ae4f2a-0255-a4e6-6995-b8a9ea5b8cbc">1)　步骤 1：选择至少 10 组参考数据，对各组数据依次执行步骤 2～步骤 3；</p>
 <p id="_5ef5d19a-af50-3be1-bce6-aebaa8b86c11">2)　步骤 2：导入参考数据中的密钥；</p>
 <p id="_35a77a10-a7c7-d860-51ae-37d05b7ef5c9">3)　步骤 3：发送 GM/T 0017—2012 所规定的 MacInit 指令，根据参考数据设置算法等参数，所使用的算法包括 SM4 以及样品支持的算法；</p>
 <p id="_7e2d8600-2118-e78e-1536-04fa570798c7">4)　步骤 4：发送 GM/T 0017—2012 所规定的 Mac 指令，使用预设的参考源数据计算消息鉴别码，其响应中包含的消息鉴别码应与对应的参考结果数据相符。</p>
@@ -3756,13 +3939,13 @@ h1.gb-cover-title::after {
 <p id="_cbaf9673-f92d-3ca0-e2ef-0275dfaab799">无。</p>
 <p id="_19530336-3d27-4d3e-d544-f10faf2b4cc9">通过标准：</p>
 <p id="_13318cd8-34e4-e9b0-f159-ae81c6d03c6d">正常情况检测得到预期结果。</p>
-</div><div id="_c332d86e-db83-d13d-059d-4958a933443a"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>35</span><span class="caption-delim">  </span>7.1.6.35 多组数据消息鉴别码运算</h4><p id="_ba777643-f977-5fe8-547a-7dbd63cb3022">检测目的：</p>
+</div><div id="_6e29138e-3fc6-4bd3-f57f-d5c9e54c35ea"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>35</span><span class="caption-delim">  </span>7.1.6.35 多组数据消息鉴别码运算</h4><p id="_ba777643-f977-5fe8-547a-7dbd63cb3022">检测目的：</p>
 <p id="_18d8c230-380d-f124-0f23-c59b9d200a18">验证是否能正确进行多组数据消息鉴别码运算。</p>
 <p id="_dc2e0cf7-3881-3066-11d5-c4243b95de47">检测条件：</p>
 <p id="_10e5bf30-94e9-6ebb-2edb-19e2b82dc2dd">参考数据，包括源数据、密钥、参数和对应 GM/T 0017—2012 所规定算法的结果数据；至少存在一个可导入密钥的应用及容器。</p>
 <p id="_2ed42129-45bc-9f9f-f434-a0cbbe20259b">检测过程：</p>
 <p id="_1c3afa1f-d1e6-b658-c2a7-6724854537ee">a)　正常情况检测</p>
-<p id="_e48d1f30-2d4e-75a1-0e46-b6f57c65e4ee">1)　步骤 1：选择至少 10 组参考数据，对各数据依次执行步骤 2～步骤 4；</p>
+<p id="_4df90afb-6498-1a4a-c92b-2348c673835a">1)　步骤 1：选择至少 10 组参考数据，对各组数据依次执行步骤 2～步骤 4；</p>
 <p id="_68799d45-c458-c1ab-da2a-76da088c934a">2)　步骤 2：发送 GM/T 0017—2012 所规定的 MacInit 指令，根据参考数据设置算法等参数，所使用的算法包括 SM4 以及样品支持的算法；</p>
 <p id="_2260ac5c-9246-bc8d-b74b-b27698abd219">3)　步骤 3：依次发送多条 GM/T 0017—2012 所规定的 MacUpdate 指令，分段发送预设的参考源数据，直到全部发送完毕，条数不少于 3 条；</p>
 <p id="_2d9fe6b8-6bfc-1a37-16aa-10a50029f469">4)　步骤 4：发送 GM/T 0017—2012 所规定的 MacFinal 指令，其响应中包含的消息鉴别码应与对应的参考结果数据相符。</p>
@@ -3809,22 +3992,22 @@ h1.gb-cover-title::after {
   <mo>=</mo>
   <mn>0,01</mn>
 </math></span>（表示该样品通过该项检测）的样品个数。如果通过的样本个数不少于 981，则随机数发生器通过此项检测；否则，未通过此项检测。</p>
-</div><div id="_8c742647-e3c0-9d04-dab6-294355893ed8"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>39</span><span class="caption-delim">  </span>7.1.6.39 素性检测</h4><p id="_fa0a7919-8b2c-1606-a7bb-73b86547d705">检测目的：</p>
+</div><div id="_e9dd4cc0-6460-1a64-8390-4eac398b24bf"><h4><span class="caption-label">9<span class="number-delim">.</span>1<span class="number-delim">.</span>6<span class="number-delim">.</span>39</span><span class="caption-delim">  </span>7.1.6.39 素性检测</h4><p id="_fa0a7919-8b2c-1606-a7bb-73b86547d705">检测目的：</p>
 <p id="_2c31ed17-2c9f-76ed-a09b-619aae96ed19">验证生成的密钥对参数质量是否满足要求。</p>
 <p id="_0ec383da-c806-82cd-5415-8b2462b250cc">检测条件：</p>
 <p id="_05e513af-018c-6bdd-8444-cd928ab5457c">样品提供仅用于素性检测的扩展检测接口。</p>
 <p id="_753d891b-ab2e-d7df-092f-c17e6ff72e59">检测过程：</p>
 <p id="_10c2b7fc-9c08-8c20-a24b-ec2b5f5982e5">a)　步骤 1：发送 GM/T 0017—2012 所规定的 GenRSAKeyPair 指令，生成 1 000 对模长为 2 048 位的 RSA 密钥对参数并输出；</p>
-<p id="_b249125f-af23-4d1d-4b50-7e9b7dfa6621">b)　步骤 2：对此 1 000 对 RSA 密钥参数，采用概率性素数检测 Miller-Rabin 算法进行检测。假设样本 RSA 参数的位长为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;k&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+<p id="_b06b1342-f577-8e97-4d53-64ba81470430">b)　步骤 2：对此 1 000 对 RSA 密钥参数，采用概率性素数检测 Miller-Rabin 算法进行检测。假设样本 RSA 参数的位长为 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;k&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>k</mi>
 </math></span> 比特，则存在安全参数 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;t&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mi>t</mi>
-</math></span>，使得 RSA 参数发生错误的概率小于等于 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;1/2^50&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
+</math></span>，使得 RSA 参数发生错误的概率小于等于 <span class="math-container" data-stem-formats='{&quot;asciimath&quot;:&quot;1/2^80&quot;}'><math xmlns="http://www.w3.org/1998/Math/MathML" displaystyle="false">
   <mfrac>
     <mn>1</mn>
     <msup>
       <mn>2</mn>
-      <mn>50</mn>
+      <mn>80</mn>
     </msup>
   </mfrac>
 </math></span>。</p>
@@ -4008,7 +4191,7 @@ h1.gb-cover-title::after {
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 13:20</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 18:05</span>
   </div>
 </footer>
 

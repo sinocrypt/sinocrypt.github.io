@@ -2384,51 +2384,238 @@ h1.gb-cover-title::after {
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2448,10 +2635,10 @@ h1.gb-cover-title::after {
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/d3197c0066faea17d8930e5fdffca44fd370244d1d2d28f9c60ff650881f30f9">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0025-2023</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/d3197c0066faea17d8930e5fdffca44fd370244d1d2d28f9c60ff650881f30f9">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0025-2023</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2540,21 +2727,21 @@ h1.gb-cover-title::after {
 
 
 
-<li class="toc-level-1"><a href="#_15320543-d29d-18ff-9444-c0542ed52c3e" class="toc-link" data-target="_15320543-d29d-18ff-9444-c0542ed52c3e">前　言</a></li>
+<li class="toc-level-1"><a href="#_c5b263ad-5f79-e7ac-ac57-0431f0ce2659" class="toc-link" data-target="_c5b263ad-5f79-e7ac-ac57-0431f0ce2659">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
 <li class="toc-level-1"><a href="#_3eca7e29-6c50-5422-1ea0-9faaa9395b0d" class="toc-link" data-target="_3eca7e29-6c50-5422-1ea0-9faaa9395b0d">1 范　围</a></li>
 
-<li class="toc-level-1"><a href="#_68dc5b20-4823-aa19-965a-0189abb28d03" class="toc-link" data-target="_68dc5b20-4823-aa19-965a-0189abb28d03">2 规范性引用文件</a></li>
+<li class="toc-level-1"><a href="#_93f8e0f6-1898-3c8f-26ae-c7b2b87ba265" class="toc-link" data-target="_93f8e0f6-1898-3c8f-26ae-c7b2b87ba265">2 规范性引用文件</a></li>
 
 <li class="toc-level-1"><a href="#_71f3f638-c7a9-6241-9b7d-80a067219c9a" class="toc-link" data-target="_71f3f638-c7a9-6241-9b7d-80a067219c9a">3 术语和定义</a></li>
 
 <li class="toc-level-1"><a href="#_a5b57bdb-c32a-ab05-7fb2-50ae6c8fb24e" class="toc-link" data-target="_a5b57bdb-c32a-ab05-7fb2-50ae6c8fb24e">4 缩略语</a></li>
 
-<li class="toc-level-1"><a href="#_c3c92de6-011a-5122-1f75-ff5c8131ad2f" class="toc-link" data-target="_c3c92de6-011a-5122-1f75-ff5c8131ad2f">5 密码算法和密钥种类</a></li>
+<li class="toc-level-1"><a href="#_24d45e9c-3a80-3009-d505-b67f48e6c7e8" class="toc-link" data-target="_24d45e9c-3a80-3009-d505-b67f48e6c7e8">5 密码算法和密钥种类</a></li>
 
-<li class="toc-level-2"><a href="#_ef248b55-4025-94eb-618c-20565fff660d" class="toc-link" data-target="_ef248b55-4025-94eb-618c-20565fff660d">5.1 算法要求</a></li>
+<li class="toc-level-2"><a href="#_5301a29d-3f29-4a2c-4525-c3b434450628" class="toc-link" data-target="_5301a29d-3f29-4a2c-4525-c3b434450628">5.1 算法要求</a></li>
 
 <li class="toc-level-2"><a href="#_e1fb1b7b-53e5-6542-3405-e968d8d56f52" class="toc-link" data-target="_e1fb1b7b-53e5-6542-3405-e968d8d56f52">5.2 密钥种类</a></li>
 
@@ -2568,9 +2755,9 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_177ef081-37c2-5353-8cfc-d0e0ad544aff" class="toc-link" data-target="_177ef081-37c2-5353-8cfc-d0e0ad544aff">5.2.5 客户端密钥</a></li>
 
-<li class="toc-level-1"><a href="#_fc8377b3-97d1-c3bf-db82-b5473d46c5a1" class="toc-link" data-target="_fc8377b3-97d1-c3bf-db82-b5473d46c5a1">6 SSL VPN 网关产品要求</a></li>
+<li class="toc-level-1"><a href="#_cac58948-1721-5a91-0282-a21a45781bb2" class="toc-link" data-target="_cac58948-1721-5a91-0282-a21a45781bb2">6 SSL VPN 网关产品要求</a></li>
 
-<li class="toc-level-2"><a href="#_b67e592c-2818-c847-320e-2a8cff6ba2af" class="toc-link" data-target="_b67e592c-2818-c847-320e-2a8cff6ba2af">6.1 产品功能要求</a></li>
+<li class="toc-level-2"><a href="#_938685c3-49ee-29af-79bc-a2f81c655ee2" class="toc-link" data-target="_938685c3-49ee-29af-79bc-a2f81c655ee2">6.1 产品功能要求</a></li>
 
 <li class="toc-level-3"><a href="#_807520e6-340c-70c7-3ed5-157233334be8" class="toc-link" data-target="_807520e6-340c-70c7-3ed5-157233334be8">6.1.1 随机数生成</a></li>
 
@@ -2588,7 +2775,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_39f3210e-7402-288b-6c97-99c1816a4e95" class="toc-link" data-target="_39f3210e-7402-288b-6c97-99c1816a4e95">6.1.8 信息审计</a></li>
 
-<li class="toc-level-3"><a href="#_6ab53d80-c5e1-97af-2448-039849685b11" class="toc-link" data-target="_6ab53d80-c5e1-97af-2448-039849685b11">6.1.9 信息传递</a></li>
+<li class="toc-level-3"><a href="#_5529d147-6edb-7808-59c3-c4df2ffe1b06" class="toc-link" data-target="_5529d147-6edb-7808-59c3-c4df2ffe1b06">6.1.9 信息传递</a></li>
 
 <li class="toc-level-3"><a href="#_c2c0d3d0-5983-5fe4-2da5-e6fd810ec868" class="toc-link" data-target="_c2c0d3d0-5983-5fe4-2da5-e6fd810ec868">6.1.10 客户端主机安全检查</a></li>
 
@@ -2624,29 +2811,29 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_665ef453-cfd6-35ef-7a1e-bf89156fa523" class="toc-link" data-target="_665ef453-cfd6-35ef-7a1e-bf89156fa523">6.3.3.2 6.3.3.2 管理员登录安全</a></li>
 
-<li class="toc-level-2"><a href="#_bfa9cb2f-153a-945a-71a0-aafadf539a13" class="toc-link" data-target="_bfa9cb2f-153a-945a-71a0-aafadf539a13">6.4 产品管理要求</a></li>
+<li class="toc-level-2"><a href="#_f1f731d5-3964-1e53-774b-96f15212ae49" class="toc-link" data-target="_f1f731d5-3964-1e53-774b-96f15212ae49">6.4 产品管理要求</a></li>
 
 <li class="toc-level-3"><a href="#_2bff5e17-dcc6-2d69-a11a-46740b17d678" class="toc-link" data-target="_2bff5e17-dcc6-2d69-a11a-46740b17d678">6.4.1 远程管理</a></li>
 
-<li class="toc-level-3"><a href="#_813f2eb6-d459-7a8e-f30b-6f604d1ef050" class="toc-link" data-target="_813f2eb6-d459-7a8e-f30b-6f604d1ef050">6.4.2 管理内容</a></li>
+<li class="toc-level-3"><a href="#_9c0f6f85-aab7-d5fd-c700-3373cc9644d2" class="toc-link" data-target="_9c0f6f85-aab7-d5fd-c700-3373cc9644d2">6.4.2 管理内容</a></li>
 
 <li class="toc-level-4"><a href="#_f35185fb-f788-1c6e-43d9-a71999296ef0" class="toc-link" data-target="_f35185fb-f788-1c6e-43d9-a71999296ef0">6.4.2.1 6.4.2.1 日志管理</a></li>
 
 <li class="toc-level-4"><a href="#_e3e7ed08-2d3c-6a53-e5f4-2cc0958cc373" class="toc-link" data-target="_e3e7ed08-2d3c-6a53-e5f4-2cc0958cc373">6.4.2.2 6.4.2.2 管理员管理</a></li>
 
-<li class="toc-level-4"><a href="#_1c08a2bf-94f3-38a6-a3a0-4a642ab08986" class="toc-link" data-target="_1c08a2bf-94f3-38a6-a3a0-4a642ab08986">6.4.2.3 6.4.2.3 设备管理</a></li>
+<li class="toc-level-4"><a href="#_4ed713ea-a88f-544c-fba2-101c90696906" class="toc-link" data-target="_4ed713ea-a88f-544c-fba2-101c90696906">6.4.2.3 6.4.2.3 设备管理</a></li>
 
 <li class="toc-level-5"><a href="#_38d88fdf-c20e-4df9-ea19-ddd645a13ee4" class="toc-link" data-target="_38d88fdf-c20e-4df9-ea19-ddd645a13ee4">6.4.2.3.1 6.4.2.3.1 设备初始化</a></li>
 
 <li class="toc-level-5"><a href="#_254e1a15-056a-043d-7ae0-d2baff5a07de" class="toc-link" data-target="_254e1a15-056a-043d-7ae0-d2baff5a07de">6.4.2.3.2 6.4.2.3.2 注册和监控</a></li>
 
-<li class="toc-level-5"><a href="#_e9e265aa-9ecf-e00c-ecc7-c7a82459df70" class="toc-link" data-target="_e9e265aa-9ecf-e00c-ecc7-c7a82459df70">6.4.2.3.3 6.4.2.3.3 设备自检</a></li>
+<li class="toc-level-5"><a href="#_3d4fb4eb-c026-96ed-5290-6c872cf4adce" class="toc-link" data-target="_3d4fb4eb-c026-96ed-5290-6c872cf4adce">6.4.2.3.3 6.4.2.3.3 设备自检</a></li>
 
-<li class="toc-level-2"><a href="#_d5211dda-8560-03a8-8cc5-1bf876cf2b97" class="toc-link" data-target="_d5211dda-8560-03a8-8cc5-1bf876cf2b97">6.5 产品硬件要求</a></li>
+<li class="toc-level-2"><a href="#_68efebda-5d1c-eda8-9aec-1718039818e3" class="toc-link" data-target="_68efebda-5d1c-eda8-9aec-1718039818e3">6.5 产品硬件要求</a></li>
 
 <li class="toc-level-3"><a href="#_84dab483-25e2-fca8-d70f-ec34b640b8c9" class="toc-link" data-target="_84dab483-25e2-fca8-d70f-ec34b640b8c9">6.5.1 对外接口</a></li>
 
-<li class="toc-level-3"><a href="#_f36b03e0-bb66-9e1c-827a-7c680c2738b4" class="toc-link" data-target="_f36b03e0-bb66-9e1c-827a-7c680c2738b4">6.5.2 密码部件</a></li>
+<li class="toc-level-3"><a href="#_b110b543-b486-7053-a14d-091eed535fe2" class="toc-link" data-target="_b110b543-b486-7053-a14d-091eed535fe2">6.5.2 加密部件</a></li>
 
 <li class="toc-level-3"><a href="#_a2befeab-1bff-7ac6-3475-3fc77be90e79" class="toc-link" data-target="_a2befeab-1bff-7ac6-3475-3fc77be90e79">6.5.3 随机数发生器</a></li>
 
@@ -2660,7 +2847,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_5f1d0b4b-170d-c125-1433-d92704e1076d" class="toc-link" data-target="_5f1d0b4b-170d-c125-1433-d92704e1076d">6.7 参数可配置能力要求</a></li>
 
-<li class="toc-level-1"><a href="#_1d7fa82c-8e60-f5ae-ffdd-f8607f22bd34" class="toc-link" data-target="_1d7fa82c-8e60-f5ae-ffdd-f8607f22bd34">7 SSL VPN 网关产品检测要求</a></li>
+<li class="toc-level-1"><a href="#_dd0e1fb8-8398-1544-1d9e-c49b98901f9e" class="toc-link" data-target="_dd0e1fb8-8398-1544-1d9e-c49b98901f9e">7 SSL VPN 网关产品检测要求</a></li>
 
 <li class="toc-level-2"><a href="#_3544effb-f858-6e6b-473d-4de15fc7cafe" class="toc-link" data-target="_3544effb-f858-6e6b-473d-4de15fc7cafe">7.1 检测说明</a></li>
 
@@ -2668,11 +2855,11 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-2"><a href="#_7d422e4b-b382-ab16-cb85-8dece46acb0b" class="toc-link" data-target="_7d422e4b-b382-ab16-cb85-8dece46acb0b">7.3 提交文档的检查</a></li>
 
-<li class="toc-level-2"><a href="#_ef95531b-27c6-62cf-866e-db01fc9ddc57" class="toc-link" data-target="_ef95531b-27c6-62cf-866e-db01fc9ddc57">7.4 产品功能检测</a></li>
+<li class="toc-level-2"><a href="#_8c74d5c6-2671-f160-9ea7-856f432d98df" class="toc-link" data-target="_8c74d5c6-2671-f160-9ea7-856f432d98df">7.4 产品功能检测</a></li>
 
 <li class="toc-level-3"><a href="#_e0c4562c-f501-7df1-5566-0693f97d74f9" class="toc-link" data-target="_e0c4562c-f501-7df1-5566-0693f97d74f9">7.4.1 工作模式</a></li>
 
-<li class="toc-level-3"><a href="#_932705fc-96d4-e54c-af39-2490cdafa0fa" class="toc-link" data-target="_932705fc-96d4-e54c-af39-2490cdafa0fa">7.4.2 随机数功能</a></li>
+<li class="toc-level-3"><a href="#_710f8a8b-9bd4-a3ff-35f9-a1d1b315187f" class="toc-link" data-target="_710f8a8b-9bd4-a3ff-35f9-a1d1b315187f">7.4.2 随机数功能</a></li>
 
 <li class="toc-level-3"><a href="#_dec05d47-c036-0e6e-bc2c-59ea235a7350" class="toc-link" data-target="_dec05d47-c036-0e6e-bc2c-59ea235a7350">7.4.3 密钥交换</a></li>
 
@@ -2680,7 +2867,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_adcf7f94-d91c-efff-88fc-390d114eb8f9" class="toc-link" data-target="_adcf7f94-d91c-efff-88fc-390d114eb8f9">7.4.5 身份鉴别</a></li>
 
-<li class="toc-level-3"><a href="#_f55fe808-61f5-4966-ed77-009a59c2998d" class="toc-link" data-target="_f55fe808-61f5-4966-ed77-009a59c2998d">7.4.6 访问控制</a></li>
+<li class="toc-level-3"><a href="#_5e5dcb87-5e45-a53a-852d-30f0d6854b9f" class="toc-link" data-target="_5e5dcb87-5e45-a53a-852d-30f0d6854b9f">7.4.6 访问控制</a></li>
 
 <li class="toc-level-3"><a href="#_a924b465-4bb0-381c-9135-7b2eb34819a7" class="toc-link" data-target="_a924b465-4bb0-381c-9135-7b2eb34819a7">7.4.7 密钥更新</a></li>
 
@@ -2698,9 +2885,9 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_4ef2c88a-5a25-b161-c302-aaf3b1ef0091" class="toc-link" data-target="_4ef2c88a-5a25-b161-c302-aaf3b1ef0091">7.5.4 吞吐率</a></li>
 
-<li class="toc-level-2"><a href="#_36dbc541-90dc-7856-e272-68dea3e43f43" class="toc-link" data-target="_36dbc541-90dc-7856-e272-68dea3e43f43">7.6 安全管理检测</a></li>
+<li class="toc-level-2"><a href="#_98211e3f-805e-825c-485e-6c06a7448abe" class="toc-link" data-target="_98211e3f-805e-825c-485e-6c06a7448abe">7.6 安全管理检测</a></li>
 
-<li class="toc-level-3"><a href="#_80a5bf21-3032-40d4-8cc7-d71515f10214" class="toc-link" data-target="_80a5bf21-3032-40d4-8cc7-d71515f10214">7.6.1 安全检测</a></li>
+<li class="toc-level-3"><a href="#_fe5e4585-14b9-b5bb-fce4-be6bb6c8296e" class="toc-link" data-target="_fe5e4585-14b9-b5bb-fce4-be6bb6c8296e">7.6.1 安全检测</a></li>
 
 <li class="toc-level-4"><a href="#_796c5a27-dcd9-0470-5842-582a9cf46241" class="toc-link" data-target="_796c5a27-dcd9-0470-5842-582a9cf46241">7.6.1.1 7.6.1.1 密钥检测</a></li>
 
@@ -2712,13 +2899,13 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_ecc844b9-355c-4ab0-8f34-46ab5c2e8bdd" class="toc-link" data-target="_ecc844b9-355c-4ab0-8f34-46ab5c2e8bdd">7.6.1.5 7.6.1.5 软件安全</a></li>
 
-<li class="toc-level-4"><a href="#_25d28d53-0dc7-f7f3-0875-e5e21671e166" class="toc-link" data-target="_25d28d53-0dc7-f7f3-0875-e5e21671e166">7.6.1.6 7.6.1.6 客户端安全</a></li>
+<li class="toc-level-4"><a href="#_448fcc81-c880-2edb-d2c8-02ef1836878f" class="toc-link" data-target="_448fcc81-c880-2edb-d2c8-02ef1836878f">7.6.1.6 7.6.1.6 客户端安全</a></li>
 
-<li class="toc-level-4"><a href="#_3af185ce-a45a-8536-1e94-4c348d53e6c1" class="toc-link" data-target="_3af185ce-a45a-8536-1e94-4c348d53e6c1">7.6.1.7 7.6.1.7 管理安全</a></li>
+<li class="toc-level-4"><a href="#_36db0e7c-055f-b750-e8e1-7cd18055df77" class="toc-link" data-target="_36db0e7c-055f-b750-e8e1-7cd18055df77">7.6.1.7 7.6.1.7 管理安全</a></li>
 
 <li class="toc-level-5"><a href="#_04b77665-82bc-f86d-5b95-08bcef0fe606" class="toc-link" data-target="_04b77665-82bc-f86d-5b95-08bcef0fe606">7.6.1.7.1 7.6.1.7.1 分权管理</a></li>
 
-<li class="toc-level-5"><a href="#_9d3bb95d-4fd2-1672-472b-6dcddef81627" class="toc-link" data-target="_9d3bb95d-4fd2-1672-472b-6dcddef81627">7.6.1.7.2 7.6.1.7.2 管理员登录安全</a></li>
+<li class="toc-level-5"><a href="#_bdc16fd2-742b-819e-96be-bbae2cc831fa" class="toc-link" data-target="_bdc16fd2-742b-819e-96be-bbae2cc831fa">7.6.1.7.2 7.6.1.7.2 管理员登录安全</a></li>
 
 <li class="toc-level-3"><a href="#_4887b79b-f64c-8500-f725-4361aec30d2f" class="toc-link" data-target="_4887b79b-f64c-8500-f725-4361aec30d2f">7.6.2 安全管理检测</a></li>
 
@@ -2736,7 +2923,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-4"><a href="#_4e0d1036-c199-8ea1-3385-9416a9c3327d" class="toc-link" data-target="_4e0d1036-c199-8ea1-3385-9416a9c3327d">7.6.2.4 7.6.2.4 远程管理</a></li>
 
-<li class="toc-level-2"><a href="#_4cb261c1-ce6b-d7f3-724d-ff9241464dcc" class="toc-link" data-target="_4cb261c1-ce6b-d7f3-724d-ff9241464dcc">7.7 硬件检测</a></li>
+<li class="toc-level-2"><a href="#_2b408b02-7db0-7b5d-29a2-baf2ea36d72b" class="toc-link" data-target="_2b408b02-7db0-7b5d-29a2-baf2ea36d72b">7.7 硬件检测</a></li>
 
 <li class="toc-level-3"><a href="#_4e30338c-b607-e523-982c-ff3f82a5b34f" class="toc-link" data-target="_4e30338c-b607-e523-982c-ff3f82a5b34f">7.7.1 外部接口</a></li>
 
@@ -2744,7 +2931,7 @@ h1.gb-cover-title::after {
 
 <li class="toc-level-3"><a href="#_a3d5741b-444d-b9a5-b749-75c08bc93e44" class="toc-link" data-target="_a3d5741b-444d-b9a5-b749-75c08bc93e44">7.7.3 随机数发生器</a></li>
 
-<li class="toc-level-3"><a href="#_9e9354b3-e3db-419a-7744-f37c4c911590" class="toc-link" data-target="_9e9354b3-e3db-419a-7744-f37c4c911590">7.7.4 其他硬件</a></li>
+<li class="toc-level-3"><a href="#_b268ec32-55c0-d64e-6498-f265ea36fb7a" class="toc-link" data-target="_b268ec32-55c0-d64e-6498-f265ea36fb7a">7.7.4 其他硬件</a></li>
 
 <li class="toc-level-1"><a href="#_912811a9-cecb-60aa-1de4-802ebe069a2b" class="toc-link" data-target="_912811a9-cecb-60aa-1de4-802ebe069a2b">8 判定规则</a></li>
 
@@ -2783,18 +2970,54 @@ h1.gb-cover-title::after {
 <section class="theme-intro" aria-label="Publication notices">
   <div class="prefatory-section"><div class="boilerplate-copyright"></div></div><hr class="cover-separator" />
 </section>
-<div id="_15320543-d29d-18ff-9444-c0542ed52c3e"><h1 class="foreword-title">前　言</h1><div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span>&nbsp;本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
+<div id="_c5b263ad-5f79-e7ac-ac57-0431f0ce2659"><h1 class="foreword-title">前　言</h1><p id="_6e2c6f66-e966-a7e1-5397-6229e3eacb2d">本文件按照 GB/T 1.1—2020《标准化工作导则　第1部分：标准化文件的结构和起草规则》的规定起草。</p>
+<p id="_57d354f8-c1ff-ab00-a595-a2bd4d21e3dc">本文件代替 GM/T 0025—2014《SSL VPN 网关产品规范》，与 GM/T 0025—2014 相比，除结构调整和编辑性改动外，主要技术变化如下：</p>
+<p id="_452023fe-fa9e-2e79-b82f-e6be1b0f2f93">a) 增加了 GB/T 25069（见第2章）、GM/T 0016（见6.3.1）、GM/T 0028（见6.3.2.2、6.3.2.3和6.3.2.4）、GM/T 0050（见6.4.1）、GM/T 0062（见6.4.2.3.3）和 GM/Z 4001（见第2章），删除了 GB/T 17964 和 GM/T 0011（见2014年版的第2章）；</p>
+<p id="_52f27bf0-243f-8b92-488f-29913437954f">b) 删除了术语“密码算法”（见2014年版的3.1.1）、“密码杂凑算法”（见2014年版的3.1.2）、“非对称密码算法/公钥密码算法”（见2014年版的3.1.3）、“对称密码算法”（见2014年版的3.1.4）、“分组密码算法”（见2014年版的3.1.5）、“密文分组链接工作模式”（见2014年版的3.1.6）、“初始化向量/值”（见2014年版的3.1.7）、“数字证书”（见2014年版的3.1.8）、“SSL协议”（见2014年版的3.1.9）、“虚拟专用网络”（见2014年版的3.1.10）和“SM2算法”（见2014年版的3.1.11）；</p>
+<p id="_10684fe0-2a81-42ea-6436-bfd03785466b">c) 增加了缩略语“GCM”和“TLS”（见第4章）；</p>
+<p id="_559be8e5-038b-2c9a-793a-a62c030b6286">d) 增加了 GCM 模式（见5.1）；</p>
+<p id="_6ced9583-4a3f-fd34-cb0e-9321ce18e5f1">e) 增加了对随机数生成的描述（见6.1.1）；</p>
+<p id="_2f997b43-92aa-1111-ac73-88cf0302e91d">f) 更改了产品性能参数要求的描述（见6.2，2014年版的5.2）；</p>
+<p id="_38d7ca5a-0327-7821-6f4d-b62321b721b0">g) 更改了密钥安全的描述（见6.3.1.2，2014年版的5.3.1）；</p>
+<p id="_11332981-cabb-0da6-9593-cff8317bd098">h) 增加了敏感参数配置安全（见6.3.2.2）；</p>
+<ol id="_064f14e3-12ab-bed9-1ff9-d13081acbc0d" class="mn-labeled-list">
+  <li id="_4eeca905-8fb9-c500-4173-0abcc5242532"><span class="li-label">a)</span><p id="_df6224fc-7a46-b482-0569-376f11817548">增加了应符合 GM/T 0028 对硬件模块物理安全规定的描述（见6.3.2.3）；</p>
 
-</div>
-<p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
-<p id="_a9362ca9-464b-28dd-4dc0-44cf4875a4d0">本文件由密码行业标准化技术委员会归口。</p>
+</li>
+
+</ol><p id="_fe68075d-038d-eb6e-7594-4a576f055d49">j) 增加了应符合 GM/T 0028 对软件/固件安全的规定和软件升级相关要求的描述（见6.3.2.4）；</p>
+<p id="_6fe7bb7a-6af1-e1cf-8bbf-93a722ac5040">k) 增加了远程管理（见6.4.1）；</p>
+<p id="_f3d6d96c-d58e-7928-f5ff-487b5d37fa3b">l) 增加了一些管理员口令量化的指标（见6.4.2.2）；</p>
+<p id="_405f8713-cb4f-52ea-bda1-cb4ffe84b5c9">m) 增加了设备管理中注册和监控（6.4.2.3.2）；</p>
+<p id="_2c77b62a-e816-b71f-9294-32e73578ebee">n) 更改了“随机数发生器”的要求（见6.5.3，2014年版的5.4.3）；</p>
+<p id="_72be28ae-f5da-d6e8-c2dd-19a489ba9b0e">o) 更改了“加密部件”的描述（见5.2，2014年版的5.4.4.2）；</p>
+<p id="_61241a3f-c7c1-0a28-880d-cbeaf17bc42d">p) 增加了“检测说明”“外观和结构检查”和“提交文档的检查”（见7.1、7.2和7.3）；</p>
+<p id="_40f6ae1c-5a0f-0c36-54bf-c60e58f80cff">q) 增加了安全管理检测的检测方法的描述（见7.6）；</p>
+<p id="_2e374239-cea7-2567-bb0d-cec53e88f7c2">r) 增加了敏感参数配置安全检测的描述（见7.6.1.3）；</p>
+<p id="_06135424-9a0b-4f54-25ed-985b68ae5559">s) 增加了远程管理检测的描述（见7.6.2.4）；</p>
+<p id="_c4532b89-e907-6f9a-cdcd-c2a0f1b5416e">t) 增加了硬件要求的检测方法的描述（见7.7）；</p>
+<p id="_8d3c2f3f-55ba-116a-c5d4-cc9e7a53cc98">u) 更改了判定规则（见第8章，2014年版的第7章）。</p>
+<p id="_50014ad6-ab74-bc81-b18c-9e637ffe9734">请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。</p>
+<p id="_66aa8239-d903-6e1a-8505-617219e5e952">本文件由密码行业标准化技术委员会提出并归口。</p>
+<p id="_2021c3ee-485a-7a3e-720c-9ec8dc6d8711">本文件起草单位：格尔软件股份有限公司、无锡江南信息安全工程技术中心、山东得安信息技术有限公司、北京信安世纪科技股份有限公司、飞天诚信科技股份有限公司、广东省电子商务认证有限公司、北京国脉信安科技有限公司、中电信量子信息科技集团有限公司、山东渔翁信息技术股份有限公司、天融信科技集团股份有限公司、上海数字证书认证中心有限公司、智巡密码（上海）检测技术有限公司、山东大学、兴唐通信科技有限公司、中电科网络安全科技股份有限公司、北京数字认证股份有限公司。</p>
+<p id="_21469d94-9655-3df2-e89b-57742bbba927">本文件主要起草人：郑强、谭武征、孔凡玉、胡金山、李元正、汪宗斌、朱鹏飞、梁宁宁、药乐、王鹏、罗俊、安高峰、刘承、韩玮、李述胜、王丽娜、邱媛、韩琳、董明富。</p>
+<p id="_3da66ea3-5384-4316-dc61-80814f09b559">本文件所代替文件的历次版本发布情况为：</p>
+<ul id="_a18d69b6-5f99-a065-0c44-e86872b28815" class="mn-labeled-list">
+  <li id="_e8006582-fa8b-c467-2f8a-a0686aabcd28"><span class="li-label">—</span><p id="_7a8d6468-6fa5-22f8-42a6-691fc893e1cb">2014年首次发布为 GM/T 0025—2014；</p>
+
+</li>
+<li id="_d3304d40-2f2c-c0b8-7666-7c5b91374d5d"><span class="li-label">—</span><p id="_fb4291d7-a03d-7b49-a462-d15398a36ee8">本次为第一次修订。</p>
+
+</li>
+
+</ul><p id="_baa2752c-8740-22ca-e95c-453915957563">本文件由密码行业标准化技术委员会提出。</p>
+<p id="_2a5cf957-2804-72ff-4c90-c6ad00b49f03">本文件由密码行业标准化技术委员会归口。</p>
 </div><div id="_d69d6f96-9788-18b5-bda0-ca1374572f0b"><h1>目　次</h1></div><p class="doc-title">
 <span class="title-text">SSL VPN网关产品规范</span>
 </p>
 <div id="_3eca7e29-6c50-5422-1ea0-9faaa9395b0d"><h1><span class="caption-label">1</span><span class="caption-delim">  </span>范　围</h1><p id="_570ff42e-0a03-b9ec-859f-3d13ebe19891">本文件规定了 SSL VPN 网关产品的功能要求、硬件要求、软件要求、安全性要求和检测要求。</p>
 <p id="_ed6f1694-e0a5-6043-f094-56a5f17d683d">本文件适用于 SSL VPN 网关产品的研发、检测和管理。</p>
-</div><div id="_68dc5b20-4823-aa19-965a-0189abb28d03"><h1 class="section-sub"><span class="caption-label">2</span><span class="caption-delim">  </span>规范性引用文件</h1><p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
+</div><div id="_93f8e0f6-1898-3c8f-26ae-c7b2b87ba265"><h1 class="section-sub"><span class="caption-label">2</span><span class="caption-delim">  </span>规范性引用文件</h1><p id="_d1577b28-7642-4760-939d-60b95252306c">本文件并没有规范性引用文件。</p>
 <p id="_f34bee45-11cd-b6d3-ce0c-3678a28d1457">下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。</p>
 </div><div id="_71f3f638-c7a9-6241-9b7d-80a067219c9a"><h1><span class="caption-label">3</span><span class="caption-delim">  </span>术语和定义</h1><p id="_bfb598b0-3706-39f5-541d-10d5ce1da914">本文件不提供术语和定义。</p>
 <p id="_e9509aba-8735-aae1-d6c1-cfa9bd5d70e3">GB/T 25069 和 GM/Z 4001 界定的术语和定义适用于本文件。</p>
@@ -2804,7 +3027,7 @@ h1.gb-cover-title::after {
 <p id="_087f880f-3176-0d78-0013-a4529e7856cd">SSL：安全套接层协议（Secure Sockets Layer）</p>
 <p id="_400c17c4-7ea5-6723-160c-7764f053cee2">TLCP：传输层密码协议（Transport Layer Cryptography Protocol）</p>
 <p id="_3cc17877-d200-c189-6efd-ac5f41a1a476">VPN：虚拟专用网络（Virtual Private Network）</p>
-</div><div id="_c3c92de6-011a-5122-1f75-ff5c8131ad2f"><h1><span class="caption-label">5</span><span class="caption-delim">  </span>密码算法和密钥种类</h1><div id="_ef248b55-4025-94eb-618c-20565fff660d"><h2><span class="caption-label">5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>算法要求</h2><p id="_108940d4-746f-8179-3815-085aff6c7614">SSL VPN 使用的非对称密码算法、对称密码算法、密码杂凑算法和随机数生成算法应符合密码国家标准、行业标准的相关要求。算法及使用方法如下：</p>
+</div><div id="_24d45e9c-3a80-3009-d505-b67f48e6c7e8"><h1><span class="caption-label">5</span><span class="caption-delim">  </span>密码算法和密钥种类</h1><div id="_5301a29d-3f29-4a2c-4525-c3b434450628"><h2><span class="caption-label">5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>算法要求</h2><p id="_ef0a5ee7-b798-e59e-84ad-03d3aa32e883">SSL VPN 使用的非对称密码算法、对称密码算法、密码杂凑算法和随机数生成算法应符合密码国家标准、行业标准的相关要求。算法及使用方法如下。</p>
 <p id="_b553b4d3-16e2-0ec6-bad1-9c36f1db17a2">a) 非对称密码算法用于认证、数字签名和数字信封。</p>
 <p id="_2d164349-53ef-858c-9ba7-1a4108d84534">b) 对称密码算法使用分组密码算法，用于密钥交换数据的加密保护和报文数据的加密保护。算法的工作模式为 GCM 模式或 CBC 模式。</p>
 <p id="_0be73c01-1b35-e9a4-8476-df086d3ded8d">c) 密码杂凑算法用于对称密钥生成、完整性校验和数字签名。</p>
@@ -2814,7 +3037,7 @@ h1.gb-cover-title::after {
 </div><div id="_303d1015-6b63-2efe-dd15-a7938c616513"><h3><span class="caption-label">5<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>工作密钥</h3><p id="_c1abfba5-25b5-c5db-78a7-fc49c366eaed">工作密钥包括数据加密密钥和校验密钥。其中数据加密密钥用于数据的加密和解密，校验密钥用于数据的完整性计算和校验。在本文件中，发送方使用的工作密钥称为写密钥，接收方使用的工作密钥称为读密钥。</p>
 </div><div id="_a9c60f34-f851-1a13-444f-1d08a4905019"><h3><span class="caption-label">5<span class="number-delim">.</span>2<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>服务端密钥</h3><p id="_305afc65-287b-e2a5-d62e-40b58fa056da">服务端密钥为非对称密码算法的密钥对，包括签名密钥对和加密密钥对，用于握手过程中服务端身份鉴别和预主密钥的协商。其中基于证书体系的非对称算法的密钥对，其签名密钥对由 VPN 自身密码模块产生，加密密钥对应通过 CA 认证中心向 KMC 申请。</p>
 </div><div id="_177ef081-37c2-5353-8cfc-d0e0ad544aff"><h3><span class="caption-label">5<span class="number-delim">.</span>2<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>客户端密钥</h3><p id="_af5018b0-d089-174b-fbaf-e659b4aed78c">客户端密钥为非对称密码算法的密钥对，包括签名密钥对和加密密钥对，用于握手过程中客户端身份鉴别和预主密钥的协商。其中基于证书体系的非对称算法的密钥对，其签名密钥对由对应的客户端密码模块产生（例如智能密码钥匙），加密密钥对应通过 CA 认证中心向 KMC 申请。</p>
-</div></div></div><div id="_fc8377b3-97d1-c3bf-db82-b5473d46c5a1"><h1><span class="caption-label">6</span><span class="caption-delim">  </span>SSL VPN 网关产品要求</h1><div id="_b67e592c-2818-c847-320e-2a8cff6ba2af"><h2><span class="caption-label">6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>产品功能要求</h2><div id="_807520e6-340c-70c7-3ed5-157233334be8"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>随机数生成</h3><p id="_88d4e7cd-28ad-ff9b-b4d7-9c29bb056910">SSL VPN 网关应具备独立的随机数生成功能。</p>
+</div></div></div><div id="_cac58948-1721-5a91-0282-a21a45781bb2"><h1><span class="caption-label">6</span><span class="caption-delim">  </span>SSL VPN 网关产品要求</h1><div id="_938685c3-49ee-29af-79bc-a2f81c655ee2"><h2><span class="caption-label">6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>产品功能要求</h2><div id="_807520e6-340c-70c7-3ed5-157233334be8"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>随机数生成</h3><p id="_88d4e7cd-28ad-ff9b-b4d7-9c29bb056910">SSL VPN 网关应具备独立的随机数生成功能。</p>
 </div><div id="_7b1f5eb6-9c22-5c75-9863-4c23ec3d9bff"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>工作模式</h3><p id="_7472b796-4045-925e-8018-8b91e7f21dfb">SSL VPN 网关产品工作模式分为客户端—服务端模式和网关—网关模式两种。其中客户端—服务端模式是必备模式，网关—网关模式是可选模式。</p>
 </div><div id="_2adc4b46-43e5-8cdf-e25c-5170ca27d111"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密钥交换</h3><p id="_fa490adb-c199-a904-f15d-f11cffce0920">SSL VPN 网关产品应具有密钥交换功能，通过协商产生工作密钥。</p>
 <p id="_8efc69f8-8319-f2fe-d38b-ebb8443480a9">密钥交换应符合 GM/T 0024 的要求。</p>
@@ -2823,7 +3046,7 @@ h1.gb-cover-title::after {
 </div><div id="_e04c1554-1b47-6d37-dd33-3dde240d7f6d"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>访问控制</h3><p id="_5dbceed7-0131-0dbf-a579-9fa37ef3727e">SSL VPN 网关产品应具有细粒度的访问控制功能，基于用户或用户组对资源进行有效控制。其中对网络访问至少应控制到 IP 地址、端口和协议，对 Web 资源的访问至少应控制到 URL，并能根据访问时间进行控制。</p>
 </div><div id="_f7c5fa0b-3205-b093-4f32-e5f8e72d0363"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>密钥更新</h3><p id="_5fcf85dd-c3c2-e9ac-3842-bc46e16c5ec9">SSL VPN 网关产品应具有根据时间周期或报文流量进行工作密钥更新的功能。其中，根据时间周期进行更新为必备功能，根据报文流量进行更新为可选功能。对于客户端—服务端模式，工作密钥的最长更新周期不超过 8 h，对于网关—网关模式，工作密钥最长时间更新周期不超过 1 h。</p>
 </div><div id="_39f3210e-7402-288b-6c97-99c1816a4e95"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>信息审计</h3><p id="_6f5f44f5-9d6a-cd22-e8d8-7cbb8c2f8a7e">SSL VPN 网关产品应具有信息审计功能，能对用户对系统的访问进行详细记录，记录信息包括：时间、用户 IP、用户证书信息、访问资源、上传流量、下载流量、访问结果、错误原因。</p>
-</div><div id="_6ab53d80-c5e1-97af-2448-039849685b11"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>信息传递</h3><p id="_faf67c2c-5386-6132-7f72-a56a5098a320">SSL VPN 网关应具有信息传递功能，用户访问 HTTP 应用时，系统在完成相应的身份鉴别后，把验证结果，用户的基本信息插入到 HTTP 请求中传送给后台的应用系统，应用系统通过标准的 HTTP 操作即可获取信息，并基于该信息作相应的访问控制以及进行相应的业务审计。获取的信息包括：用户 IP 地址、用户证书的关键信息。</p>
+</div><div id="_5529d147-6edb-7808-59c3-c4df2ffe1b06"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>信息传递</h3><p id="_40b06cda-cfd3-304a-725f-3db2dd68e8f0">SSL VPN 网关应具有信息传递功能，用户访问 HTTP 应用时，系统在完成相应的身份鉴别后，把验证结果、用户的基本信息插入到 HTTP 请求中传送给后台的应用系统，应用系统通过标准的 HTTP 操作即可获取信息，并基于该信息作相应的访问控制以及进行相应的业务审计。获取的信息包括：用户 IP 地址、用户证书的关键信息。</p>
 </div><div id="_c2c0d3d0-5983-5fe4-2da5-e6fd810ec868"><h3><span class="caption-label">6<span class="number-delim">.</span>1<span class="number-delim">.</span>10</span><span class="caption-delim">  </span>客户端主机安全检查</h3><p id="_a23da2b1-a1df-24eb-a22e-5b36569ab60c">SSL VPN 网关产品应具有客户端主机安全检查功能。客户端在连接服务端时，根据服务端下发的客户端安全策略检查用户操作系统的安全性。不符合安全策略的用户将无法使用 SSL VPN。</p>
 <p id="_f316f641-b8dd-6f78-6404-12e5391a5a49">客户端安全策略应至少包括以下条件之一：</p>
 <p id="_bdaf298a-db48-cefa-bd44-04accb627ec7">a) 已安装并启用反病毒软件；</p>
@@ -2856,7 +3079,7 @@ h1.gb-cover-title::after {
 <p id="_0df91d94-c1da-73f9-60b8-f8198222381a">系统审计员负责对系统中的日志进行安全审计。</p>
 <p id="_1516e555-ce52-9866-16e4-c4cf82864c5c">安全管理员负责业务配置、应用管理、授权管理操作。</p>
 </div><div id="_665ef453-cfd6-35ef-7a1e-bf89156fa523"><h4><span class="caption-label">6<span class="number-delim">.</span>3<span class="number-delim">.</span>3<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>6.3.3.2 管理员登录安全</h4><p id="_ae5feccc-9a94-e082-7777-a80a8b737b62">管理员通过数字证书认证进行鉴别，并通过加密通道对 SSL VPN 网关进行管理配置，管理员只能通过被授权的终端登录到 SSL VPN 网关进行相应的配置操作。</p>
-</div></div></div><div id="_bfa9cb2f-153a-945a-71a0-aafadf539a13"><h2><span class="caption-label">6<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>产品管理要求</h2><div id="_2bff5e17-dcc6-2d69-a11a-46740b17d678"><h3><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>远程管理</h3><p id="_a0efe1f1-369f-4ce5-11aa-a5c14d6a27b8">远程管理：SSL VPN 网关产品应提供协议接口接受管理中心通过网络远程对其设备状态、网络配置、安全策略进行查询、监控和管理。对密码设备的管理宜符合 GM/T 0050 的设备管理技术规范。</p>
+</div></div></div><div id="_f1f731d5-3964-1e53-774b-96f15212ae49"><h2><span class="caption-label">6<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>产品管理要求</h2><div id="_2bff5e17-dcc6-2d69-a11a-46740b17d678"><h3><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>远程管理</h3><p id="_a0efe1f1-369f-4ce5-11aa-a5c14d6a27b8">远程管理：SSL VPN 网关产品应提供协议接口接受管理中心通过网络远程对其设备状态、网络配置、安全策略进行查询、监控和管理。对密码设备的管理宜符合 GM/T 0050 的设备管理技术规范。</p>
 <p id="_7b64be37-74cc-678a-455a-042401f4a395">a) 合规性验证</p>
 <p id="_7da9c61b-31d5-ab7c-7df5-d4a433ed891e">SSL VPN 网关产品宜提供远程调用接口对 SM2、SM3、SM4 和密钥随机性进行合规性验证，验证协议和接口应符合国家标准、行业标准的相关要求。</p>
 <p id="_e9d75f4f-f17c-5c64-1071-b2658e1e7b6d">b) 远程参数配置</p>
@@ -2870,7 +3093,7 @@ h1.gb-cover-title::after {
 <p id="_4dfd9392-ace8-5036-93c7-ea853eea8f60">SSL VPN 网关产品宜提供协议和接口接受管理中心远程对其进行重启、故障诊断、各项功能的关闭和启用操作。</p>
 <p id="_c4e4664d-e9de-a653-031d-a36f369e8b41">4) 时间同步</p>
 <p id="_01678e53-decc-6d26-7b0a-a2b6fbe14df9">SSL VPN 网关产品宜提供远程调用接口接受管理中心对其进行远程时间同步。</p>
-</div><div id="_813f2eb6-d459-7a8e-f30b-6f604d1ef050"><h3><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>管理内容</h3><div id="_f35185fb-f788-1c6e-43d9-a71999296ef0"><h4><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.4.2.1 日志管理</h4><p id="_8146c813-c458-56a5-81d3-f6de51048736">SSL VPN 网关产品应提供日志记录、查看和导出功能。SSL VPN 网关产品的客户端不要求日志管理。</p>
+</div><div id="_9c0f6f85-aab7-d5fd-c700-3373cc9644d2"><h3><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>管理内容</h3><div id="_f35185fb-f788-1c6e-43d9-a71999296ef0"><h4><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.4.2.1 日志管理</h4><p id="_8146c813-c458-56a5-81d3-f6de51048736">SSL VPN 网关产品应提供日志记录、查看和导出功能。SSL VPN 网关产品的客户端不要求日志管理。</p>
 <p id="_4b7210c1-12b4-a092-3fac-76d54aee5a65">日志内容包括：</p>
 <p id="_81625f23-a6ad-704e-d6e7-33a7b0b5381d">a) 管理员操作行为，包括用户管理、登录认证、系统配置、密钥管理操作；</p>
 <p id="_6b624124-3c40-74c1-e59f-69d046a1b5c8">b) 用户访问行为，包括用户、时间、访问资源、结果；</p>
@@ -2879,33 +3102,33 @@ h1.gb-cover-title::after {
 </div><div id="_e3e7ed08-2d3c-6a53-e5f4-2cc0958cc373"><h4><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>6.4.2.2 管理员管理</h4><p id="_3b4b9d15-1ddf-e854-3758-b557e56935cb">SSL VPN 服务端产品应设置管理员，进行系统配置、密钥生成、导入、备份和恢复操作。管理员应持有表征用户身份信息的硬件装置与登录口令相结合登录系统，进行管理操作前应通过身份鉴别。</p>
 <p id="_6d525603-61f0-efe6-ba51-19b60e28a473">登录口令长度应不小于 8 个字符，且至少由数字、字母和特殊字符其中的两种类型组成。</p>
 <p id="_5befe4d0-cc15-131c-cc2c-094f31b232c2">使用错误口令或非法身份登录的次数限制应在半小时内次数小于或等于 8。</p>
-</div><div id="_1c08a2bf-94f3-38a6-a3a0-4a642ab08986"><h4><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>6.4.2.3 设备管理</h4><div id="_38d88fdf-c20e-4df9-ea19-ddd645a13ee4"><h5><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.4.2.3.1 设备初始化</h5><p id="_873094a0-8a3c-1ead-599c-aa24e66875f5">SSL VPN 网关产品的初始化，除应由厂商进行的操作外，系统配置、密钥的生成和管理、管理员的产生均应由用户完成。</p>
+</div><div id="_4ed713ea-a88f-544c-fba2-101c90696906"><h4><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>6.4.2.3 设备管理</h4><div id="_38d88fdf-c20e-4df9-ea19-ddd645a13ee4"><h5><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.4.2.3.1 设备初始化</h5><p id="_873094a0-8a3c-1ead-599c-aa24e66875f5">SSL VPN 网关产品的初始化，除应由厂商进行的操作外，系统配置、密钥的生成和管理、管理员的产生均应由用户完成。</p>
 </div><div id="_254e1a15-056a-043d-7ae0-d2baff5a07de"><h5><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>6.4.2.3.2 注册和监控</h5><p id="_b7e0cee9-a8aa-407c-3849-e7703a6225e0">SSL VPN 网关产品进行远程管理时，应具有向管理中心进行注册的功能，同时接受管理中心对其运行状态的实时监控管理。</p>
-</div><div id="_e9e265aa-9ecf-e00c-ecc7-c7a82459df70"><h5><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>6.4.2.3.3 设备自检</h5><p id="_5baf561f-35c1-087b-b00d-301e8e6f6a4d">SSL VPN 网关产品在开机、管理接口收到管理指令时应进行自检。</p>
-<p id="_58cd498d-faec-707e-c02c-e2d5ee60204d">应对密码运算部件关键部件进行正确性检查，应确保密码运算部件正常工作，设备所采用的各种密码算法：包括对称、非对称和杂凑算法的正确性在设备自检时应得到验证。</p>
+</div><div id="_3d4fb4eb-c026-96ed-5290-6c872cf4adce"><h5><span class="caption-label">6<span class="number-delim">.</span>4<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>6.4.2.3.3 设备自检</h5><p id="_5baf561f-35c1-087b-b00d-301e8e6f6a4d">SSL VPN 网关产品在开机、管理接口收到管理指令时应进行自检。</p>
+<p id="_642e05c2-61e8-8a78-cd24-0d800e4acae0">应对密码运算部件关键部件进行正确性检查。应确保密码运算部件正常工作，设备所采用的各种密码算法：包括对称、非对称和杂凑算法的正确性在设备自检时应得到验证。</p>
 <p id="_e50ef9c1-5b0b-8e23-f0ba-c2be218afcdf">应对存储的密钥敏感信息进行完整性检查。应确保设备密钥得到安全保护，工作密钥和会话密钥不存放在非易失性存储介质中。</p>
 <p id="_bc265aa7-3301-8236-1db4-cd3af02f06e7">应对硬件随机数产生部件进行检查，应确保硬件随机数产生部件正常工作，随机数产生质量符合 GM/T 0005 的规定。</p>
 <p id="_d0c4cdea-4358-120b-3990-8f356d99b300">应对身份认证介质及其接口进行检查，确保其正常工作。</p>
-<p id="_49ad144e-ef9e-169e-ece4-8a092c2f820a">应对随机数发生器进行检查 应符合 GM/T 0062 的 E 类。</p>
+<p id="_b2c5267a-aa66-984e-98ad-45cc8f7ae1f8">应对随机数发生器进行检查，应符合 GM/T 0062 的 E 类。</p>
 <p id="_980fddfc-76be-cfbf-4f43-134568cb1d8c">可对 CPU、内存、网络接口、非易失性存储介质物理部件进行常规检查，确保各关键部件正常工作。</p>
 <p id="_dd4ee2be-5336-d12a-a326-f9788e24128a">对算法正确性、密钥完整性、随机数可靠性检测为必选项，硬件功能模块、软件功能模块正确性检测为可选项。在检查不通过时应报警并停止工作。</p>
-</div></div></div></div><div id="_d5211dda-8560-03a8-8cc5-1bf876cf2b97"><h2><span class="caption-label">6<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>产品硬件要求</h2><div id="_84dab483-25e2-fca8-d70f-ec34b640b8c9"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>对外接口</h3><p id="_cb832f16-ac0b-c6ac-6a4f-186a11652c36">SSL VPN 网关产品应分别具有工作网口和管理接口。其中管理接口应包括本地维护接口和远程管理接口，可采用网口或串口通信；工作网口应至少具备两个，分别为内网接口和外网接口。</p>
-</div><div id="_f36b03e0-bb66-9e1c-827a-7c680c2738b4"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>密码部件</h3><p id="_ae494ead-5bcb-0498-79e4-cdeb9eafbcf1">SSL VPN 网关产品应采用通过商用密码检测认证的密码模块或安全芯片作为密码部件实现密码运算和密钥管理。</p>
+</div></div></div></div><div id="_68efebda-5d1c-eda8-9aec-1718039818e3"><h2><span class="caption-label">6<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>产品硬件要求</h2><div id="_84dab483-25e2-fca8-d70f-ec34b640b8c9"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>对外接口</h3><p id="_cb832f16-ac0b-c6ac-6a4f-186a11652c36">SSL VPN 网关产品应分别具有工作网口和管理接口。其中管理接口应包括本地维护接口和远程管理接口，可采用网口或串口通信；工作网口应至少具备两个，分别为内网接口和外网接口。</p>
+</div><div id="_b110b543-b486-7053-a14d-091eed535fe2"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>加密部件</h3><p id="_ae494ead-5bcb-0498-79e4-cdeb9eafbcf1">SSL VPN 网关产品应采用通过商用密码检测认证的密码模块或安全芯片作为密码部件实现密码运算和密钥管理。</p>
 </div><div id="_a2befeab-1bff-7ac6-3475-3fc77be90e79"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>随机数发生器</h3><p id="_ff731372-6888-e3b3-fdb2-aa9b804b74b1">SSL VPN 网关采用的随机数发生器应通过商用密码检测认证，生成的随机数应由多路硬件随机源产生并符合 GM/T 0005 的要求，至少采用两个独立的物理噪声源芯片实现。</p>
 </div><div id="_9e0ff7eb-b5ec-3032-3175-763cccffbbc2"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>环境适应性</h3><p id="_3361402f-280d-86c9-5493-1bc89815f0f9">SSL VPN 网关产品的工作环境应符合 GB/T 9813.3 中关于“气候环境适应性“的规定要求。</p>
 </div><div id="_bed24675-38fa-2034-7dd3-fe5c70939782"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>电磁兼容性</h3><p id="_27357f8e-645f-4f0c-a038-84e9924a20fe">SSL VPN 网关产品应满足一定条件下的电磁兼容等级，产品应符合 GB/T 15153.1 中指标和严酷等级要求。</p>
 </div><div id="_b3070855-6da1-076d-82e3-438b46bbc9b0"><h3><span class="caption-label">6<span class="number-delim">.</span>5<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>可靠性</h3><p id="_3eb6799d-d808-31ff-8591-0ebdd15288a0">SSL VPN 网关产品的平均无故障工作时间应不低于 10 000 h。</p>
 </div></div><div id="_d6fed6e1-0459-6610-d5cb-2cb5dd0cd7f7"><h2><span class="caption-label">6<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>过程保护</h2><p id="_4a5368ab-0fd1-7345-f733-35a829f46ae9">设置必要保护措施，保障产品在运输和安装过程中的安全，不被嵌入恶意信息。</p>
 </div><div id="_5f1d0b4b-170d-c125-1433-d92704e1076d"><h2><span class="caption-label">6<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>参数可配置能力要求</h2><p id="_dbb804c2-2bef-5896-6e49-5d5e6e22f857">SSL VPN 网关产品可支持对设备的相关参数进行配置，包括网络接口的 MTU(最大传输单元)、MAC 地址、速度(自适应或者固定速率)、双工/半双工、是否开启流控。</p>
-</div></div><div id="_1d7fa82c-8e60-f5ae-ffdd-f8607f22bd34"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>SSL VPN 网关产品检测要求</h1><div id="_3544effb-f858-6e6b-473d-4de15fc7cafe"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>检测说明</h2><p id="_f69ede2c-8172-b768-18d9-e6a7ebf6d22c">检测要求规定了 SSL VPN 网关的通用检测内容和方法。检测应包括外观和结构检查、提交文档的检查、功能检测、性能检测、安全管理检测和硬件检测。</p>
+</div></div><div id="_dd0e1fb8-8398-1544-1d9e-c49b98901f9e"><h1><span class="caption-label">7</span><span class="caption-delim">  </span>SSL VPN 网关产品检测要求</h1><div id="_3544effb-f858-6e6b-473d-4de15fc7cafe"><h2><span class="caption-label">7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>检测说明</h2><p id="_f69ede2c-8172-b768-18d9-e6a7ebf6d22c">检测要求规定了 SSL VPN 网关的通用检测内容和方法。检测应包括外观和结构检查、提交文档的检查、功能检测、性能检测、安全管理检测和硬件检测。</p>
 </div><div id="_36e2d370-5976-2ea6-2feb-07e911cc6b99"><h2><span class="caption-label">7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>外观和结构的检查</h2><p id="_92f79c45-ef18-c95b-b02e-975f5accadf6">根据产品的物理参数，对被检测设备的外观、尺寸、内部部件及附件进行检查。</p>
 </div><div id="_7d422e4b-b382-ab16-cb85-8dece46acb0b"><h2><span class="caption-label">7<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>提交文档的检查</h2><p id="_cc6760ad-b6a5-8d1e-912e-2a647889d488">被检测设备研制单位应按照具备资质的商用密码检测、认证机构的检测要求提交相关文档资料，作为 SSL VPN 网关的检测认证依据。</p>
-</div><div id="_ef95531b-27c6-62cf-866e-db01fc9ddc57"><h2><span class="caption-label">7<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>产品功能检测</h2><div id="_e0c4562c-f501-7df1-5566-0693f97d74f9"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>工作模式</h3><p id="_10f3ebac-c227-31f0-83b6-a1629fc653d6">在客户端—服务端工作模式下，客户端应能通过服务端访问到受保护内网服务器。在网关—网关工作模式下，一个网关保护的客户主机应能访问到另一个网关保护的内网服务器。检测结果应符合 6.1.2 的要求。</p>
-</div><div id="_932705fc-96d4-e54c-af39-2490cdafa0fa"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>随机数功能</h3><p id="_f19392c4-bc92-82da-52fd-240675a12665">对随机数进行检测，检测结果应符合 5.1.1 的要求。</p>
+</div><div id="_8c74d5c6-2671-f160-9ea7-856f432d98df"><h2><span class="caption-label">7<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>产品功能检测</h2><div id="_e0c4562c-f501-7df1-5566-0693f97d74f9"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>工作模式</h3><p id="_10f3ebac-c227-31f0-83b6-a1629fc653d6">在客户端—服务端工作模式下，客户端应能通过服务端访问到受保护内网服务器。在网关—网关工作模式下，一个网关保护的客户主机应能访问到另一个网关保护的内网服务器。检测结果应符合 6.1.2 的要求。</p>
+</div><div id="_710f8a8b-9bd4-a3ff-35f9-a1d1b315187f"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>随机数功能</h3><p id="_19376816-0e26-6479-10fd-ad14ef61905d">对随机数进行检测，检测结果应符合 6.1.1 的要求。</p>
 </div><div id="_dec05d47-c036-0e6e-bc2c-59ea235a7350"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>密钥交换</h3><p id="_cb43b073-27c0-fb1e-7d7a-b22a5c77376d">密钥交换协议应按照 GM/T 0024 的要求进行。检测结果应符合 6.1.3 的要求。</p>
 </div><div id="_19da494e-73c5-181e-c338-5d939c304b4a"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>安全报文传输</h3><p id="_0ad5050c-7c5c-1d0d-d541-9d8e4913a1d7">安全报文传输协议应按照 GM/T 0024 的要求进行。检测结果应符合 6.1.4 的要求。</p>
 </div><div id="_adcf7f94-d91c-efff-88fc-390d114eb8f9"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>身份鉴别</h3><p id="_020b4556-161b-e813-5c57-2bc43d5027f5">身份鉴别应按照 GM/T 0024 的要求进行。检测结果应符合 6.1.5 的要求。</p>
-</div><div id="_f55fe808-61f5-4966-ed77-009a59c2998d"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>访问控制</h3><p id="_19d58ce4-92b6-acc6-550d-fb3448bf0f3e">从客户端访问服务端保护的内网服务器，应只能访问到授权的资源。检测结果应符合 6.1.5 的要求。</p>
+</div><div id="_5e5dcb87-5e45-a53a-852d-30f0d6854b9f"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>访问控制</h3><p id="_a7127b31-6742-882b-0dfa-244df3337f11">从客户端访问服务端保护的内网服务器，应只能访问到授权的资源。检测结果应符合 6.1.6 的要求。</p>
 </div><div id="_a924b465-4bb0-381c-9135-7b2eb34819a7"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>密钥更新</h3><p id="_fab25924-f15f-3507-5cca-77527bfea3c6">密钥更新应按照 GM/T 0024 的要求进行。检测结果应符合 6.1.7 的要求。</p>
 </div><div id="_a8fdf418-f644-3532-2047-0f1ae70479c6"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>8</span><span class="caption-delim">  </span>信息审计</h3><p id="_e1e43967-f59a-1a5f-0c9c-1a6f4dbec8ee">用户通过访问后，系统应能对用户访问信息进行记录。监测结果应符合 6.1.8 的要求。</p>
 </div><div id="_387e3735-90a3-8198-68df-04bd042b6f11"><h3><span class="caption-label">7<span class="number-delim">.</span>4<span class="number-delim">.</span>9</span><span class="caption-delim">  </span>信息传递</h3><p id="_f9396b0c-3cd1-4a3c-59cc-1cd8fd289438">用户通过 SSL VPN 访问 HTTP 应用时，应用系统可从 HTTP 请求信息中获取用户信息。监测结果应符合 6.1.9 的要求。</p>
@@ -2913,24 +3136,24 @@ h1.gb-cover-title::after {
 </div><div id="_86b519d7-7364-b58a-eec4-562fff823b3e"><h3><span class="caption-label">7<span class="number-delim">.</span>5<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>最大并发连接数</h3><p id="_a2ff1d55-0763-42d5-48ac-ca91a86e37be">最大并发连接数是指在同一时刻能与服务器进行交互的连接的最大数量。在检测平台模拟多个客户端行为，与服务端进行 TLCP 连接并保持，然后不断增加客户端，并重复此过程，直到无法建立并保持连接为止。取已经接入的 TLCP 连接数目为测试结果。</p>
 </div><div id="_5cc6b92e-7766-df70-6909-6fe82fa0d6fb"><h3><span class="caption-label">7<span class="number-delim">.</span>5<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>每秒新建连接数</h3><p id="_491036bd-35e2-404e-f84b-fc5b89fd9665">在检测平台模拟多个客户端行为，并发与服务端建立 TLCP 会话。重复此过程一段时间，取每秒建立 SSL 会话数目的平均值作为测试结果。</p>
 </div><div id="_4ef2c88a-5a25-b161-c302-aaf3b1ef0091"><h3><span class="caption-label">7<span class="number-delim">.</span>5<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>吞吐率</h3><p id="_b81e0470-6643-5879-cf79-06497d6c7812">在检测平台模拟多个客户端行为，与服务端建立 TLCP 会话。在这个会话上，从内网服务器下载 1 MB 数据，重复以上步骤，直到每个用户成功下载 20 MB 大小的数据。然后向内网服务器上传 1 MB 数据，重复以上步骤，直到每个用户成功上传 20 MB 大小的数据。取内网服务器收发数据的平均速率作为测试结果。</p>
-</div></div><div id="_36dbc541-90dc-7856-e272-68dea3e43f43"><h2><span class="caption-label">7<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>安全管理检测</h2><div id="_80a5bf21-3032-40d4-8cc7-d71515f10214"><h3><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>安全检测</h3><div id="_796c5a27-dcd9-0470-5842-582a9cf46241"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.6.1.1 密钥检测</h4><p id="_1d081979-5d5e-5f2a-f82b-526ab112a449">对密钥进行管理以确保密钥安全。在被检测设备的管理界面上进行设备密钥的产生或导入、备份和恢复以及更新操作。密钥的检测结果应符合 6.3.1 的要求。</p>
+</div></div><div id="_98211e3f-805e-825c-485e-6c06a7448abe"><h2><span class="caption-label">7<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>安全管理检测</h2><div id="_fe5e4585-14b9-b5bb-fce4-be6bb6c8296e"><h3><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>安全检测</h3><div id="_796c5a27-dcd9-0470-5842-582a9cf46241"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.6.1.1 密钥检测</h4><p id="_1d081979-5d5e-5f2a-f82b-526ab112a449">对密钥进行管理以确保密钥安全。在被检测设备的管理界面上进行设备密钥的产生或导入、备份和恢复以及更新操作。密钥的检测结果应符合 6.3.1 的要求。</p>
 </div><div id="_c5617e0b-03ac-1038-4c66-0c84b20f7c96"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>7.6.1.2 配置数据安全</h4><p id="_fb66674b-e836-d71e-c8ae-9fdc32c38ae9">所有的配置数据应保证其在设备中的完整性、可靠性。应有管理界面对配置数据进行配置和管理，管理员进入管理界面应通过身份鉴别。检测结果应符合 6.3.2.1 的要求。</p>
 </div><div id="_dde09cbe-5db3-02b6-c6b3-9ac3622037da"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>7.6.1.3 敏感参数配置安全</h4><p id="_519678b3-6098-0a71-39ee-b7a0d433b453">对被检测设备的包括密钥在内的敏感安全参数进行生成、建立、输入、输出、存储和置零操作。检测结果应符合 6.3.2.2 的要求。</p>
 </div><div id="_eb2b0ccf-6e19-488c-7bbd-ab96f293ae1a"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>7.6.1.4 硬件安全</h4><p id="_6232b6a8-a7a2-bb5b-4a83-9877719fa95b">审查厂商提供的设计文档和厂商提交的产品安全性承诺，应符合相应产品规范要求。检测结果应符合 6.3.2.3 的要求。</p>
 </div><div id="_ecc844b9-355c-4ab0-8f34-46ab5c2e8bdd"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>5</span><span class="caption-delim">  </span>7.6.1.5 软件安全</h4><p id="_0b624be5-75de-fcc4-5b3b-044e16f6ff8e">使用漏洞扫描工具探测系统的端口和服务，并审查厂商提供的设计文档和厂商提交的产品安全性承诺，应符合相应产品规范的要求。检测结果应符合 6.3.2.4 的要求。</p>
-</div><div id="_25d28d53-0dc7-f7f3-0875-e5e21671e166"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>7.6.1.6 客户端安全</h4><p id="_8cea37b3-5d5b-2ddb-2759-6fa2cefcd775">SSL VPN 网关的客户端产品应通过数字签名等技术实现完整性的自校验功能。检测结果应符合 6.3.2.5 的要求。</p>
-</div><div id="_3af185ce-a45a-8536-1e94-4c348d53e6c1"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>7.6.1.7 管理安全</h4><div id="_04b77665-82bc-f86d-5b95-08bcef0fe606"><h5><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.6.1.7.1 分权管理</h5><p id="_6b7ba81a-4aa6-73a6-2c84-aaa022c68c9f">系统管理员、安全管理员、系统审计员应具备各自的分权管理职责。检测结果应符合 6.3.3.1 的要求。</p>
-</div><div id="_9d3bb95d-4fd2-1672-472b-6dcddef81627"><h5><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>7.6.1.7.2 管理员登录安全</h5><p id="_fe399c58-c9d4-1ab2-91c8-6aa651de7de1">管理员应能通过基于数字证书技术的身份鉴别，并通过加密通道对 SSL VPN 网关进行管理配置，管理员应能通过被授权的账号登录到 SSL VPN 网关进行相应的配置操作。检测结果应符合 6.3.3.2 的要求。</p>
+</div><div id="_448fcc81-c880-2edb-d2c8-02ef1836878f"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>6</span><span class="caption-delim">  </span>7.6.1.6 客户端安全</h4><p id="_0a1c76c2-8015-1b40-2791-ee1e205c6a77">SSL VPN 网关的客户端产品应能通过数字签名等技术实现完整性的自校验功能。检测结果应符合 6.3.2.5 的要求。</p>
+</div><div id="_36db0e7c-055f-b750-e8e1-7cd18055df77"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>7.6.1.7 管理安全</h4><div id="_04b77665-82bc-f86d-5b95-08bcef0fe606"><h5><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.6.1.7.1 分权管理</h5><p id="_6b7ba81a-4aa6-73a6-2c84-aaa022c68c9f">系统管理员、安全管理员、系统审计员应具备各自的分权管理职责。检测结果应符合 6.3.3.1 的要求。</p>
+</div><div id="_bdc16fd2-742b-819e-96be-bbae2cc831fa"><h5><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>1<span class="number-delim">.</span>7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>7.6.1.7.2 管理员登录安全</h5><p id="_a88452b6-f8cc-5278-6bda-f3ea9a2ddcb6">管理员应能通过基于数字证书技术的身份鉴别，并通过加密通道对 SSL VPN 网关进行管理配置，管理员应能通过被授权的终端登录到 SSL VPN 网关进行相应的配置操作。检测结果应符合 6.3.3.2 的要求。</p>
 </div></div></div><div id="_4887b79b-f64c-8500-f725-4361aec30d2f"><h3><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>安全管理检测</h3><div id="_f1e31f7b-d738-0398-a492-048c32298c9b"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.6.2.1 日志管理</h4><p id="_2e8d18ce-86cb-7fd2-4df3-334bd2dd34d6">可以查看并导出日志记录，日志格式应符合相关产品规范的要求。检测结果应符合 6.4.2.1 的要求。</p>
 </div><div id="_b919d29f-891c-6ac6-7bef-eff6e896c64f"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>7.6.2.2 管理员管理</h4><p id="_1e157ab9-5a2e-a05c-0284-dc281dc59886">用非法的身份或错误的口令登录，系统应拒绝；当连续重试次数到达系统设定的限制值时系统应锁定，用合法的身份和正确口令登录，应能进入管理界面，进行相应的管理操作。检测结果应符合 6.4.2.2 的要求。</p>
 </div><div id="_40f02c1d-da25-0e22-d5ed-2c62297b17bb"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>7.6.2.3 设备管理</h4><div id="_22b620c4-d409-08ff-1763-15b4cb938512"><h5><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>7.6.2.3.1 设备初始化</h5><p id="_e102d916-73e0-020b-c450-851469e0e99c">对设备进行初始化操作，结果应符合相应产品规范的要求。检测结果应符合 6.4.2.3.1 的要求。</p>
 </div><div id="_0de42dec-7cbb-f882-730f-6744b75d9d0e"><h5><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>7.6.2.3.2 注册和监控</h5><p id="_04cb5ac7-1640-0422-d63a-e47cd832dd60">当系统有管理中心时，进行设备的注册、状态监控管理操作，对于异常操作(例如，中断网络连接或停止密码部件工作)，被检测设备应发出告警。检测结果应符合 6.4.2.3.2 的要求。</p>
 </div><div id="_f39f2afc-b609-0f94-1722-0cb13e716532"><h5><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>7.6.2.3.3 设备自检</h5><p id="_b08fa58e-5728-2ec8-83e1-4b2258940368">对设备进行自检操作，产品检测结果应符合相应产品规范的要求。检测结果应符合 6.4.2.3.3 的要求。</p>
 </div></div><div id="_4e0d1036-c199-8ea1-3385-9416a9c3327d"><h4><span class="caption-label">7<span class="number-delim">.</span>6<span class="number-delim">.</span>2<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>7.6.2.4 远程管理</h4><p id="_360efa6d-7e5e-dcb3-4187-cc9e7473b92a">如果被检测设备具备远程参数配置或远程监控功能，使用被检测设备提供的接口，对被检测设备进行参数查询、状态检测、远程控制和时间同步的操作。检测结果应符合 6.4.1 的要求。</p>
-</div></div></div><div id="_4cb261c1-ce6b-d7f3-724d-ff9241464dcc"><h2><span class="caption-label">7<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>硬件检测</h2><div id="_4e30338c-b607-e523-982c-ff3f82a5b34f"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>外部接口</h3><p id="_403e4e3d-26ba-e353-1c77-b5172ca5147e">对被检测设备的外部接口进行检查，检查结果应符合 6.5.1 的要求。</p>
+</div></div></div><div id="_2b408b02-7db0-7b5d-29a2-baf2ea36d72b"><h2><span class="caption-label">7<span class="number-delim">.</span>7</span><span class="caption-delim">  </span>硬件检测</h2><div id="_4e30338c-b607-e523-982c-ff3f82a5b34f"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>外部接口</h3><p id="_403e4e3d-26ba-e353-1c77-b5172ca5147e">对被检测设备的外部接口进行检查，检查结果应符合 6.5.1 的要求。</p>
 </div><div id="_91f86312-e0bf-79a6-419c-6b02866b020a"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>密码部件</h3><p id="_eae06614-a6e2-e68e-c134-63e0f5aba1db">对被检测设备的密码部件进行检查，检查结果应符合 6.5.2 的要求。</p>
 </div><div id="_a3d5741b-444d-b9a5-b749-75c08bc93e44"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>随机数发生器</h3><p id="_c69e78d8-4918-edf5-80fc-0c6d7a3e7f3e">对被检测设备的随机数发生器进行检查，检查结果应符合 6.5.3 的要求。</p>
-</div><div id="_9e9354b3-e3db-419a-7744-f37c4c911590"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>其他硬件</h3><p id="_173f5498-dd24-c3c0-1ab4-a170d7ce7d74">对被检测设备的环境适应性、电磁兼容性和可靠性进行检查，检查结果应符合 6.5.4～6.5.6 的要求。</p>
+</div><div id="_b268ec32-55c0-d64e-6498-f265ea36fb7a"><h3><span class="caption-label">7<span class="number-delim">.</span>7<span class="number-delim">.</span>4</span><span class="caption-delim">  </span>其他硬件</h3><p id="_d4d71b95-5091-657d-8fed-22d411279ea8">对被检测设备的环境适应性、电磁兼容性和可靠性进行检查，检查结果应符合 6.5.4.～6.5.6 的要求。</p>
 </div></div></div><div id="_912811a9-cecb-60aa-1de4-802ebe069a2b"><h1><span class="caption-label">8</span><span class="caption-delim">  </span>判定规则</h1><p id="_c93af9e0-2447-3f0c-2b53-8e6a2c99aa22">本文件中，7.4、7.6(除 7.6.1.2)和 7.7(除 7.7.4)外的任意一项不合格，判定为产品密码检测不合格。</p>
 </div></main>
 
@@ -2979,7 +3202,7 @@ h1.gb-cover-title::after {
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 13:07</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> &mdash; 2026-12-19 17:51</span>
   </div>
 </footer>
 

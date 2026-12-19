@@ -2452,51 +2452,238 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <style id="sinocrypt-site-nav-style">
 #sinocrypt-site-nav {
   position: relative; z-index: 80;
-  background: var(--color-bg-light, #fafbff);
-  border-bottom: 1px solid var(--color-border, #e0e2ee);
-  font-family: var(--font-sans, "Noto Sans SC", sans-serif);
-  color: var(--color-text, #1a1a2e);
+  background: var(--sc-paper, #f4efe3);
+  border-bottom: 1px solid var(--sc-rule, rgba(20, 22, 27, 0.14));
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  color: var(--sc-ink, #14161b);
   font-size: .8rem;
 }
 #sinocrypt-site-nav .sn-inner {
-  max-width: 1440px; margin: 0 auto; padding: .5rem 1.1rem;
+  max-width: 1440px; margin: 0 auto; padding: .45rem 1.1rem;
   display: flex; align-items: center; gap: .8rem; flex-wrap: wrap;
 }
-#sinocrypt-site-nav a { color: var(--color-text-light, #4a4a6a); text-decoration: none; }
-#sinocrypt-site-nav a:hover { color: var(--color-text, #1a1a2e); text-decoration: underline; }
-#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--color-text, #1a1a2e); outline-offset: 2px; border-radius: 3px; }
+#sinocrypt-site-nav a { color: var(--sc-ink-2, #4a4f5b); text-decoration: none; }
+#sinocrypt-site-nav a:hover { color: var(--sc-seal, #c8102e); }
+#sinocrypt-site-nav a:focus-visible { outline: 2px solid var(--sc-seal, #c8102e); outline-offset: 2px; border-radius: 3px; }
 #sinocrypt-site-nav .sn-brand {
-  display: inline-flex; align-items: center; gap: .45rem; font-weight: 700;
-  color: var(--color-text, #1a1a2e); letter-spacing: .01em; font-size: .9rem;
+  display: inline-flex; align-items: center; gap: .5rem; font-weight: 700;
+  color: var(--sc-ink, #14161b); letter-spacing: -.01em; font-size: 1.05rem;
+  font-family: "Fraunces", "Noto Serif SC", Georgia, serif;
 }
-#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-brand:hover { text-decoration: none; color: var(--sc-ink, #14161b); }
 #sinocrypt-site-nav .sn-seal {
-  display: inline-flex; width: 1.65rem; height: 1.65rem; align-items: center; justify-content: center;
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
-  border-radius: 6px; font-family: serif; font-size: .9rem; font-weight: 600; line-height: 1;
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
+  background: var(--sc-seal, #c8102e); color: #fff;
+  border-radius: 5px; font-family: "Noto Serif SC", serif; font-size: .8rem; font-weight: 900; line-height: 1;
+  transform: rotate(-3deg);
 }
-#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--color-text-muted, #8888a0); }
+#sinocrypt-site-nav .sn-crumbs { display: inline-flex; align-items: center; gap: .4rem; color: var(--sc-ink-3, #767b87); }
 #sinocrypt-site-nav .sn-sep { opacity: .45; }
-#sinocrypt-site-nav .sn-code { color: var(--color-text, #1a1a2e); font-weight: 600; white-space: nowrap; }
+#sinocrypt-site-nav .sn-code {
+  color: var(--sc-ink, #14161b); font-weight: 500; white-space: nowrap;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: .78rem;
+}
 #sinocrypt-site-nav .sn-gap { flex: 1 1 0; }
 #sinocrypt-site-nav .sn-variants {
   display: inline-flex; gap: 2px; padding: 2px;
-  border: 1px solid var(--color-border, #e0e2ee); border-radius: 999px;
-  background: var(--color-bg, #fff);
+  border: 1px solid var(--sc-rule-strong, rgba(20, 22, 27, 0.3)); border-radius: 999px;
+  background: var(--sc-panel, #fcf9f1);
 }
-#sinocrypt-site-nav .sn-variants a { padding: .22rem .7rem; border-radius: 999px; font-size: .74rem; white-space: nowrap; }
+#sinocrypt-site-nav .sn-variants a { padding: .2rem .65rem; border-radius: 999px; font-size: .72rem; white-space: nowrap; }
 #sinocrypt-site-nav .sn-variants a[aria-current="page"] {
-  background: var(--color-text, #111); color: var(--color-bg, #fff);
+  background: var(--sc-ink, #14161b); color: var(--sc-paper, #f4efe3);
 }
-#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; }
+#sinocrypt-site-nav .sn-variants a[aria-current="page"]:hover { text-decoration: none; color: var(--sc-paper, #f4efe3); }
 #sinocrypt-site-nav .sn-links { display: inline-flex; gap: .85rem; white-space: nowrap; }
 @media (max-width: 640px) {
   #sinocrypt-site-nav .sn-links { display: none; }
-  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .45rem .8rem; }
+  #sinocrypt-site-nav .sn-inner { gap: .5rem; padding: .4rem .8rem; }
   #sinocrypt-site-nav .sn-crumbs .sn-sep,
   #sinocrypt-site-nav .sn-crumbs a:first-child { display: none; }
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+<style id="sinocrypt-doc-theme">
+/* SinoCrypt — Cipher Folio reader theme (paper, ink, seal vermilion). */
+:root {
+  --sc-ink: #14161b;
+  --sc-ink-2: #4a4f5b;
+  --sc-ink-3: #767b87;
+  --sc-paper: #f4efe3;
+  --sc-paper-2: #ece5d6;
+  --sc-panel: #fcf9f1;
+  --sc-rule: rgba(20, 22, 27, 0.14);
+  --sc-rule-strong: rgba(20, 22, 27, 0.3);
+  --sc-seal: #c8102e;
+  --sc-seal-soft: rgba(200, 16, 46, 0.08);
+  --sc-jade: #0e6a4c;
+  --sc-jade-bg: #e2f0e9;
+  --sc-amber: #7a5a00;
+  --sc-amber-bg: #fbf0c9;
+  --sc-amber-rule: #c99600;
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #eae3d4;
+  --mn-accent-light: #f3e2de;
+  --mn-primary-dark: #14161b;
+  --mn-header-bg: #14161b;
+  --mn-cover-bg: #ffffff;
+  --mn-cover-separator: #14161b;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #efe9db;
+
+  --note-bg: #f3e2de;
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(14, 106, 76, 0.07);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: #fbf0c9;
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+
+  --font-body: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html[data-theme="dark"] {
+  --sc-ink: #ece7da;
+  --sc-ink-2: #bab7ac;
+  --sc-ink-3: #8b887f;
+  --sc-paper: #0c0e12;
+  --sc-paper-2: #12151b;
+  --sc-panel: #141820;
+  --sc-rule: rgba(236, 231, 218, 0.14);
+  --sc-rule-strong: rgba(236, 231, 218, 0.32);
+  --sc-seal: #ff6470;
+  --sc-seal-soft: rgba(255, 100, 112, 0.12);
+  --sc-jade: #6fd3a8;
+  --sc-jade-bg: rgba(44, 160, 120, 0.14);
+  --sc-amber: #e8bd55;
+  --sc-amber-bg: rgba(210, 160, 30, 0.14);
+  --sc-amber-rule: rgba(232, 189, 85, 0.5);
+
+  --mn-primary: var(--sc-ink);
+  --mn-accent: var(--sc-seal);
+  --mn-primary-light: #1a1f29;
+  --mn-accent-light: rgba(255, 100, 112, 0.14);
+  --mn-primary-dark: #0c0e12;
+  --mn-header-bg: #0c0e12;
+
+  --color-text: var(--sc-ink);
+  --color-text-light: var(--sc-ink-2);
+  --color-text-muted: var(--sc-ink-3);
+  --color-bg: var(--sc-paper);
+  --color-bg-light: var(--sc-paper-2);
+  --color-border: var(--sc-rule);
+  --color-sidebar-bg: #10131a;
+
+  --note-bg: rgba(255, 100, 112, 0.12);
+  --note-border: var(--sc-seal);
+  --note-color: var(--sc-seal);
+  --example-bg: rgba(44, 160, 120, 0.1);
+  --example-border: var(--sc-jade);
+  --example-color: var(--sc-jade);
+  --admonition-bg: rgba(210, 160, 30, 0.12);
+  --admonition-border: var(--sc-amber-rule);
+  --admonition-color: var(--sc-amber);
+}
+
+/* Display typography */
+h1, h2, h3, h4, h5, h6,
+.toc-heading, .toc-heading *,
+.gb-cover-class, .gb-cover-docid, .gb-cover-title, .gb-cover-title-other {
+  font-family: "Fraunces", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif !important;
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+h1, h2 { text-wrap: balance; }
+
+.doc-content a {
+  color: var(--sc-seal);
+  text-decoration-color: color-mix(in srgb, var(--sc-seal) 40%, transparent);
+  text-underline-offset: 3px;
+}
+.doc-content a:hover { color: var(--sc-seal); }
+
+.doc-header {
+  background: var(--sc-ink) !important;
+  color: var(--sc-paper);
+}
+html[data-theme="dark"] .doc-header { background: #0c0e12 !important; }
+
+.toc-sidebar { border-right-color: var(--sc-rule); }
+.toc-link.toc-active, [data-theme="dark"] .toc-link.toc-active {
+  background: var(--sc-seal-soft) !important;
+  border-left-color: var(--sc-seal) !important;
+  color: var(--sc-seal) !important;
+}
+[data-theme="dark"] .toc-link:hover { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] .toc-link.toc-active { background: var(--sc-seal-soft) !important; color: var(--sc-seal) !important; }
+[data-theme="dark"] .toc-level-1 > .toc-link { color: var(--sc-ink); }
+[data-theme="dark"] .toc-heading { color: var(--sc-ink); }
+[data-theme="dark"] .toc-header { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 { color: var(--sc-ink); }
+[data-theme="dark"] code { background: var(--mn-primary-light); color: #ece7da; }
+[data-theme="dark"] blockquote { color: var(--sc-ink-2); }
+[data-theme="dark"] .doc-content table caption { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink); }
+[data-theme="dark"] th { background: var(--mn-primary-light); color: var(--sc-ink); }
+[data-theme="dark"] td { border-color: var(--sc-rule); }
+[data-theme="dark"] tr:nth-child(even) td { background: var(--sc-paper-2); }
+[data-theme="dark"] tr:hover td { background: var(--mn-primary-light); }
+[data-theme="dark"] .sourcecode pre { background: #10131a; border-color: var(--sc-rule); color: #ece7da; }
+[data-theme="dark"] .doc-footer { background: var(--sc-paper-2); border-top-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top { background: var(--sc-paper-2); border-color: var(--sc-rule); color: var(--sc-ink-2); }
+[data-theme="dark"] .back-to-top:hover { background: var(--sc-seal); color: #1a0a0d; border-color: var(--sc-seal); }
+[data-theme="dark"] .search-panel { background: var(--sc-paper-2); }
+[data-theme="dark"] .search-btn { background: var(--mn-primary-light); border-color: var(--sc-rule); }
+[data-theme="dark"] mark.search-match { background: rgba(255, 100, 112, 0.25); box-shadow: 0 0 0 1px rgba(255, 100, 112, 0.5); color: var(--sc-ink); }
+[data-theme="dark"] .theme-intro { background: var(--sc-paper-2); border-color: var(--sc-rule); }
+
+/* The GB cover is a facsimile of the printed page: keep ink-on-paper in
+   every reader theme, including dark. */
+html[data-theme="dark"] .gb-cover, html[data-theme="dark"] .gb-cover * { color: #000; }
+html[data-theme="dark"] .gb-cover .gb-cover-title::after { background: #000; }
+
+/* Disclaimer banner */
+#sinocrypt-disclaimer {
+  font-family: "IBM Plex Sans", "Noto Sans SC", system-ui, sans-serif;
+  padding: 0.7rem 1.25rem;
+  text-align: center;
+  line-height: 1.55;
+  font-size: 0.8rem;
+  border-bottom: 1px solid var(--sc-amber-rule);
+}
+#sinocrypt-disclaimer.sc-disclaimer-caution {
+  background: var(--sc-amber-bg);
+  border-color: var(--sc-amber-rule);
+  color: var(--sc-amber);
+}
+#sinocrypt-disclaimer.sc-disclaimer-official {
+  background: var(--sc-jade-bg);
+  border-color: var(--sc-jade);
+  color: var(--sc-jade);
+}
+#sinocrypt-disclaimer p { margin: 0; }
+#sinocrypt-disclaimer p + p { margin-top: 0.25rem; }
+#sinocrypt-disclaimer .sc-d-strong { font-weight: 600; }
+#sinocrypt-disclaimer .sc-d-note { font-size: 0.92em; opacity: 0.9; }
+#sinocrypt-disclaimer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+</style>
+
 </head>
 <body lang="zh" data-read-time-template="{{ minutes }} min read" class="sc-view-both">
 <div id="sinocrypt-site-nav" role="navigation" aria-label="SinoCrypt site">
@@ -2516,10 +2703,10 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
   </div>
 </div>
 
-<div id="sinocrypt-disclaimer" role="alert" style="background:#fff4ce;border-bottom:3px solid #e0a800;color:#5b4a00;font-family:system-ui,-apple-system,sans-serif;padding:12px 20px;text-align:center;line-height:1.5;">
-<p style="margin:0;font-weight:700;">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
-<p style="margin:.3em 0 0;font-weight:700;">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
-<p style="margin:.3em 0 0;font-size:.9em;">Status: superseded by GM/T 0053-2025 (this is a translation of the GM/T 0053-2016 edition).</p><p style="margin:.3em 0 0;font-size:.9em;">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/6aef9b0ebc32791ec46d5eac4532a429">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0053-2016</a> · <a href="https://www.oscca.gov.cn/sca/xwdt/2026-01/05/content_1061311.shtml">publication announcement (发布公告)</a></p></div>
+<div id="sinocrypt-disclaimer" class="sc-disclaimer sc-disclaimer-caution" role="alert">
+<p class="sc-d-strong">⚠ Unofficial translation — unofficially published for reference purposes only. SinoCrypt assumes no responsibility for inaccuracies; this document is not a substitute for the official standard, and in case of doubt the official Chinese text prevails.</p>
+<p class="sc-d-strong">⚠ 非官方翻译，非官方发布，仅供参考。本站对翻译不准确之处不承担任何责任；不能替代官方标准，如有疑义，以中文正式标准文本为准。</p>
+<p class="sc-d-note">Status: superseded by GM/T 0053-2025 (this is a translation of the GM/T 0053-2016 edition).</p><p class="sc-d-note">Official source (官方标准来源): <a href="https://hbba.sacinfo.org.cn/stdDetail/6aef9b0ebc32791ec46d5eac4532a429">全国标准信息公共服务平台 (hbba.sacinfo.org.cn) — GM/T 0053-2016</a> · <a href="https://www.oscca.gov.cn/sca/xwdt/2026-01/05/content_1061311.shtml">publication announcement (发布公告)</a></p></div>
 
 
 <a href="#doc-content" class="skip-nav">Skip to content</a>
@@ -2619,7 +2806,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <li class="toc-list-item toc-tables" style="display:none"><a href="#_a1e4b051-1e9d-fea1-5752-ca7279d567fe" class="toc-link" data-target="_a1e4b051-1e9d-fea1-5752-ca7279d567fe">表7</a></li>
 
-<li class="toc-list-item toc-tables" style="display:none"><a href="#_b8773bae-fd6d-3309-657a-3eaa3f9dfd55" class="toc-link" data-target="_b8773bae-fd6d-3309-657a-3eaa3f9dfd55">表8　表 4 对称算法加密，明文</a></li>
+<li class="toc-list-item toc-tables" style="display:none"><a href="#_bc02f8f2-8988-d8ba-7d14-e03d5841b59b" class="toc-link" data-target="_bc02f8f2-8988-d8ba-7d14-e03d5841b59b">表8　表 4 对称算法加密，明文</a></li>
 
 <li class="toc-list-item toc-tables" style="display:none"><a href="#_09a815d6-eabe-2e3c-dcfd-43c55a7d6ad2" class="toc-link" data-target="_09a815d6-eabe-2e3c-dcfd-43c55a7d6ad2">表9</a></li>
 
@@ -2716,7 +2903,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 
 
-<li class="toc-level-1"><a href="#_15320543-d29d-18ff-9444-c0542ed52c3e" class="toc-link" data-target="_15320543-d29d-18ff-9444-c0542ed52c3e">前　言</a></li>
+<li class="toc-level-1"><a href="#_a5fe9a97-54b0-647c-edb9-f86c94468f7f" class="toc-link" data-target="_a5fe9a97-54b0-647c-edb9-f86c94468f7f">前　言</a></li>
 
 <li class="toc-level-1"><a href="#_d69d6f96-9788-18b5-bda0-ca1374572f0b" class="toc-link" data-target="_d69d6f96-9788-18b5-bda0-ca1374572f0b">目　次</a></li>
 
@@ -2724,13 +2911,13 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <li class="toc-level-1"><a href="#_d39a378d-ca3e-ab58-2dd9-89e02a3122db" class="toc-link" data-target="_d39a378d-ca3e-ab58-2dd9-89e02a3122db">2 规范性引用文件</a></li>
 
-<li class="toc-level-1"><a href="#_dbd245dd-0b9f-251a-87cc-d429ef1d9190" class="toc-link" data-target="_dbd245dd-0b9f-251a-87cc-d429ef1d9190">3 目　次</a></li>
+<li class="toc-level-1"><a href="#_3394e819-e2f9-7aab-640e-95026dd8df34" class="toc-link" data-target="_3394e819-e2f9-7aab-640e-95026dd8df34">3 目　次</a></li>
 
-<li class="toc-level-1"><a href="#_486bde0f-db28-452c-62b6-b3371bdd572a" class="toc-link" data-target="_486bde0f-db28-452c-62b6-b3371bdd572a">4 前　言</a></li>
+<li class="toc-level-1"><a href="#_0ed83582-e571-abc3-fdae-cd4288db90e3" class="toc-link" data-target="_0ed83582-e571-abc3-fdae-cd4288db90e3">4 前　言</a></li>
 
 <li class="toc-level-1"><a href="#_b5c87e8d-b413-9d68-2129-8f931fa522e0" class="toc-link" data-target="_b5c87e8d-b413-9d68-2129-8f931fa522e0">5 引　言</a></li>
 
-<li class="toc-level-1"><a href="#_d8e10ef0-5e77-b6f5-2f1d-4a4634d1d576" class="toc-link" data-target="_d8e10ef0-5e77-b6f5-2f1d-4a4634d1d576">6 术语和定义</a></li>
+<li class="toc-level-1"><a href="#_27e1532f-8b3d-8af5-d88a-7788b749c4d8" class="toc-link" data-target="_27e1532f-8b3d-8af5-d88a-7788b749c4d8">6 术语和定义</a></li>
 
 <li class="toc-level-1"><a href="#_0d3e90ab-fce0-640c-372e-1790516fe2ab" class="toc-link" data-target="_0d3e90ab-fce0-640c-372e-1790516fe2ab">7 缩略语</a></li>
 
@@ -2744,7 +2931,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <li class="toc-level-2"><a href="#_2cf2b089-1632-8c91-af98-d1d32b402261" class="toc-link" data-target="_2cf2b089-1632-8c91-af98-d1d32b402261">8.4 对安全通道的基本要求</a></li>
 
-<li class="toc-level-1"><a href="#_ba00bdc9-85fb-c02e-1425-3fdf40fd3c07" class="toc-link" data-target="_ba00bdc9-85fb-c02e-1425-3fdf40fd3c07">9 密码设备远程监控与合规性检验的接口数据</a></li>
+<li class="toc-level-1"><a href="#_69e0388e-0367-3963-b6c3-d9ca2bbb25f8" class="toc-link" data-target="_69e0388e-0367-3963-b6c3-d9ca2bbb25f8">9 密码设备远程监控与合规性检验的接口数据</a></li>
 
 <li class="toc-level-2"><a href="#_79fabdec-61da-bbcd-8351-45ccfa7298c4" class="toc-link" data-target="_79fabdec-61da-bbcd-8351-45ccfa7298c4">9.1 密码设备远程监控</a></li>
 
@@ -2754,19 +2941,19 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 <li class="toc-level-3"><a href="#_76479fc3-e12d-81bd-5e54-d6d8c3427e48" class="toc-link" data-target="_76479fc3-e12d-81bd-5e54-d6d8c3427e48">9.1.3 返回监控信息的消息格式</a></li>
 
-<li class="toc-level-2"><a href="#_72ced401-42f4-f286-d759-d09f16d561ec" class="toc-link" data-target="_72ced401-42f4-f286-d759-d09f16d561ec">9.2 设备合规性检验</a></li>
+<li class="toc-level-2"><a href="#_3f7dfd11-eebe-1d35-a216-d855377d2d3c" class="toc-link" data-target="_3f7dfd11-eebe-1d35-a216-d855377d2d3c">9.2 设备合规性检验</a></li>
 
 <li class="toc-level-3"><a href="#_4a6197fb-2c73-e724-9daf-c40b55ff383c" class="toc-link" data-target="_4a6197fb-2c73-e724-9daf-c40b55ff383c">9.2.1 设备合规性检验概述</a></li>
 
 <li class="toc-level-3"><a href="#_2f7c33be-739d-0164-b864-ee97a3b10b07" class="toc-link" data-target="_2f7c33be-739d-0164-b864-ee97a3b10b07">9.2.2 设备合规性检验消息格式</a></li>
 
-<li class="toc-level-3"><a href="#_3b4641d8-211e-0908-2231-f32fb3242eeb" class="toc-link" data-target="_3b4641d8-211e-0908-2231-f32fb3242eeb">9.2.3 算法有效性校验</a></li>
+<li class="toc-level-3"><a href="#_1e6a1b1e-f004-bf9b-f558-08bbe818cba9" class="toc-link" data-target="_1e6a1b1e-f004-bf9b-f558-08bbe818cba9">9.2.3 算法有效性校验</a></li>
 
-<li class="toc-level-4"><a href="#_6b08bf29-066a-7020-94de-396ccdaf1500" class="toc-link" data-target="_6b08bf29-066a-7020-94de-396ccdaf1500">9.2.3.1 6.2.3.1 发送数据</a></li>
+<li class="toc-level-4"><a href="#_1b435a13-a82d-96d2-0107-83d487bdd5a2" class="toc-link" data-target="_1b435a13-a82d-96d2-0107-83d487bdd5a2">9.2.3.1 6.2.3.1 发送数据</a></li>
 
 <li class="toc-level-5"><a href="#_2b09d6d4-ebca-77b1-0380-9e590ff67c0d" class="toc-link" data-target="_2b09d6d4-ebca-77b1-0380-9e590ff67c0d">9.2.3.1.1 6.2.3.1.1 消息格式</a></li>
 
-<li class="toc-level-5"><a href="#_a700741b-4fa8-2e5b-6123-f63b7dd5eed3" class="toc-link" data-target="_a700741b-4fa8-2e5b-6123-f63b7dd5eed3">9.2.3.1.2 6.2.3.1.2 对称算法</a></li>
+<li class="toc-level-5"><a href="#_f31d9c6d-83a0-1e49-50ee-89bb09441873" class="toc-link" data-target="_f31d9c6d-83a0-1e49-50ee-89bb09441873">9.2.3.1.2 6.2.3.1.2 对称算法</a></li>
 
 <li class="toc-level-5"><a href="#_9f86071a-3b62-a4a2-286b-98142d657bae" class="toc-link" data-target="_9f86071a-3b62-a4a2-286b-98142d657bae">9.2.3.1.3 6.2.3.1.3 非对称算法</a></li>
 
@@ -3080,13 +3267,9 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <hr class="cover-separator">
 </section></div>
 </div>
-<div class="sc-pair" id="_15320543-d29d-18ff-9444-c0542ed52c3e">
+<div class="sc-pair" id="_a5fe9a97-54b0-647c-edb9-f86c94468f7f">
 <div class="sc-lang sc-lang-zh" lang="zh"><div>
 <h1 class="foreword-title">前　言</h1>
-<div id="_a0355ace-3d00-d5bc-a283-bfb1ce9a757a" class="note-block">
-<p id="_fe350bb2-7ed4-c941-16be-f2b963e24868"><span class="note-label">注：</span> 本文档为机器转录草稿，未经人工校对，仅供参考。 This document is a machine-transcribed draft, not yet proofread; for reference only.</p>
-
-</div>
 <p id="_b5ca56e8-f26b-49cb-c035-b273de4a4cf5">本文件由密码行业标准化技术委员会提出。</p>
 <p id="_a9362ca9-464b-28dd-4dc0-44cf4875a4d0">本文件由密码行业标准化技术委员会归口。</p>
 </div></div>
@@ -3144,11 +3327,11 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="en-_54909255-de75-9677-9542-e28022e477b5">GM/T 0050—2016　Cryptographic device management — Device management technical specification</p>
 </div></div>
 </div>
-<div class="sc-pair" id="_dbd245dd-0b9f-251a-87cc-d429ef1d9190">
+<div class="sc-pair" id="_3394e819-e2f9-7aab-640e-95026dd8df34">
 <div class="sc-lang sc-lang-zh" lang="zh"><div>
 <h1>
 <span class="caption-label">3</span><span class="caption-delim">  </span>目　次</h1>
-<p id="_d50999f0-d832-823a-7d17-e48ae21db379">前言引言 1 范围 2 规范性引用文件 3 术语和定义 4 缩略语 5 密码设备管理应用体系 5.1 体系结构 5.2 对密码设备的基本要求 5.3 对管理代理的基本要求 5.4 对安全通道的基本要求 6 密码设备远程监控与合规性检验的接口数据 6.1 密码设备远程监控 6.1.1 远程监控消息格式 6.1.2 请求监控信息的消息格式 6.1.3 返回监控信息的消息格式 6.2 设备合规性检验 6.2.1 设备合规性检验概述 6.2.2 设备合规性检验消息格式 6.2.3 算法有效性校验 6.2.4 设备自检</p>
+<p id="_bdea7f73-afd7-8b7a-6892-6741d09876f1">前言引言 1 范围 2 规范性引用文件 3 术语和定义 4 缩略语 5 密码设备管理应用体系 5.1 体系结构 5.2 对密码设备的基本要求 5.3 对管理代理的基本要求 5.4 对安全通信的基本要求 6 密码设备远程监控与合规性检验的接口数据 6.1 密码设备远程监控 6.1.1 远程监控消息格式 6.1.2 请求监控信息的消息格式 6.1.3 返回监控信息的消息格式 6.2 设备合规性检验 6.2.1 设备合规性检验概述 6.2.2 设备合规性检验消息格式 6.2.3 算法有效性校验 6.2.4 设备自检</p>
 </div></div>
 <div class="sc-lang sc-lang-en" lang="en"><div id="en-_a85f0430-2817-a8f9-1b71-114b21746f9c">
 <h1>
@@ -3156,7 +3339,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="en-_a09fc4f9-4629-7259-6ddd-335629a9e5c0">Foreword Introduction 1 Scope 2 Normative references 3 Terms and definitions 4 Abbreviated terms 5 Cryptographic device management application system 5.1 Architecture 5.2 Basic requirements for cryptographic devices 5.3 Basic requirements for management agents 5.4 Basic requirements for security tunnels 6 Interface data for remote monitoring and compliance inspection of cryptographic devices 6.1 Remote monitoring of cryptographic devices 6.1.1 Remote monitoring message format 6.1.2 Message format for requesting monitoring information 6.1.3 Message format for returning monitoring information 6.2 Device compliance inspection 6.2.1 Overview of device compliance inspection 6.2.2 Message format for device compliance inspection 6.2.3 Algorithm validity verification 6.2.4 Device self-test</p>
 </div></div>
 </div>
-<div class="sc-pair" id="_486bde0f-db28-452c-62b6-b3371bdd572a">
+<div class="sc-pair" id="_0ed83582-e571-abc3-fdae-cd4288db90e3">
 <div class="sc-lang sc-lang-zh" lang="zh"><div>
 <h1>
 <span class="caption-label">4</span><span class="caption-delim">  </span>前　言</h1>
@@ -3169,7 +3352,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="_ca9c2367-4b36-8022-9d15-9aa49b713566">本标准凡涉及密码算法相关内容，按国家有关法规实施。</p>
 <p id="_1e1f7020-f8d5-e830-b11b-ce472e060a8f">本标准由密码行业标准化技术委员会提出并归口。</p>
 <p id="_5052ea05-3903-810a-f108-4d8d72aa0101">本标准起草单位：上海信息安全工程技术研究中心、上海信昊信息科技有限公司、卫士通信息产业股份有限公司、上海交通大学信息安全学院、上海鹏越惊虹信息技术发展有限公司、上海天融信网络安全技术有限公司、上海华堂网络有限公司。</p>
-<p id="_fe67e080-21bc-6103-0572-b44dc6c4d381">本标准主要起草人：王隽、袁峰、李健、田立、黄志荣、廖烨、邹劭、潘淑媛、药乐、吕明忠、王贺刚、王善义、张元臣、周志洪、李俊山、潘利民。</p>
+<p id="_35f6a68e-8f43-4eb2-f37d-2a2476dff576">本标准主要起草人：王隽、袁峰、李高健、田立、黄志荣、廖烨、邹铷、潘淑媛、药乐、吕明忠、王贺刚、王善义、张元臣、周志洪、李俊山、潘利民。</p>
 </div></div>
 <div class="sc-lang sc-lang-en" lang="en"><div id="en-_fbf6ed40-7a98-322e-19da-46e20681630f">
 <h1>
@@ -3198,7 +3381,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="en-_07018c4f-aff2-97dd-aa25-579ac0221ee0">Based on the cryptographic device management platform architecture in GM/T 0050 Cryptographic device management — Device management technical specification, this standard proposes interface data specifications for management applications such as remote monitoring of cryptographic devices and device compliance inspection, and defines the message transmission format between management applications and cryptographic devices. The security tunnel adopted by this standard is established in accordance with the management application interface in GM/T 0050; for related content, refer to GM/T 0050.</p>
 </div></div>
 </div>
-<div class="sc-pair" id="_d8e10ef0-5e77-b6f5-2f1d-4a4634d1d576">
+<div class="sc-pair" id="_27e1532f-8b3d-8af5-d88a-7788b749c4d8">
 <div class="sc-lang sc-lang-zh" lang="zh"><div>
 <h1>
 <span class="caption-label">6</span><span class="caption-delim">  </span>术语和定义</h1>
@@ -3211,11 +3394,11 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <p id="_ff214149-7e24-fcb3-767a-802304dcfafb">可以接受设备管理操作的密码设备，如网络密码机、应用密码机/卡，不包括智能密码终端、密码芯片等部件级设备。</p>
 <p id="_9e2b3020-4ed5-ac55-2a28-b686f29035aa">注：改写 GM/T 0050—2016，定义 3.1。</p>
 </div>
-<div id="term-设备证书-device-certificate" data-term-name="设备证书　" data-term-definition="可以标识密码设备身份数字信息，包括密码设备的基本信息、设备公钥信息及其他补充信息等。设备证书由设备管理平台签发。注：改写 GM/T 0050—2016，定义 3.2。">
+<div id="term-设备证书-device-certificate" data-term-name="设备证书　" data-term-definition="可以标识密码设备身份的数字信息，包括密码设备的基本信息、设备公钥信息及其他补充信息等。设备证书由设备管理平台签发。注：改写 GM/T 0050—2016，定义 3.2。">
 <h2 class="TermNum"><span class="caption-label">6<span class="number-delim">.</span>2</span></h2>
 <p><strong>设备证书　</strong></p>
 <p><strong>　device certificate</strong></p>
-<p id="_fc7aead2-85fd-86d4-8593-b857a2bf25ad">可以标识密码设备身份数字信息，包括密码设备的基本信息、设备公钥信息及其他补充信息等。设备证书由设备管理平台签发。</p>
+<p id="_cb61f137-48b5-2e74-f1ee-9724a7b4deea">可以标识密码设备身份的数字信息，包括密码设备的基本信息、设备公钥信息及其他补充信息等。设备证书由设备管理平台签发。</p>
 <p id="_902323a2-0d0b-73a9-6ae1-417f64493cdf">注：改写 GM/T 0050—2016，定义 3.2。</p>
 </div>
 <div id="term-安全通道-security-tunnels" data-term-name="安全通道　" data-term-definition="通过设备管理中心与密码设备管理代理之间的通信协议建立起来的安全连接，目的是为设备管理应用与密码设备之间的信息交互提供机密性和完整性保护。［GM/T 0050—2016，定义 3.3］">
@@ -3399,7 +3582,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 </div>
 </div></div>
 </div>
-<div class="sc-pair" id="_ba00bdc9-85fb-c02e-1425-3fdf40fd3c07">
+<div class="sc-pair" id="_69e0388e-0367-3963-b6c3-d9ca2bbb25f8">
 <div class="sc-lang sc-lang-zh" lang="zh"><div>
 <h1>
 <span class="caption-label">9</span><span class="caption-delim">  </span>密码设备远程监控与合规性检验的接口数据</h1>
@@ -3642,7 +3825,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 </ul>
 </div>
 </div>
-<div id="_72ced401-42f4-f286-d759-d09f16d561ec">
+<div id="_3f7dfd11-eebe-1d35-a216-d855377d2d3c">
 <h2>
 <span class="caption-label">9<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>设备合规性检验</h2>
 <div id="_4a6197fb-2c73-e724-9daf-c40b55ff383c">
@@ -3732,10 +3915,10 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 </ul>
 </div>
-<div id="_3b4641d8-211e-0908-2231-f32fb3242eeb">
+<div id="_1e6a1b1e-f004-bf9b-f558-08bbe818cba9">
 <h3>
 <span class="caption-label">9<span class="number-delim">.</span>2<span class="number-delim">.</span>3</span><span class="caption-delim">  </span>算法有效性校验</h3>
-<div id="_6b08bf29-066a-7020-94de-396ccdaf1500">
+<div id="_1b435a13-a82d-96d2-0107-83d487bdd5a2">
 <h4>
 <span class="caption-label">9<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>1</span><span class="caption-delim">  </span>6.2.3.1 发送数据</h4>
 <div id="_2b09d6d4-ebca-77b1-0380-9e590ff67c0d">
@@ -3874,14 +4057,14 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 
 </ul>
 </div>
-<div id="_a700741b-4fa8-2e5b-6123-f63b7dd5eed3">
+<div id="_f31d9c6d-83a0-1e49-50ee-89bb09441873">
 <h5>
 <span class="caption-label">9<span class="number-delim">.</span>2<span class="number-delim">.</span>3<span class="number-delim">.</span>1<span class="number-delim">.</span>2</span><span class="caption-delim">  </span>6.2.3.1.2 对称算法</h5>
 <p id="_e38864b5-6569-d6d1-06f5-2326ae769987">a) 对称算法加密明文，标准数据组合为明文，对应返回值为密文和密钥，定义格式如表 4 所示。</p>
 <div class="table-scroll-wrapper">
   <div class="table-caption">
 <span class="caption-label"><span class="element-label">表</span>8</span><span class="caption-delim">　</span>表 4 对称算法加密，明文</div>
-<table id="_b8773bae-fd6d-3309-657a-3eaa3f9dfd55" class="table-block">
+<table id="_bc02f8f2-8988-d8ba-7d14-e03d5841b59b" class="table-block">
   
   <col style="width: 12.5%">
 <col style="width: 12.5%">
@@ -3899,9 +4082,10 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <th><p>4字节</p></th>
 <th><p>4字节</p></th>
 <th><p>4字节</p></th>
-<th><p>4字节</p></th>
+<th></th>
 </tr></thead>
   <tbody><tr>
+<td></td>
 <td><p>包类型0×93</p></td>
 <td><p>请求设备ID</p></td>
 <td><p>数据方向0x00</p></td>
@@ -3909,7 +4093,6 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <td><p>方案长度</p></td>
 <td><p>算法标识</p></td>
 <td><p>明文长度</p></td>
-<td><p>明文内容</p></td>
 </tr></tbody>
   
 </table>
@@ -3943,7 +4126,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 </table>
 </div>
 <p id="_0653125f-77b8-2f2b-c35d-b248a46e4743">其中：</p>
-<ul id="_a148f831-5808-1ce5-cf6b-097ee1bb9b74" class="mn-labeled-list">
+<ul id="_3ae2c946-cd27-e2ab-220b-418dc6a7379b" class="mn-labeled-list">
   <li id="_5ab53168-cd27-bfa6-2821-268efa2cb9f8">
 <span class="li-label">—</span><p id="_b70de28a-708e-565a-e6f1-1b415a0c85e8">类型 0×93 是发送数据的标识；</p>
 
@@ -3968,8 +4151,8 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 <span class="li-label">—</span><p id="_1b0f8340-220a-6b0d-babb-311846f57bbc">密码算法标识遵循 GM/T 0006—2012；</p>
 
 </li>
-<li id="_6919fede-0916-40c7-f386-024030017fcb">
-<span class="li-label">—</span><p id="_9ef309f7-5121-98be-3663-b170c5570122">明文长度指明文内容的字节数；</p>
+<li id="_2234e1e0-2eb7-d786-5b1b-84697d856cdc">
+<span class="li-label">—</span><p id="_80309b33-0d89-643f-65fd-67746b6ae45e">明文长度指示明文内容的字节数；</p>
 
 </li>
 <li id="_1f3a55f0-3866-c20f-6892-15af2a99e9c6">
@@ -9173,7 +9356,7 @@ body:not(.sc-view-en) .toc-nav .sc-toc-en { display: none !important; }
 </svg>
 </span>
     
-    <span class="footer-text">Generated by <strong>SinoCrypt</strong> — 2026-12-19 13:22</span>
+    <span class="footer-text">Generated by <strong>SinoCrypt</strong> — 2026-12-19 18:07</span>
   </div>
 </footer>
 
