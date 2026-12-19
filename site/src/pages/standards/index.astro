@@ -1,6 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
-import { standards, hasDocs, filesFor, familyOrder, code } from "../../lib/catalog";
+import { standards, hasDocs, filesFor, familyOrder, familyLabel, code } from "../../lib/catalog";
 
 const published = standards.filter(hasDocs);
 const placeholders = standards.filter((s) => s.placeholder && !hasDocs(s));
@@ -20,167 +20,224 @@ const quickLinks = (id: string) => {
 ---
 
 <Base title="Standards 标准 — SinoCrypt" active="standards" page="standards">
-  <section class="max-w-6xl mx-auto px-6 pt-12 pb-4">
-    <h1 class="font-display t-title rise" data-l10n-id="std-title">Standards</h1>
-    <p class="mt-2 max-w-3xl text-sm rise rise-1" style="color: var(--text-2)" data-l10n-id="std-lead">Chinese commercial cryptography standards, published bilingually. Green marks the committee's official English text; yellow marks an unofficial translation. Superseded editions stay published for reference alongside their replacements.</p>
+  <section class="wrap page-head">
+    <p class="eyebrow rise" data-l10n-id="std-eyebrow">Catalogue</p>
+    <h1 class="t-title mt-2 rise rise-1" data-l10n-id="std-title">Standards</h1>
+    <p class="section-lede rise rise-2" data-l10n-id="std-lead">Chinese commercial cryptography standards, published bilingually. Green marks the committee's official English text; yellow marks an unofficial translation. Superseded editions stay published for reference alongside their replacements.</p>
   </section>
 
-  <section class="max-w-6xl mx-auto px-6 pt-4 pb-2">
-    <div class="surface p-4 flex flex-wrap items-end gap-4 text-sm" role="search" aria-label="Filter standards" data-l10n-aria-id="std-filter-region">
-      <label class="flex flex-col gap-1">
-        <span class="t-caption" data-l10n-id="std-filter-search">Search standards</span>
-        <input id="std-search" type="search" autocomplete="off" aria-label="Search standards" data-l10n-aria-id="std-filter-search" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text); min-width: 12rem;" />
-      </label>
-      <label class="flex flex-col gap-1">
-        <span class="t-caption" data-l10n-id="std-filter-algo">Algorithm</span>
-        <select id="std-algo" aria-label="Algorithm" data-l10n-aria-id="std-filter-algo" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
-          <option value="" data-l10n-id="std-filter-all-algo">All algorithms</option>
-          {groups.map((g) => g.family === "related"
-            ? <option value="related" data-l10n-id="family-related">Application and management standards</option>
-            : <option value={g.family}>{g.family}</option>)}
-        </select>
-      </label>
-      <label class="flex flex-col gap-1">
-        <span class="t-caption" data-l10n-id="std-filter-type">Type</span>
-        <select id="std-type" aria-label="Type" data-l10n-aria-id="std-filter-type" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
-          <option value="" data-l10n-id="std-filter-all-types">All types</option>
-          <option value="GM/T" data-l10n-id="std-filter-type-gm">GM/T — industry standard</option>
-          <option value="GB/T" data-l10n-id="std-filter-type-gb">GB/T — national standard</option>
-        </select>
-      </label>
-      <label class="flex flex-col gap-1">
-        <span class="t-caption" data-l10n-id="std-filter-status">Status</span>
-        <select id="std-status" aria-label="Status" data-l10n-aria-id="std-filter-status" class="px-2 py-1.5 rounded-md border text-sm" style="background: var(--layer-2); border-color: var(--stroke-strong); color: var(--text);">
-          <option value="" data-l10n-id="std-filter-all-status">All</option>
-          <option value="current" data-l10n-id="status-current">Current</option>
-          <option value="superseded" data-l10n-id="status-superseded">Superseded</option>
-        </select>
-      </label>
-      <button id="std-reset" type="button" class="px-3 py-1.5 rounded-md border text-sm" style="border-color: var(--stroke-strong); color: var(--text-2);" data-l10n-id="std-filter-reset">Reset</button>
-      <p id="std-noresults" class="hidden w-full m-0 t-caption" data-l10n-id="std-filter-none" role="status" aria-live="polite">No standards match these filters.</p>
+  <section class="wrap" id="catalog">
+    <div class="std-toolbar" role="search" aria-label="Filter standards" data-l10n-aria-id="std-filter-region">
+      <div class="search-field">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" /><path d="m20 20-3.6-3.6" />
+        </svg>
+        <input id="std-search" type="search" autocomplete="off" aria-label="Search standards" data-l10n-aria-id="std-filter-search" placeholder="Search standards" data-l10n-placeholder-id="std-filter-search" />
+      </div>
+      <div class="chip-row" role="group" aria-label="Algorithm" data-l10n-aria-id="std-filter-algo">
+        <button type="button" class="chip" data-family="" aria-pressed="true" data-l10n-id="std-filter-all-algo">All algorithms</button>
+        {groups.map((g) => (
+          <button type="button" class="chip" data-family={g.family} aria-pressed="false" data-l10n-id={`family-${g.family}`}>
+            {familyLabel[g.family].en}
+          </button>
+        ))}
+      </div>
+      <select id="std-type" class="toolbar-select" aria-label="Type" data-l10n-aria-id="std-filter-type">
+        <option value="" data-l10n-id="std-filter-all-types">All types</option>
+        <option value="GM/T" data-l10n-id="std-filter-type-gm">GM/T — industry standard</option>
+        <option value="GB/T" data-l10n-id="std-filter-type-gb">GB/T — national standard</option>
+      </select>
+      <select id="std-status" class="toolbar-select" aria-label="Status" data-l10n-aria-id="std-filter-status">
+        <option value="" data-l10n-id="std-filter-all-status">All</option>
+        <option value="current" data-l10n-id="status-current">Current</option>
+        <option value="superseded" data-l10n-id="status-superseded">Superseded</option>
+      </select>
+      <button id="std-reset" class="toolbar-reset" type="button" data-l10n-id="std-filter-reset">Reset</button>
+      <span class="result-count" aria-live="polite">
+        <span id="std-count">{published.length}</span> <span data-l10n-id="unit-standards">standards</span>
+      </span>
     </div>
+    <p id="std-noresults" class="std-empty" role="status" data-l10n-id="std-filter-none">No standards match these filters.</p>
   </section>
 
   {
     groups.map((group) => (
-      <section class="max-w-6xl mx-auto px-6 pt-8" data-group={group.family}>
-        <h2 class="font-display t-subtitle mb-3 pb-2 border-b" style="border-color: var(--stroke-strong)" data-l10n-id={`family-${group.family}`}>
-          {group.family}
-        </h2>
-        <div class="surface overflow-hidden">
-          <table class="fluent-table">
-            <thead>
-              <tr>
-                <th scope="col" data-l10n-id="std-th-code">Standard</th>
-                <th scope="col" data-l10n-id="std-th-zh">中文标题</th>
-                <th scope="col" data-l10n-id="std-th-en">English title</th>
-                <th scope="col" data-l10n-id="std-th-status">Status</th>
-                <th scope="col" data-l10n-id="std-th-read">Read</th>
-              </tr>
-            </thead>
-            <tbody>
-              {group.items.map((s) => {
-                const q = quickLinks(s.id);
-                return (
-                  <tr data-family={s.family} data-prefix={s.prefix} data-status={s.status} data-search={`${code(s)} ${s["title-zh"] ?? ""} ${s["title-en"] ?? ""}`.toLowerCase()}>
-                    <td class="whitespace-nowrap">
-                      <a href={`/standards/${s.id}/`} class="font-medium mono hover:text-[var(--accent)]">{code(s)}</a>
-                    </td>
-                    <td lang="zh-Hans">{s["title-zh"] || "—"}</td>
-                    <td>{s["title-en"] || "—"}</td>
-                    <td class="text-xs">
-                      <span class:list={["badge", s.status === "current" ? "badge-current" : "badge-superseded"]} data-l10n-id={`status-${s.status}`}>
-                        {s.status}
-                      </span>
-                      {s["superseded-by"] && <div class="mt-1 t-caption">→ {s["superseded-by"]}</div>}
-                    </td>
-                    <td class="text-xs whitespace-nowrap">
-                      {q.bi && <a href={`/standards/${s.id}/${q.bi}`} class="font-semibold mr-2" style="color: var(--accent)">中/EN</a>}
-                      {q.zh && <a href={`/standards/${s.id}/${q.zh}`} class="mr-2" style="color: var(--fluent)">中文</a>}
-                      {q.en && <a href={`/standards/${s.id}/${q.en}`} style="color: var(--fluent)">EN</a>}
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+      <section class="wrap std-section" data-group={group.family}>
+        <div class="std-family-head">
+          <h2 class="t-subtitle" data-l10n-id={`family-${group.family}`}>
+            {familyLabel[group.family].en}
+          </h2>
+          <span class="std-family-count">
+            {group.items.length} <span data-l10n-id="unit-standards">standards</span>
+          </span>
         </div>
+        <ul class="std-list">
+          {group.items.map((s) => {
+            const q = quickLinks(s.id);
+            return (
+              <li
+                class="std-item"
+                data-family={s.family}
+                data-prefix={s.prefix}
+                data-status={s.status}
+                data-search={`${code(s)} ${s["title-zh"] ?? ""} ${s["title-en"] ?? ""}`.toLowerCase()}
+              >
+                <a class="std-code" href={`/standards/${s.id}/`}>
+                  {code(s)}
+                </a>
+                <div class="std-titles">
+                  <a class="std-title-zh" href={`/standards/${s.id}/`} lang="zh-Hans">
+                    {s["title-zh"] || "—"}
+                  </a>
+                  <span class="std-title-en">{s["title-en"] || "—"}</span>
+                </div>
+                <div class="std-side">
+                  <div class="std-side-status">
+                    <span class:list={["badge", s.status === "current" ? "badge-current" : "badge-superseded"]} data-l10n-id={`status-${s.status}`}>
+                      {s.status}
+                    </span>
+                    {s["superseded-by"] && <span class="t-caption mono">→ {s["superseded-by"]}</span>}
+                  </div>
+                  <div class="std-read">
+                    {q.bi && (
+                      <a class="bi" href={`/standards/${s.id}/${q.bi}`}>
+                        中/EN
+                      </a>
+                    )}
+                    {q.zh && <a href={`/standards/${s.id}/${q.zh}`}>中文</a>}
+                    {q.en && <a href={`/standards/${s.id}/${q.en}`}>EN</a>}
+                  </div>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
       </section>
     ))
   }
 
   {
     placeholders.length > 0 && (
-      <section class="max-w-6xl mx-auto px-6 pt-12 pb-6">
-        <h2 class="font-display t-subtitle mb-3" data-l10n-id="std-new-h">New editions — text not yet published here</h2>
-        <p class="text-sm mb-4" style="color: var(--text-2)" data-l10n-id="std-new-lead">Announced by the National Cryptography Administration (公告第54号), effective 2026-07-01 unless noted. We will publish bilingual texts as soon as the official documents are available.</p>
-        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <section class="wrap pt-14" id="new-editions">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-l10n-id="std-new-eyebrow">
+              Announced
+            </p>
+            <h2 class="section-title mt-2" data-l10n-id="std-new-h">
+              New editions — text not yet published here
+            </h2>
+          </div>
+        </div>
+        <p class="section-lede mb-6" data-l10n-id="std-new-lead">
+          Announced by the National Cryptography Administration (公告第54号), effective 2026-07-01 unless noted. We will publish
+          bilingual texts as soon as the official documents are available.
+        </p>
+        <div class="new-grid">
           {placeholders.map((s) => (
-            <div class="surface surface-hover p-4">
-              <div class="flex items-start justify-between gap-2">
-                <p class="mono font-medium">{code(s)}</p>
-                <span class="badge badge-new" data-l10n-id="std-new-badge">New</span>
+            <article class="new-card">
+              <div class="flex items-center justify-between gap-2">
+                <a class="mono" href={`/standards/${s.id}/`}>
+                  {code(s)}
+                </a>
+                <span class="badge badge-new" data-l10n-id="std-new-badge">
+                  New
+                </span>
               </div>
-              <p class="mt-1 text-sm" lang="zh-Hans">{s["title-zh"]}</p>
-              {s.supersedes && <p class="mt-1 t-caption">→ {s.supersedes}</p>}
-              <div class="mt-3 flex gap-3 text-xs">
-                {s.official?.announcement && <a href={s.official.announcement} class="underline" style="color: var(--fluent)" data-l10n-id="std-new-ann">Announcement</a>}
-                <a href={`/standards/${s.id}/`} class="underline" style="color: var(--fluent)" data-l10n-id="std-new-details">Details</a>
+              <a class="new-title" href={`/standards/${s.id}/`} lang="zh-Hans">
+                {s["title-zh"]}
+              </a>
+              {s.supersedes && <p class="new-rel">→ {s.supersedes}</p>}
+              <div class="new-foot">
+                {s.official?.announcement && (
+                  <a href={s.official.announcement} data-l10n-id="std-new-ann">
+                    Announcement
+                  </a>
+                )}
+                <a href={`/standards/${s.id}/`} data-l10n-id="std-new-details">
+                  Details
+                </a>
               </div>
-            </div>
+            </article>
           ))}
         </div>
       </section>
     )
   }
 
-  <section class="max-w-6xl mx-auto px-6 pt-8 pb-6">
-    <p class="t-caption" data-l10n-id="std-status-note">Status reflects the Chinese government platforms at the time of the last catalog update.</p>
+  <section class="wrap pt-8 pb-6">
+    <p class="t-caption" data-l10n-id="std-status-note">
+      Status reflects the Chinese government platforms at the time of the last catalog update.
+    </p>
   </section>
 
   <script is:inline>
     (function () {
       const search = document.getElementById("std-search");
-      const algo = document.getElementById("std-algo");
       const type = document.getElementById("std-type");
       const status = document.getElementById("std-status");
       const reset = document.getElementById("std-reset");
       const none = document.getElementById("std-noresults");
-      if (!search || !algo || !type || !status) return;
-      const rows = Array.from(document.querySelectorAll("tr[data-family]"));
+      const count = document.getElementById("std-count");
+      const chips = Array.from(document.querySelectorAll(".chip[data-family]"));
+      if (!search || !type || !status) return;
+      const rows = Array.from(document.querySelectorAll(".std-item"));
       const groups = Array.from(document.querySelectorAll("section[data-group]"));
+      let family = "";
+
+      function setFamily(f) {
+        family = f || "";
+        for (const c of chips) c.setAttribute("aria-pressed", String((c.dataset.family || "") === family));
+      }
+
       function apply() {
         const q = (search.value || "").trim().toLowerCase();
-        const f = algo.value;
         const t = type.value;
         const st = status.value;
         let shown = 0;
-        for (const tr of rows) {
+        for (const row of rows) {
           const ok =
-            (!f || tr.dataset.family === f) &&
-            (!t || tr.dataset.prefix === t) &&
-            (!st || tr.dataset.status === st) &&
-            (!q || (tr.dataset.search || "").includes(q));
-          tr.style.display = ok ? "" : "none";
+            (!family || row.dataset.family === family) &&
+            (!t || row.dataset.prefix === t) &&
+            (!st || row.dataset.status === st) &&
+            (!q || (row.dataset.search || "").includes(q));
+          row.style.display = ok ? "" : "none";
           if (ok) shown++;
         }
         for (const sec of groups) {
-          const any = Array.from(sec.querySelectorAll("tr[data-family]")).some(
-            (tr) => tr.style.display !== "none",
-          );
+          const any = Array.from(sec.querySelectorAll(".std-item")).some((r) => r.style.display !== "none");
           sec.style.display = any ? "" : "none";
         }
-        if (none) none.classList.toggle("hidden", shown > 0);
+        if (none) none.classList.toggle("show", shown === 0);
+        if (count) count.textContent = String(shown);
+        try {
+          const url = new URL(window.location.href);
+          if (family) url.searchParams.set("family", family);
+          else url.searchParams.delete("family");
+          history.replaceState(null, "", url.pathname + url.search + url.hash);
+        } catch (e) {}
       }
-      for (const el of [search, algo, type, status]) el.addEventListener("input", apply);
+
+      for (const c of chips) {
+        c.addEventListener("click", () => {
+          setFamily(c.dataset.family || "");
+          apply();
+        });
+      }
+      for (const el of [search, type, status]) el.addEventListener("input", apply);
       if (reset)
         reset.addEventListener("click", () => {
           search.value = "";
-          algo.value = "";
           type.value = "";
           status.value = "";
+          setFamily("");
           apply();
         });
+
+      const params = new URLSearchParams(window.location.search);
+      const initial = params.get("family");
+      if (initial) setFamily(initial);
+      apply();
     })();
   </script>
 </Base>

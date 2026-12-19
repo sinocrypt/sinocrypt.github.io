@@ -12,7 +12,7 @@ for (const locale of locales) {
   const bundle = new Bundle({ locale });
   bundle.addResource(source);
   const messages = {};
-  for (const m of source.matchAll(/^([a-z0-9-]+) = /gm)) {
+  for (const m of source.matchAll(/^([A-Za-z0-9-]+) = /gm)) {
     messages[m[1]] = bundle.format(m[1]) ?? m[1];
   }
   bundles[locale] = messages;

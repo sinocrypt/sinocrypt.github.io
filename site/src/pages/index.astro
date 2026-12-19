@@ -1,59 +1,139 @@
 ---
 import Base from "../layouts/Base.astro";
-import { standards, hasDocs, manifest } from "../lib/catalog";
+import { standards, hasDocs, manifest, familyOrder, familyLabel } from "../lib/catalog";
 
 const published = standards.filter(hasDocs);
 const docCount = Object.values(manifest).reduce((a, v) => a + v.length, 0);
 const officialCount = standards.filter((s) => s.official?.["official-english-text"] && hasDocs(s)).length;
+const placeholders = standards.filter((s) => s.placeholder && !hasDocs(s));
+const familyCounts = Object.fromEntries(
+  familyOrder.map((f) => [f, published.filter((s) => s.family === f).length]),
+);
 ---
 
 <Base title="SinoCrypt — Chinese cryptography standards, bilingual 中文密码标准" page="home">
-  <section class="relative overflow-hidden">
-    <div class="max-w-6xl mx-auto px-6 pt-16 pb-14 md:pt-24 md:pb-20 grid gap-12 lg:grid-cols-[1.2fr_0.8fr] items-center">
+  <section class="hero">
+    <span class="hero-watermark" aria-hidden="true">密码标准</span>
+    <div class="hero-inner">
       <div>
-        <p class="t-caption mono rise rise-1 mb-4 flex items-center gap-3">
-          <span class="seal !w-10 !h-10 !text-base" aria-hidden="true">密</span>
-          <span data-l10n-id="home-tag">GM/T · GB/T · SM2 · SM3 · SM4 · SM9 · ZUC</span>
-        </p>
-        <h1 class="font-display t-display rise rise-2" data-l10n-id="home-title">Chinese cryptography standards, open to the world.</h1>
-        <p class="t-body-lg mt-6 max-w-xl rise rise-3" style="color: var(--text-2)" data-l10n-id="home-lead">SinoCrypt publishes China's commercial cryptography standards as bilingual, openly accessible reference documents — so the international community can build trustworthy cryptographic software for the Chinese market, and so that standards never become technical barriers to trade.</p>
-        <div class="mt-8 flex flex-wrap gap-3 rise rise-4">
-          <a href="/standards/" class="px-5 py-2.5 rounded-md font-semibold text-white transition-colors" style="background: var(--accent)" onmouseover="this.style.background='var(--accent-hover)'" onmouseout="this.style.background='var(--accent)'" data-l10n-id="home-cta-standards">Browse the standards →</a>
-          <a href="/about/" class="px-5 py-2.5 rounded-md font-medium transition-colors" style="border: 1px solid var(--stroke-strong)" data-l10n-id="home-cta-about">About SinoCrypt</a>
+        <div class="hero-kicker rise rise-1">
+          <span class="seal hero-seal" aria-hidden="true">密</span>
+          <span class="eyebrow" data-l10n-id="home-tag">GM/T · GB/T · SM2 · SM3 · SM4 · SM9 · ZUC</span>
+        </div>
+        <h1 class="t-display hero-title rise rise-2" data-l10n-id="home-title">Chinese cryptography standards, open to the world.</h1>
+        <p class="t-body-lg hero-lede rise rise-3" data-l10n-id="home-lead">SinoCrypt publishes China's commercial cryptography standards as bilingual, openly accessible reference documents — so the international community can build trustworthy cryptographic software for the Chinese market, and so that standards never become technical barriers to trade.</p>
+        <div class="hero-actions rise rise-4">
+          <a href="/standards/" class="btn btn-primary btn-arrow" data-l10n-id="home-cta-standards">Browse the standards</a>
+          <a href="/about/" class="btn btn-line" data-l10n-id="home-cta-about">About SinoCrypt</a>
         </div>
       </div>
 
-      <div class="grid gap-3">
-        <div class="surface surface-hover p-5 rise rise-2">
-          <p class="font-display t-title mono">{published.length}</p>
-          <p class="t-caption mt-1" data-l10n-id="stat-standards">standards published</p>
+      <aside class="specimen rise rise-3" data-l10n-aria-id="home-specimen-title" aria-label="Algorithm families">
+        <div class="specimen-head">
+          <span class="eyebrow" data-l10n-id="home-specimen-title">Algorithm families</span>
+          <span class="eyebrow" aria-hidden="true">01—0{familyOrder.length}</span>
         </div>
-        <div class="surface surface-hover p-5 rise rise-3">
-          <p class="font-display t-title mono">{docCount}</p>
-          <p class="t-caption mt-1" data-l10n-id="stat-docs">documents — Chinese, English, bilingual views</p>
-        </div>
-        <div class="surface surface-hover p-5 rise rise-4">
-          <p class="font-display t-title mono" style="color: var(--official)">{officialCount}</p>
-          <p class="t-caption mt-1" data-l10n-id="stat-official">carry the committee's official English text</p>
-        </div>
+        {familyOrder.map((f, i) => (
+          <a class="specimen-row" href={`/standards/?family=${f}#catalog`}>
+            <span class="specimen-idx">0{i + 1}</span>
+            <span class="specimen-name">
+              <span data-l10n-id={`family-${f}`}>{familyLabel[f].en}</span>
+            </span>
+            <span class="specimen-count">
+              {familyCounts[f]} <span data-l10n-id="unit-standards">standards</span> <span class="specimen-arrow" aria-hidden="true">→</span>
+            </span>
+          </a>
+        ))}
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap pb-2">
+    <div class="stat-band">
+      <div class="stat rise rise-2">
+        <p class="stat-num">{published.length}</p>
+        <p class="stat-label" data-l10n-id="stat-standards">standards published</p>
+        <p class="stat-meta">GM/T · GB/T</p>
+      </div>
+      <div class="stat rise rise-3">
+        <p class="stat-num">{docCount}</p>
+        <p class="stat-label" data-l10n-id="stat-docs">documents — Chinese, English, bilingual views</p>
+        <p class="stat-meta">ZH · EN · 中/EN</p>
+      </div>
+      <div class="stat rise rise-4">
+        <p class="stat-num official">{officialCount}</p>
+        <p class="stat-label" data-l10n-id="stat-official">carry the committee's official English text</p>
+        <p class="stat-meta">CSTC · 密标委</p>
       </div>
     </div>
   </section>
 
-  <section class="max-w-6xl mx-auto px-6 pb-8">
-    <div class="grid gap-4 md:grid-cols-3">
-      <div class="surface surface-hover reveal p-6">
-        <h2 class="font-display t-subtitle" data-l10n-id="pillar-dev-h">For developers</h2>
-        <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="pillar-dev">Read SM2, SM3, SM4, SM9 and ZUC in English and Chinese, side by side, every clause linked to its official source.</p>
+  {
+    placeholders.length > 0 && (
+      <section class="bulletin" aria-label="New editions">
+        <div class="bulletin-inner">
+          <span class="pulse-dot" aria-hidden="true" />
+          <span class="bulletin-label" data-l10n-id="home-bulletin-label">New editions</span>
+          <span class="bulletin-text" data-l10n-id="home-bulletin-text">
+            公告第54号 (2026-07-01): the new SM9 series GM/T 0044.1–.5—2025 and related standards are in force. Texts not yet published here.
+          </span>
+          <a href="/standards/#new-editions" data-l10n-id="home-bulletin-link">See the new editions →</a>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="wrap pt-16">
+    <div class="section-head reveal-up">
+      <div>
+        <p class="eyebrow" data-l10n-id="home-why-eyebrow">Why SinoCrypt</p>
+        <h2 class="section-title mt-2" data-l10n-id="home-why-h">Standards belong to everyone who has to read them.</h2>
       </div>
-      <div class="surface surface-hover reveal p-6">
-        <h2 class="font-display t-subtitle" data-l10n-id="pillar-trade-h">For fair trade</h2>
-        <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="pillar-trade">Under the WTO TBT Agreement, standards that cannot be read become technical barriers. Faithful translation lowers them.</p>
+      <a href="/about/" class="reveal-link t-caption" data-l10n-id="home-why-link">Read the full story →</a>
+    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <p class="pillar-num">01</p>
+        <h3 class="pillar-title" data-l10n-id="pillar-dev-h">For developers</h3>
+        <p class="pillar-text" data-l10n-id="pillar-dev">Read SM2, SM3, SM4, SM9 and ZUC in English and Chinese, side by side, every clause linked to its official source.</p>
+      </article>
+      <article class="pillar">
+        <p class="pillar-num">02</p>
+        <h3 class="pillar-title" data-l10n-id="pillar-trade-h">For fair trade</h3>
+        <p class="pillar-text" data-l10n-id="pillar-trade">Under the WTO TBT Agreement, standards that cannot be read become technical barriers. Faithful translation lowers them.</p>
+      </article>
+      <article class="pillar">
+        <p class="pillar-num">03</p>
+        <h3 class="pillar-title" data-l10n-id="pillar-trans-h">For transparency</h3>
+        <p class="pillar-text" data-l10n-id="pillar-trans">Official English texts are marked green; unofficial translations are marked yellow. Nothing here replaces the official standard.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap pt-16">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-l10n-id="home-legend-eyebrow">Provenance</p>
+        <h2 class="section-title mt-2" data-l10n-id="home-legend-h">Every document is labelled</h2>
       </div>
-      <div class="surface surface-hover reveal p-6">
-        <h2 class="font-display t-subtitle" data-l10n-id="pillar-trans-h">For transparency</h2>
-        <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="pillar-trans">Official English texts are marked green; unofficial translations are marked yellow. Nothing here replaces the official standard.</p>
+    </div>
+    <div class="legend-grid">
+      <div class="notice notice-official">
+        <p><strong data-l10n-id="home-legend-off-h">Official English text</strong></p>
+        <p data-l10n-id="home-legend-off-t">Published by the Cryptography Standardization Technical Committee (CSTC, 密标委). Marked green — SinoCrypt is not the authoritative site; the official Chinese text prevails.</p>
       </div>
+      <div class="notice notice-caution">
+        <p><strong data-l10n-id="home-legend-un-h">Unofficial translation</strong></p>
+        <p data-l10n-id="home-legend-un-t">Transcribed and translated by this project, marked yellow. For reference only; no responsibility for inaccuracies. Not a substitute for the official standard.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap pt-16">
+    <div class="cta-band reveal-up">
+      <span class="cta-mark" aria-hidden="true">标</span>
+      <h2 class="cta-title" data-l10n-id="home-cta-title">Read the standards.</h2>
+      <a href="/standards/" class="btn btn-primary btn-arrow" data-l10n-id="home-cta-standards">Browse the standards</a>
     </div>
   </section>
 </Base>
