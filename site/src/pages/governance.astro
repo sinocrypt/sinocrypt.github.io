@@ -1,0 +1,157 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="Governance 标准管理 — SinoCrypt" active="governance" page="governance">
+  <section class="max-w-4xl mx-auto px-6 pt-12">
+    <h1 class="font-display t-title rise" data-l10n-id="gov-title">How China's cryptography standards are governed</h1>
+    <p class="mt-3 max-w-3xl text-sm rise rise-1" style="color: var(--text-2)" data-l10n-id="gov-lead">Who makes the standards, what the letters GB, GB/T, GM and GM/T mean, and how a standard goes from plan to publication.</p>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-6 pt-8">
+    <div class="notice notice-caution rise rise-2">
+      <p data-l10n-id="gov-note">SinoCrypt is an independent, unofficial project. This page summarises the public record for orientation only; the official texts and the government sites linked below prevail.</p>
+    </div>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-6 pt-10">
+    <h2 class="font-display t-subtitle rise" data-l10n-id="gov-who-h">Who does what</h2>
+    <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="gov-who-lead">Chinese cryptography standards are issued through two state systems: the national standards system (the GB series) and the cryptography industry standards system (the GM series).</p>
+
+    <div class="grid gap-4 md:grid-cols-2 mt-5">
+      <div class="surface p-5 rise rise-1">
+        <h3 class="font-display t-subtitle" data-l10n-id="gov-oscca-h">State Cryptography Administration — OSCCA (国家密码管理局)</h3>
+        <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="gov-oscca">The cryptography authority. OSCCA organises the drafting and release of cryptography industry standards (the GM series), approves them, and publishes announcements (公告) of new, amended and abolished standards.</p>
+        <p class="mt-2 text-xs"><a class="underline" style="color: var(--fluent)" href="https://www.oscca.gov.cn/">oscca.gov.cn →</a></p>
+      </div>
+
+      <div class="surface p-5 rise rise-2">
+        <h3 class="font-display t-subtitle" data-l10n-id="gov-cstc-h">Cryptography Standardization Technical Committee — CSTC (密码行业标准化技术委员会, 密标委)</h3>
+        <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="gov-cstc">Established in October 2011, the CSTC is the standardization technical committee for the cryptography sector. Working under OSCCA, it proposes the industry standards plan, organises drafting, review and periodic revision of GM standards, and handles international cryptography standardization. Its work is organised in a secretariat and four working groups. Its site carries the GM catalogue and the official English texts.</p>
+        <p class="mt-2 text-xs"><a class="underline" style="color: var(--fluent)" href="http://www.gmbz.org.cn/">gmbz.org.cn →</a></p>
+      </div>
+
+      <div class="surface p-5 rise rise-2">
+        <h3 class="font-display t-subtitle" data-l10n-id="gov-sac-h">Standardization Administration of China — SAC (国家标准化管理委员会)</h3>
+        <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="gov-sac">Under the State Administration for Market Regulation (SAMR), SAC administers national standards (GB, GB/T, GB/Z): the national standards plan, numbering, approval and announcement (国家标准公告), and the recording of industry standards. The 国家标准全文公开系统 portal publishes the full text of current national standards.</p>
+        <p class="mt-2 text-xs"><a class="underline" style="color: var(--fluent)" href="https://openstd.samr.gov.cn/">openstd.samr.gov.cn →</a></p>
+      </div>
+
+      <div class="surface p-5 rise rise-3">
+        <h3 class="font-display t-subtitle" data-l10n-id="gov-tc260-h">National Information Security Standardization Technical Committee — TC260 (全国信息安全标准化技术委员会)</h3>
+        <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="gov-tc260">The national technical committee for information security standardization (SAC/TC260). It drafts the information-security national standards, including the GB/T editions of the SM2, SM3, SM4 and SM9 algorithms and their application and evaluation standards.</p>
+        <p class="mt-2 text-xs"><a class="underline" style="color: var(--fluent)" href="https://www.tc260.org.cn/">tc260.org.cn →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-6 pt-10">
+    <h2 class="font-display t-subtitle" data-l10n-id="gov-law-h">The legal framework</h2>
+    <div class="prose-sc mt-2">
+      <p data-l10n-id="gov-law-1">The Standardization Law of the People's Republic of China (中华人民共和国标准化法, revised 2017, in force 2018-01-01) sets out the five levels of standards — national, industry, local, group and enterprise — and the split between mandatory and recommended standards. Only national standards can be mandatory; industry and local standards are recommended.</p>
+      <p data-l10n-id="gov-law-2">The Cryptography Law (中华人民共和国密码法, in force 2020-01-01) and the Regulations on the Administration of Commercial Cryptography (商用密码管理条例, revised 2023) establish the commercial cryptography standard system: national standards organised by SAC and industry standards organised by OSCCA. They require compliance with mandatory national standards and encourage the adoption of recommended national and industry standards.</p>
+    </div>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-6 pt-10">
+    <h2 class="font-display t-subtitle" data-l10n-id="gov-letters-h">Reading the letters</h2>
+    <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="gov-letters-lead">The code gives the level and the mandate: GB is a national standard, GM a cryptography industry standard; T marks a recommended standard, Z a guidance document, and no suffix a mandatory national standard.</p>
+
+    <div class="mt-4 overflow-x-auto">
+      <table class="fluent-table">
+        <thead>
+          <tr>
+            <th scope="col" data-l10n-id="gov-col-code">Code</th>
+            <th scope="col" data-l10n-id="gov-col-name">Name</th>
+            <th scope="col" data-l10n-id="gov-col-level">Level</th>
+            <th scope="col" data-l10n-id="gov-col-mandate">Mandate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mono font-semibold">GB</td>
+            <td data-l10n-id="gov-gb-name">Mandatory national standard (强制性国家标准)</td>
+            <td data-l10n-id="gov-gb-level">National (国家标准)</td>
+            <td data-l10n-id="gov-gb-mandate">Mandatory — must be complied with; products or services that do not conform may not be produced, sold, imported or supplied.</td>
+          </tr>
+          <tr>
+            <td class="mono font-semibold">GB/T</td>
+            <td data-l10n-id="gov-gbt-name">Recommended national standard (推荐性国家标准)</td>
+            <td data-l10n-id="gov-gbt-level">National (国家标准)</td>
+            <td data-l10n-id="gov-gbt-mandate">Recommended — adopted voluntarily, unless a law, regulation, contract or the enterprise's own public declaration makes it binding.</td>
+          </tr>
+          <tr>
+            <td class="mono font-semibold">GB/Z</td>
+            <td data-l10n-id="gov-gbz-name">National standardization guidance document (国家标准化指导性技术文件)</td>
+            <td data-l10n-id="gov-gbz-level">National (国家标准)</td>
+            <td data-l10n-id="gov-gbz-mandate">Guidance — advisory, for technologies still under development.</td>
+          </tr>
+          <tr>
+            <td class="mono font-semibold">GM</td>
+            <td data-l10n-id="gov-gm-name">Cryptography industry standard (密码行业标准)</td>
+            <td data-l10n-id="gov-gm-level">Industry (行业标准)</td>
+            <td data-l10n-id="gov-gm-mandate">The GM code identifies cryptography industry standards issued by OSCCA. Under the current Standardization Law industry standards are recommended only; today they are issued with the /T suffix (recommended) or as /Z guidance documents.</td>
+          </tr>
+          <tr>
+            <td class="mono font-semibold">GM/T</td>
+            <td data-l10n-id="gov-gmt-name">Recommended cryptography industry standard (推荐性密码行业标准)</td>
+            <td data-l10n-id="gov-gmt-level">Industry (行业标准)</td>
+            <td data-l10n-id="gov-gmt-mandate">Recommended — the form in which cryptography industry standards are issued today (for example GM/T 0002—2012, the SM4 algorithm).</td>
+          </tr>
+          <tr>
+            <td class="mono font-semibold">GM/Z</td>
+            <td data-l10n-id="gov-gmz-name">Cryptography industry guidance document (密码行业指导性技术文件)</td>
+            <td data-l10n-id="gov-gmz-level">Industry (行业标准)</td>
+            <td data-l10n-id="gov-gmz-mandate">Guidance — for example GM/Z 4001, the cryptography terminology.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose-sc mt-6">
+      <ul>
+        <li data-l10n-id="gov-meaning-1">National vs industry: a GB standard applies nationwide; a GM standard applies in the cryptography sector. Industry standards supplement national standards and are withdrawn when a national standard covers the same subject.</li>
+        <li data-l10n-id="gov-meaning-2">T means 推荐 (recommended) and Z means 指导 (guidance). A national standard without a suffix (GB) is mandatory.</li>
+        <li data-l10n-id="gov-meaning-3">Mandatory standards exist only at the national level. A recommended standard is voluntary, but becomes binding when a law, regulation, contract or an enterprise's self-declared standard refers to it — the Cryptography Law works this way.</li>
+        <li data-l10n-id="gov-meaning-4">A standard's number is its sequence number, sometimes with a part number, then the year: GM/T 0002—2012 (SM4), GB/T 32918.1—2016 (SM2, Part 1). The year is separated by a dash (— or -).</li>
+        <li data-l10n-id="gov-meaning-5">Some algorithms began as GM/T industry standards and were later adopted as GB/T national standards — for example SM2: GM/T 0003—2012 and GB/T 32918—2016; SM3: GM/T 0004—2012 and GB/T 32905—2016; SM4: GM/T 0002—2012 and GB/T 32907—2016.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-6 pt-10">
+    <h2 class="font-display t-subtitle" data-l10n-id="gov-process-h">How a standard is made</h2>
+    <ol class="prose-sc mt-2 list-decimal ml-5">
+      <li data-l10n-id="gov-step-1">Plan (立项): the standard enters the annual plan — the SAC national standards plan or the OSCCA industry standards plan.</li>
+      <li data-l10n-id="gov-step-2">Draft (起草): the technical committee (CSTC for GM standards, TC260 for information-security GB/T standards) organises the drafting group and produces a draft for comment.</li>
+      <li data-l10n-id="gov-step-3">Public comment (征求意见): the draft is published for comment by all interested parties.</li>
+      <li data-l10n-id="gov-step-4">Review (审查): the technical committee reviews the comments and the final draft.</li>
+      <li data-l10n-id="gov-step-5">Approval and publication (批准发布): national standards are numbered and announced by SAC (国家标准公告); industry standards by OSCCA (公告). The standard gets its code, number and year.</li>
+      <li data-l10n-id="gov-step-6">Implementation (实施): the standard is in force from its implementation date and is reviewed periodically; it may be replaced (被代替) by a new edition or abolished (废止).</li>
+    </ol>
+
+    <h3 class="font-display t-subtitle mt-8" data-l10n-id="gov-status-h">Status terms you will see</h3>
+    <ul class="prose-sc mt-2">
+      <li data-l10n-id="gov-status-1">现行 — current, in force.</li>
+      <li data-l10n-id="gov-status-2">即将实施 — published, not yet in force.</li>
+      <li data-l10n-id="gov-status-3">被代替 — replaced (superseded) by a newer edition.</li>
+      <li data-l10n-id="gov-status-4">废止 — abolished.</li>
+    </ul>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-6 pt-10 pb-6">
+    <h2 class="font-display t-subtitle" data-l10n-id="gov-links-h">Where to check the official record</h2>
+    <p class="mt-2 text-sm" style="color: var(--text-2)" data-l10n-id="gov-links-lead">Every standard page on this site links to its official record. The government sources are:</p>
+    <ul class="prose-sc mt-3">
+      <li><a class="underline" style="color: var(--fluent)" href="https://openstd.samr.gov.cn/bzgk/gb/">国家标准全文公开系统 (openstd.samr.gov.cn)</a> — <span data-l10n-id="gov-link-openstd">full texts of current GB, GB/T and GB/Z standards.</span></li>
+      <li><a class="underline" style="color: var(--fluent)" href="https://std.samr.gov.cn/">全国标准信息公共服务平台 (std.samr.gov.cn)</a> — <span data-l10n-id="gov-link-std">records for national, industry, local, group and enterprise standards.</span></li>
+      <li><a class="underline" style="color: var(--fluent)" href="https://hbba.sacinfo.org.cn/">行业标准信息服务平台 (hbba.sacinfo.org.cn)</a> — <span data-l10n-id="gov-link-hbba">records for industry standards, including GM.</span></li>
+      <li><a class="underline" style="color: var(--fluent)" href="https://www.oscca.gov.cn/">国家密码管理局 (oscca.gov.cn)</a> — <span data-l10n-id="gov-link-oscca">cryptography policy and standard announcements (公告).</span></li>
+      <li><a class="underline" style="color: var(--fluent)" href="http://www.gmbz.org.cn/">密码行业标准化技术委员会 (gmbz.org.cn)</a> — <span data-l10n-id="gov-link-gmbz">the GM standard catalogue, announcements and official English texts.</span></li>
+      <li><a class="underline" style="color: var(--fluent)" href="https://www.tc260.org.cn/">全国信息安全标准化技术委员会 (tc260.org.cn)</a> — <span data-l10n-id="gov-link-tc260">information-security national standards.</span></li>
+      <li><a class="underline" style="color: var(--fluent)" href="https://www.samr.gov.cn/">国家市场监督管理总局 (samr.gov.cn)</a> — <span data-l10n-id="gov-link-samr">SAC's parent administration.</span></li>
+      <li><a class="underline" style="color: var(--fluent)" href="https://flk.npc.gov.cn/">国家法律法规数据库 (flk.npc.gov.cn)</a> — <span data-l10n-id="gov-link-flk">texts of the Standardization Law, the Cryptography Law and the commercial cryptography regulations.</span></li>
+    </ul>
+    <p class="mt-4 text-xs" style="color: var(--text-3)"><a class="underline" href="/standards/" data-l10n-id="gov-cta-standards">Browse the standards →</a></p>
+  </section>
+</Base>
