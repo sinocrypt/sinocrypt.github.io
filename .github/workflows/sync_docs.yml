@@ -2,8 +2,8 @@ name: sync_docs
 
 # Daily (and on demand) sync of the published document copies + catalog from
 # sinocrypt/docs. The docs repo's generate workflow builds and post-processes
-# every document and deploys _site to its gh-pages branch as artifact.tar;
-# this workflow pulls that artifact and opens a PR when anything changed.
+# every document and deploys the built site tree to its gh-pages branch;
+# this workflow reads that branch and opens a PR when anything changed.
 
 on:
   schedule:
@@ -48,14 +48,8 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Extract docs artifact
-        run: |
-          rm -rf /tmp/docs-site
-          mkdir -p /tmp/docs-site
-          tar -xf ../docs-pages/artifact.tar -C /tmp/docs-site
-
       - name: Sync documents and catalog
-        run: node scripts/sync-docs.mjs ../docs-src/catalog.yml /tmp/docs-site
+        run: node scripts/sync-docs.mjs ../docs-src/catalog.yml ../docs-pages
 
       - name: Regenerate docs manifest
         run: node scripts/generate-docs-manifest.mjs
