@@ -5,8 +5,8 @@ import { bundleJson } from "../lib/l10n";
 interface Props {
   title: string;
   description?: string;
-  active?: "home" | "standards" | "about";
-  page?: "home" | "standards" | "about";
+  active?: "home" | "standards" | "governance" | "about";
+  page?: "home" | "standards" | "governance" | "about";
   staticTitle?: boolean;
   jsonLd?: string | null;
 }
@@ -57,6 +57,7 @@ const feedUrl = new URL("/feed.xml", site).href;
         </a>
         <nav class="flex items-center gap-1 text-sm">
           <a href="/standards/" class:list={["px-3 py-1.5 rounded-md hover:bg-[var(--layer-2)] transition-colors", active === "standards" && "text-[var(--accent)] font-semibold"]} data-l10n-id="nav-standards">Standards</a>
+          <a href="/governance/" class:list={["px-3 py-1.5 rounded-md hover:bg-[var(--layer-2)] transition-colors", active === "governance" && "text-[var(--accent)] font-semibold"]} data-l10n-id="nav-governance">Governance</a>
           <a href="/about/" class:list={["px-3 py-1.5 rounded-md hover:bg-[var(--layer-2)] transition-colors", active === "about" && "text-[var(--accent)] font-semibold"]} data-l10n-id="nav-about">About</a>
           <a href="https://github.com/sinocrypt" class="px-3 py-1.5 rounded-md hover:bg-[var(--layer-2)] transition-colors hidden sm:inline">GitHub</a>
 

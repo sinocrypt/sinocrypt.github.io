@@ -12,6 +12,7 @@ export const GET: APIRoute = () => {
   const entries: Entry[] = [
     { path: "/" },
     { path: "/about/" },
+    { path: "/governance/" },
     { path: "/standards/" },
     ...standards.map((s) => ({
       path: `/standards/${s.id}/`,
