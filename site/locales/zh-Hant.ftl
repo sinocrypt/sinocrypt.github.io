@@ -210,3 +210,9 @@ std-eyebrow = 目錄
 std-new-eyebrow = 已公告
 pager-prev = ← 上一項
 pager-next = 下一項 →
+
+# 404
+notfound-title = 該頁面不在記錄中。
+notfound-lead = 你要找的頁面不存在或已移動。請瀏覽標準目錄，或按 Cmd/Ctrl+K 搜尋。
+notfound-home = 返回首頁
+notfound-standards = 瀏覽標準
