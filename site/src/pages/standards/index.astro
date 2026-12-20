@@ -100,12 +100,20 @@ const quickLinks = (id: string) => {
                   </div>
                   <div class="std-read">
                     {q.bi && (
-                      <a class="bi" href={`/standards/${s.id}/${q.bi}`}>
+                      <a class="bi" href={`/standards/${s.id}/${q.bi}`} title="中文 / EN — bilingual view" data-l10n-title-id="doc-bi">
                         中/EN
                       </a>
                     )}
-                    {q.zh && <a href={`/standards/${s.id}/${q.zh}`}>中文</a>}
-                    {q.en && <a href={`/standards/${s.id}/${q.en}`}>EN</a>}
+                    {q.zh && (
+                      <a href={`/standards/${s.id}/${q.zh}`} title="中文（简体）" data-l10n-title-id="doc-zh">
+                        中文
+                      </a>
+                    )}
+                    {q.en && (
+                      <a href={`/standards/${s.id}/${q.en}`} title="English" data-l10n-title-id="doc-en">
+                        EN
+                      </a>
+                    )}
                   </div>
                 </div>
               </li>
@@ -214,6 +222,12 @@ const quickLinks = (id: string) => {
           const url = new URL(window.location.href);
           if (family) url.searchParams.set("family", family);
           else url.searchParams.delete("family");
+          if (q) url.searchParams.set("q", search.value.trim());
+          else url.searchParams.delete("q");
+          if (t) url.searchParams.set("type", t);
+          else url.searchParams.delete("type");
+          if (st) url.searchParams.set("status", st);
+          else url.searchParams.delete("status");
           history.replaceState(null, "", url.pathname + url.search + url.hash);
         } catch (e) {}
       }
@@ -237,6 +251,12 @@ const quickLinks = (id: string) => {
       const params = new URLSearchParams(window.location.search);
       const initial = params.get("family");
       if (initial) setFamily(initial);
+      const initialType = params.get("type");
+      if (initialType) type.value = initialType;
+      const initialStatus = params.get("status");
+      if (initialStatus) status.value = initialStatus;
+      const initialQuery = params.get("q");
+      if (initialQuery) search.value = initialQuery;
       apply();
     })();
   </script>
