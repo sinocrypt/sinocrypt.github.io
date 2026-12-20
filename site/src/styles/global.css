@@ -1311,10 +1311,15 @@ html.dark .cta-band {
   padding-top: 3rem;
   padding-bottom: 1rem;
 }
+#catalog {
+  scroll-margin-top: 72px;
+}
 .std-toolbar {
   position: sticky;
-  top: 64px;
+  top: 65px;
   z-index: 40;
+  width: min(1132px, calc(100% - 3rem));
+  margin-inline: auto;
   background: color-mix(in srgb, var(--paper) 88%, transparent);
   backdrop-filter: blur(14px);
   border: 1px solid var(--rule-strong);

@@ -26,21 +26,13 @@ const quickLinks = (id: string) => {
     <p class="section-lede rise rise-2" data-l10n-id="std-lead">Chinese commercial cryptography standards, published bilingually. Green marks the committee's official English text; yellow marks an unofficial translation. Superseded editions stay published for reference alongside their replacements.</p>
   </section>
 
-  <section class="wrap" id="catalog">
+  <section id="catalog">
     <div class="std-toolbar" role="search" aria-label="Filter standards" data-l10n-aria-id="std-filter-region">
       <div class="search-field">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
           <circle cx="11" cy="11" r="7" /><path d="m20 20-3.6-3.6" />
         </svg>
         <input id="std-search" type="search" autocomplete="off" aria-label="Search standards" data-l10n-aria-id="std-filter-search" placeholder="Search standards" data-l10n-placeholder-id="std-filter-search" />
-      </div>
-      <div class="chip-row" role="group" aria-label="Algorithm" data-l10n-aria-id="std-filter-algo">
-        <button type="button" class="chip" data-family="" aria-pressed="true" data-l10n-id="std-filter-all-algo">All algorithms</button>
-        {groups.map((g) => (
-          <button type="button" class="chip" data-family={g.family} aria-pressed="false" data-l10n-id={`family-${g.family}`}>
-            {familyLabel[g.family].en}
-          </button>
-        ))}
       </div>
       <select id="std-type" class="toolbar-select" aria-label="Type" data-l10n-aria-id="std-filter-type">
         <option value="" data-l10n-id="std-filter-all-types">All types</option>
@@ -56,127 +48,137 @@ const quickLinks = (id: string) => {
       <span class="result-count" aria-live="polite">
         <span id="std-count">{published.length}</span> <span data-l10n-id="unit-standards">standards</span>
       </span>
+      <div class="chip-row" role="group" aria-label="Algorithm" data-l10n-aria-id="std-filter-algo">
+        <button type="button" class="chip" data-family="" aria-pressed="true" data-l10n-id="std-filter-all-algo">All algorithms</button>
+        {groups.map((g) => (
+          <button type="button" class="chip" data-family={g.family} aria-pressed="false" data-l10n-id={`family-${g.family}`}>
+            {familyLabel[g.family].en}
+          </button>
+        ))}
+      </div>
     </div>
-    <p id="std-noresults" class="std-empty" role="status" data-l10n-id="std-filter-none">No standards match these filters.</p>
-  </section>
+    <div class="wrap">
+      <p id="std-noresults" class="std-empty" role="status" data-l10n-id="std-filter-none">No standards match these filters.</p>
+    </div>
 
-  {
-    groups.map((group) => (
-      <section class="wrap std-section" data-group={group.family}>
-        <div class="std-family-head">
-          <h2 class="t-subtitle" data-l10n-id={`family-${group.family}`}>
-            {familyLabel[group.family].en}
-          </h2>
-          <span class="std-family-count">
-            {group.items.length} <span data-l10n-id="unit-standards">standards</span>
-          </span>
-        </div>
-        <ul class="std-list">
-          {group.items.map((s) => {
-            const q = quickLinks(s.id);
-            return (
-              <li
-                class="std-item"
-                data-family={s.family}
-                data-prefix={s.prefix}
-                data-status={s.status}
-                data-search={`${code(s)} ${s["title-zh"] ?? ""} ${s["title-en"] ?? ""}`.toLowerCase()}
-              >
-                <a class="std-code" href={`/standards/${s.id}/`}>
-                  {code(s)}
-                </a>
-                <div class="std-titles">
-                  <a class="std-title-zh" href={`/standards/${s.id}/`} lang="zh-Hans">
-                    {s["title-zh"] || "—"}
-                  </a>
-                  <span class="std-title-en">{s["title-en"] || "—"}</span>
-                </div>
-                <div class="std-side">
-                  <div class="std-side-status">
-                    <span class:list={["badge", s.status === "current" ? "badge-current" : "badge-superseded"]} data-l10n-id={`status-${s.status}`}>
-                      {s.status}
-                    </span>
-                    {s["superseded-by"] && <span class="t-caption mono">→ {s["superseded-by"]}</span>}
-                  </div>
-                  <div class="std-read">
-                    {q.bi && (
-                      <a class="bi" href={`/standards/${s.id}/${q.bi}`} title="中文 / EN — bilingual view" data-l10n-title-id="doc-bi">
-                        中/EN
-                      </a>
-                    )}
-                    {q.zh && (
-                      <a href={`/standards/${s.id}/${q.zh}`} title="中文（简体）" data-l10n-title-id="doc-zh">
-                        中文
-                      </a>
-                    )}
-                    {q.en && (
-                      <a href={`/standards/${s.id}/${q.en}`} title="English" data-l10n-title-id="doc-en">
-                        EN
-                      </a>
-                    )}
-                  </div>
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    ))
-  }
-
-  {
-    placeholders.length > 0 && (
-      <section class="wrap pt-14" id="new-editions">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow" data-l10n-id="std-new-eyebrow">
-              Announced
-            </p>
-            <h2 class="section-title mt-2" data-l10n-id="std-new-h">
-              New editions — text not yet published here
+    {
+      groups.map((group) => (
+        <section class="wrap std-section" data-group={group.family}>
+          <div class="std-family-head">
+            <h2 class="t-subtitle" data-l10n-id={`family-${group.family}`}>
+              {familyLabel[group.family].en}
             </h2>
+            <span class="std-family-count">
+              {group.items.length} <span data-l10n-id="unit-standards">standards</span>
+            </span>
           </div>
-        </div>
-        <p class="section-lede mb-6" data-l10n-id="std-new-lead">
-          Announced by the National Cryptography Administration (公告第54号), effective 2026-07-01 unless noted. We will publish
-          bilingual texts as soon as the official documents are available.
-        </p>
-        <div class="new-grid">
-          {placeholders.map((s) => (
-            <article class="new-card">
-              <div class="flex items-center justify-between gap-2">
-                <a class="mono" href={`/standards/${s.id}/`}>
-                  {code(s)}
-                </a>
-                <span class="badge badge-new" data-l10n-id="std-new-badge">
-                  New
-                </span>
-              </div>
-              <a class="new-title" href={`/standards/${s.id}/`} lang="zh-Hans">
-                {s["title-zh"]}
-              </a>
-              {s.supersedes && <p class="new-rel">→ {s.supersedes}</p>}
-              <div class="new-foot">
-                {s.official?.announcement && (
-                  <a href={s.official.announcement} data-l10n-id="std-new-ann">
-                    Announcement
+          <ul class="std-list">
+            {group.items.map((s) => {
+              const q = quickLinks(s.id);
+              return (
+                <li
+                  class="std-item"
+                  data-family={s.family}
+                  data-prefix={s.prefix}
+                  data-status={s.status}
+                  data-search={`${code(s)} ${s["title-zh"] ?? ""} ${s["title-en"] ?? ""}`.toLowerCase()}
+                >
+                  <a class="std-code" href={`/standards/${s.id}/`}>
+                    {code(s)}
                   </a>
-                )}
-                <a href={`/standards/${s.id}/`} data-l10n-id="std-new-details">
-                  Details
-                </a>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-    )
-  }
+                  <div class="std-titles">
+                    <a class="std-title-zh" href={`/standards/${s.id}/`} lang="zh-Hans">
+                      {s["title-zh"] || "—"}
+                    </a>
+                    <span class="std-title-en">{s["title-en"] || "—"}</span>
+                  </div>
+                  <div class="std-side">
+                    <div class="std-side-status">
+                      <span class:list={["badge", s.status === "current" ? "badge-current" : "badge-superseded"]} data-l10n-id={`status-${s.status}`}>
+                        {s.status}
+                      </span>
+                      {s["superseded-by"] && <span class="t-caption mono">→ {s["superseded-by"]}</span>}
+                    </div>
+                    <div class="std-read">
+                      {q.bi && (
+                        <a class="bi" href={`/standards/${s.id}/${q.bi}`} title="中文 / EN — bilingual view" data-l10n-title-id="doc-bi">
+                          中/EN
+                        </a>
+                      )}
+                      {q.zh && (
+                        <a href={`/standards/${s.id}/${q.zh}`} title="中文（简体）" data-l10n-title-id="doc-zh">
+                          中文
+                        </a>
+                      )}
+                      {q.en && (
+                        <a href={`/standards/${s.id}/${q.en}`} title="English" data-l10n-title-id="doc-en">
+                          EN
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))
+    }
 
-  <section class="wrap pt-8 pb-6">
-    <p class="t-caption" data-l10n-id="std-status-note">
-      Status reflects the Chinese government platforms at the time of the last catalog update.
-    </p>
+    {
+      placeholders.length > 0 && (
+        <section class="wrap pt-14" id="new-editions">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-l10n-id="std-new-eyebrow">
+                Announced
+              </p>
+              <h2 class="section-title mt-2" data-l10n-id="std-new-h">
+                New editions — text not yet published here
+              </h2>
+            </div>
+          </div>
+          <p class="section-lede mb-6" data-l10n-id="std-new-lead">
+            Announced by the National Cryptography Administration (公告第54号), effective 2026-07-01 unless noted. We will publish
+            bilingual texts as soon as the official documents are available.
+          </p>
+          <div class="new-grid">
+            {placeholders.map((s) => (
+              <article class="new-card">
+                <div class="flex items-center justify-between gap-2">
+                  <a class="mono" href={`/standards/${s.id}/`}>
+                    {code(s)}
+                  </a>
+                  <span class="badge badge-new" data-l10n-id="std-new-badge">
+                    New
+                  </span>
+                </div>
+                <a class="new-title" href={`/standards/${s.id}/`} lang="zh-Hans">
+                  {s["title-zh"]}
+                </a>
+                {s.supersedes && <p class="new-rel">→ {s.supersedes}</p>}
+                <div class="new-foot">
+                  {s.official?.announcement && (
+                    <a href={s.official.announcement} data-l10n-id="std-new-ann">
+                      Announcement
+                    </a>
+                  )}
+                  <a href={`/standards/${s.id}/`} data-l10n-id="std-new-details">
+                    Details
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <section class="wrap pt-8 pb-6">
+      <p class="t-caption" data-l10n-id="std-status-note">
+        Status reflects the Chinese government platforms at the time of the last catalog update.
+      </p>
+    </section>
   </section>
 
   <script is:inline>
