@@ -156,7 +156,25 @@ const feedUrl = new URL("/feed.xml", site).href;
         <span data-l10n-id="cmdk-hint-nav">↑↓ navigate</span>
         <span data-l10n-id="cmdk-hint-open">↵ open</span>
         <span data-l10n-id="cmdk-hint-close">Esc close</span>
+        <button type="button" id="cmdk-help" class="cmdk-help" aria-label="Keyboard shortcuts" data-l10n-aria-id="keys-title" title="Keyboard shortcuts" data-l10n-title-id="keys-title">?</button>
       </div>
+    </dialog>
+
+    <dialog class="cmdk" id="keys" aria-label="Keyboard shortcuts" data-l10n-aria-id="keys-title">
+      <div class="cmdk-head">
+        <strong data-l10n-id="keys-title">Keyboard shortcuts</strong>
+        <span class="kbd" aria-hidden="true">Esc</span>
+      </div>
+      <dl class="keys-list">
+        <dt><span class="kbd">⌘K</span><span class="kbd">Ctrl K</span><span class="kbd">/</span></dt>
+        <dd data-l10n-id="cmdk-trigger">Search</dd>
+        <dt><span class="kbd">↑</span><span class="kbd">↓</span></dt>
+        <dd data-l10n-id="cmdk-hint-nav">↑↓ navigate</dd>
+        <dt><span class="kbd">↵</span></dt>
+        <dd data-l10n-id="cmdk-hint-open">↵ open</dd>
+        <dt><span class="kbd">Esc</span></dt>
+        <dd data-l10n-id="cmdk-hint-close">Esc close</dd>
+      </dl>
     </dialog>
 
     <script>
@@ -295,6 +313,15 @@ const feedUrl = new URL("/feed.xml", site).href;
 
       document.getElementById("cmdk-open")?.addEventListener("click", openPalette);
 
+      const keysDlg = document.getElementById("keys") as HTMLDialogElement | null;
+      document.getElementById("cmdk-help")?.addEventListener("click", () => {
+        dlg?.close();
+        if (keysDlg && !keysDlg.open) keysDlg.showModal();
+      });
+      keysDlg?.addEventListener("click", (e) => {
+        if (e.target === keysDlg) keysDlg.close();
+      });
+
       document.addEventListener("keydown", (e) => {
         const target = e.target as HTMLElement | null;
         const editing =
@@ -308,6 +335,10 @@ const feedUrl = new URL("/feed.xml", site).href;
         if (e.key === "/" && !editing && !dlg?.open) {
           e.preventDefault();
           void openPalette();
+        }
+        if (e.key === "?" && !editing && !dlg?.open && !keysDlg?.open) {
+          e.preventDefault();
+          keysDlg?.showModal();
         }
         if (dlg?.open && listEl) {
           if (e.key === "ArrowDown") {
