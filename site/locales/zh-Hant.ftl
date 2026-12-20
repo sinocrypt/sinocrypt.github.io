@@ -216,3 +216,4 @@ notfound-title = 該頁面不在記錄中。
 notfound-lead = 你要找的頁面不存在或已移動。請瀏覽標準目錄，或按 Cmd/Ctrl+K 搜尋。
 notfound-home = 返回首頁
 notfound-standards = 瀏覽標準
+keys-title = 鍵盤快捷鍵

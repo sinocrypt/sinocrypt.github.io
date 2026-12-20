@@ -216,3 +216,4 @@ notfound-title = This page is not in the record.
 notfound-lead = The page you asked for does not exist or has moved. Try the standards catalogue, or press Cmd/Ctrl+K to search.
 notfound-home = Go home
 notfound-standards = Browse the standards
+keys-title = Keyboard shortcuts
