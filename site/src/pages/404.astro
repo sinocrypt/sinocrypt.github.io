@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base title="404 — Page not found — SinoCrypt" page="home" staticTitle>
+  <section class="wrap" style="padding-block: 4.5rem 3rem">
+    <p class="eyebrow rise">404</p>
+    <h1 class="t-display mt-4 rise rise-1" data-l10n-id="notfound-title">This page is not in the record.</h1>
+    <p class="t-body-lg mt-5 rise rise-2" style="color: var(--ink-2); max-width: 42rem" data-l10n-id="notfound-lead">
+      The page you asked for does not exist or has moved. Try the standards catalogue, or press Cmd/Ctrl+K to search.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3 rise rise-3">
+      <a href="/standards/" class="btn btn-primary btn-arrow" data-l10n-id="notfound-standards">Browse the standards</a>
+      <a href="/" class="btn btn-line" data-l10n-id="notfound-home">Go home</a>
+    </div>
+  </section>
+</Base>
