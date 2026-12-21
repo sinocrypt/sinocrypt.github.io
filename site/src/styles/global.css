@@ -1303,6 +1303,7 @@ html.dark .btn-primary {
 }
 html.dark .cta-band {
   background: var(--panel-2);
+  color: var(--ink);
 }
 
 /* ── Standards page ────────────────────────────────────────────────────── */
