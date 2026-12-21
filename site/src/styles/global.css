@@ -1422,6 +1422,13 @@ html.dark .cta-band {
   .std-toolbar {
     position: static;
   }
+  .std-toolbar .chip-row {
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: thin;
+  }
 }
 
 .std-section {
