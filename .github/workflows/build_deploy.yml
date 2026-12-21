@@ -41,6 +41,18 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Checkout docs published artifact (gh-pages)
+        uses: actions/checkout@v6
+        with:
+          repository: sinocrypt/docs
+          ref: gh-pages
+          path: docs-pages
+          fetch-depth: 1
+          sparse-checkout: documents
+
+      - name: Stage published document pages
+        run: node scripts/sync-docs.mjs ../docs-pages
+
       - name: Build site
         run: npm run build
 
