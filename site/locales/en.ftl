@@ -127,6 +127,7 @@ gov-law-1 = The Standardization Law of the People's Republic of China (中华人
 gov-law-2 = The Cryptography Law (中华人民共和国密码法, in force 2020-01-01) and the Regulations on the Administration of Commercial Cryptography (商用密码管理条例, revised 2023) establish the commercial cryptography standard system: national standards organised by SAC and industry standards organised by OSCCA. They require compliance with mandatory national standards and encourage the adoption of recommended national and industry standards.
 gov-letters-h = Reading the letters
 gov-letters-lead = The code gives the level and the mandate: GB is a national standard, GM a cryptography industry standard; T marks a recommended standard, Z a guidance document, and no suffix a mandatory national standard.
+gov-table-region = Standard code reference table
 gov-col-code = Code
 gov-col-name = Name
 gov-col-level = Level
