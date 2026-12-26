@@ -218,3 +218,78 @@ notfound-lead = 你要找的頁面不存在或已移動。請瀏覽標準目錄�
 notfound-home = 返回首頁
 notfound-standards = 瀏覽標準
 keys-title = 鍵盤快捷鍵
+
+# 導覽與頁尾
+nav-news = 新聞
+nav-menu = 選單
+footer-site-h = 本站
+footer-privacy = 隱私
+footer-terms = 條款
+footer-licence = 授權
+feed-rss = RSS
+feed-newsml = NewsML-G2
+feed-rss-title = RSS 訂閱
+feed-newsml-title = NewsML-G2 訂閱
+
+# 新聞
+title-news = 新聞 — SinoCrypt
+news-title = 新聞
+news-lead = 專案動態：發布了什麼、目錄有何變化，以及文檔如何製作。每篇文章均以中文和英文發布。
+news-empty = 尚無文章。
+news-read = 閱讀全文 →
+news-back = 全部新聞
+news-published = 發布
+news-by = 作者
+
+# 隱私
+title-privacy = 隱私 — SinoCrypt
+privacy-title = 隱私
+privacy-lead = 本站是一個沒有帳戶、沒有登入、也沒有伺服器端應用的靜態站點。本頁如實說明你訪問本站時究竟發生了什麼。
+privacy-scope-h = 本站是什麼
+privacy-scope = SinoCrypt 是一個靜態網站。這裡沒有帳戶、沒有登入、沒有表單，也沒有伺服器端應用：你讀到的頁面就是依建置結果直接提供的檔案。我們不收集、不儲存、不處理任何個人資料，也不保存任何訪客資料庫。
+privacy-host-h = 代管與請求日誌
+privacy-host = 本站代管於 GitHub Pages。訪問任何頁面，都意味著你的瀏覽器向 GitHub, Inc. 發出請求；該公司會收到你的 IP 位址、所請求的 URL、請求時間以及 User-Agent 等瀏覽器標識，並按其自身規則保留這些請求日誌。這是提供網站服務所固有的；我們既看不到這些日誌，也無權控制它們。該基礎設施適用 GitHub 自己的隱私聲明。
+privacy-fonts-h = 網路字型
+privacy-fonts = 本站字型載入自 Google Fonts。頁面載入時，你的瀏覽器會向 fonts.googleapis.com 與 fonts.gstatic.com 請求字型檔，因此 Google 會收到你的 IP 位址、你所在頁面的位址以及瀏覽器標識。本站自身不會代你向 Google 傳送任何內容。如果你不希望瀏覽器聯絡 Google，可在內容封鎖器中封鎖這兩個網域：本站將退回到樣式表中列出的系統字型。
+privacy-prefs-h = 儲存在瀏覽器中的偏好
+privacy-prefs = 本站只在瀏覽器的本機儲存空間中保存兩項偏好，除此之外沒有任何其他內容：介面語言（鍵名 sc-lang）與明暗主題（鍵名 sc-theme）。本機儲存空間留在你的瀏覽器裡，不會傳送給我們，也不會傳送給任何人；你隨時可以在瀏覽器設定中刪除本站資料以清除它。如果你從未切換過語言或主題，本站不會寫入任何內容。
+privacy-search-h = 搜尋
+privacy-search = 搜尋面板完全在你的瀏覽器中執行。它會下載一份靜態的標準目錄索引 /search-index.json，並在本機篩選；你輸入的文字不會被傳送到任何地方。這裡沒有搜尋伺服器，也沒有查詢日誌。
+privacy-tracking-h = 無統計、無 Cookie、無追蹤
+privacy-tracking = 本站不設置 Cookie，不使用任何統計服務，也不載入追蹤或廣告指令碼。沒有任何東西在度量你讀了什麼，本站也不對你的瀏覽器作指紋識別。本站執行的指令碼均為自有、由本站提供，只做三件事：切換介面語言、切換主題、篩選本機搜尋索引。本站讀取的瀏覽器設定只有兩項：語言偏好，用於確定初始介面語言；配色方案偏好，用於確定初始主題。這兩項都不會被傳送到任何地方。
+privacy-links-h = 指向其他網站的連結
+privacy-links = 本站頁面會連結到其他網站：中國政府標準平台、專案在 GitHub 上的倉庫，以及頁面中提到的標準化機構。一旦你點擊此類連結，你就處於另一個網站，適用該網站自身的隱私聲明。我們不會隨連結傳送任何關於你的資訊。
+privacy-contact-h = 聯絡方式
+privacy-contact = 關於本聲明的疑問，可在專案文檔倉庫 github.com/sinocrypt/docs 中以 issue 提出。由於我們不保留任何訪客資料，除本頁所寫內容之外，我們無法就你的訪問情況提供更多資訊。
+privacy-changes-h = 變更
+privacy-changes = 如果本站的運作方式發生變化，本頁也會隨之更新。下列日期為最後一次修訂的日期。
+privacy-updated = 最後更新：2026-12-26
+
+# 條款
+title-terms = 條款 — SinoCrypt
+terms-title = 使用條款
+terms-lead = 以下是本站的提供條款。條款之所以簡短，是因為本站所做有限：它發布非官方參考文檔，也對你別無所求。
+terms-unofficial-h = 非官方的資訊性專案
+terms-unofficial = SinoCrypt 是一個獨立的、非官方的、資訊性的專案。它與國家密碼管理局（OSCCA）、國家標準化管理委員會（SAC）、密碼行業標準化技術委員會（CSTC，密標委）或任何其他政府機構均無關聯，亦未獲其認可或與其存在聯繫。本站內容均不具備官方標準效力。
+terms-official-h = 標準歸其發布者所有
+terms-official = 標準本身歸發布它的機構所有。官方中文文本透過中國政府標準平台發布；官方英文文本（如有）由密標委發布。本站為參考之目的轉載這些材料，對標準本身不主張任何權利。凡本站與官方文本不一致之處，以官方文本為準：沒有官方英文文本時以中文文本為準，有官方英文文本時以委員會的英文文本為準。
+terms-labels-h = 標識的含義
+terms-labels-lead = 每個文檔頁面都帶有一個提示欄，該欄的顏色是使用條款的一部分，而非裝飾。閱讀文檔即表示你同意按標註來理解它。
+terms-label-green = 綠色——官方英文文本。英文為密標委發布的譯本。本站僅為便利而收錄；我們並非權威站點，如有疑義，以官方中文文本為準。在官方英文文本的中英對照視圖中，中文欄是非官方轉錄，僅供參考。
+terms-label-yellow = 黃色——由本專案製作的非官方翻譯或轉錄。僅為參考而發布，它不是標準，也不產生合規性。若與官方中文文本不一致，以官方中文文本為準。你即在此前提下使用黃色文檔。
+terms-status-h = 狀態用語
+terms-status-lead = 目錄中的每條記錄都帶有以下三種狀態之一。這些措辭屬於本站而非政府平台，所反映的是目錄最後一次更新時政府平台上的資訊。
+terms-status-current-p = 該版本正在實施。
+terms-status-superseded-p = 已有新版本取代它；記錄寫明替代版本，並在已知時給出替代版本的實施日期。
+terms-status-to-verify-p = 我們尚未對照政府平台確認該記錄。它帶著這個問號發布。
+terms-licence-h = 授權
+terms-licence = 本站發布的譯文、轉錄與站點文字，按專案文檔倉庫 github.com/sinocrypt/docs 所載條款提供。如需轉載或再利用，請閱讀該倉庫的條款；本頁既不重述，也不變更這些條款。本站轉載或翻譯的標準，其權利仍歸其發布者所有，本站內容不就標準本身授予你任何權利。
+terms-warranty-h = 不作擔保
+terms-warranty = 本站及其文檔按原樣提供，不作任何形式的擔保。我們不擔保某份文檔完整、某份轉錄精確、某篇譯文忠實，也不擔保目錄反映了政府平台的當前狀態。本站內容不能替代官方標準。
+terms-liability-h = 對不準確之處不承擔責任
+terms-liability = 本專案對不準確之處不承擔責任，對因信賴本站而產生的任何損失亦不承擔責任。如果某項要求與你的工作相關——合規性聲明、合約、認證——請對照官方文本核實。
+terms-contrib-h = 參與貢獻
+terms-contrib = 歡迎透過文檔倉庫的 Pull Request 提交修訂。貢獻一份轉錄、譯文或修訂，即表示你請求將其按該倉庫的條款與專案既有工作一併發布。請勿提交你無權發布的材料。
+terms-changes-h = 變更
+terms-changes = 隨著專案工作的推進，文檔與目錄會發生變化，這些條款也可能隨之變化。下列日期為本頁最後一次修訂的日期。
+terms-updated = 最後更新：2026-12-26

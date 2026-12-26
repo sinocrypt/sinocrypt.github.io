@@ -1,0 +1,78 @@
+---
+import { render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { EDITIONS, formatNewsDate, getNewsPosts, newsUrl } from "../../lib/news";
+
+export async function getStaticPaths() {
+  const posts = await getNewsPosts();
+  return posts.map((post) => ({ params: { id: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+
+const date = formatNewsDate(post.date);
+const pageUrl = newsUrl(post);
+const siteOrigin = pageUrl.replace(/\/news\/.*$/, "");
+
+// Every edition carries lang + data-lang-panel so the layout's apply() shows
+// the one matching the reader's language and hides the rest.
+const editions = await Promise.all(
+  EDITIONS.filter((edition) => post.editions[edition]).map(async (edition) => {
+    const entry = post.editions[edition]!;
+    const { Content } = await render(entry);
+    return { edition, entry, Content };
+  }),
+);
+
+// The structured-data record describes the English edition, which is the one
+// the <title> and canonical URL are written in.
+const english = (post.editions.en ?? editions[0].entry).data;
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: english.title,
+  description: english.description,
+  inLanguage: "en",
+  datePublished: date,
+  dateModified: date,
+  url: pageUrl,
+  mainEntityOfPage: pageUrl,
+  author: { "@type": "Organization", name: "SinoCrypt", url: `${siteOrigin}/` },
+  publisher: { "@type": "Organization", name: "SinoCrypt", url: `${siteOrigin}/` },
+  isAccessibleForFree: true,
+  isPartOf: {
+    "@type": "CollectionPage",
+    name: "SinoCrypt — News",
+    url: `${siteOrigin}/news/`,
+  },
+}).replace(/</g, "\\u003c");
+---
+
+<Base title={english.title} description={english.description} active="news" page="news" staticTitle jsonLd={jsonLd}>
+  <div class="wrap-narrow news-article">
+    <a href="/news/" class="crumbs">
+      <span aria-hidden="true">←</span> <span data-l10n-id="news-back">All news</span>
+    </a>
+
+    <article>
+      <h1 class="font-display news-headline">
+        {editions.map(({ edition, entry }) => (
+          <span lang={edition} data-lang-panel={edition}>{entry.data.title}</span>
+        ))}
+      </h1>
+      <p class="news-meta">
+        <span data-l10n-id="news-published">Published</span>{" "}
+        <time datetime={date}>{date}</time>
+        <span class="news-meta-sep" aria-hidden="true">·</span>
+        <span data-l10n-id="news-by">by</span>{" "}
+        <span class="news-author">{english.author}</span>
+      </p>
+
+      {editions.map(({ edition, Content }) => (
+        <div class="article-body" lang={edition} data-lang-panel={edition}>
+          <Content />
+        </div>
+      ))}
+    </article>
+  </div>
+</Base>

@@ -218,3 +218,78 @@ notfound-lead = The page you asked for does not exist or has moved. Try the stan
 notfound-home = Go home
 notfound-standards = Browse the standards
 keys-title = Keyboard shortcuts
+
+# Navigation and footer
+nav-news = News
+nav-menu = Menu
+footer-site-h = Site
+footer-privacy = Privacy
+footer-terms = Terms
+footer-licence = Licence
+feed-rss = RSS
+feed-newsml = NewsML-G2
+feed-rss-title = RSS feed
+feed-newsml-title = NewsML-G2 feed
+
+# News
+title-news = News — SinoCrypt
+news-title = News
+news-lead = Notes from the project: what has been published, what changed in the catalogue, and how the documents are made. Every post is published in Chinese and English.
+news-empty = No posts yet.
+news-read = Read post →
+news-back = All news
+news-published = Published
+news-by = by
+
+# Privacy
+title-privacy = Privacy — SinoCrypt
+privacy-title = Privacy
+privacy-lead = This site is a static site with no accounts, no sign-in and no server-side application. This page says exactly what happens when you visit it.
+privacy-scope-h = What this site is
+privacy-scope = SinoCrypt is a static website. There are no accounts, no sign-in, no forms and no server-side application: the pages you read are files, served as they were built. We collect, store and process no personal data, and we keep no database of visitors.
+privacy-host-h = Hosting and request logs
+privacy-host = The site is hosted on GitHub Pages. Serving any page means your browser requests it from GitHub, Inc., which receives your IP address, the URL requested, the time of the request and browser identifiers such as the User-Agent string, and keeps those request logs on its own terms. That is inherent in serving a website at all; we neither see nor control those logs. GitHub's own privacy notice applies to that infrastructure.
+privacy-fonts-h = Web fonts
+privacy-fonts = The typefaces are loaded from Google Fonts. When a page loads, your browser requests the font files from fonts.googleapis.com and fonts.gstatic.com, so Google receives your IP address, the address of the page you are on, and browser identifiers. The site itself sends nothing to Google on your behalf. If you would rather your browser did not contact Google, block those two hosts in a content blocker: the site falls back to the system fonts named in its stylesheet.
+privacy-prefs-h = Preferences kept in your browser
+privacy-prefs = The site stores exactly two preferences in your browser's local storage and nothing else: the interface language, under the key sc-lang, and the light or dark theme, under the key sc-theme. Local storage stays in your browser. It is not sent to us and not sent to anyone else, and you can clear it at any time by deleting this site's data in your browser settings. If you never switch language or theme, nothing is written at all.
+privacy-search-h = Search
+privacy-search = The search panel runs entirely inside your browser. It downloads a single static index of the standards catalogue, /search-index.json, and filters it locally; the words you type are never sent anywhere. There is no search server and no query log.
+privacy-tracking-h = No analytics, no cookies, no tracking
+privacy-tracking = This site sets no cookies, uses no analytics service, and loads no tracking or advertising scripts. Nothing measures what you read, and no fingerprint of your browser is taken. Every script the site runs is its own, served from this site, and does three things: it switches the interface language, it switches the theme, and it filters the local search index. The only browser settings it reads are your language preference, to choose the initial interface language, and your colour-scheme preference, to choose the initial theme; neither is sent anywhere.
+privacy-links-h = Links to other sites
+privacy-links = Pages link to other sites: the Chinese government standards platforms, the project's repositories on GitHub, and the standards bodies named on them. Once you follow such a link you are on another site, operating under its own privacy notice. We send no information about you along with the link.
+privacy-contact-h = Contact
+privacy-contact = Questions about this notice can be raised as an issue in the project's document repository, github.com/sinocrypt/docs. Because we keep no visitor data, we cannot tell you anything about your own visits beyond what is written on this page.
+privacy-changes-h = Changes
+privacy-changes = If the way this site works changes, this page changes with it. The date below is the date of the last revision.
+privacy-updated = Last updated 2026-12-26
+
+# Terms
+title-terms = Terms — SinoCrypt
+terms-title = Terms of use
+terms-lead = These are the terms on which this site is offered. They are short, because the site does little: it publishes unofficial reference documents and asks nothing of you.
+terms-unofficial-h = An unofficial, informational project
+terms-unofficial = SinoCrypt is an independent, unofficial, informational project. It is not associated with, endorsed by, or connected to the State Cryptography Administration / Office of Security Commercial Code Administration (OSCCA, 国家密码管理局), the Standardization Administration of China (SAC, 国家标准化管理委员会), the Cryptography Standardization Technical Committee (CSTC, 密标委, 密码行业标准化技术委员会), or any other government body. Nothing on this site is an official standard, and nothing on it has the status of one.
+terms-official-h = The standards belong to their publishers
+terms-official = The standards themselves belong to the bodies that publish them. The official Chinese texts are published through the Chinese government standards platforms, and the official English texts, where they exist, are published by the CSTC. This site republishes that material for reference and claims no rights over the standards themselves. Where this site and an official text differ, the official text prevails: the Chinese text where no official English text exists, the committee's English text where one does.
+terms-labels-h = What the labels mean
+terms-labels-lead = Every document page carries a notice bar, and the colour of that bar is a term of use, not decoration. By reading a document you agree to read it as labelled.
+terms-label-green = Green — official English text. The English is the translation published by the CSTC. We host it for convenience only; we are not the authoritative site, and in case of doubt the official Chinese text prevails. In a bilingual view of an official English text, the Chinese column is an unofficial transcription for reference only.
+terms-label-yellow = Yellow — unofficial translation or transcription, produced by this project. It is published for reference only, it is not a standard, and it confers no conformance. Where it disagrees with the official Chinese text, the official Chinese text prevails. You use a yellow document on those terms.
+terms-status-h = Status wording
+terms-status-lead = Every record in the catalogue carries one of three statuses. The wording is this site's own, not the government platforms', and it reflects the government platforms at the time of the last catalogue update.
+terms-status-current-p = The edition is in force.
+terms-status-superseded-p = A newer edition has replaced it; the record names the replacement and, where it is known, the date the replacement takes effect.
+terms-status-to-verify-p = We have not yet confirmed the record against the government platforms. It is published with that question mark attached.
+terms-licence-h = Licence
+terms-licence = The translations, transcriptions and site prose published here are made available under the terms stated in the project's document repository, github.com/sinocrypt/docs. If you want to reuse them, read those terms; this page neither restates nor varies them. The standards republished or translated here remain subject to whatever rights their publishers hold, and nothing on this site grants you any right in a standard itself.
+terms-warranty-h = No warranty
+terms-warranty = The site and its documents are provided as they are, without warranty of any kind. We do not warrant that a document is complete, that a transcription is exact, that a translation is faithful, or that the catalogue reflects the present state of the government platforms. Nothing here is a substitute for the official standard.
+terms-liability-h = No responsibility for inaccuracies
+terms-liability = We assume no responsibility for inaccuracies, and we accept no liability for any loss arising from reliance on this site. If a requirement matters to your work — a conformance claim, a contract, a certification — check it against the official text.
+terms-contrib-h = Contributing
+terms-contrib = Corrections are welcome as pull requests to the document repository. By contributing a transcription, a translation or a correction, you ask for it to be published there under the repository's terms, alongside the project's existing work. Please do not submit material you are not entitled to publish.
+terms-changes-h = Changes
+terms-changes = The documents and the catalogue change as the project's work progresses, and these terms may change with them. The date below is the date of the last revision of this page.
+terms-updated = Last updated 2026-12-26

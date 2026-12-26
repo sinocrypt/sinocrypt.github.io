@@ -1,0 +1,65 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base
+  title="Privacy 隐私 — SinoCrypt"
+  description="What www.sinocrypt.org does with your data: no accounts, no cookies, no analytics, no tracking — and the two third parties a static page cannot avoid."
+  page="privacy"
+>
+  <section class="max-w-3xl mx-auto px-6 pt-12 legal">
+    <h1 class="font-display t-title rise" data-l10n-id="privacy-title">Privacy</h1>
+    <p class="t-body-lg mt-4 rise rise-1" style="color: var(--ink-2)" data-l10n-id="privacy-lead">
+      This site is a static site with no accounts, no sign-in and no server-side application. This page says exactly what happens when you visit it.
+    </p>
+
+    <h2 data-l10n-id="privacy-scope-h">What this site is</h2>
+    <p data-l10n-id="privacy-scope">
+      SinoCrypt is a static website. There are no accounts, no sign-in, no forms and no server-side application: the pages you read are files, served as they were built. We collect, store and process no personal data, and we keep no database of visitors.
+    </p>
+
+    <h2 data-l10n-id="privacy-host-h">Hosting and request logs</h2>
+    <p data-l10n-id="privacy-host">
+      The site is hosted on GitHub Pages. Serving any page means your browser requests it from GitHub, Inc., which receives your IP address, the URL requested, the time of the request and browser identifiers such as the User-Agent string, and keeps those request logs on its own terms. That is inherent in serving a website at all; we neither see nor control those logs. GitHub's own privacy notice applies to that infrastructure.
+    </p>
+
+    <h2 data-l10n-id="privacy-fonts-h">Web fonts</h2>
+    <p data-l10n-id="privacy-fonts">
+      The typefaces are loaded from Google Fonts. When a page loads, your browser requests the font files from fonts.googleapis.com and fonts.gstatic.com, so Google receives your IP address, the address of the page you are on, and browser identifiers. The site itself sends nothing to Google on your behalf. If you would rather your browser did not contact Google, block those two hosts in a content blocker: the site falls back to the system fonts named in its stylesheet.
+    </p>
+
+    <h2 data-l10n-id="privacy-prefs-h">Preferences kept in your browser</h2>
+    <p data-l10n-id="privacy-prefs">
+      The site stores exactly two preferences in your browser's local storage and nothing else: the interface language, under the key sc-lang, and the light or dark theme, under the key sc-theme. Local storage stays in your browser. It is not sent to us and not sent to anyone else, and you can clear it at any time by deleting this site's data in your browser settings. If you never switch language or theme, nothing is written at all.
+    </p>
+
+    <h2 data-l10n-id="privacy-search-h">Search</h2>
+    <p data-l10n-id="privacy-search">
+      The search panel runs entirely inside your browser. It downloads a single static index of the standards catalogue, /search-index.json, and filters it locally; the words you type are never sent anywhere. There is no search server and no query log.
+    </p>
+
+    <h2 data-l10n-id="privacy-tracking-h">No analytics, no cookies, no tracking</h2>
+    <p data-l10n-id="privacy-tracking">
+      This site sets no cookies, uses no analytics service, and loads no tracking or advertising scripts. Nothing measures what you read, and no fingerprint of your browser is taken. Every script the site runs is its own, served from this site, and does three things: it switches the interface language, it switches the theme, and it filters the local search index. The only browser property the site reads is your language setting, used once to choose the initial interface language; that value is neither stored nor sent.
+    </p>
+
+    <h2 data-l10n-id="privacy-links-h">Links to other sites</h2>
+    <p data-l10n-id="privacy-links">
+      Pages link to other sites: the Chinese government standards platforms, the project's repositories on GitHub, and the standards bodies named on them. Once you follow such a link you are on another site, operating under its own privacy notice. We send no information about you along with the link.
+    </p>
+
+    <h2 data-l10n-id="privacy-contact-h">Contact</h2>
+    <p data-l10n-id="privacy-contact">
+      Questions about this notice can be raised as an issue in the project's document repository, github.com/sinocrypt/docs. Because we keep no visitor data, we cannot tell you anything about your own visits beyond what is written on this page.
+    </p>
+    <p class="legal-link">
+      <a href="https://github.com/sinocrypt/docs">github.com/sinocrypt/docs →</a>
+    </p>
+
+    <h2 data-l10n-id="privacy-changes-h">Changes</h2>
+    <p data-l10n-id="privacy-changes">
+      If the way this site works changes, this page changes with it. The date below is the date of the last revision.
+    </p>
+    <p class="legal-updated mono" data-l10n-id="privacy-updated">Last updated 2026-12-26</p>
+  </section>
+</Base>

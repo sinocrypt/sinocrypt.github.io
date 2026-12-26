@@ -1,0 +1,7 @@
+id: sinocrypt
+name: SinoCrypt
+base: https://www.sinocrypt.org
+contentDir: src/content/news
+outDir: dist/news-data
+guidPrefix: "urn:sinocrypt:news:"
+postsPath: news

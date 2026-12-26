@@ -433,6 +433,10 @@ html.dark .theme-moon {
   color: var(--seal);
   font-weight: 600;
 }
+/* Small-screen disclosure control for the nav; never shown on desktop. */
+.nav-toggle {
+  display: none;
+}
 
 @media (max-width: 820px) {
   .header-inner {
@@ -446,17 +450,39 @@ html.dark .theme-moon {
   .brand-meta {
     display: none;
   }
-  .header-tools {
+  .nav-toggle {
+    display: inline-grid;
     order: 2;
+    margin-left: auto;
   }
-  .main-nav {
+  .header-tools {
     order: 3;
+    margin-left: 0;
+  }
+  /* The nav becomes a disclosure: closed by default, opened by the toggle. */
+  .main-nav {
+    order: 4;
     flex-basis: 100%;
     margin-left: -0.35rem;
-    overflow-x: auto;
-    scrollbar-width: none;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.05rem;
+    padding-bottom: 0.35rem;
+    border-top: 1px solid var(--rule);
   }
-  .main-nav::-webkit-scrollbar {
+  .main-nav.is-open {
+    display: flex;
+  }
+  .main-nav .nav-link {
+    padding: 0.6rem 0.75rem;
+  }
+  /* Without the client script the disclosure cannot open, so leave the nav
+     shown and hide the control. */
+  html:not(.js) .main-nav {
+    display: flex;
+  }
+  html:not(.js) .nav-toggle {
     display: none;
   }
   .search-btn .search-label {
@@ -480,7 +506,7 @@ html.dark .theme-moon {
   padding: 2.5rem 1.5rem 2.25rem;
   display: grid;
   gap: 1.5rem 2rem;
-  grid-template-columns: 1.3fr 1fr 1fr;
+  grid-template-columns: 1.3fr 1fr 1fr 0.75fr;
   font-size: 13px;
   color: var(--ink-2);
 }
@@ -505,6 +531,13 @@ html.dark .theme-moon {
 .footer-grid a:hover {
   color: var(--seal);
 }
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.3rem;
+}
 .footer-note {
   max-width: 1180px;
   margin: 0 auto;
@@ -515,8 +548,35 @@ html.dark .theme-moon {
   color: var(--ink-2);
   display: flex;
   justify-content: space-between;
-  gap: 1rem;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
   flex-wrap: wrap;
+}
+.footer-note .feed-links {
+  letter-spacing: 0;
+}
+
+/* ── Feed links (icon + protocol name) ─────────────────────────────────── */
+
+.feed-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+}
+.feed-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--ink-3);
+  text-decoration: none;
+  transition: color 160ms var(--ease);
+}
+.feed-link:hover {
+  color: var(--seal);
 }
 
 /* ── Surfaces & buttons ────────────────────────────────────────────────── */
@@ -1987,6 +2047,261 @@ dialog.cmdk[open] {
 .keys-list dd {
   margin: 0;
   color: var(--ink-2);
+}
+
+/* ── Parallel language editions ────────────────────────────────────────── */
+
+/* The head script marks <html> with .js and sets its lang before the body is
+   parsed, so non-matching editions never paint. Without JS every edition
+   stays visible, each one labelled by its own lang attribute. */
+html.js[lang="en"] [data-lang-panel]:not([data-lang-panel="en"]),
+html.js[lang="zh-Hans"] [data-lang-panel]:not([data-lang-panel="zh-Hans"]),
+html.js[lang="zh-Hant"] [data-lang-panel]:not([data-lang-panel="zh-Hant"]) {
+  display: none;
+}
+[data-lang-panel][hidden] {
+  display: none !important;
+}
+
+/* ── News ──────────────────────────────────────────────────────────────── */
+
+.news-head {
+  padding-top: 2.75rem;
+}
+.news-lead {
+  margin-top: 0.9rem;
+  max-width: 44rem;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+.news-index {
+  padding-top: 1.5rem;
+}
+.news-index .feed-links {
+  margin-bottom: 1.75rem;
+}
+.news-empty {
+  color: var(--ink-2);
+}
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+.news-item {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--rule);
+}
+.news-date {
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+  margin-bottom: 0.6rem;
+}
+.news-teaser-title {
+  font-family: var(--font-display);
+  font-size: clamp(21px, 2.6vw, 28px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.news-teaser-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.news-teaser-title a:hover {
+  color: var(--seal);
+}
+.news-teaser-desc {
+  margin-top: 0.5rem;
+  max-width: 48rem;
+  color: var(--ink-2);
+  line-height: 1.65;
+}
+.news-teaser-more {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--seal);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--seal) 40%, transparent);
+}
+.news-teaser-more:hover {
+  border-bottom-color: var(--seal);
+}
+
+.news-article {
+  padding-top: 2.5rem;
+}
+.news-headline {
+  margin-top: 1.5rem;
+  font-size: clamp(29px, 4.4vw, 46px);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.news-meta {
+  margin-top: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--ink-3);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+.news-meta-sep {
+  margin-inline: 0.15rem;
+}
+.news-author {
+  color: var(--ink-2);
+}
+.article-body {
+  margin-top: 2rem;
+  font-size: 16.5px;
+  line-height: 1.72;
+  color: var(--ink-2);
+}
+.article-body h2 {
+  font-family: var(--font-display);
+  font-size: clamp(23px, 2.8vw, 30px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin: 2.4rem 0 0.75rem;
+}
+.article-body h3 {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 1.9rem 0 0.6rem;
+}
+.article-body p {
+  margin: 0 0 1.05rem;
+}
+.article-body ul,
+.article-body ol {
+  margin: 0 0 1.15rem 1.3rem;
+}
+.article-body li {
+  margin-bottom: 0.5rem;
+  line-height: 1.68;
+}
+.article-body strong {
+  color: var(--ink);
+}
+.article-body a {
+  color: var(--seal);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--seal) 45%, transparent);
+  text-underline-offset: 3px;
+}
+.article-body a:hover {
+  text-decoration-color: var(--seal);
+}
+.article-body code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--panel-2);
+  padding: 0.1em 0.3em;
+  border-radius: 4px;
+}
+.article-body blockquote {
+  margin: 1.2rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--rule-strong);
+  color: var(--ink-2);
+}
+
+/* ── Legal pages (privacy, terms) ──────────────────────────────────────── */
+
+.legal {
+  padding-bottom: 1rem;
+}
+.legal h2 {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 2.1rem 0 0.5rem;
+}
+.legal p {
+  color: var(--ink-2);
+  line-height: 1.7;
+  margin: 0 0 0.85rem;
+}
+.legal a {
+  color: var(--seal);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--seal) 45%, transparent);
+  text-underline-offset: 3px;
+}
+.legal a:hover {
+  text-decoration-color: var(--seal);
+}
+.legal .notice {
+  margin-top: 0.25rem;
+}
+.legal .notice p {
+  margin-bottom: 0;
+}
+.legal-updated {
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+  margin-top: 1.5rem;
+}
+.legal-link {
+  font-size: 14px;
+}
+.legal-list {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+.legal-list li {
+  color: var(--ink-2);
+  line-height: 1.68;
+}
+.legal-term {
+  color: var(--ink);
+  font-weight: 600;
+}
+.legal-term::after {
+  content: " — ";
+  font-weight: 400;
+  color: var(--ink-3);
+}
+.legal-labels li {
+  display: grid;
+  grid-template-columns: 0.7rem minmax(0, 1fr);
+  gap: 0.7rem;
+  align-items: start;
+}
+.legal-dot {
+  width: 0.62rem;
+  height: 0.62rem;
+  margin-top: 0.45rem;
+  border-radius: 50%;
+}
+.legal-dot-green {
+  background: var(--jade);
+  box-shadow: 0 0 0 2px var(--jade-bg);
+}
+.legal-dot-amber {
+  background: var(--amber-rule);
+  box-shadow: 0 0 0 2px var(--amber-bg);
 }
 
 /* ── Print ─────────────────────────────────────────────────────────────── */
