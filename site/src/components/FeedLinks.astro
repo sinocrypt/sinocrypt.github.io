@@ -1,0 +1,24 @@
+---
+// Machine-readable editions of the news stream. Icon plus name only — the
+// names are protocol names, identical in every locale, so only the accessible
+// label goes through Fluent.
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<div class:list={["feed-links", className]}>
+  <a class="feed-link" href="/news/rss.xml" data-l10n-title-id="feed-rss-title" data-l10n-aria-id="feed-rss-title">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+      <path d="M4.5 11.5a8 8 0 0 1 8 8" /><path d="M4.5 4.5a15 15 0 0 1 15 15" /><circle cx="5.5" cy="18.5" r="1.4" fill="currentColor" stroke="none" />
+    </svg>
+    <span data-l10n-id="feed-rss">RSS</span>
+  </a>
+  <a class="feed-link" href="/news-data/newsml.xml" data-l10n-title-id="feed-newsml-title" data-l10n-aria-id="feed-newsml-title">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M13.5 3.5H7a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8z" /><path d="M13.5 3.5V8H18" /><path d="M9.5 12.5h5M9.5 16h5" />
+    </svg>
+    <span data-l10n-id="feed-newsml">NewsML-G2</span>
+  </a>
+</div>

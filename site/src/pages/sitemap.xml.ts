@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { standards } from "../lib/catalog";
+import { formatNewsDate, getNewsPosts, newsPath } from "../lib/news";
 import { absoluteUrl } from "../lib/site";
 import { escapeXml } from "../lib/xml";
 
@@ -8,16 +9,22 @@ interface Entry {
   lastmod?: string;
 }
 
-export const GET: APIRoute = () => {
+export const GET: APIRoute = async () => {
+  const posts = await getNewsPosts();
+
   const entries: Entry[] = [
     { path: "/" },
     { path: "/about/" },
     { path: "/governance/" },
     { path: "/standards/" },
+    { path: "/news/" },
+    { path: "/privacy/" },
+    { path: "/terms/" },
     ...standards.map((s) => ({
       path: `/standards/${s.id}/`,
       lastmod: s["published-date"],
     })),
+    ...posts.map((post) => ({ path: newsPath(post), lastmod: formatNewsDate(post.date) })),
   ];
 
   const urls = entries

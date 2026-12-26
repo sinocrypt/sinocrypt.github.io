@@ -1,0 +1,51 @@
+---
+import Base from "../../layouts/Base.astro";
+import FeedLinks from "../../components/FeedLinks.astro";
+import { EDITIONS, formatNewsDate, getNewsPosts, newsPath } from "../../lib/news";
+
+const posts = await getNewsPosts();
+---
+
+<Base
+  title="News 新闻 — SinoCrypt"
+  description="News from SinoCrypt: what has been published, what changed in the catalogue, and how the documents are made."
+  active="news"
+  page="news"
+>
+  <section class="wrap news-head">
+    <h1 class="font-display t-title rise" data-l10n-id="news-title">News</h1>
+    <p class="news-lead rise rise-1" data-l10n-id="news-lead">
+      Notes from the project: what has been published, what changed in the catalogue, and how the documents are made. Every post is published in Chinese and English.
+    </p>
+  </section>
+
+  <section class="wrap news-index">
+    <FeedLinks class="rise rise-2" />
+
+    {posts.length === 0 && <p class="news-empty" data-l10n-id="news-empty">No posts yet.</p>}
+
+    <ul class="news-list">
+      {posts.map((post) => (
+        <li class="news-item rise rise-2">
+          <p class="news-date mono">
+            <time datetime={formatNewsDate(post.date)}>{formatNewsDate(post.date)}</time>
+          </p>
+          {EDITIONS.filter((edition) => post.editions[edition]).map((edition) => {
+            const entry = post.editions[edition]!;
+            return (
+              <div class="news-teaser" lang={edition} data-lang-panel={edition}>
+                <h2 class="news-teaser-title">
+                  <a href={newsPath(post)}>{entry.data.title}</a>
+                </h2>
+                <p class="news-teaser-desc">{entry.data.description}</p>
+                <a class="news-teaser-more" href={newsPath(post)}>
+                  <span data-l10n-id="news-read">Read post →</span>
+                </a>
+              </div>
+            );
+          })}
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

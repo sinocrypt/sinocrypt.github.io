@@ -218,3 +218,78 @@ notfound-lead = 你要找的页面不存在或已移动。请浏览标准目录�
 notfound-home = 返回首页
 notfound-standards = 浏览标准
 keys-title = 键盘快捷键
+
+# 导航与页脚
+nav-news = 新闻
+nav-menu = 菜单
+footer-site-h = 本站
+footer-privacy = 隐私
+footer-terms = 条款
+footer-licence = 许可
+feed-rss = RSS
+feed-newsml = NewsML-G2
+feed-rss-title = RSS 订阅
+feed-newsml-title = NewsML-G2 订阅
+
+# 新闻
+title-news = 新闻 — SinoCrypt
+news-title = 新闻
+news-lead = 项目动态：发布了什么、目录有何变化，以及文档如何制作。每篇文章均以中文和英文发布。
+news-empty = 尚无文章。
+news-read = 阅读全文 →
+news-back = 全部新闻
+news-published = 发布
+news-by = 作者
+
+# 隐私
+title-privacy = 隐私 — SinoCrypt
+privacy-title = 隐私
+privacy-lead = 本站是一个没有账户、没有登录、也没有服务端应用的静态站点。本页如实说明你访问本站时究竟发生了什么。
+privacy-scope-h = 本站是什么
+privacy-scope = SinoCrypt 是一个静态网站。这里没有账户、没有登录、没有表单，也没有服务端应用：你读到的页面就是按构建结果直接提供的文件。我们不收集、不存储、不处理任何个人数据，也不保存任何访问者数据库。
+privacy-host-h = 托管与请求日志
+privacy-host = 本站托管于 GitHub Pages。访问任何页面，都意味着你的浏览器向 GitHub, Inc. 发出请求；该公司会收到你的 IP 地址、所请求的 URL、请求时间以及 User-Agent 等浏览器标识，并按其自身规则保留这些请求日志。这是提供网站服务所固有的；我们既看不到这些日志，也无权控制它们。该基础设施适用 GitHub 自己的隐私声明。
+privacy-fonts-h = 网络字体
+privacy-fonts = 本站字体加载自 Google Fonts。页面加载时，你的浏览器会向 fonts.googleapis.com 与 fonts.gstatic.com 请求字体文件，因此 Google 会收到你的 IP 地址、你所在页面的地址以及浏览器标识。本站自身不会代你向 Google 发送任何内容。如果你不希望浏览器联系 Google，可在内容拦截器中屏蔽这两个域名：本站将退回到样式表中列出的系统字体。
+privacy-prefs-h = 保存在浏览器中的偏好
+privacy-prefs = 本站只在浏览器的本地存储中保存两项偏好，除此之外没有任何其他内容：界面语言（键名 sc-lang）与明暗主题（键名 sc-theme）。本地存储留在你的浏览器里，不会发送给我们，也不会发送给任何人；你随时可以在浏览器设置中删除本站数据以清除它。如果你从未切换过语言或主题，本站不会写入任何内容。
+privacy-search-h = 搜索
+privacy-search = 搜索面板完全在你的浏览器中运行。它会下载一份静态的标准目录索引 /search-index.json，并在本地筛选；你输入的文字不会被发送到任何地方。这里没有搜索服务器，也没有查询日志。
+privacy-tracking-h = 无统计、无 Cookie、无跟踪
+privacy-tracking = 本站不设置 Cookie，不使用任何统计服务，也不加载跟踪或广告脚本。没有任何东西在度量你读了什么，本站也不对你的浏览器作指纹识别。本站运行的脚本均为自有、由本站提供，只做三件事：切换界面语言、切换主题、筛选本地搜索索引。本站读取的浏览器设置只有两项：语言偏好，用于确定初始界面语言；配色方案偏好，用于确定初始主题。这两项都不会被发送到任何地方。
+privacy-links-h = 指向其他网站的链接
+privacy-links = 本站页面会链接到其他网站：中国政府标准平台、项目在 GitHub 上的仓库，以及页面中提到的标准化机构。一旦你点击此类链接，你就处于另一个网站，适用该网站自身的隐私声明。我们不会随链接发送任何关于你的信息。
+privacy-contact-h = 联系方式
+privacy-contact = 关于本声明的疑问，可在项目文档仓库 github.com/sinocrypt/docs 中以 issue 提出。由于我们不保留任何访问者数据，除本页所写内容之外，我们无法就你的访问情况提供更多信息。
+privacy-changes-h = 变更
+privacy-changes = 如果本站的运作方式发生变化，本页也会随之更新。下列日期为最后一次修订的日期。
+privacy-updated = 最后更新：2026-12-26
+
+# 条款
+title-terms = 条款 — SinoCrypt
+terms-title = 使用条款
+terms-lead = 以下是本站的提供条款。条款之所以简短，是因为本站所做有限：它发布非官方参考文档，也对你别无所求。
+terms-unofficial-h = 非官方的信息性项目
+terms-unofficial = SinoCrypt 是一个独立的、非官方的、信息性的项目。它与国家密码管理局（OSCCA）、国家标准化管理委员会（SAC）、密码行业标准化技术委员会（CSTC，密标委）或任何其他政府机构均无关联，亦未获其认可或与其存在联系。本站内容均不具备官方标准效力。
+terms-official-h = 标准归其发布者所有
+terms-official = 标准本身归发布它的机构所有。官方中文文本通过中国政府标准平台发布；官方英文文本（如有）由密标委发布。本站为参考之目的转载这些材料，对标准本身不主张任何权利。凡本站与官方文本不一致之处，以官方文本为准：没有官方英文文本时以中文文本为准，有官方英文文本时以委员会的英文文本为准。
+terms-labels-h = 标识的含义
+terms-labels-lead = 每个文档页面都带有一个提示栏，该栏的颜色是使用条款的一部分，而非装饰。阅读文档即表示你同意按标注来理解它。
+terms-label-green = 绿色——官方英文文本。英文为密标委发布的译本。本站仅为便利而收录；我们并非权威站点，如有疑义，以官方中文文本为准。在官方英文文本的中英对照视图中，中文栏是非官方转录，仅供参考。
+terms-label-yellow = 黄色——由本项目制作的非官方翻译或转录。仅为参考而发布，它不是标准，也不产生合规性。若与官方中文文本不一致，以官方中文文本为准。你即在此前提下使用黄色文档。
+terms-status-h = 状态用语
+terms-status-lead = 目录中的每条记录都带有以下三种状态之一。这些措辞属于本站而非政府平台，所反映的是目录最后一次更新时政府平台上的信息。
+terms-status-current-p = 该版本正在实施。
+terms-status-superseded-p = 已有新版本取代它；记录写明替代版本，并在已知时给出替代版本的实施日期。
+terms-status-to-verify-p = 我们尚未对照政府平台确认该记录。它带着这个问号发布。
+terms-licence-h = 许可
+terms-licence = 本站发布的译文、转录与站点文字，按项目文档仓库 github.com/sinocrypt/docs 所载条款提供。如需转载或再利用，请阅读该仓库的条款；本页既不重述，也不变更这些条款。本站转载或翻译的标准，其权利仍归其发布者所有，本站内容不就标准本身授予你任何权利。
+terms-warranty-h = 不作担保
+terms-warranty = 本站及其文档按原样提供，不作任何形式的担保。我们不担保某份文档完整、某份转录精确、某篇译文忠实，也不担保目录反映了政府平台的当前状态。本站内容不能替代官方标准。
+terms-liability-h = 对不准确之处不承担责任
+terms-liability = 本项目对不准确之处不承担责任，对因信赖本站而产生的任何损失亦不承担责任。如果某项要求与你的工作相关——合规性声明、合同、认证——请对照官方文本核实。
+terms-contrib-h = 参与贡献
+terms-contrib = 欢迎通过文档仓库的 Pull Request 提交订正。贡献一份转录、译文或订正，即表示你请求将其按该仓库的条款与项目既有工作一并发布。请勿提交你无权发布的材料。
+terms-changes-h = 变更
+terms-changes = 随着项目工作的推进，文档与目录会发生变化，这些条款也可能随之变化。下列日期为本页最后一次修订的日期。
+terms-updated = 最后更新：2026-12-26
