@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "prebuild": "node scripts/generate-docs-manifest.mjs && node scripts/generate-l10n-bundles.mjs",
+    "prebuild": "node scripts/generate-docs-manifest.mjs && node scripts/generate-l10n-bundles.mjs && node scripts/build-content-index.mjs",
+    "content-index": "node scripts/build-content-index.mjs",
     "build": "astro build && node scripts/emit-newsml.mjs",
     "preview": "astro preview",
     "check:conformance": "node scripts/site-conformance-check.mjs --site-dir dist --origin https://www.sinocrypt.org --owner SinoCrypt"

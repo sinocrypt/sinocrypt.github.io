@@ -68,6 +68,7 @@ const MAX_REPORTED_BROKEN = 25;
 const GROUP_ROUTES = "Required routes";
 const GROUP_ELEMENTS = "Home page elements";
 const GROUP_LINKS = "Internal link integrity";
+const GROUP_SEARCH = "Content search index";
 
 const results = [];
 const context = { mode: null, target: null, origin: null };
@@ -733,6 +734,290 @@ function checkFilesystem() {
       "home page missing; crawl skipped",
     );
   }
+
+  checkContentIndexFs(root);
+}
+
+// ---------------------------------------------------------------------------
+// Content search index (full-text search over the standard documents).
+// ---------------------------------------------------------------------------
+
+const MAX_SEARCH_ANCHOR_CHECKS = 200;
+
+// Mirrors the client-side query in Base.astro: every whitespace-separated
+// token must occur in the section heading or text (case-insensitive
+// substring match).
+function contentQuery(index, query) {
+  const tokens = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (tokens.length === 0) return [];
+  const hits = [];
+  for (const std of index.standards ?? []) {
+    for (const doc of std.docs ?? []) {
+      for (const [anchor, heading, text] of doc.s ?? []) {
+        const hay = `${heading} ${text}`.toLowerCase();
+        if (tokens.every((token) => hay.includes(token))) {
+          hits.push({
+            id: std.id,
+            code: std.code,
+            lang: doc.l,
+            file: doc.f,
+            anchor,
+            heading,
+            text,
+          });
+        }
+      }
+    }
+  }
+  return hits;
+}
+
+// A deterministic search term drawn from the index itself: the first long
+// Latin word (else the first CJK run) in a section's text. Works for whatever
+// documents were staged.
+function contentSampleTerm(index) {
+  for (const std of index.standards ?? []) {
+    for (const doc of std.docs ?? []) {
+      for (const [, , text] of doc.s ?? []) {
+        const latin = /\b[A-Za-z][A-Za-z-]{5,}\b/.exec(text);
+        if (latin) return latin[0];
+        const cjk = /[\u4e00-\u9fff]{2,}/.exec(text);
+        if (cjk) return cjk[0];
+      }
+    }
+  }
+  return null;
+}
+
+function countContentIndex(index) {
+  let docs = 0;
+  let sections = 0;
+  for (const std of index.standards ?? []) {
+    for (const doc of std.docs ?? []) {
+      docs++;
+      sections += (doc.s ?? []).length;
+    }
+  }
+  return { standards: (index.standards ?? []).length, docs, sections };
+}
+
+function checkContentIndexShape(index, label) {
+  if (!index || typeof index !== "object" || !Array.isArray(index.standards)) {
+    fail(GROUP_SEARCH, label, "no standards array");
+    return false;
+  }
+  for (const std of index.standards) {
+    if (typeof std.id !== "string" || !Array.isArray(std.docs)) {
+      fail(GROUP_SEARCH, label, "malformed standard entry");
+      return false;
+    }
+    for (const doc of std.docs) {
+      if (typeof doc.f !== "string" || typeof doc.l !== "string" || !Array.isArray(doc.s)) {
+        fail(GROUP_SEARCH, label, `malformed document entry in ${std.id}`);
+        return false;
+      }
+      for (const sec of doc.s) {
+        if (!Array.isArray(sec) || sec.length !== 3 || sec.some((v) => typeof v !== "string")) {
+          fail(GROUP_SEARCH, label, `malformed section entry in ${std.id}/${doc.f}`);
+          return false;
+        }
+      }
+    }
+  }
+  return true;
+}
+
+function checkContentIndexFs(root) {
+  const file = findFsFile(root, "/search-content.json");
+  if (!file) {
+    fail(GROUP_SEARCH, "content search index (/search-content.json)", "missing from the built site");
+    return;
+  }
+  let index;
+  try {
+    index = JSON.parse(readFileSync(file, "utf8"));
+  } catch (err) {
+    fail(GROUP_SEARCH, "content search index (/search-content.json)", `unparseable JSON: ${err.message}`);
+    return;
+  }
+  if (!checkContentIndexShape(index, "content search index (/search-content.json)")) return;
+
+  // Documents are staged at build time; a local build without staged
+  // documents produces an empty index and the content checks are skipped.
+  const docsRoot = join(root, "standards");
+  const hasDocs =
+    existsSync(docsRoot) &&
+    readdirSync(docsRoot).some((id) => {
+      try {
+        return readdirSync(join(docsRoot, id)).some((f) => f.endsWith(".html"));
+      } catch {
+        return false;
+      }
+    });
+  const counts = countContentIndex(index);
+  if (counts.sections === 0) {
+    if (hasDocs) {
+      fail(
+        GROUP_SEARCH,
+        "content search index covers the staged documents",
+        "documents are staged but the index has no sections",
+      );
+    } else {
+      skip(GROUP_SEARCH, "content search index sections", "no documents staged in this build");
+    }
+    return;
+  }
+  pass(
+    GROUP_SEARCH,
+    "content search index (/search-content.json)",
+    `${counts.standards} standards, ${counts.docs} documents, ${counts.sections} sections, ${statSync(file).size} bytes`,
+  );
+
+  // Every indexed document page exists in the built site.
+  const missingFiles = [];
+  for (const std of index.standards) {
+    for (const doc of std.docs ?? []) {
+      if (!existsSync(join(root, "standards", std.id, doc.f))) {
+        missingFiles.push(`${std.id}/${doc.f}`);
+      }
+    }
+  }
+  if (missingFiles.length === 0) {
+    pass(GROUP_SEARCH, "indexed document pages exist in the built site", `${counts.docs} pages`);
+  } else {
+    fail(
+      GROUP_SEARCH,
+      "indexed document pages exist in the built site",
+      `${missingFiles.length} missing`,
+      missingFiles.slice(0, MAX_REPORTED_BROKEN),
+    );
+  }
+
+  // Section anchors resolve in the referenced page (sampled).
+  const htmlCache = new Map();
+  const missingAnchors = [];
+  let anchorChecks = 0;
+  for (const std of index.standards) {
+    if (anchorChecks >= MAX_SEARCH_ANCHOR_CHECKS) break;
+    for (const doc of std.docs ?? []) {
+      if (anchorChecks >= MAX_SEARCH_ANCHOR_CHECKS) break;
+      const page = join(root, "standards", std.id, doc.f);
+      if (!existsSync(page)) continue;
+      let html = htmlCache.get(page);
+      if (html === undefined) {
+        html = readFileSync(page, "utf8");
+        htmlCache.set(page, html);
+      }
+      for (const [anchor] of doc.s ?? []) {
+        if (!anchor || anchorChecks >= MAX_SEARCH_ANCHOR_CHECKS) continue;
+        anchorChecks++;
+        if (!html.includes(`id="${anchor}"`) && !html.includes(`id='${anchor}'`)) {
+          missingAnchors.push(`${std.id}/${doc.f}#${anchor}`);
+        }
+      }
+    }
+  }
+  if (missingAnchors.length === 0) {
+    pass(GROUP_SEARCH, "section anchors resolve in the document pages", `${anchorChecks} anchors checked`);
+  } else {
+    fail(
+      GROUP_SEARCH,
+      "section anchors resolve in the document pages",
+      `${missingAnchors.length} of ${anchorChecks} missing`,
+      missingAnchors.slice(0, MAX_REPORTED_BROKEN),
+    );
+  }
+
+  // A known term returns hits, and the first hit's link targets an existing page.
+  const term = contentSampleTerm(index);
+  if (!term) {
+    skip(GROUP_SEARCH, "known-term content query", "index has no text to query");
+    return;
+  }
+  const hits = contentQuery(index, term);
+  if (hits.length === 0) {
+    fail(GROUP_SEARCH, "known-term content query returns hits", `"${term}" -> 0 sections`);
+    return;
+  }
+  const first = hits[0];
+  const target = join(root, "standards", first.id, first.file);
+  if (existsSync(target)) {
+    pass(
+      GROUP_SEARCH,
+      "known-term content query returns hits",
+      `"${term}" -> ${hits.length} sections; first: ${first.id}/${first.file}${first.anchor ? `#${first.anchor}` : ""}`,
+    );
+  } else {
+    fail(
+      GROUP_SEARCH,
+      "known-term content query returns hits",
+      `"${term}" -> ${hits.length} sections but first hit's page is missing`,
+    );
+  }
+}
+
+async function checkContentIndexRemote(base) {
+  const url = joinBase(base, "/search-content.json");
+  let response;
+  try {
+    response = await fetchWithTimeout(url, timeout);
+  } catch (err) {
+    fail(GROUP_SEARCH, "content search index (/search-content.json)", `fetch failed: ${describeFetchError(err)}`);
+    return;
+  }
+  if (!response.ok) {
+    await discardBody(response);
+    fail(GROUP_SEARCH, "content search index (/search-content.json)", `HTTP ${response.status}`);
+    return;
+  }
+  let index;
+  try {
+    index = await response.json();
+  } catch (err) {
+    fail(GROUP_SEARCH, "content search index (/search-content.json)", `unparseable JSON: ${err.message}`);
+    return;
+  }
+  if (!checkContentIndexShape(index, "content search index (/search-content.json)")) return;
+  const counts = countContentIndex(index);
+  if (counts.sections === 0) {
+    skip(GROUP_SEARCH, "content search index sections", "no documents published");
+    return;
+  }
+  pass(
+    GROUP_SEARCH,
+    "content search index (/search-content.json)",
+    `${counts.standards} standards, ${counts.docs} documents, ${counts.sections} sections`,
+  );
+  const term = contentSampleTerm(index);
+  if (!term) {
+    skip(GROUP_SEARCH, "known-term content query", "index has no text to query");
+    return;
+  }
+  const hits = contentQuery(index, term);
+  if (hits.length === 0) {
+    fail(GROUP_SEARCH, "known-term content query returns hits", `"${term}" -> 0 sections`);
+    return;
+  }
+  const first = hits[0];
+  const target = joinBase(
+    base,
+    `/standards/${encodeURIComponent(first.id)}/${encodeURIComponent(first.file)}`,
+  );
+  try {
+    const page = await fetchWithTimeout(target, timeout);
+    await discardBody(page);
+    if (page.ok) {
+      pass(
+        GROUP_SEARCH,
+        "known-term content query returns hits",
+        `"${term}" -> ${hits.length} sections; first: ${first.id}/${first.file}${first.anchor ? `#${first.anchor}` : ""} (HTTP ${page.status})`,
+      );
+    } else {
+      fail(GROUP_SEARCH, "known-term content query returns hits", `first hit's page ${target.pathname} -> HTTP ${page.status}`);
+    }
+  } catch (err) {
+    fail(GROUP_SEARCH, "known-term content query returns hits", `first hit's page fetch failed: ${describeFetchError(err)}`);
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -993,6 +1278,8 @@ async function checkRemote() {
       "home page missing; crawl skipped",
     );
   }
+
+  await checkContentIndexRemote(base);
 }
 
 // ---------------------------------------------------------------------------

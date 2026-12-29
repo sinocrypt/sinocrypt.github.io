@@ -229,6 +229,8 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
         document.getElementById("l10n-bundles")!.textContent || "{}",
       );
       const page = document.body.dataset.page || "home";
+      // Set by the command palette so a language switch re-renders open results.
+      let onLangChange: (() => void) | null = null;
 
       function apply(lang: string) {
         const msgs = bundles[lang] ?? bundles.en;
@@ -258,6 +260,7 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
         document.querySelectorAll<HTMLElement>("[data-set-lang]").forEach((b) =>
           b.setAttribute("aria-checked", String((b as HTMLElement).dataset.setLang === lang)),
         );
+        onLangChange?.();
       }
 
       apply(document.documentElement.lang);
@@ -312,13 +315,45 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
         family: string;
         status: string;
       }
+      interface ContentDoc {
+        l: string;
+        f: string;
+        s: [string, string, string][];
+      }
+      interface ContentStandard {
+        id: string;
+        code: string;
+        docs: ContentDoc[];
+      }
+      interface ContentRow {
+        id: string;
+        code: string;
+        lang: string;
+        file: string;
+        anchor: string;
+        heading: string;
+        text: string;
+        headLow: string;
+        hay: string;
+      }
+      interface CmdkResult {
+        href: string;
+        html: string;
+      }
       const dlg = document.getElementById("cmdk") as HTMLDialogElement | null;
       const input = document.getElementById("cmdk-input") as HTMLInputElement | null;
       const listEl = document.getElementById("cmdk-results") as HTMLUListElement | null;
       const emptyEl = document.getElementById("cmdk-empty");
       let index: IndexItem[] | null = null;
-      let results: IndexItem[] = [];
+      let contentRows: ContentRow[] | null = null;
+      let contentPromise: Promise<void> | null = null;
+      let results: CmdkResult[] = [];
       let cursor = 0;
+
+      function t(id: string, fallback: string): string {
+        const lang = document.documentElement.lang || "en";
+        return (bundles[lang] ?? bundles.en)?.[id] ?? fallback;
+      }
 
       async function loadIndex(): Promise<IndexItem[]> {
         if (index) return index;
@@ -331,16 +366,135 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
         return index;
       }
 
+      // The document-text index is several MB; load it lazily when the palette
+      // opens, after the catalogue results are already on screen.
+      function loadContentIndex(): Promise<void> {
+        if (contentPromise) return contentPromise;
+        contentPromise = fetch("/search-content.json")
+          .then((res) => (res.ok ? res.json() : { standards: [] }))
+          .then((data: { standards?: ContentStandard[] }) => {
+            const rows: ContentRow[] = [];
+            for (const std of data.standards ?? []) {
+              for (const doc of std.docs ?? []) {
+                for (const [anchor, heading, text] of doc.s ?? []) {
+                  const headLow = heading.toLowerCase();
+                  rows.push({
+                    id: std.id,
+                    code: std.code,
+                    lang: doc.l,
+                    file: doc.f,
+                    anchor,
+                    heading,
+                    text,
+                    headLow,
+                    hay: `${headLow} ${text.toLowerCase()}`,
+                  });
+                }
+              }
+            }
+            contentRows = rows;
+          })
+          .catch(() => {
+            contentRows = [];
+          });
+        return contentPromise;
+      }
+
       function esc(s: string): string {
         return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
       }
 
+      function escapeRegExp(s: string): string {
+        return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      }
+
+      function highlight(text: string, tokens: string[]): string {
+        if (tokens.length === 0) return esc(text);
+        const re = new RegExp(
+          tokens
+            .slice()
+            .sort((a, b) => b.length - a.length)
+            .map(escapeRegExp)
+            .join("|"),
+          "gi",
+        );
+        let out = "";
+        let last = 0;
+        let m: RegExpExecArray | null;
+        while ((m = re.exec(text))) {
+          if (m[0].length === 0) {
+            re.lastIndex++;
+            continue;
+          }
+          out += esc(text.slice(last, m.index)) + "<mark>" + esc(m[0]) + "</mark>";
+          last = m.index + m[0].length;
+        }
+        return out + esc(text.slice(last));
+      }
+
+      function snippet(text: string, tokens: string[]): string {
+        const low = text.toLowerCase();
+        let at = -1;
+        for (const tok of tokens) {
+          const i = low.indexOf(tok);
+          if (i !== -1 && (at === -1 || i < at)) at = i;
+        }
+        const start = at > 40 ? at - 40 : 0;
+        const end = Math.min(text.length, start + 190);
+        let out = text.slice(start, end);
+        if (start > 0) out = "…" + out;
+        if (end < text.length) out += "…";
+        return highlight(out, tokens);
+      }
+
+      function searchContent(tokens: string[], lang: string): CmdkResult[] {
+        if (!contentRows || tokens.length === 0) return [];
+        const prefer = lang.startsWith("zh") ? "zh" : "en";
+        const hits: { row: ContentRow; score: number; order: number }[] = [];
+        contentRows.forEach((row, order) => {
+          if (!tokens.every((tok) => row.hay.includes(tok))) return;
+          let score = 0;
+          for (const tok of tokens) {
+            if (row.headLow.includes(tok)) score += 6;
+            let i = row.hay.indexOf(tok);
+            let count = 0;
+            while (i !== -1 && count < 4) {
+              count++;
+              i = row.hay.indexOf(tok, i + tok.length);
+            }
+            score += count;
+          }
+          if (row.lang === prefer) score += 3;
+          hits.push({ row, score, order });
+        });
+        hits.sort((a, b) => b.score - a.score || a.order - b.order);
+        return hits.slice(0, 24).map(({ row }) => {
+          const href = `/standards/${encodeURIComponent(row.id)}/${encodeURIComponent(row.file)}${row.anchor ? `#${encodeURIComponent(row.anchor)}` : ""}`;
+          const langTag = row.lang === "zh" ? "中文" : row.lang.toUpperCase();
+          const heading = row.heading || row.code;
+          return {
+            href,
+            html: `<li class="cmdk-item cmdk-item-content" role="option" aria-selected="false" data-href="${esc(href)}">
+                <a href="${esc(href)}" tabindex="-1">
+                  <span class="cmdk-code">${esc(row.code)}</span>
+                  <span class="cmdk-hit">
+                    <span class="cmdk-hit-head">${esc(heading)}</span>
+                    <span class="cmdk-snippet">${snippet(row.text, tokens)}</span>
+                  </span>
+                  <span class="cmdk-fam">${esc(langTag)}</span>
+                </a>
+              </li>`,
+          };
+        });
+      }
+
       function paintCursor() {
         if (!listEl) return;
-        listEl.querySelectorAll<HTMLElement>(".cmdk-item").forEach((el, i) => {
+        const items = listEl.querySelectorAll<HTMLElement>(".cmdk-item");
+        items.forEach((el, i) => {
           el.setAttribute("aria-selected", String(i === cursor));
         });
-        (listEl.children[cursor] as HTMLElement | undefined)?.scrollIntoView({ block: "nearest" });
+        items[cursor]?.scrollIntoView({ block: "nearest" });
       }
 
       function render() {
@@ -358,23 +512,36 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
           })
           .filter((x): x is { it: IndexItem; rank: number } => x !== null)
           .sort((a, b) => a.rank - b.rank || a.it.code.localeCompare(b.it.code));
-        results = scored.slice(0, 40).map((s) => s.it);
-        cursor = 0;
-        listEl.innerHTML = results
-          .map(
-            (it, i) =>
-              `<li class="cmdk-item" role="option" aria-selected="${i === 0}" data-href="/standards/${encodeURIComponent(it.id)}/">
-                <a href="/standards/${encodeURIComponent(it.id)}/" tabindex="-1">
+        // Catalogue matches stay first; document-text hits follow below.
+        const catalogue: CmdkResult[] = scored.slice(0, 12).map(({ it }) => {
+          const href = `/standards/${encodeURIComponent(it.id)}/`;
+          return {
+            href,
+            html: `<li class="cmdk-item" role="option" aria-selected="false" data-href="${href}">
+                <a href="${href}" tabindex="-1">
                   <span class="cmdk-code">${esc(it.code)}</span>
                   <span class="cmdk-title">${esc(it.zh)}${it.en ? `<span class="cmdk-en">${esc(it.en)}</span>` : ""}</span>
                   <span class="cmdk-fam">${esc(it.family)}</span>
                 </a>
               </li>`,
-          )
-          .join("");
+          };
+        });
+        const content = searchContent(tokens, document.documentElement.lang || "en");
+        const group =
+          content.length > 0
+            ? `<li class="cmdk-group" role="presentation">${esc(t("cmdk-content-label", "Document text"))}</li>`
+            : "";
+        results = [...catalogue, ...content];
+        cursor = 0;
+        listEl.innerHTML = catalogue.map((r) => r.html).join("") + group + content.map((c) => c.html).join("");
         if (emptyEl) emptyEl.hidden = results.length > 0;
         listEl.hidden = results.length === 0;
+        paintCursor();
       }
+
+      onLangChange = () => {
+        if (dlg?.open) render();
+      };
 
       async function openPalette() {
         if (!dlg || !input) return;
@@ -383,6 +550,9 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
         if (!dlg.open) dlg.showModal();
         input.focus();
         input.select();
+        void loadContentIndex().then(() => {
+          if (dlg?.open) render();
+        });
       }
 
       document.getElementById("cmdk-open")?.addEventListener("click", openPalette);
@@ -432,7 +602,7 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
             if (it) {
               e.preventDefault();
               dlg.close();
-              window.location.href = `/standards/${encodeURIComponent(it.id)}/`;
+              window.location.href = it.href;
             }
           }
         }
