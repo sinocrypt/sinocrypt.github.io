@@ -10,3 +10,6 @@ site/dist/
 site/.astro/
 # Published document pages, staged from sinocrypt/docs gh-pages at build time
 site/public/standards/
+# Generated full-text search index (built from the staged documents by
+# scripts/build-content-index.mjs during prebuild)
+site/public/search-content.json
