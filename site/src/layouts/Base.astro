@@ -47,6 +47,12 @@ const newsFeedUrl = new URL("/news/rss.xml", site).href;
     {!isNotFound && <link rel="canonical" href={canonicalUrl} />}
     <link rel="alternate" type="application/rss+xml" title="SinoCrypt — standards feed" href={feedUrl} />
     <link rel="alternate" type="application/rss+xml" title="SinoCrypt — news feed" href={newsFeedUrl} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="application-name" content="SinoCrypt" />
+    <meta name="apple-mobile-web-app-title" content="SinoCrypt" />
     {jsonLd && <script is:inline type="application/ld+json" set:html={jsonLd}></script>}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
